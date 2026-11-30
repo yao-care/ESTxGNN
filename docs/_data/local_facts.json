@@ -21,11 +21,11 @@
   "items_current": 2394
  },
  "reviews": {
-  "records": 992,
+  "records": 993,
   "pages": 683,
   "public_pages_with_records": 683,
   "by_action": {
-   "correct": 383,
+   "correct": 384,
    "mechanism": 609
   }
  },
@@ -285,6 +285,12 @@
  },
  "recent_reviews": [
   {
+   "t": "Iloprost",
+   "u": "/drugs/iloprost/",
+   "s": "«Las cinco … están vigentes» → estado según la tabla (ILOPROST ZENTIVA 20 µg/ml suspendida)",
+   "d": "2026-11-30"
+  },
+  {
    "t": "Tipiracil",
    "u": "/drugs/tipiracil/",
    "s": "«(Lonsurf)» → Lonsurf y genéricos",
@@ -421,15 +427,15 @@
    "u": "/drugs/prednisone/",
    "s": "«16 vigentes y 4 canceladas» → sin cifras",
    "d": "2026-11-24"
-  },
-  {
-   "t": "Morphine",
-   "u": "/drugs/morphine/",
-   "s": "«15 vigentes y 5 canceladas» → sin cifras",
-   "d": "2026-11-24"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Iloprost",
+   "u": "/drugs/iloprost/",
+   "s": "«Las cinco … están vigentes» → estado según la tabla (ILOPROST ZENTIVA 20 µg/ml suspendida)",
+   "d": "2026-11-30"
+  },
   {
    "t": "Tipiracil",
    "u": "/drugs/tipiracil/",
@@ -470,12 +476,6 @@
    "t": "Ofatumumab",
    "u": "/drugs/ofatumumab/",
    "s": "Singular → plural",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Modafinil",
-   "u": "/drugs/modafinil/",
-   "s": "Número de autorizaciones eliminado (la suma ya no cuadraba)",
    "d": "2026-11-25"
   }
  ],

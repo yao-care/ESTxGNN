@@ -29044,6 +29044,26 @@
    ],
    "checked": "2026-11-25",
    "method": "2026-11-25 第五輪人工查核（scripts/add_current_licenses.py 依原收集規則補收 CIMA 現行清單後，逐句對照證據包全部紀錄與快照事實層）"
+  },
+  {
+   "id": "es-lic-20261130-iloprost-1",
+   "drug": "iloprost",
+   "file": "iloprost.md",
+   "action": "correct",
+   "claim": "Las cinco autorizaciones son de monofármaco y están vigentes.",
+   "replacement": "Todas las autorizaciones son de monofármaco; el estado de cada una (comercializada, autorizada no comercializada o suspendida) figura en la tabla de arriba.",
+   "summary": "«Las cinco … están vigentes» → estado según la tabla (ILOPROST ZENTIVA 20 µg/ml suspendida)",
+   "note": "Corregido: según CIMA (AEMPS), consultado el 2026-11-30, la autorización 86227 (ILOPROST ZENTIVA 20 MICROGRAMOS/ML) está suspendida desde el 2026-11-24, por lo que no todas están vigentes. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "CIMA 86227 estado susp 2026-11-24（comerc false）；每週排程 2026-11-30 擋頁",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/rest/medicamento?nregistro=86227",
+     "accessed": "2026-11-30"
+    }
+   ],
+   "checked": "2026-11-30",
+   "method": "2026-11-30 每週許可證排程擋頁後人工查核（CIMA 單筆查詢 5 張 iloprost 許可證）"
   }
  ]
 }
