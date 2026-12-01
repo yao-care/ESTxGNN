@@ -596,7 +596,7 @@
     "i": "Queratosis seborreica",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "«comercializado en crema» → consta en CIMA en crema",
     "x": 0
    },
@@ -1420,7 +1420,7 @@
   "with_current": 639,
   "none_current": 68,
   "without_data": 146,
-  "with_reviews": 627,
+  "with_reviews": 629,
   "rows": [
    {
     "t": "Ethinylestradiol",
@@ -1429,8 +1429,8 @@
     "i": "Zinc plasmático elevado",
     "lt": 239,
     "lv": 143,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {
@@ -2837,7 +2837,7 @@
     "i": "Síndrome de inmunodeficiencia adquirida felina",
     "lt": 17,
     "lv": 11,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"Se listan 5 de las 17 autorizaciones vigentes (todas de principio activo único)\"",
     "x": 0
    },
@@ -3013,7 +3013,7 @@
     "i": "Prinzmetal angina",
     "lt": 0,
     "lv": 10,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"Se muestran 5 de las 20 autorizaciones vigentes (todas de medicamento con un único principio…",
     "x": 0
    },
@@ -4344,7 +4344,7 @@
     "i": "Enfermedad renal hipertensiva maligna",
     "lt": 13,
     "lv": 5,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"Se muestran 5 de las 13 autorizaciones vigentes (todas de monofármaco, ninguna cancelada)\"",
     "x": 0
    },
@@ -7655,7 +7655,7 @@
     "i": "hypertrichosis (disease)",
     "lt": 2,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "«comercializado como Methergin» → consta en CIMA",
     "x": 0
    },
@@ -7886,8 +7886,8 @@
     "i": "Queratoconjuntivitis epitelial punteada",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {

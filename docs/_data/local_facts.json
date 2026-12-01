@@ -21,12 +21,12 @@
   "items_current": 2397
  },
  "reviews": {
-  "records": 1184,
-  "pages": 735,
-  "public_pages_with_records": 735,
+  "records": 1191,
+  "pages": 737,
+  "public_pages_with_records": 737,
   "by_action": {
    "correct": 575,
-   "mechanism": 609
+   "mechanism": 616
   }
  },
  "fhir": {
@@ -40,7 +40,7 @@
    "l": "L5",
    "lt": 239,
    "lv": 143,
-   "r": 0,
+   "r": 1,
    "i": "Zinc plasmático elevado"
   },
   {

@@ -5,1327 +5,1742 @@
    "file": "aceclofenac.md",
    "drug": "aceclofenac",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Aceclofenac, aceclofenac",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'aceclofenac' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'aceclofenac'"
+   "reason": "no single-ingredient US prescription label for 'aceclofenac' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'aceclofenac'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'aceclofenac' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'aceclofenac'"
   },
   {
    "file": "alanine.md",
    "drug": "alanine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: alanine, Alanine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'alanine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'alanine'"
+   "reason": "no single-ingredient US prescription label for 'alanine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'alanine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'alanine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'alanine'"
   },
   {
    "file": "alfentanil.md",
    "drug": "alfentanil",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: alfentanil, Alfentanil",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'alfentanil' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL634 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'alfentanil' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL634 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'alfentanil' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL634 has no mechanism entry"
   },
   {
    "file": "almasilate.md",
    "drug": "almasilate",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Almasilate, almasilate",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'almasilate' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'almasilate'"
+   "reason": "no single-ingredient US prescription label for 'almasilate' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'almasilate'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'almasilate' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'almasilate'"
   },
   {
    "file": "amylmetacresol.md",
    "drug": "amylmetacresol",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: amylmetacresol, Amylmetacresol",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'amylmetacresol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'amylmetacresol'"
+   "reason": "no single-ingredient US prescription label for 'amylmetacresol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'amylmetacresol'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'amylmetacresol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'amylmetacresol'"
   },
   {
    "file": "antazoline.md",
    "drug": "antazoline",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: antazoline, Antazoline",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'antazoline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1305 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'antazoline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1305 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'antazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1305 has no mechanism entry"
   },
   {
    "file": "articaine.md",
    "drug": "articaine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: articaine, Articaine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'articaine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1093 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'articaine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1093 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'articaine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1093 has no mechanism entry"
   },
   {
    "file": "aspartic_acid.md",
    "drug": "aspartic_acid",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: aspartic acid, Aspartic Acid",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'aspartic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'aspartic acid'"
+   "reason": "no single-ingredient US prescription label for 'aspartic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'aspartic acid'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'aspartic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'aspartic acid'"
   },
   {
    "file": "avibactam.md",
    "drug": "avibactam",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: avibactam, Avibactam",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'avibactam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1689063 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'avibactam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1689063 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'avibactam' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1689063 has no mechanism entry"
   },
   {
    "file": "bentazepam.md",
    "drug": "bentazepam",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: BENTAZEPAM, Bentazepam, bentazepam",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'bentazepam' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'bentazepam'"
+   "reason": "no single-ingredient US prescription label for 'bentazepam' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'bentazepam'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'bentazepam' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'bentazepam'"
   },
   {
    "file": "benzocaine.md",
    "drug": "benzocaine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Benzocaine, benzocaine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'benzocaine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'benzocaine'"
+   "reason": "no single-ingredient US prescription label for 'benzocaine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'benzocaine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'benzocaine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'benzocaine'"
   },
   {
    "file": "biotin.md",
    "drug": "biotin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Biotin, biotin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'biotin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL857 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'biotin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL857 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'biotin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL857 has no mechanism entry"
   },
   {
    "file": "brotizolam.md",
    "drug": "brotizolam",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: BROTIZOLAM, Brotizolam, brotizolam",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'brotizolam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL32479 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'brotizolam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL32479 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'brotizolam' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL32479 has no mechanism entry"
   },
   {
    "file": "calcipotriol.md",
    "drug": "calcipotriol",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
     "ChEMBL drug mechanism"
    ],
-   "reason": "no single-ingredient US prescription label for 'calcipotriol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'calcipotriol'"
+   "reason": "no single-ingredient US prescription label for 'calcipotriol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'calcipotriol'",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "es-moa-20261201-calcipotriol-1"
+   ],
+   "resolution": "2026-12-01 放寬比對（前驅藥／鹽類字樣、INN→USAN 補表、複方仿單節錄）重抓後找到來源"
   },
   {
    "file": "capreomycin.md",
    "drug": "capreomycin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: capreomycin, Capreomycin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'capreomycin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2221250 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'capreomycin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2221250 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'capreomycin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL2221250 has no mechanism entry"
   },
   {
    "file": "cefditoren.md",
    "drug": "cefditoren",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: cefditoren, Cefditoren",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'cefditoren' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'cefditoren'"
+   "reason": "no single-ingredient US prescription label for 'cefditoren' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'cefditoren'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cefditoren' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'cefditoren'"
   },
   {
    "file": "ceftolozane.md",
    "drug": "ceftolozane",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: ceftolozane, Ceftolozane",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'ceftolozane' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2103872 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'ceftolozane' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2103872 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'ceftolozane' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL2103872 has no mechanism entry"
   },
   {
    "file": "centella_asiatica.md",
    "drug": "centella_asiatica",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: centella asiatica, Centella Asiatica",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'centella asiatica' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'centella asiatica'"
+   "reason": "no single-ingredient US prescription label for 'centella asiatica' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'centella asiatica'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'centella asiatica' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'centella asiatica'"
   },
   {
    "file": "chlortetracycline.md",
    "drug": "chlortetracycline",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: chlortetracycline, Chlortetracycline",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'chlortetracycline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL404520 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'chlortetracycline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL404520 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'chlortetracycline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL404520 has no mechanism entry"
   },
   {
    "file": "cinchocaine.md",
    "drug": "cinchocaine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: cinchocaine, Cinchocaine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'cinchocaine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'cinchocaine'"
+   "reason": "no single-ingredient US prescription label for 'cinchocaine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'cinchocaine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cinchocaine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'cinchocaine'"
   },
   {
    "file": "clavulanic_acid.md",
    "drug": "clavulanic_acid",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: clavulanic acid, Clavulanic Acid",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'clavulanic acid' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL777 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'clavulanic acid' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL777 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'clavulanic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL777 has no mechanism entry"
   },
   {
    "file": "clobetasone.md",
    "drug": "clobetasone",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: clobetasone, Clobetasone",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'clobetasone' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'clobetasone'"
+   "reason": "no single-ingredient US prescription label for 'clobetasone' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'clobetasone'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'clobetasone' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'clobetasone'"
   },
   {
    "file": "clothiapine.md",
    "drug": "clothiapine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: clothiapine, Clothiapine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'clothiapine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'clothiapine'"
+   "reason": "no single-ingredient US prescription label for 'clothiapine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'clothiapine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'clothiapine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'clothiapine'"
   },
   {
    "file": "danaparoid.md",
    "drug": "danaparoid",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: danaparoid, Danaparoid",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'danaparoid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'danaparoid'"
+   "reason": "no single-ingredient US prescription label for 'danaparoid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'danaparoid'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'danaparoid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'danaparoid'"
   },
   {
    "file": "dapoxetine.md",
    "drug": "dapoxetine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Dapoxetine, dapoxetine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'dapoxetine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'dapoxetine'"
+   "reason": "no single-ingredient US prescription label for 'dapoxetine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'dapoxetine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'dapoxetine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'dapoxetine'"
   },
   {
    "file": "dasabuvir.md",
    "drug": "dasabuvir",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: DASABUVIR, Dasabuvir, dasabuvir",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'dasabuvir' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL3137312 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'dasabuvir' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL3137312 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'dasabuvir' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL3137312 has no mechanism entry"
   },
   {
    "file": "deanol.md",
    "drug": "deanol",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: deanol, Deanol",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'deanol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'deanol'"
+   "reason": "no single-ingredient US prescription label for 'deanol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'deanol'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'deanol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'deanol'"
   },
   {
    "file": "dexpanthenol.md",
    "drug": "dexpanthenol",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: dexpanthenol, Dexpanthenol",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'dexpanthenol' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1200979 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'dexpanthenol' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1200979 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'dexpanthenol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1200979 has no mechanism entry"
   },
   {
    "file": "dihydrocodeine.md",
    "drug": "dihydrocodeine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: dihydrocodeine, Dihydrocodeine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'dihydrocodeine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1595 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'dihydrocodeine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1595 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'dihydrocodeine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1595 has no mechanism entry"
   },
   {
    "file": "estramustine.md",
    "drug": "estramustine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Estramustine, estramustine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'estramustine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'estramustine'"
+   "reason": "no single-ingredient US prescription label for 'estramustine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'estramustine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'estramustine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'estramustine'"
   },
   {
    "file": "ethambutol.md",
    "drug": "ethambutol",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: ethambutol, Ethambutol",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'ethambutol' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL44884 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'ethambutol' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL44884 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'ethambutol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL44884 has no mechanism entry"
   },
   {
    "file": "ethinylestradiol.md",
    "drug": "ethinylestradiol",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
     "ChEMBL drug mechanism"
    ],
-   "reason": "no single-ingredient US prescription label for 'ethinylestradiol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'ethinylestradiol'"
+   "reason": "no single-ingredient US prescription label for 'ethinylestradiol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'ethinylestradiol'",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "es-moa-20261201-ethinylestradiol-1"
+   ],
+   "resolution": "2026-12-01 放寬比對（前驅藥／鹽類字樣、INN→USAN 補表、複方仿單節錄）重抓後找到來源"
   },
   {
    "file": "etofenamate.md",
    "drug": "etofenamate",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Etofenamate, etofenamate",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'etofenamate' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'etofenamate'"
+   "reason": "no single-ingredient US prescription label for 'etofenamate' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'etofenamate'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'etofenamate' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'etofenamate'"
   },
   {
    "file": "fenticonazole.md",
    "drug": "fenticonazole",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: fenticonazole, Fenticonazole",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'fenticonazole' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1651990 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'fenticonazole' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1651990 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'fenticonazole' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1651990 has no mechanism entry"
   },
   {
    "file": "fexofenadine.md",
    "drug": "fexofenadine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Fexofenadine, fexofenadine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'fexofenadine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL914 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'fexofenadine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL914 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'fexofenadine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL914 has no mechanism entry"
   },
   {
    "file": "fibrinogen_human.md",
    "drug": "fibrinogen_human",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: fibrinogen human, Fibrinogen Human",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'fibrinogen human' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'fibrinogen human'"
+   "reason": "no single-ingredient US prescription label for 'fibrinogen human' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'fibrinogen human'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'fibrinogen human' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'fibrinogen human'"
   },
   {
    "file": "flupentixol.md",
    "drug": "flupentixol",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: flupentixol, Flupentixol",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'flupentixol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'flupentixol'"
+   "reason": "no single-ingredient US prescription label for 'flupentixol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'flupentixol'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'flupentixol' / 'flupenthixol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'flupentixol'"
   },
   {
    "file": "framycetin.md",
    "drug": "framycetin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: framycetin, Framycetin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'framycetin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'framycetin'"
+   "reason": "no single-ingredient US prescription label for 'framycetin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'framycetin'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'framycetin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'framycetin'"
   },
   {
    "file": "gadobenic_acid.md",
    "drug": "gadobenic_acid",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: gadobenic acid, Gadobenic Acid",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'gadobenic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'gadobenic acid'"
+   "reason": "no single-ingredient US prescription label for 'gadobenic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'gadobenic acid'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'gadobenic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'gadobenic acid'"
   },
   {
    "file": "gimeracil.md",
    "drug": "gimeracil",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: gimeracil, Gimeracil",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'gimeracil' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'gimeracil'"
+   "reason": "no single-ingredient US prescription label for 'gimeracil' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'gimeracil'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'gimeracil' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'gimeracil'"
   },
   {
    "file": "glutamic_acid.md",
    "drug": "glutamic_acid",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: glutamic acid, Glutamic Acid",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'glutamic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'glutamic acid'"
+   "reason": "no single-ingredient US prescription label for 'glutamic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'glutamic acid'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'glutamic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'glutamic acid'"
   },
   {
    "file": "grazoprevir.md",
    "drug": "grazoprevir",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: grazoprevir, Grazoprevir",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'grazoprevir' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'grazoprevir'"
+   "reason": "no single-ingredient US prescription label for 'grazoprevir' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'grazoprevir'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'grazoprevir' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'grazoprevir'"
   },
   {
    "file": "hesperidin.md",
    "drug": "hesperidin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: hesperidin, Hesperidin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'hesperidin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'hesperidin'"
+   "reason": "no single-ingredient US prescription label for 'hesperidin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'hesperidin'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'hesperidin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'hesperidin'"
   },
   {
    "file": "hexetidine.md",
    "drug": "hexetidine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: hexetidine, Hexetidine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'hexetidine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL144673 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'hexetidine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL144673 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'hexetidine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL144673 has no mechanism entry"
   },
   {
    "file": "indinavir.md",
    "drug": "indinavir",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: INDINAVIR, Indinavir, indinavir",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'indinavir' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'indinavir'"
+   "reason": "no single-ingredient US prescription label for 'indinavir' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'indinavir'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'indinavir' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'indinavir'"
   },
   {
    "file": "inotersen.md",
    "drug": "inotersen",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: INOTERSEN, Inotersen, inotersen",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'inotersen' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL4297770 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'inotersen' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL4297770 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'inotersen' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL4297770 has no mechanism entry"
   },
   {
    "file": "interferon_alfa-2b.md",
    "drug": "interferon_alfa-2b",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: INTERFERON ALFA-2B, Interferon Alfa-2B, interferon alfa 2b",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'interferon alfa 2b' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'interferon alfa 2b'"
+   "reason": "no single-ingredient US prescription label for 'interferon alfa 2b' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'interferon alfa 2b'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'interferon alfa 2b' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'interferon alfa 2b'"
   },
   {
    "file": "itopride.md",
    "drug": "itopride",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Itopride, itopride",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'itopride' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'itopride'"
+   "reason": "no single-ingredient US prescription label for 'itopride' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'itopride'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'itopride' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'itopride'"
   },
   {
    "file": "levocabastine.md",
    "drug": "levocabastine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Levocabastine, levocabastine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'levocabastine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1615438 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'levocabastine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1615438 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'levocabastine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1615438 has no mechanism entry"
   },
   {
    "file": "lormetazepam.md",
    "drug": "lormetazepam",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: LORMETAZEPAM, Lormetazepam, lormetazepam",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'lormetazepam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL22097 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'lormetazepam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL22097 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'lormetazepam' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL22097 has no mechanism entry"
   },
   {
    "file": "lornoxicam.md",
    "drug": "lornoxicam",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: LORNOXICAM, Lornoxicam, lornoxicam",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'lornoxicam' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'lornoxicam'"
+   "reason": "no single-ingredient US prescription label for 'lornoxicam' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'lornoxicam'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'lornoxicam' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'lornoxicam'"
   },
   {
    "file": "manidipine.md",
    "drug": "manidipine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: manidipine, Manidipine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'manidipine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'manidipine'"
+   "reason": "no single-ingredient US prescription label for 'manidipine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'manidipine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'manidipine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'manidipine'"
   },
   {
    "file": "medazepam.md",
    "drug": "medazepam",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: medazepam, Medazepam",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'medazepam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL28333 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'medazepam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL28333 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'medazepam' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL28333 has no mechanism entry"
   },
   {
    "file": "mepyramine.md",
    "drug": "mepyramine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: mepyramine, Mepyramine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'mepyramine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'mepyramine'"
+   "reason": "no single-ingredient US prescription label for 'mepyramine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'mepyramine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'mepyramine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'mepyramine'"
   },
   {
    "file": "metamizole.md",
    "drug": "metamizole",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: metamizole, Metamizole",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'metamizole' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL461522 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'metamizole' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL461522 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'metamizole' / 'dipyrone' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL461522 has no mechanism entry"
   },
   {
    "file": "methionine.md",
    "drug": "methionine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: methionine, Methionine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'methionine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'methionine'"
+   "reason": "no single-ingredient US prescription label for 'methionine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'methionine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'methionine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'methionine'"
   },
   {
    "file": "methylergometrine.md",
    "drug": "methylergometrine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
     "ChEMBL drug mechanism"
    ],
-   "reason": "no single-ingredient US prescription label for 'methylergometrine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'methylergometrine'"
+   "reason": "no single-ingredient US prescription label for 'methylergometrine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'methylergometrine'",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "es-moa-20261201-methylergometrine-1"
+   ],
+   "resolution": "2026-12-01 放寬比對（前驅藥／鹽類字樣、INN→USAN 補表、複方仿單節錄）重抓後找到來源"
   },
   {
    "file": "mianserin.md",
    "drug": "mianserin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: mianserin, Mianserin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'mianserin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL6437 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'mianserin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL6437 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'mianserin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL6437 has no mechanism entry"
   },
   {
    "file": "midecamycin.md",
    "drug": "midecamycin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: midecamycin, Midecamycin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'midecamycin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'midecamycin'"
+   "reason": "no single-ingredient US prescription label for 'midecamycin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'midecamycin'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'midecamycin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'midecamycin'"
   },
   {
    "file": "nadifloxacin.md",
    "drug": "nadifloxacin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: nadifloxacin, Nadifloxacin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'nadifloxacin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'nadifloxacin'"
+   "reason": "no single-ingredient US prescription label for 'nadifloxacin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'nadifloxacin'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'nadifloxacin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'nadifloxacin'"
   },
   {
    "file": "naftidrofuryl.md",
    "drug": "naftidrofuryl",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: naftidrofuryl, Naftidrofuryl",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'naftidrofuryl' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'naftidrofuryl'"
+   "reason": "no single-ingredient US prescription label for 'naftidrofuryl' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'naftidrofuryl'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'naftidrofuryl' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'naftidrofuryl'"
   },
   {
    "file": "naphazoline.md",
    "drug": "naphazoline",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: naphazoline, Naphazoline",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'naphazoline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL761 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'naphazoline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL761 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'naphazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL761 has no mechanism entry"
   },
   {
    "file": "nefopam.md",
    "drug": "nefopam",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: NEFOPAM, Nefopam, nefopam",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'nefopam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL465026 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'nefopam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL465026 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'nefopam' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL465026 has no mechanism entry"
   },
   {
    "file": "niflumic_acid.md",
    "drug": "niflumic_acid",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: niflumic acid, Niflumic Acid",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'niflumic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'niflumic acid'"
+   "reason": "no single-ingredient US prescription label for 'niflumic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'niflumic acid'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'niflumic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'niflumic acid'"
   },
   {
    "file": "olmesartan.md",
    "drug": "olmesartan",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
     "ChEMBL drug mechanism"
    ],
-   "reason": "no single-ingredient US prescription label for 'olmesartan' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'olmesartan'"
+   "reason": "no single-ingredient US prescription label for 'olmesartan' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'olmesartan'",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "es-moa-20261201-olmesartan-1"
+   ],
+   "resolution": "2026-12-01 放寬比對（前驅藥／鹽類字樣、INN→USAN 補表、複方仿單節錄）重抓後找到來源"
   },
   {
    "file": "oteracil.md",
    "drug": "oteracil",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: oteracil, Oteracil",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'oteracil' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'oteracil'"
+   "reason": "no single-ingredient US prescription label for 'oteracil' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'oteracil'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'oteracil' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'oteracil'"
   },
   {
    "file": "pamidronic_acid.md",
    "drug": "pamidronic_acid",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: pamidronic acid, Pamidronic Acid",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'pamidronic acid' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL834 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'pamidronic acid' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL834 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'pamidronic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL834 has no mechanism entry"
   },
   {
    "file": "panobinostat.md",
    "drug": "panobinostat",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: PANOBINOSTAT, Panobinostat, panobinostat",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'panobinostat' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL483254 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'panobinostat' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL483254 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'panobinostat' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL483254 has no mechanism entry"
   },
   {
    "file": "paromomycin.md",
    "drug": "paromomycin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: paromomycin, Paromomycin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'paromomycin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL370143 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'paromomycin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL370143 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'paromomycin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL370143 has no mechanism entry"
   },
   {
    "file": "pentamidine.md",
    "drug": "pentamidine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
     "ChEMBL drug mechanism"
    ],
-   "reason": "no single-ingredient US prescription label for 'pentamidine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL55 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'pentamidine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL55 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "es-moa-20261201-pentamidine-1"
+   ],
+   "resolution": "2026-12-01 放寬比對（前驅藥／鹽類字樣、INN→USAN 補表、複方仿單節錄）重抓後找到來源"
   },
   {
    "file": "pentoxyverine.md",
    "drug": "pentoxyverine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: pentoxyverine, Pentoxyverine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'pentoxyverine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'pentoxyverine'"
+   "reason": "no single-ingredient US prescription label for 'pentoxyverine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'pentoxyverine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'pentoxyverine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'pentoxyverine'"
   },
   {
    "file": "perindopril.md",
    "drug": "perindopril",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
     "ChEMBL drug mechanism"
    ],
-   "reason": "no single-ingredient US prescription label for 'perindopril' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1581 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'perindopril' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1581 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "es-moa-20261201-perindopril-1"
+   ],
+   "resolution": "2026-12-01 放寬比對（前驅藥／鹽類字樣、INN→USAN 補表、複方仿單節錄）重抓後找到來源"
   },
   {
    "file": "phenazopyridine.md",
    "drug": "phenazopyridine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: phenazopyridine, Phenazopyridine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'phenazopyridine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1242 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'phenazopyridine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1242 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'phenazopyridine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1242 has no mechanism entry"
   },
   {
    "file": "pipemidic_acid.md",
    "drug": "pipemidic_acid",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: pipemidic acid, Pipemidic Acid",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'pipemidic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'pipemidic acid'"
+   "reason": "no single-ingredient US prescription label for 'pipemidic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'pipemidic acid'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'pipemidic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'pipemidic acid'"
   },
   {
    "file": "piperacillin.md",
    "drug": "piperacillin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: piperacillin, Piperacillin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'piperacillin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL702 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'piperacillin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL702 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'piperacillin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL702 has no mechanism entry"
   },
   {
    "file": "povidone.md",
    "drug": "povidone",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: povidone, Povidone",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'povidone' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2108139 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'povidone' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2108139 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'povidone' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL2108139 has no mechanism entry"
   },
   {
    "file": "pridinol.md",
    "drug": "pridinol",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: PRIDINOL, Pridinol, pridinol",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'pridinol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'pridinol'"
+   "reason": "no single-ingredient US prescription label for 'pridinol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'pridinol'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'pridinol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'pridinol'"
   },
   {
    "file": "procaine.md",
    "drug": "procaine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: procaine, Procaine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'procaine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL569 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'procaine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL569 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'procaine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL569 has no mechanism entry"
   },
   {
    "file": "procyclidine.md",
    "drug": "procyclidine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: procyclidine, Procyclidine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'procyclidine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL86715 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'procyclidine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL86715 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'procyclidine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL86715 has no mechanism entry"
   },
   {
    "file": "pseudoephedrine.md",
    "drug": "pseudoephedrine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: pseudoephedrine, Pseudoephedrine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'pseudoephedrine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1590 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'pseudoephedrine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1590 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'pseudoephedrine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1590 has no mechanism entry"
   },
   {
    "file": "resorcinol.md",
    "drug": "resorcinol",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: resorcinol, Resorcinol",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'resorcinol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'resorcinol'"
+   "reason": "no single-ingredient US prescription label for 'resorcinol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'resorcinol'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'resorcinol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'resorcinol'"
   },
   {
    "file": "roxithromycin.md",
    "drug": "roxithromycin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: roxithromycin, Roxithromycin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'roxithromycin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'roxithromycin'"
+   "reason": "no single-ingredient US prescription label for 'roxithromycin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'roxithromycin'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'roxithromycin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'roxithromycin'"
   },
   {
    "file": "salicylamide.md",
    "drug": "salicylamide",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: salicylamide, Salicylamide",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'salicylamide' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'salicylamide'"
+   "reason": "no single-ingredient US prescription label for 'salicylamide' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'salicylamide'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'salicylamide' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'salicylamide'"
   },
   {
    "file": "silibinin.md",
    "drug": "silibinin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: silibinin, Silibinin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'silibinin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'silibinin'"
+   "reason": "no single-ingredient US prescription label for 'silibinin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'silibinin'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'silibinin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'silibinin'"
   },
   {
    "file": "streptomycin.md",
    "drug": "streptomycin",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Streptomycin, streptomycin",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'streptomycin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL372795 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'streptomycin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL372795 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'streptomycin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL372795 has no mechanism entry"
   },
   {
    "file": "tenofovir.md",
    "drug": "tenofovir",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
     "ChEMBL drug mechanism"
    ],
-   "reason": "no single-ingredient US prescription label for 'tenofovir' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tenofovir'"
+   "reason": "no single-ingredient US prescription label for 'tenofovir' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tenofovir'",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "es-moa-20261201-tenofovir-1"
+   ],
+   "resolution": "2026-12-01 放寬比對（前驅藥／鹽類字樣、INN→USAN 補表、複方仿單節錄）重抓後找到來源"
   },
   {
    "file": "tenoxicam.md",
    "drug": "tenoxicam",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: TENOXICAM, Tenoxicam, tenoxicam",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'tenoxicam' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tenoxicam'"
+   "reason": "no single-ingredient US prescription label for 'tenoxicam' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tenoxicam'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tenoxicam' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tenoxicam'"
   },
   {
    "file": "tetryzoline.md",
    "drug": "tetryzoline",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: tetryzoline, Tetryzoline",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'tetryzoline' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tetryzoline'"
+   "reason": "no single-ingredient US prescription label for 'tetryzoline' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tetryzoline'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tetryzoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tetryzoline'"
   },
   {
    "file": "thiocolchicoside.md",
    "drug": "thiocolchicoside",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: thiocolchicoside, Thiocolchicoside",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'thiocolchicoside' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'thiocolchicoside'"
+   "reason": "no single-ingredient US prescription label for 'thiocolchicoside' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'thiocolchicoside'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'thiocolchicoside' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'thiocolchicoside'"
   },
   {
    "file": "thiopental.md",
    "drug": "thiopental",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: thiopental, Thiopental",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'thiopental' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL441 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'thiopental' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL441 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'thiopental' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL441 has no mechanism entry"
   },
   {
    "file": "tramazoline.md",
    "drug": "tramazoline",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Tramazoline, tramazoline",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'tramazoline' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tramazoline'"
+   "reason": "no single-ingredient US prescription label for 'tramazoline' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tramazoline'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tramazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tramazoline'"
   },
   {
    "file": "triflusal.md",
    "drug": "triflusal",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: TRIFLUSAL, Triflusal, triflusal",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'triflusal' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'triflusal'"
+   "reason": "no single-ingredient US prescription label for 'triflusal' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'triflusal'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'triflusal' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'triflusal'"
   },
   {
    "file": "tripelennamine.md",
    "drug": "tripelennamine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: tripelennamine, Tripelennamine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'tripelennamine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1241 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'tripelennamine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1241 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tripelennamine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1241 has no mechanism entry"
   },
   {
    "file": "triprolidine.md",
    "drug": "triprolidine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: triprolidine, Triprolidine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'triprolidine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL855 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'triprolidine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL855 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'triprolidine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL855 has no mechanism entry"
   },
   {
    "file": "vernakalant.md",
    "drug": "vernakalant",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: VERNAKALANT, Vernakalant, vernakalant",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'vernakalant' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2111112 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'vernakalant' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2111112 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vernakalant' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL2111112 has no mechanism entry"
   },
   {
    "file": "vindesine.md",
    "drug": "vindesine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Vindesine, vindesine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'vindesine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL238071 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'vindesine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL238071 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vindesine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL238071 has no mechanism entry"
   },
   {
    "file": "vitamin_a.md",
    "drug": "vitamin_a",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Vitamin A, vitamin a",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'vitamin a' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'vitamin a'"
+   "reason": "no single-ingredient US prescription label for 'vitamin a' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'vitamin a'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vitamin a' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'vitamin a'"
   },
   {
    "file": "vitamin_e.md",
    "drug": "vitamin_e",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: Vitamin E, vitamin e",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'vitamin e' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL3989727 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'vitamin e' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL3989727 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vitamin e' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL3989727 has no mechanism entry"
   },
   {
    "file": "volanesorsen.md",
    "drug": "volanesorsen",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: VOLANESORSEN, Volanesorsen, volanesorsen",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'volanesorsen' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL3544994 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'volanesorsen' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL3544994 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'volanesorsen' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL3544994 has no mechanism entry"
   },
   {
    "file": "xylometazoline.md",
    "drug": "xylometazoline",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: xylometazoline, Xylometazoline",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'xylometazoline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL312448 has no mechanism entry"
+   "reason": "no single-ingredient US prescription label for 'xylometazoline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL312448 has no mechanism entry",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'xylometazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL312448 has no mechanism entry"
   },
   {
    "file": "zuclopenthixol.md",
    "drug": "zuclopenthixol",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: zuclopenthixol, Zuclopenthixol",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'zuclopenthixol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'zuclopenthixol'"
+   "reason": "no single-ingredient US prescription label for 'zuclopenthixol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'zuclopenthixol'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'zuclopenthixol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'zuclopenthixol'"
   },
   {
    "file": "nitrendipine.md",
    "drug": "nitrendipine",
    "source": "mechanism of action",
-   "status": "open",
+   "status": "unresolvable",
    "added": "2026-11-20",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
     "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
+    "ChEMBL drug mechanism",
+    "openFDA drug label bulk download (human prescription), names tried: nitrendipine, Nitrendipine",
+    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
    ],
-   "reason": "no single-ingredient US prescription label for 'nitrendipine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'nitrendipine'"
+   "reason": "no single-ingredient US prescription label for 'nitrendipine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'nitrendipine'",
+   "checked": "2026-12-01",
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'nitrendipine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'nitrendipine'"
   },
   {
    "source": "部分紀錄頁的正文許可證張數（scripts/rewrite_license_counts.py 不改 partial 頁；2026-11-24 寬偵測）",

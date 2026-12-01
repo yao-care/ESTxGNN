@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 134
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol: nueva indicación predicha, Queratosis seborreica (seborrheic keratosis) (nivel de evidencia L3). Indicación original: No disponible en los datos regulatorios (el texto de indicación de …"
 monitor_inn: "CALCIPOTRIOL"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -67,7 +67,7 @@ El modelo TxGNN predice que podría ser efectivo para **queratosis seborreica**,
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en la información compilada. Según la información conocida, calcipotriol es un análogo de la vitamina D3 que se une al receptor de vitamina D de los queratinocitos, inhibe su proliferación, favorece su diferenciación e induce apoptosis.
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Calcipotriol (traducción no oficial): «El calcipotrieno es un análogo sintético de la vitamina D3 que tiene una afinidad de unión al receptor similar a la de la vitamina D3 natural. Sin embargo, se desconoce el mecanismo de acción exacto que contribuye a la eficacia clínica en el tratamiento de la psoriasis.» Texto original en inglés: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), versión del 2024-05-09; consultado el 2026-12-01). Según la información conocida, calcipotriol es un análogo de la vitamina D3 que se une al receptor de vitamina D de los queratinocitos, inhibe su proliferación, favorece su diferenciación e induce apoptosis.
 
 La queratosis seborreica es un tumor epitelial benigno, frecuente en personas mayores, caracterizado por una proliferación anómala de queratinocitos. Dado que calcipotriol actúa precisamente sobre la proliferación y diferenciación de estas células, es mecanísticamente plausible que pueda hacer regresar las lesiones. Los tratamientos habituales (crioterapia, cirugía, láser) pueden ser incómodos o prolongados, por lo que una alternativa tópica resultaría atractiva.
 
@@ -150,11 +150,12 @@ La predicción para queratosis seborreica es mecanísticamente coherente y cuent
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «comercializado en crema» → consta en CIMA en crema | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 

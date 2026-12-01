@@ -56,7 +56,7 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrado. Según la información conocida, el etinilestradiol es un agonista de los receptores de estrógenos alfa (ESR1) y beta (ESR2), y su eficacia en indicaciones hormonales como la osteoporosis posmenopáusica y la atrofia vaginal es conocida.
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para norgestimate and ethinyl estradiol (combinación que contiene Ethinylestradiol) (traducción no oficial): «Si bien la combinación de etinilestradiol y norgestimato aumenta la globulina fijadora de hormonas sexuales (SHBG) y disminuye la testosterona libre, no se ha establecido la relación entre estos cambios y una disminución de la gravedad del acné facial en mujeres por lo demás sanas que presentan esta afección cutánea.» Texto original en inglés: "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), versión del 2026-10-12; consultado el 2026-12-01). Según la información conocida, el etinilestradiol es un agonista de los receptores de estrógenos alfa (ESR1) y beta (ESR2), y su eficacia en indicaciones hormonales como la osteoporosis posmenopáusica y la atrofia vaginal es conocida.
 
 Un vínculo meramente especulativo sería que los estrógenos modifican la síntesis hepática de proteínas transportadoras de zinc (albúmina, alfa-2-macroglobulina) y, con ello, los niveles circulantes de zinc. Sin embargo, la exposición a estrógenos se asocia por lo general con una **disminución**, no con un aumento, del zinc plasmático, por lo que la dirección del efecto no respalda claramente un beneficio terapéutico.
 
@@ -111,6 +111,19 @@ La predicción se apoya solo en el puntaje del modelo (nivel L5), sin ensayos ni
 - Justificar que el zinc plasmático elevado sea una indicación clínica con relevancia terapéutica
 - Revisión sistemática de la literatura sobre estrógenos y zinc sérico
 - Evaluar la compatibilidad de la vía de administración y la similitud con las indicaciones originales
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

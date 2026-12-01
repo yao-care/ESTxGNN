@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 622
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Pentamidine"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "neurotrophic keratopathy", "exposure keratitis", "non-human animal disease", "congenital analbuminemia"]
 description: "Pentamidine: nueva indicación predicha, Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectiva para la **queratoconjuntivitis 
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción de la pentamidina en los datos compilados para este informe. Según la información conocida, pentamidina es un agente antiprotozoario y antifúngico, con eficacia establecida en infecciones como la neumocistosis y la tripanosomiasis.
+Según la sección «Clinical Pharmacology» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Pentamidine (traducción no oficial): «Se sabe que el isetionato de pentamidina, una diamidina aromática, tiene actividad contra Pneumocystis carinii. El modo de acción de la pentamidina no se conoce por completo.» Texto original en inglés: "Pentamidine isethionate, an aromatic diamidine, is known to have activity against Pneumocystis carinii. The mode of action of pentamidine is not fully understood." ([DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8), versión del 2022-09-13; consultado el 2026-12-01). Según la información conocida, pentamidina es un agente antiprotozoario y antifúngico, con eficacia establecida en infecciones como la neumocistosis y la tripanosomiasis.
 
 La relación con la nueva indicación es débil. Los datos no respaldan ningún vínculo mecanístico entre la pentamidina y la queratoconjuntivitis epitelial punteada. El puntaje de 0,9973 es una predicción computacional sin ensayos ni literatura detrás. Cualquier justificación antimicrobiana o antiinflamatoria para una enfermedad de la superficie ocular sería especulativa.
 
@@ -108,6 +108,19 @@ La predicción se basa solo en el modelo (L5), sin ensayos clínicos ni literatu
 - Una hipótesis mecanística plausible para la superficie ocular, respaldada por estudios preclínicos.
 - Evaluación de la compatibilidad de vía y formulación (el producto autorizado es inyectable; no hay datos de formulación oftálmica).
 - Búsqueda sistemática de literatura y ensayos clínicos que no aparecen en los datos actuales.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

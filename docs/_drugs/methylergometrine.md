@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 514
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Methylergometrine: nueva indicación predicha, Hipertricosis (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (las autorizaciones no incluyen…"
 monitor_inn: "methylergometrine"
 predicted_indications: ["hypertrichosis (disease)", "pulmonary hypertension", "migraine disorder", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "kyphoscoliotic heart disease", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis"]
@@ -66,7 +66,7 @@ El modelo TxGNN predice que podría ser efectiva para **hipertricosis**, pero **
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados. Según la información conocida, la metilergometrina es un alcaloide semisintético del cornezuelo que actúa como agonista de receptores serotoninérgicos 5-HT2 y alfa-adrenérgicos, con actividad uterotónica.
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Methylergometrine (traducción no oficial): «El maleato de metilergonovina actúa directamente sobre el músculo liso del útero y aumenta el tono, la frecuencia y la amplitud de las contracciones rítmicas. De este modo, induce un efecto uterotónico tetánico rápido y sostenido que acorta el tercer período del parto y reduce la pérdida de sangre.» Texto original en inglés: "Methylergonovine maleate acts directly on the smooth muscle of the uterus and increases the tone, rate, and amplitude of rhythmic contractions. Thus, it induces a rapid and sustained tetanic uterotonic effect which shortens the third stage of labor and reduces blood loss." ([DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8), versión del 2026-10-23; consultado el 2026-12-01). Según la información conocida, la metilergometrina es un alcaloide semisintético del cornezuelo que actúa como agonista de receptores serotoninérgicos 5-HT2 y alfa-adrenérgicos, con actividad uterotónica.
 
 **La predicción no resulta razonable desde el punto de vista biológico.** No se ha establecido ningún vínculo mecanístico entre estas acciones y la regulación del crecimiento del folículo piloso. El puntaje elevado procede del modelo TxGNN (aprendizaje profundo) y puede reflejar similitudes que el modelo aprendió entre enfermedades relacionadas, no evidencia biológica. Además, la hipertricosis es un efecto adverso conocido de otros fármacos (por ejemplo, minoxidil y ciclosporina), por lo que un papel terapéutico es poco plausible y la dirección del efecto es incierta.
 
@@ -137,11 +137,12 @@ La predicción para hipertricosis carece de ensayos, literatura y mecanismo plau
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «comercializado como Methergin» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8) |
 
 <!-- review:end log -->
 

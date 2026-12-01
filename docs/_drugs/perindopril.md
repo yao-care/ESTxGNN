@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 627
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "PERINDOPRIL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
 description: "Perindopril: nueva indicación predicha, Enfermedad renal hipertensiva maligna (malignant hypertensive renal disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 5)"
@@ -56,7 +56,7 @@ pero actualmente no hay ensayos clínicos registrados y solo se dispone de **1 p
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según la información conocida, perindopril es un IECA, su eficacia en hipertensión está establecida, y mecanísticamente podría ser aplicable a la nefropatía hipertensiva maligna.
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Perindopril (traducción no oficial): «El perindopril erbumina es un profármaco del perindoprilat, que inhibe la ECA en seres humanos y en animales. Se cree que el mecanismo por el cual el perindoprilat reduce la presión arterial es principalmente la inhibición de la actividad de la ECA.» Texto original en inglés: "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity." ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef), versión del 2024-03-13; consultado el 2026-12-01). Según la información conocida, perindopril es un IECA, su eficacia en hipertensión está establecida, y mecanísticamente podría ser aplicable a la nefropatía hipertensiva maligna.
 
 La inhibición de la ECA reduce la lesión vascular mediada por angiotensina II y la hipertensión glomerular, lo que es biológicamente plausible en la afectación renal de la hipertensión maligna. Sin embargo, se trata más bien de una extensión de la indicación antihipertensiva existente que de una señal de reposicionamiento realmente distinta.
 
@@ -130,11 +130,12 @@ La predicción se basa solo en el modelo (nivel L5): no hay ensayos clínicos y 
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 13 autorizaciones vigentes (todas de monofármaco, ninguna cancelada)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
 
 <!-- review:end log -->
 
