@@ -59,7 +59,7 @@ El modelo TxGNN predice que podría ser efectivo para **artritis reumatoide**, p
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrados para este informe. Según la información conocida, piperacilina es un antibiótico betalactámico que inhibe la síntesis de la pared celular bacteriana al unirse a las proteínas de unión a penicilina, y se comercializa en combinación con tazobactam, un inhibidor de betalactamasas.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Piperacillin es (traducción no oficial): «Inhibidor de las proteínas bacterianas de unión a penicilina». Texto original en inglés: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, piperacilina es un antibiótico betalactámico que inhibe la síntesis de la pared celular bacteriana al unirse a las proteínas de unión a penicilina, y se comercializa en combinación con tazobactam, un inhibidor de betalactamasas.
 
 El análisis mecanístico no encuentra un vínculo creíble con la artritis reumatoide. Piperacilina no tiene actividad inmunomoduladora conocida que sea relevante para la patogenia de esta enfermedad. El puntaje elevado de TxGNN (0.9994) parece ser un artefacto del modelo TxGNN (aprendizaje profundo) y no refleja una relación terapéutica real.
 
@@ -155,11 +155,12 @@ La predicción es solo del modelo (nivel L5): no hay ensayos clínicos, la liter
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de principio activo único, ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
 
 <!-- review:end log -->
 

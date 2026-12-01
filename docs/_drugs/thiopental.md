@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **tricotilomanía**, pero 
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según la información conocida, tiopental es un barbitúrico que potencia la inhibición mediada por el receptor GABA-A y actúa como depresor del sistema nervioso central. Su eficacia en cuadros convulsivos y en el control de la presión intracraneal es la base de sus indicaciones originales.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Thiopental es (traducción no oficial): «Receptor GABA-A; modulador alostérico positivo del canal aniónico». Texto original en inglés: "GABA-A receptor; anion channel positive allosteric modulator" ([ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, tiopental es un barbitúrico que potencia la inhibición mediada por el receptor GABA-A y actúa como depresor del sistema nervioso central. Su eficacia en cuadros convulsivos y en el control de la presión intracraneal es la base de sus indicaciones originales.
 
 Para la tricotilomanía, sin embargo, **no se identifica un fundamento mecanístico plausible**. Este trastorno se trata con terapia conductual (reversión de hábito) y con fármacos que actúan sobre vías serotoninérgicas, glutamatérgicas o dopaminérgicas, no con depresores GABAérgicos. El puntaje elevado proviene del modelo TxGNN (aprendizaje profundo) y puede reflejar similitudes que el modelo aprendió entre enfermedades relacionadas, no evidencia biológica; no cuenta con respaldo clínico ni bibliográfico.
 
@@ -107,6 +107,19 @@ La predicción para tricotilomanía no tiene ensayos clínicos ni literatura, ca
 - **Epilepsia del lóbulo frontal** (L4) y **epilepsia de ausencia** (L4): la literatura es indirecta (pruebas diagnósticas con tiopental, casos clínicos, estado epiléptico refractario). Además, son cercanas a la indicación ya existente, por lo que no constituyen un verdadero reposicionamiento. En la epilepsia de ausencia, el mecanismo podría incluso ser desfavorable.
 - **Abuso/dependencia de sustancias** (L4): la literatura trata de tolerancia y abstinencia a barbitúricos; el tiopental tiene riesgo de abuso, por lo que un uso terapéutico sería potencialmente dañino.
 - **Angina de Prinzmetal, migraña (incluida con aura de tronco encefálico), síndrome de Tourette, bloqueo de rama (término obsoleto) y síndrome nefrogénico de antidiuresis inapropiada** (L5): sin fundamento mecanístico ni evidencia pertinente; los pocos artículos recuperados no evalúan tiopental como tratamiento.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

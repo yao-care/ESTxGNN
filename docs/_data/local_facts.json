@@ -21,12 +21,12 @@
   "items_current": 2397
  },
  "reviews": {
-  "records": 1191,
-  "pages": 737,
-  "public_pages_with_records": 737,
+  "records": 1222,
+  "pages": 752,
+  "public_pages_with_records": 752,
   "by_action": {
    "correct": 575,
-   "mechanism": 616
+   "mechanism": 647
   }
  },
  "fhir": {
@@ -114,7 +114,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "nephrogenic syndrome of inappropriate antidiuresis"
   },
   {
@@ -195,7 +195,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "Gota"
   },
   {

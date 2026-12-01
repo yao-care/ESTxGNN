@@ -56,7 +56,7 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 
 ## Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción. Según la información conocida, la capreomicina es un antibiótico peptídico cíclico de tipo aminoglucósido que inhibe la síntesis de proteínas bacterianas, y su actividad se centra en micobacterias.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Capreomycin es (traducción no oficial): «Inhibidor del ribosoma 70S». Texto original en inglés: "70S ribosome inhibitor" ([ChEMBL CHEMBL2218913 (capreomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218913), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, la capreomicina es un antibiótico peptídico cíclico de tipo aminoglucósido que inhibe la síntesis de proteínas bacterianas, y su actividad se centra en micobacterias.
 
 No se ha establecido un vínculo mecanístico con la gota. Nada en su perfil farmacológico apunta de forma plausible al metabolismo del urato ni a la inflamación gotosa. El puntaje de 0,9991 refleja solo una predicción computacional, sin respaldo clínico ni preclínico.
 
@@ -104,6 +104,19 @@ La predicción para gota carece de ensayos clínicos, literatura y mecanismo pla
 - Estudios preclínicos que respalden la hipótesis
 - Revisión de las advertencias y contraindicaciones del prospecto oficial
 - Evaluación de la relación beneficio-riesgo frente a los tratamientos establecidos para la gota
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL2218913 (capreomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218913) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

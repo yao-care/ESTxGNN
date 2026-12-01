@@ -61,7 +61,7 @@ El modelo TxGNN predice que podría ser efectivo para **bronquitis**, pero actua
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción. Según la información conocida, la fenazopiridina es un analgésico que actúa localmente sobre la mucosa de las vías urinarias, y no hay una indicación original registrada en los datos de las autorizaciones españolas.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Phenazopyridine es (traducción no oficial): «Bloqueador de la subunidad alfa del canal de sodio». Texto original en inglés: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, la fenazopiridina es un analgésico que actúa localmente sobre la mucosa de las vías urinarias, y no hay una indicación original registrada en los datos de las autorizaciones españolas.
 
 Con la información disponible no es posible establecer un vínculo mecanístico entre un analgésico urinario de acción local y la bronquitis, que es una afección inflamatoria de las vías respiratorias. El puntaje alto del modelo (0.9923) proviene del modelo TxGNN (aprendizaje profundo) y puede reflejar similitudes que el modelo aprendió entre enfermedades relacionadas, no evidencia biológica; no está respaldado por estudios reales.
 
@@ -123,12 +123,13 @@ La predicción se basa solo en el modelo (nivel L5), sin ensayos clínicos ni li
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "que se comercializa en España como MICTUROL SEDANTE" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | Eliminado: "Ambas autorizaciones están vigentes, corresponden a monofármaco y su titular es Laboratorio Farmaceutico S.I.T" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022) |
 
 <!-- review:end log -->
 

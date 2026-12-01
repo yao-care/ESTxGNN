@@ -56,7 +56,7 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción. Según la información conocida, la clortetraciclina pertenece a la clase de las tetraciclinas, su actividad antibacteriana en infecciones oculares como el tracoma está establecida, y mecanísticamente podría ser aplicable a cuadros inflamatorios o infecciosos relacionados.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Chlortetracycline es (traducción no oficial): «Inhibidor del ribosoma 70S bacteriano». Texto original en inglés: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL2146063 (chlortetracycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2146063), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, la clortetraciclina pertenece a la clase de las tetraciclinas, su actividad antibacteriana en infecciones oculares como el tracoma está establecida, y mecanísticamente podría ser aplicable a cuadros inflamatorios o infecciosos relacionados.
 
 Las tetraciclinas tienen un posible efecto antiinflamatorio y de inhibición de metaloproteinasas de matriz, que teóricamente podría modular una vasculitis de origen inmunomediado. Además, el fármaco podría actuar sobre una infección bacteriana desencadenante.
 
@@ -121,6 +121,19 @@ La predicción se basa únicamente en el modelo (nivel L5), sin ensayos clínico
 - Realizar una búsqueda de literatura y ensayos específicos para vasculitis postinfecciosa
 - Evaluar la compatibilidad de vía de administración: las presentaciones comercializadas son tópicas (pomada y pomada oftálmica), lo que puede limitar su utilidad en enfermedades sistémicas
 - Aclarar la similitud entre la indicación original y la nueva
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL2146063 (chlortetracycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2146063) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

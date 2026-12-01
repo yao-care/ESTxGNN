@@ -56,7 +56,7 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrado para este fármaco. Según la información conocida, la dihidrocodeína es un agonista opioide con efectos antitusígeno y analgésico, y mecanísticamente podría aliviar síntomas de las vías respiratorias altas, como la tos y el dolor de garganta.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Dihydrocodeine es (traducción no oficial): «Agonista del receptor opioide mu». Texto original en inglés: "Mu opioid receptor agonist" ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, la dihidrocodeína es un agonista opioide con efectos antitusígeno y analgésico, y mecanísticamente podría aliviar síntomas de las vías respiratorias altas, como la tos y el dolor de garganta.
 
 La predicción es coherente con las indicaciones respiratorias altas ya asociadas al fármaco (rinitis, nasofaringitis, resfriado común). Sin embargo, el mecanismo no está establecido, y el puntaje alto podría reflejar en gran medida el solapamiento con las indicaciones de rinitis existentes más que un uso verdaderamente nuevo.
 
@@ -104,6 +104,19 @@ La predicción se apoya únicamente en el modelo (L5), sin ensayos ni literatura
 - Realizar una búsqueda de literatura y ensayos específica para enfermedad de la cavidad nasal.
 - Evaluar si la predicción aporta algo más allá de las indicaciones de rinitis y nasofaringitis ya existentes.
 - Valorar el riesgo-beneficio frente al riesgo de dependencia y uso indebido.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

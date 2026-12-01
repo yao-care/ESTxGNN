@@ -56,7 +56,7 @@ La propia evaluación mecanística indica que esta predicción probablemente sea
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción. Según la información conocida, el ácido clavulánico es un inhibidor de betalactamasas que se combina con amoxicilina: protege al antibiótico de la degradación enzimática y amplía su espectro frente a bacterias productoras de estas enzimas. Su eficacia en infecciones urinarias y respiratorias bacterianas es conocida.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Clavulanic Acid es (traducción no oficial): «Inhibidor de la betalactamasa TEM bacteriana». Texto original en inglés: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, el ácido clavulánico es un inhibidor de betalactamasas que se combina con amoxicilina: protege al antibiótico de la degradación enzimática y amplía su espectro frente a bacterias productoras de estas enzimas. Su eficacia en infecciones urinarias y respiratorias bacterianas es conocida.
 
 En este caso concreto, la predicción **no resulta razonable desde el punto de vista mecanístico**. *Ureaplasma* carece de pared celular y, por tanto, es intrínsecamente resistente a los betalactámicos. El ácido clavulánico no tiene actividad propia frente a este microorganismo. La puntuación alta del modelo se explica probablemente por la asociación en la red entre uretritis e infección urinaria, no por un efecto farmacológico real.
 
@@ -132,11 +132,12 @@ La predicción se apoya únicamente en el modelo (nivel L5), sin ensayos clínic
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de medicamentos de un solo principio activo con amoxicilina/ácido clavulánico)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003) |
 
 <!-- review:end log -->
 

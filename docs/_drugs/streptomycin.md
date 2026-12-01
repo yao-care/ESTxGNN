@@ -56,7 +56,7 @@ pero actualmente no hay **ningún ensayo clínico** y la literatura disponible (
 
 ## ¿Por qué es Razonable esta Predicción?
 
-La estreptomicina es un antibiótico aminoglucósido bactericida que inhibe la síntesis de proteínas bacterianas al unirse a la subunidad ribosómica 30S. Actualmente no se dispone de datos detallados sobre el mecanismo de acción en la información compilada, por lo que esta descripción procede del conocimiento farmacológico general.
+La estreptomicina es un antibiótico aminoglucósido bactericida que inhibe la síntesis de proteínas bacterianas al unirse a la subunidad ribosómica 30S. Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Streptomycin es (traducción no oficial): «Inhibidor del ribosoma 70S bacteriano». Texto original en inglés: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791), CC BY-SA 3.0; consultado el 2026-12-01).
 
 La relación con la conjuntivitis es indirecta. La estreptomicina ya se utiliza contra *Francisella tularensis* y *Brucella*, y estos patógenos pueden causar afectación ocular, como el síndrome oculoglandular de Parinaud en la tularemia o la queratoconjuntivitis por Brucella. También existen publicaciones antiguas (décadas de 1950 y 1960) sobre conjuntivitis tuberculosa tratada con estreptomicina.
 
@@ -115,6 +115,19 @@ La predicción se apoya solo en puntaje computacional y en literatura indirecta,
 - Acotar la indicación a conjuntivitis por patógenos específicos (tularemia, brucelosis, tuberculosis) en lugar de conjuntivitis en general.
 - Evaluar la viabilidad de una vía de administración ocular, ya que la presentación autorizada es inyectable.
 - Disponer de estudios comparativos o clínicos frente a tratamientos estándar antes de reconsiderar la decisión.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

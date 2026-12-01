@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **trastorno cerebrovascula
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Vernakalant es un antiarrítmico selectivo auricular que bloquea varios canales iónicos, entre ellos canales de sodio y de potasio con predominio auricular. Está indicado para la cardioversión de la fibrilación auricular de inicio reciente. Actualmente no se dispone de datos detallados sobre el mecanismo de acción en la información compilada para este informe, por lo que el análisis mecanístico es limitado.
+Vernakalant es un antiarrítmico selectivo auricular que bloquea varios canales iónicos, entre ellos canales de sodio y de potasio con predominio auricular. Está indicado para la cardioversión de la fibrilación auricular de inicio reciente. Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Vernakalant es (traducción no oficial): «Bloqueador de Kir3.1/Kir3.4; bloqueador de la subunidad Kv1.5 del canal de potasio dependiente de voltaje; bloqueador de HERG; bloqueador de la subunidad Kv4.3 del canal de potasio dependiente de voltaje». Texto original en inglés: "Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker" ([ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383), CC BY-SA 3.0; consultado el 2026-12-01).
 
 La relación entre ambas indicaciones es indirecta: la fibrilación auricular es un importante factor de riesgo de ictus cardioembólico, por lo que el control del ritmo podría vincularse plausiblemente con la prevención del ictus. Sin embargo, la propia cardioversión conlleva un riesgo tromboembólico, y no existe evidencia de que vernakalant prevenga o trate el ictus.
 
@@ -107,6 +107,19 @@ La predicción proviene del modelo TxGNN (aprendizaje profundo) y puede reflejar
 - Información de seguridad del prospecto de la AEMPS (advertencias y contraindicaciones), indispensable antes de cualquier evaluación de seguridad
 - Estudios clínicos u observacionales que evalúen directamente el efecto de vernakalant sobre la incidencia de ictus
 - Evaluación del riesgo tromboembólico asociado a la cardioversión
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

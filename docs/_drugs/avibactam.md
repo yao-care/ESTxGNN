@@ -56,7 +56,7 @@ Se trata, por tanto, de una predicción puramente computacional.
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según el conocimiento general, avibactam es un inhibidor de beta-lactamasas no beta-lactámico que carece de actividad antibacteriana relevante por sí solo y se administra junto a un antibiótico beta-lactámico para protegerlo de la degradación enzimática.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Avibactam es (traducción no oficial): «Inhibidor de la betalactamasa TEM bacteriana». Texto original en inglés: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; consultado el 2026-12-01). Según el conocimiento general, avibactam es un inhibidor de beta-lactamasas no beta-lactámico que carece de actividad antibacteriana relevante por sí solo y se administra junto a un antibiótico beta-lactámico para protegerlo de la degradación enzimática.
 
 La relación con la nueva indicación es plausible pero indirecta. Algunos datos sugieren que avibactam puede inhibir la beta-lactamasa BlaC de *Mycobacterium tuberculosis*, lo que en principio podría restaurar la actividad de ciertos beta-lactámicos. La tuberculosis genitourinaria es una manifestación localizada de la misma infección. Este razonamiento es solo preclínico y no está respaldado por estudios incluidos en los datos compilados.
 
@@ -126,11 +126,12 @@ La predicción se basa únicamente en el modelo, sin ensayos clínicos ni public
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «Ambas» → todas | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
 
 <!-- review:end log -->
 

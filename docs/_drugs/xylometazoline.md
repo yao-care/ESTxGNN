@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **enfermedad de la cavidad
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados. Según el conocimiento farmacológico general, la xilometazolina es un agonista alfa-adrenérgico tópico que provoca vasoconstricción de los vasos de la mucosa nasal, reduciendo la inflamación de la mucosa y la resistencia nasal. Los datos de farmacología compilados indican interacción con los receptores adrenérgicos α1D, α2A, α2B y α2C, aunque no hay datos de afinidad públicos en el receptor humano que permitan establecer un objetivo primario.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Xylometazoline es (traducción no oficial): «Agonista de los receptores adrenérgicos alfa». Texto original en inglés: "Adrenergic receptor alpha agonist" ([ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400), CC BY-SA 3.0; consultado el 2026-12-01). Según el conocimiento farmacológico general, la xilometazolina es un agonista alfa-adrenérgico tópico que provoca vasoconstricción de los vasos de la mucosa nasal, reduciendo la inflamación de la mucosa y la resistencia nasal. Los datos de farmacología compilados indican interacción con los receptores adrenérgicos α1D, α2A, α2B y α2C, aunque no hay datos de afinidad públicos en el receptor humano que permitan establecer un objetivo primario.
 
 La indicación original (resfriado común) incluye congestión nasal, por lo que está estrechamente relacionada con las enfermedades de la cavidad nasal que cursan con congestión o edema de la mucosa, incluida la preparación para procedimientos como la endoscopia nasal o la intubación nasotraqueal.
 
@@ -129,11 +129,12 @@ Hay literatura clínica (incluidos estudios aleatorizados) que respalda el efect
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 9 autorizaciones vigentes en total (todas de fármaco único según el registro); aquí se listan las 5 principales" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
 
 <!-- review:end log -->
 

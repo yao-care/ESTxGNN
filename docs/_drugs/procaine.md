@@ -61,7 +61,7 @@ El modelo TxGNN predice que podría ser efectiva para **metahemoglobinemia**, pe
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados. Según la información conocida, la procaína es un anestésico local que bloquea canales de sodio. Las bases farmacológicas también la relacionan con los receptores de rianodina RyR1 y RyR2, aunque sin datos de bioactividad que confirmen un objetivo principal.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Procaine es (traducción no oficial): «Bloqueador de la subunidad alfa del canal de sodio». Texto original en inglés: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, la procaína es un anestésico local que bloquea canales de sodio. Las bases farmacológicas también la relacionan con los receptores de rianodina RyR1 y RyR2, aunque sin datos de bioactividad que confirmen un objetivo principal.
 
 **La predicción no parece razonable en sentido terapéutico.** La literatura describe que la procaína (y otros anestésicos locales como la lidocaína) **causa** metahemoglobinemia, principalmente por metabolitos de amina aromática con capacidad oxidante (como el ácido para-aminobenzoico). La puntuación alta proviene del modelo TxGNN (aprendizaje profundo) y puede reflejar similitudes que el modelo aprendió entre enfermedades relacionadas, no evidencia biológica; además, la dirección de la asociación en la literatura es adversa. No hay evidencia de que la procaína trate la metahemoglobinemia.
 
@@ -127,11 +127,12 @@ La predicción principal (metahemoglobinemia) tiene dirección adversa: la proca
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «comercializado (y asociación con penicilina)» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
 
 <!-- review:end log -->
 

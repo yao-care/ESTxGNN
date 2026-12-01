@@ -55,7 +55,7 @@ Actualmente no hay **ensayos clínicos** registrados y solo se dispone de **2 pu
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados. Según la información conocida, la triprolidina es un antagonista de los receptores H1 de primera generación. En la urticaria alérgica, la liberación de histamina por los mastocitos provoca el habón y el eritema, por lo que el bloqueo H1 es mecanísticamente coherente.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Triprolidine es (traducción no oficial): «Antagonista del receptor H1 de histamina». Texto original en inglés: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL3188034 (triprolidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3188034), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, la triprolidina es un antagonista de los receptores H1 de primera generación. En la urticaria alérgica, la liberación de histamina por los mastocitos provoca el habón y el eritema, por lo que el bloqueo H1 es mecanísticamente coherente.
 
 La relación con las indicaciones originales es muy estrecha: la urticaria y el angioedema ya figuran entre sus indicaciones conocidas, junto con la rinitis alérgica, la conjuntivitis atópica y la dermatografismo familiar.
 
@@ -113,6 +113,19 @@ La predicción es de alta puntuación, pero casi no aporta novedad, ya que la ur
 - Realizar una revisión de literatura específica de triprolidina en urticaria.
 - Definir si existe un valor diferencial frente a los antihistamínicos de segunda generación.
 - Evaluar el perfil de seguridad dadas las numerosas contraindicaciones del grafo y las interacciones anticolinérgicas.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL3188034 (triprolidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3188034) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

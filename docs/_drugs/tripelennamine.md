@@ -55,7 +55,7 @@ pero actualmente solo cuenta con **0 ensayos clínicos** y **1 publicación** (u
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrado para este fármaco. Según la información conocida, tripelennamina es un antihistamínico H1 de primera generación. Su eficacia en cuadros alérgicos como la urticaria, el angioedema y la rinitis alérgica forma parte de sus usos conocidos, y mecanísticamente podría ser aplicable a la urticaria alérgica.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Tripelennamine es (traducción no oficial): «Antagonista del receptor H1 de histamina». Texto original en inglés: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200769 (tripelennamine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200769), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, tripelennamina es un antihistamínico H1 de primera generación. Su eficacia en cuadros alérgicos como la urticaria, el angioedema y la rinitis alérgica forma parte de sus usos conocidos, y mecanísticamente podría ser aplicable a la urticaria alérgica.
 
 La urticaria alérgica es un subtipo de la urticaria, que ya figura entre las indicaciones originales. Está mediada por la liberación de histamina desde los mastocitos, por lo que el bloqueo del receptor H1 es plausible. Se trata, en gran medida, de una extensión dentro de la indicación existente y no de un reposicionamiento genuino.
 
@@ -112,6 +112,18 @@ La predicción es mecanísticamente plausible, pero está muy próxima a una ind
 |------|------|------|------|
 | Enfermedad de la cavidad nasal | 0,9959 | L5 | Categoría demasiado inespecífica; solapa con la rinitis ya indicada |
 | Dermatitis atópica refractaria | 0,9911 | L5 | Poco probable que responda al bloqueo H1; existen biológicos e inhibidores JAK |
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200769 (tripelennamine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200769) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

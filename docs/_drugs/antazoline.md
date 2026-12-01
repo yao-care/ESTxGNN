@@ -56,7 +56,7 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrado para este fármaco. Por su clase, antazolina es un antagonista de los receptores H1 de histamina, que bloquea los efectos de la histamina en procesos alérgicos.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Antazoline es (traducción no oficial): «Antagonista del receptor H1 de histamina». Texto original en inglés: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200550 (antazoline phosphate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200550), CC BY-SA 3.0; consultado el 2026-12-01). Por su clase, antazolina es un antagonista de los receptores H1 de histamina, que bloquea los efectos de la histamina en procesos alérgicos.
 
 El vínculo con la dermatitis atópica recalcitrante es débil. La histamina tiene un papel limitado en esta enfermedad, y los antihistamínicos H1 alivian sobre todo el picor por su efecto sedante, sin modificar el curso de la enfermedad. La forma recalcitrante depende en gran medida de la inflamación de tipo 2 (IL-4/IL-13), que un antagonista H1 no aborda.
 
@@ -110,11 +110,12 @@ La predicción se apoya solo en el puntaje del modelo (nivel L5), sin ensayos ni
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «las dos vigentes» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200550 (antazoline phosphate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200550) |
 
 <!-- review:end log -->
 

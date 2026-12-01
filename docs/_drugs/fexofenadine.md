@@ -56,7 +56,7 @@ pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden
 
 ## ¿Por qué es Razonable esta Predicción?
 
-No se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según la farmacología bien establecida, la fexofenadina es un antagonista selectivo del receptor H1 de histamina (gen HRH1) con acción periférica. Bloquea los efectos mediados por histamina, como picor, enrojecimiento e inflamación.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Fexofenadine es (traducción no oficial): «Antagonista del receptor H1 de histamina». Texto original en inglés: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; consultado el 2026-12-01). Según la farmacología bien establecida, la fexofenadina es un antagonista selectivo del receptor H1 de histamina (gen HRH1) con acción periférica. Bloquea los efectos mediados por histamina, como picor, enrojecimiento e inflamación.
 
 La fexofenadina se asocia a la rinitis alérgica, la rinitis vasomotora, la urticaria idiopática y varias conjuntivitis (atópica, papilar y primaveral). Por ello, el bloqueo H1 podría aliviar el picor, el enrojecimiento y la inflamación de la superficie ocular en la conjuntivitis asociada a rosácea (rosácea ocular).
 
@@ -106,6 +106,19 @@ La predicción se basa únicamente en el modelo (nivel L5), sin ensayos clínico
 - Revisar la literatura preclínica y clínica sobre antihistamínicos en rosácea ocular.
 - Evaluar la compatibilidad de vías de administración, ya que las formas actuales son comprimidos orales y la patología es ocular.
 - Valorar un estudio piloto o un análisis de datos reales si la revisión de la literatura apoya un componente histaminérgico.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

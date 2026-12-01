@@ -56,7 +56,7 @@ El modelo TxGNN predice que podría ser efectivo para **anemia megaloblástica**
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrados para este informe. Según la información conocida, volanesorsen es un oligonucleótido antisentido que se une al ARNm de APOC3 y reduce la producción de apolipoproteína C-III, lo que disminuye los triglicéridos plasmáticos.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Volanesorsen es (traducción no oficial): «Inhibidor antisentido de la región 3'UTR del ARNm de la apolipoproteína C-III». Texto original en inglés: "Apolipoprotein C-III mRNA 3'UTR antisense inhibitor" ([ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, volanesorsen es un oligonucleótido antisentido que se une al ARNm de APOC3 y reduce la producción de apolipoproteína C-III, lo que disminuye los triglicéridos plasmáticos.
 
 La anemia megaloblástica surge por deficiencia de vitamina B12 o folato, que altera la síntesis de ADN en las células hematopoyéticas. No se identifica un vínculo mecanístico entre la inhibición de APOC3 y esta enfermedad. El puntaje TxGNN muy alto (0,99997) refleja una predicción del modelo TxGNN (aprendizaje profundo), no evidencia independiente.
 
@@ -103,6 +103,19 @@ La predicción se basa solo en el modelo (nivel L5), sin ensayos clínicos ni li
 - Confirmar la indicación aprobada en España.
 - Realizar una búsqueda sistemática de literatura y ensayos que justifique un vínculo biológico.
 - Evaluar el riesgo de trombocitopenia en la población objetivo.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

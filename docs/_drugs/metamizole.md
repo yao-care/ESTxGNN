@@ -63,7 +63,7 @@ Metamizol es un analgésico y antipirético no opioide, con una débil actividad
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrado para este fármaco. Según la información conocida, metamizol es un analgésico/antipirético que inhibe la síntesis de prostaglandinas (inhibición de COX, central y periférica) y modula las vías nociceptivas, con una actividad antiinflamatoria débil.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Metamizole es (traducción no oficial): «Inhibidor de la ciclooxigenasa». Texto original en inglés: "Cyclooxygenase inhibitor" ([ChEMBL CHEMBL3989803 (dipyrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989803), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, metamizol es un analgésico/antipirético que inhibe la síntesis de prostaglandinas (inhibición de COX, central y periférica) y modula las vías nociceptivas, con una actividad antiinflamatoria débil.
 
 En la artritis reumatoide, metamizol podría ofrecer, como mucho, alivio sintomático del dolor. La literatura recuperada trata principalmente de seguridad (agranulocitosis en uso concomitante con metotrexato, interacciones, alergias a fármacos) y de patrones de prescripción. No hay evidencia de actividad modificadora de la enfermedad. El alto puntaje de TxGNN probablemente refleja la similitud de clase con analgésicos/AINE y no está respaldado por datos de eficacia clínica.
 
@@ -135,12 +135,13 @@ Para artritis reumatoide solo existe predicción del modelo y literatura de segu
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de medicamentos con un solo principio activo)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «comercializado en cápsulas, …, supositorios, granulado …» → figura en CIMA en esas formas; sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL3989803 (dipyrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989803) |
 
 <!-- review:end log -->
 

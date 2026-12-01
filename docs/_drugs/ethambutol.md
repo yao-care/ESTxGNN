@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **epiglotitis**, pero sin 
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en la fuente consultada. Según la farmacología general, el etambutol es un agente antimicobacteriano que inhibe las arabinosil transferasas (embB) y altera la síntesis del arabinogalactano de la pared celular de las micobacterias. Su eficacia en tuberculosis pulmonar está bien establecida.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Ethambutol es (traducción no oficial): «Inhibidor de la arabinosiltransferasa A». Texto original en inglés: "Arabinosyltransferase A inhibitor" ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; consultado el 2026-12-01). Según la farmacología general, el etambutol es un agente antimicobacteriano que inhibe las arabinosil transferasas (embB) y altera la síntesis del arabinogalactano de la pared celular de las micobacterias. Su eficacia en tuberculosis pulmonar está bien establecida.
 
 La epiglotitis suele deberse a *Haemophilus influenzae* tipo b, estreptococos o *Staphylococcus aureus*, frente a los cuales el etambutol no tiene actividad conocida. El único vínculo es indirecto: la tuberculosis puede afectar a la laringe y estructuras adyacentes (la epiglotis es uno de los sitios afectados en la tuberculosis laríngea), y en ese caso el etambutol forma parte del régimen antituberculoso estándar.
 
@@ -105,6 +105,19 @@ La predicción carece de ensayos clínicos y de un mecanismo plausible para las 
 - Completar los datos del mecanismo de acción desde DrugBank.
 - Aclarar si el interés se limita a la epiglotitis tuberculosa (extensión de la indicación actual) o a otras causas, para las que no hay respaldo.
 - Valorar con cautela el perfil de seguridad, en particular la neuritis óptica, la enfermedad renal y las interacciones.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

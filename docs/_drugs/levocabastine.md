@@ -56,7 +56,7 @@ pero actualmente no hay **ningún ensayo clínico** registrado y solo se dispone
 
 ## ¿Por qué es Razonable esta Predicción?
 
-No se dispone de datos detallados sobre el mecanismo de acción en la información compilada. Según la farmacología establecida, la levocabastina es un antagonista selectivo del receptor H1 de la histamina. En la urticaria alérgica, la liberación de histamina por los mastocitos provoca el habón y el eritema, y los antihistamínicos H1 son el tratamiento de primera línea. Por ello, el mecanismo es biológicamente plausible.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Levocabastine es (traducción no oficial): «Antagonista del receptor H1 de histamina». Texto original en inglés: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102), CC BY-SA 3.0; consultado el 2026-12-01). Según la farmacología establecida, la levocabastina es un antagonista selectivo del receptor H1 de la histamina. En la urticaria alérgica, la liberación de histamina por los mastocitos provoca el habón y el eritema, y los antihistamínicos H1 son el tratamiento de primera línea. Por ello, el mecanismo es biológicamente plausible.
 
 La relación con la indicación original es de tipo fisiopatológico: tanto la conjuntivitis alérgica como la urticaria alérgica son procesos mediados por histamina.
 
@@ -109,6 +109,19 @@ Aunque el puntaje TxGNN es alto y el mecanismo H1 es plausible, no hay ensayos c
 - Evidencia de que alguna vía o formulación pueda lograr exposición suficiente para controlar la urticaria cutánea
 - Estudios clínicos o preclínicos específicos de levocabastina en urticaria que demuestren ventajas frente a los antihistamínicos sistémicos actuales
 - Completar el análisis de compatibilidad de vías de administración, actualmente pendiente
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para el **síndrome nefrogénic
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrados en los datos compilados para este informe. Según la información conocida, alfentanilo es un agonista del receptor opioide mu de acción corta, empleado en anestesia y analgesia.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Alfentanil es (traducción no oficial): «Agonista del receptor opioide mu». Texto original en inglés: "Mu opioid receptor agonist" ([ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, alfentanilo es un agonista del receptor opioide mu de acción corta, empleado en anestesia y analgesia.
 
 El NSIAD está causado por mutaciones de ganancia de función en el receptor V2 de la vasopresina (AVPR2, por ejemplo R137C/R137L). Estas mutaciones generan actividad constitutiva del receptor y retención de agua a pesar de niveles indetectables de vasopresina.
 
@@ -101,6 +101,19 @@ La predicción se basa solo en el modelo (L5), sin estudios reales, y no existe 
 - Evidencia preclínica o clínica que justifique un vínculo mecanístico con el receptor V2/AVPR2
 - Evaluación de la compatibilidad de la vía de administración con la nueva indicación
 - Revisión de las contraindicaciones del grafo de conocimiento (especialmente renales) dado el contexto nefrológico de la indicación predicha
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

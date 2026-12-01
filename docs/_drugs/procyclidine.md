@@ -61,7 +61,7 @@ El modelo TxGNN predice que podría ser efectivo para **encefalitis subaguda de 
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción. Según la información conocida, procyclidina es un antagonista de los receptores muscarínicos (anticolinérgico), cuya eficacia sintomática en parkinsonismo y distonías (incluidos distonía focal de la mano y blefaroespasmo) está reconocida.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Procyclidine es (traducción no oficial): «Antagonista del receptor muscarínico de acetilcolina M1». Texto original en inglés: "Muscarinic acetylcholine receptor M1 antagonist" ([ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, procyclidina es un antagonista de los receptores muscarínicos (anticolinérgico), cuya eficacia sintomática en parkinsonismo y distonías (incluidos distonía focal de la mano y blefaroespasmo) está reconocida.
 
 La encefalitis de Rasmussen es una encefalitis crónica inmunomediada, dirigida por linfocitos T, con crisis focales. No se ha establecido un vínculo claro entre el bloqueo muscarínico y su fisiopatología. El puntaje elevado proviene del modelo TxGNN (aprendizaje profundo) y puede reflejar similitudes que el modelo aprendió entre enfermedades relacionadas, no evidencia biológica.
 
@@ -125,11 +125,12 @@ La predicción para encefalitis de Rasmussen se basa solo en el puntaje del mode
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «comercializado como Kemadren» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761) |
 
 <!-- review:end log -->
 

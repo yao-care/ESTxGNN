@@ -56,7 +56,7 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción. Según la información conocida, la paromomicina es un aminoglucósido poco absorbido por vía oral que actúa en el tubo digestivo, reduce la flora bacteriana intestinal y sus productos, y su utilidad en la encefalopatía hepática está establecida. Mecanísticamente, podría ser aplicable a otras hepatopatías crónicas en las que la carga bacteriana intestinal sea relevante.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Paromomycin es (traducción no oficial): «Inhibidor del ribosoma 70S bacteriano». Texto original en inglés: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, la paromomicina es un aminoglucósido poco absorbido por vía oral que actúa en el tubo digestivo, reduce la flora bacteriana intestinal y sus productos, y su utilidad en la encefalopatía hepática está establecida. Mecanísticamente, podría ser aplicable a otras hepatopatías crónicas en las que la carga bacteriana intestinal sea relevante.
 
 La relación entre la indicación original y la nueva es, por tanto, el contexto común de enfermedad hepática crónica. Sin embargo, no se conoce ningún efecto directo de la paromomicina sobre el metabolismo del cobre, que es el eje de la cirrosis asociada a cobre idiopática.
 
@@ -110,6 +110,19 @@ La predicción se basa solo en el modelo (nivel L5), sin ensayos clínicos ni li
 - Revisión del prospecto de la AEMPS (advertencias y contraindicaciones) para completar el cribado de seguridad.
 - Revisión sistemática de la literatura y estudios preclínicos que respalden la hipótesis.
 - Valoración de la prioridad frente a otras indicaciones hepáticas con mayor plausibilidad biológica.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

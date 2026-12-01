@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **infección por VIH**, pe
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción. Según la información conocida, el ácido pamidrónico es un bisfosfonato nitrogenado. Esta clase inhibe la resorción ósea y su eficacia en la hipercalcemia maligna y la enfermedad de Paget está establecida.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Pamidronic Acid es (traducción no oficial): «Inhibidor de la farnesil difosfato sintasa». Texto original en inglés: "Farnesyl diphosphate synthase inhibitor" ([ChEMBL CHEMBL3989401 (pamidronate disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989401), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, el ácido pamidrónico es un bisfosfonato nitrogenado. Esta clase inhibe la resorción ósea y su eficacia en la hipercalcemia maligna y la enfermedad de Paget está establecida.
 
 Un vínculo mecanístico plausible, pero no verificado, es que los bisfosfonatos nitrogenados inhiben la farnesil pirofosfato sintasa y la vía del mevalonato. Esto podría afectar la prenilación de proteínas y la función de las células inmunitarias. La pérdida ósea asociada al VIH es un problema clínico relacionado pero distinto, en el que los bisfosfonatos se usan como protección ósea, no como tratamiento antiviral.
 
@@ -124,11 +124,12 @@ La predicción para VIH se basa solo en el modelo (nivel L5), sin ensayos ni lit
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «las tres vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL3989401 (pamidronate disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989401) |
 
 <!-- review:end log -->
 

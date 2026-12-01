@@ -370,7 +370,7 @@
     "i": "Leucemia mieloide",
     "lt": 3,
     "lv": 0,
-    "r": 1,
+    "r": 2,
     "rs": "«las tres vigentes» → solo titular",
     "x": 0
    },
@@ -543,7 +543,7 @@
   "with_current": 75,
   "none_current": 2,
   "without_data": 17,
-  "with_reviews": 65,
+  "with_reviews": 66,
   "rows": [
    {
     "t": "Abatacept",
@@ -860,7 +860,7 @@
     "i": "Enfermedad de la cavidad nasal",
     "lt": 9,
     "lv": 6,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"Hay 9 autorizaciones vigentes en total (todas de fármaco único según el registro); aquí se listan…",
     "x": 0
    },
@@ -1179,7 +1179,7 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 13,
-    "r": 2,
+    "r": 3,
     "rs": "«comercializado en cápsulas, …, supositorios, granulado …» → figura en CIMA en esas formas; sin estado",
     "x": 0
    },
@@ -1278,7 +1278,7 @@
     "i": "methemoglobinemia",
     "lt": 3,
     "lv": 2,
-    "r": 1,
+    "r": 2,
     "rs": "«comercializado (y asociación con penicilina)» → consta en CIMA",
     "x": 0
    },
@@ -1344,8 +1344,8 @@
     "i": "Conjuntivitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -1420,7 +1420,7 @@
   "with_current": 639,
   "none_current": 68,
   "without_data": 146,
-  "with_reviews": 629,
+  "with_reviews": 643,
   "rows": [
    {
     "t": "Ethinylestradiol",
@@ -2177,7 +2177,7 @@
     "i": "Ureaplasma urethritis",
     "lt": 0,
     "lv": 13,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"Se listan 5 de las 20 autorizaciones vigentes (todas de medicamentos de un solo principio activo…",
     "x": 0
    },
@@ -2386,7 +2386,7 @@
     "i": "gout",
     "lt": 12,
     "lv": 12,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: descripción de la tabla anterior y número de autorizaciones",
     "x": 0
    },
@@ -2804,7 +2804,7 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 11,
-    "r": 1,
+    "r": 2,
     "rs": "«12 autorizaciones vigentes en total» → sin cifra",
     "x": 0
    },
@@ -3486,7 +3486,7 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 8,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"Se muestran 5 de las 20 autorizaciones vigentes (todas de principio activo único, ninguna…",
     "x": 0
    },
@@ -4300,7 +4300,7 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 7,
     "lv": 5,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"Se muestran 5 de las 7 autorizaciones vigentes (las otras dos son CENTILUX 0,25 mg/ml colirio y…",
     "x": 0
    },
@@ -4729,8 +4729,8 @@
     "i": "Conjuntivitis rosácea",
     "lt": 5,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -5158,7 +5158,7 @@
     "i": "ureter tuberculosis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "«Ambas» → todas",
     "x": 0
    },
@@ -5576,7 +5576,7 @@
     "i": "Infección por VIH",
     "lt": 3,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "«las tres vigentes» → sin estado",
     "x": 0
    },
@@ -5818,7 +5818,7 @@
     "i": "dermatitis atópica recalcitrante",
     "lt": 2,
     "lv": 2,
-    "r": 1,
+    "r": 2,
     "rs": "«las dos vigentes» → eliminado",
     "x": 0
    },
@@ -5983,8 +5983,8 @@
     "i": "postinfectious vasculitis",
     "lt": 3,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -6049,8 +6049,8 @@
     "i": "Enfermedad de la cavidad nasal",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -6093,8 +6093,8 @@
     "i": "Epiglotitis",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -6346,8 +6346,8 @@
     "i": "Urticaria alérgica",
     "lt": 3,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -6654,8 +6654,8 @@
     "i": "Tricotilomanía",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -7006,7 +7006,7 @@
     "i": "Uretritis por Ureaplasma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "«se comercializa con tazobactam» → consta en CIMA con tazobactam",
     "x": 0
    },
@@ -7853,8 +7853,8 @@
     "i": "idiopathic copper-associated cirrhosis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -7985,7 +7985,7 @@
     "i": "Encefalitis subaguda de Rasmussen",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "«comercializado como Kemadren» → consta en CIMA",
     "x": 0
    },
@@ -8348,8 +8348,8 @@
     "i": "nasal cavity disease",
     "lt": 2,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -8359,8 +8359,8 @@
     "i": "nasal cavity disease",
     "lt": 3,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -8370,8 +8370,8 @@
     "i": "stroke disorder",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -8425,8 +8425,8 @@
     "i": "megaloblastic anemia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -8458,8 +8458,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -8557,8 +8557,8 @@
     "i": "Gota",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -8623,7 +8623,7 @@
     "i": "infección por el virus de la hepatitis B",
     "lt": 1,
     "lv": 0,
-    "r": 1,
+    "r": 2,
     "rs": "«única autorización cancelada» → eliminado",
     "x": 0
    },
@@ -8755,8 +8755,8 @@
     "i": "acute intermittent porphyria",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -8964,7 +8964,7 @@
     "i": "bronchitis",
     "lt": 2,
     "lv": 0,
-    "r": 2,
+    "r": 3,
     "rs": "Eliminado: \"Ambas autorizaciones están vigentes, corresponden a monofármaco y su titular es Laboratorio…",
     "x": 0
    },

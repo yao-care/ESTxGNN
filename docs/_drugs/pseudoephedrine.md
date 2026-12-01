@@ -60,7 +60,7 @@ Cabe señalar que esta predicción se solapa en gran medida con usos ya autoriza
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según el conocimiento farmacológico general, la pseudoefedrina es un simpaticomimético indirecto con actividad alfa-adrenérgica. Produce vasoconstricción de los vasos de capacitancia de la mucosa nasal, lo que reduce la hinchazón de la mucosa y la congestión nasal.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Pseudoephedrine es (traducción no oficial): «Agente liberador a través del transportador de noradrenalina». Texto original en inglés: "Norepinephrine transporter releasing agent" ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0; consultado el 2026-12-01). Según el conocimiento farmacológico general, la pseudoefedrina es un simpaticomimético indirecto con actividad alfa-adrenérgica. Produce vasoconstricción de los vasos de capacitancia de la mucosa nasal, lo que reduce la hinchazón de la mucosa y la congestión nasal.
 
 La indicación predicha (enfermedad de la cavidad nasal) es un término amplio que engloba afecciones ya contempladas entre los usos originales del fármaco: rinitis alérgica, rinitis vasomotora, rinitis y resfriado común. Por ello, el puntaje elevado (0,9975) refleja sobre todo un uso ya existente y no una novedad terapéutica. El vínculo mecanístico se infiere de la farmacología general y no de los datos aportados.
 
@@ -146,11 +146,12 @@ La predicción coincide en gran medida con usos ya autorizados de la pseudoefedr
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «12 autorizaciones vigentes en total» → sin cifra | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
 
 <!-- review:end log -->
 
