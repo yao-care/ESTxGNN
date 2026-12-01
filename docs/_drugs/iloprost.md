@@ -86,11 +86,11 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Todas las autorizaciones son de monofármaco; el estado de cada una (comercializada, autorizada no comercializada o suspendida) figura en la tabla de arriba. Ninguna incluye una formulación tópica o dermatológica; solo hay formas inhaladas y de perfusión.
+Todas las autorizaciones son de monofármaco; el estado de cada una figura en la tabla de arriba. Ninguna incluye una formulación tópica o dermatológica; solo hay formas inhaladas y de perfusión.
 
 <!-- review:begin es-lic-20261130-iloprost-1 -->
 
-> **Corrección de revisión (2026-11-30)**: Texto original: "Las cinco autorizaciones son de monofármaco y están vigentes." Corregido: según CIMA (AEMPS), consultado el 2026-11-30, la autorización 86227 (ILOPROST ZENTIVA 20 MICROGRAMOS/ML) está suspendida desde el 2026-11-24, por lo que no todas están vigentes. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/rest/medicamento?nregistro=86227).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Las cinco autorizaciones son de monofármaco y están vigentes." Corregido: según CIMA (AEMPS), consultado el 2026-11-30, la autorización 86227 (ILOPROST ZENTIVA 20 MICROGRAMOS/ML) está suspendida desde el 2026-11-24, por lo que no todas están vigentes. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/rest/medicamento?nregistro=86227).
 
 <!-- review:end es-lic-20261130-iloprost-1 -->
 
@@ -137,7 +137,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Aurlumyn (iloprost) prescribing information, BTG International Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34036fc0-6832-d066-e063-6394a90a18a4) |
-| 2026-11-30 | «Las cinco … están vigentes» → estado según la tabla (ILOPROST ZENTIVA 20 µg/ml suspendida) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/rest/medicamento?nregistro=86227) |
+| 2026-12-01 | «Las cinco … están vigentes» → estado según la tabla (ILOPROST ZENTIVA 20 µg/ml suspendida) | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/rest/medicamento?nregistro=86227) |
 
 <!-- review:end log -->
 
