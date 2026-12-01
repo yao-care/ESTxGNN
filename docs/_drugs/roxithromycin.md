@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **8**
 
 ## Resumen en Una Frase
 
-Roxitromicina es un antibiótico macrólido comercializado en España en comprimidos recubiertos de 150 mg y 300 mg, utilizado para infecciones bacterianas (respiratorias, urinarias y de tejidos blandos).
+Roxitromicina es un antibiótico macrólido que consta en los datos de CIMA (AEMPS) en comprimidos recubiertos de 150 mg y 300 mg, utilizado para infecciones bacterianas (respiratorias, urinarias y de tejidos blandos).
 El modelo TxGNN predice que podría ser efectivo para **lepra**, con **5 publicaciones** (estudios preclínicos y revisiones) y **ningún ensayo clínico** que respaldan actualmente esta dirección.
+
+<!-- review:begin es-lic-20261201s-roxithromycin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Roxitromicina es un antibiótico macrólido comercializado en España en comprimidos recubiertos de 150 mg y 300 mg, utilizado para infecciones bacterianas (respiratorias, urinarias y de tejidos blandos)." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-roxithromycin-1 -->
 
 ## Resumen Rápido
 
@@ -109,6 +115,19 @@ La predicción para lepra es mecanísticamente plausible, pero se apoya solo en 
 - Estudios clínicos o datos observacionales en humanos que respalden eficacia y seguridad en lepra
 
 **Otras predicciones del modelo:** las demás indicaciones predichas (hipertricosis, síndromes malformativos, síndrome nefrogénico de antidiuresis inapropiada, hipertensión pulmonar, entre otras) carecen de ensayos y de literatura directa, y no tienen una relación mecanística plausible con roxitromicina. Por ello se recomienda mantenerlas en espera (Hold).
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado en 150 y 300 mg» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

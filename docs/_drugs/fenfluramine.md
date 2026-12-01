@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **4**
 
 ## Resumen en Una Frase
 
-Fenfluramina es un fármaco serotoninérgico que se utilizó originalmente como supresor del apetito para el tratamiento de la obesidad (incluida la obesidad monogénica) y que hoy se comercializa en España para otro uso.
+Fenfluramina es un fármaco serotoninérgico que se utilizó originalmente como supresor del apetito para el tratamiento de la obesidad (incluida la obesidad monogénica); hoy consta en los datos de CIMA (AEMPS) como solución oral (FINTEPLA) para otro uso.
 El modelo TxGNN predice que podría ser efectivo para el **síndrome de microdeleción proximal 16p11.2**,
 pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dirección: se trata solo de una predicción del modelo.
+
+<!-- review:begin es-lic-20261201s-fenfluramine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Fenfluramina es un fármaco serotoninérgico que se utilizó originalmente como supresor del apetito para el tratamiento de la obesidad (incluida la obesidad monogénica) y que hoy se comercializa en España para otro uso." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-fenfluramine-1 -->
 
 ## Resumen Rápido
 
@@ -109,11 +115,12 @@ La predicción tiene un puntaje alto, pero carece de ensayos clínicos y literat
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Fintepla (fenfluramine) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d) |
+| 2026-12-01 | «hoy se comercializa para otro uso» → consta en CIMA (FINTEPLA) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

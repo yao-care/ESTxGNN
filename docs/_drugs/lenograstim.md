@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **4**
 
 ## Resumen en Una Frase
 
-Lenograstim es un factor estimulante de colonias de granulocitos (G-CSF) recombinante humano, con el nombre Granocyte. Actualmente no está comercializado en España: solo constan autorizaciones canceladas. En los datos compilados para este informe no consta el texto de su indicación original.
+Lenograstim es un factor estimulante de colonias de granulocitos (G-CSF) recombinante humano, con el nombre Granocyte. Las cifras y el estado actuales en España figuran en el Resumen rápido y en la tabla de Información de Mercado en España. En los datos compilados para este informe no consta el texto de su indicación original.
 El modelo TxGNN predice que podría ser efectivo para el **trastorno de liberación primaria de plaquetas**, pero **no existen ensayos clínicos ni publicaciones** que respalden esta dirección: es una predicción puramente computacional.
+
+<!-- review:begin es-lic-20261201s-lenograstim-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Actualmente no está comercializado en España: solo constan autorizaciones canceladas." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-lenograstim-1 -->
 
 ## Resumen Rápido
 
@@ -111,11 +117,12 @@ La predicción se basa únicamente en el modelo (L5), sin ensayos clínicos, sin
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2109128 (lenograstim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109128) |
+| 2026-12-01 | «no comercializado; solo canceladas» → remite a la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

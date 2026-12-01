@@ -38,8 +38,14 @@ Nivel de evidencia: **L3** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-Calcipotriol es un análogo de la vitamina D3 de uso tópico, comercializado en España en crema (Daivonex) y utilizado habitualmente en dermatología para enfermedades cutáneas hiperproliferativas como la psoriasis.
+Calcipotriol es un análogo de la vitamina D3 de uso tópico; en los datos de CIMA (AEMPS) consta en crema (Daivonex) y se utiliza habitualmente en dermatología para enfermedades cutáneas hiperproliferativas como la psoriasis.
 El modelo TxGNN predice que podría ser efectivo para **queratosis seborreica**, con **0 ensayos clínicos registrados** y **4 publicaciones** (series de casos y estudios clínicos pequeños) que respaldan esta dirección de forma limitada.
+
+<!-- review:begin es-lic-20261201s-calcipotriol-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Calcipotriol es un análogo de la vitamina D3 de uso tópico, comercializado en España en crema (Daivonex) y utilizado habitualmente en dermatología para enfermedades cutáneas hiperproliferativas como la psoriasis." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-calcipotriol-1 -->
 
 > Nota: la ficha de la autorización de AEMPS no incluye texto de indicación aprobada. La referencia a la psoriasis proviene del conocimiento general del fármaco y de la literatura compilada, no de los datos regulatorios.
 
@@ -139,6 +145,19 @@ La predicción para queratosis seborreica es mecanísticamente coherente y cuent
 - Confirmar el diseño del estudio de 2023 y buscar estudios controlados y aleatorizados en queratosis seborreica.
 - Evaluar la seguridad en piel facial (irritación) y el riesgo de absorción sistémica e hipercalcemia.
 - Clasificar la gravedad de las interacciones farmacológicas identificadas.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado en crema» → consta en CIMA en crema | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -39,8 +39,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Pridinol es un fármaco no comercializado en España (solo constan autorizaciones canceladas, comprimidos), cuya indicación original no figura en los datos compilados para este informe; se conoce de forma general como relajante muscular anticolinérgico de acción central.
+Pridinol es un fármaco que consta en los datos de CIMA (AEMPS) en comprimidos (MYDITIN), cuya indicación original no figura en los datos compilados para este informe; se conoce de forma general como relajante muscular anticolinérgico de acción central.
 El modelo TxGNN predice que podría ser efectivo para **insomnio**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección.
+
+<!-- review:begin es-lic-20261201s-pridinol-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Pridinol es un fármaco no comercializado en España (solo constan autorizaciones canceladas, comprimidos), cuya indicación original no figura en los datos compilados para este informe; se conoce de forma general como relajante muscular anticolinérgico de acción central." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-pridinol-1 -->
 
 ---
 
@@ -113,6 +119,19 @@ La predicción se basa únicamente en el modelo (nivel de evidencia L5), sin ens
 - Confirmar la indicación original aprobada
 - Realizar una búsqueda sistemática de literatura y ensayos sobre pridinol o anticolinérgicos centrales en insomnio
 - Evaluar la plausibilidad mecanística y la compatibilidad de vías de administración, considerando el perfil anticolinérgico y sus riesgos
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «no comercializado; solo canceladas» → consta en CIMA (MYDITIN) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -72,7 +72,13 @@ Actualmente no hay literatura relacionada disponible.
 
 ## Información de Mercado en España
 
-Hay 10 autorizaciones vigentes y 6 canceladas según los datos locales. Principales autorizaciones:
+Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Principales autorizaciones:
+
+<!-- review:begin es-lic-20261201s-aceclofenac-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Hay 10 autorizaciones vigentes y 6 canceladas según los datos locales." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-aceclofenac-1 -->
 
 <!-- licenses:begin -->
 
@@ -109,6 +115,19 @@ La predicción se basa únicamente en el modelo, sin ensayos clínicos ni public
 - Estudios preclínicos o de mecanismo que relacionen la inhibición de COX con esta enfermedad
 - Revisión de literatura específica sobre la enfermedad y el uso de AINE
 - Información de seguridad completa del prospecto de la AEMPS (advertencias y contraindicaciones)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «10 vigentes y 6 canceladas» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

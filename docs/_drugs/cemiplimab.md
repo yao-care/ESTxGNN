@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **5**
 
 ## Resumen en Una Frase
 
-Cemiplimab es un anticuerpo monoclonal que bloquea el receptor PD-1 y se comercializa en España como Libtayo.
+Cemiplimab es un anticuerpo monoclonal que bloquea el receptor PD-1 y consta en los datos de CIMA (AEMPS) como Libtayo.
 El modelo TxGNN predice que podría ser efectivo para el **carcinoma adenoescamoso de vesícula biliar (gallbladder adenosquamous carcinoma)**, pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dirección: se trata solo de una predicción del modelo.
+
+<!-- review:begin es-lic-20261201s-cemiplimab-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Cemiplimab es un anticuerpo monoclonal que bloquea el receptor PD-1 y se comercializa en España como Libtayo." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-cemiplimab-1 -->
 
 ## Resumen Rápido
 
@@ -111,6 +117,18 @@ La predicción tiene un puntaje TxGNN muy alto (0,9999), pero no está respaldad
 - Advertencias y contraindicaciones del prospecto de la AEMPS
 - Datos de casos clínicos o series de pacientes con este tumor, o análisis de biomarcadores (expresión de PD-L1, carga mutacional)
 - Evaluación de compatibilidad de la vía de administración y de la similitud con la indicación original
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «se comercializa como Libtayo» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

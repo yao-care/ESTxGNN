@@ -38,9 +38,15 @@ Nivel de evidencia: **L4** | Indicaciones predichas: **3**
 
 ## Resumen en Una Frase
 
-Elvitegravir es un inhibidor de la integrasa del VIH-1, utilizado originalmente para el tratamiento de la infección por VIH y el SIDA, y comercializado en España en combinaciones de dosis fija (Genvoya y Stribild).
+Elvitegravir es un inhibidor de la integrasa del VIH-1, utilizado originalmente para el tratamiento de la infección por VIH y el SIDA, que consta en los datos de CIMA (AEMPS) en combinaciones de dosis fija (Genvoya y Stribild).
 El modelo TxGNN predice que podría ser efectivo para la **infección por el virus de la inmunodeficiencia simia (SIV)**,
 con **0 ensayos clínicos** y **8 publicaciones** preclínicas (in vitro y en modelos animales) que respaldan actualmente esta dirección.
+
+<!-- review:begin es-lic-20261201s-elvitegravir-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Elvitegravir es un inhibidor de la integrasa del VIH-1, utilizado originalmente para el tratamiento de la infección por VIH y el SIDA, y comercializado en España en combinaciones de dosis fija (Genvoya y Stribild)." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-elvitegravir-2 -->
 
 ## Resumen Rápido
 
@@ -95,7 +101,13 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Todas las autorizaciones pertenecen a Gilead Sciences Ireland Unlimited Company y están vigentes.
+Las autorizaciones de la tabla pertenecen a Gilead Sciences Ireland Unlimited Company.
+
+<!-- review:begin es-lic-20261201s-elvitegravir-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Todas las autorizaciones pertenecen a Gilead Sciences Ireland Unlimited Company y están vigentes." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-elvitegravir-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -123,11 +135,13 @@ La evidencia es exclusivamente preclínica (in vitro y modelos animales, nivel L
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee) |
+| 2026-12-01 | «todas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «comercializado (Genvoya y Stribild)» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

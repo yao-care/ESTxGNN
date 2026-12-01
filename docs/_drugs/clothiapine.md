@@ -39,9 +39,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Clotiapina (clothiapine) es un antipsicótico tricíclico de la familia de las dibenzotiazepinas, comercializado en España como ETUMINA 40 mg comprimidos; la ficha de autorización consultada no incluye el texto de la indicación original.
+Clotiapina (clothiapine) es un antipsicótico tricíclico de la familia de las dibenzotiazepinas, que consta en los datos de CIMA (AEMPS) como ETUMINA 40 mg comprimidos; la ficha de autorización consultada no incluye el texto de la indicación original.
 El modelo TxGNN predice que podría ser efectivo para **insomnio**, con un puntaje muy alto (0.9984).
 Actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección, por lo que se trata únicamente de una predicción del modelo.
+
+<!-- review:begin es-lic-20261201s-clothiapine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Clotiapina (clothiapine) es un antipsicótico tricíclico de la familia de las dibenzotiazepinas, comercializado en España como ETUMINA 40 mg comprimidos; la ficha de autorización consultada no incluye el texto de la indicación original." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-clothiapine-1 -->
 
 ## Resumen Rápido
 
@@ -92,6 +98,19 @@ La predicción se apoya solo en el puntaje del modelo (nivel L5), sin ensayos cl
 - Completar los datos del mecanismo de acción (por ejemplo, desde DrugBank) y verificar la hipótesis de antagonismo H1/5-HT2A/alfa-1.
 - Revisar la literatura y los registros de ensayos sobre clotiapina en insomnio.
 - Evaluar la compatibilidad de vía de administración y la similitud con la indicación original.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado como ETUMINA» → consta en CIMA como ETUMINA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

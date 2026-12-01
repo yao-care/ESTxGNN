@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-El ácido pipemídico es un antibacteriano de la familia de las quinolonas; actualmente no está comercializado en España (solo constan autorizaciones canceladas) y los datos compilados no incluyen el texto de su indicación aprobada.
+El ácido pipemídico es un antibacteriano de la familia de las quinolonas; los datos compilados no incluyen el texto de su indicación aprobada.
 El modelo TxGNN predice que podría ser efectivo para **enfermedad cardíaca**, pero **no hay ensayos clínicos** y solo **1 publicación indirecta** (de 1978) relacionada con esta dirección, que no demuestra eficacia cardíaca.
+
+<!-- review:begin es-lic-20261201s-pipemidic_acid-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "El ácido pipemídico es un antibacteriano de la familia de las quinolonas; actualmente no está comercializado en España (solo constan autorizaciones canceladas) y los datos compilados no incluyen el texto de su indicación aprobada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-pipemidic_acid-1 -->
 
 ## Resumen Rápido
 
@@ -121,6 +127,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Estado: vigente (monofármaco)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «no comercializado; solo canceladas» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

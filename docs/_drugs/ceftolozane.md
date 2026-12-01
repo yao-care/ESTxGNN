@@ -55,7 +55,13 @@ El modelo TxGNN predice que podría ser efectivo para **uretritis por Ureaplasma
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrados para este informe. Según la información conocida, ceftolozano es una cefalosporina que inhibe la síntesis de la pared celular bacteriana, y se comercializa en combinación con tazobactam (Zerbaxa). Su actividad está optimizada frente a *Pseudomonas aeruginosa* y Enterobacterales.
+Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrados para este informe. Según la información conocida, ceftolozano es una cefalosporina que inhibe la síntesis de la pared celular bacteriana, y en los datos de CIMA (AEMPS) consta en combinación con tazobactam (Zerbaxa). Su actividad está optimizada frente a *Pseudomonas aeruginosa* y Enterobacterales.
+
+<!-- review:begin es-lic-20261201s-ceftolozane-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Según la información conocida, ceftolozano es una cefalosporina que inhibe la síntesis de la pared celular bacteriana, y se comercializa en combinación con tazobactam (Zerbaxa)." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-ceftolozane-1 -->
 
 La relación con la indicación original es solo contextual: ambas son infecciones del tracto urogenital. Sin embargo, **el mecanismo no respalda la predicción**: *Ureaplasma* carece de pared celular, por lo que los beta-lactámicos son intrínsecamente ineficaces.
 
@@ -108,6 +114,19 @@ La predicción para uretritis por Ureaplasma se basa solo en el modelo (L5), sin
 - Completar los datos del mecanismo de acción desde DrugBank
 - Reorientar el análisis hacia candidatas con mayor plausibilidad biológica, como la pielonefritis xantogranulomatosa o la uretritis gonocócica, con revisión de literatura específica y datos de sensibilidad *in vitro*
 - Descartar o deprioritizar las predicciones no infecciosas (síndrome de hiperviscosidad policlonal, hiperamilasemia, analbuminemia congénita, incompatibilidad de grupo sanguíneo, enfermedades hematológicas premalignas), que parecen artefactos del modelo
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «se comercializa con tazobactam» → consta en CIMA con tazobactam | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

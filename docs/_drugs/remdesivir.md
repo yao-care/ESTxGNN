@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **6**
 
 ## Resumen en Una Frase
 
-Remdesivir es un análogo de nucleótido (profármaco) comercializado en España como Veklury, en formulación para perfusión intravenosa; los datos compilados no incluyen el texto de su indicación aprobada.
+Remdesivir es un análogo de nucleótido (profármaco) que consta en los datos de CIMA (AEMPS) como Veklury, en formulación para perfusión intravenosa; los datos compilados no incluyen el texto de su indicación aprobada.
 El modelo TxGNN predice que podría ser efectivo para **neoplasia endocrina múltiple** (puntaje de 0.9950), pero **no hay ensayos clínicos ni publicaciones** que respalden esta dirección.
 Se trata de una predicción puramente computacional, sin vínculo mecanístico identificable, y probablemente sea un artefacto del modelo.
+
+<!-- review:begin es-lic-20261201s-remdesivir-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Remdesivir es un análogo de nucleótido (profármaco) comercializado en España como Veklury, en formulación para perfusión intravenosa; los datos compilados no incluyen el texto de su indicación aprobada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-remdesivir-1 -->
 
 ## Resumen Rápido
 
@@ -121,6 +127,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Veklury (remdesivir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0978fa8-53ff-4ca2-82a7-567fd3e958ca) |
 | 2026-11-24 | «ambas vigentes» → 1201459001 revocada | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «comercializado como Veklury» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

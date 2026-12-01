@@ -76,7 +76,13 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Ambas autorizaciones están vigentes y corresponden al titular Kern Pharma S.L.
+Las autorizaciones de la tabla corresponden al titular Kern Pharma S.L.
+
+<!-- review:begin es-lic-20261201s-medazepam-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Ambas autorizaciones están vigentes y corresponden al titular Kern Pharma S.L." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-medazepam-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -95,6 +101,18 @@ La predicción para insomnio se apoya únicamente en el modelo (nivel L5), sin e
 - Advertencias y contraindicaciones del prospecto de la AEMPS (actualmente no disponibles)
 - Evaluación del riesgo de dependencia y abuso propio de las benzodiacepinas
 - Análisis de compatibilidad de vías de administración
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «ambas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

@@ -112,7 +112,26 @@ La predicción para migraña (L4) se apoya únicamente en el puntaje del modelo 
 - Advertencias y contraindicaciones del prospecto de la AEMPS, necesarias para el cribado de seguridad
 - Estudios preclínicos o de mecanismo que respalden el uso de dapoxetina en migraña
 - Evaluación de si el perfil de dosis a demanda es compatible con una indicación profiláctica o aguda en migraña
-- Texto de la indicación autorizada en España para las dos autorizaciones vigentes
+- Texto de la indicación autorizada en España para las autorizaciones de PRILIGY
+
+<!-- review:begin es-lic-20261201s-dapoxetine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Texto de la indicación autorizada en España para las dos autorizaciones vigentes" Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-dapoxetine-1 -->
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «las dos vigentes» → las autorizaciones de PRILIGY | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

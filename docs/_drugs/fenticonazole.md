@@ -90,7 +90,13 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Entre las autorizaciones figura LOMEXIN 200 mg cápsulas vaginales blandas (61126). Las 6 autorizaciones están vigentes.
+<!-- review:begin es-lic-20261201s-fenticonazole-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Las 6 autorizaciones están vigentes." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-fenticonazole-1 -->
+
+Entre las autorizaciones figura LOMEXIN 200 mg cápsulas vaginales blandas (61126).
 
 <!-- review:begin es-lic-20261124b-fenticonazole-1 -->
 
@@ -123,6 +129,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «Existe una autorización adicional» → «Entre las autorizaciones figura» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «las 6 vigentes» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

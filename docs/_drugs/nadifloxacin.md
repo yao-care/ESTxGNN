@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Nadifloxacino es una fluoroquinolona de uso tópico, comercializada en España en crema al 1% y utilizada originalmente para el tratamiento del acné.
+Nadifloxacino es una fluoroquinolona de uso tópico; en los datos de CIMA (AEMPS) consta en crema al 1% y se utilizó originalmente para el tratamiento del acné.
 El modelo TxGNN predice que podría ser efectivo para **malaria**,
 pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dirección: la predicción se basa únicamente en el modelo.
+
+<!-- review:begin es-lic-20261201s-nadifloxacin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Nadifloxacino es una fluoroquinolona de uso tópico, comercializada en España en crema al 1% y utilizada originalmente para el tratamiento del acné." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-nadifloxacin-1 -->
 
 ## Resumen Rápido
 
@@ -60,7 +66,13 @@ Actualmente no se dispone de datos detallados sobre el mecanismo de acción regi
 
 Un vínculo mecanístico plausible, pero no verificado, es que los parásitos *Plasmodium* poseen una ADN girasa localizada en el apicoplasto, que es una diana conocida de fluoroquinolonas como el ciprofloxacino en estudios preclínicos antipalúdicos. Esto sugeriría una posible actividad teórica frente al parásito.
 
-Sin embargo, nadifloxacino está formulado y comercializado para uso tópico en acné, por lo que la exposición sistémica probablemente sea demasiado baja para alcanzar concentraciones antipalúdicas. Ningún dato compilado para este informe respalda esta hipótesis, que sigue siendo especulativa. La relación entre la indicación original (infección/inflamación cutánea) y la malaria (infección parasitaria sistémica) es, además, distante.
+Sin embargo, nadifloxacino está formulado para uso tópico en acné, por lo que la exposición sistémica probablemente sea demasiado baja para alcanzar concentraciones antipalúdicas. Ningún dato compilado para este informe respalda esta hipótesis, que sigue siendo especulativa. La relación entre la indicación original (infección/inflamación cutánea) y la malaria (infección parasitaria sistémica) es, además, distante.
+
+<!-- review:begin es-lic-20261201s-nadifloxacin-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Sin embargo, nadifloxacino está formulado y comercializado para uso tópico en acné, por lo que la exposición sistémica probablemente sea demasiado baja para alcanzar concentraciones antipalúdicas." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-nadifloxacin-2 -->
 
 ## Evidencia de Ensayos Clínicos
 
@@ -98,6 +110,20 @@ La predicción se apoya solo en un puntaje alto del modelo (nivel L5), sin ensay
 - Completar los datos del mecanismo de acción desde DrugBank
 - Estudios preclínicos in vitro de actividad de nadifloxacino frente a *Plasmodium* (p. ej., inhibición de la girasa del apicoplasto)
 - Evaluar la viabilidad de exposición sistémica y la compatibilidad de vías de administración (hoy pendiente)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializada en crema» → consta en CIMA en crema | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «formulado y comercializado» → formulado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

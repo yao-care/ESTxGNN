@@ -84,13 +84,19 @@ Actualmente no hay literatura relacionada disponible.
 
 ## Información de Mercado en España
 
-Se identificaron 8 autorizaciones vigentes (todas de medicamento único, ninguna cancelada), todas del titular Octapharma AB. Los textos de indicación aprobada no figuran en los datos compilados.
+Las autorizaciones de la tabla son de medicamento único y del titular Octapharma AB. Los textos de indicación aprobada no figuran en los datos compilados.
 
 <!-- review:begin es-lic-20261124b-simoctocog_alfa-1 -->
 
 > **Corrección de revisión (2026-11-24)**: Texto original: "*Se muestran las 5 primeras de 8 autorizaciones; las restantes corresponden a las presentaciones de 1500, 3000 y 4000 UI.*" Eliminado: la frase describía cuántas filas mostraba la tabla anterior y repetía el número de autorizaciones. La tabla de Información de Mercado en España se genera desde el 2026-11-24 por programa a partir de los datos de CIMA (AEMPS); las cifras actuales están en el Resumen rápido y bajo la tabla. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124b-simoctocog_alfa-1 -->
+
+<!-- review:begin es-lic-20261201s-simoctocog_alfa-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Se identificaron 8 autorizaciones vigentes (todas de medicamento único, ninguna cancelada), todas del titular Octapharma AB." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-simoctocog_alfa-1 -->
 
 <!-- licenses:begin -->
 
@@ -140,6 +146,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2108319 (simoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108319) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior («las 5 primeras de 8…; las restantes…») | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «8 vigentes; ninguna cancelada» → sin cifra ni estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

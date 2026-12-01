@@ -82,7 +82,13 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 ## Información de Mercado en España
 
-Todas las autorizaciones registradas figuran como canceladas. La lista de los datos compilados puede ser parcial. Se muestran las 5 principales.
+Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla siguiente. La lista de los datos compilados puede ser parcial. Se muestran las 5 principales.
+
+<!-- review:begin es-lic-20261201s-ranitidine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Todas las autorizaciones registradas figuran como canceladas." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-ranitidine-1 -->
 
 <!-- licenses:begin -->
 
@@ -109,7 +115,13 @@ Para el resto de la información de seguridad (advertencias, contraindicaciones 
 **Decisión: Hold**
 
 **Justificación:**
-La predicción se apoya solo en el puntaje del modelo (0.9988) y en literatura indirecta, sin ensayos clínicos, por lo que el nivel de evidencia es L5. La perforación de úlcera péptica es una urgencia quirúrgica en la que la supresión ácida solo sería un complemento. Además, la ranitidina fue retirada o cancelada por la contaminación con NDMA y todas las autorizaciones registradas en España figuran como canceladas.
+La predicción se apoya solo en el puntaje del modelo (0.9988) y en literatura indirecta, sin ensayos clínicos, por lo que el nivel de evidencia es L5. La perforación de úlcera péptica es una urgencia quirúrgica en la que la supresión ácida solo sería un complemento. Además, la ranitidina fue retirada o cancelada por la contaminación con NDMA.
+
+<!-- review:begin es-lic-20261201s-ranitidine-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Además, la ranitidina fue retirada o cancelada por la contaminación con NDMA y todas las autorizaciones registradas en España figuran como canceladas." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-ranitidine-2 -->
 
 **Para avanzar se necesita:**
 - Estudios que evalúen directamente la ranitidina (u otro antagonista H2) como tratamiento complementario en la perforación de úlcera péptica.
@@ -120,11 +132,13 @@ La predicción se apoya solo en el puntaje del modelo (0.9988) y en literatura i
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ranitidine prescribing information, Atland Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcf27c99-8bd4-41fb-bff8-38fed9de76d9) |
+| 2026-12-01 | «todas canceladas» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «todas canceladas en España» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

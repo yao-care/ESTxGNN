@@ -38,9 +38,15 @@ Nivel de evidencia: **L1** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Naftidrofurilo es un fármaco vasoactivo que no está comercializado actualmente en España (solo constan autorizaciones canceladas de PRAXILENE 100 mg cápsulas), originalmente utilizado en trastornos cerebrovasculares.
+Naftidrofurilo es un fármaco vasoactivo, originalmente utilizado en trastornos cerebrovasculares; en los datos de CIMA (AEMPS) consta como PRAXILENE 100 mg cápsulas.
 El modelo TxGNN predice que podría ser efectivo para el **ictus (stroke disorder)**,
 con **0 ensayos clínicos registrados** y **17 publicaciones** que actualmente respaldan esta dirección, entre ellas una revisión sistemática Cochrane y varios ensayos aleatorizados antiguos (1978-1990).
+
+<!-- review:begin es-lic-20261201s-naftidrofuryl-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Naftidrofurilo es un fármaco vasoactivo que no está comercializado actualmente en España (solo constan autorizaciones canceladas de PRAXILENE 100 mg cápsulas), originalmente utilizado en trastornos cerebrovasculares." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-naftidrofuryl-1 -->
 
 ## Resumen Rápido
 
@@ -110,6 +116,19 @@ Aunque la clasificación automática asigna nivel L1 (hay una revisión Cochrane
 - Revisar los resultados cuantitativos de la revisión Cochrane y de los ECA para confirmar si existe beneficio real en ictus.
 - Verificar la indicación aprobada de la autorización 54807.
 - Valorar si se justifica un nuevo ensayo con estándares actuales.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «no comercializado; solo canceladas» → consta PRAXILENE | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

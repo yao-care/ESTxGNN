@@ -96,7 +96,13 @@ Consultar el prospecto para información de seguridad.
 **Decisión: Hold**
 
 **Justificación:**
-La predicción se basa únicamente en el modelo, sin ensayos clínicos ni literatura que estudien la gastroduodenitis, y la autorización local figura como cancelada.
+La predicción se basa únicamente en el modelo, sin ensayos clínicos ni literatura que estudien la gastroduodenitis.
+
+<!-- review:begin es-lic-20261201s-almasilate-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La predicción se basa únicamente en el modelo, sin ensayos clínicos ni literatura que estudien la gastroduodenitis, y la autorización local figura como cancelada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-almasilate-1 -->
 
 **Para avanzar se necesita:**
 - Obtener y revisar el prospecto de la AEMPS (advertencias y contraindicaciones)
@@ -113,6 +119,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Almasilato es un antiácido que se comercializa en España en forma de polvo para suspensión oral" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «autorización cancelada» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Nivel de evidencia: **L4** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-La procaína es un anestésico local de tipo éster, comercializado en España en solución inyectable (y como componente de una asociación con penicilina). Los datos compilados no incluyen el texto de la indicación aprobada.
+La procaína es un anestésico local de tipo éster que consta en los datos de CIMA (AEMPS) en solución inyectable (y como componente de una asociación con penicilina). Los datos compilados no incluyen el texto de la indicación aprobada.
 El modelo TxGNN predice que podría ser efectiva para **metahemoglobinemia**, pero la literatura disponible (**5 publicaciones**, sin ensayos clínicos) indica que la procaína **provoca** esta condición, por lo que la predicción refleja una asociación adversa y no terapéutica.
+
+<!-- review:begin es-lic-20261201s-procaine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La procaína es un anestésico local de tipo éster, comercializado en España en solución inyectable (y como componente de una asociación con penicilina)." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-procaine-1 -->
 
 ## Resumen Rápido
 
@@ -116,6 +122,19 @@ La predicción principal (metahemoglobinemia) tiene dirección adversa: la proca
 - Obtener datos del mecanismo de acción desde DrugBank.
 - Evaluar con mayor profundidad la tendinitis (estudio de terapia neural de 2022) y la fibromialgia mediante revisión sistemática y ensayos controlados modernos.
 - Evaluar la compatibilidad de vía de administración y el riesgo cardiovascular y hematológico en las poblaciones de interés.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado (y asociación con penicilina)» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

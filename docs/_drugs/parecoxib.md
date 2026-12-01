@@ -87,7 +87,13 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Ambas autorizaciones pertenecen a Pfizer Europe MA EEIG y están vigentes.
+Las autorizaciones de la tabla pertenecen a Pfizer Europe MA EEIG.
+
+<!-- review:begin es-lic-20261201s-parecoxib-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Ambas autorizaciones pertenecen a Pfizer Europe MA EEIG y están vigentes." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-parecoxib-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -109,6 +115,19 @@ La predicción del modelo es muy alta (0.9955) y existe un mecanismo plausible (
 - Evaluar la compatibilidad de la vía de administración (parecoxib es solo inyectable; la migraña aguda suele requerir opciones de uso rápido)
 - Consolidar los subtipos de migraña (con aura de tronco encefálico, susceptibilidad genética) dentro de la evaluación de trastorno de migraña, ya que carecen de evidencia propia
 - Descartar la hipertensión pulmonar como línea prioritaria: la única evidencia es un estudio animal con resultado neutro y existe una preocupación de seguridad cardiovascular
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «ambas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

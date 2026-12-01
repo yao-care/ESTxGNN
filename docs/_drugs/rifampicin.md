@@ -83,13 +83,19 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 ## Información de Mercado en España
 
-Rifampicina está comercializada en España, con 7 autorizaciones vigentes y ninguna cancelada. Los registros locales no incluyen texto de indicación aprobada. Además de los productos con rifampicina como único principio activo, hay combinaciones con isoniazida, pirazinamida y etambutol (RIFINAH, RIFATER, RIMSTAR).
+Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla siguiente. Los registros locales no incluyen texto de indicación aprobada. Además de los productos con rifampicina como único principio activo, hay combinaciones con isoniazida, pirazinamida y etambutol (RIFINAH, RIFATER, RIMSTAR).
 
 <!-- review:begin es-lic-20261124-rifampicin-1 -->
 
 > **Corrección de revisión (2026-11-24)**: Texto original: "Los registros locales no incluyen texto de indicación aprobada. A continuación se listan las autorizaciones de producto con rifampicina como único principio activo." Corregido: la tabla anterior solo listaba productos de rifampicina como único principio activo. La tabla de Información de Mercado en España se genera desde el 2026-11-24 por programa a partir de los datos de CIMA (AEMPS) e incluye todas las autorizaciones con rifampicina; según CIMA, RIFINAH, RIFATER y RIMSTAR son combinaciones. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124-rifampicin-1 -->
+
+<!-- review:begin es-lic-20261201s-rifampicin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Rifampicina está comercializada en España, con 7 autorizaciones vigentes y ninguna cancelada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-rifampicin-1 -->
 
 <!-- licenses:begin -->
 
@@ -138,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «se listan las autorizaciones … como único principio activo» → la tabla incluye también combinaciones | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «7 vigentes; ninguna cancelada» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

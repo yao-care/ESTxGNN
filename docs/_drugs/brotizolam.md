@@ -39,9 +39,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **5**
 
 ## Resumen en Una Frase
 
-Brotizolam es una benzodiazepina de acción corta (tienotriazolodiazepina) comercializada en España.
+Brotizolam es una benzodiazepina de acción corta (tienotriazolodiazepina); en los datos de CIMA (AEMPS) consta en comprimidos (SINTONAL).
 El modelo TxGNN predice que podría ser útil para **delirio por abstinencia de alcohol (alcohol withdrawal delirium)**, con un puntaje de 0.9966.
 Actualmente **no hay ensayos clínicos ni publicaciones** que estudien directamente este uso, así que la predicción no tiene respaldo experimental.
+
+<!-- review:begin es-lic-20261201s-brotizolam-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Brotizolam es una benzodiazepina de acción corta (tienotriazolodiazepina) comercializada en España." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-brotizolam-1 -->
 
 ## Resumen Rápido
 
@@ -73,7 +79,13 @@ Actualmente no hay literatura relacionada disponible.
 
 ## Información de Mercado en España
 
-El fármaco figura como comercializado, con 1 autorización vigente.
+Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla siguiente.
+
+<!-- review:begin es-lic-20261201s-brotizolam-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "El fármaco figura como comercializado, con 1 autorización vigente." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-brotizolam-2 -->
 
 <!-- licenses:begin -->
 
@@ -101,6 +113,19 @@ La predicción se apoya solo en el puntaje del modelo y en una lógica de clase 
 - Información de seguridad del prospecto (advertencias y contraindicaciones).
 - Estudios preclínicos o clínicos que evalúen brotizolam en la abstinencia alcohólica.
 - Comparación con las benzodiazepinas de referencia, de semivida más larga, usadas en este contexto.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializada en España» → consta en CIMA (SINTONAL) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «comercializado, 1 vigente» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

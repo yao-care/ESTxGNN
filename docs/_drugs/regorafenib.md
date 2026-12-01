@@ -38,9 +38,15 @@ Nivel de evidencia: **L2** | Indicaciones predichas: **8**
 
 ## Resumen en Una Frase
 
-Regorafenib es un inhibidor oral multicinasa que actúa sobre VEGFR1-3, TIE2, PDGFR, FGFR, KIT, RET y RAF, y que cuenta con una autorización vigente en España.
+Regorafenib es un inhibidor oral multicinasa que actúa sobre VEGFR1-3, TIE2, PDGFR, FGFR, KIT, RET y RAF, y que consta en los datos de CIMA (AEMPS) como STIVARGA comprimidos.
 El modelo TxGNN predice que podría ser útil para **liposarcoma (liposarcoma)**, con **1 ensayo clínico** y **9 publicaciones** de apoyo, incluidos dos ensayos aleatorizados de fase 2 controlados con placebo (nivel de evidencia L2).
 Sin embargo, los resultados específicos en liposarcoma no respaldan su uso rutinario.
+
+<!-- review:begin es-lic-20261201s-regorafenib-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Regorafenib es un inhibidor oral multicinasa que actúa sobre VEGFR1-3, TIE2, PDGFR, FGFR, KIT, RET y RAF, y que cuenta con una autorización vigente en España." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-regorafenib-1 -->
 
 ## Resumen Rápido
 
@@ -118,6 +124,18 @@ Aunque existen dos ensayos aleatorizados de fase 2 controlados con placebo (nive
 - Datos de eficacia por subtipo histológico de liposarcoma (bien diferenciado, desdiferenciado, mixoide, pleomórfico) que identifiquen una población con señal favorable
 - Evaluación de combinaciones terapéuticas, como proponen los autores de SARC024
 - Datos detallados del mecanismo de acción y del prospecto (advertencias y contraindicaciones) para completar el análisis de seguridad
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «una autorización vigente» → consta en CIMA (STIVARGA) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

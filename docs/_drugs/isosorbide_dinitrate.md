@@ -90,7 +90,13 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
-La lista puede ser parcial respecto a otros productos, pero los datos compilados registran una única autorización, ya cancelada. Actualmente no hay presentaciones comercializadas de este principio activo en esta base.
+Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.
+
+<!-- review:begin es-lic-20261201s-isosorbide_dinitrate-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La lista puede ser parcial respecto a otros productos, pero los datos compilados registran una única autorización, ya cancelada. Actualmente no hay presentaciones comercializadas de este principio activo en esta base." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-isosorbide_dinitrate-2 -->
 
 ---
 
@@ -108,7 +114,13 @@ No se dispone de las advertencias y contraindicaciones del prospecto oficial. Co
 **Decisión: Hold**
 
 **Justificación:**
-La predicción para alopecia se basa únicamente en el modelo (nivel L5), sin ensayos clínicos ni publicaciones sobre esta enfermedad. El vínculo mecanístico es especulativo y la única autorización local está cancelada.
+La predicción para alopecia se basa únicamente en el modelo (nivel L5), sin ensayos clínicos ni publicaciones sobre esta enfermedad. El vínculo mecanístico es especulativo.
+
+<!-- review:begin es-lic-20261201s-isosorbide_dinitrate-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "El vínculo mecanístico es especulativo y la única autorización local está cancelada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-isosorbide_dinitrate-1 -->
 
 **Para avanzar se necesita:**
 - Datos del mecanismo de acción (MOA) del fármaco.
@@ -121,11 +133,13 @@ La predicción para alopecia se basa únicamente en el modelo (nivel L5), sin en
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Bidil (hydralazine hydrochloride and isosorbide dinitrate) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e1e63cd5-d1e4-4af5-bad5-1ad41ea46b00) |
+| 2026-12-01 | «única autorización cancelada» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «única cancelada; nada comercializado» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

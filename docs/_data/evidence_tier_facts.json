@@ -9,7 +9,7 @@
   "with_current": 41,
   "none_current": 4,
   "without_data": 16,
-  "with_reviews": 40,
+  "with_reviews": 43,
   "rows": [
    {
     "t": "Bendamustine",
@@ -117,8 +117,8 @@
     "i": "Ictus",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«no comercializado; solo canceladas» → consta PRAXILENE",
     "x": 0
    },
    {
@@ -194,8 +194,8 @@
     "i": "Trastorno de ansiedad",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«todas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -271,8 +271,8 @@
     "i": "hepatitis B virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado con sofosbuvir» → se utiliza con sofosbuvir",
     "x": 0
    },
    {
@@ -304,8 +304,8 @@
     "i": "Trastorno de cefalea",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 3,
+    "rs": "«analgésico comercializado» → ya se utiliza como analgésico",
     "x": 0
    },
    {
@@ -315,8 +315,8 @@
     "i": "Agorafobia",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -349,7 +349,7 @@
     "lt": 2,
     "lv": 1,
     "r": 2,
-    "rs": "Singular → plural",
+    "rs": "Singular → plural (se añade una importación paralela)",
     "x": 0
    },
    {
@@ -370,8 +370,8 @@
     "i": "Leucemia mieloide",
     "lt": 3,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«las tres vigentes» → solo titular",
     "x": 0
    },
    {
@@ -381,8 +381,8 @@
     "i": "liposarcoma",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«10 vigentes; ninguna cancelada» → sin cifra ni estado",
     "x": 0
    },
    {
@@ -436,8 +436,8 @@
     "i": "liposarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«una autorización vigente» → consta en CIMA (STIVARGA)",
     "x": 0
    },
    {
@@ -447,8 +447,8 @@
     "i": "Conjuntivitis",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "«se listan las autorizaciones … como único principio activo» → la tabla incluye también combinaciones",
+    "r": 2,
+    "rs": "«7 vigentes; ninguna cancelada» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -543,7 +543,7 @@
   "with_current": 75,
   "none_current": 2,
   "without_data": 17,
-  "with_reviews": 60,
+  "with_reviews": 65,
   "rows": [
    {
     "t": "Abatacept",
@@ -585,8 +585,8 @@
     "i": "follicular lymphoma",
     "lt": 3,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -596,8 +596,8 @@
     "i": "Queratosis seborreica",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado en crema» → consta en CIMA en crema",
     "x": 0
    },
    {
@@ -750,8 +750,8 @@
     "i": "Trastorno de migraña",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«ambas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -882,8 +882,8 @@
     "i": "Mucinosis folicular",
     "lt": 10,
     "lv": 9,
-    "r": 1,
-    "rs": "Eliminado: descripción de la tabla anterior y número de autorizaciones",
+    "r": 2,
+    "rs": "«9 vigentes y 1 cancelada» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -937,8 +937,8 @@
     "i": "autosómica recesiva",
     "lt": 13,
     "lv": 10,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«13 vigentes» → sin cifra ni estado",
     "x": 0
    },
    {
@@ -992,8 +992,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«todas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -1025,8 +1025,8 @@
     "i": "infección por virus de inmunodeficiencia simia",
     "lt": 9,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«2 vigentes de 9; 7 canceladas» → eliminado",
     "x": 0
    },
    {
@@ -1036,8 +1036,8 @@
     "i": "Infección por el virus de la inmunodeficiencia simia",
     "lt": 5,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 3,
+    "rs": "«comercializado (Genvoya y Stribild)» → consta en CIMA",
     "x": 0
    },
    {
@@ -1146,8 +1146,8 @@
     "i": "linfosarcoma",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 4,
+    "rs": "«dado que la única está cancelada» → eliminado",
     "x": 0
    },
    {
@@ -1190,8 +1190,8 @@
     "i": "acné",
     "lt": 3,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«2 vigentes y 1 cancelada» → eliminado",
     "x": 0
    },
    {
@@ -1278,8 +1278,8 @@
     "i": "methemoglobinemia",
     "lt": 3,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado (y asociación con penicilina)» → consta en CIMA",
     "x": 0
    },
    {
@@ -1311,8 +1311,8 @@
     "i": "Leucemia mieloide",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las tres vigentes» → solo titular",
     "x": 0
    },
    {
@@ -1420,7 +1420,7 @@
   "with_current": 639,
   "none_current": 68,
   "without_data": 146,
-  "with_reviews": 583,
+  "with_reviews": 625,
   "rows": [
    {
     "t": "Ethinylestradiol",
@@ -1440,8 +1440,8 @@
     "i": "acne (disease)",
     "lt": 67,
     "lv": 50,
-    "r": 3,
-    "rs": "«La lista puede considerarse completa (1 autorización)…» → la mayoría son soluciones y emulsiones para…",
+    "r": 4,
+    "rs": "«solo una pomada, cancelada» → forma parte de medicamentos con varios principios activos",
     "x": 0
    },
    {
@@ -1606,7 +1606,7 @@
     "lt": 0,
     "lv": 17,
     "r": 3,
-    "rs": "«Otras presentaciones incluyen» → «Entre las presentaciones hay también»",
+    "rs": "«5 de las 20 autorizaciones vigentes» eliminado (lista parcial; se conserva el resto)",
     "x": 0
    },
    {
@@ -1638,8 +1638,8 @@
     "i": "malignant cutaneous granular cell skin tumor",
     "lt": 18,
     "lv": 17,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«17 vigentes» → sin cifra ni estado",
     "x": 0
    },
    {
@@ -2551,8 +2551,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 17,
     "lv": 12,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«17 vigentes» → sin cifra ni estado",
     "x": 0
    },
    {
@@ -2705,8 +2705,8 @@
     "i": "faciodigitogenital syndrome",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "«Las otras 6» → «Entre las autorizaciones figuran»; Paxneury también 1 mg",
+    "r": 3,
+    "rs": "«comercializada con 11 vigentes» → forma y remite a la tabla",
     "x": 0
    },
    {
@@ -2881,8 +2881,8 @@
     "i": "síndrome de braquiolmia-amelogénesis imperfecta",
     "lt": 16,
     "lv": 10,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«10 vigentes y 6 canceladas» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -3453,8 +3453,8 @@
     "i": "gastroduodenitis",
     "lt": 9,
     "lv": 8,
-    "r": 2,
-    "rs": "«Las tres restantes son» → «Entre las autorizaciones figuran»",
+    "r": 3,
+    "rs": "«8 vigentes» → sin cifra ni estado",
     "x": 0
    },
    {
@@ -3541,8 +3541,8 @@
     "i": "malformación aórtica",
     "lt": 10,
     "lv": 7,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«siete de diez vigentes» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -3882,8 +3882,8 @@
     "i": "vulvovaginitis por tricomonas",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "«Existe una autorización adicional» → «Entre las autorizaciones figura»",
+    "r": 2,
+    "rs": "«las 6 vigentes» → eliminado",
     "x": 0
    },
    {
@@ -3937,8 +3937,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Eliminado: «no listada arriba por el límite de cinco»; «Existe una sexta autorización» → «Entre las…",
+    "r": 2,
+    "rs": "«las 6 vigentes» → sin estado",
     "x": 0
    },
    {
@@ -4124,8 +4124,8 @@
     "i": "fibromatosis, gingival",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«todas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -4146,8 +4146,8 @@
     "i": "Enfermedad pseudo-von Willebrand",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las cinco vigentes» → sin estado",
     "x": 0
    },
    {
@@ -4157,8 +4157,8 @@
     "i": "pseudo-von Willebrand disease",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las cinco vigentes» → solo titular",
     "x": 0
    },
    {
@@ -4267,8 +4267,8 @@
     "i": "leprosy",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«cinco vigentes; ninguna cancelada» → solo titular",
     "x": 0
    },
    {
@@ -4366,8 +4366,8 @@
     "i": "Síndrome del ojo seco",
     "lt": 5,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«todas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -4399,8 +4399,8 @@
     "i": "Pseudo-enfermedad de von Willebrand",
     "lt": 8,
     "lv": 5,
-    "r": 2,
-    "rs": "Eliminado: descripción de la tabla anterior («las 5 primeras de 8…; las restantes…»)",
+    "r": 3,
+    "rs": "«8 vigentes; ninguna cancelada» → sin cifra ni estado",
     "x": 0
    },
    {
@@ -4454,8 +4454,8 @@
     "i": "primary release disorder of platelets",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«todas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -4465,8 +4465,8 @@
     "i": "Hodgkins lymphoma",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"En los datos compilados para este informe no consta una descripción detallada del mecanismo de acción del…",
+    "r": 2,
+    "rs": "«las cinco vigentes» → sin estado",
     "x": 0
    },
    {
@@ -4553,8 +4553,8 @@
     "i": "rheumatoid arthritis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«todas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -4586,8 +4586,8 @@
     "i": "Distrofia retiniana con o sin anomalías extraoculares",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«todas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -4960,8 +4960,8 @@
     "i": "perioral myoclonia with absences",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las cuatro vigentes» → sin estado",
     "x": 0
    },
    {
@@ -5070,8 +5070,8 @@
     "i": "Deficiencia de cofactor 2 de la heparina",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las cuatro vigentes» → sin estado",
     "x": 0
    },
    {
@@ -5125,8 +5125,8 @@
     "i": "Taquicardia ventricular polimórfica catecolaminérgica",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«4; 3 vigentes, 1 cancelada» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -5301,8 +5301,8 @@
     "i": "leprosy",
     "lt": 5,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las 5 vigentes» → sin estado",
     "x": 0
    },
    {
@@ -5334,8 +5334,8 @@
     "i": "symptomatic form of hemophilia in female carriers",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«las tres vigentes» → eliminado",
     "x": 0
    },
    {
@@ -5510,8 +5510,8 @@
     "i": "Lentiginosis generalizada familiar",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las tres vigentes» → solo titular",
     "x": 0
    },
    {
@@ -5521,8 +5521,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las tres vigentes» → sin estado",
     "x": 0
    },
    {
@@ -5576,8 +5576,8 @@
     "i": "Infección por VIH",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«las tres vigentes» → sin estado",
     "x": 0
    },
    {
@@ -5587,8 +5587,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«se comercializa con tres vigentes» → consta en CIMA (PEMAZYRE)",
     "x": 0
    },
    {
@@ -5675,8 +5675,8 @@
     "i": "congenital coronary artery anomaly",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las tres vigentes» → sin estado",
     "x": 0
    },
    {
@@ -5697,8 +5697,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las cuatro vigentes» → sin estado",
     "x": 0
    },
    {
@@ -5730,8 +5730,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las tres vigentes» → sin estado",
     "x": 0
    },
    {
@@ -5785,8 +5785,8 @@
     "i": "zinc, elevated plasma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado; monofármaco y titular se mantienen",
     "x": 0
    },
    {
@@ -5818,8 +5818,8 @@
     "i": "dermatitis atópica recalcitrante",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«las dos vigentes» → eliminado",
     "x": 0
    },
    {
@@ -5840,8 +5840,8 @@
     "i": "hiperamilasemia",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado en inyectable e inhalado» → consta en CIMA",
     "x": 0
    },
    {
@@ -5851,8 +5851,8 @@
     "i": "queratoconjuntivitis epitelial punteada",
     "lt": 3,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«se comercializa en pomadas y comprimidos» → consta en CIMA",
     "x": 0
    },
    {
@@ -5873,8 +5873,8 @@
     "i": "hyperthyroidism",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«ambas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -5895,8 +5895,8 @@
     "i": "Linfoma cutáneo primario de células B",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«las dos vigentes» → sin estado",
     "x": 0
    },
    {
@@ -6005,8 +6005,8 @@
     "i": "Trastorno de migraña",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«las dos vigentes» → las autorizaciones de PRILIGY",
     "x": 0
    },
    {
@@ -6038,8 +6038,8 @@
     "i": "sclerosing cholangitis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 3,
+    "rs": "«comercializado (Cardioxane y Savene)» → consta en CIMA",
     "x": 0
    },
    {
@@ -6082,8 +6082,8 @@
     "i": "Displasia acromesomélica tipo Campailla-Martinelli",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado; 2 vigentes; ninguna cancelada» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -6159,8 +6159,8 @@
     "i": "Enfermedad renal hipertensiva maligna",
     "lt": 4,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«2 vigentes y 2 canceladas» → eliminado",
     "x": 0
    },
    {
@@ -6170,8 +6170,8 @@
     "i": "autosomal thrombocytopenia with normal platelets",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -6181,8 +6181,8 @@
     "i": "sclerosing cholangitis",
     "lt": 3,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "«formulaciones comercializadas» → que constan en CIMA",
     "x": 0
    },
    {
@@ -6225,8 +6225,8 @@
     "i": "Síndrome del intestino irritable",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializada en inyectable y polvo nasal» → consta en CIMA",
     "x": 0
    },
    {
@@ -6236,8 +6236,8 @@
     "i": "Amenorrea",
     "lt": 3,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«2 vigentes y 1 cancelada» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -6302,8 +6302,8 @@
     "i": "Coartación atípica de la aorta",
     "lt": 3,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«se comercializa en colodión y pomada» → consta en CIMA",
     "x": 0
    },
    {
@@ -6335,8 +6335,8 @@
     "i": "vulvovaginal candidiasis",
     "lt": 4,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«todas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -6357,8 +6357,8 @@
     "i": "Fibromatosis gingival",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -6390,8 +6390,8 @@
     "i": "insomnio",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«ambas vigentes» → solo titular",
     "x": 5
    },
    {
@@ -6401,8 +6401,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -6412,8 +6412,8 @@
     "i": "Carcinoma pseudopapilar sólido de páncreas",
     "lt": 13,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializada; 2 vigentes y 3 canceladas» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -6423,8 +6423,8 @@
     "i": "Analbuminemia congénita",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -6456,8 +6456,8 @@
     "i": "Enfermedad infecciosa por Bacteroidaceae",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas, vigentes» → solo titular",
     "x": 0
    },
    {
@@ -6533,8 +6533,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -6544,8 +6544,8 @@
     "i": "acne (disease)",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -6555,8 +6555,8 @@
     "i": "leprosy",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado en 150 y 300 mg» → consta en CIMA",
     "x": 0
    },
    {
@@ -6577,8 +6577,8 @@
     "i": "Lentiginosis generalizada familiar",
     "lt": 4,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las cuatro vigentes» → sin estado",
     "x": 0
    },
    {
@@ -6588,8 +6588,8 @@
     "i": "hemoglobinopathy",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado en perfusión y cápsulas» → consta en CIMA",
     "x": 0
    },
    {
@@ -6665,8 +6665,8 @@
     "i": "endocervical carcinoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -6676,8 +6676,8 @@
     "i": "amenorrhea (disease)",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -6687,8 +6687,8 @@
     "i": "Urticaria alérgica",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 6
    },
    {
@@ -6698,8 +6698,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -6753,8 +6753,8 @@
     "i": "Leucemia mieloide",
     "lt": 4,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las cuatro vigentes» → eliminado",
     "x": 0
    },
    {
@@ -6764,8 +6764,8 @@
     "i": "Hipertermia maligna inducida por el ejercicio",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«se comercializa en comprimidos» → consta en CIMA",
     "x": 0
    },
    {
@@ -6775,8 +6775,8 @@
     "i": "Trastorno postbacteriano",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado en España en colodión» → figura en CIMA en colodión",
     "x": 0
    },
    {
@@ -6808,8 +6808,8 @@
     "i": "respuesta de IgE atópica",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«se comercializa en gotas orales» → figura en CIMA en gotas orales",
     "x": 0
    },
    {
@@ -6819,8 +6819,8 @@
     "i": "Deficiencia de cofactor II de la heparina",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«está comercializado en España» → figura en CIMA (ACTILYSE)",
     "x": 0
    },
    {
@@ -6830,8 +6830,8 @@
     "i": "Encefalitis subaguda de Rasmussen",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«actualmente se comercializa en cápsulas» → figura en CIMA en cápsulas",
     "x": 0
    },
    {
@@ -6841,8 +6841,8 @@
     "i": "mastocitoma extracutáneo",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«se comercializa en España» → figura en CIMA (KINERET)",
     "x": 0
    },
    {
@@ -6852,8 +6852,8 @@
     "i": "Malformación esofágica no sindrómica",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado; 1 de 2» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -6863,8 +6863,8 @@
     "i": "acidosis tubular renal",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comprimido comercializado en España» → que figura en CIMA",
     "x": 0
    },
    {
@@ -6896,8 +6896,8 @@
     "i": "hipouricemia renal",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«se comercializa en comprimidos» → figura en CIMA en comprimidos",
     "x": 0
    },
    {
@@ -6907,8 +6907,8 @@
     "i": "Neoplasia de la cauda equina",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«una vigente y otra cancelada» → eliminado",
     "x": 0
    },
    {
@@ -6918,8 +6918,8 @@
     "i": "strongyloidiasis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado como Kyntheum» → consta en CIMA como Kyntheum",
     "x": 0
    },
    {
@@ -6940,8 +6940,8 @@
     "i": "Delirio por abstinencia de alcohol",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "«comercializado, 1 vigente» → remite al Resumen y la tabla",
     "x": 5
    },
    {
@@ -6951,8 +6951,8 @@
     "i": "Cardiopatía pulmonar aguda",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«se comercializa en España» → consta en CIMA (FORDIURAN)",
     "x": 0
    },
    {
@@ -7006,8 +7006,8 @@
     "i": "Uretritis por Ureaplasma",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«se comercializa con tazobactam» → consta en CIMA con tazobactam",
     "x": 0
    },
    {
@@ -7017,8 +7017,8 @@
     "i": "Carcinoma adenoescamoso de vesícula biliar",
     "lt": 2,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«se comercializa como Libtayo» → consta en CIMA",
     "x": 0
    },
    {
@@ -7072,8 +7072,8 @@
     "i": "cauda equina syndrome",
     "lt": 2,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado en solución inyectable» → consta en CIMA",
     "x": 0
    },
    {
@@ -7116,8 +7116,8 @@
     "i": "sclerosing cholangitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«actualmente comercializado» → consta en CIMA",
     "x": 0
    },
    {
@@ -7138,8 +7138,8 @@
     "i": "Bronquitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "«formulación comercializada» → que consta en CIMA",
     "x": 0
    },
    {
@@ -7160,8 +7160,8 @@
     "i": "faciodigitogenital syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«autorización vigente» → sin estado",
     "x": 0
    },
    {
@@ -7171,8 +7171,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado como ETUMINA» → consta en CIMA como ETUMINA",
     "x": 0
    },
    {
@@ -7215,8 +7215,8 @@
     "i": "Glanzmann thrombasthenia",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado en España» → consta en CIMA (TRALEUSIN)",
     "x": 0
    },
    {
@@ -7259,8 +7259,8 @@
     "i": "tipo Hunter-Thompson",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«vigente» → eliminado",
     "x": 0
    },
    {
@@ -7270,8 +7270,8 @@
     "i": "sick sinus syndrome 2, autosomal dominant",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado en España» → consta en CIMA (PERSANTIN)",
     "x": 0
    },
    {
@@ -7281,8 +7281,8 @@
     "i": "Síndrome de Tourette",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado (DICORYNAN)» → consta en CIMA",
     "x": 0
    },
    {
@@ -7292,8 +7292,8 @@
     "i": "Síndrome de inmunodeficiencia adquirida felina",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado en España» → consta en CIMA (PIFELTRO)",
     "x": 0
    },
    {
@@ -7314,8 +7314,8 @@
     "i": "Esotropía",
     "lt": 3,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las tres vigentes» → sin estado",
     "x": 0
    },
    {
@@ -7369,8 +7369,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«se comercializa como implante» → consta en CIMA",
     "x": 0
    },
    {
@@ -7380,8 +7380,8 @@
     "i": "Síndrome de inmunodeficiencia adquirida felina",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -7402,8 +7402,8 @@
     "i": "Síndrome de microdeleción proximal 16p11.2",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«hoy se comercializa para otro uso» → consta en CIMA (FINTEPLA)",
     "x": 0
    },
    {
@@ -7457,8 +7457,8 @@
     "i": "osteoarthritis",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "«ambas vigentes» → 71048 suspendida",
+    "r": 2,
+    "rs": "«comercializado como MULTIHANCE» → consta en CIMA",
     "x": 0
    },
    {
@@ -7501,8 +7501,8 @@
     "i": "diabetic cataract",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializada como Voraxaze» → consta en CIMA",
     "x": 0
    },
    {
@@ -7545,8 +7545,8 @@
     "i": "Deficiencia de potasio",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado como LEQVIO» → consta en CIMA",
     "x": 0
    },
    {
@@ -7622,8 +7622,8 @@
     "i": "trastorno de migraña",
     "lt": 7,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«7; 1 vigente y 6 canceladas» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -7633,8 +7633,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 3,
+    "rs": "«formulación inhalada comercializada» → consta en CIMA (ADASUVE)",
     "x": 0
    },
    {
@@ -7655,8 +7655,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 2,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado como Methergin» → consta en CIMA",
     "x": 0
    },
    {
@@ -7732,8 +7732,8 @@
     "i": "malaria",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "«formulado y comercializado» → formulado",
     "x": 0
    },
    {
@@ -7765,8 +7765,8 @@
     "i": "craniostenosis cataract",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado en inyectable» → consta en CIMA",
     "x": 0
    },
    {
@@ -7798,8 +7798,8 @@
     "i": "Raynaud disease",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado en cápsulas» → consta en CIMA",
     "x": 8
    },
    {
@@ -7820,8 +7820,8 @@
     "i": "Enfermedad de la región orbitaria",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«se comercializa como suspensión oral» → consta en CIMA",
     "x": 0
    },
    {
@@ -7864,8 +7864,8 @@
     "i": "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -7909,7 +7909,7 @@
     "lt": 1,
     "lv": 1,
     "r": 2,
-    "rs": "Eliminado: \"y el producto autorizado no está comercializado\"",
+    "rs": "Eliminado: \"no\"",
     "x": 0
    },
    {
@@ -7930,8 +7930,8 @@
     "i": "Síndrome de microftalmia colobomatosa-displasia rizomélica",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "«un solo principio activo» → combinaciones",
+    "r": 4,
+    "rs": "«2: 1 vigente y 1 cancelada» → las autorizaciones de la tabla",
     "x": 0
    },
    {
@@ -7985,8 +7985,8 @@
     "i": "Encefalitis subaguda de Rasmussen",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado como Kemadren» → consta en CIMA",
     "x": 0
    },
    {
@@ -7996,8 +7996,8 @@
     "i": "autoimmune disease of peripheral nervous system",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«establecido y comercializado en España» → establecido",
     "x": 0
    },
    {
@@ -8018,8 +8018,8 @@
     "i": "hypouricemia, renal",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -8051,8 +8051,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "«ambas vigentes» → 1201459001 revocada",
+    "r": 3,
+    "rs": "«comercializado como Veklury» → consta en CIMA",
     "x": 0
    },
    {
@@ -8073,8 +8073,8 @@
     "i": "Acné queloideo",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado como solución bucal» → consta en CIMA",
     "x": 0
    },
    {
@@ -8084,8 +8084,8 @@
     "i": "Infección por VIH",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado, 1 vigente» → eliminado",
     "x": 0
    },
    {
@@ -8128,8 +8128,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado como NEXPOVIO» → consta en CIMA",
     "x": 0
    },
    {
@@ -8183,8 +8183,8 @@
     "i": "Síndrome de la cola de caballo",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Eliminado: \"comercializado en España como suspensión oral (OSPOLOT 20 mg/ml)\"",
+    "r": 3,
+    "rs": "«autorización vigente» → sin estado",
     "x": 0
    },
    {
@@ -8194,8 +8194,8 @@
     "i": "thrombotic disease",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 3,
+    "rs": "«Casen Recordati, autorización vigente» → eliminado; titulares en la tabla",
     "x": 0
    },
    {
@@ -8238,8 +8238,8 @@
     "i": "Síndrome de inmunodeficiencia adquirida felina",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado como Vemlidy» → consta en CIMA",
     "x": 0
    },
    {
@@ -8282,8 +8282,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«comercializado en comprimidos» → consta en CIMA",
     "x": 0
    },
    {
@@ -8304,8 +8304,8 @@
     "i": "Encefalitis subaguda de Rasmussen",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -8392,8 +8392,8 @@
     "i": "subarachnoid hemorrhage (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«comercializado como ANACERVIX» → consta en CIMA",
     "x": 1
    },
    {
@@ -8436,8 +8436,8 @@
     "i": "Infección por virus de la hepatitis B",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«se comercializa dentro de Vosevi» → consta en CIMA dentro de Vosevi",
     "x": 0
    },
    {
@@ -8469,8 +8469,8 @@
     "i": "gastroduodenitis",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Eliminado: \"Almasilato es un antiácido que se comercializa en España en forma de polvo para suspensión oral\"",
+    "r": 2,
+    "rs": "«autorización cancelada» → eliminado",
     "x": 1
    },
    {
@@ -8535,8 +8535,8 @@
     "i": "insomnio",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "«única autorización cancelada» → eliminado; se mantiene falta de datos de seguridad",
     "x": 6
    },
    {
@@ -8590,8 +8590,8 @@
     "i": "primary cutaneous T-cell lymphoma",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Eliminado: \"Estado: vigente (monofármaco)\"",
+    "r": 2,
+    "rs": "«no comercializado; solo cancelados» → consta EMOVATE CREMA y remite a la tabla",
     "x": 0
    },
    {
@@ -8612,8 +8612,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 2,
     "lv": 0,
-    "r": 2,
-    "rs": "Eliminado: \"y el fármaco ya está comercializado en España\"",
+    "r": 3,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -8623,8 +8623,8 @@
     "i": "infección por el virus de la hepatitis B",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«única autorización cancelada» → eliminado",
     "x": 0
    },
    {
@@ -8634,8 +8634,8 @@
     "i": "insomnia (disease)",
     "lt": 2,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«no comercializado; solo canceladas» → consta en CIMA (DENUBIL, MENTIS)",
     "x": 0
    },
    {
@@ -8656,8 +8656,8 @@
     "i": "Conjuntivitis rosácea",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«no comercializada; solo cancelados» → remite a la tabla",
     "x": 0
    },
    {
@@ -8766,8 +8766,8 @@
     "i": "autoimmune oophoritis",
     "lt": 2,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -8788,8 +8788,8 @@
     "i": "alopecia",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 3,
+    "rs": "«única cancelada; nada comercializado» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -8821,8 +8821,8 @@
     "i": "primary release disorder of platelets",
     "lt": 2,
     "lv": 0,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«no comercializado; solo canceladas» → remite a la tabla",
     "x": 0
    },
    {
@@ -8854,8 +8854,8 @@
     "i": "primary release disorder of platelets",
     "lt": 2,
     "lv": 0,
-    "r": 2,
-    "rs": "Eliminado: \"comercializado en España con el nombre Lonquex\"",
+    "r": 3,
+    "rs": "«ambas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -8876,8 +8876,8 @@
     "i": "candidiasis",
     "lt": 3,
     "lv": 0,
-    "r": 1,
-    "rs": "Eliminado: \"Las tres autorizaciones corresponden a monofármacos vigentes del Laboratorio Menarini S.A\"",
+    "r": 2,
+    "rs": "«no comercializada; solo cancelados» → remite a la tabla",
     "x": 0
    },
    {
@@ -8931,8 +8931,8 @@
     "i": "Adenoma velloso del ciego",
     "lt": 4,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«autorizado no comercializado; ninguna comercializada» → titular y remite a la tabla",
     "x": 0
    },
    {
@@ -8953,8 +8953,8 @@
     "i": "diabetic retinopathy",
     "lt": 3,
     "lv": 0,
-    "r": 2,
-    "rs": "Eliminado: \"y está comercializada en España con el nombre PALYNZIQ\"",
+    "r": 4,
+    "rs": "«las tres, todas vigentes» → solo titular",
     "x": 0
    },
    {
@@ -8975,8 +8975,8 @@
     "i": "insomnio",
     "lt": 3,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "«no hay vigentes» → eliminado",
     "x": 0
    },
    {
@@ -8986,8 +8986,8 @@
     "i": "heart disease",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Eliminado: \"Estado: vigente (monofármaco)\"",
+    "r": 2,
+    "rs": "«no comercializado; solo canceladas» → eliminado",
     "x": 0
    },
    {
@@ -8997,8 +8997,8 @@
     "i": "diabetic cataract",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«no comercializado; solo canceladas» → remite a la tabla",
     "x": 0
    },
    {
@@ -9019,8 +9019,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«no comercializado; solo canceladas» → consta en CIMA (MYDITIN)",
     "x": 0
    },
    {
@@ -9030,8 +9030,8 @@
     "i": "Perforación de úlcera péptica",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 3,
+    "rs": "«todas canceladas en España» → eliminado",
     "x": 0
    },
    {
@@ -9074,8 +9074,8 @@
     "i": "Vaginitis atrófica posmenopáusica",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«autorizado, no comercializado» → remite al Resumen y la tabla",
     "x": 0
    },
    {
@@ -9140,8 +9140,8 @@
     "i": "Teratoma nasofaríngeo",
     "lt": 4,
     "lv": 0,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«las cuatro vigentes» → eliminado",
     "x": 0
    },
    {
@@ -9162,8 +9162,8 @@
     "i": "Infección por VIH",
     "lt": 2,
     "lv": 0,
-    "r": 2,
-    "rs": "Eliminado: \"comercializado en España como FARESTON 60 mg comprimidos\"",
+    "r": 3,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -9173,8 +9173,8 @@
     "i": "Tortícolis paroxística benigna de la infancia",
     "lt": 2,
     "lv": 0,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«ambas vigentes» → sin estado",
     "x": 0
    },
    {
@@ -9184,8 +9184,8 @@
     "i": "Trastorno de liberación primaria de las plaquetas",
     "lt": 6,
     "lv": 0,
-    "r": 2,
-    "rs": "«Existe además una sexta autorización» → «Entre las autorizaciones figura»",
+    "r": 3,
+    "rs": "«las seis vigentes» → sin estado",
     "x": 0
    },
    {

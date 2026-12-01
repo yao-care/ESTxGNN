@@ -91,7 +91,11 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
-La única autorización registrada figura como cancelada.
+<!-- review:begin es-lic-20261201s-dasabuvir-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La única autorización registrada figura como cancelada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-dasabuvir-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -112,6 +116,18 @@ Ningún estudio evalúa dasabuvir como tratamiento de la hepatitis B; los estudi
 - Datos detallados del mecanismo de acción y de su posible interacción con la replicación del VHB
 - Evaluación de seguridad sobre la reactivación del VHB en pacientes coinfectados
 - Información de advertencias y contraindicaciones del prospecto
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «única autorización cancelada» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

@@ -62,7 +62,13 @@ Por ello la predicción se considera solo computacional (nivel L5).
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción. Según la información conocida, la metionina es un aminoácido esencial que participa en el metabolismo del azufre y en la vía de la homocisteína, y en España solo consta en una pomada oftálmica combinada, hoy cancelada.
+Actualmente no se dispone de datos detallados sobre el mecanismo de acción. Según la información conocida, la metionina es un aminoácido esencial que participa en el metabolismo del azufre y en la vía de la homocisteína, y en España forma parte de medicamentos con varios principios activos (por ejemplo, soluciones de aminoácidos para nutrición parenteral).
+
+<!-- review:begin es-lic-20261201s-methionine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Según la información conocida, la metionina es un aminoácido esencial que participa en el metabolismo del azufre y en la vía de la homocisteína, y en España solo consta en una pomada oftálmica combinada, hoy cancelada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-methionine-1 -->
 
 No hay apoyo mecanístico directo para la metionina en el acné. La literatura recuperada trata de niveles elevados de homocisteína en pacientes tratados con isotretinoína por acné quístico, lo que toca el metabolismo de metionina/homocisteína pero refleja un efecto secundario de otro fármaco, no una justificación terapéutica. El segundo artículo es un caso de mutación de MTHFR con encefalopatía neonatal que no guarda relación con el tratamiento del acné.
 
@@ -150,6 +156,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "que, figura únicamente en una autorización cancelada una pomada oftálmica epitelizante (combinación de tres" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | Eliminado: "Además, la única autorización en España está cancelada" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | «La lista puede considerarse completa (1 autorización)…» → la mayoría son soluciones y emulsiones para perfusión | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «solo una pomada, cancelada» → forma parte de medicamentos con varios principios activos | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

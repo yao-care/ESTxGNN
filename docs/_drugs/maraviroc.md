@@ -116,13 +116,19 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Entre las autorizaciones figura Maraviroc Tarbis 150 mg EFG (89504), vigente. Las 6 autorizaciones son de monofármaco y están vigentes.
+Entre las autorizaciones figura Maraviroc Tarbis 150 mg EFG (89504). Las autorizaciones de la tabla son de monofármaco.
 
 <!-- review:begin es-lic-20261124-maraviroc-1 -->
 
-> **Corrección de revisión (2026-11-24)**: Texto original: "Existe una sexta autorización vigente (89504, Maraviroc Tarbis 150 mg EFG), no listada arriba por el límite de cinco." Eliminado: el texto decía que esta autorización no figura en la tabla por un límite de cinco filas. La tabla de Información de Mercado en España se genera desde el 2026-11-24 por programa a partir de los datos de CIMA (AEMPS) y la incluye. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Existe una sexta autorización vigente (89504, Maraviroc Tarbis 150 mg EFG), no listada arriba por el límite de cinco." Eliminado: el texto decía que esta autorización no figura en la tabla por un límite de cinco filas. La tabla de Información de Mercado en España se genera desde el 2026-11-24 por programa a partir de los datos de CIMA (AEMPS) y la incluye. Actualizado el 2026-12-01: se retiran las cifras o el estado de las autorizaciones escritos en el texto; el estado actual figura en el Resumen rápido y en la tabla. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124-maraviroc-1 -->
+
+<!-- review:begin es-lic-20261201s-maraviroc-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Las 6 autorizaciones son de monofármaco y están vigentes." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-maraviroc-1 -->
 
 ---
 
@@ -157,7 +163,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-24 | Eliminado: «no listada arriba por el límite de cinco»; «Existe una sexta autorización» → «Entre las autorizaciones figura» | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Eliminado: «no listada arriba por el límite de cinco»; «Existe una sexta autorización» → «Entre las autorizaciones figura» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «las 6 vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Midecamicina es un antibiótico macrólido de 16 miembros; actualmente no está comercializada en este país (solo constan registros cancelados). Los datos disponibles no recogen el texto de su indicación aprobada.
+Midecamicina es un antibiótico macrólido de 16 miembros; las cifras y el estado actuales en España figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Los datos disponibles no recogen el texto de su indicación aprobada.
 El modelo TxGNN predice que podría ser efectivo para **candidiasis**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección: es una predicción puramente computacional.
+
+<!-- review:begin es-lic-20261201s-midecamycin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Midecamicina es un antibiótico macrólido de 16 miembros; actualmente no está comercializada en este país (solo constan registros cancelados)." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-midecamycin-1 -->
 
 ## Resumen Rápido
 
@@ -116,6 +122,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Las tres autorizaciones corresponden a monofármacos vigentes del Laboratorio Menarini S.A" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «no comercializada; solo cancelados» → remite a la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

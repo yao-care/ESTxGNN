@@ -101,13 +101,19 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Entre las autorizaciones figura NOVOEIGHT 3000 UI (113888006). Las seis son monofármaco, vigentes y de Novo Nordisk A/S.
+Entre las autorizaciones figura NOVOEIGHT 3000 UI (113888006). Las autorizaciones de la tabla son de monofármaco y de Novo Nordisk A/S.
 
 <!-- review:begin es-lic-20261124b-turoctocog_alfa-1 -->
 
 > **Corrección de revisión (2026-11-24)**: Texto original: "Existe además una sexta autorización (113888006, NOVOEIGHT 3000 UI)." Corregido: la frase hablaba de autorizaciones que no figuraban en la tabla anterior (por ejemplo, «la sexta», «las restantes» u «otras»). La tabla de Información de Mercado en España se genera desde el 2026-11-24 por programa a partir de los datos de CIMA (AEMPS) y las incluye; las cifras actuales están en el Resumen rápido. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124b-turoctocog_alfa-1 -->
+
+<!-- review:begin es-lic-20261201s-turoctocog_alfa-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Las seis son monofármaco, vigentes y de Novo Nordisk A/S." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-turoctocog_alfa-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -140,6 +146,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2108286 (turoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108286) |
 | 2026-11-24 | «Existe además una sexta autorización» → «Entre las autorizaciones figura» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «las seis vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

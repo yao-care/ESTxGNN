@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **7**
 
 ## Resumen en Una Frase
 
-Framicetina (framycetin, neomicina B) es un antibiótico aminoglucósido de absorción sistémica muy baja, comercializado en España en formulaciones tópicas y óticas; los datos de AEMPS compilados no incluyen el texto de su indicación aprobada.
+Framicetina (framycetin, neomicina B) es un antibiótico aminoglucósido de absorción sistémica muy baja, que consta en los datos de CIMA (AEMPS) en formulaciones tópicas y óticas; los datos de AEMPS compilados no incluyen el texto de su indicación aprobada.
 El modelo TxGNN predice que podría ser efectivo para **colangitis esclerosante**, pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dirección.
 La predicción se basa únicamente en el modelo (nivel de evidencia L5).
+
+<!-- review:begin es-lic-20261201s-framycetin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Framicetina (framycetin, neomicina B) es un antibiótico aminoglucósido de absorción sistémica muy baja, comercializado en España en formulaciones tópicas y óticas;" Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-framycetin-1 -->
 
 ## Resumen Rápido
 
@@ -60,7 +66,13 @@ Los datos de mecanismo de acción (MOA) no están disponibles en la información
 
 En la colangitis esclerosante primaria se ha explorado la hipótesis del eje intestino-hígado, con antibióticos dirigidos al intestino (por ejemplo, vancomicina oral). Por analogía, un aminoglucósido de acción local en el intestino podría tener cierto interés teórico. Sin embargo, no existe evidencia directa con framicetina y la relación mecanística no puede verificarse.
 
-Cabe señalar que el puntaje elevado de TxGNN (0,9966) es solo una predicción del modelo y no sustituye a la evidencia clínica. Además, las formulaciones comercializadas en España (crema, pomada y gotas óticas) no son compatibles de forma evidente con una indicación hepatobiliar; la compatibilidad de vías de administración está pendiente de evaluación.
+Cabe señalar que el puntaje elevado de TxGNN (0,9966) es solo una predicción del modelo y no sustituye a la evidencia clínica. Además, las formulaciones que constan en los datos de CIMA (AEMPS) (crema, pomada y gotas óticas) no son compatibles de forma evidente con una indicación hepatobiliar; la compatibilidad de vías de administración está pendiente de evaluación.
+
+<!-- review:begin es-lic-20261201s-framycetin-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Además, las formulaciones comercializadas en España (crema, pomada y gotas óticas) no son compatibles de forma evidente con una indicación hepatobiliar;" Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-framycetin-2 -->
 
 ## Evidencia de Ensayos Clínicos
 
@@ -115,6 +127,20 @@ La predicción para colangitis esclerosante se apoya solo en el modelo (L5), sin
 - Realizar una revisión sistemática de la literatura sobre aminoglucósidos orales en colangitis esclerosante.
 - Evaluar la compatibilidad de la vía de administración y la viabilidad de una formulación oral/intestinal.
 - Valorar si alguna de las otras indicaciones predichas (por ejemplo, infecciones por Gram negativos) ofrece una vía más realista.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado en tópicas y óticas» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «formulaciones comercializadas» → que constan en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

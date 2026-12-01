@@ -38,7 +38,13 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-Glucarpidasa es una enzima recombinante (carboxipeptidasa G2) comercializada en España como Voraxaze, utilizada para degradar el metotrexato cuando sus concentraciones en plasma son tóxicas. El modelo TxGNN predice que podría ser efectivo para **catarata diabética**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección; es una predicción puramente computacional.
+Glucarpidasa es una enzima recombinante (carboxipeptidasa G2) que consta en los datos de CIMA (AEMPS) como Voraxaze y se utiliza para degradar el metotrexato cuando sus concentraciones en plasma son tóxicas. El modelo TxGNN predice que podría ser efectivo para **catarata diabética**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección; es una predicción puramente computacional.
+
+<!-- review:begin es-lic-20261201s-glucarpidase-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Glucarpidasa es una enzima recombinante (carboxipeptidasa G2) comercializada en España como Voraxaze, utilizada para degradar el metotrexato cuando sus concentraciones en plasma son tóxicas." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-glucarpidase-1 -->
 
 ## Resumen Rápido
 
@@ -106,6 +112,19 @@ La predicción se basa solo en el modelo TxGNN (aprendizaje profundo) (L5), sin 
 - Evidencia preclínica que respalde algún vínculo con la vía de los polioles o el estrés oxidativo del cristalino
 - Evaluación de la vía de administración y la penetración ocular, hoy sin datos de compatibilidad
 - Revisión de la validez del puntaje TxGNN frente a posibles artefactos de embedding
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializada como Voraxaze» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

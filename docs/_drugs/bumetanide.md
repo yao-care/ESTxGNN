@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Bumetanida es un diurético de asa que actúa inhibiendo el cotransportador Na-K-2Cl y que se comercializa en España.
+Bumetanida es un diurético de asa que actúa inhibiendo el cotransportador Na-K-2Cl; en los datos de CIMA (AEMPS) consta en comprimidos (FORDIURAN).
 El modelo TxGNN predice que podría ser efectivo para **Cardiopatía pulmonar aguda (acute pulmonary heart disease)**,
 pero actualmente **no hay ensayos clínicos** y solo hay **5 publicaciones** indirectas (revisiones y estudios sobre insuficiencia cardiaca en general) que respaldan esta dirección.
+
+<!-- review:begin es-lic-20261201s-bumetanide-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Bumetanida es un diurético de asa que actúa inhibiendo el cotransportador Na-K-2Cl y que se comercializa en España." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-bumetanide-1 -->
 
 ## Resumen Rápido
 
@@ -107,6 +113,19 @@ La predicción es mecanísticamente plausible, pero ningún estudio aborda direc
 - Datos de seguridad del prospecto de la AEMPS (advertencias y contraindicaciones)
 - Datos detallados del mecanismo de acción
 - Definición de la población y del estado de volumen en que el beneficio supere el riesgo hemodinámico
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «se comercializa en España» → consta en CIMA (FORDIURAN) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

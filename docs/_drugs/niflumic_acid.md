@@ -39,8 +39,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **8**
 
 ## Resumen en Una Frase
 
-El ácido niflúmico es un antiinflamatorio no esteroideo (AINE) comercializado en España en cápsulas de 250 mg (NIFLACTOL), cuya ficha disponible no recoge el texto de la indicación aprobada. En otras fuentes se describe su uso en artritis reumatoide.
+El ácido niflúmico es un antiinflamatorio no esteroideo (AINE) que consta en los datos de CIMA (AEMPS) en cápsulas de 250 mg (NIFLACTOL), cuya ficha disponible no recoge el texto de la indicación aprobada. En otras fuentes se describe su uso en artritis reumatoide.
 El modelo TxGNN predice que podría ser efectivo para la **enfermedad de Raynaud**, pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dirección; la evidencia es solo la predicción del modelo.
+
+<!-- review:begin es-lic-20261201s-niflumic_acid-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "El ácido niflúmico es un antiinflamatorio no esteroideo (AINE) comercializado en España en cápsulas de 250 mg (NIFLACTOL), cuya ficha disponible no recoge el texto de la indicación aprobada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-niflumic_acid-1 -->
 
 ---
 
@@ -132,6 +138,19 @@ La predicción para la enfermedad de Raynaud se basa únicamente en el modelo Tx
 - Realizar una búsqueda bibliográfica específica del ácido niflúmico en enfermedad de Raynaud y vasoespasmo, así como en migraña y cefalea (la indicación mecanísticamente más plausible según el análisis).
 - Revisar los registros de ensayos clínicos para detectar estudios relacionados.
 - Evaluar el perfil de riesgo renal, cardiovascular y gastrointestinal propio de los AINE en las poblaciones objetivo.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado en cápsulas» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

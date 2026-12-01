@@ -85,7 +85,13 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Las tres autorizaciones están vigentes, son de monofármaco y pertenecen a Pfizer S.L.
+Las autorizaciones de la tabla son de monofármaco y pertenecen a Pfizer S.L.
+
+<!-- review:begin es-lic-20261201s-pamidronic_acid-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Las tres autorizaciones están vigentes, son de monofármaco y pertenecen a Pfizer S.L." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-pamidronic_acid-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -113,6 +119,19 @@ La predicción para VIH se basa solo en el modelo (nivel L5), sin ensayos ni lit
 - Realizar una revisión sistemática de la literatura sobre bisfosfonatos en VIH (pérdida ósea frente a efecto antiviral o inmunomodulador).
 - Valorar si el objetivo es la salud ósea en pacientes con VIH, lo que sería un posicionamiento distinto y más realista.
 - Evaluar la seguridad renal y dental (osteonecrosis de la mandíbula) en la población con VIH, dada su vulnerabilidad renal y las interacciones con fármacos nefrotóxicos.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «las tres vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

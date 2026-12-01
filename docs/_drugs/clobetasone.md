@@ -38,7 +38,13 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-Clobetasona es un corticoide tópico de potencia moderada. No está comercializado en España actualmente (solo constan registros cancelados, entre ellos EMOVATE CREMA). El modelo TxGNN predice que podría ser efectivo para el **linfoma cutáneo primario de células T**, pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dirección: se trata únicamente de una predicción del modelo con un racional mecanístico indirecto, basado en la clase farmacológica.
+Clobetasona es un corticoide tópico de potencia moderada. En los datos de CIMA (AEMPS) consta EMOVATE CREMA; las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. El modelo TxGNN predice que podría ser efectivo para el **linfoma cutáneo primario de células T**, pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dirección: se trata únicamente de una predicción del modelo con un racional mecanístico indirecto, basado en la clase farmacológica.
+
+<!-- review:begin es-lic-20261201s-clobetasone-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "No está comercializado en España actualmente (solo constan registros cancelados, entre ellos EMOVATE CREMA)." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-clobetasone-1 -->
 
 ## Resumen Rápido
 
@@ -133,6 +139,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Estado: vigente (monofármaco)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «no comercializado; solo cancelados» → consta EMOVATE CREMA y remite a la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

@@ -118,7 +118,13 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Ambas autorizaciones son de monofármaco, están vigentes y pertenecen a Novo Nordisk A/S.
+Las autorizaciones de la tabla son de monofármaco y pertenecen a Novo Nordisk A/S.
+
+<!-- review:begin es-lic-20261201s-insulin_detemir-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Ambas autorizaciones son de monofármaco, están vigentes y pertenecen a Novo Nordisk A/S." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-insulin_detemir-1 -->
 
 ---
 
@@ -148,6 +154,19 @@ Existen varios ensayos de Fase 3 completados en diabetes tipo 1 y numerosas revi
 - Completar los datos del mecanismo de acción en las fuentes del fármaco.
 - Establecer un plan de monitoreo de hipoglucemia y de interacciones, especialmente con otros antidiabéticos y betabloqueantes.
 - Si se desea un reposicionamiento genuino, evaluar por separado las indicaciones de menor evidencia (por ejemplo, agenesia pancreática) con estudios específicos.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

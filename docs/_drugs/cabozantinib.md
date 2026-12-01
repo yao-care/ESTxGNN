@@ -95,11 +95,11 @@ Se muestran 10 de 12 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
-Cabozantinib está autorizado en España en cápsulas duras (Cometriq, autorizadas pero sin comercializar) y comprimidos recubiertos con película (Cabometyx, de Ipsen Pharma, comercializado, y genéricos de Sun Pharmaceutical Industries, autorizados pero sin comercializar). Las autorizaciones registradas son monofármaco y la lista procede de los registros locales.
+Cabozantinib consta en los datos de CIMA (AEMPS) en cápsulas duras (Cometriq) y comprimidos recubiertos con película (Cabometyx, de Ipsen Pharma, y genéricos de Sun Pharmaceutical Industries); el estado de cada autorización figura en la tabla. Las autorizaciones registradas son monofármaco y la lista procede de los registros locales.
 
 <!-- review:begin es-lic-20261124b-cabozantinib-1 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "Cabozantinib se comercializa en España en cápsulas duras (Cometriq) y comprimidos recubiertos con película (Cabometyx), todos de Ipsen Pharma." Corregido: según CIMA (AEMPS), las tres autorizaciones de COMETRIQ cápsulas duras (113890004, 113890005, 113890006) están autorizadas pero no comercializadas; CABOMETYX está comercializado. Actualizado el 2026-11-25: se incorporan a los datos las autorizaciones de CIMA (AEMPS) posteriores a marzo de 2026 (incluidas importaciones paralelas) con el mismo criterio de recogida, y la frase anterior ya no coincidía con ellas. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Cabozantinib se comercializa en España en cápsulas duras (Cometriq) y comprimidos recubiertos con película (Cabometyx), todos de Ipsen Pharma." Corregido: según CIMA (AEMPS), las tres autorizaciones de COMETRIQ cápsulas duras (113890004, 113890005, 113890006) están autorizadas pero no comercializadas; CABOMETYX está comercializado. Actualizado el 2026-11-25: se incorporan a los datos las autorizaciones de CIMA (AEMPS) posteriores a marzo de 2026 (incluidas importaciones paralelas) con el mismo criterio de recogida, y la frase anterior ya no coincidía con ellas. Actualizado el 2026-12-01: se retiran las cifras o el estado de las autorizaciones escritos en el texto; el estado actual figura en el Resumen rápido y en la tabla. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124b-cabozantinib-1 -->
 
@@ -132,7 +132,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-25 | «se comercializa … en cápsulas duras (Cometriq)» → Cometriq autorizado pero no comercializado | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «se comercializa … en cápsulas duras (Cometriq)» → Cometriq autorizado pero no comercializado | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

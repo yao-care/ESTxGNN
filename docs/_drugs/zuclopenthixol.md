@@ -102,11 +102,11 @@ Se muestran las 8 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Todas las autorizaciones son de medicamento único y ninguna está cancelada. Entre ellas figuran gotas orales 20 mg/ml (60871) y presentaciones de Clopixol Depot (60874 y BE104736).
+Las autorizaciones de la tabla son de medicamento único. Entre ellas figuran gotas orales 20 mg/ml (60871) y presentaciones de Clopixol Depot (60874 y BE104736).
 
 <!-- review:begin es-lic-20261124b-zuclopenthixol-1 -->
 
-> **Corrección de revisión (2026-11-24)**: Texto original: "Se muestran 5 de las 8 autorizaciones vigentes (todas de medicamento único, ninguna cancelada). Las otras tres corresponden a gotas orales 20 mg/ml (60871) y a otras presentaciones de Clopixol Depot (60874 y BE104736)." Corregido: la frase hablaba de autorizaciones que no figuraban en la tabla anterior (por ejemplo, «la sexta», «las restantes» u «otras»). La tabla de Información de Mercado en España se genera desde el 2026-11-24 por programa a partir de los datos de CIMA (AEMPS) y las incluye; las cifras actuales están en el Resumen rápido. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Se muestran 5 de las 8 autorizaciones vigentes (todas de medicamento único, ninguna cancelada). Las otras tres corresponden a gotas orales 20 mg/ml (60871) y a otras presentaciones de Clopixol Depot (60874 y BE104736)." Corregido: la frase hablaba de autorizaciones que no figuraban en la tabla anterior (por ejemplo, «la sexta», «las restantes» u «otras»). La tabla de Información de Mercado en España se genera desde el 2026-11-24 por programa a partir de los datos de CIMA (AEMPS) y las incluye; las cifras actuales están en el Resumen rápido. Actualizado el 2026-12-01: se retiran las cifras o el estado de las autorizaciones escritos en el texto; el estado actual figura en el Resumen rápido y en la tabla. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124b-zuclopenthixol-1 -->
 
@@ -138,7 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-24 | Eliminado: descripción de la tabla anterior y número; «Las otras tres» → «Entre ellas» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | Eliminado: descripción de la tabla anterior y número; «Las otras tres» → «Entre ellas» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

@@ -72,7 +72,13 @@ Otras predicciones del modelo, con el mismo nivel de evidencia (L5) y recomendac
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Pegvaliase (traducción no oficial): «La pegvaliasa-pqpz es una enzima fenilalanina amoníaco liasa (PAL) pegilada que convierte la fenilalanina en amoníaco y ácido trans -cinámico. Sustituye la actividad deficiente de la enzima fenilalanina hidroxilasa (PAH) en pacientes con PKU y reduce las concentraciones sanguíneas de fenilalanina.» Texto original en inglés: "Pegvaliase-pqpz is a PEGylated phenylalanine ammonia lyase (PAL) enzyme that converts phenylalanine to ammonia and trans -cinnamic acid. It substitutes for the deficient phenylalanine hydroxylase (PAH) enzyme activity in patients with PKU and reduces blood phenylalanine concentrations." ([DailyMed: Palynziq (pegvaliase-pqpz) prescribing information, BioMarin Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c), versión del 2026-03-02; consultado el 2026-11-19). Según la información conocida, pegvaliasa es una fenilalanina amoníaco liasa pegilada que degrada la fenilalanina y está comercializada para la fenilcetonuria. No obstante, la indicación original no figura en los textos de autorización disponibles.
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Pegvaliase (traducción no oficial): «La pegvaliasa-pqpz es una enzima fenilalanina amoníaco liasa (PAL) pegilada que convierte la fenilalanina en amoníaco y ácido trans -cinámico. Sustituye la actividad deficiente de la enzima fenilalanina hidroxilasa (PAH) en pacientes con PKU y reduce las concentraciones sanguíneas de fenilalanina.» Texto original en inglés: "Pegvaliase-pqpz is a PEGylated phenylalanine ammonia lyase (PAL) enzyme that converts phenylalanine to ammonia and trans -cinnamic acid. It substitutes for the deficient phenylalanine hydroxylase (PAH) enzyme activity in patients with PKU and reduces blood phenylalanine concentrations." ([DailyMed: Palynziq (pegvaliase-pqpz) prescribing information, BioMarin Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c), versión del 2026-03-02; consultado el 2026-11-19). Según la información conocida, pegvaliasa es una fenilalanina amoníaco liasa pegilada que degrada la fenilalanina y se utiliza en la fenilcetonuria. No obstante, la indicación original no figura en los textos de autorización disponibles.
+
+<!-- review:begin es-lic-20261201s-pegvaliase-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Según la información conocida, pegvaliasa es una fenilalanina amoníaco liasa pegilada que degrada la fenilalanina y está comercializada para la fenilcetonuria." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-pegvaliase-1 -->
 
 **Los datos compilados no respaldan un vínculo mecanístico** entre esta enzima y la retinopatía diabética. El puntaje elevado (0,9917) es una predicción del modelo TxGNN (aprendizaje profundo) y no constituye evidencia clínica. Una hipótesis meramente especulativa sería que la alteración del metabolismo de aminoácidos influya en las vías vasculares o neurodegenerativas de la retina, pero no hay datos que la sustenten.
 
@@ -106,7 +112,13 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Titular de las tres autorizaciones: Biomarin International Limited (todas vigentes, de tipo monofármaco).
+Titular de las autorizaciones de la tabla: Biomarin International Limited (de tipo monofármaco).
+
+<!-- review:begin es-lic-20261201s-pegvaliase-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Titular de las tres autorizaciones: Biomarin International Limited (todas vigentes, de tipo monofármaco)." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-pegvaliase-2 -->
 
 ---
 
@@ -146,6 +158,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "y está comercializada en España con el nombre PALYNZIQ" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Palynziq (pegvaliase-pqpz) prescribing information, BioMarin Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c) |
+| 2026-12-01 | «comercializada para la fenilcetonuria» → se utiliza en la fenilcetonuria | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «las tres, todas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

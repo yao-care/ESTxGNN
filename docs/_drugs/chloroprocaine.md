@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Cloroprocaína es un anestésico local de tipo éster, comercializado en España en solución inyectable.
+Cloroprocaína es un anestésico local de tipo éster; en los datos de CIMA (AEMPS) consta en solución inyectable.
 El modelo TxGNN predice una asociación con **síndrome de la cola de caballo** (puntaje alto), pero la literatura la describe como una posible **complicación** de la anestesia neuroaxial y no como un tratamiento.
 No hay **ensayos clínicos** registrados y las **4 publicaciones** disponibles no respaldan un uso terapéutico.
+
+<!-- review:begin es-lic-20261201s-chloroprocaine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Cloroprocaína es un anestésico local de tipo éster, comercializado en España en solución inyectable." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-chloroprocaine-1 -->
 
 ## Resumen Rápido
 
@@ -109,6 +115,19 @@ La predicción se basa solo en el modelo (L5), sin ensayos clínicos, y la liter
 - Obtener las advertencias, contraindicaciones e indicaciones aprobadas del prospecto de AEMPS (pendiente, bloquea el cribado de seguridad).
 - Obtener datos del mecanismo de acción desde DrugBank.
 - Evaluar otras indicaciones predichas con mejor plausibilidad terapéutica.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado en solución inyectable» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

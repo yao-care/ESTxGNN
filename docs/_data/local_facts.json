@@ -21,11 +21,11 @@
   "items_current": 2397
  },
  "reviews": {
-  "records": 993,
-  "pages": 683,
-  "public_pages_with_records": 683,
+  "records": 1173,
+  "pages": 733,
+  "public_pages_with_records": 733,
   "by_action": {
-   "correct": 384,
+   "correct": 564,
    "mechanism": 609
   }
  },
@@ -49,7 +49,7 @@
    "l": "L5",
    "lt": 67,
    "lv": 50,
-   "r": 3,
+   "r": 4,
    "i": "acne (disease)"
   },
   {
@@ -58,7 +58,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 17,
-   "r": 1,
+   "r": 2,
    "i": "malignant cutaneous granular cell skin tumor"
   },
   {
@@ -123,7 +123,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "gastroduodenitis"
   },
   {
@@ -177,7 +177,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 2,
    "i": "insomnio"
   },
   {
@@ -220,6 +220,42 @@
  "no_current_more": 63,
  "most_reviewed": [
   {
+   "t": "Lomustine",
+   "u": "/drugs/lomustine/",
+   "l": "L4",
+   "lt": 1,
+   "lv": 0,
+   "r": 4,
+   "i": "linfosarcoma"
+  },
+  {
+   "t": "Methionine",
+   "u": "/drugs/methionine/",
+   "l": "L5",
+   "lt": 67,
+   "lv": 50,
+   "r": 4,
+   "i": "acne (disease)"
+  },
+  {
+   "t": "Pegvaliase",
+   "u": "/drugs/pegvaliase/",
+   "l": "L5",
+   "lt": 3,
+   "lv": 0,
+   "r": 4,
+   "i": "diabetic retinopathy"
+  },
+  {
+   "t": "Phenylbutazone",
+   "u": "/drugs/phenylbutazone/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 1,
+   "r": 4,
+   "i": "Síndrome de microftalmia colobomatosa-displasia rizomélica"
+  },
+  {
    "t": "Carbenoxolone",
    "u": "/drugs/carbenoxolone/",
    "l": "L5",
@@ -236,42 +272,6 @@
    "lv": 0,
    "r": 3,
    "i": "Retinopatía diabética no proliferativa grave"
-  },
-  {
-   "t": "Clindamycin",
-   "u": "/drugs/clindamycin/",
-   "l": "L5",
-   "lt": 16,
-   "lv": 13,
-   "r": 3,
-   "i": "Queratoconjuntivitis epitelial punteada"
-  },
-  {
-   "t": "Codeine",
-   "u": "/drugs/codeine/",
-   "l": "L5",
-   "lt": 6,
-   "lv": 4,
-   "r": 3,
-   "i": "Enfermedad de la cavidad nasal"
-  },
-  {
-   "t": "Denosumab",
-   "u": "/drugs/denosumab/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 18,
-   "r": 3,
-   "i": "Retinopatía diabética no proliferativa grave"
-  },
-  {
-   "t": "Desogestrel",
-   "u": "/drugs/desogestrel/",
-   "l": "L5",
-   "lt": 10,
-   "lv": 6,
-   "r": 3,
-   "i": "amenorrhea (disease)"
   }
  ],
  "example": {
@@ -285,198 +285,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Iloprost",
-   "u": "/drugs/iloprost/",
-   "s": "«Las cinco … están vigentes» → estado según la tabla (ILOPROST ZENTIVA 20 µg/ml suspendida)",
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "«las cuatro vigentes» → eliminado",
    "d": "2026-12-01"
   },
   {
-   "t": "Tipiracil",
-   "u": "/drugs/tipiracil/",
-   "s": "«(Lonsurf)» → Lonsurf y genéricos",
-   "d": "2026-11-25"
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "«las cuatro vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Siponimod",
-   "u": "/drugs/siponimod/",
-   "s": "«las tres» → todas",
-   "d": "2026-11-25"
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "«se comercializa dentro de Vosevi» → consta en CIMA dentro de Vosevi",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ramucirumab",
-   "u": "/drugs/ramucirumab/",
-   "s": "«Las cuatro» → todas",
-   "d": "2026-11-25"
+   "t": "Vincamine",
+   "u": "/drugs/vincamine/",
+   "s": "«comercializado como ANACERVIX» → consta en CIMA",
+   "d": "2026-12-01"
   },
   {
-   "t": "Prucalopride",
-   "u": "/drugs/prucalopride/",
-   "s": "«Ambas … titular Takeda» → todas; se añade Tarbis Farma",
-   "d": "2026-11-25"
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "«las cinco vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Polatuzumab Vedotin",
-   "u": "/drugs/polatuzumab-vedotin/",
-   "s": "«Ambas» → todas",
-   "d": "2026-11-25"
+   "t": "Turoctocog Alfa Pegol",
+   "u": "/drugs/turoctocog-alfa-pegol/",
+   "s": "«todas vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Paclitaxel",
-   "u": "/drugs/paclitaxel/",
-   "s": "Número de autorizaciones eliminado (ya no coincidía)",
-   "d": "2026-11-25"
+   "t": "Turoctocog Alfa",
+   "u": "/drugs/turoctocog-alfa/",
+   "s": "«las seis vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ofatumumab",
-   "u": "/drugs/ofatumumab/",
-   "s": "Singular → plural",
-   "d": "2026-11-25"
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "«las tres vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Modafinil",
-   "u": "/drugs/modafinil/",
-   "s": "Número de autorizaciones eliminado (la suma ya no cuadraba)",
-   "d": "2026-11-25"
+   "t": "Trastuzumab",
+   "u": "/drugs/trastuzumab/",
+   "s": "«17 vigentes» → sin cifra ni estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Lomitapide",
-   "u": "/drugs/lomitapide/",
-   "s": "«Las tres» → todas",
-   "d": "2026-11-25"
+   "t": "Tranylcypromine",
+   "u": "/drugs/tranylcypromine/",
+   "s": "«ambas vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ipilimumab",
-   "u": "/drugs/ipilimumab/",
-   "s": "«Las tres» → todas",
-   "d": "2026-11-25"
+   "t": "Trandolapril",
+   "u": "/drugs/trandolapril/",
+   "s": "«ambas vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Haloperidol",
-   "u": "/drugs/haloperidol/",
-   "s": "«Las cinco» → todas",
-   "d": "2026-11-25"
+   "t": "Tramazoline",
+   "u": "/drugs/tramazoline/",
+   "s": "«ambas vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Glecaprevir",
-   "u": "/drugs/glecaprevir/",
-   "s": "«Ambas» → todas",
-   "d": "2026-11-25"
+   "t": "Toremifene",
+   "u": "/drugs/toremifene/",
+   "s": "«ambas vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Efmoroctocog Alfa",
-   "u": "/drugs/efmoroctocog-alfa/",
-   "s": "Número de autorizaciones eliminado (ya no coincidía)",
-   "d": "2026-11-25"
+   "t": "Tolcapone",
+   "u": "/drugs/tolcapone/",
+   "s": "«ambas vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Avibactam",
-   "u": "/drugs/avibactam/",
-   "s": "«Ambas» → todas",
-   "d": "2026-11-25"
+   "t": "Tocofersolan",
+   "u": "/drugs/tocofersolan/",
+   "s": "«ambas vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Alectinib",
-   "u": "/drugs/alectinib/",
-   "s": "«Ambas» → todas (se añade una importación paralela)",
-   "d": "2026-11-25"
+   "t": "Tivozanib",
+   "u": "/drugs/tivozanib/",
+   "s": "«ambas vigentes» → solo titular",
+   "d": "2026-12-01"
   },
   {
-   "t": "Pertuzumab",
-   "u": "/drugs/pertuzumab/",
-   "s": "Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto",
-   "d": "2026-11-25"
+   "t": "Tildrakizumab",
+   "u": "/drugs/tildrakizumab/",
+   "s": "«las cuatro vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ivermectin",
-   "u": "/drugs/ivermectin/",
-   "s": "«Hay una sexta autorización…, para un total de 6» → «Entre las autorizaciones figura»",
-   "d": "2026-11-25"
+   "t": "Thiocolchicoside",
+   "u": "/drugs/thiocolchicoside/",
+   "s": "«comercializado en comprimidos» → consta en CIMA",
+   "d": "2026-12-01"
   },
   {
-   "t": "Insulin Aspart",
-   "u": "/drugs/insulin-aspart/",
-   "s": "Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto",
-   "d": "2026-11-25"
+   "t": "Tenofovir Alafenamide",
+   "u": "/drugs/tenofovir-alafenamide/",
+   "s": "«comercializado como Vemlidy» → consta en CIMA",
+   "d": "2026-12-01"
   },
   {
-   "t": "Cabozantinib",
-   "u": "/drugs/cabozantinib/",
-   "s": "«se comercializa … en cápsulas duras (Cometriq)» → Cometriq autorizado pero no comercializado",
-   "d": "2026-11-25"
+   "t": "Tenecteplase",
+   "u": "/drugs/tenecteplase/",
+   "s": "«las tres vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Oxytetracycline",
-   "u": "/drugs/oxytetracycline/",
-   "s": "«productos de un solo principio activo» → solo 1 es monofármaco; las demás son combinaciones",
-   "d": "2026-11-25"
+   "t": "Temoporfin",
+   "u": "/drugs/temoporfin/",
+   "s": "«las cuatro vigentes» → eliminado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Alanine",
-   "u": "/drugs/alanine/",
-   "s": "「Aclarar la composici」→「Aclarar la composici」",
-   "d": "2026-11-24"
+   "t": "Talc",
+   "u": "/drugs/talc/",
+   "s": "«Casen Recordati, autorización vigente» → eliminado; titulares en la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sertraline",
-   "u": "/drugs/sertraline/",
-   "s": "«al menos 20 … 16 vigentes y 4 canceladas» → sin cifras",
-   "d": "2026-11-24"
+   "t": "Sulthiame",
+   "u": "/drugs/sulthiame/",
+   "s": "«autorización vigente» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Prednisone",
-   "u": "/drugs/prednisone/",
-   "s": "«16 vigentes y 4 canceladas» → sin cifras",
-   "d": "2026-11-24"
+   "t": "Simoctocog Alfa",
+   "u": "/drugs/simoctocog-alfa/",
+   "s": "«8 vigentes; ninguna cancelada» → sin cifra ni estado",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Iloprost",
-   "u": "/drugs/iloprost/",
-   "s": "«Las cinco … están vigentes» → estado según la tabla (ILOPROST ZENTIVA 20 µg/ml suspendida)",
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "«las cuatro vigentes» → eliminado",
    "d": "2026-12-01"
   },
   {
-   "t": "Tipiracil",
-   "u": "/drugs/tipiracil/",
-   "s": "«(Lonsurf)» → Lonsurf y genéricos",
-   "d": "2026-11-25"
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "«las cuatro vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Siponimod",
-   "u": "/drugs/siponimod/",
-   "s": "«las tres» → todas",
-   "d": "2026-11-25"
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "«se comercializa dentro de Vosevi» → consta en CIMA dentro de Vosevi",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ramucirumab",
-   "u": "/drugs/ramucirumab/",
-   "s": "«Las cuatro» → todas",
-   "d": "2026-11-25"
+   "t": "Vincamine",
+   "u": "/drugs/vincamine/",
+   "s": "«comercializado como ANACERVIX» → consta en CIMA",
+   "d": "2026-12-01"
   },
   {
-   "t": "Prucalopride",
-   "u": "/drugs/prucalopride/",
-   "s": "«Ambas … titular Takeda» → todas; se añade Tarbis Farma",
-   "d": "2026-11-25"
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "«las cinco vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Polatuzumab Vedotin",
-   "u": "/drugs/polatuzumab-vedotin/",
-   "s": "«Ambas» → todas",
-   "d": "2026-11-25"
+   "t": "Turoctocog Alfa Pegol",
+   "u": "/drugs/turoctocog-alfa-pegol/",
+   "s": "«todas vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Paclitaxel",
-   "u": "/drugs/paclitaxel/",
-   "s": "Número de autorizaciones eliminado (ya no coincidía)",
-   "d": "2026-11-25"
+   "t": "Turoctocog Alfa",
+   "u": "/drugs/turoctocog-alfa/",
+   "s": "«las seis vigentes» → sin estado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ofatumumab",
-   "u": "/drugs/ofatumumab/",
-   "s": "Singular → plural",
-   "d": "2026-11-25"
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "«las tres vigentes» → sin estado",
+   "d": "2026-12-01"
   }
  ],
  "files": {

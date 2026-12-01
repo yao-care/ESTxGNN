@@ -105,11 +105,11 @@ Todas con nivel de evidencia L5, sin ensayos ni literatura, y recomendación Hol
 **Decisión: Hold**
 
 **Justificación:**
-La predicción se apoya únicamente en un puntaje alto del modelo, sin ensayos clínicos, literatura ni mecanismo plausible, y la única formulación que figura en CIMA para España (pomada bucal, autorización revocada) no tiene una relación evidente con una malformación congénita.
+La predicción se apoya únicamente en un puntaje alto del modelo, sin ensayos clínicos, literatura ni mecanismo plausible, y la formulación que figura en CIMA para España (pomada bucal) no tiene una relación evidente con una malformación congénita.
 
 <!-- review:begin es-lic-20261124c-carbenoxolone-1 -->
 
-> **Corrección de revisión (2026-11-24)**: Texto original: "la formulación disponible en España (pomada bucal)" Corregido: según CIMA (AEMPS), la única autorización con carbenoxolona (SANODIN 20 mg/g pomada bucal, 44352) está revocada; no hay ninguna formulación disponible. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+> **Corrección de revisión (2026-12-01)**: Texto original: "la formulación disponible en España (pomada bucal)" Corregido: según CIMA (AEMPS), la única autorización con carbenoxolona (SANODIN 20 mg/g pomada bucal, 44352) está revocada; no hay ninguna formulación disponible. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en España. Actualizado el 2026-12-01: se retiran las cifras o el estado de las autorizaciones escritos en el texto; el estado actual figura en el Resumen rápido y en la tabla. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124c-carbenoxolone-1 -->
 
@@ -130,7 +130,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Titular: Laboratorios Ern S.A. Autorización vigente, de tipo monofármaco" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL499915 (carbenoxolone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL499915) |
-| 2026-11-24 | «la formulación disponible en España» → la única autorización (pomada bucal) está revocada | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «la formulación disponible en España» → la única autorización (pomada bucal) está revocada | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

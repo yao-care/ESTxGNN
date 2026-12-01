@@ -84,7 +84,13 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Las tres autorizaciones (titular: Meiji Pharma Spain S.A.) figuran como canceladas; no hay autorizaciones vigentes.
+Titular de las autorizaciones de la tabla: Meiji Pharma Spain S.A.
+
+<!-- review:begin es-lic-20261201s-pinazepam-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Las tres autorizaciones (titular: Meiji Pharma Spain S.A.) figuran como canceladas; no hay autorizaciones vigentes." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-pinazepam-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -97,13 +103,32 @@ Como aspecto general de la clase, el potencial de dependencia y abuso de las ben
 **Decisión: Hold**
 
 **Justificación:**
-La predicción se apoya solo en plausibilidad mecanística de clase y en el puntaje del modelo, sin estudios que analicen directamente el insomnio. Además, no hay autorizaciones vigentes en España y faltan datos de seguridad.
+La predicción se apoya solo en plausibilidad mecanística de clase y en el puntaje del modelo, sin estudios que analicen directamente el insomnio. Además, faltan datos de seguridad.
+
+<!-- review:begin es-lic-20261201s-pinazepam-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Además, no hay autorizaciones vigentes en España y faltan datos de seguridad." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-pinazepam-2 -->
 
 **Para avanzar se necesita:**
 - Ensayos clínicos o literatura que estudien directamente el insomnio con pinazepam
 - Datos de seguridad del prospecto (advertencias y contraindicaciones)
 - Datos detallados del mecanismo de acción
 - Evaluación del perfil de dependencia y sedación residual frente a alternativas disponibles
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «tres canceladas; ninguna vigente» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «no hay vigentes» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

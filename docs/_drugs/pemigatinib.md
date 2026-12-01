@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Pemigatinib es un inhibidor selectivo de los receptores FGFR1-3 que se comercializa en España con tres autorizaciones vigentes; los datos compilados para este informe no incluyen el texto de su indicación aprobada.
+Pemigatinib es un inhibidor selectivo de los receptores FGFR1-3 que consta en los datos de CIMA (AEMPS) como PEMAZYRE comprimidos; los datos compilados para este informe no incluyen el texto de su indicación aprobada.
 El modelo TxGNN predice que podría ser efectivo para **neoplasia endocrina múltiple**, con un puntaje muy alto (0,9971).
 Sin embargo, actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección, por lo que se trata de una predicción puramente computacional.
+
+<!-- review:begin es-lic-20261201s-pemigatinib-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Pemigatinib es un inhibidor selectivo de los receptores FGFR1-3 que se comercializa en España con tres autorizaciones vigentes; los datos compilados para este informe no incluyen el texto de su indicación aprobada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-pemigatinib-1 -->
 
 ---
 
@@ -146,11 +152,12 @@ La predicción tiene un puntaje alto, pero carece de ensayos clínicos y literat
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Pemazyre (pemigatinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4) |
+| 2026-12-01 | «se comercializa con tres vigentes» → consta en CIMA (PEMAZYRE) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

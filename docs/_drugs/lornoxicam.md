@@ -77,7 +77,13 @@ Esta plausibilidad mecanística no equivale a evidencia de eficacia: ningún est
 
 ## Información de Mercado en España
 
-Según los datos locales, hay 7 autorizaciones, de las cuales 1 está vigente y 6 canceladas.
+Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla siguiente.
+
+<!-- review:begin es-lic-20261201s-lornoxicam-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Según los datos locales, hay 7 autorizaciones, de las cuales 1 está vigente y 6 canceladas." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-lornoxicam-1 -->
 
 <!-- licenses:begin -->
 
@@ -112,6 +118,18 @@ Aunque el mecanismo es plausible y existe un ensayo de Fase 2 completado, no hay
 - Datos de advertencias y contraindicaciones del prospecto
 - Datos detallados del mecanismo de acción
 - Plan de monitoreo de seguridad, en particular gastrointestinal, renal y cardiovascular, propio de los AINE
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «7; 1 vigente y 6 canceladas» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

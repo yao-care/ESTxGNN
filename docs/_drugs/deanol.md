@@ -39,8 +39,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Deanol (DMAE) es un fármaco que actualmente no está comercializado en España (solo constan autorizaciones canceladas), con presentación en solución oral (DENUBIL), cuya indicación aprobada no figura en los datos compilados para este informe.
+Deanol (DMAE) es un fármaco que consta en los datos de CIMA (AEMPS) con presentaciones en solución oral (DENUBIL) y en cápsula dura (MENTIS), cuya indicación aprobada no figura en los datos compilados para este informe.
 El modelo TxGNN predice que podría ser efectivo para **Insomnio**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección: el único apoyo es la predicción del modelo.
+
+<!-- review:begin es-lic-20261201s-deanol-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Deanol (DMAE) es un fármaco que actualmente no está comercializado en España (solo constan autorizaciones canceladas), con presentación en solución oral (DENUBIL), cuya indicación aprobada no figura en los datos compilados para este informe." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-deanol-1 -->
 
 ---
 
@@ -113,6 +119,19 @@ La predicción se apoya solo en el puntaje del modelo (nivel L5), sin ensayos cl
 - Obtener el mecanismo de acción desde DrugBank y analizar su vínculo con el insomnio, incluyendo si la modulación colinérgica podría empeorar el sueño.
 - Buscar ensayos clínicos y literatura sobre deanol en trastornos del sueño.
 - Evaluar la compatibilidad de la vía de administración (actualmente solo solución oral) con la nueva indicación.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «no comercializado; solo canceladas» → consta en CIMA (DENUBIL, MENTIS) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

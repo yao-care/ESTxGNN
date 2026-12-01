@@ -103,7 +103,13 @@ Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
-Existen 13 autorizaciones vigentes en total (todas de monofármaco), con formulaciones de perfusión, cápsulas, solución oral y colirios.
+Las autorizaciones son de monofármaco e incluyen formulaciones de perfusión, cápsulas, solución oral y colirios.
+
+<!-- review:begin es-lic-20261201s-cyclosporine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Existen 13 autorizaciones vigentes en total (todas de monofármaco), con formulaciones de perfusión, cápsulas, solución oral y colirios." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-cyclosporine-1 -->
 
 ---
 
@@ -135,6 +141,19 @@ No hay ensayos clínicos y la única publicación disponible trata del trasplant
 ### Nota sobre otras predicciones
 
 Las demás indicaciones predichas tienen evidencia más débil o nula. Destaca el **aneurisma cerebral** (nivel L3, Hold): hay pequeños estudios antiguos sobre prevención del vasoespasmo tras hemorragia subaracnoidea, pero un estudio preclínico de 2017 cuestiona el papel de los linfocitos T en la formación de aneurismas. El resto (síndrome de microftalmia colobomatosa-displasia rizomélica, eritrodermia ictiosiforme congénita, eritroblastosis fetal, síndrome de braquidactilia-sindactilia y prolapso de la glándula lagrimal) son solo predicciones del modelo (L5), sin mecanismo plausible y con recomendación Hold.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «13 vigentes» → sin cifra ni estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

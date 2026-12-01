@@ -85,7 +85,13 @@ La mayor parte de la evidencia procede de oncología. Allí la amenorrea aparece
 
 ## Información de Mercado en España
 
-Hay 2 autorizaciones vigentes y 1 cancelada. El texto de indicación aprobada no figura en los datos locales.
+Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla siguiente. El texto de indicación aprobada no figura en los datos locales.
+
+<!-- review:begin es-lic-20261201s-goserelin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Hay 2 autorizaciones vigentes y 1 cancelada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-goserelin-1 -->
 
 <!-- licenses:begin -->
 
@@ -121,6 +127,18 @@ Ningún estudio evalúa goserelina como tratamiento de la amenorrea. Los datos d
 - Revisar el prospecto de AEMPS para completar advertencias y contraindicaciones.
 - Datos de mecanismo de acción en DrugBank.
 - Evaluar la seguridad de la supresión estrogénica prolongada, como el efecto sobre la densidad ósea y los síntomas menopáusicos.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «2 vigentes y 1 cancelada» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

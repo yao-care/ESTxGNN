@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-Nefopam es un analgésico no opioide de acción central, comercializado en España en forma inyectable, cuyo texto de indicación aprobada no figura en los datos compilados para este informe.
+Nefopam es un analgésico no opioide de acción central que consta en los datos de CIMA (AEMPS) en forma inyectable, cuyo texto de indicación aprobada no figura en los datos compilados para este informe.
 La predicción principal del modelo TxGNN (craniostenosis con catarata) carece de todo respaldo, por lo que este informe se centra en la **Estenosis Espinal Lumbar**, la única predicción con literatura real (**4 publicaciones**, **ningún ensayo clínico registrado**).
+
+<!-- review:begin es-lic-20261201s-nefopam-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Nefopam es un analgésico no opioide de acción central, comercializado en España en forma inyectable, cuyo texto de indicación aprobada no figura en los datos compilados para este informe." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-nefopam-1 -->
 
 > **Nota sobre la selección de la indicación:** la predicción de mayor rango (*craniostenosis cataract*) y las otras ocho predicciones de catarata no tienen ensayos ni literatura y comparten un puntaje idéntico o casi idéntico, lo que sugiere una señal genérica del modelo TxGNN (deep learning), que puede reflejar similitudes aprendidas entre enfermedades relacionadas, no evidencia biológica. Por ello se presenta como candidata más relevante la estenosis espinal lumbar (rango 10), que sí cuenta con evidencia.
 
@@ -109,6 +115,19 @@ La estenosis espinal lumbar cuenta con dos estudios aleatorizados recientes sobr
 - Confirmar el diseño y los resultados de los estudios publicados (PMID 38068520, 41937571) y su relevancia clínica.
 - Aclarar que el uso propuesto es sintomático perioperatorio y no modificador de la enfermedad, y definir límites de dosis y selección de pacientes (p. ej., antecedentes convulsivos).
 - Descartar o desestimar formalmente las predicciones de catarata salvo que aparezca evidencia específica.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado en inyectable» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

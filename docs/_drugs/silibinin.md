@@ -39,9 +39,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-Silibinina es un compuesto derivado del cardo mariano (silimarina), comercializado en España en perfusión intravenosa y en cápsulas; los datos compilados no incluyen el texto de la indicación aprobada.
+Silibinina es un compuesto derivado del cardo mariano (silimarina) que consta en los datos de CIMA (AEMPS) en perfusión intravenosa y en cápsulas; los datos compilados no incluyen el texto de la indicación aprobada.
 El modelo TxGNN predice que podría ser efectivo para **hemoglobinopatía**, con **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección actualmente.
 Se trata únicamente de una predicción computacional.
+
+<!-- review:begin es-lic-20261201s-silibinin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Silibinina es un compuesto derivado del cardo mariano (silimarina), comercializado en España en perfusión intravenosa y en cápsulas;" Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-silibinin-1 -->
 
 ---
 
@@ -114,6 +120,19 @@ La predicción para hemoglobinopatía es solo computacional (nivel L5), sin ensa
 - Completar los datos del mecanismo de acción desde DrugBank
 - Realizar estudios preclínicos que evalúen un posible efecto en hemoglobinopatías, por ejemplo en sobrecarga de hierro
 - Valorar, como alternativa con más respaldo, la artritis reumatoide, donde un ensayo controlado aleatorizado con potencia adecuada podría ser el siguiente paso
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado en perfusión y cápsulas» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

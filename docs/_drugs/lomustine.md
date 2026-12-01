@@ -93,7 +93,13 @@ Los ensayos son de linfomas relacionados (no específicamente linfosarcoma) y ca
 
 ## Información de Mercado en España
 
-La lomustina figura en España con una única autorización, actualmente cancelada, sin ninguna autorización vigente.
+En los datos de CIMA (AEMPS), la lomustina consta como BELUSTINE cápsulas; las cifras y el estado actuales figuran en el Resumen rápido y en la tabla siguiente.
+
+<!-- review:begin es-lic-20261201s-lomustine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La lomustina figura en España con una única autorización, actualmente cancelada, sin ninguna autorización vigente." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-lomustine-1 -->
 
 <!-- licenses:begin -->
 
@@ -104,6 +110,12 @@ La lomustina figura en España con una única autorización, actualmente cancela
 Se muestra la única autorización con este principio activo en los datos de CIMA (AEMPS).
 
 <!-- licenses:end -->
+
+<!-- review:begin es-lic-20261201s-lomustine-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Además, no hay autorizaciones vigentes en España." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-lomustine-2 -->
 
 ## Citotoxicidad
 
@@ -127,24 +139,33 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 **Decisión: Hold**
 
 **Justificación:**
-El único estudio que aborda directamente el linfosarcoma es preclínico en ratones; los ensayos clínicos disponibles son pequeños, de fase 2 y con regímenes combinados, por lo que no puede aislarse el efecto de la lomustina. Además, no hay autorizaciones vigentes en España.
+El único estudio que aborda directamente el linfosarcoma es preclínico en ratones; los ensayos clínicos disponibles son pequeños, de fase 2 y con regímenes combinados, por lo que no puede aislarse el efecto de la lomustina.
 
 **Para avanzar se necesita:**
 - Estudios clínicos en humanos que evalúen la lomustina específicamente en linfosarcoma o en linfomas comparables, idealmente con diseño que permita aislar su contribución.
 - Datos detallados del mecanismo de acción.
 - Advertencias y contraindicaciones del prospecto oficial (AEMPS).
 - Plan de monitoreo hematológico, hepático, renal y pulmonar, y revisión de las interacciones de gravedad mayor.
-- Análisis de viabilidad regulatoria, dado que la única autorización en España está cancelada.
+- Análisis de viabilidad regulatoria en España.
+
+<!-- review:begin es-lic-20261201s-lomustine-3 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Análisis de viabilidad regulatoria, dado que la única autorización en España está cancelada." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-lomustine-3 -->
 
 <!-- review:begin log -->
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Gleostine (lomustine) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3529fe2f-3c23-4862-bb20-b48026957082) |
+| 2026-12-01 | «única, cancelada; ninguna vigente» → consta BELUSTINE y remite a la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «no hay vigentes» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «dado que la única está cancelada» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

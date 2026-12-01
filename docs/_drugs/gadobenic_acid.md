@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-El ácido gadobénico (gadobenato de dimeglumina) es un agente de contraste a base de gadolinio utilizado en diagnóstico por resonancia magnética (RM), comercializado en España como MULTIHANCE.
+El ácido gadobénico (gadobenato de dimeglumina) es un agente de contraste a base de gadolinio utilizado en diagnóstico por resonancia magnética (RM), que consta en los datos de CIMA (AEMPS) como MULTIHANCE.
 El modelo TxGNN predice que podría ser efectivo para **osteoartritis**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección, por lo que se trata únicamente de una predicción computacional.
+
+<!-- review:begin es-lic-20261201s-gadobenic_acid-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "El ácido gadobénico (gadobenato de dimeglumina) es un agente de contraste a base de gadolinio utilizado en diagnóstico por resonancia magnética (RM), comercializado en España como MULTIHANCE." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-gadobenic_acid-1 -->
 
 ## Resumen Rápido
 
@@ -82,11 +88,11 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Ambas autorizaciones corresponden a Bracco Imaging S.P.A.; 71048 (MULTIHANCE en jeringa precargada) está suspendida.
+Las autorizaciones de la tabla corresponden a Bracco Imaging S.P.A.; el estado de cada una figura en la tabla.
 
 <!-- review:begin es-lic-20261124-gadobenic_acid-1 -->
 
-> **Corrección de revisión (2026-11-24)**: Texto original: "Ambas autorizaciones corresponden a Bracco Imaging S.P.A. y están vigentes." Corregido: según CIMA (AEMPS), la autorización 71048 (MULTIHANCE 529 mg/ml solución inyectable en jeringa precargada) figura como suspendida. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Ambas autorizaciones corresponden a Bracco Imaging S.P.A. y están vigentes." Corregido: según CIMA (AEMPS), la autorización 71048 (MULTIHANCE 529 mg/ml solución inyectable en jeringa precargada) figura como suspendida. Actualizado el 2026-12-01: se retiran las cifras o el estado de las autorizaciones escritos en el texto; el estado actual figura en el Resumen rápido y en la tabla. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124-gadobenic_acid-1 -->
 
@@ -121,7 +127,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-24 | «ambas vigentes» → 71048 suspendida | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «ambas vigentes» → 71048 suspendida | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «comercializado como MULTIHANCE» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

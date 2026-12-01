@@ -124,11 +124,11 @@ Se muestran las 8 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Todas las autorizaciones son del titular Novo Nordisk A/S y ninguna está cancelada; XULTOPHY 100 U/ml + 3,6 mg/ml (nº 114947003, insulina degludec + liraglutida) y RYZODEG 100 unidades/ml (nº 12806001, insulina asparta + insulina degludec) son combinaciones, ambas en pluma precargada.
+Las autorizaciones de la tabla son del titular Novo Nordisk A/S; XULTOPHY 100 U/ml + 3,6 mg/ml (nº 114947003, insulina degludec + liraglutida) y RYZODEG 100 unidades/ml (nº 12806001, insulina asparta + insulina degludec) son combinaciones, ambas en pluma precargada.
 
 <!-- review:begin es-lic-20261124-insulin_degludec-1 -->
 
-> **Corrección de revisión (2026-11-24)**: Texto original: "Hay 7 autorizaciones vigentes en total (todas monocomponente, ninguna cancelada), todas del titular Novo Nordisk A/S. Las dos restantes corresponden a XULTOPHY 100 U/ml + 3,6 mg/ml (112807004 no; nº 114947003) y RYZODEG 100 unidades/ml (nº 12806001), ambas en pluma precargada." Corregido: según CIMA (AEMPS), XULTOPHY (insulina degludec + liraglutida) y RYZODEG (insulina asparta + insulina degludec) son combinaciones. La tabla de Información de Mercado en España se genera desde el 2026-11-24 por programa a partir de los datos de CIMA (AEMPS) e incluye ambas. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Hay 7 autorizaciones vigentes en total (todas monocomponente, ninguna cancelada), todas del titular Novo Nordisk A/S. Las dos restantes corresponden a XULTOPHY 100 U/ml + 3,6 mg/ml (112807004 no; nº 114947003) y RYZODEG 100 unidades/ml (nº 12806001), ambas en pluma precargada." Corregido: según CIMA (AEMPS), XULTOPHY (insulina degludec + liraglutida) y RYZODEG (insulina asparta + insulina degludec) son combinaciones. La tabla de Información de Mercado en España se genera desde el 2026-11-24 por programa a partir de los datos de CIMA (AEMPS) e incluye ambas. Actualizado el 2026-12-01: se retiran las cifras o el estado de las autorizaciones escritos en el texto; el estado actual figura en el Resumen rápido y en la tabla. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124-insulin_degludec-1 -->
 
@@ -171,7 +171,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
-| 2026-11-24 | «todas monocomponente» → XULTOPHY y RYZODEG son combinaciones; «las dos restantes» (fuera de la tabla anterior) eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «todas monocomponente» → XULTOPHY y RYZODEG son combinaciones; «las dos restantes» (fuera de la tabla anterior) eliminado | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

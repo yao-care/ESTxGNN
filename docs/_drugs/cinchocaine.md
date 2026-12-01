@@ -55,7 +55,13 @@ El modelo TxGNN predice que podría ser efectiva para **bronquitis**, aunque act
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrado para este fármaco. Según la información conocida, la cinchocaína es un anestésico local de tipo amida que bloquea los canales de sodio dependientes de voltaje, lo que reduce la transmisión de señales nerviosas de dolor y picor. En la pomada rectal comercializada se asocia a un uso sintomático (alivio local de dolor, picor e irritación).
+Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrado para este fármaco. Según la información conocida, la cinchocaína es un anestésico local de tipo amida que bloquea los canales de sodio dependientes de voltaje, lo que reduce la transmisión de señales nerviosas de dolor y picor. En la pomada rectal que consta en los datos de CIMA (AEMPS) se asocia a un uso sintomático (alivio local de dolor, picor e irritación).
+
+<!-- review:begin es-lic-20261201s-cinchocaine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "En la pomada rectal comercializada se asocia a un uso sintomático (alivio local de dolor, picor e irritación)." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-cinchocaine-1 -->
 
 Desde el punto de vista teórico, un efecto anestésico tópico o inhalado podría suprimir el reflejo de la tos o la actividad sensorial de las vías respiratorias, lo que explicaría una cierta cercanía con la bronquitis. Sin embargo, esta relación es especulativa: no existen estudios clínicos ni literatura que respalden el uso en bronquitis, y el vínculo descansa exclusivamente en la puntuación del modelo TxGNN (deep learning) (0.9977), que puede reflejar similitudes aprendidas por el modelo entre enfermedades relacionadas, no evidencia biológica.
 
@@ -113,8 +119,28 @@ La predicción para bronquitis (y para el resto de indicaciones predichas) se ap
 - Obtener y analizar el prospecto de la AEMPS (advertencias, contraindicaciones e indicación autorizada), un paso bloqueante para el cribado de seguridad.
 - Completar los datos del mecanismo de acción desde DrugBank para analizar el vínculo mecanístico.
 - Realizar una revisión sistemática de literatura y de registros de ensayos que busque evidencia preclínica o clínica en bronquitis.
-- Evaluar la compatibilidad de vías de administración, ya que la formulación comercializada es rectal y no es adecuada para una indicación respiratoria.
+- Evaluar la compatibilidad de vías de administración, ya que la formulación que consta en los datos de CIMA (AEMPS) es rectal y no es adecuada para una indicación respiratoria.
 - Si se desea explorar alguna alternativa, priorizar indicaciones dermatológicas tópicas (como el acné queloideo) con estudios preclínicos o piloto de alivio sintomático.
+
+<!-- review:begin es-lic-20261201s-cinchocaine-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Evaluar la compatibilidad de vías de administración, ya que la formulación comercializada es rectal y no es adecuada para una indicación respiratoria." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201s-cinchocaine-2 -->
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «pomada rectal comercializada» → que consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «formulación comercializada» → que consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

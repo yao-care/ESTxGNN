@@ -87,11 +87,11 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
-Las autorizaciones son de Farmasierra Laboratorios S.L., salvo DEXABIOX (Horus Pharma), y están vigentes; solo TERRAMICINA pomada oftálmica es de un solo principio activo, y las demás son combinaciones con polimixina B, hidrocortisona o dexametasona.
+Las autorizaciones son de Farmasierra Laboratorios S.L., salvo DEXABIOX (Horus Pharma); solo TERRAMICINA pomada oftálmica es de un solo principio activo, y las demás son combinaciones con polimixina B, hidrocortisona o dexametasona.
 
 <!-- review:begin es-lic-20261124-oxytetracycline-1 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "Las cuatro autorizaciones son de Farmasierra Laboratorios S.L., están vigentes y corresponden a productos de un solo principio activo, según los datos compilados." Corregido: según CIMA (AEMPS), TERRAMICINA POMADA TOPICA (oxitetraciclina + polimixina B), TERRACORTRIL POMADA TOPICA (hidrocortisona + oxitetraciclina) y TERRACORTRIL POMADA ESTERIL OTICO-OFTALMICA (hidrocortisona + oxitetraciclina + polimixina B) son combinaciones. Actualizado el 2026-11-25: se incorporan a los datos las autorizaciones de CIMA (AEMPS) posteriores a marzo de 2026 (incluidas importaciones paralelas) con el mismo criterio de recogida, y la frase anterior ya no coincidía con ellas. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Las cuatro autorizaciones son de Farmasierra Laboratorios S.L., están vigentes y corresponden a productos de un solo principio activo, según los datos compilados." Corregido: según CIMA (AEMPS), TERRAMICINA POMADA TOPICA (oxitetraciclina + polimixina B), TERRACORTRIL POMADA TOPICA (hidrocortisona + oxitetraciclina) y TERRACORTRIL POMADA ESTERIL OTICO-OFTALMICA (hidrocortisona + oxitetraciclina + polimixina B) son combinaciones. Actualizado el 2026-11-25: se incorporan a los datos las autorizaciones de CIMA (AEMPS) posteriores a marzo de 2026 (incluidas importaciones paralelas) con el mismo criterio de recogida, y la frase anterior ya no coincidía con ellas. Actualizado el 2026-12-01: se retiran las cifras o el estado de las autorizaciones escritos en el texto; el estado actual figura en el Resumen rápido y en la tabla. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124-oxytetracycline-1 -->
 
@@ -130,7 +130,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1517 (oxytetracycline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1517) |
-| 2026-11-25 | «productos de un solo principio activo» → solo 1 es monofármaco; las demás son combinaciones | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «productos de un solo principio activo» → solo 1 es monofármaco; las demás son combinaciones | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 
