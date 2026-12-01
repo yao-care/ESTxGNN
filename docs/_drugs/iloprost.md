@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 405
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Iloprost: nueva indicación predicha, Hipotricosis simple del cuero cabelludo (nivel de evidencia L5). Indicación original: Hipertensión arterial pulmonar"
 monitor_inn: "ILOPROST"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "pulmonary arteriovenous malformation (disease)", "diffuse alopecia areata"]
@@ -50,8 +50,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Hipotricosis simple del cuero cabelludo |
 | Puntaje de Predicción TxGNN | 0,9945 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 5; autorizadas no comercializadas: 1) |
-| Número de Autorizaciones | 5 (comercializadas: 4) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 3 de 5; autorizadas no comercializadas: 1; revocadas o suspendidas: 1) |
+| Número de Autorizaciones | 5 (comercializadas: 3) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -76,11 +76,11 @@ Actualmente no hay literatura relacionada disponible.
 
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
-| 86227 | ILOPROST ZENTIVA 20 MICROGRAMOS/ML SOLUCION PARA INHALACION POR NEBULIZADOR | SOLUCIÓN PARA INHALACIÓN POR NEBULIZADOR | Zentiva K.S. | Comercializada |
 | 61596 | ILOMEDIN 50 MICROGRAMOS/0,5 ML, CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Bayer Hispania S.L. | Comercializada |
 | 86242 | ILOPROST RAFARM 10 MICROGRAMOS/ML SOLUCION PARA INHALACION POR NEBULIZADOR | SOLUCIÓN PARA INHALACIÓN POR NEBULIZADOR | Rafarm S.A. | Comercializada |
 | 86226 | ILOPROST ZENTIVA 10 MICROGRAMOS/ML SOLUCION PARA INHALACION POR NEBULIZADOR | SOLUCIÓN PARA INHALACIÓN POR NEBULIZADOR | Zentiva K.S. | Comercializada |
 | 03255004 | VENTAVIS 10 microgramos/ml SOLUCION PARA INHALACION POR NEBULIZADOR | SOLUCIÓN PARA INHALACIÓN POR NEBULIZADOR | Bayer Ag | Autorizada, no comercializada |
+| 86227 | ILOPROST ZENTIVA 20 MICROGRAMOS/ML SOLUCION PARA INHALACION POR NEBULIZADOR | SOLUCIÓN PARA INHALACIÓN POR NEBULIZADOR | Zentiva K.S. | Suspendida |
 
 Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

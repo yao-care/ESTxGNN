@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 568
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "NINTEDANIB"
 predicted_indications: ["dermatofibrosarcoma protuberans", "liposarcoma", "ovarian myxoid liposarcoma"]
 description: "Nintedanib: nueva indicación predicha, Dermatofibrosarcoma protuberans (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -50,7 +50,7 @@ pero actualmente solo hay **0 ensayos clínicos** y **1 publicación** (una revi
 | Nueva Indicación Predicha | Dermatofibrosarcoma protuberans |
 | Puntaje de Predicción TxGNN | 0.9915 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 17; autorizadas no comercializadas: 3) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 18; autorizadas no comercializadas: 2) |
 | Número de Autorizaciones | al menos 20 |
 | Decisión Recomendada | Hold |
 

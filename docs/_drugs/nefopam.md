@@ -5,10 +5,10 @@ parent: Solo predicción del modelo (L5)
 nav_order: 557
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "NEFOPAM"
 predicted_indications: ["craniostenosis cataract", "immature cataract", "mature cataract", "diabetes mellitus type 2 associated cataract", "tetanic cataract", "nuclear senile cataract", "cortical cataract", "senile cataract", "diabetic cataract", "lumbar spinal stenosis"]
-description: "Nefopam: nueva indicación predicha, Craniostenosis cataract (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0; autorizadas no comercializadas: 1)"
+description: "Nefopam: nueva indicación predicha, Craniostenosis cataract (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
 # Nefopam
@@ -51,8 +51,8 @@ La predicción principal del modelo TxGNN (craniostenosis con catarata) carece d
 | Nueva Indicación Predicha | Craniostenosis cataract |
 | Puntaje de Predicción TxGNN | 0.9998 |
 | Nivel de Evidencia | L5 (conservador; ver justificación) |
-| Estado de Mercado en España | Autorizado pero no comercializado (registros: 1) |
-| Número de Autorizaciones | 1 (comercializadas: 0) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 1 de 1) |
+| Número de Autorizaciones | 1 (comercializadas: 1) |
 | Decisión Recomendada | Hold (mantener en espera; pregunta de investigación) |
 
 Para las predicciones de catarata (puntajes entre 0,9997 y 0,9998), el nivel de evidencia es L5 y la decisión es Hold.
@@ -84,7 +84,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
-| 90988 | NEPHODOL 20 MG/2 ML SOLUCIÓN INYECTABLE EFG | SOLUCIÓN INYECTABLE | Altan Pharmaceuticals S.A. | Autorizada, no comercializada |
+| 90988 | NEPHODOL 20 MG/2 ML SOLUCIÓN INYECTABLE EFG | SOLUCIÓN INYECTABLE | Altan Pharmaceuticals S.A. | Comercializada |
 
 Se muestra la única autorización con este principio activo en los datos de CIMA (AEMPS).
 

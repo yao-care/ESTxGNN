@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 616
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Pegfilgrastim: nueva indicación predicha, Retinopatía diabética no proliferativa grave (nivel de evidencia L5). Indicación original: No disponible en los datos de las autorizaciones de AEMPS"
 monitor_inn: "PEGFILGRASTIM"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
@@ -52,8 +52,8 @@ Actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dir
 | Nueva Indicación Predicha | Retinopatía diabética no proliferativa grave |
 | Puntaje de Predicción TxGNN | 0,9989 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 6 de 10; autorizadas no comercializadas: 3; revocadas o suspendidas: 1) |
-| Número de Autorizaciones | 10 (comercializadas: 6) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 6 de 11; autorizadas no comercializadas: 4; revocadas o suspendidas: 1) |
+| Número de Autorizaciones | 11 (comercializadas: 6) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -95,9 +95,9 @@ Actualmente no hay literatura relacionada disponible.
 | 02227001 | NEULASTA 6 mg SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE EN JERINGA PRECARGADA | Amgen Europe B.V. | Autorizada, no comercializada |
 | 1221632001 | STIMUFEND 6 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA | SOLUCIÓN INYECTABLE EN JERINGA PRECARGADA | Fresenius Kabi Deutschland Gmbh | Autorizada, no comercializada |
 | 1201486001 | NYVEPRIA 6 mg SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE EN JERINGA PRECARGADA | Pfizer Europe Ma Eeig | Autorizada, no comercializada |
-| 02227003 | NEULASTA 6 mg SOLUCION INYECTABLE EN PLUMA PRECARGADA | SOLUCIÓN INYECTABLE EN PLUMA PRECARGADA | Amgen Europe B.V. | Revocada |
+| 1262051001 | NYLASPEG 6 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA | SOLUCIÓN INYECTABLE | Qilu Pharma Spain S.L. | Autorizada, no comercializada |
 
-Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+Se muestran 10 de 11 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
 

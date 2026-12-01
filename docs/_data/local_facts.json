@@ -13,12 +13,12 @@
  "licence_snapshot": "es_licenses.json.gz",
  "licence": {
   "drugs_with_data": 675,
-  "drugs_with_current": 598,
-  "drugs_none_current": 77,
+  "drugs_with_current": 600,
+  "drugs_none_current": 75,
   "drugs_without_data": 184,
   "drugs_partial": 0,
-  "items_total": 3742,
-  "items_current": 2394
+  "items_total": 3747,
+  "items_current": 2397
  },
  "reviews": {
   "records": 993,
@@ -39,7 +39,7 @@
    "u": "/drugs/ethinylestradiol/",
    "l": "L5",
    "lt": 239,
-   "lv": 144,
+   "lv": 143,
    "r": 0,
    "i": "Zinc plasmático elevado"
   },
@@ -217,7 +217,7 @@
    "i": "Retinopatía diabética no proliferativa grave"
   }
  ],
- "no_current_more": 65,
+ "no_current_more": 63,
  "most_reviewed": [
   {
    "t": "Carbenoxolone",
@@ -502,7 +502,7 @@
   },
   "L5": {
    "n": 708,
-   "current": 637
+   "current": 639
   }
  },
  "cross": {

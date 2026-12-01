@@ -5,10 +5,10 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 697
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "RIBOCICLIB"
 predicted_indications: ["myeloid leukemia", "thrombocytopenia", "marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets"]
-description: "Ribociclib: nueva indicación predicha, Leucemia mieloide (myeloid leukemia) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)"
+description: "Ribociclib: nueva indicación predicha, Leucemia mieloide (myeloid leukemia) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 4 (comercializadas: 3; autorizadas no comercializadas: 1)"
 ---
 
 # Ribociclib
@@ -49,8 +49,8 @@ El modelo TxGNN predice que podría ser efectivo para **leucemia mieloide**, per
 | Nueva Indicación Predicha | Leucemia mieloide (myeloid leukemia) |
 | Puntaje de Predicción TxGNN | 0.9935 |
 | Nivel de Evidencia | L4 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 3 de 3) |
-| Número de Autorizaciones | 3 (comercializadas: 3) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 3 de 4; autorizadas no comercializadas: 1) |
+| Número de Autorizaciones | 4 (comercializadas: 3) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -82,8 +82,9 @@ Nota: una segunda referencia recuperada (PMID 41641105, caso de adenocarcinoma v
 | 1171221005IP | KISQALI 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Novartis Europharm Limited | Comercializada |
 | 1171221001IP1 | KISQALI 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Novartis Europharm Limited | Comercializada |
 | 1171221001 | KISQALI 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Novartis Europharm Limited | Comercializada |
+| 1171221001IP2 | KISQALI 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Novartis Europharm Limited | Autorizada, no comercializada |
 
-Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
 

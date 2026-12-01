@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 117
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Bromazepam: nueva indicación predicha, Trastorno de migraña (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "bromazepam"
 predicted_indications: ["migraine disorder"]
@@ -50,7 +50,7 @@ pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden
 | Nueva Indicación Predicha | Trastorno de migraña |
 | Puntaje de Predicción TxGNN | 0,9906 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 8 de 13; autorizadas no comercializadas: 1; revocadas o suspendidas: 4) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 8 de 13; revocadas o suspendidas: 5) |
 | Número de Autorizaciones | 13 (comercializadas: 8) |
 | Decisión Recomendada | Hold |
 
@@ -90,8 +90,8 @@ Actualmente no hay literatura relacionada disponible.
 | 73321 | BROMAZEPAM KERN PHARMA 3 mg CAPSULAS EFG | CÁPSULA DURA | Kern Pharma S.L. | Comercializada |
 | 53560 | LEXATIN 1,5 mg CAPSULAS DURAS | CÁPSULA DURA | Cheplapharm Arzneimittel Gmbh | Comercializada |
 | 73319 | BROMAZEPAM PENSA 3 mg CAPSULAS EFG | CÁPSULA DURA | Towa Pharmaceutical S.A. | Comercializada |
-| 79660 | BROMAZEPAM TARBIS 6 MG CAPSULAS DURAS EFG | CÁPSULA DURA | Tarbis Farma S.L. | Autorizada, no comercializada |
 | 73324 | BROMAZEPAM PENSA 1,5 mg CAPSULAS EFG | CÁPSULA DURA | Towa Pharmaceutical S.A. | Suspendida |
+| 79661 | BROMAZEPAM TARBIS 1,5 MG CAPSULAS DURAS EFG | CÁPSULA DURA | Tarbis Farma S.L. | Revocada |
 
 Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

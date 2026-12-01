@@ -583,7 +583,7 @@
     "u": "/drugs/brentuximab-vedotin/",
     "l": "L3",
     "i": "follicular lymphoma",
-    "lt": 2,
+    "lt": 3,
     "lv": 1,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
@@ -1013,7 +1013,7 @@
     "l": "L4",
     "i": "Ictus",
     "lt": 10,
-    "lv": 7,
+    "lv": 8,
     "r": 2,
     "rs": "Eliminado: \"Se listan 5 de las 9 autorizaciones vigentes (todas de principio activo único)\"",
     "x": 0
@@ -1309,7 +1309,7 @@
     "u": "/drugs/ribociclib/",
     "l": "L4",
     "i": "Leucemia mieloide",
-    "lt": 3,
+    "lt": 4,
     "lv": 3,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
@@ -1417,8 +1417,8 @@
   "by_level": {
    "L5": 708
   },
-  "with_current": 637,
-  "none_current": 70,
+  "with_current": 639,
+  "none_current": 68,
   "without_data": 146,
   "with_reviews": 583,
   "rows": [
@@ -1428,7 +1428,7 @@
     "l": "L5",
     "i": "Zinc plasmático elevado",
     "lt": 239,
-    "lv": 144,
+    "lv": 143,
     "r": 0,
     "rs": "",
     "x": 0
@@ -1442,6 +1442,17 @@
     "lv": 50,
     "r": 3,
     "rs": "«La lista puede considerarse completa (1 autorización)…» → la mayoría son soluciones y emulsiones para…",
+    "x": 0
+   },
+   {
+    "t": "Lamotrigine",
+    "u": "/drugs/lamotrigine/",
+    "l": "L5",
+    "i": "Neoplasia del nervio trigémino",
+    "lt": 0,
+    "lv": 20,
+    "r": 2,
+    "rs": "«5 de las 20 autorizaciones vigentes» eliminado (lista parcial; se conserva el resto)",
     "x": 0
    },
    {
@@ -1464,17 +1475,6 @@
     "lv": 19,
     "r": 2,
     "rs": "Eliminado: \"Se registran 20 autorizaciones vigentes, todas de fármaco único (sin combinaciones) y ninguna…",
-    "x": 0
-   },
-   {
-    "t": "Lamotrigine",
-    "u": "/drugs/lamotrigine/",
-    "l": "L5",
-    "i": "Neoplasia del nervio trigémino",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "«5 de las 20 autorizaciones vigentes» eliminado (lista parcial; se conserva el resto)",
     "x": 0
    },
    {
@@ -1519,6 +1519,17 @@
     "lv": 18,
     "r": 1,
     "rs": "Eliminado: \"Se listan 5 de las 20 autorizaciones vigentes (todas de monofármaco, ninguna cancelada):\"",
+    "x": 0
+   },
+   {
+    "t": "Nintedanib",
+    "u": "/drugs/nintedanib/",
+    "l": "L5",
+    "i": "dermatofibrosarcoma protuberans",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "«5 de las 20 autorizaciones vigentes» eliminado (lista parcial; se conserva el resto)",
     "x": 0
    },
    {
@@ -1618,17 +1629,6 @@
     "lv": 17,
     "r": 2,
     "rs": "Eliminado: \"Se registran 20 autorizaciones vigentes (todas de principio activo único, ninguna cancelada)\"",
-    "x": 0
-   },
-   {
-    "t": "Nintedanib",
-    "u": "/drugs/nintedanib/",
-    "l": "L5",
-    "i": "dermatofibrosarcoma protuberans",
-    "lt": 0,
-    "lv": 17,
-    "r": 2,
-    "rs": "«5 de las 20 autorizaciones vigentes» eliminado (lista parcial; se conserva el resto)",
     "x": 0
    },
    {
@@ -2215,17 +2215,6 @@
     "x": 0
    },
    {
-    "t": "Esomeprazole",
-    "u": "/drugs/esomeprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 0,
-    "lv": 13,
-    "r": 1,
-    "rs": "Eliminado: \"Hay 20 autorizaciones vigentes, todas de medicamentos con esomeprazol como único principio activo\"",
-    "x": 0
-   },
-   {
     "t": "Etanercept",
     "u": "/drugs/etanercept/",
     "l": "L5",
@@ -2476,6 +2465,17 @@
     "lv": 12,
     "r": 2,
     "rs": "«Entre las demás» → «Entre las autorizaciones»",
+    "x": 0
+   },
+   {
+    "t": "Esomeprazole",
+    "u": "/drugs/esomeprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 0,
+    "lv": 12,
+    "r": 1,
+    "rs": "Eliminado: \"Hay 20 autorizaciones vigentes, todas de medicamentos con esomeprazol como único principio activo\"",
     "x": 0
    },
    {
@@ -3128,17 +3128,6 @@
     "x": 0
    },
    {
-    "t": "Doxycycline",
-    "u": "/drugs/doxycycline/",
-    "l": "L5",
-    "i": "Queratoconjuntivitis epitelial punctata",
-    "lt": 14,
-    "lv": 9,
-    "r": 2,
-    "rs": "Eliminado: \"El estado de mercado es \"Comercializado\", con 14 autorizaciones vigentes (14 de producto único, 0…",
-    "x": 0
-   },
-   {
     "t": "Duloxetine",
     "u": "/drugs/duloxetine/",
     "l": "L5",
@@ -3271,6 +3260,17 @@
     "x": 0
    },
    {
+    "t": "Ranibizumab",
+    "u": "/drugs/ranibizumab/",
+    "l": "L5",
+    "i": "diabetes mellitus type 2 associated cataract",
+    "lt": 16,
+    "lv": 9,
+    "r": 2,
+    "rs": "Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto",
+    "x": 0
+   },
+   {
     "t": "Rivaroxaban",
     "u": "/drugs/rivaroxaban/",
     "l": "L5",
@@ -3356,6 +3356,17 @@
     "lv": 8,
     "r": 2,
     "rs": "Eliminado: \"Se listan 5 de las 9 autorizaciones vigentes (todas de Pfizer S.L.; los textos de indicación…",
+    "x": 0
+   },
+   {
+    "t": "Doxycycline",
+    "u": "/drugs/doxycycline/",
+    "l": "L5",
+    "i": "Queratoconjuntivitis epitelial punctata",
+    "lt": 14,
+    "lv": 8,
+    "r": 2,
+    "rs": "Eliminado: \"El estado de mercado es \"Comercializado\", con 14 autorizaciones vigentes (14 de producto único, 0…",
     "x": 0
    },
    {
@@ -3488,17 +3499,6 @@
     "lv": 8,
     "r": 1,
     "rs": "Eliminado: \"Hay 20 autorizaciones vigentes, todas de medicamentos de un solo principio activo (comprimidos…",
-    "x": 0
-   },
-   {
-    "t": "Ranibizumab",
-    "u": "/drugs/ranibizumab/",
-    "l": "L5",
-    "i": "diabetes mellitus type 2 associated cataract",
-    "lt": 16,
-    "lv": 8,
-    "r": 2,
-    "rs": "Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto",
     "x": 0
    },
    {
@@ -3968,7 +3968,7 @@
     "u": "/drugs/pegfilgrastim/",
     "l": "L5",
     "i": "severe nonproliferative diabetic retinopathy",
-    "lt": 10,
+    "lt": 11,
     "lv": 6,
     "r": 2,
     "rs": "Eliminado: \"Se muestran 5 de las 10 autorizaciones vigentes (todas de principio activo único)\"",
@@ -4353,7 +4353,7 @@
     "u": "/drugs/pertuzumab/",
     "l": "L5",
     "i": "ectomesenchymoma",
-    "lt": 8,
+    "lt": 9,
     "lv": 5,
     "r": 2,
     "rs": "Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto",
@@ -4595,7 +4595,7 @@
     "u": "/drugs/cladribine/",
     "l": "L5",
     "i": "parameningeal embryonal rhabdomyosarcoma",
-    "lt": 8,
+    "lt": 9,
     "lv": 4,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
@@ -4797,17 +4797,6 @@
     "lv": 4,
     "r": 2,
     "rs": "Eliminado: \"En total hay 13 autorizaciones vigentes, todas de monofármaco y ninguna cancelada\"",
-    "x": 0
-   },
-   {
-    "t": "Iloprost",
-    "u": "/drugs/iloprost/",
-    "l": "L5",
-    "i": "hypotrichosis simplex of the scalp",
-    "lt": 5,
-    "lv": 4,
-    "r": 2,
-    "rs": "«Las cinco … están vigentes» → estado según la tabla (ILOPROST ZENTIVA 20 µg/ml suspendida)",
     "x": 0
    },
    {
@@ -5196,6 +5185,17 @@
     "x": 0
    },
    {
+    "t": "Bictegravir",
+    "u": "/drugs/bictegravir/",
+    "l": "L5",
+    "i": "Infección por el virus de la inmunodeficiencia simia",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": 0
+   },
+   {
     "t": "Biperiden",
     "u": "/drugs/biperiden/",
     "l": "L5",
@@ -5361,6 +5361,17 @@
     "x": 0
    },
    {
+    "t": "Iloprost",
+    "u": "/drugs/iloprost/",
+    "l": "L5",
+    "i": "hypotrichosis simplex of the scalp",
+    "lt": 5,
+    "lv": 3,
+    "r": 2,
+    "rs": "«Las cinco … están vigentes» → estado según la tabla (ILOPROST ZENTIVA 20 µg/ml suspendida)",
+    "x": 0
+   },
+   {
     "t": "Insulin Degludec",
     "u": "/drugs/insulin-degludec/",
     "l": "L5",
@@ -5402,6 +5413,17 @@
     "lv": 3,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": 0
+   },
+   {
+    "t": "Ipilimumab",
+    "u": "/drugs/ipilimumab/",
+    "l": "L5",
+    "i": "choroideremia",
+    "lt": 5,
+    "lv": 3,
+    "r": 2,
+    "rs": "«Las tres» → todas",
     "x": 0
    },
    {
@@ -5878,17 +5900,6 @@
     "x": 0
    },
    {
-    "t": "Bictegravir",
-    "u": "/drugs/bictegravir/",
-    "l": "L5",
-    "i": "Infección por el virus de la inmunodeficiencia simia",
-    "lt": 3,
-    "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": 0
-   },
-   {
     "t": "Biotin",
     "u": "/drugs/biotin/",
     "l": "L5",
@@ -6260,17 +6271,6 @@
     "lv": 2,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": 0
-   },
-   {
-    "t": "Ipilimumab",
-    "u": "/drugs/ipilimumab/",
-    "l": "L5",
-    "i": "choroideremia",
-    "lt": 5,
-    "lv": 2,
-    "r": 2,
-    "rs": "«Las tres» → todas",
     "x": 0
    },
    {
@@ -7759,6 +7759,17 @@
     "x": 0
    },
    {
+    "t": "Nefopam",
+    "u": "/drugs/nefopam/",
+    "l": "L5",
+    "i": "craniostenosis cataract",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Nelarabine",
     "u": "/drugs/nelarabine/",
     "l": "L5",
@@ -8163,6 +8174,17 @@
     "lv": 1,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": 0
+   },
+   {
+    "t": "Sulthiame",
+    "u": "/drugs/sulthiame/",
+    "l": "L5",
+    "i": "Síndrome de la cola de caballo",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Eliminado: \"comercializado en España como suspensión oral (OSPOLOT 20 mg/ml)\"",
     "x": 0
    },
    {
@@ -8903,17 +8925,6 @@
     "x": 0
    },
    {
-    "t": "Nefopam",
-    "u": "/drugs/nefopam/",
-    "l": "L5",
-    "i": "craniostenosis cataract",
-    "lt": 1,
-    "lv": 0,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Oteracil",
     "u": "/drugs/oteracil/",
     "l": "L5",
@@ -9087,17 +9098,6 @@
     "lv": 0,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": 0
-   },
-   {
-    "t": "Sulthiame",
-    "u": "/drugs/sulthiame/",
-    "l": "L5",
-    "i": "Síndrome de la cola de caballo",
-    "lt": 1,
-    "lv": 0,
-    "r": 2,
-    "rs": "Eliminado: \"comercializado en España como suspensión oral (OSPOLOT 20 mg/ml)\"",
     "x": 0
    },
    {

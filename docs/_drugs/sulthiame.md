@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 755
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Sulthiame: nueva indicación predicha, Síndrome de la cola de caballo (cauda equina syndrome) (nivel de evidencia L5). Indicación original: No disponible en los datos de la autorización de AEMPS"
 monitor_inn: "sulthiame"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome", "neurocirculatory asthenia", "anaphylaxis", "food-dependent exercise-induced anaphylaxis", "familial mitral valve prolapse", "mitral valve prolapse (disease)", "MVP1", "autonomic nervous system disease"]
@@ -55,8 +55,8 @@ El modelo TxGNN predice que podría ser efectivo para el **síndrome de la cola 
 | Nueva Indicación Predicha | Síndrome de la cola de caballo (cauda equina syndrome) |
 | Puntaje de Predicción TxGNN | 0,9997 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Autorizado pero no comercializado (registros: 1) |
-| Número de Autorizaciones | 1 (comercializadas: 0) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 1 de 1) |
+| Número de Autorizaciones | 1 (comercializadas: 1) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -97,7 +97,7 @@ Actualmente no hay literatura relacionada disponible.
 
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
-| 89631 | OSPOLOT 20 MG/ML SUSPENSIÓN ORAL | SUSPENSIÓN ORAL | Desitin Arzneimittel Gmbh | Autorizada, no comercializada |
+| 89631 | OSPOLOT 20 MG/ML SUSPENSIÓN ORAL | SUSPENSIÓN ORAL | Desitin Arzneimittel Gmbh | Comercializada |
 
 Se muestra la única autorización con este principio activo en los datos de CIMA (AEMPS).
 

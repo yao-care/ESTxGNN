@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 447
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Lamotrigine"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia"]
 description: "Lamotrigine: nueva indicación predicha, Neoplasia del nervio trigémino (trigeminal nerve neoplasm) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -49,7 +49,7 @@ El modelo TxGNN predice que podría ser efectiva para **neoplasia del nervio tri
 | Nueva Indicación Predicha | Neoplasia del nervio trigémino (trigeminal nerve neoplasm) |
 | Puntaje de Predicción TxGNN | 0.9997 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 19; autorizadas no comercializadas: 1) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 20) |
 | Número de Autorizaciones | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -95,7 +95,7 @@ Todas las autorizaciones recogidas para este informe son de principio activo ún
 | 66698 | LAMOTRIGINA STADA 200 mg COMPRIMIDOS DISPERSABLES EFG | COMPRIMIDO DISPERSABLE | Laboratorio Stada S.L. | Comercializada |
 | 89455 | LAMOTRIGINA PHARMA COMBIX 200 MG COMPRIMIDOS MASTICABLES Y DISPERSABLES EFG | COMPRIMIDO MASTICABLE Y DISPERSABLE | Laboratorios Combix S.L.U. | Comercializada |
 | 67150 | LAMOTRIGINA SANDOZ 50 mg COMPRIMIDOS DISPERSABLES/MASTICABLES EFG | COMPRIMIDO MASTICABLE Y DISPERSABLE | Sandoz Farmaceutica S.A. | Comercializada |
-| 61563 | LAMICTAL 200 mg COMPRIMIDOS MASTICABLES/DISPERSABLES | COMPRIMIDO MASTICABLE Y DISPERSABLE | Glaxosmithkline S.A. | Comercializada |
+| 65667034 | LAMICTAL 200 MG COMPRIMIDOS MASTICABLES/DISPERSABLES | COMPRIMIDO MASTICABLE Y DISPERSABLE | Laboratoire Glaxosmithkline | Comercializada |
 
 Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 

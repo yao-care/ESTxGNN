@@ -532,9 +532,9 @@
       "date": "2026-11-19"
     },
     "cladribine": {
-      "tail": "En España, autorizaciones de la AEMPS: 8 (comercializadas: 4; autorizadas no comercializadas: 4)",
+      "tail": "En España, autorizaciones de la AEMPS: 9 (comercializadas: 4; autorizadas no comercializadas: 5)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-25"
+      "date": "2026-12-01"
     },
     "clindamycin": {
       "tail": "En España, autorizaciones de la AEMPS: 16 (comercializadas: 13)",
@@ -782,9 +782,9 @@
       "date": "2026-11-19"
     },
     "doxycycline": {
-      "tail": "En España, autorizaciones de la AEMPS: 14 (comercializadas: 9)",
+      "tail": "En España, autorizaciones de la AEMPS: 14 (comercializadas: 8)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "doxylamine": {
       "tail": "En España, autorizaciones de la AEMPS: 19 (comercializadas: 10; autorizadas no comercializadas: 1)",
@@ -797,9 +797,9 @@
       "date": "2026-11-19"
     },
     "dronedarone": {
-      "tail": "En España, autorizaciones de la AEMPS: 10 (comercializadas: 7; autorizadas no comercializadas: 1)",
+      "tail": "En España, autorizaciones de la AEMPS: 10 (comercializadas: 8)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-25"
+      "date": "2026-12-01"
     },
     "duloxetine": {
       "tail": "En España, autorizaciones de la AEMPS: al menos 20",
@@ -942,9 +942,9 @@
       "date": "2026-11-19"
     },
     "ethinylestradiol": {
-      "tail": "En España, autorizaciones de la AEMPS: 239 (comercializadas: 144; autorizadas no comercializadas: 26)",
+      "tail": "En España, autorizaciones de la AEMPS: 239 (comercializadas: 143; autorizadas no comercializadas: 25)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "etoposide": {
       "tail": "En España, autorizaciones de la AEMPS: 7 (comercializadas: 6)",
@@ -1682,9 +1682,9 @@
       "date": "2026-11-19"
     },
     "nefopam": {
-      "tail": "En España, autorizaciones de la AEMPS: 1 (comercializadas: 0; autorizadas no comercializadas: 1)",
+      "tail": "En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "nelarabine": {
       "tail": "En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)",
@@ -1907,9 +1907,9 @@
       "date": "2026-11-19"
     },
     "pertuzumab": {
-      "tail": "En España, autorizaciones de la AEMPS: 8 (comercializadas: 5; autorizadas no comercializadas: 3)",
+      "tail": "En España, autorizaciones de la AEMPS: 9 (comercializadas: 5; autorizadas no comercializadas: 4)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-25"
+      "date": "2026-12-01"
     },
     "phenobarbital": {
       "tail": "En España, autorizaciones de la AEMPS: 5 (comercializadas: 3; autorizadas no comercializadas: 1)",
@@ -2082,9 +2082,9 @@
       "date": "2026-11-25"
     },
     "ranibizumab": {
-      "tail": "En España, autorizaciones de la AEMPS: 16 (comercializadas: 8; autorizadas no comercializadas: 8)",
+      "tail": "En España, autorizaciones de la AEMPS: 16 (comercializadas: 9; autorizadas no comercializadas: 7)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-25"
+      "date": "2026-12-01"
     },
     "ranitidine": {
       "tail": "En España, autorizaciones de la AEMPS: al menos 20",
@@ -2127,9 +2127,9 @@
       "date": "2026-11-19"
     },
     "ribociclib": {
-      "tail": "En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)",
+      "tail": "En España, autorizaciones de la AEMPS: 4 (comercializadas: 3; autorizadas no comercializadas: 1)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "rifabutin": {
       "tail": "En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)",
@@ -6914,6 +6914,62 @@
       "date": "2026-11-25",
       "from": "\"Vilanterol: nueva indicación predicha, Hyperlucent lung (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 20 (comercializadas: 16; autorizadas no comercializadas: 3)\"",
       "to": "\"Vilanterol: nueva indicación predicha, Hyperlucent lung (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cladribine.md",
+      "date": "2026-12-01",
+      "from": "\"Cladribine: nueva indicación predicha, Parameningeal embryonal rhabdomyosarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 4; autorizadas no comercializadas: 4)\"",
+      "to": "\"Cladribine: nueva indicación predicha, Parameningeal embryonal rhabdomyosarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4; autorizadas no comercializadas: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/doxycycline.md",
+      "date": "2026-12-01",
+      "from": "\"Doxycycline: nueva indicación predicha, Queratoconjuntivitis epitelial punctata (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 14 (comercializadas: 9)\"",
+      "to": "\"Doxycycline: nueva indicación predicha, Queratoconjuntivitis epitelial punctata (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 14 (comercializadas: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dronedarone.md",
+      "date": "2026-12-01",
+      "from": "\"Dronedarone: nueva indicación predicha, Ictus (stroke disorder) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 10 (comercializadas: 7; autorizadas no comercializadas: 1)\"",
+      "to": "\"Dronedarone: nueva indicación predicha, Ictus (stroke disorder) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 10 (comercializadas: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ethinylestradiol.md",
+      "date": "2026-12-01",
+      "from": "\"Ethinylestradiol: nueva indicación predicha, Zinc plasmático elevado (zinc, elevated plasma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 239 (comercializadas: 144; autorizadas no comercializadas: 26)\"",
+      "to": "\"Ethinylestradiol: nueva indicación predicha, Zinc plasmático elevado (zinc, elevated plasma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 239 (comercializadas: 143; autorizadas no comercializadas: 25)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nefopam.md",
+      "date": "2026-12-01",
+      "from": "\"Nefopam: nueva indicación predicha, Craniostenosis cataract (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0; autorizadas no comercializadas: 1)\"",
+      "to": "\"Nefopam: nueva indicación predicha, Craniostenosis cataract (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pertuzumab.md",
+      "date": "2026-12-01",
+      "from": "\"Pertuzumab: nueva indicación predicha, Ectomesenchymoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 5; autorizadas no comercializadas: 3)\"",
+      "to": "\"Pertuzumab: nueva indicación predicha, Ectomesenchymoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 5; autorizadas no comercializadas: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ranibizumab.md",
+      "date": "2026-12-01",
+      "from": "\"Ranibizumab: nueva indicación predicha, Diabetes mellitus type 2 associated cataract (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 8; autorizadas no comercializadas: 8)\"",
+      "to": "\"Ranibizumab: nueva indicación predicha, Diabetes mellitus type 2 associated cataract (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 9; autorizadas no comercializadas: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ribociclib.md",
+      "date": "2026-12-01",
+      "from": "\"Ribociclib: nueva indicación predicha, Leucemia mieloide (myeloid leukemia) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)\"",
+      "to": "\"Ribociclib: nueva indicación predicha, Leucemia mieloide (myeloid leukemia) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 4 (comercializadas: 3; autorizadas no comercializadas: 1)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
