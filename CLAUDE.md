@@ -154,4 +154,5 @@ CIMA REST 清單（/medicamentos）本身就是完整登錄，含已撤銷（rev
 - 找法：模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（母目錄 `.claude/status_claim_sim.py <站> <輸出.json>`）；另寫獨立寬掃（todas／ambas／la única／ninguna＋autorización＋vigente／cancelada／revocada／comercializada、se comercializa en España、N autorizaciones vigentes）逐句讀過。
 - 2026-12-01 處理：模擬 141 句全部成立要改、寬掃另 75 句；新紀錄 `es-lic-20261201s-*` 180 筆、既有紀錄同 id 重發 36 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留（劑型、持有人只寫程式表上有的），改成指向 Resumen rápido 與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。更正文字避開「todas／ambas／única／ninguna＋狀態字」寫法（checker 會讀成全部有效／全部註銷；iloprost 第一版就是這樣被擋）。順帶更正現在就不成立的句子：talc、pridinol（暫停不是撤銷）、haloperidol 等 7 頁「全部有效」而有未上市、methionine 等。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0；full_check.sh ESTxGNN 通過。
+- 部分收錄頁（2026-12-01 同日，用戶決定）：證據包只存部分許可證、checker 不檢查的頁，沒有保留語的全稱或寫死張數的狀態句一律改寫，新紀錄 `es-lic-20261201p-*` 11 筆；「至少 N」這類保留句不動。
 - 之後新寫或重產的報告若又出現這類句子，會在下一次狀態變動時被擋；重跑 `python3 .claude/status_claim_sim.py <站> <輸出.json>`（母目錄）即可找出。
