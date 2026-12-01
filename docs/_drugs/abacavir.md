@@ -56,7 +56,7 @@ con **0 ensayos clínicos** y **1 publicación** preclínica que actualmente res
 
 ## Por qué es Razonable esta Predicción?
 
-Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para abacavir and lamivudine (combinación que contiene Abacavir) (traducción no oficial): «Abacavir y lamivudina es un agente antirretroviral con actividad contra el VIH-1.» Texto original en inglés: "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1." ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), versión del 2026-09-18; consultado el 2026-11-19). Según la información conocida, abacavir pertenece a la clase de los inhibidores nucleosídicos de la transcriptasa inversa, que bloquean la replicación de retrovirus al interferir con esta enzima.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Abacavir es (traducción no oficial): «Inhibidor de la transcriptasa inversa del virus de la inmunodeficiencia humana de tipo 1». Texto original en inglés: "Human immunodeficiency virus type 1 reverse transcriptase inhibitor" ([ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, abacavir pertenece a la clase de los inhibidores nucleosídicos de la transcriptasa inversa, que bloquean la replicación de retrovirus al interferir con esta enzima.
 
 El virus de la inmunodeficiencia felina (FIV) es un lentivirus con una transcriptasa inversa biológicamente emparentada con la del VIH. Por ello existe una base mecanística plausible, y varios inhibidores de la transcriptasa inversa activos frente al VIH también lo son frente al FIV. Este vínculo se infiere del conocimiento de la clase farmacológica y no de datos aportados directamente.
 
@@ -115,11 +115,11 @@ La única evidencia es un estudio preclínico in vitro con una combinación de t
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288) |
 
 <!-- review:end log -->
 
