@@ -38,7 +38,13 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **2**
 
 ## Resumen en Una Frase
 
-Fentanilo es un opioide agonista del receptor mu, comercializado en España en parches transdérmicos y en formas de administración transmucosa (comprimidos bucales, sublinguales, para chupar y película bucal). El modelo TxGNN predice que podría ser efectivo para el **síndrome nefrogénico de antidiuresis inapropiada**, pero **no hay ensayos clínicos ni publicaciones** que respalden esta dirección, por lo que la predicción debe considerarse puramente computacional.
+Fentanilo es un opioide agonista del receptor mu; en los datos de CIMA (AEMPS) figura, entre otras formas, en parches transdérmicos y en formas de administración transmucosa (comprimidos bucales, sublinguales, para chupar y película bucal). El modelo TxGNN predice que podría ser efectivo para el **síndrome nefrogénico de antidiuresis inapropiada**, pero **no hay ensayos clínicos ni publicaciones** que respalden esta dirección, por lo que la predicción debe considerarse puramente computacional.
+
+<!-- review:begin es-lic-20261201p-fentanyl-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Fentanilo es un opioide agonista del receptor mu, comercializado en España en parches transdérmicos y en formas de administración transmucosa (comprimidos bucales, sublinguales, para chupar y película bucal)." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201p-fentanyl-1 -->
 
 ## Resumen Rápido
 
@@ -129,6 +135,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de principio activo único)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11) |
+| 2026-12-01 | «comercializado en parches y formas transmucosas» → figura en CIMA, entre otras formas, en … | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

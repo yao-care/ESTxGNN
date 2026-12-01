@@ -76,13 +76,19 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 ## Información de Mercado en España
 
-Los datos compilados solo recogen parte de las autorizaciones de la fluoxetina como principio activo único, y la lista puede ser parcial. A continuación se muestran 5 autorizaciones vigentes.
+Los datos compilados solo recogen parte de las autorizaciones de la fluoxetina como principio activo único, y la lista puede ser parcial. El estado actual de cada autorización figura en la tabla siguiente.
 
 <!-- review:begin es-lic-20261124c-fluoxetine-1 -->
 
 > **Corrección de revisión (2026-11-24)**: Texto original: "Los datos compilados contienen al menos 20 autorizaciones de la fluoxetina como principio activo único, y la lista puede ser parcial." Corregido: la cifra solo correspondía a las autorizaciones recogidas para este informe (una parte del total); según el listado completo de CIMA (AEMPS), datos del 2026-11-23, hay más autorizaciones con este principio activo. Las cifras recogidas están en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124c-fluoxetine-1 -->
+
+<!-- review:begin es-lic-20261201p-fluoxetine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "A continuación se muestran 5 autorizaciones vigentes." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201p-fluoxetine-1 -->
 
 <!-- licenses:begin -->
 
@@ -128,6 +134,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «al menos 20 autorizaciones» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «se muestran 5 autorizaciones vigentes» → estado en la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

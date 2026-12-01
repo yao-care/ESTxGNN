@@ -75,7 +75,13 @@ Sin embargo, la evidencia disponible es indirecta. Los dos ensayos son estudios 
 
 ## Información de Mercado en España
 
-Los textos de indicación aprobada no estaban disponibles en los datos compilados. Se muestran 5 autorizaciones vigentes:
+Los textos de indicación aprobada no estaban disponibles en los datos compilados. El estado actual de cada autorización figura en la tabla siguiente:
+
+<!-- review:begin es-lic-20261201p-fosfomycin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Se muestran 5 autorizaciones vigentes:" Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201p-fosfomycin-1 -->
 
 <!-- licenses:begin -->
 
@@ -114,6 +120,19 @@ Ningún estudio citado aborda directamente la enfermedad inflamatoria uterina. L
 - Datos detallados del mecanismo de acción y del espectro frente a los patógenos típicos de esta enfermedad.
 - Las advertencias y contraindicaciones oficiales del prospecto de la AEMPS.
 - Como alternativa, los datos del modelo señalan que la **pielitis**, otra indicación predicha, tiene una evidencia mucho más sólida (incluido un ensayo aleatorizado de fosfomicina intravenosa en infección urinaria complicada y pielonefritis aguda). Puede ser una candidata más prometedora para evaluar primero.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «se muestran 5 autorizaciones vigentes» → estado en la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

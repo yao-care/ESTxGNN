@@ -33551,6 +33551,226 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 試點（用戶 2026-12-01 決定先做 DE、ES）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（scratchpad sim2.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-ciprofloxacin-1",
+   "drug": "ciprofloxacin",
+   "file": "ciprofloxacin.md",
+   "action": "correct",
+   "claim": "Se muestran cinco autorizaciones vigentes con distintas formas farmacéuticas.",
+   "replacement": "Las autorizaciones de la tabla corresponden a distintas formas farmacéuticas; su estado actual figura en la tabla.",
+   "summary": "«se muestran cinco autorizaciones vigentes» → formas distintas; estado en la tabla",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "cifra y estado fijos de las autorizaciones mostradas (página de recogida parcial)",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-fluoxetine-1",
+   "drug": "fluoxetine",
+   "file": "fluoxetine.md",
+   "action": "correct",
+   "claim": "A continuación se muestran 5 autorizaciones vigentes.",
+   "replacement": "El estado actual de cada autorización figura en la tabla siguiente.",
+   "summary": "«se muestran 5 autorizaciones vigentes» → estado en la tabla",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "cifra y estado fijos",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-fosfomycin-1",
+   "drug": "fosfomycin",
+   "file": "fosfomycin.md",
+   "action": "correct",
+   "claim": "Se muestran 5 autorizaciones vigentes:",
+   "replacement": "El estado actual de cada autorización figura en la tabla siguiente:",
+   "summary": "«se muestran 5 autorizaciones vigentes» → estado en la tabla",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "cifra y estado fijos",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-montelukast-1",
+   "drug": "montelukast",
+   "file": "montelukast.md",
+   "action": "correct",
+   "claim": "A continuación se muestran 5 autorizaciones vigentes.",
+   "replacement": "El estado actual de cada autorización figura en la tabla siguiente.",
+   "summary": "«se muestran 5 autorizaciones vigentes» → estado en la tabla",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "cifra y estado fijos",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-pitavastatin-1",
+   "drug": "pitavastatin",
+   "file": "pitavastatin.md",
+   "action": "correct",
+   "claim": "A continuación se muestran 5 autorizaciones vigentes:",
+   "replacement": "El estado actual de cada autorización figura en la tabla siguiente:",
+   "summary": "«se muestran 5 autorizaciones vigentes» → estado en la tabla",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "cifra y estado fijos",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-atenolol-1",
+   "drug": "atenolol",
+   "file": "atenolol.md",
+   "action": "correct",
+   "claim": "Principales autorizaciones vigentes:",
+   "replacement": "Principales autorizaciones (el estado actual de cada una figura en la tabla):",
+   "summary": "«principales autorizaciones vigentes» → principales autorizaciones; estado en la tabla",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "estado fijo de las autorizaciones de la tabla",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-dexamethasone-1",
+   "drug": "dexamethasone",
+   "file": "dexamethasone.md",
+   "action": "correct",
+   "claim": "Selección de autorizaciones válidas:",
+   "replacement": "Selección de autorizaciones (el estado actual de cada una figura en la tabla):",
+   "summary": "«selección de autorizaciones válidas» → selección de autorizaciones; estado en la tabla",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "estado fijo de las autorizaciones de la tabla",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-flurbiprofen-1",
+   "drug": "flurbiprofen",
+   "file": "flurbiprofen.md",
+   "action": "correct",
+   "claim": "Las presentaciones comercializadas son pastillas para chupar, soluciones para pulverización bucal y soluciones para enjuague bucal, todas de dosis baja (8,75 mg o 2,5 mg/ml) y de uso local en la cavidad oral.",
+   "replacement": "En los datos de CIMA (AEMPS) figuran pastillas para chupar, soluciones para pulverización bucal y soluciones para enjuague bucal, todas de dosis baja (8,75 mg o 2,5 mg/ml) y de uso local en la cavidad oral.",
+   "summary": "«presentaciones comercializadas: pastillas, pulverización y enjuague» → figuran en CIMA; sin estado",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "afirmaba que todas las presentaciones listadas están comercializadas; la de enjuague bucal (PRODUCTO USO BUCAL TÓPICO) consta como autorizada no comercializada en CIMA",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-fentanyl-1",
+   "drug": "fentanyl",
+   "file": "fentanyl.md",
+   "action": "correct",
+   "claim": "Fentanilo es un opioide agonista del receptor mu, comercializado en España en parches transdérmicos y en formas de administración transmucosa (comprimidos bucales, sublinguales, para chupar y película bucal).",
+   "replacement": "Fentanilo es un opioide agonista del receptor mu; en los datos de CIMA (AEMPS) figura, entre otras formas, en parches transdérmicos y en formas de administración transmucosa (comprimidos bucales, sublinguales, para chupar y película bucal).",
+   "summary": "«comercializado en parches y formas transmucosas» → figura en CIMA, entre otras formas, en …",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "lista cerrada de formas comercializadas; CIMA tiene además inyectables y productos de uso nasal comercializados",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-metamizole-1",
+   "drug": "metamizole",
+   "file": "metamizole.md",
+   "action": "correct",
+   "claim": "Metamizol es un analgésico y antipirético no opioide, con una débil actividad antiinflamatoria, comercializado en España en múltiples formas farmacéuticas (cápsulas, solución inyectable, supositorios, gotas, granulado y comprimidos).",
+   "replacement": "Metamizol es un analgésico y antipirético no opioide, con una débil actividad antiinflamatoria; en los datos de CIMA (AEMPS) figura en múltiples formas farmacéuticas (cápsulas, solución inyectable, supositorios, gotas, granulado y comprimidos).",
+   "summary": "«comercializado en cápsulas, …, supositorios, granulado …» → figura en CIMA en esas formas; sin estado",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "afirmaba que todas las formas listadas están comercializadas; en CIMA los supositorios constan revocados y el granulado suspendido",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "es-lic-20261201p-midazolam-1",
+   "drug": "midazolam",
+   "file": "midazolam.md",
+   "action": "correct",
+   "claim": "- Evaluar la compatibilidad de vías de administración, ya que las presentaciones comercializadas en España son bucales e inyectables, no orales para insomnio.",
+   "replacement": "- Evaluar la compatibilidad de vías de administración de las presentaciones de midazolam en España (en su mayoría bucales e inyectables) con el uso propuesto.",
+   "summary": "«solo bucales e inyectables, no orales» → en su mayoría bucales e inyectables; recomendación igual",
+   "note": "Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España.",
+   "finding": "premisa falsa del paso siguiente: CIMA tiene DORMICUM 7,5 mg comprimidos comercializado (ya citado en el texto del mercado); se quita solo la premisa, la recomendación se mantiene",
+   "sources": [
+    {
+     "title": "AEMPS: CIMA, Centro de Información online de Medicamentos",
+     "url": "https://cima.aemps.es/cima/publico/home.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

@@ -326,8 +326,8 @@
     "i": "Bronquitis",
     "lt": 0,
     "lv": 17,
-    "r": 2,
-    "rs": "«17 vigentes y 3 canceladas» → sin cifras",
+    "r": 3,
+    "rs": "«se muestran 5 autorizaciones vigentes» → estado en la tabla",
     "x": 0
    },
    {
@@ -673,8 +673,8 @@
     "i": "schizotypal personality disorder",
     "lt": 0,
     "lv": 8,
-    "r": 1,
-    "rs": "«al menos 20 autorizaciones» → sin cifras",
+    "r": 2,
+    "rs": "«se muestran 5 autorizaciones vigentes» → estado en la tabla",
     "x": 0
    },
    {
@@ -739,8 +739,8 @@
     "i": "Insomnio",
     "lt": 0,
     "lv": 9,
-    "r": 2,
-    "rs": "«no hay forma oral» → hay comprimidos (DORMICUM 7,5 mg)",
+    "r": 3,
+    "rs": "«solo bucales e inyectables, no orales» → en su mayoría bucales e inyectables; recomendación igual",
     "x": 0
    },
    {
@@ -1179,8 +1179,8 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 13,
-    "r": 1,
-    "rs": "Eliminado: \"Se muestran 5 de las 20 autorizaciones vigentes (todas de medicamentos con un solo principio…",
+    "r": 2,
+    "rs": "«comercializado en cápsulas, …, supositorios, granulado …» → figura en CIMA en esas formas; sin estado",
     "x": 0
    },
    {
@@ -1420,7 +1420,7 @@
   "with_current": 639,
   "none_current": 68,
   "without_data": 146,
-  "with_reviews": 625,
+  "with_reviews": 627,
   "rows": [
    {
     "t": "Ethinylestradiol",
@@ -1561,8 +1561,8 @@
     "i": "alopecia mucinosa",
     "lt": 0,
     "lv": 17,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«selección de autorizaciones válidas» → selección de autorizaciones; estado en la tabla",
     "x": 0
    },
    {
@@ -1594,8 +1594,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 0,
     "lv": 17,
-    "r": 2,
-    "rs": "Eliminado: \"Se muestran 5 de las 20 autorizaciones vigentes (todas de principio activo único)\"",
+    "r": 3,
+    "rs": "«comercializado en parches y formas transmucosas» → figura en CIMA, entre otras formas, en …",
     "x": 0
    },
    {
@@ -1836,8 +1836,8 @@
     "i": "Enfermedad renal hipertensiva maligna",
     "lt": 0,
     "lv": 15,
-    "r": 2,
-    "rs": "«al menos 20 … 15 vigentes y 5 canceladas» → sin cifras",
+    "r": 3,
+    "rs": "«principales autorizaciones vigentes» → principales autorizaciones; estado en la tabla",
     "x": 0
    },
    {
@@ -2166,8 +2166,8 @@
     "i": "Esclerodermia difusa",
     "lt": 0,
     "lv": 13,
-    "r": 2,
-    "rs": "«13 autorizaciones vigentes» → sin cifras",
+    "r": 3,
+    "rs": "«se muestran cinco autorizaciones vigentes» → formas distintas; estado en la tabla",
     "x": 0
    },
    {
@@ -2320,8 +2320,8 @@
     "i": "Deficiencia de la proteína de transferencia de ésteres de colesterol",
     "lt": 0,
     "lv": 13,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "«se muestran 5 autorizaciones vigentes» → estado en la tabla",
     "x": 0
    },
    {
@@ -2496,8 +2496,8 @@
     "i": "Displasia acromesomélica tipo Hunter-Thompson",
     "lt": 0,
     "lv": 12,
-    "r": 2,
-    "rs": "Eliminado: \"Flurbiprofeno tiene 20 autorizaciones vigentes (todas de medicamentos con un único principio…",
+    "r": 3,
+    "rs": "«presentaciones comercializadas: pastillas, pulverización y enjuague» → figuran en CIMA; sin estado",
     "x": 0
    },
    {
@@ -2947,8 +2947,8 @@
     "i": "uterine inflammatory disease",
     "lt": 0,
     "lv": 10,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "«se muestran 5 autorizaciones vigentes» → estado en la tabla",
     "x": 0
    },
    {

@@ -21,11 +21,11 @@
   "items_current": 2397
  },
  "reviews": {
-  "records": 1173,
-  "pages": 733,
-  "public_pages_with_records": 733,
+  "records": 1184,
+  "pages": 735,
+  "public_pages_with_records": 735,
   "by_action": {
-   "correct": 564,
+   "correct": 575,
    "mechanism": 609
   }
  },
@@ -256,6 +256,15 @@
    "i": "Síndrome de microftalmia colobomatosa-displasia rizomélica"
   },
   {
+   "t": "Atenolol",
+   "u": "/drugs/atenolol/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 15,
+   "r": 3,
+   "i": "Enfermedad renal hipertensiva maligna"
+  },
+  {
    "t": "Carbenoxolone",
    "u": "/drugs/carbenoxolone/",
    "l": "L5",
@@ -263,15 +272,6 @@
    "lv": 0,
    "r": 3,
    "i": "Malformación esofágica no sindrómica"
-  },
-  {
-   "t": "Catumaxomab",
-   "u": "/drugs/catumaxomab/",
-   "l": "L5",
-   "lt": 4,
-   "lv": 0,
-   "r": 3,
-   "i": "Retinopatía diabética no proliferativa grave"
   }
  ],
  "example": {

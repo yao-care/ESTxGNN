@@ -125,9 +125,15 @@ La plausibilidad mecanística es buena y existen estudios históricos de hipnosi
 **Para avanzar se necesita:**
 - Obtener y analizar el prospecto de la AEMPS (advertencias, contraindicaciones e indicaciones aprobadas).
 - Completar los datos del mecanismo de acción desde DrugBank.
-- Evaluar la compatibilidad de vías de administración, ya que las presentaciones comercializadas en España son bucales e inyectables, no orales para insomnio.
+- Evaluar la compatibilidad de vías de administración de las presentaciones de midazolam en España (en su mayoría bucales e inyectables) con el uso propuesto.
 - Revisar sistemáticamente la literatura sobre midazolam frente a hipnóticos actuales, incluidos riesgos de dependencia, tolerancia y depresión respiratoria.
 - Evaluar la seguridad en poblaciones con EPOC, cirrosis, glaucoma de ángulo cerrado o enfermedad renal crónica.
+
+<!-- review:begin es-lic-20261201p-midazolam-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Evaluar la compatibilidad de vías de administración, ya que las presentaciones comercializadas en España son bucales e inyectables, no orales para insomnio." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201p-midazolam-1 -->
 
 <!-- review:begin log -->
 
@@ -139,6 +145,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «no hay forma oral» → hay comprimidos (DORMICUM 7,5 mg) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
+| 2026-12-01 | «solo bucales e inyectables, no orales» → en su mayoría bucales e inyectables; recomendación igual | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

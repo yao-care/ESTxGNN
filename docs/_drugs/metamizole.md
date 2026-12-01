@@ -39,7 +39,13 @@ Nivel de evidencia: **L4** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Metamizol es un analgésico y antipirético no opioide, con una débil actividad antiinflamatoria, comercializado en España en múltiples formas farmacéuticas (cápsulas, solución inyectable, supositorios, gotas, granulado y comprimidos). El modelo TxGNN predice que podría ser efectivo para **artritis reumatoide**, aunque no hay **ningún ensayo clínico** registrado y las **9 publicaciones** disponibles tratan sobre todo de seguridad y patrones de prescripción, no de eficacia. Entre las predicciones, la de **migraña** es la que cuenta con mayor respaldo clínico (L3).
+Metamizol es un analgésico y antipirético no opioide, con una débil actividad antiinflamatoria; en los datos de CIMA (AEMPS) figura en múltiples formas farmacéuticas (cápsulas, solución inyectable, supositorios, gotas, granulado y comprimidos). El modelo TxGNN predice que podría ser efectivo para **artritis reumatoide**, aunque no hay **ningún ensayo clínico** registrado y las **9 publicaciones** disponibles tratan sobre todo de seguridad y patrones de prescripción, no de eficacia. Entre las predicciones, la de **migraña** es la que cuenta con mayor respaldo clínico (L3).
+
+<!-- review:begin es-lic-20261201p-metamizole-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Metamizol es un analgésico y antipirético no opioide, con una débil actividad antiinflamatoria, comercializado en España en múltiples formas farmacéuticas (cápsulas, solución inyectable, supositorios, gotas, granulado y comprimidos)." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201p-metamizole-1 -->
 
 ## Resumen Rápido
 
@@ -134,6 +140,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de medicamentos con un solo principio activo)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «comercializado en cápsulas, …, supositorios, granulado …» → figura en CIMA en esas formas; sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

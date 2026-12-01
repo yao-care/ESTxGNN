@@ -72,13 +72,19 @@ Actualmente no hay literatura relacionada disponible para esta indicación.
 
 ## Información de Mercado en España
 
-Hay autorizaciones vigentes y otras canceladas (la lista puede ser parcial). Principales autorizaciones vigentes:
+Hay autorizaciones vigentes y otras canceladas (la lista puede ser parcial). Principales autorizaciones (el estado actual de cada una figura en la tabla):
 
 <!-- review:begin es-lic-20261124c-atenolol-1 -->
 
 > **Corrección de revisión (2026-11-24)**: Texto original: "Se identificaron al menos 20 autorizaciones (la lista puede ser parcial): 15 vigentes y 5 canceladas." Corregido: la cifra solo correspondía a las autorizaciones recogidas para este informe (una parte del total); según el listado completo de CIMA (AEMPS), datos del 2026-11-23, hay más autorizaciones con este principio activo. Las cifras recogidas están en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
 
 <!-- review:end es-lic-20261124c-atenolol-1 -->
+
+<!-- review:begin es-lic-20261201p-atenolol-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Principales autorizaciones vigentes:" Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201p-atenolol-1 -->
 
 <!-- licenses:begin -->
 
@@ -128,6 +134,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tenormin (atenolol) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a) |
 | 2026-11-24 | «al menos 20 … 15 vigentes y 5 canceladas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-01 | «principales autorizaciones vigentes» → principales autorizaciones; estado en la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 

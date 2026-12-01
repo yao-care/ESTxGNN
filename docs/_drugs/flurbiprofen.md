@@ -102,7 +102,13 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
-Las presentaciones comercializadas son pastillas para chupar, soluciones para pulverización bucal y soluciones para enjuague bucal, todas de dosis baja (8,75 mg o 2,5 mg/ml) y de uso local en la cavidad oral.
+En los datos de CIMA (AEMPS) figuran pastillas para chupar, soluciones para pulverización bucal y soluciones para enjuague bucal, todas de dosis baja (8,75 mg o 2,5 mg/ml) y de uso local en la cavidad oral.
+
+<!-- review:begin es-lic-20261201p-flurbiprofen-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Las presentaciones comercializadas son pastillas para chupar, soluciones para pulverización bucal y soluciones para enjuague bucal, todas de dosis baja (8,75 mg o 2,5 mg/ml) y de uso local en la cavidad oral." Se retiran las cifras o el estado de las autorizaciones escritos en el texto (revisión 2026-12-01), porque cambian con los datos de CIMA (AEMPS), que se actualizan cada semana. Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de Información de Mercado en España. Fuente: [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).
+
+<!-- review:end es-lic-20261201p-flurbiprofen-1 -->
 
 ---
 
@@ -139,6 +145,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Flurbiprofeno tiene 20 autorizaciones vigentes (todas de medicamentos con un único principio activo, ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lurbiro (flurbiprofen) prescribing information, IPG Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7ebf7427-eaae-4035-a6b2-0ea6381e8763) |
+| 2026-12-01 | «presentaciones comercializadas: pastillas, pulverización y enjuague» → figuran en CIMA; sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 
 <!-- review:end log -->
 
