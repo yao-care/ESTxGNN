@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>3 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>4 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
 
 ### [Asamblea aprueba reforma a la Ley de Diabetes: ¿qué cambia para los pacientes?](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmlQeUk2UDNMUVFjSVBUd2Ziakxkdm1sei1YOUt4TzdqY3V1YXBUREpBM2FtTlc3MVRfNXlkejYxOVNLUHdERWJQMDJfZ0gzdjZqVXh6MGdkU0NRVWQ2aFpfdnp6ckpWU0R6SFhmaWFIYzR5aEVRSXRQZzZEZmR5Z1Jndk1XWFlRZjhpSFlCVS1QeDhXOUY5aW9rYlRfdk1yczFRbFU1cUZXZ1BFR2NPX2xPSDhfSEtvaU9ZT1F4OHJjQ2N3LVVqUmZrdkI5Y1F5Uks5alAzaUE3MGpmY2xCRUI4QU9obUVzNDI4NWdzWmprdDFBYXpFSFZTTmsxbzZWZUYtNGtxcWo1aXNhZHBj?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <span class="news-basis">Relación: “diabetes” → indicación original</span>
 
 Fuente: [elmercurio.com.ec](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmlQeUk2UDNMUVFjSVBUd2Ziakxkdm1sei1YOUt4TzdqY3V1YXBUREpBM2FtTlc3MVRfNXlkejYxOVNLUHdERWJQMDJfZ0gzdjZqVXh6MGdkU0NRVWQ2aFpfdnp6ckpWU0R6SFhmaWFIYzR5aEVRSXRQZzZEZmR5Z1Jndk1XWFlRZjhpSFlCVS1QeDhXOUY5aW9rYlRfdk1yczFRbFU1cUZXZ1BFR2NPX2xPSDhfSEtvaU9ZT1F4OHJjQ2N3LVVqUmZrdkI5Y1F5Uks5alAzaUE3MGpmY2xCRUI4QU9obUVzNDI4NWdzWmprdDFBYXpFSFZTTmsxbzZWZUYtNGtxcWo1aXNhZHBj?oc=5)
+
+---
+
+### [Especialista alerta sobre aumento de diabetes en niños con TEA y TDAH en Monagas](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [diarioeloriental.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
 
 ---
 

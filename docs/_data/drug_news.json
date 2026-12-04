@@ -1,4 +1,16 @@
 {
+  "/drugs/acetylcysteine/": [
+    {
+      "url": "/news/acetylcysteine/",
+      "title": "Noticias sobre Acetylcysteine",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Noticias sobre ojo seco (dry eye syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/alfuzosin/": [
     {
       "url": "/news/alfuzosin/",
@@ -15,12 +27,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 3
+      "count": 13
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 13
     }
   ],
   "/drugs/ambrisentan/": [
@@ -32,6 +44,18 @@
     {
       "url": "/news/hypertrichosis/",
       "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/apomorphine/": [
+    {
+      "url": "/news/apomorphine/",
+      "title": "Noticias sobre Apomorphine",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
       "count": 1
     }
   ],
@@ -56,6 +80,18 @@
     {
       "url": "/news/angioedema/",
       "title": "Noticias sobre angioedema",
+      "count": 1
+    }
+  ],
+  "/drugs/atomoxetine/": [
+    {
+      "url": "/news/atomoxetine/",
+      "title": "Noticias sobre Atomoxetine",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
       "count": 1
     }
   ],
@@ -92,12 +128,17 @@
     {
       "url": "/news/biperiden/",
       "title": "Noticias sobre Biperiden",
-      "count": 3
+      "count": 25
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 13
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
     }
   ],
   "/drugs/bosentan/": [
@@ -117,16 +158,64 @@
       "count": 1
     }
   ],
+  "/drugs/brodalumab/": [
+    {
+      "url": "/news/brodalumab/",
+      "title": "Noticias sobre Brodalumab",
+      "count": 1
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Noticias sobre enfermedades oculares (eye disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/bromfenac/": [
+    {
+      "url": "/news/bromfenac/",
+      "title": "Noticias sobre Bromfenac",
+      "count": 1
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Noticias sobre enfermedades oculares (eye disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/bromocriptine/": [
+    {
+      "url": "/news/bromocriptine/",
+      "title": "Noticias sobre Bromocriptine",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 1
+    }
+  ],
   "/drugs/brotizolam/": [
     {
       "url": "/news/brotizolam/",
       "title": "Noticias sobre Brotizolam",
-      "count": 2
+      "count": 7
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 2
+      "count": 7
+    }
+  ],
+  "/drugs/bupropion/": [
+    {
+      "url": "/news/bupropion/",
+      "title": "Noticias sobre Bupropion",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
     }
   ],
   "/drugs/buserelin/": [
@@ -189,6 +278,18 @@
       "count": 13
     }
   ],
+  "/drugs/catumaxomab/": [
+    {
+      "url": "/news/catumaxomab/",
+      "title": "Noticias sobre Catumaxomab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/cetrorelix/": [
     {
       "url": "/news/cetrorelix/",
@@ -211,6 +312,18 @@
       "url": "/news/pre-malignant-neoplasm/",
       "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
       "count": 2
+    }
+  ],
+  "/drugs/clobazam/": [
+    {
+      "url": "/news/clobazam/",
+      "title": "Noticias sobre Clobazam",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
+      "count": 1
     }
   ],
   "/drugs/clobetasol/": [
@@ -252,6 +365,35 @@
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
       "count": 2
+    }
+  ],
+  "/drugs/clomipramine/": [
+    {
+      "url": "/news/clomipramine/",
+      "title": "Noticias sobre Clomipramine",
+      "count": 13
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/clonazepam/": [
+    {
+      "url": "/news/clonazepam/",
+      "title": "Noticias sobre Clonazepam",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
+      "count": 1
     }
   ],
   "/drugs/cytarabine/": [
@@ -302,6 +444,18 @@
       "count": 1
     }
   ],
+  "/drugs/denosumab/": [
+    {
+      "url": "/news/denosumab/",
+      "title": "Noticias sobre Denosumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/desogestrel/": [
     {
       "url": "/news/desogestrel/",
@@ -318,12 +472,36 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "Noticias sobre Desvenlafaxine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/depression/",
       "title": "Noticias sobre depresión (depression)",
+      "count": 2
+    }
+  ],
+  "/drugs/dexrazoxane/": [
+    {
+      "url": "/news/dexrazoxane/",
+      "title": "Noticias sobre Dexrazoxane",
       "count": 1
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "Noticias sobre infecciones urinarias (urinary tract infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/diazepam/": [
+    {
+      "url": "/news/diazepam/",
+      "title": "Noticias sobre Diazepam",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
     }
   ],
   "/drugs/dienogest/": [
@@ -336,6 +514,18 @@
       "url": "/news/primary-ovarian-failure/",
       "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
       "count": 2
+    }
+  ],
+  "/drugs/disopyramide/": [
+    {
+      "url": "/news/disopyramide/",
+      "title": "Noticias sobre Disopyramide",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
     }
   ],
   "/drugs/docetaxel/": [
@@ -378,7 +568,12 @@
     {
       "url": "/news/droperidol/",
       "title": "Noticias sobre Droperidol",
-      "count": 1
+      "count": 13
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
     },
     {
       "url": "/news/hypertrichosis/",
@@ -414,12 +609,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 3
+      "count": 13
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 13
     }
   ],
   "/drugs/epirubicin/": [
@@ -470,6 +665,18 @@
       "count": 1
     }
   ],
+  "/drugs/fludrocortisone/": [
+    {
+      "url": "/news/fludrocortisone/",
+      "title": "Noticias sobre Fludrocortisone",
+      "count": 1
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Noticias sobre enfermedades oculares (eye disease)",
+      "count": 1
+    }
+  ],
   "/drugs/fluocinonide/": [
     {
       "url": "/news/fluocinonide/",
@@ -482,6 +689,18 @@
       "count": 2
     }
   ],
+  "/drugs/fluvoxamine/": [
+    {
+      "url": "/news/fluvoxamine/",
+      "title": "Noticias sobre Fluvoxamine",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/fosaprepitant/": [
     {
       "url": "/news/fosaprepitant/",
@@ -491,6 +710,18 @@
     {
       "url": "/news/echinococcus-granulosus-infectious-disease/",
       "title": "Noticias sobre quiste hidatídico (echinococcus granulosus infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/framycetin/": [
+    {
+      "url": "/news/framycetin/",
+      "title": "Noticias sobre Framycetin",
+      "count": 1
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "Noticias sobre infecciones urinarias (urinary tract infection)",
       "count": 1
     }
   ],
@@ -506,6 +737,18 @@
       "count": 1
     }
   ],
+  "/drugs/glucarpidase/": [
+    {
+      "url": "/news/glucarpidase/",
+      "title": "Noticias sobre Glucarpidase",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/granisetron/": [
     {
       "url": "/news/granisetron/",
@@ -515,6 +758,30 @@
     {
       "url": "/news/angioedema/",
       "title": "Noticias sobre angioedema",
+      "count": 1
+    }
+  ],
+  "/drugs/guanfacine/": [
+    {
+      "url": "/news/guanfacine/",
+      "title": "Noticias sobre Guanfacine",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/guselkumab/": [
+    {
+      "url": "/news/guselkumab/",
+      "title": "Noticias sobre Guselkumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
       "count": 1
     }
   ],
@@ -564,6 +831,18 @@
       "count": 1
     }
   ],
+  "/drugs/imipramine/": [
+    {
+      "url": "/news/imipramine/",
+      "title": "Noticias sobre Imipramine",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
+    }
+  ],
   "/drugs/imiquimod/": [
     {
       "url": "/news/imiquimod/",
@@ -592,12 +871,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 2
+      "count": 7
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 2
+      "count": 7
     }
   ],
   "/drugs/ivosidenib/": [
@@ -689,6 +968,18 @@
       "count": 1
     }
   ],
+  "/drugs/lipegfilgrastim/": [
+    {
+      "url": "/news/lipegfilgrastim/",
+      "title": "Noticias sobre Lipegfilgrastim",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/lomustine/": [
     {
       "url": "/news/lomustine/",
@@ -705,12 +996,17 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Noticias sobre Lormetazepam",
-      "count": 2
+      "count": 7
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 2
+      "count": 7
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/mecasermin/": [
@@ -763,6 +1059,42 @@
     {
       "url": "/news/hypertrichosis/",
       "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/micafungin/": [
+    {
+      "url": "/news/micafungin/",
+      "title": "Noticias sobre Micafungin",
+      "count": 1
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "Noticias sobre infecciones urinarias (urinary tract infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/midodrine/": [
+    {
+      "url": "/news/midodrine/",
+      "title": "Noticias sobre Midodrine",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
+    }
+  ],
+  "/drugs/morphine/": [
+    {
+      "url": "/news/morphine/",
+      "title": "Noticias sobre Morphine",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
       "count": 1
     }
   ],
@@ -843,6 +1175,18 @@
       "count": 1
     }
   ],
+  "/drugs/nortriptyline/": [
+    {
+      "url": "/news/nortriptyline/",
+      "title": "Noticias sobre Nortriptyline",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
+    }
+  ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
@@ -865,6 +1209,30 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 13
+    }
+  ],
+  "/drugs/oxcarbazepine/": [
+    {
+      "url": "/news/oxcarbazepine/",
+      "title": "Noticias sobre Oxcarbazepine",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/oxybutynin/": [
+    {
+      "url": "/news/oxybutynin/",
+      "title": "Noticias sobre Oxybutynin",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
+      "count": 1
     }
   ],
   "/drugs/panobinostat/": [
@@ -896,16 +1264,64 @@
       "count": 13
     }
   ],
+  "/drugs/pegfilgrastim/": [
+    {
+      "url": "/news/pegfilgrastim/",
+      "title": "Noticias sobre Pegfilgrastim",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/pegvaliase/": [
+    {
+      "url": "/news/pegvaliase/",
+      "title": "Noticias sobre Pegvaliase",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/pimozide/": [
+    {
+      "url": "/news/pimozide/",
+      "title": "Noticias sobre Pimozide",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
+    }
+  ],
   "/drugs/pioglitazone/": [
     {
       "url": "/news/pioglitazone/",
       "title": "Noticias sobre Pioglitazone",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Noticias sobre diabetes (diabetes mellitus)",
-      "count": 3
+      "count": 4
+    }
+  ],
+  "/drugs/pitolisant/": [
+    {
+      "url": "/news/pitolisant/",
+      "title": "Noticias sobre Pitolisant",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
     }
   ],
   "/drugs/plerixafor/": [
@@ -935,6 +1351,35 @@
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
       "count": 2
+    }
+  ],
+  "/drugs/povidone/": [
+    {
+      "url": "/news/povidone/",
+      "title": "Noticias sobre Povidone",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Noticias sobre ojo seco (dry eye syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/pramipexole/": [
+    {
+      "url": "/news/pramipexole/",
+      "title": "Noticias sobre Pramipexole",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 1
     }
   ],
   "/drugs/prednisolone/": [
@@ -977,24 +1422,29 @@
     {
       "url": "/news/procyclidine/",
       "title": "Noticias sobre Procyclidine",
-      "count": 3
+      "count": 25
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 13
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
     }
   ],
   "/drugs/rasagiline/": [
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 3
+      "count": 13
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 13
     }
   ],
   "/drugs/regorafenib/": [
@@ -1026,6 +1476,64 @@
       "count": 2
     }
   ],
+  "/drugs/risperidone/": [
+    {
+      "url": "/news/risperidone/",
+      "title": "Noticias sobre Risperidone",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 1
+    }
+  ],
+  "/drugs/ropinirole/": [
+    {
+      "url": "/news/ropinirole/",
+      "title": "Noticias sobre Ropinirole",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 1
+    }
+  ],
+  "/drugs/rotigotine/": [
+    {
+      "url": "/news/rotigotine/",
+      "title": "Noticias sobre Rotigotine",
+      "count": 12
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 1
+    }
+  ],
+  "/drugs/roxadustat/": [
+    {
+      "url": "/news/roxadustat/",
+      "title": "Noticias sobre Roxadustat",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Noticias sobre ojo seco (dry eye syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/roxithromycin/": [
     {
       "url": "/news/roxithromycin/",
@@ -1042,12 +1550,24 @@
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 3
+      "count": 13
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 13
+    }
+  ],
+  "/drugs/selegiline/": [
+    {
+      "url": "/news/selegiline/",
+      "title": "Noticias sobre Selegiline",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 1
     }
   ],
   "/drugs/silodosin/": [
@@ -1059,6 +1579,35 @@
     {
       "url": "/news/hypertrichosis/",
       "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/solriamfetol/": [
+    {
+      "url": "/news/solriamfetol/",
+      "title": "Noticias sobre Solriamfetol",
+      "count": 17
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 12
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
+      "count": 5
+    }
+  ],
+  "/drugs/sotatercept/": [
+    {
+      "url": "/news/sotatercept/",
+      "title": "Noticias sobre Sotatercept",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
       "count": 1
     }
   ],
@@ -1146,6 +1695,18 @@
       "count": 3
     }
   ],
+  "/drugs/tildrakizumab/": [
+    {
+      "url": "/news/tildrakizumab/",
+      "title": "Noticias sobre Tildrakizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/tinidazole/": [
     {
       "url": "/news/tinidazole/",
@@ -1162,12 +1723,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Noticias sobre Tolcapone",
-      "count": 3
+      "count": 13
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 13
     }
   ],
   "/drugs/tolvaptan/": [
@@ -1191,6 +1752,23 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/urofollitropin/": [
+    {
+      "url": "/news/urofollitropin/",
+      "title": "Noticias sobre Urofollitropin",
+      "count": 6
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
+      "count": 5
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
       "count": 1
     }
   ],
