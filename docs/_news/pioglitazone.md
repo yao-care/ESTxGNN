@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>3 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Asamblea aprueba reforma a la Ley de Diabetes: ¿qué cambia para los pacientes?](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmlQeUk2UDNMUVFjSVBUd2Ziakxkdm1sei1YOUt4TzdqY3V1YXBUREpBM2FtTlc3MVRfNXlkejYxOVNLUHdERWJQMDJfZ0gzdjZqVXh6MGdkU0NRVWQ2aFpfdnp6ckpWU0R6SFhmaWFIYzR5aEVRSXRQZzZEZmR5Z1Jndk1XWFlRZjhpSFlCVS1QeDhXOUY5aW9rYlRfdk1yczFRbFU1cUZXZ1BFR2NPX2xPSDhfSEtvaU9ZT1F4OHJjQ2N3LVVqUmZrdkI5Y1F5Uks5alAzaUE3MGpmY2xCRUI4QU9obUVzNDI4NWdzWmprdDFBYXpFSFZTTmsxbzZWZUYtNGtxcWo1aXNhZHBj?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [elmercurio.com.ec](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmlQeUk2UDNMUVFjSVBUd2Ziakxkdm1sei1YOUt4TzdqY3V1YXBUREpBM2FtTlc3MVRfNXlkejYxOVNLUHdERWJQMDJfZ0gzdjZqVXh6MGdkU0NRVWQ2aFpfdnp6ckpWU0R6SFhmaWFIYzR5aEVRSXRQZzZEZmR5Z1Jndk1XWFlRZjhpSFlCVS1QeDhXOUY5aW9rYlRfdk1yczFRbFU1cUZXZ1BFR2NPX2xPSDhfSEtvaU9ZT1F4OHJjQ2N3LVVqUmZrdkI5Y1F5Uks5alAzaUE3MGpmY2xCRUI4QU9obUVzNDI4NWdzWmprdDFBYXpFSFZTTmsxbzZWZUYtNGtxcWo1aXNhZHBj?oc=5)
+
+---
 
 ### [Sanidad financiará Mounjaro para los pacientes de diabetes que también tengan obesidad: “Permitirá a los que más lo necesitan acceder a un medicamento innovador”](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdGNkLWliMWZNRTRvd2xKMWFPVXRFX2tjTF9SZ291eXlkN0x0WTVyZzZhVXVfVmk1YUtJRWNqb3lhM3dBYU00am5aTVRnNjBST1h0bjAxWHY2NEV4bGlCc1NjZGxfUEJFOVNGcDVLRk92TFdfNlBrVEVhd3ZuV242NzhHSFFyM01kLTRMVlBNaWZ1cVNzeFJIbVVjaVJiVVNLRVhPY19TWm4xZU9CUHhNMVpoX2Y5QkZzZkJzVlhEcFZOaGNlaG1lRWE3UkVZT2ZKbUdsODZJMHpfb2xqaEpNR1p4V1NuTEJMS2FpVVQxUFEteFpFS0pkSkdyOTZoRFljSmM2cmpjRDJSSWlkZ3MxNFJ6Qnp0aFVJcTdIam9zUUxHUVRuSnp6dtIBwwJBVV95cUxNdWFRUlZTMkNSX1hJanpySURqTlp1ZzhIQXRZaFNqcWc1c0RheGtaNXlDTkg2ZU1EdXJMUm0zOExXMFh2UWNHWXc5VjUtcW1mVFdralRhOHRkMG5XcmJWb3RxYVRSUENKQVE4b3JWcW1pTXFPc2ctdE81RHFmNUg3VWE3OXhxZHF2Z3g1X2NHQXN6SGhCU3JzVDVBTEVPbGc4VWdmOFg4ZkZPXzBJblpNRXQ3ZUROVEwyS0tZN21LRjdQaEh0RVdsYU53VDR6MUJLUU45WXFiZlpGZWhjcXlyY2I5ZzZhU2Z5M0lsUXZ4ZlZINllpaUI0Ukp4NEY4WGdGanlMbk5BTjZHYVRvSFZOOXh3NkRYdHdNcmFEb2JUSnN3UWlHQXNwR0p0S3pRSHI3SkVxVUg3aFhGc0J6U1FiWjNQZw?oc=5)
 

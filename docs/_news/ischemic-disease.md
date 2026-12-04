@@ -1,0 +1,62 @@
+---
+layout: default
+title: "Noticias sobre isquemia (ischemic disease)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre isquemia (ischemic disease). 3 noticias, 1 medicamentos relacionados."
+permalink: /news/ischemic-disease/
+last_modified_at: 2026-12-04
+---
+
+# Noticias sobre isquemia (ischemic disease)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre isquemia (ischemic disease)?">
+<strong>isquemia (ischemic disease)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «isquemia» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Ticagrelor</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (3)
+
+### [Piden ayuda en Cuba para expelotero afectado por una isquemia cerebral (aquí detalles)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5)
+
+2026-12-02
+
+Fuente: [Cubalite](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5)
+
+---
+
+### [¡Una nueva frontera en cardiología! Dr. Pedro Ureña reúne expertos para abordar la isquemia cardíaca - El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYkRROF9yeGpiQWxWMzJ4LWY1VThuNWtTcXlaeV9aWUx5a3EzcVozU3phT1lFOEdJMnNKM1pSTFNjWHdLTHNwV2VUeHR3VF9KX2piczIxZElOdXVwV1dtaDU0N1Bmd3ozV1Zjd2dlbTlBNVowbmhUSmdLbjBramw4Sl9hRWJoU0U0a19CV0lmWnplVGRNNjJTcjhHUXNmQXNjTmVjMGM5bERjcl9VT2VwXzBncVo5UWJQRDBDUjhEWGoteDBVNUpfYmdLZHp5UTEtQVNpbU1LUWdIQjdPWFlFMWhQeVhZVUxz0gHuAUFVX3lxTE4yX0RZaDFQaHIyeW85eUc2ZTZWNVprd1hDNzh6TGZLaWNnWkVDQTc0dnVILWMzeF81M3NtYlEwRGhEQnJJaEhyc3BaMVhXUWxZZFhEbUJrV1ZrNGd1cFZVM0FHVWd0Uk1uRDF1RG5GR1BiVTBkUHduSGstWjZYcVdFVTFlRUxscVZsT3NIdFRXbGQ2eGJ1b2NwWXh4eE1LR1p2Q3RITG9TUFJyM1k3TlNhUlVNN3QtNlduRUNBVHUyb0lQYnV3ZXplaHBPdnViWFdyQjhjd1FOd3dWNmQ3T2VhTFB4WjVvdXJ0TWNEZnc?oc=5)
+
+2026-11-30
+
+Fuente: [El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYkRROF9yeGpiQWxWMzJ4LWY1VThuNWtTcXlaeV9aWUx5a3EzcVozU3phT1lFOEdJMnNKM1pSTFNjWHdLTHNwV2VUeHR3VF9KX2piczIxZElOdXVwV1dtaDU0N1Bmd3ozV1Zjd2dlbTlBNVowbmhUSmdLbjBramw4Sl9hRWJoU0U0a19CV0lmWnplVGRNNjJTcjhHUXNmQXNjTmVjMGM5bERjcl9VT2VwXzBncVo5UWJQRDBDUjhEWGoteDBVNUpfYmdLZHp5UTEtQVNpbU1LUWdIQjdPWFlFMWhQeVhZVUxz0gHuAUFVX3lxTE4yX0RZaDFQaHIyeW85eUc2ZTZWNVprd1hDNzh6TGZLaWNnWkVDQTc0dnVILWMzeF81M3NtYlEwRGhEQnJJaEhyc3BaMVhXUWxZZFhEbUJrV1ZrNGd1cFZVM0FHVWd0Uk1uRDF1RG5GR1BiVTBkUHduSGstWjZYcVdFVTFlRUxscVZsT3NIdFRXbGQ2eGJ1b2NwWXh4eE1LR1p2Q3RITG9TUFJyM1k3TlNhUlVNN3QtNlduRUNBVHUyb0lQYnV3ZXplaHBPdnViWFdyQjhjd1FOd3dWNmQ3T2VhTFB4WjVvdXJ0TWNEZnc?oc=5)
+
+---
+
+### [Dos paros cardíacos debidos a fibrilación ventricular, con riesgo tardío de isquemia miocárdica extensa.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPakFKdFRfTnY3UWtrTExDMHhjeHU2N0s1X3hHY2lfZlpCMmd2aEwwNzU2STNUbWVPVjg2ak1kc3c1T0dZR2kxR2QydHhWZFFHNW5haDY2ZS05RjdPNGtvanFNTC1BbnJFeVlTYTJHc2hvQ1BQTXAydHMyRm9ROXZmUEROVWJhenFCTlQ0VWZMeDNIWTRuYkE1RVVaUG9NVVZELUE?oc=5)
+
+2026-11-30
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPakFKdFRfTnY3UWtrTExDMHhjeHU2N0s1X3hHY2lfZlpCMmd2aEwwNzU2STNUbWVPVjg2ak1kc3c1T0dZR2kxR2QydHhWZFFHNW5haDY2ZS05RjdPNGtvanFNTC1BbnJFeVlTYTJHc2hvQ1BQTXAydHMyRm9ROXZmUEROVWJhenFCTlQ0VWZMeDNIWTRuYkE1RVVaUG9NVVZELUE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
