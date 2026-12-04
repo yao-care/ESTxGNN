@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bosentan. 8 indicaciones predichas."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Noticias sobre Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bosentan?">
-<strong>Bosentan</strong> tiene actualmente <strong>1 noticias</strong> y 8 indicaciones predichas.
+<strong>Bosentan</strong> tiene actualmente <strong>2 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Bosentan con las úl
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
 
 ### [Sanidad alerta de problemas de suministro de medicamentos para el párkinson, la depresión y la hipertensión - El Digital de Albacete](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDVOalF6WmlVeUZUQ3dTQXppQ29HSGhiSU85Q1VYMF9keVp1QWEzaWpEVHdONG9vMGx1QWlDUlF0Zm9uMFNDdGF2Z2JYeVlvdWxtb3NVS1VIeHlMbUJxWUFFYjg0cVI2allXQ2NBaWRmTjdZSkh2WEZIWm1QM3E5WFcwNEpuSzVnNHRqb0szS0xfMnoyOEJvbWlGcTl6bXZJT2xpaVdMY1huUlFNcDhCR0prTi1fVFBGYkNvVDhhZnZYTGVoR245bjBSNDBreTlhOW1JRE5PM01VbnNOaFdzV1ZVLWNDVHYxZHc?oc=5)
 
@@ -49,6 +49,16 @@ Esta página combina las indicaciones predichas por IA para Bosentan con las úl
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDVOalF6WmlVeUZUQ3dTQXppQ29HSGhiSU85Q1VYMF9keVp1QWEzaWpEVHdONG9vMGx1QWlDUlF0Zm9uMFNDdGF2Z2JYeVlvdWxtb3NVS1VIeHlMbUJxWUFFYjg0cVI2allXQ2NBaWRmTjdZSkh2WEZIWm1QM3E5WFcwNEpuSzVnNHRqb0szS0xfMnoyOEJvbWlGcTl6bXZJT2xpaVdMY1huUlFNcDhCR0prTi1fVFBGYkNvVDhhZnZYTGVoR245bjBSNDBreTlhOW1JRE5PM01VbnNOaFdzV1ZVLWNDVHYxZHc?oc=5)
+
+---
+
+### [Viviendo con hipertricosis, el "síndrome de hombre lobo" que afecta a una sola familia mexicana](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
+
+2026-11-27 <span class="news-indication-tag">Hipertricosis</span>
+
+<span class="news-basis">Relación: “Hipertricosis” → indicación predicha «Hipertricosis (hypertrichosis (disease))» (L5)</span>
+
+Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 1 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (4)
+
+### [Bajan los casos de VIH/SIDA en Brasil por primera vez en 40 años - ANSA Latina](https://news.google.com/rss/articles/CBMihgJBVV95cUxPbDVUb2pDQl9kTVNhVDRvaDNDNmQxaHVVdnF2TWdvWkh0MDNHMG0zWm8tWTFPTk1INm0zOTJuV3RPT2Z6V2FhU3I2MHR5UTU3aUhsY253OE5uRXE3ZnVhVGRwYVdMYVdTWFNMQS0wZVo1eVpYN1hSSVhoeHRkMmJUcE9jV1hXYVBMdGJsVkpGY21zZWEzTnhwSm0wYmxId0VZdDIwNDNPMUI0UGNjbThQc2RQcndJVUNIVWdEZnVsUzByMnVLR2pjS0N5NmR2UEh2UmgxNzAwbVBuQUxuSVpWcmNuNVBVc2lFWDBnTEItNzRpY0xOdHNFb3lOeGJ0SlJzdm5fd2xn0gGGAkFVX3lxTE9sNVRvakNCX2RNU2FUNG9oM0M2ZDFodVV2cXZNZ29aSHQwM0cwbTNaby1ZMU9OTUg2bTM5Mm5XdE9PZnpXYWFTcjYwdHlRNTdpSGxjbnc4Tm5FcTdmdWFUZHBhV0xhV1NYU0xBLTBlWjV5Wlg3WFJJWGh4dGQyYlRwT2NXWFdhUEx0YmxWSkZjbXNlYTNOeHBKbTBibEh3RVl0MjA0M08xQjRQY2NtOFBzZFByd0lVQ0hVZ0RmdWxTMHIydUtHamNLQ3k2ZHZQSHZSaDE3MDBtUG5BTG5JWlZyY241UFVzaUVYMGdMQi03NGljTE50c0VveU54YnRKUnN2bl93bGc?oc=5)
+
+2026-12-01
+
+Fuente: [ANSA Latina](https://news.google.com/rss/articles/CBMihgJBVV95cUxPbDVUb2pDQl9kTVNhVDRvaDNDNmQxaHVVdnF2TWdvWkh0MDNHMG0zWm8tWTFPTk1INm0zOTJuV3RPT2Z6V2FhU3I2MHR5UTU3aUhsY253OE5uRXE3ZnVhVGRwYVdMYVdTWFNMQS0wZVo1eVpYN1hSSVhoeHRkMmJUcE9jV1hXYVBMdGJsVkpGY21zZWEzTnhwSm0wYmxId0VZdDIwNDNPMUI0UGNjbThQc2RQcndJVUNIVWdEZnVsUzByMnVLR2pjS0N5NmR2UEh2UmgxNzAwbVBuQUxuSVpWcmNuNVBVc2lFWDBnTEItNzRpY0xOdHNFb3lOeGJ0SlJzdm5fd2xn0gGGAkFVX3lxTE9sNVRvakNCX2RNU2FUNG9oM0M2ZDFodVV2cXZNZ29aSHQwM0cwbTNaby1ZMU9OTUg2bTM5Mm5XdE9PZnpXYWFTcjYwdHlRNTdpSGxjbnc4Tm5FcTdmdWFUZHBhV0xhV1NYU0xBLTBlWjV5Wlg3WFJJWGh4dGQyYlRwT2NXWFdhUEx0YmxWSkZjbXNlYTNOeHBKbTBibEh3RVl0MjA0M08xQjRQY2NtOFBzZFByd0lVQ0hVZ0RmdWxTMHIydUtHamNLQ3k2ZHZQSHZSaDE3MDBtUG5BTG5JWlZyY241UFVzaUVYMGdMQi03NGljTE50c0VveU54YnRKUnN2bl93bGc?oc=5)
+
+---
+
+### [ONU confía en lograr que el SIDA deje de ser una amenaza sanitaria para 2030 - Imagen Poblana](https://news.google.com/rss/articles/CBMisAFBVV95cUxQS2FrejVLVkQ1MHlGc1JSOWtiM2F2YnBscnBtRlBGZlVaNHJEUG9LWHV6U29ZRUppT2Z1cTl5WHBIVXM5M2ZIWG92YUdtU3FGQ0ZOdFdNaklDZXpmclFLV2stb3h5a01lNjFCSGxveGhmVDhhNHJ3bjQySXFmaEFXYkswcGFrQTBfWTZ3M1dreEFRUU44S1VKdGw1OER1SGRwRzAyOUVac19yeW8yWkE1Vw?oc=5)
+
+2026-12-01
+
+Fuente: [Imagen Poblana](https://news.google.com/rss/articles/CBMisAFBVV95cUxQS2FrejVLVkQ1MHlGc1JSOWtiM2F2YnBscnBtRlBGZlVaNHJEUG9LWHV6U29ZRUppT2Z1cTl5WHBIVXM5M2ZIWG92YUdtU3FGQ0ZOdFdNaklDZXpmclFLV2stb3h5a01lNjFCSGxveGhmVDhhNHJ3bjQySXFmaEFXYkswcGFrQTBfWTZ3M1dreEFRUU44S1VKdGw1OER1SGRwRzAyOUVac19yeW8yWkE1Vw?oc=5)
+
+---
+
+### [01 de diciembre, Día Mundial de la Lucha Contra el Sida · ENfoque - Enfoque Noticias](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTlLa0RvLWxFV2VxR2dEbElZQVktMWE2TXRSc2VqbnBpTmExOUhGVGxqdkMwX28tYllLU0F0V09qd1Atamg3Y2EtUUxyYTBVQ29YSThwd0FIT3V3RmVtNW4xOFgxa2NIbU9weXZuTGdtdGd3ZUswTUhReHM2bmFHUC1ORk4?oc=5)
+
+2026-12-01
+
+Fuente: [Enfoque Noticias](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTlLa0RvLWxFV2VxR2dEbElZQVktMWE2TXRSc2VqbnBpTmExOUhGVGxqdkMwX28tYllLU0F0V09qd1Atamg3Y2EtUUxyYTBVQ29YSThwd0FIT3V3RmVtNW4xOFgxa2NIbU9weXZuTGdtdGd3ZUswTUhReHM2bmFHUC1ORk4?oc=5)
+
+---
 
 ### [Día Mundial del Sida: Celebramos la llegada de los primeros genéricos de lenacapavir y pedimos al Gobierno que mantenga la financiación mundial contra el sida - Salud por Derecho](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVG5NcktWXzg3YlVUSFBsekxNRW5MSm9ybTR5UWdOeWVYRXBUaDBuZElhdnJLaUR4c0x2czVCT2RIYjRRSzBvQW11UFZBZ19JSjlCQ2ltSFU2eXpOVGpDZXR0REdJdXJxZGJrMjU4SEdId19qdG9pREl1TXJERUlONDBn?oc=5)
 

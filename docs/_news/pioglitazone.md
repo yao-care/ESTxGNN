@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pioglitazone. 9 indicaciones predichas."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Noticias sobre Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Sanidad financiará Mounjaro para los pacientes de diabetes que también tengan obesidad: “Permitirá a los que más lo necesitan acceder a un medicamento innovador”](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdGNkLWliMWZNRTRvd2xKMWFPVXRFX2tjTF9SZ291eXlkN0x0WTVyZzZhVXVfVmk1YUtJRWNqb3lhM3dBYU00am5aTVRnNjBST1h0bjAxWHY2NEV4bGlCc1NjZGxfUEJFOVNGcDVLRk92TFdfNlBrVEVhd3ZuV242NzhHSFFyM01kLTRMVlBNaWZ1cVNzeFJIbVVjaVJiVVNLRVhPY19TWm4xZU9CUHhNMVpoX2Y5QkZzZkJzVlhEcFZOaGNlaG1lRWE3UkVZT2ZKbUdsODZJMHpfb2xqaEpNR1p4V1NuTEJMS2FpVVQxUFEteFpFS0pkSkdyOTZoRFljSmM2cmpjRDJSSWlkZ3MxNFJ6Qnp0aFVJcTdIam9zUUxHUVRuSnp6dtIBwwJBVV95cUxNdWFRUlZTMkNSX1hJanpySURqTlp1ZzhIQXRZaFNqcWc1c0RheGtaNXlDTkg2ZU1EdXJMUm0zOExXMFh2UWNHWXc5VjUtcW1mVFdralRhOHRkMG5XcmJWb3RxYVRSUENKQVE4b3JWcW1pTXFPc2ctdE81RHFmNUg3VWE3OXhxZHF2Z3g1X2NHQXN6SGhCU3JzVDVBTEVPbGc4VWdmOFg4ZkZPXzBJblpNRXQ3ZUROVEwyS0tZN21LRjdQaEh0RVdsYU53VDR6MUJLUU45WXFiZlpGZWhjcXlyY2I5ZzZhU2Z5M0lsUXZ4ZlZINllpaUI0Ukp4NEY4WGdGanlMbk5BTjZHYVRvSFZOOXh3NkRYdHdNcmFEb2JUSnN3UWlHQXNwR0p0S3pRSHI3SkVxVUg3aFhGc0J6U1FiWjNQZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdGNkLWliMWZNRTRvd2xKMWFPVXRFX2tjTF9SZ291eXlkN0x0WTVyZzZhVXVfVmk1YUtJRWNqb3lhM3dBYU00am5aTVRnNjBST1h0bjAxWHY2NEV4bGlCc1NjZGxfUEJFOVNGcDVLRk92TFdfNlBrVEVhd3ZuV242NzhHSFFyM01kLTRMVlBNaWZ1cVNzeFJIbVVjaVJiVVNLRVhPY19TWm4xZU9CUHhNMVpoX2Y5QkZzZkJzVlhEcFZOaGNlaG1lRWE3UkVZT2ZKbUdsODZJMHpfb2xqaEpNR1p4V1NuTEJMS2FpVVQxUFEteFpFS0pkSkdyOTZoRFljSmM2cmpjRDJSSWlkZ3MxNFJ6Qnp0aFVJcTdIam9zUUxHUVRuSnp6dtIBwwJBVV95cUxNdWFRUlZTMkNSX1hJanpySURqTlp1ZzhIQXRZaFNqcWc1c0RheGtaNXlDTkg2ZU1EdXJMUm0zOExXMFh2UWNHWXc5VjUtcW1mVFdralRhOHRkMG5XcmJWb3RxYVRSUENKQVE4b3JWcW1pTXFPc2ctdE81RHFmNUg3VWE3OXhxZHF2Z3g1X2NHQXN6SGhCU3JzVDVBTEVPbGc4VWdmOFg4ZkZPXzBJblpNRXQ3ZUROVEwyS0tZN21LRjdQaEh0RVdsYU53VDR6MUJLUU45WXFiZlpGZWhjcXlyY2I5ZzZhU2Z5M0lsUXZ4ZlZINllpaUI0Ukp4NEY4WGdGanlMbk5BTjZHYVRvSFZOOXh3NkRYdHdNcmFEb2JUSnN3UWlHQXNwR0p0S3pRSHI3SkVxVUg3aFhGc0J6U1FiWjNQZw?oc=5)
+
+---
 
 ### [España financiará el fármaco antiobesidad Mounjaro pero solo para tratar la diabetes - Heraldo de Aragón](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeTNOZ3FwaTdrVk9HMGh2czBwd1hYd3hqN3JIUEhmUTNQSm95LUdrVmhqY1lvUjRkTXNhWlYyb2wtMGlIajU3UU5WbTRDVmtnLXdZb2RCc1dnMnFBWWZrWG5BSE1PV1FBWVhiYWFhY2dPUzd0WGt4UWNVejZxUExmSVZDUmlHZzRqZll1WDVmVnZDTzJNcU1ENzNBRVFSMmRzSGZqMkV3RS1LbWFCRElZekJsTVozci01MmRxVE9pbmlEX0h1NVdVV0M0LVk0d1JLclHSAdcBQVVfeXFMTmYtZFNaSTRDLXhFLU0waklETHZNcVNhb1N1MlY3QzNoNlY1U3RSYkI5YUJaZ2hHNHFOTnN5VXFoNzUtRTZXUmF4X1JHM2dDelBUZUI1LUlRUDFiQnlHbXNvT0taLS1xdElLdm9MSUEtWkN5LW41VS1YckZwbTVYa2FnT1RtQUVySWc5Q09zdG1GS2lYbWFvWFZBQ05pR1NDNzkzYzY2WXh4MlJrM0o1SWNTUk81dV9Wd0xMZnAtUzVnaTJGbDVvcnNIZENEbG5pWTB5ckxnVTQ?oc=5)
 

@@ -1,14 +1,50 @@
 {
+  "/drugs/alfuzosin/": [
+    {
+      "url": "/news/alfuzosin/",
+      "title": "Noticias sobre Alfuzosin",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
   "/drugs/amantadine/": [
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 2
+      "count": 3
+    }
+  ],
+  "/drugs/ambrisentan/": [
+    {
+      "url": "/news/ambrisentan/",
+      "title": "Noticias sobre Ambrisentan",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/aprepitant/": [
+    {
+      "url": "/news/aprepitant/",
+      "title": "Noticias sobre Aprepitant",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
     }
   ],
   "/drugs/artemether/": [
@@ -27,42 +63,47 @@
     {
       "url": "/news/axitinib/",
       "title": "Noticias sobre Axitinib",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/bendamustine/": [
     {
       "url": "/news/bendamustine/",
       "title": "Noticias sobre Bendamustine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/biperiden/": [
     {
       "url": "/news/biperiden/",
       "title": "Noticias sobre Biperiden",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Noticias sobre Bosentan",
+      "count": 2
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
       "count": 1
     },
     {
@@ -75,11 +116,35 @@
     {
       "url": "/news/brotizolam/",
       "title": "Noticias sobre Brotizolam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
+      "count": 2
+    }
+  ],
+  "/drugs/buserelin/": [
+    {
+      "url": "/news/buserelin/",
+      "title": "Noticias sobre Buserelin",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/canakinumab/": [
+    {
+      "url": "/news/canakinumab/",
+      "title": "Noticias sobre Canakinumab",
+      "count": 1
+    },
+    {
+      "url": "/news/monosomy-x/",
+      "title": "Noticias sobre síndrome de Turner (monosomy x)",
       "count": 1
     }
   ],
@@ -99,72 +164,108 @@
     {
       "url": "/news/carbamazepine/",
       "title": "Noticias sobre Carbamazepine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
+    }
+  ],
+  "/drugs/cetrorelix/": [
+    {
+      "url": "/news/cetrorelix/",
+      "title": "Noticias sobre Cetrorelix",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
     }
   ],
   "/drugs/clobetasol/": [
     {
       "url": "/news/clobetasol/",
       "title": "Noticias sobre Clobetasol",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
+    }
+  ],
+  "/drugs/clobetasone/": [
+    {
+      "url": "/news/clobetasone/",
+      "title": "Noticias sobre Clobetasone",
+      "count": 1
+    },
+    {
+      "url": "/news/nephrotic-syndrome/",
+      "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
+      "count": 1
     }
   ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Noticias sobre Clofarabine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Noticias sobre Cytarabine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Noticias sobre Dasatinib",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Noticias sobre Daunorubicin",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
+    }
+  ],
+  "/drugs/degarelix/": [
+    {
+      "url": "/news/degarelix/",
+      "title": "Noticias sobre Degarelix",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
     }
   ],
   "/drugs/desvenlafaxine/": [
@@ -183,48 +284,96 @@
     {
       "url": "/news/docetaxel/",
       "title": "Noticias sobre Docetaxel",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Noticias sobre Doxorubicin",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
+    }
+  ],
+  "/drugs/dronabinol/": [
+    {
+      "url": "/news/dronabinol/",
+      "title": "Noticias sobre Dronabinol",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/droperidol/": [
+    {
+      "url": "/news/droperidol/",
+      "title": "Noticias sobre Droperidol",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/dutasteride/": [
+    {
+      "url": "/news/dutasteride/",
+      "title": "Noticias sobre Dutasteride",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
     }
   ],
   "/drugs/entacapone/": [
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
       "title": "Noticias sobre Everolimus",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
+    }
+  ],
+  "/drugs/finasteride/": [
+    {
+      "url": "/news/finasteride/",
+      "title": "Noticias sobre Finasteride",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
     }
   ],
   "/drugs/fluocinonide/": [
@@ -248,6 +397,18 @@
     {
       "url": "/news/echinococcus-granulosus-infectious-disease/",
       "title": "Noticias sobre quiste hidatídico (echinococcus granulosus infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/ganirelix/": [
+    {
+      "url": "/news/ganirelix/",
+      "title": "Noticias sobre Ganirelix",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
       "count": 1
     }
   ],
@@ -279,12 +440,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Noticias sobre Idelalisib",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/iloprost/": [
@@ -299,16 +460,28 @@
       "count": 1
     }
   ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Noticias sobre Indacaterol",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
   "/drugs/iohexol/": [
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lactulose/": [
@@ -335,51 +508,87 @@
       "count": 1
     }
   ],
+  "/drugs/lanreotide/": [
+    {
+      "url": "/news/lanreotide/",
+      "title": "Noticias sobre Lanreotide",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Noticias sobre Lenalidomide",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Noticias sobre Lenvatinib",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
+    }
+  ],
+  "/drugs/lidocaine/": [
+    {
+      "url": "/news/lidocaine/",
+      "title": "Noticias sobre Lidocaine",
+      "count": 1
+    },
+    {
+      "url": "/news/nephrotic-syndrome/",
+      "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
+      "count": 1
     }
   ],
   "/drugs/lomustine/": [
     {
       "url": "/news/lomustine/",
       "title": "Noticias sobre Lomustine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/lormetazepam/": [
     {
       "url": "/news/lormetazepam/",
       "title": "Noticias sobre Lormetazepam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
+      "count": 2
+    }
+  ],
+  "/drugs/mecasermin/": [
+    {
+      "url": "/news/mecasermin/",
+      "title": "Noticias sobre Mecasermin",
+      "count": 1
+    },
+    {
+      "url": "/news/monosomy-x/",
+      "title": "Noticias sobre síndrome de Turner (monosomy x)",
       "count": 1
     }
   ],
@@ -387,24 +596,36 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Noticias sobre Mercaptopurine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/methotrexate/": [
     {
       "url": "/news/methotrexate/",
       "title": "Noticias sobre Methotrexate",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
+    }
+  ],
+  "/drugs/methylergometrine/": [
+    {
+      "url": "/news/methylergometrine/",
+      "title": "Noticias sobre Methylergometrine",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
     }
   ],
   "/drugs/moxonidine/": [
@@ -416,6 +637,30 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/nafarelin/": [
+    {
+      "url": "/news/nafarelin/",
+      "title": "Noticias sobre Nafarelin",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/naphazoline/": [
+    {
+      "url": "/news/naphazoline/",
+      "title": "Noticias sobre Naphazoline",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
       "count": 1
     }
   ],
@@ -435,60 +680,60 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Noticias sobre Ofatumumab",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/oxaliplatin/": [
     {
       "url": "/news/oxaliplatin/",
       "title": "Noticias sobre Oxaliplatin",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/panobinostat/": [
     {
       "url": "/news/panobinostat/",
       "title": "Noticias sobre Panobinostat",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Noticias sobre Pazopanib",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/pioglitazone/": [
     {
       "url": "/news/pioglitazone/",
       "title": "Noticias sobre Pioglitazone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Noticias sobre diabetes (diabetes mellitus)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/prednisolone/": [
@@ -519,108 +764,180 @@
     {
       "url": "/news/procarbazine/",
       "title": "Noticias sobre Procarbazine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/procyclidine/": [
     {
       "url": "/news/procyclidine/",
       "title": "Noticias sobre Procyclidine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/rasagiline/": [
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/regorafenib/": [
     {
       "url": "/news/regorafenib/",
       "title": "Noticias sobre Regorafenib",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
       "title": "Noticias sobre Ribociclib",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
+    }
+  ],
+  "/drugs/roxithromycin/": [
+    {
+      "url": "/news/roxithromycin/",
+      "title": "Noticias sobre Roxithromycin",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
     }
   ],
   "/drugs/safinamide/": [
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 2
+      "count": 3
+    }
+  ],
+  "/drugs/silodosin/": [
+    {
+      "url": "/news/silodosin/",
+      "title": "Noticias sobre Silodosin",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
     }
   ],
   "/drugs/sunitinib/": [
     {
       "url": "/news/sunitinib/",
       "title": "Noticias sobre Sunitinib",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
+    }
+  ],
+  "/drugs/tadalafil/": [
+    {
+      "url": "/news/tadalafil/",
+      "title": "Noticias sobre Tadalafil",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/tamsulosin/": [
+    {
+      "url": "/news/tamsulosin/",
+      "title": "Noticias sobre Tamsulosin",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/teprotumumab/": [
+    {
+      "url": "/news/teprotumumab/",
+      "title": "Noticias sobre Teprotumumab",
+      "count": 1
+    },
+    {
+      "url": "/news/monosomy-x/",
+      "title": "Noticias sobre síndrome de Turner (monosomy x)",
+      "count": 1
     }
   ],
   "/drugs/tinidazole/": [
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/tolcapone/": [
     {
       "url": "/news/tolcapone/",
       "title": "Noticias sobre Tolcapone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 2
+      "count": 3
+    }
+  ],
+  "/drugs/tolvaptan/": [
+    {
+      "url": "/news/tolvaptan/",
+      "title": "Noticias sobre Tolvaptan",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
     }
   ],
   "/drugs/treprostinil/": [
@@ -639,36 +956,36 @@
     {
       "url": "/news/vandetanib/",
       "title": "Noticias sobre Vandetanib",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/vinblastine/": [
     {
       "url": "/news/vinblastine/",
       "title": "Noticias sobre Vinblastine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/vinorelbine/": [
     {
       "url": "/news/vinorelbine/",
       "title": "Noticias sobre Vinorelbine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 4
+      "count": 8
     }
   ]
 }
