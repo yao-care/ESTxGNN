@@ -1,7 +1,992 @@
 {
-  "generated": "2026-12-04T22:05:20.555713+00:00",
-  "count": 87,
+  "generated": "2026-12-05T03:42:22.062237+00:00",
+  "count": 106,
   "news": [
+    {
+      "id": "484b2737edf6",
+      "title": "México alerta sobre venta ilegal de fármacos para tratar la diabetes y la obesidad - Telemundo Dallas",
+      "published": "2026-12-04T23:40:00+00:00",
+      "sources": [
+        {
+          "name": "Telemundo Dallas",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1lwY2tQeUFuSDRsRDNNQVlGa3FrLUI5aktJbGkweWtpa3F2Sno4U1c2THBBSU00SHcyeWVkMXVaYWYzYmNUNmd6SThrdzY0RkM0cElPZFdiSi10TDYtU2Vxc2w4OEI2X0ZLQTNmdUdnOWdsT1FnRzNMczQweWhDdnZscHpCSXJPeXpQUFdaQ1hCaG92eU5EZlRYeURKSFg5VkFGWGhWSi1EZEhzRm5N0gG3AUFVX3lxTFAyakhyQkVmSHNJRlYtTGRVWTdxUWUydHJfeDNidWhsMklYbWRSckdtZ1VWRWpSSW1zOW9MQV9XQ05KSUlMMTlQMnR5dmRSbHhxcER6Sk90OWxaRTRwZ19QTm5XUzFRSzNjSjhrRm5iM0FTYW1nWXVpU0dVeGtCcFdqWjdyTi0zWExrbFd6MGd6bVAtdGlvdEVHTXFhN1NOYzgtbDR2VGI2WmJtSnIyTjN2b2gyaGE2aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "673263471eee",
+      "title": "Ca Mau: Niño de 10 años diagnosticado con enfermedad meningocócica; más de 300 personas recibieron antibióticos profilácticos.",
+      "published": "2026-12-04T10:05:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "enfermedad meningocócica",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae0f28ccd42f",
+      "title": "Un niño de 10 años ha contraído la enfermedad meningocócica y más de 300 personas han estado en contacto con él.",
+      "published": "2026-12-04T07:16:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeno2NXRQS1I3VWFKWnZFc0lZeGFGb0pMUEVoYzZBMmRLdFNSRm1MQW9QckNUWGwxNkFIcjRFSENxYjRxN09mSlRJRWo5LU9IZnlySFZkS0ViQjJvNXNPc0FMbURVbzVaS21JYkZOQkhxa2ZlaVhnM0U1NV9vVTdLQWtnQkx1MXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "enfermedad meningocócica",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16111d1299a1",
+      "title": "Prevenir la enfermedad meningocócica ayuda a los niños a perseguir con confianza aquello que les apasiona.",
+      "published": "2026-12-04T03:02:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0NSVHB2OXVGYVVWLUJ3RnJKOGtoYldEY2s0ZU5mV2ZpNmpEUHF0eF9LRFhkdXBOa1BJcnVfMUo1X3RrS3UzcWlhZEhvNXU4RGhmRjhBbHpjQkZNNHVSbGVTemFDbkdzMWFrVmhPMkhzWUtKaG5McklOS3NmOHVHbW0zSHJyanc2SFFSNXFxQ0daNzEzMS16Ry10UWE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "enfermedad meningocócica",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6b3fcaa10f2",
+      "title": "Joven con elefantiasis comenzó tratamiento en Medellín: familia sigue buscando recursos para viajar a México",
+      "published": "2026-12-03T20:15:00+00:00",
+      "sources": [
+        {
+          "name": "Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "filariasis",
+          "keyword": "elefantiasis",
+          "related_drugs": [
+            {
+              "slug": "carbenoxolone",
+              "name": "Carbenoxolone",
+              "url": "/drugs/carbenoxolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e37eff6542b9",
+      "title": "La hipertensión arterial en el embarazo es una alerta temprana de enfermedad cardiovascular - Diario Extra",
+      "published": "2026-12-03T18:15:38+00:00",
+      "sources": [
+        {
+          "name": "Diario Extra",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGJHODNPNW5pVlV2TmxacHRDMkdfWDdZTWhOOXNCM0JwaGFxVkZlcUZaVE5NLTYyV05aUHljZGpjMjRJQjBOTmxGX2t2RTljYU1EOHBkYTBsaFJzR0xsVW51eGIyOTdVanVxenlpSUVzS3d4ckIzVTk4MmZJZGNoMU9ybWlQR3pOYUZjQk5BMjBXU0FaNVRsTU14VVM2QzJXUTMyeHFkcS1mSHZxMGpDY3BqSjNqaDU3X1kwbjdDTEdHTkNLMy1R0gHHAUFVX3lxTFB4Ykc4M081bmlWVXZObFpwdEMyR19YN1lNaE45c0IzQnBoYXFWRmVxRlpUTk0tNjJXTlpQeWNkamMyNElCME5ObEZfa3ZFOWNhTUQ4cGRhMGxoUnNHTGxVbnV4YjI5N1VqdXF6eWlJRXNLd3hyQjNVOTgyZklkY2gxT3JtaVBHek5hRmNCTkEyMFdTQVo1VGxNTXhVUzZDMldRMzJ4cWRxLWZIdnEwakNjcGpKM2poNTdfWTBuN0NMR0dOQ0szLVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e4b947b2f722",
+      "title": "Se sospecha que un alumno de una escuela primaria en Ca Mau padece la enfermedad meningocócica.",
+      "published": "2026-12-03T18:13:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHJfS1lzd09MTy1FTTd1Wl9aY2JHRFFoc0E0YUJIZWQtOUNrX2pwOVFQWWdaR0FaOHplekZpZWlzOFhyREpLMFB1WGRYVmJyd0dvWlN2V2RGUUc3NG85UGJWVjdxRkt6YWxEb2IyMjNPczJiMEsyUnVBRkhwMnRkTjRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "enfermedad meningocócica",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2668485ef6ea",
+      "title": "Sanidad financiará Mounjaro para los pacientes de diabetes que también tengan obesidad: “Permitirá a los que más lo necesitan acceder a un medicamento innovador”",
+      "published": "2026-12-03T11:39:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdGNkLWliMWZNRTRvd2xKMWFPVXRFX2tjTF9SZ291eXlkN0x0WTVyZzZhVXVfVmk1YUtJRWNqb3lhM3dBYU00am5aTVRnNjBST1h0bjAxWHY2NEV4bGlCc1NjZGxfUEJFOVNGcDVLRk92TFdfNlBrVEVhd3ZuV242NzhHSFFyM01kLTRMVlBNaWZ1cVNzeFJIbVVjaVJiVVNLRVhPY19TWm4xZU9CUHhNMVpoX2Y5QkZzZkJzVlhEcFZOaGNlaG1lRWE3UkVZT2ZKbUdsODZJMHpfb2xqaEpNR1p4V1NuTEJMS2FpVVQxUFEteFpFS0pkSkdyOTZoRFljSmM2cmpjRDJSSWlkZ3MxNFJ6Qnp0aFVJcTdIam9zUUxHUVRuSnp6dtIBwwJBVV95cUxNdWFRUlZTMkNSX1hJanpySURqTlp1ZzhIQXRZaFNqcWc1c0RheGtaNXlDTkg2ZU1EdXJMUm0zOExXMFh2UWNHWXc5VjUtcW1mVFdralRhOHRkMG5XcmJWb3RxYVRSUENKQVE4b3JWcW1pTXFPc2ctdE81RHFmNUg3VWE3OXhxZHF2Z3g1X2NHQXN6SGhCU3JzVDVBTEVPbGc4VWdmOFg4ZkZPXzBJblpNRXQ3ZUROVEwyS0tZN21LRjdQaEh0RVdsYU53VDR6MUJLUU45WXFiZlpGZWhjcXlyY2I5ZzZhU2Z5M0lsUXZ4ZlZINllpaUI0Ukp4NEY4WGdGanlMbk5BTjZHYVRvSFZOOXh3NkRYdHdNcmFEb2JUSnN3UWlHQXNwR0p0S3pRSHI3SkVxVUg3aFhGc0J6U1FiWjNQZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "18a5004b8585",
+      "title": "El 70% de los españoles tiene déficit de vitamina D en invierno: síntomas y dosis recomendada",
+      "published": "2026-12-03T06:12:00+00:00",
+      "sources": [
+        {
+          "name": "Qué.es",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnYWY0ZkZ4OW9xaVZ2bW9aUTNhVHVDQ0xpaktXaGg0TFEwSWR3ZmZHTlhYd1otSXdMQW1SUk9VQzZZc2JMdWdQaUQtU1N4b1pEZUtkcEtCOWktSElYV1FRUXV6OU1NYUFBU1V6dHV0SFBLLWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "déficit de vitamina D",
+          "related_drugs": [
+            {
+              "slug": "calcitriol",
+              "name": "Calcitriol",
+              "url": "/drugs/calcitriol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89eda3c594e8",
+      "title": "Detectan señales de riesgo de trombosis en pacientes con cáncer de pulmón antes de que se forme el coágulo",
+      "published": "2026-12-02T18:25:47+00:00",
+      "sources": [
+        {
+          "name": "iSanidad",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmxmVW1qTFlGSGk5UGdPejFqMkNHak83TGFiZElZbDN1MXp0b2xsSHRJdXlhV3QtaExxd2loUnNNbHlwMUU1TWRRbDkxUXIxNW03UHZCc19wTW9CNzlPRTRvU2FMNEVqdFVueEszVEVMSHpoLVE5SWVfS0txLXJBcUhTWktYMnhadGdvWnloZG9yOUZ1cS05NGxKSkhsVGE1bjZPaFFPaFRTQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a77c06e5d70",
+      "title": "La hipertensión arterial en el embarazo: una alerta temprana de enfermedad cardiovascular",
+      "published": "2026-12-02T15:34:14+00:00",
+      "sources": [
+        {
+          "name": "LaSexta",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYtIB-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "32e8cb237ff8",
+      "title": "¿Por qué se te cae el pelo realmente? Un experto revela los 6 tipos de alopecia más comunes",
+      "published": "2026-12-02T13:00:02+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZxa2NWTUlRa201ZkZGdGNKcGFzY2N0XzVwVVJ0U2xtSjlnUjdSWFZZLUNZZVZiTjZWQm1iSDNOME9XV09xeURtaHZNSVg0LVVJN2pCOF9jSTZ3TkJ2RnE3YzUzTFZ0M3QweGlWQmx2TDVueXNXX3JwanFCeGpOb0YwdEtuUUpwWTQ3Z1NvSUhHekRTSV9lU0FnTFhmaHVVdkFreTJjakF4R1VGYU1zX2pRMUlpVTJmUUY5eFlJUEVCRVdYeVVMYVRRQXFLMXNz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "065df52d250b",
+      "title": "Video:El Dr. Bush habla sobre la enfermedad de Lyme-Manual MSD versión para público general - MSD Manuals",
+      "published": "2026-12-02T07:41:12+00:00",
+      "sources": [
+        {
+          "name": "MSD Manuals",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVZNSjg1N1ByYklVeDZ2ZjlZalNTaWZKVmNnZEJqVmprc1hYcEFRQnd5WXcxNDVuMGF3ME9LM19BMGl4bm1HZ0xLd19wcXBZTTVhWXh5MDlKRHY1Mk05N3Q0RGYxSmhHd2FWc2g1WGNOZ3JJS2tfUFlhcmhlSEtnQ19ORktKM2tpT05JTVNTWnVYaGZ2YVBma2ZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "enfermedad de Lyme",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0442fd4ff0d",
+      "title": "La \"tos del fumador\" altera la respiración y es potencialmente mortal: señales de riesgos y tratamiento del EPOC",
+      "published": "2026-12-01T20:09:12+00:00",
+      "sources": [
+        {
+          "name": "www.diariodetabasco.mx",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODQxVnpDZUgyXzhtdXdJal92SF9Ya2MzdzFzam1tMlRLNF9MVzJvQUVLRUFKb1BCZGk1MW5RdXFHLWJlSlEyMGx4MC1DendXV085aExjVl9Td1pXTFZTMG1DUm43Y2tyNWtCMmk3c2VLOElueDJmb0RWRnl0X0Z6SjR3b2ZldFgzdnVvMmMzamZPbUJOR0NQMEhmMHQ1TUp6YUlHQmlLc3BuMy02OENHQng4aHBhbEtnYWFoLWVzSDFRcG1BYzFEQWNBSXN5S2U0bEZoMTB2UUFRdGtmSkRSUVQtb1NHV2VUTFo2LTBaMTkwVFBaVm5VbWxnd09IRjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6735159ef417",
+      "title": "Complicaciones peligrosas para las personas con enfermedad pulmonar obstructiva crónica.",
+      "published": "2026-12-01T17:58:22+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQjlTbll6ZDBYN1pZOU54UHN2RUgySFVGMXgtaU5EWWVXcF9YaVlJVnlVczJpTmk2U2xSOFpxUW9RQ1FYVEdETlpMOUY2c3Y3SjBSSlVTOUFFWUlzMS11Y3g2X1Y0Mk15Tkg5LU92YWdJdFpVMHcya3ZhbHVPeGRjYmJ3Q2pFZ0pXVXo3eU55RmJVaC1wNl9ESQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "enfermedad pulmonar obstructiva crónica",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52e68203211c",
+      "title": "Humberto Elizondo enfrenta EPOC y explica por qué necesita oxígeno",
+      "published": "2026-12-01T17:56:41+00:00",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY0xoT2VXME9pT1VCcVduMHEtZU9fR1dmWkFGQnVhX21Uem9XVWlQQ05PRUZFaUowaFpaTUg2NmVCMTVGbllCaFdDaE1vNUFpUi1pZngySmtYd1k1Zkh5dUFfUnFsQjhnNFQwa1dUNUxaWmliSVhpU3VjUzNUcDlVSzFfSGc2VDBVbnNVbnMxZWxudW5oRU0wT3dLSVpCMDdSN1pvMDNhZXJKUU3SAZ8BQVVfeXFMUHgxYk5VODY5b0VlVGJzdVd5enU3dDhHMXBHUU9oaFVUZmJZc3FTVEh2RnRFSzQ0RElEUk4tMkVrZFZyVWFXWkt6RkZCeXNvMG44dFBOZ05mbTZyM1JyTndzdUh5Y0pwVWFBcDJrLXBvejNXV1dfVHFrU2IyaUZNMkpkODBXTG1uU1NjamMtUkdBUV9xZG04RTVLX01aOC00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88a8476019cf",
+      "title": "Medicamentos como Ozempic y Wegovy muestran resultados prometedores contra el cáncer de mama - Telemundo Chicago",
+      "published": "2026-12-01T16:36:16+00:00",
+      "sources": [
+        {
+          "name": "Telemundo Chicago",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1d7058e7de14",
+      "title": "¿Qué es la EPOC?, enfermedad contra la que lucha Humberto Elizondo y le arrebató la vida a Ricardo de Pascual - El Heraldo de México",
+      "published": "2026-12-01T14:33:50+00:00",
+      "sources": [
+        {
+          "name": "El Heraldo de México",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOU2RBcXUyMDVBbGluVHlWV1F3S3gzQ2pGVF9iOW5OMzlsbVdNTzd3cGozZFpLU2F0NXpiZzdrUlF4aW1WcFBvWlEtMmM5Q3JBZkZ5dzJPVTZKTHZvcmhQZHp2V21JNWhSZmlMa0RhWEFhNHpMSE84bHNvZElid3hlYXFIUnFIaXhYRU9oZWhrcVpwWVZvM3c4VVZRd3lHbzJtSDFlUmlMQlVqbzVsZ3J5Q0JzMXdaeXdTMlNBRTRESGw1VEUxTlZVay10aWJEYzctTkJBLWNsV0xoUEZuZHBOY2E2X0hXTThfSEVNLTNORFRFR1ZMZ2lzNFZJYXcwU2x0M0kw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61c01dd6f8e6",
+      "title": "Nuevos Tratamientos para la Miocardiopatía Amiloide",
+      "published": "2026-12-01T03:46:58+00:00",
+      "sources": [
+        {
+          "name": "Cedars-Sinai",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c4e13e8b363",
+      "title": "Ante aumento de casos en Chile: CAVEI propone incorporar vacuna contra el meningococo a estudiantes de 8vo básico - ADN Radio",
+      "published": "2026-11-30T22:41:52+00:00",
+      "sources": [
+        {
+          "name": "ADN Radio",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlZjbkQyU2ZjNnptYlhUOGc3UXBENzJJTnVsdWxoUmlOQUEwaFFlMlZaOV94ZVAyeGdSNUQxNmdXRHJ4em1BcXVHeE14aHNqWHRjQlhxLUZreTVvRU05OVdPU1RldUYzVHFVS0NOVWZ4T1VMMVN5T3Y2cGZNWUJHdGstRVRtODhadGhRR1ZxemdNR1lqckJ1YVpldkNhS19tZlV6NURJN3BpSkw2RGVRUkZpN1pFNEhlOFpwQi1KUjEzRXZDUmo5UENNcTRRc1AzNGVHYjd5WW5RR1ZHZTBxSkt30gH2AUFVX3lxTE8zYThlZngxTTVOMUNZZ0lSaDlzOVkyc00yTGxQM25nRlhjNVNhZEtmZVZKZ3VhQTdxRHhMMjFob3Z4MDBrMU1aNUVvYjVQbmFkN0wzaVdRQURkaVRaQ25yNHVIa0wwQnQzbklDMTAwbGNJbHdSUFh0VjU3eVNCZFpsR2NmS1ZSSDZHbEZjbnNWTzlsRGVHd0NlZzR2S3F1cVp0enMyNzhaQ2dhZkUtUDJoWWs5Y01KVmFrVXhtTC05elFzTHN2YllOMVdWc1pIUm9kWWpfUWNIaURhczFpeGhYOEd6TTcxSFJRMndRUlk1M2lQQ2tUdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningococo",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edcac736a9ed",
+      "title": "Cavei recomienda incorporar vacuna contra el meningococo en estudiantes de 8° básico ante aumento de casos de la enfermedad - The Clinic",
+      "published": "2026-11-30T20:25:47+00:00",
+      "sources": [
+        {
+          "name": "The Clinic",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWltalMxYnBZVlY5VGR0M013YlZoX3BKVlA5X2JnaXN4QVlQelNRcmJEUXlmWVZRcDNVYmxHNXlSOWRBOHdTMHdHTmNIMFNWQ1ZYNzBLOTROOGt6U3pfUTIwQnZKdjg1bUozdVliQVhRM3ZQdGU2WEdaUVRlUllJcFYwU1BWaWJTdDNjRDlqdkppLXdQTGlfS19wb2tKQmxZV2FVTGJMLTBsdy1oOFRINkRwRmVpeVdmeXhUMmFKbGdxX1BQY0w4ZFdpZUZlU1hMamdGR0xYcUpUSUlNWW50TUljbmgxRkdjcHJsNzJ0UEI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningococo",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca1ef02fce2a",
+      "title": "Navidad con diabetes: turrón sin azúcar, dulces y alcohol",
+      "published": "2026-11-30T16:45:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXFyYlgwa2Nld2ZuSTd2XzhTbkFLSHRIZGtmV3VocDhKbFlReDNnQ1puaVA4WkdIalk5Nmc1NjlWbVdCdlExZkx5enpLaXFSU0RaRHNWWmp4ckFnOFY3aDh0d2UwUW5QTGdwX3hPanBjRmVuVzBHaGdFOHBlWXcyblVlSWdFRzJTTUpPcHJNUTNEQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1bb91d696cce",
+      "title": "EPOC: 5 medidas para prevenir la enfermedad - Su Médico",
+      "published": "2026-11-30T16:13:49+00:00",
+      "sources": [
+        {
+          "name": "Su Médico",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTFo2YkZRTGxpeU8xNDIwVzd2dzEwZG5ydjQ1SGwtSEdUSlpweXNvenRQQmt0NDRBenpEclJYR2pDZXNWVGxJNE15ZWt4ZFZkZmZRY1Jia0V6WXgxZU94YXlTWXdRQjJpbGtjd0l2RTRXZlFRQ0hycFNrUm9DZ083RHhGS0kxaE15c2pDSFQybXFFNm90VE5MdmlsNVJLWGx4bnljRnFXZTNYY1h2T0h0VE9Nemt4Nk0xWFNEQUUxVHA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9006d38c156",
+      "title": "Endocarditis: la infección que puede dañar el corazón - El Caribe",
+      "published": "2026-11-30T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "El Caribe",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVNtY1ZvRmZNekZmYzFCQzJnWTRPR1laNE0xUE9nem1XbUFQak5zS09nQnZqQmFpcVRrUzluZWlac1NVd1ltckwwNVQ3LW5sRTFVeExfeGswVktkSDlrLWdwb2tFbUFqRkdWWnZyS25Sam05S2tLYi1jVWM2MnZ1MzFNdkczcDVnc24zMDI5aHBhOGRxZ3N5VVZwTG4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1b12791bd8ab",
       "title": "Feira de Nadal 2026 | Covelo - VIGO PLAN",
@@ -1582,25 +2567,6 @@
       ]
     },
     {
-      "id": "2668485ef6ea",
-      "title": "Sanidad financiará Mounjaro para los pacientes de diabetes que también tengan obesidad: “Permitirá a los que más lo necesitan acceder a un medicamento innovador”",
-      "published": "2026-12-03T11:39:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdGNkLWliMWZNRTRvd2xKMWFPVXRFX2tjTF9SZ291eXlkN0x0WTVyZzZhVXVfVmk1YUtJRWNqb3lhM3dBYU00am5aTVRnNjBST1h0bjAxWHY2NEV4bGlCc1NjZGxfUEJFOVNGcDVLRk92TFdfNlBrVEVhd3ZuV242NzhHSFFyM01kLTRMVlBNaWZ1cVNzeFJIbVVjaVJiVVNLRVhPY19TWm4xZU9CUHhNMVpoX2Y5QkZzZkJzVlhEcFZOaGNlaG1lRWE3UkVZT2ZKbUdsODZJMHpfb2xqaEpNR1p4V1NuTEJMS2FpVVQxUFEteFpFS0pkSkdyOTZoRFljSmM2cmpjRDJSSWlkZ3MxNFJ6Qnp0aFVJcTdIam9zUUxHUVRuSnp6dtIBwwJBVV95cUxNdWFRUlZTMkNSX1hJanpySURqTlp1ZzhIQXRZaFNqcWc1c0RheGtaNXlDTkg2ZU1EdXJMUm0zOExXMFh2UWNHWXc5VjUtcW1mVFdralRhOHRkMG5XcmJWb3RxYVRSUENKQVE4b3JWcW1pTXFPc2ctdE81RHFmNUg3VWE3OXhxZHF2Z3g1X2NHQXN6SGhCU3JzVDVBTEVPbGc4VWdmOFg4ZkZPXzBJblpNRXQ3ZUROVEwyS0tZN21LRjdQaEh0RVdsYU53VDR6MUJLUU45WXFiZlpGZWhjcXlyY2I5ZzZhU2Z5M0lsUXZ4ZlZINllpaUI0Ukp4NEY4WGdGanlMbk5BTjZHYVRvSFZOOXh3NkRYdHdNcmFEb2JUSnN3UWlHQXNwR0p0S3pRSHI3SkVxVUg3aFhGc0J6U1FiWjNQZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "f0cedc519d65",
       "title": "Desayunos solidarios para apoyar a la Asociación TDAH - Radio Comarca de Barros",
       "published": "2026-12-03T11:26:15+00:00",
@@ -2354,166 +3320,6 @@
       ]
     },
     {
-      "id": "88a8476019cf",
-      "title": "Medicamentos como Ozempic y Wegovy muestran resultados prometedores contra el cáncer de mama - Telemundo Chicago",
-      "published": "2026-12-01T16:36:16+00:00",
-      "sources": [
-        {
-          "name": "Telemundo Chicago",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "11822142c525",
       "title": "Salud Mental: \"Más que epidémico, el fenómeno de la ansiedad hoy es endémico\" - Alvear Ya",
       "published": "2026-12-01T10:43:55+00:00",
@@ -2891,41 +3697,6 @@
               "slug": "zanubrutinib",
               "name": "Zanubrutinib",
               "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "673263471eee",
-      "title": "Ca Mau: Niño de 10 años diagnosticado con enfermedad meningocócica; más de 300 personas recibieron antibióticos profilácticos.",
-      "published": "2026-12-04T10:05:17+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "enfermedad meningocócica",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
             }
           ]
         }
@@ -3806,76 +4577,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5c4e13e8b363",
-      "title": "Ante aumento de casos en Chile: CAVEI propone incorporar vacuna contra el meningococo a estudiantes de 8vo básico - ADN Radio",
-      "published": "2026-11-30T22:41:52+00:00",
-      "sources": [
-        {
-          "name": "ADN Radio",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlZjbkQyU2ZjNnptYlhUOGc3UXBENzJJTnVsdWxoUmlOQUEwaFFlMlZaOV94ZVAyeGdSNUQxNmdXRHJ4em1BcXVHeE14aHNqWHRjQlhxLUZreTVvRU05OVdPU1RldUYzVHFVS0NOVWZ4T1VMMVN5T3Y2cGZNWUJHdGstRVRtODhadGhRR1ZxemdNR1lqckJ1YVpldkNhS19tZlV6NURJN3BpSkw2RGVRUkZpN1pFNEhlOFpwQi1KUjEzRXZDUmo5UENNcTRRc1AzNGVHYjd5WW5RR1ZHZTBxSkt30gH2AUFVX3lxTE8zYThlZngxTTVOMUNZZ0lSaDlzOVkyc00yTGxQM25nRlhjNVNhZEtmZVZKZ3VhQTdxRHhMMjFob3Z4MDBrMU1aNUVvYjVQbmFkN0wzaVdRQURkaVRaQ25yNHVIa0wwQnQzbklDMTAwbGNJbHdSUFh0VjU3eVNCZFpsR2NmS1ZSSDZHbEZjbnNWTzlsRGVHd0NlZzR2S3F1cVp0enMyNzhaQ2dhZkUtUDJoWWs5Y01KVmFrVXhtTC05elFzTHN2YllOMVdWc1pIUm9kWWpfUWNIaURhczFpeGhYOEd6TTcxSFJRMndRUlk1M2lQQ2tUdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningococo",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "edcac736a9ed",
-      "title": "Cavei recomienda incorporar vacuna contra el meningococo en estudiantes de 8° básico ante aumento de casos de la enfermedad - The Clinic",
-      "published": "2026-11-30T20:25:47+00:00",
-      "sources": [
-        {
-          "name": "The Clinic",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWltalMxYnBZVlY5VGR0M013YlZoX3BKVlA5X2JnaXN4QVlQelNRcmJEUXlmWVZRcDNVYmxHNXlSOWRBOHdTMHdHTmNIMFNWQ1ZYNzBLOTROOGt6U3pfUTIwQnZKdjg1bUozdVliQVhRM3ZQdGU2WEdaUVRlUllJcFYwU1BWaWJTdDNjRDlqdkppLXdQTGlfS19wb2tKQmxZV2FVTGJMLTBsdy1oOFRINkRwRmVpeVdmeXhUMmFKbGdxX1BQY0w4ZFdpZUZlU1hMamdGR0xYcUpUSUlNWW50TUljbmgxRkdjcHJsNzJ0UEI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningococo",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
             }
           ]
         }

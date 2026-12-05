@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 6 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [México alerta sobre venta ilegal de fármacos para tratar la diabetes y la obesidad - Telemundo Dallas](https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1lwY2tQeUFuSDRsRDNNQVlGa3FrLUI5aktJbGkweWtpa3F2Sno4U1c2THBBSU00SHcyeWVkMXVaYWYzYmNUNmd6SThrdzY0RkM0cElPZFdiSi10TDYtU2Vxc2w4OEI2X0ZLQTNmdUdnOWdsT1FnRzNMczQweWhDdnZscHpCSXJPeXpQUFdaQ1hCaG92eU5EZlRYeURKSFg5VkFGWGhWSi1EZEhzRm5N0gG3AUFVX3lxTFAyakhyQkVmSHNJRlYtTGRVWTdxUWUydHJfeDNidWhsMklYbWRSckdtZ1VWRWpSSW1zOW9MQV9XQ05KSUlMMTlQMnR5dmRSbHhxcER6Sk90OWxaRTRwZ19QTm5XUzFRSzNjSjhrRm5iM0FTYW1nWXVpU0dVeGtCcFdqWjdyTi0zWExrbFd6MGd6bVAtdGlvdEVHTXFhN1NOYzgtbDR2VGI2WmJtSnIyTjN2b2gyaGE2aw?oc=5)
+
+2026-12-04
+
+Fuente: [Telemundo Dallas](https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1lwY2tQeUFuSDRsRDNNQVlGa3FrLUI5aktJbGkweWtpa3F2Sno4U1c2THBBSU00SHcyeWVkMXVaYWYzYmNUNmd6SThrdzY0RkM0cElPZFdiSi10TDYtU2Vxc2w4OEI2X0ZLQTNmdUdnOWdsT1FnRzNMczQweWhDdnZscHpCSXJPeXpQUFdaQ1hCaG92eU5EZlRYeURKSFg5VkFGWGhWSi1EZEhzRm5N0gG3AUFVX3lxTFAyakhyQkVmSHNJRlYtTGRVWTdxUWUydHJfeDNidWhsMklYbWRSckdtZ1VWRWpSSW1zOW9MQV9XQ05KSUlMMTlQMnR5dmRSbHhxcER6Sk90OWxaRTRwZ19QTm5XUzFRSzNjSjhrRm5iM0FTYW1nWXVpU0dVeGtCcFdqWjdyTi0zWExrbFd6MGd6bVAtdGlvdEVHTXFhN1NOYzgtbDR2VGI2WmJtSnIyTjN2b2gyaGE2aw?oc=5)
+
+---
 
 ### [Asamblea aprueba reforma a la Ley de Diabetes: ¿qué cambia para los pacientes?](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmlQeUk2UDNMUVFjSVBUd2Ziakxkdm1sei1YOUt4TzdqY3V1YXBUREpBM2FtTlc3MVRfNXlkejYxOVNLUHdERWJQMDJfZ0gzdjZqVXh6MGdkU0NRVWQ2aFpfdnp6ckpWU0R6SFhmaWFIYzR5aEVRSXRQZzZEZmR5Z1Jndk1XWFlRZjhpSFlCVS1QeDhXOUY5aW9rYlRfdk1yczFRbFU1cUZXZ1BFR2NPX2xPSDhfSEtvaU9ZT1F4OHJjQ2N3LVVqUmZrdkI5Y1F5Uks5alAzaUE3MGpmY2xCRUI4QU9obUVzNDI4NWdzWmprdDFBYXpFSFZTTmsxbzZWZUYtNGtxcWo1aXNhZHBj?oc=5)
 
@@ -61,6 +69,14 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdGNkLWliM
 2026-12-02
 
 Fuente: [Heraldo de Aragón](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeTNOZ3FwaTdrVk9HMGh2czBwd1hYd3hqN3JIUEhmUTNQSm95LUdrVmhqY1lvUjRkTXNhWlYyb2wtMGlIajU3UU5WbTRDVmtnLXdZb2RCc1dnMnFBWWZrWG5BSE1PV1FBWVhiYWFhY2dPUzd0WGt4UWNVejZxUExmSVZDUmlHZzRqZll1WDVmVnZDTzJNcU1ENzNBRVFSMmRzSGZqMkV3RS1LbWFCRElZekJsTVozci01MmRxVE9pbmlEX0h1NVdVV0M0LVk0d1JLclHSAdcBQVVfeXFMTmYtZFNaSTRDLXhFLU0waklETHZNcVNhb1N1MlY3QzNoNlY1U3RSYkI5YUJaZ2hHNHFOTnN5VXFoNzUtRTZXUmF4X1JHM2dDelBUZUI1LUlRUDFiQnlHbXNvT0taLS1xdElLdm9MSUEtWkN5LW41VS1YckZwbTVYa2FnT1RtQUVySWc5Q09zdG1GS2lYbWFvWFZBQ05pR1NDNzkzYzY2WXh4MlJrM0o1SWNTUk81dV9Wd0xMZnAtUzVnaTJGbDVvcnNIZENEbG5pWTB5ckxnVTQ?oc=5)
+
+---
+
+### [Navidad con diabetes: turrón sin azúcar, dulces y alcohol](https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXFyYlgwa2Nld2ZuSTd2XzhTbkFLSHRIZGtmV3VocDhKbFlReDNnQ1puaVA4WkdIalk5Nmc1NjlWbVdCdlExZkx5enpLaXFSU0RaRHNWWmp4ckFnOFY3aDh0d2UwUW5QTGdwX3hPanBjRmVuVzBHaGdFOHBlWXcyblVlSWdFRzJTTUpPcHJNUTNEQQ?oc=5)
+
+2026-11-30
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXFyYlgwa2Nld2ZuSTd2XzhTbkFLSHRIZGtmV3VocDhKbFlReDNnQ1puaVA4WkdIalk5Nmc1NjlWbVdCdlExZkx5enpLaXFSU0RaRHNWWmp4ckFnOFY3aDh0d2UwUW5QTGdwX3hPanBjRmVuVzBHaGdFOHBlWXcyblVlSWdFRzJTTUpPcHJNUTNEQQ?oc=5)
 
 ---
 
