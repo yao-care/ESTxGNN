@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ethambutol?">
-<strong>Ethambutol</strong> tiene actualmente <strong>10 noticias</strong> y 5 indicaciones predichas.
+<strong>Ethambutol</strong> tiene actualmente <strong>11 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [Cientos de personas tienen que tomar antibióticos profilácticos para prevenir la enfermedad meningocócica, lo que genera preocupación sobre el riesgo de infección.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
+
+---
 
 ### [Ca Mau: Niño de 10 años diagnosticado con enfermedad meningocócica; más de 300 personas recibieron antibióticos profilácticos.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5)
 

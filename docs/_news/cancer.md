@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre cáncer (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer (cancer). 14 noticias, 29 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer (cancer). 15 noticias, 29 medicamentos relacionados."
 permalink: /news/cancer/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
-<strong>cáncer (cancer)</strong> tiene actualmente <strong>14 noticias</strong> y 29 medicamentos relacionados.
+<strong>cáncer (cancer)</strong> tiene actualmente <strong>15 noticias</strong> y 29 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -57,7 +57,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [Sanidad incorpora la atención psicológica al abordaje del cáncer, la diabetes y otras enfermedades crónicas - Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
+
+2026-12-05
+
+Fuente: [Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
+
+---
 
 ### [El nuevo fármaco esperanzador y menos tóxico contra el cáncer de mama: así es el camino hacia España - Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxOSldaVC1vTDIxOXJGbkJMQktfV3B5S2pMS2h6cW9PWk5TTWY2UXMxdjBmb3F4TENmRkxrRGJfa05JeHBkRXFGNFdUVDRhbXdoUDdOU0dxSjNQa21vei1ZaVg5TzZQbWFMeWVvYU54SGpOVDV6dThCbzUyTWtXZ0ZhVDFlZERqbHFmdXZ4cXlRZ2JzbzdEX0ZWVnNsYU5hdmJVSUFtU1dGZjV2ZXY0bnZTREJGYUVZaE5yUGRtYTRPR1JVdU1hMGFBU3VLa0l3ZGMycEhIY3hMZ1dGcUpPQjhaNGhfUE1NelpuM1U4S09uWGl0Vk5sZDhGYU9ZUmlEcnNyNUVmVWU4ZWFUVWtXS2dCZ0Y2WEXSAZoCQVVfeXFMTktBaHFGUGVTTjVra0FINGdFVjNCaFVEMUNXRHptdnNSbWpneENEVzRNRHpkaG5OOFk2QTJIYjFpbUFWYkFwMXQ0SmZhZVJ0RUZFSXN0SGVaR1ROTkRYSmNxTk9leGRZMURvS1ZienJEZmxDLXQ0MVFSeE5qeFFIREJwN010TnRhT0t6U3RyZkEwck5tbnFqeW5uVW5faWtZNjJubmFtQUE2cGNkOEZBQmRKQzF2YmN2VEd1UlM3MzdaWC1iNWEteUF3bDlhUVBGUWlUbWI4b0ppbGxiN2ZMME8weDF6bEg0aEpGTUs1YnFBMGN0Tjh5V00tT1RFd3pOc3NDVWVScDJHamlXUjZSUnN4Q3h2UXIzQjB3?oc=5)
 

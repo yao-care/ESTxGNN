@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Panobinostat?">
-<strong>Panobinostat</strong> tiene actualmente <strong>16 noticias</strong> y 1 indicaciones predichas.
+<strong>Panobinostat</strong> tiene actualmente <strong>17 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Panobinostat con las
 <p><a href="{{ '/drugs/panobinostat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
+
+### [Sanidad incorpora la atención psicológica al abordaje del cáncer, la diabetes y otras enfermedades crónicas - Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
+
+---
 
 ### [Impulsar el tratamiento desde el inicio, desafío clave en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1Nvc2dENjE2MlRSNVpMNGItYU0yR2NWMy1icVh6ZnpBNGdPMXhZWmctTDNsdUQxUHJKMy0yS25Qb0JSVEZHcnJmZFkxQTVNZUpybEFVa0JXNW1rRExfSTJuLTlRMVNDRlg4ckVJMW1GLXZWVU8wcy1uUlJxb1hsTFNVMFZRbzZtQTE1X1lydlF4OXEyekdtcDBOTm5adEl3OVpQQ0hSWkYzZGxrWEh6dDhlcU1fUUnSAbwBQVVfeXFMTzZuQmlDaVN0ZDB6b09fR21FN1FNdlRpbVE3M05qMkRnTHFiWmprU01DMFY1ODFHc1kybWpWUDNDajlYQUFiRXU0cjlRdTRJRFhzTFRybGJ0dEgzVllzZTZfd1UtMUdZcmdaUWlXWFdYcWljaGxqWm1fVkdDdk1ER0RXRk40Tm5LMFpLT1ZWSjRvQVFHcXNNQXNnZmZEMTNoLW5JT0dJRTlGQUdKWUVEY1VUa2hMVVlheHRVNms?oc=5)
 

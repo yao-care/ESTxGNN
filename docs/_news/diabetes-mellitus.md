@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 7 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 8 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>7 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>8 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [Sanidad incorpora la atención psicológica al abordaje del cáncer, la diabetes y otras enfermedades crónicas - Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
+
+2026-12-05
+
+Fuente: [Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
+
+---
 
 ### [México alerta sobre venta ilegal de fármacos para tratar la diabetes y la obesidad - Telemundo Nueva Inglaterra](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUFNQeWV1amNsTDVaR3JhV3NjMWVDNXh6TF9oYzA5RWlPUlduS1hrTDRQUER0Vl8yU05DcWliMmh1U0kwZXFXZk1NRXZRZ3Vac3FGVFZMMnpPeURBd000ZjJIM0N2dGZkZ3VnVUt6a3g2U1VaSWhOVmNmdHg0WjdRVFFzZGdBam5BNm5iVjZodElrMl9ZMFcyREJlcko1OVNRakVKNkhJNDc1RE05WTJ2bVZNaEQ4emoyVUdj0gHDAUFVX3lxTE5wNm5JZWxXYzZTNFI0VU52SWl6Nl8xRm4zT214U1pQMS1HRG5hMnFKeHNmVHUwNVFmT0FLWUlWQzU3TXBPLTUwRHR4ek4yd3haT0N3SHkzNWRjTWJiZTZmekIzWGZQRUdWdmtrdVFud1FFRDJkeFNhd0Q2b1NLN3hOWXViMlF1SGhMaUkyRG91ekktLTU4M3Z3TlFvQWhrSFBoTUhxbUxUMVZjV01ST2dMUVJEQVo3VzlKNTFRUGp4WUY3NA?oc=5)
 

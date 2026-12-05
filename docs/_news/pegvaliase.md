@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pegvaliase. 3 indicaciones predichas."
 permalink: /news/pegvaliase/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Pegvaliase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pegvaliase?">
-<strong>Pegvaliase</strong> tiene actualmente <strong>1 noticias</strong> y 3 indicaciones predichas.
+<strong>Pegvaliase</strong> tiene actualmente <strong>2 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Pegvaliase con las �
 <p><a href="{{ '/drugs/pegvaliase/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Retinopatía diabética</span>
+
+<span class="news-basis">Relación: “Retinopatía diabética” → indicación predicha «Retinopatía diabética (diabetic retinopathy)» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5)
+
+---
 
 ### [Retinopatía diabética: Daños ocultos incluso cuando la visión permanece nítida.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWEdmV0dMVUdSWE1XTGVfV2xnTkF3UVFpeGFWazBtQVoxa3JQdEw5SDdMdGVoaTFySi1GdzFreFFQLU9yNmtwYnRtNUFpT09pbW5QX1BHeVJMem9GcDZSQUswMF9HcDVOVUFhNS1VVjJhcTZWTU5QcGVvY0I0bGdueGtfcGtBOTM2T2F6cUxCUTY?oc=5)
 
