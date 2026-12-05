@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Indacaterol. 10 indicaciones predichas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Indacaterol?">
-<strong>Indacaterol</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Indacaterol</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Ley Matías Colaprete: impulsan capacitaciones y un nuevo proyecto para concientizar sobre la anafilaxia](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPSTBIUnZoZlMwdXZ5SzVhV0VMRmVWbVJCOUs0WUZjeHV3T1I3dlQ0eEFHdGcyS3huRXBQUFFYUEIxa19NOENfVEdFd1prYW1Nb0lUNW5DaWl0VGpZMjFFWkxNbFNuRWJNTjVISXJ0UFYzYWxrRmFkSWVoNzF2Q1l2c2dvZTd5UFdqX0xNN1hiRTJJdlFFdzFtOFBfZG1PQUcwQ1pZcU5EVG0zTkZnaFN4V0dPTl9xRlRIa1p6NVJiZEw0YjMxNVhzdzktenR5aHFwTtIBzgFBVV95cUxPS2ZSRE82MktLVEJ4NkFSdVR6SzVIRG1PbU45OFJNWGNqc1Z5bG5YQ0swM2RCMFdOZ2p4bDZfWDkwYmNoMmQ2WTY2TEtlRWJ6WlpjWk04X3pBZkt1NnZud0swc1JRNlF6QVRseDhRX3ZHS1NXT1JXVGF6dV9pZ3FTWkY2elpLVEpKaEZqZ1htVm0wRDRidEt0cFZsbWhlWU51aHNIa1FRdWdxMnZDUjBvUWROVjlfd0llUjEwdUMyaU04ZFc3WC1OMm5VNV9RZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPSTBIUnZoZlMwdXZ5SzVhV0VMRmVWbVJCOUs0WUZjeHV3T1I3dlQ0eEFHdGcyS3huRXBQUFFYUEIxa19NOENfVEdFd1prYW1Nb0lUNW5DaWl0VGpZMjFFWkxNbFNuRWJNTjVISXJ0UFYzYWxrRmFkSWVoNzF2Q1l2c2dvZTd5UFdqX0xNN1hiRTJJdlFFdzFtOFBfZG1PQUcwQ1pZcU5EVG0zTkZnaFN4V0dPTl9xRlRIa1p6NVJiZEw0YjMxNVhzdzktenR5aHFwTtIBzgFBVV95cUxPS2ZSRE82MktLVEJ4NkFSdVR6SzVIRG1PbU45OFJNWGNqc1Z5bG5YQ0swM2RCMFdOZ2p4bDZfWDkwYmNoMmQ2WTY2TEtlRWJ6WlpjWk04X3pBZkt1NnZud0swc1JRNlF6QVRseDhRX3ZHS1NXT1JXVGF6dV9pZ3FTWkY2elpLVEpKaEZqZ1htVm0wRDRidEt0cFZsbWhlWU51aHNIa1FRdWdxMnZDUjBvUWROVjlfd0llUjEwdUMyaU04ZFc3WC1OMm5VNV9RZw?oc=5)
+
+---
 
 ### [Viviendo con hipertricosis, el "síndrome de hombre lobo" que afecta a una sola familia mexicana](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
 

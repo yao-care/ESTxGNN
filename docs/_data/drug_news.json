@@ -23,6 +23,42 @@
       "count": 1
     }
   ],
+  "/drugs/acitretin/": [
+    {
+      "url": "/news/acitretin/",
+      "title": "Noticias sobre Acitretin",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    }
+  ],
+  "/drugs/adapalene/": [
+    {
+      "url": "/news/adapalene/",
+      "title": "Noticias sobre Adapalene",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    }
+  ],
+  "/drugs/agomelatine/": [
+    {
+      "url": "/news/agomelatine/",
+      "title": "Noticias sobre Agomelatine",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
+    }
+  ],
   "/drugs/alfuzosin/": [
     {
       "url": "/news/alfuzosin/",
@@ -32,6 +68,23 @@
     {
       "url": "/news/hypertrichosis/",
       "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/alitretinoin/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    },
+    {
+      "url": "/news/alitretinoin/",
+      "title": "Noticias sobre Alitretinoin",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
       "count": 1
     }
   ],
@@ -436,12 +489,17 @@
     {
       "url": "/news/clomipramine/",
       "title": "Noticias sobre Clomipramine",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 12
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -461,6 +519,13 @@
       "count": 1
     }
   ],
+  "/drugs/clotrimazole/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
@@ -471,6 +536,18 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 14
+    }
+  ],
+  "/drugs/danazol/": [
+    {
+      "url": "/news/danazol/",
+      "title": "Noticias sobre Danazol",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/dasatinib/": [
@@ -525,24 +602,39 @@
     {
       "url": "/news/desogestrel/",
       "title": "Noticias sobre Desogestrel",
+      "count": 3
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
       "count": 2
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
       "count": 2
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/desvenlafaxine/": [
     {
       "url": "/news/desvenlafaxine/",
       "title": "Noticias sobre Desvenlafaxine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/depression/",
       "title": "Noticias sobre depresión (depression)",
       "count": 2
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
     }
   ],
   "/drugs/dexrazoxane/": [
@@ -573,12 +665,29 @@
     {
       "url": "/news/dienogest/",
       "title": "Noticias sobre Dienogest",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
       "count": 2
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
+    }
+  ],
+  "/drugs/diosmin/": [
+    {
+      "url": "/news/diosmin/",
+      "title": "Noticias sobre Diosmin",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/disopyramide/": [
@@ -658,6 +767,18 @@
       "count": 1
     }
   ],
+  "/drugs/duloxetine/": [
+    {
+      "url": "/news/duloxetine/",
+      "title": "Noticias sobre Duloxetine",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
+    }
+  ],
   "/drugs/dutasteride/": [
     {
       "url": "/news/dutasteride/",
@@ -682,6 +803,18 @@
       "count": 1
     }
   ],
+  "/drugs/elafibranor/": [
+    {
+      "url": "/news/elafibranor/",
+      "title": "Noticias sobre Elafibranor",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/entacapone/": [
     {
       "url": "/news/entacapone/",
@@ -698,12 +831,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Noticias sobre Epinephrine",
-      "count": 5
+      "count": 10
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre EPOC (obstructive lung disease)",
-      "count": 5
+      "count": 10
     }
   ],
   "/drugs/epirubicin/": [
@@ -718,6 +851,42 @@
       "count": 2
     }
   ],
+  "/drugs/erdafitinib/": [
+    {
+      "url": "/news/erdafitinib/",
+      "title": "Noticias sobre Erdafitinib",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
+    }
+  ],
+  "/drugs/esketamine/": [
+    {
+      "url": "/news/esketamine/",
+      "title": "Noticias sobre Esketamine",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
+    }
+  ],
+  "/drugs/estriol/": [
+    {
+      "url": "/news/estriol/",
+      "title": "Noticias sobre Estriol",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/ethambutol/": [
     {
       "url": "/news/ethambutol/",
@@ -730,6 +899,18 @@
       "count": 10
     }
   ],
+  "/drugs/etonogestrel/": [
+    {
+      "url": "/news/etonogestrel/",
+      "title": "Noticias sobre Etonogestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
@@ -740,6 +921,13 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 14
+    }
+  ],
+  "/drugs/famotidine/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
     }
   ],
   "/drugs/finasteride/": [
@@ -782,6 +970,11 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Noticias sobre Fluvoxamine",
+      "count": 2
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
       "count": 1
     },
     {
@@ -814,6 +1007,13 @@
       "count": 1
     }
   ],
+  "/drugs/fulvestrant/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/ganirelix/": [
     {
       "url": "/news/ganirelix/",
@@ -835,6 +1035,18 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/goserelin/": [
+    {
+      "url": "/news/goserelin/",
+      "title": "Noticias sobre Goserelin",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
       "count": 1
     }
   ],
@@ -948,6 +1160,11 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
       "count": 1
     },
     {
@@ -989,6 +1206,18 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
+      "count": 2
+    }
+  ],
+  "/drugs/ketoconazole/": [
+    {
+      "url": "/news/ketoconazole/",
+      "title": "Noticias sobre Ketoconazole",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
       "count": 2
     }
   ],
@@ -1057,6 +1286,18 @@
       "count": 14
     }
   ],
+  "/drugs/levonorgestrel/": [
+    {
+      "url": "/news/levonorgestrel/",
+      "title": "Noticias sobre Levonorgestrel",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/lidocaine/": [
     {
       "url": "/news/lidocaine/",
@@ -1110,6 +1351,20 @@
       "count": 1
     }
   ],
+  "/drugs/maraviroc/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    }
+  ],
+  "/drugs/mebendazole/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/mecasermin/": [
     {
       "url": "/news/mecasermin/",
@@ -1151,6 +1406,13 @@
       "count": 1
     }
   ],
+  "/drugs/methionine/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/methotrexate/": [
     {
       "url": "/news/methotrexate/",
@@ -1175,6 +1437,18 @@
       "count": 1
     }
   ],
+  "/drugs/mianserin/": [
+    {
+      "url": "/news/mianserin/",
+      "title": "Noticias sobre Mianserin",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
+    }
+  ],
   "/drugs/micafungin/": [
     {
       "url": "/news/micafungin/",
@@ -1185,6 +1459,18 @@
       "url": "/news/urinary-tract-infection/",
       "title": "Noticias sobre infecciones urinarias (urinary tract infection)",
       "count": 1
+    }
+  ],
+  "/drugs/miconazole/": [
+    {
+      "url": "/news/miconazole/",
+      "title": "Noticias sobre Miconazole",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
     }
   ],
   "/drugs/midodrine/": [
@@ -1208,6 +1494,30 @@
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre alopecia",
+      "count": 1
+    }
+  ],
+  "/drugs/misoprostol/": [
+    {
+      "url": "/news/misoprostol/",
+      "title": "Noticias sobre Misoprostol",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
+    }
+  ],
+  "/drugs/moclobemide/": [
+    {
+      "url": "/news/moclobemide/",
+      "title": "Noticias sobre Moclobemide",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
       "count": 1
     }
   ],
@@ -1238,6 +1548,18 @@
       "url": "/news/alopecia/",
       "title": "Noticias sobre alopecia",
       "count": 1
+    }
+  ],
+  "/drugs/nadifloxacin/": [
+    {
+      "url": "/news/nadifloxacin/",
+      "title": "Noticias sobre Nadifloxacin",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
     }
   ],
   "/drugs/nafarelin/": [
@@ -1310,16 +1632,28 @@
       "count": 3
     }
   ],
+  "/drugs/norelgestromin/": [
+    {
+      "url": "/news/norelgestromin/",
+      "title": "Noticias sobre Norelgestromin",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/norepinephrine/": [
     {
       "url": "/news/norepinephrine/",
       "title": "Noticias sobre Norepinephrine",
-      "count": 5
+      "count": 10
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre EPOC (obstructive lung disease)",
-      "count": 5
+      "count": 10
     }
   ],
   "/drugs/nortriptyline/": [
@@ -1344,6 +1678,18 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 14
+    }
+  ],
+  "/drugs/olanzapine/": [
+    {
+      "url": "/news/olanzapine/",
+      "title": "Noticias sobre Olanzapine",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
     }
   ],
   "/drugs/olmesartan/": [
@@ -1392,6 +1738,18 @@
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
       "count": 1
+    }
+  ],
+  "/drugs/ozenoxacin/": [
+    {
+      "url": "/news/ozenoxacin/",
+      "title": "Noticias sobre Ozenoxacin",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
     }
   ],
   "/drugs/panobinostat/": [
@@ -1447,28 +1805,45 @@
       "count": 1
     }
   ],
+  "/drugs/pemigatinib/": [
+    {
+      "url": "/news/pemigatinib/",
+      "title": "Noticias sobre Pemigatinib",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/pimozide/": [
     {
       "url": "/news/pimozide/",
       "title": "Noticias sobre Pimozide",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 12
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
     }
   ],
   "/drugs/pioglitazone/": [
     {
       "url": "/news/pioglitazone/",
       "title": "Noticias sobre Pioglitazone",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Noticias sobre diabetes (diabetes mellitus)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/pitolisant/": [
@@ -1565,6 +1940,18 @@
       "count": 2
     }
   ],
+  "/drugs/procaine/": [
+    {
+      "url": "/news/procaine/",
+      "title": "Noticias sobre Procaine",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
+      "count": 1
+    }
+  ],
   "/drugs/procarbazine/": [
     {
       "url": "/news/procarbazine/",
@@ -1606,6 +1993,30 @@
       "count": 13
     }
   ],
+  "/drugs/reboxetine/": [
+    {
+      "url": "/news/reboxetine/",
+      "title": "Noticias sobre Reboxetine",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
+    }
+  ],
+  "/drugs/regadenoson/": [
+    {
+      "url": "/news/regadenoson/",
+      "title": "Noticias sobre Regadenoson",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
+      "count": 1
+    }
+  ],
   "/drugs/regorafenib/": [
     {
       "url": "/news/regorafenib/",
@@ -1645,6 +2056,20 @@
       "url": "/news/endocarditis/",
       "title": "Noticias sobre endocarditis",
       "count": 1
+    }
+  ],
+  "/drugs/rifampicin/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    }
+  ],
+  "/drugs/risdiplam/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
     }
   ],
   "/drugs/risperidone/": [
@@ -1729,6 +2154,18 @@
       "count": 13
     }
   ],
+  "/drugs/salbutamol/": [
+    {
+      "url": "/news/salbutamol/",
+      "title": "Noticias sobre Salbutamol",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
+      "count": 1
+    }
+  ],
   "/drugs/selegiline/": [
     {
       "url": "/news/selegiline/",
@@ -1791,6 +2228,18 @@
     {
       "url": "/news/lyme-disease/",
       "title": "Noticias sobre enfermedad de Lyme (lyme disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/sulthiame/": [
+    {
+      "url": "/news/sulthiame/",
+      "title": "Noticias sobre Sulthiame",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
       "count": 1
     }
   ],
@@ -1895,6 +2344,30 @@
       "count": 1
     }
   ],
+  "/drugs/teriparatide/": [
+    {
+      "url": "/news/teriparatide/",
+      "title": "Noticias sobre Teriparatide",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
+    }
+  ],
+  "/drugs/theophylline/": [
+    {
+      "url": "/news/theophylline/",
+      "title": "Noticias sobre Theophylline",
+      "count": 1
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Noticias sobre asma (asthma)",
+      "count": 1
+    }
+  ],
   "/drugs/ticagrelor/": [
     {
       "url": "/news/ticagrelor/",
@@ -1931,6 +2404,23 @@
       "count": 5
     }
   ],
+  "/drugs/tocofersolan/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    },
+    {
+      "url": "/news/tocofersolan/",
+      "title": "Noticias sobre Tocofersolan",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Noticias sobre Amenorrea (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/tolcapone/": [
     {
       "url": "/news/tolcapone/",
@@ -1952,6 +2442,30 @@
     {
       "url": "/news/hypertrichosis/",
       "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/tranylcypromine/": [
+    {
+      "url": "/news/tranylcypromine/",
+      "title": "Noticias sobre Tranylcypromine",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
+    }
+  ],
+  "/drugs/trazodone/": [
+    {
+      "url": "/news/trazodone/",
+      "title": "Noticias sobre Trazodone",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
       "count": 1
     }
   ],
@@ -2066,6 +2580,18 @@
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
       "count": 2
+    }
+  ],
+  "/drugs/zolpidem/": [
+    {
+      "url": "/news/zolpidem/",
+      "title": "Noticias sobre Zolpidem",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
     }
   ]
 }

@@ -1,7 +1,665 @@
 {
-  "generated": "2026-12-05T03:42:22.062237+00:00",
-  "count": 106,
+  "generated": "2026-12-05T13:30:14.114772+00:00",
+  "count": 118,
   "news": [
+    {
+      "id": "e7b5d9924dbc",
+      "title": "¿Por qué vuelven a salir granos a los 50? El acné de la menopausia y el error que puede empeorarlo",
+      "published": "2026-12-05T09:03:51+00:00",
+      "sources": [
+        {
+          "name": "Mujerhoy",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUdxM1hQMGZBTTVFSDd2Rlo5U1VqRFNRdHB2N1ZRb1BORWlHYmhvbjdZczAxWFd6bEZjWlplZC1yWDhtSVB4R2R4QmV6VXd5OG1iQ3hoUWxOUWUxb0RvTUhYQVl2N2c2NGtXWVh6TVRZd1I1UXV3REVlSFpvUFBJN0ZtTUVOSXZkOXVKN1RkcTdmc3Z4NVdNNThaM3N2b29FX3ZVZjdzU1JZQWh1SFY1cWJ3emhpNEZtMDROcmNrX216TUJa0gHKAUFVX3lxTE9EcWZNVE1BZTJiUjBKNng1ZlU0eThyMXZKbUl0X1lyWFB5TTF5TTliTXlDVnFJdzlTaGQ3LTZMZGROSmVGWWdxRnJYTjJsSmdpRE1GcXU5cVhLT2FES0FzamZlRUJEMFVDVnJPWHZ4OUR2LUQ4eXFqdXVFRENobm55RXJMaENuOUhxUTJsNXFPNkpXbDFKTFM1VkVMN21sU1YxWkxnNEJNbE8wYnRmR0gwY2lSMlRlR0RUMjlhOURIV0doT1hVb2V0Z3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Acné",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b46eb9e91b2c",
+      "title": "Los expertos esperan que los medicamentos biológicos para el asma grave estén cubiertos por el seguro médico.",
+      "published": "2026-12-05T07:37:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeER6ZXR5V1VVNTFNM2d6VUVhZnRud3RhUjN5VWtuV1lkcjNUMlRHQnVKRmpsV1JJMmk3VXE3UGJMTnhDdC0xbVkyazVCcWlIZllCUU9IOWYtRlZpVjdjQjVNOG0xM0k3andiTjc5MW50WDRISEJqTUpwdlNwQlhhVi1HNnVMbEV4R0NkQmltRjFId2ZnNC1LcG9OSFdicGxISHhuZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4835f5be80c6",
+      "title": "México alerta sobre venta ilegal de fármacos para tratar la diabetes y la obesidad - Telemundo Nueva Inglaterra",
+      "published": "2026-12-04T23:40:00+00:00",
+      "sources": [
+        {
+          "name": "Telemundo Nueva Inglaterra",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUFNQeWV1amNsTDVaR3JhV3NjMWVDNXh6TF9oYzA5RWlPUlduS1hrTDRQUER0Vl8yU05DcWliMmh1U0kwZXFXZk1NRXZRZ3Vac3FGVFZMMnpPeURBd000ZjJIM0N2dGZkZ3VnVUt6a3g2U1VaSWhOVmNmdHg0WjdRVFFzZGdBam5BNm5iVjZodElrMl9ZMFcyREJlcko1OVNRakVKNkhJNDc1RE05WTJ2bVZNaEQ4emoyVUdj0gHDAUFVX3lxTE5wNm5JZWxXYzZTNFI0VU52SWl6Nl8xRm4zT214U1pQMS1HRG5hMnFKeHNmVHUwNVFmT0FLWUlWQzU3TXBPLTUwRHR4ek4yd3haT0N3SHkzNWRjTWJiZTZmekIzWGZQRUdWdmtrdVFud1FFRDJkeFNhd0Q2b1NLN3hOWXViMlF1SGhMaUkyRG91ekktLTU4M3Z3TlFvQWhrSFBoTUhxbUxUMVZjV01ST2dMUVJEQVo3VzlKNTFRUGp4WUY3NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ac778dff8216",
+      "title": "Ley Matías Colaprete: impulsan capacitaciones y un nuevo proyecto para concientizar sobre la anafilaxia",
+      "published": "2026-12-04T23:10:33+00:00",
+      "sources": [
+        {
+          "name": "Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPSTBIUnZoZlMwdXZ5SzVhV0VMRmVWbVJCOUs0WUZjeHV3T1I3dlQ0eEFHdGcyS3huRXBQUFFYUEIxa19NOENfVEdFd1prYW1Nb0lUNW5DaWl0VGpZMjFFWkxNbFNuRWJNTjVISXJ0UFYzYWxrRmFkSWVoNzF2Q1l2c2dvZTd5UFdqX0xNN1hiRTJJdlFFdzFtOFBfZG1PQUcwQ1pZcU5EVG0zTkZnaFN4V0dPTl9xRlRIa1p6NVJiZEw0YjMxNVhzdzktenR5aHFwTtIBzgFBVV95cUxPS2ZSRE82MktLVEJ4NkFSdVR6SzVIRG1PbU45OFJNWGNqc1Z5bG5YQ0swM2RCMFdOZ2p4bDZfWDkwYmNoMmQ2WTY2TEtlRWJ6WlpjWk04X3pBZkt1NnZud0swc1JRNlF6QVRseDhRX3ZHS1NXT1JXVGF6dV9pZ3FTWkY2elpLVEpKaEZqZ1htVm0wRDRidEt0cFZsbWhlWU51aHNIa1FRdWdxMnZDUjBvUWROVjlfd0llUjEwdUMyaU04ZFc3WC1OMm5VNV9RZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "Anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "584b4ceb93a8",
+      "title": "Acreditan con nivel de excelencia a la unidad de EPOC de Neumoloxía del CHUF - Diario de Ferrol",
+      "published": "2026-12-04T10:24:29+00:00",
+      "sources": [
+        {
+          "name": "Diario de Ferrol",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQk03NE1yYWhoVlpKU1BTd2lVei02OGdIS0Frb0xxZU1idnBEb2RJTU1GVW9fcUhQQUdTNjBQUkFKYXBpZFBQaG5VTVBiUkM2QW9STUhXeEQtY2RzT1Uwc3ZWZnJRRDBaZWV2bk5PT1NxSVJGRFBXZURIVDZvSGtORjVmTUZBNVZCczR4ZmNDNkh1Undsb2ZwMFdTeFczcHRKR3JJTktoRHA5Mlc0S2M4LXl0MngtX04wNkFac0oxajJfQ1BaYmVWVHdnWVR4LVRvWXVNUFBhTVVac2NmZmlxUE1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "635663e77d63",
+      "title": "Neumología del CHUF logra la acreditación nacional de excelencia en EPOC - Ferrol 360",
+      "published": "2026-12-04T07:36:09+00:00",
+      "sources": [
+        {
+          "name": "Ferrol 360",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbkgxd29aUU85ZlBqdzhaSHluWFFJbDdya3ZBUlFJUkZtRmRVNEJzTUhrZnB3MzRLRmRhWUdRczFjQ0xXdkdDaUlqYnJsZVJNcVhVWTNfQWVBNl9PeFVWc2U2WWIyV3hRdTBNRngzV2I5cnNRMzRMN19sVnd0SmdBdlZySk12Y21kMjRzazZhN3pua1M3X2JrZENB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "566c6857e467",
+      "title": "Antimicrobiano y muy eficaz contra el acné: así actúa el ácido hipocloroso, el activo coreano que necesitan las pieles sensibles",
+      "published": "2026-12-04T05:44:01+00:00",
+      "sources": [
+        {
+          "name": "Mujerhoy",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlZFSGtzdkRNUXNYdWttYXdpSkN2SlBjWGhWRWpjSGxRSUZ0N0ZOdVJGRm1YbEVMTnZIa0lJcWJEeUNBTjJMajBVZzNSRXVIaS1WNVpIZU1Pa2VIdzFCdDRoXy1LM3cwNk1ES2RWV2M0elpMY0FkUklyeVpmU2hFTl95LVB6T0pPN3lmenRwZV9aQVZ4ODhkbkJtVURIeF94Q3QybmpQVTBBajd1NmFjRVBwbUFmQmVWVDgtYndyNNIBxAFBVV95cUxQczJwTWtOWklSY25ZeFdrMzlMLVRiblFNU2lNLWIwVlFYY2pPYnN2c2x1V2FHRVJzQ2RHYnh3ZEw3Vk5aNkFQQl9vcm56V1QxZWEtMi0zVUhFQmxLdTFxVzNXd3hicUItYmt4aEs4VThMX2hjOXc3VFdKTjdOM3EwYURmSmU0WnR5WVdnbU5IaEpyRXU3TG9xNUVLYUZRaWFHQzc5QmMtbDM3QmpJNHU2LU1pODcyc1BFQXNvVDBoclh4b0Rr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Acné",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6179b3949a9e",
+      "title": "Ciclo Pilares de Los Andes: por qué Carlos Pagni habló de la agorafobia de los gobernadores al salir de sus provincias - Los Andes",
+      "published": "2026-12-03T23:35:00+00:00",
+      "sources": [
+        {
+          "name": "Los Andes",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "agoraphobia",
+          "keyword": "Agorafobia",
+          "related_drugs": [
+            {
+              "slug": "agomelatine",
+              "name": "Agomelatine",
+              "url": "/drugs/agomelatine/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "desvenlafaxine",
+              "name": "Desvenlafaxine",
+              "url": "/drugs/desvenlafaxine/"
+            },
+            {
+              "slug": "duloxetine",
+              "name": "Duloxetine",
+              "url": "/drugs/duloxetine/"
+            },
+            {
+              "slug": "esketamine",
+              "name": "Esketamine",
+              "url": "/drugs/esketamine/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            },
+            {
+              "slug": "moclobemide",
+              "name": "Moclobemide",
+              "url": "/drugs/moclobemide/"
+            },
+            {
+              "slug": "olanzapine",
+              "name": "Olanzapine",
+              "url": "/drugs/olanzapine/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "reboxetine",
+              "name": "Reboxetine",
+              "url": "/drugs/reboxetine/"
+            },
+            {
+              "slug": "tranylcypromine",
+              "name": "Tranylcypromine",
+              "url": "/drugs/tranylcypromine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            },
+            {
+              "slug": "zolpidem",
+              "name": "Zolpidem",
+              "url": "/drugs/zolpidem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7dc8213d8a8",
+      "title": "EPOC prevención: 5 medidas para cuidar tus pulmones - Revista Selecciones México",
+      "published": "2026-12-03T17:58:17+00:00",
+      "sources": [
+        {
+          "name": "Revista Selecciones México",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVpDbFJKS08yZDBvaUlWMVBpQVdPb3hqdU1SbkdrX2h4Y3hUSGZmRHBjeGNWaVZfWlBYc055RnZIOFBGbXlId3gxeVBrWVA3U3dVNlpQdVV6aTdONzVzX1NaUGxvbUtWbW9FT0Z5Rkx6cktwTVMyaHp4N0drQUNHbVpUU2cxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e0f3b84c7a4",
+      "title": "EPOC - El Independiente de Granada",
+      "published": "2026-12-03T17:53:46+00:00",
+      "sources": [
+        {
+          "name": "El Independiente de Granada",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByR1BIUUZTRUE5LWNTbl9tSTRjRHRMS2VuaTBWZzZoREl0YkhEOVNpMWtNUUh1bTI5dE91Wl9mazdzenZWQWtQVk5SczNHR0JoWjRNSmxmaFlfVlZlXzRMM1lfalFKZzhwU0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b381310f65c",
+      "title": "Siete de cada diez afectados no saben que tienen EPOC: el hospital de Ferrol, referente nacional en su detección precoz - La Voz de Galicia",
+      "published": "2026-12-03T11:10:00+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOczJ0V29hQVZKVElJXzJrbVVMS21hUnBSSkFHanlpSFBCZzVwajh1OGxSU1hkWE9wYnh1UFBIUHBEUFVRNmZvNUYtYmFSRGE2dXRndjc5Q1hPTDRhVlRxNVFwLUg2cVc0b1ZZbGdXSzZYY3V2b3BUWjdhUWZzWF9xcmZMd2NyZ3BuYU8zZ1FZRzRlMnlLMXczVHVZbTF3QlpzSC0yc1dMMFpzMm5SbzhGeTZxdHVObVF3MmJQd0RjQlhfRUpsNDFQdVdBZ3hSdHZGVmh1SDYyUi1QdmtZZUxtbE9wUjFrd1oza212dzFnMl9wU1dhWnFHZ1dYaF9aUUJ2LWlHbmhleDkzb1FIU1A4SU5FMnJiUmfSAZcCQVVfeXFMTnMydFdvYUFWSlRJSV8ya21VTEttYVJwUkpBR2p5aUhQQmc1cGo4dThsUlNYZFhPcGJ4dVBQSFBwRFBVUTZmbzVGLWJhUkRhNnV0Z3Y3OUNYT0w0YVZUcTVRcC1INnFXNG9WWWxnV0s2WGN1dm9wVFo3YVFmc1hfcXJmTHdjcmdwbmFPM2dRWUc0ZTJ5SzF3M1R1WW0xd0Jac0gtMnNXTDBaczJuUm84Rnk2cXR1Tm1RdzJiUHdEY0JYX0VKbDQxUHVXQWd4UnR2RlZodUg2MlItUHZrWWVMbWxPcFIxa3daM2ttdncxZzJfcFNXYVpxR2dXWGhfWlFCdi1pR25oZXg5M29RSFNQOElORTJyYlJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88a8476019cf",
+      "title": "Medicamentos como Ozempic y Wegovy muestran resultados prometedores contra el cáncer de mama - Telemundo Chicago",
+      "published": "2026-12-01T16:36:16+00:00",
+      "sources": [
+        {
+          "name": "Telemundo Chicago",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9dfe6f85c7b1",
+      "title": "Amenorrea exige diagnóstico médico: farmacias no pueden orientar el método anticonceptivo - Canal 10",
+      "published": "2026-11-30T14:31:48+00:00",
+      "sources": [
+        {
+          "name": "Canal 10",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUhHZHdCSWxXVXpOTC1wa1ZDdDhBMkdKWV81c3lBdDFSYWs1eXlKb1V6WnU3ZzBfWGtRaXdpazR1TVJMN0ExMGRZYUd5RTZKc3hSa0VIeWdoakVfdno1dnBxb2lOTWZOTThLNXBQYnRsOG9Sd2dBQVpmdmFBTEdtX3UtQWZXTHpXRzhfVVY3R0Itc1BRZFBKTW96VmVPUTl5MDdtcFhFdXBXZW95Y1V2VXJyaXd4OUV3R2R1czVUWUF4UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "amenorrhea",
+          "keyword": "Amenorrea",
+          "related_drugs": [
+            {
+              "slug": "alitretinoin",
+              "name": "Alitretinoin",
+              "url": "/drugs/alitretinoin/"
+            },
+            {
+              "slug": "danazol",
+              "name": "Danazol",
+              "url": "/drugs/danazol/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            },
+            {
+              "slug": "diosmin",
+              "name": "Diosmin",
+              "url": "/drugs/diosmin/"
+            },
+            {
+              "slug": "elafibranor",
+              "name": "Elafibranor",
+              "url": "/drugs/elafibranor/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "estriol",
+              "name": "Estriol",
+              "url": "/drugs/estriol/"
+            },
+            {
+              "slug": "etonogestrel",
+              "name": "Etonogestrel",
+              "url": "/drugs/etonogestrel/"
+            },
+            {
+              "slug": "goserelin",
+              "name": "Goserelin",
+              "url": "/drugs/goserelin/"
+            },
+            {
+              "slug": "misoprostol",
+              "name": "Misoprostol",
+              "url": "/drugs/misoprostol/"
+            },
+            {
+              "slug": "norelgestromin",
+              "name": "Norelgestromin",
+              "url": "/drugs/norelgestromin/"
+            },
+            {
+              "slug": "pemigatinib",
+              "name": "Pemigatinib",
+              "url": "/drugs/pemigatinib/"
+            },
+            {
+              "slug": "teriparatide",
+              "name": "Teriparatide",
+              "url": "/drugs/teriparatide/"
+            },
+            {
+              "slug": "tocofersolan",
+              "name": "Tocofersolan",
+              "url": "/drugs/tocofersolan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "484b2737edf6",
       "title": "México alerta sobre venta ilegal de fármacos para tratar la diabetes y la obesidad - Telemundo Dallas",
@@ -623,166 +1281,6 @@
               "slug": "norepinephrine",
               "name": "Norepinephrine",
               "url": "/drugs/norepinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "88a8476019cf",
-      "title": "Medicamentos como Ozempic y Wegovy muestran resultados prometedores contra el cáncer de mama - Telemundo Chicago",
-      "published": "2026-12-01T16:36:16+00:00",
-      "sources": [
-        {
-          "name": "Telemundo Chicago",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
