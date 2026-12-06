@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronabinol. 9 indicaciones predichas."
 permalink: /news/dronabinol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Dronabinol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronabinol?">
-<strong>Dronabinol</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronabinol</strong> tiene actualmente <strong>3 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Dronabinol con las �
 <p><a href="{{ '/drugs/dronabinol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (3)
+
+### [Dolor de cabeza: 7 señales que requieren atención médica](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR4N1FLSnJfR1kyVFJJaFpDWmt2eTFQbDQ2YlFDbXlpMm9lWERKTVhFZlQyR2hZemxZUUdITDl5eklCZGZLbHNSSi05bmZwelZrdFRUMWgwZ0ZjTGk1bVdpdFFNdVVRQnBVdTg3T2NqWFpqZkplZXFqUXJVaUFUOEJmWDNkN2NIRGQ1Y9IBlAFBVV95cUxPYk5JTUdZV2VhOElKTkFieW1oUFY1bHlJTW5DcnA2dHZlVUVZWV9vcTZQVDhXd2R0VXhqZldlNjVYMGdTYnRfTXoyTEw4OEZIRDZHeTNmeVVqblBVRlBtbElHZ0E4TUZKM0ZHZUJ5N2ZlLUplT2FQdjBndGhoV3NIQmtMaWttdWRQbXlBaWJQb05vbHpZ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Remolacha](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR4N1FLSnJfR1kyVFJJaFpDWmt2eTFQbDQ2YlFDbXlpMm9lWERKTVhFZlQyR2hZemxZUUdITDl5eklCZGZLbHNSSi05bmZwelZrdFRUMWgwZ0ZjTGk1bVdpdFFNdVVRQnBVdTg3T2NqWFpqZkplZXFqUXJVaUFUOEJmWDNkN2NIRGQ1Y9IBlAFBVV95cUxPYk5JTUdZV2VhOElKTkFieW1oUFY1bHlJTW5DcnA2dHZlVUVZWV9vcTZQVDhXd2R0VXhqZldlNjVYMGdTYnRfTXoyTEw4OEZIRDZHeTNmeVVqblBVRlBtbElHZ0E4TUZKM0ZHZUJ5N2ZlLUplT2FQdjBndGhoV3NIQmtMaWttdWRQbXlBaWJQb05vbHpZ?oc=5)
+
+---
+
+### [“Las palabras de Pogacar sobre Riccó deben haber sido un dolor de cabeza para UAE” - Ciclismo Internacional](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkVDeUt2TzQtRXJMenB6LVAtUUI2U1AtUjhSc1pxT0ZMdGkyU3N6ek5FU2M2NjVYX2c4amlPVW5nNlQ1LW5JN1VMcmxTNVY0ZkFNM0VtNkpkX21oQU1ud0NpLW85dEdCN2JOSzVfY2VRVDNzaUJqR0x0VzRPcXlQZFlYSGpaaExtR0MxVXhLb2J3VVp4a0I1Tnl4V3h2X3lBNHpoN0pzVEhFbV8wSDc5c2tJdkJ1NTlabXMyUnNDdi02LUk3ZzY1QVcxdC0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Ciclismo Internacional](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkVDeUt2TzQtRXJMenB6LVAtUUI2U1AtUjhSc1pxT0ZMdGkyU3N6ek5FU2M2NjVYX2c4amlPVW5nNlQ1LW5JN1VMcmxTNVY0ZkFNM0VtNkpkX21oQU1ud0NpLW85dEdCN2JOSzVfY2VRVDNzaUJqR0x0VzRPcXlQZFlYSGpaaExtR0MxVXhLb2J3VVp4a0I1Tnl4V3h2X3lBNHpoN0pzVEhFbV8wSDc5c2tJdkJ1NTlabXMyUnNDdi02LUk3ZzY1QVcxdC0?oc=5)
+
+---
 
 ### [Viviendo con hipertricosis, el "síndrome de hombre lobo" que afecta a una sola familia mexicana](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
 

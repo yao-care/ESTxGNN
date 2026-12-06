@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexketoprofen. 10 indicaciones predichas."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Dexketoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexketoprofen?">
-<strong>Dexketoprofen</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
+<strong>Dexketoprofen</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (10)
+
+### [Dolor de cabeza: 7 señales que requieren atención médica](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR4N1FLSnJfR1kyVFJJaFpDWmt2eTFQbDQ2YlFDbXlpMm9lWERKTVhFZlQyR2hZemxZUUdITDl5eklCZGZLbHNSSi05bmZwelZrdFRUMWgwZ0ZjTGk1bVdpdFFNdVVRQnBVdTg3T2NqWFpqZkplZXFqUXJVaUFUOEJmWDNkN2NIRGQ1Y9IBlAFBVV95cUxPYk5JTUdZV2VhOElKTkFieW1oUFY1bHlJTW5DcnA2dHZlVUVZWV9vcTZQVDhXd2R0VXhqZldlNjVYMGdTYnRfTXoyTEw4OEZIRDZHeTNmeVVqblBVRlBtbElHZ0E4TUZKM0ZHZUJ5N2ZlLUplT2FQdjBndGhoV3NIQmtMaWttdWRQbXlBaWJQb05vbHpZ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Remolacha](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR4N1FLSnJfR1kyVFJJaFpDWmt2eTFQbDQ2YlFDbXlpMm9lWERKTVhFZlQyR2hZemxZUUdITDl5eklCZGZLbHNSSi05bmZwelZrdFRUMWgwZ0ZjTGk1bVdpdFFNdVVRQnBVdTg3T2NqWFpqZkplZXFqUXJVaUFUOEJmWDNkN2NIRGQ1Y9IBlAFBVV95cUxPYk5JTUdZV2VhOElKTkFieW1oUFY1bHlJTW5DcnA2dHZlVUVZWV9vcTZQVDhXd2R0VXhqZldlNjVYMGdTYnRfTXoyTEw4OEZIRDZHeTNmeVVqblBVRlBtbElHZ0E4TUZKM0ZHZUJ5N2ZlLUplT2FQdjBndGhoV3NIQmtMaWttdWRQbXlBaWJQb05vbHpZ?oc=5)
+
+---
+
+### [“Las palabras de Pogacar sobre Riccó deben haber sido un dolor de cabeza para UAE” - Ciclismo Internacional](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkVDeUt2TzQtRXJMenB6LVAtUUI2U1AtUjhSc1pxT0ZMdGkyU3N6ek5FU2M2NjVYX2c4amlPVW5nNlQ1LW5JN1VMcmxTNVY0ZkFNM0VtNkpkX21oQU1ud0NpLW85dEdCN2JOSzVfY2VRVDNzaUJqR0x0VzRPcXlQZFlYSGpaaExtR0MxVXhLb2J3VVp4a0I1Tnl4V3h2X3lBNHpoN0pzVEhFbV8wSDc5c2tJdkJ1NTlabXMyUnNDdi02LUk3ZzY1QVcxdC0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Ciclismo Internacional](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkVDeUt2TzQtRXJMenB6LVAtUUI2U1AtUjhSc1pxT0ZMdGkyU3N6ek5FU2M2NjVYX2c4amlPVW5nNlQ1LW5JN1VMcmxTNVY0ZkFNM0VtNkpkX21oQU1ud0NpLW85dEdCN2JOSzVfY2VRVDNzaUJqR0x0VzRPcXlQZFlYSGpaaExtR0MxVXhLb2J3VVp4a0I1Tnl4V3h2X3lBNHpoN0pzVEhFbV8wSDc5c2tJdkJ1NTlabXMyUnNDdi02LUk3ZzY1QVcxdC0?oc=5)
+
+---
 
 ### [Las duras palabras de Lady Gaga sobre la fibromialgia: "Todo el lado derecho de mi cuerpo está sufriendo espasmos. Me duele la cara" - Cadena 100](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWkhKdTJMSHlpQnAxb0I0V1hiWGFUNTh3UFh0VjJYWVJiQ0t2eDhSVnk2YkVJLTBJbDM2ZGVMMkZLT0xwV2otN2VxTXotMmE5eDhOZGRsNmZOOHctWGNySi02d3dXVUxmd3NfUnhjVjNLSU1iSFo1NWVPUTc5N3FpckxqY09VblRCdWl4X3V2T2RnUDZfTTEySXBtZ2hkR1VobHRoTDk0bUg3bUw4RTZmeU1vSDVoaG1sWHRZY0tTQ2ZBdWEzV19yT1l4RXRxVDNGSG42R19BSkhwVEw5M2JjMm0tSjN2VE9kVFlhc3J0Z1E4SXfSAfgBQVVfeXFMTjduT1ZtcjBWUUZSdFZuTFlYWVU4QzZ4S21UYS14b05NSWhRUXJPN2lyX0FBZHZsR3ZqcGdiT29pRl9DWV94ZWVNZUtFbFBScF9VVXVhTHFfakp1RHpjMTIxOHNLamNvb0dwaXluWWdfUmhfTXRIRnEybmQ4YmRFMTFqbkdZZkpYLXJ4WFpfSXNFYjFkaDQ3YlA2MU5OMjZlYjIzTDZMU1pGdmZwS054SW96d09NSWdlQU9PRXExYmxaRTlKM2MwSDVtR3ZEeWVtMHBfd21fNUJBVThRZnZBSHlnY3VRZFdSZ195YklaUUg5bUtsd3ctRmM?oc=5)
 

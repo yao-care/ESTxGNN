@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 16 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 17 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
 
 ### [El documental sobre la heroína y el sida en Urretxu y Zumarraga ha ganado el premio del público en el Festival de Cine y Derechos Humanos de Errenteria - Noticias de Gipuzkoa](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN28xcjllRzZPek15dDZfcFk4NV9raVpDM1RrNFYzZzlDbklpREZmdTViSUhpMDRObWRXYkVKeFAyV3JtdmdNZ0hONzZXTnR6RXNSeGtPTHF5NnVMSDBxT2xNc2k5MW1HN1NCS2p1dU95Y1BBTy1SM29EaC1wdk1HVU9yUHgwRUsxS0FPQUVYYnBWWlZrUnFla1VMSFZvdkRIQW43bEFrNERYWjExWHBjaTBpMThwQkJk0gG-AUFVX3lxTFB4OVAzdGtmUGlDQVM4SGlaMkVsVlRScXBsbWNNZml5X2ZDWklzN1BBajNQRDNsNlBYdzA0aWxKUDNrVV95Tmw3dVVnNFNxY2dKNkVPYTlacU81QW1Najgzb01RRkRkVGhRMHJoQmdEWjV2aEQ3enNzOGl6eHVMaFhLa3BaRGZxZW44eGtYYmUyM2FOXzJzOFA0cFlaeDhiSDFqZlhCaEtxQVVvWk5RcFR4ZVhnUkpJaVpjbmZfWFE?oc=5)
 
@@ -157,6 +157,14 @@ Fuente: [Salud por Derecho](https://news.google.com/rss/articles/CBMiggFBVV95cUx
 2026-11-30
 
 Fuente: [CódigoF](https://news.google.com/rss/articles/CBMipgFBVV95cUxOc1BVLVVheEJ6dThCLTJlMHVDX0stOUlURFU4dTM1dDFqdXFRUkliX2swYTRYNzR2eE9wd3NwS1k0U1pmZFFzN3dIczhUTmhvZHFEeksxWEFnODE5Rmd3X2U0QTltSjRQM2tRdUQ4TkE0eHltNXlPZlRqRWw2TXJBMGxmOVBDZjJqVXVxVUdfSVVGbmNLMEYwSmFzejBhVnpHVGpxWDVR?oc=5)
+
+---
+
+### [La literatura rompe, desde lo íntimo, el estigma del sida y la heroína en los 80](https://news.google.com/rss/articles/CBMiygFBVV95cUxNV0Z1QndaMFZxY0xjSUxRdGVPQzNIRTVDTUFPRENvUkY0NDgzWUVmS3p3ekpLZ1FXZ0ZjTUQ0WGttcnJNTmloMTdfTTlFaGVUdGFHeDhqY2lhLXFvYUNrLWoxMlA3QXFQNjNmb05uaWhtUlVHbHVwd3E5UWN0SFNhelVkZWVrZERaaV91YU1kV254eWZZekVWbTVOQnJqbTJkSzhIQzVNMFFBNUgwYWhWYkIzRUVDMDN4ZXJBNzBBUVVzQ2Fxc1ROeUtB0gHkAUFVX3lxTFBlMjhOUlhfTkJLZ09BOE5lSVRkeGloYlhVUHFoUjBUMUJCSVpBU1ZONjI1dXlSQkttb3J1Ykt2ZHl4YjF6UExYZjYtaWtxQ2pEN3VaOGI5eks4QlhxbDJ5Mmkwc2Q4cTIzb2dmUFZVNDZONHBhRnE5dWlLMGJnYml3Um03d01SN2lXc0xlOW4yT2RzckV0Qm9ubVF2eC1ZRk1VdVZ4U3Y1SHJWUDlZUFhfSkJsck83WWFnY0trSElhb2xuaWhCV0VZOHhCUE1BdEw0VU9HSmVoS0Y0ZEQzQkRhZzBzdA?oc=5)
+
+2026-11-30
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiygFBVV95cUxNV0Z1QndaMFZxY0xjSUxRdGVPQzNIRTVDTUFPRENvUkY0NDgzWUVmS3p3ekpLZ1FXZ0ZjTUQ0WGttcnJNTmloMTdfTTlFaGVUdGFHeDhqY2lhLXFvYUNrLWoxMlA3QXFQNjNmb05uaWhtUlVHbHVwd3E5UWN0SFNhelVkZWVrZERaaV91YU1kV254eWZZekVWbTVOQnJqbTJkSzhIQzVNMFFBNUgwYWhWYkIzRUVDMDN4ZXJBNzBBUVVzQ2Fxc1ROeUtB0gHkAUFVX3lxTFBlMjhOUlhfTkJLZ09BOE5lSVRkeGloYlhVUHFoUjBUMUJCSVpBU1ZONjI1dXlSQkttb3J1Ykt2ZHl4YjF6UExYZjYtaWtxQ2pEN3VaOGI5eks4QlhxbDJ5Mmkwc2Q4cTIzb2dmUFZVNDZONHBhRnE5dWlLMGJnYml3Um03d01SN2lXc0xlOW4yT2RzckV0Qm9ubVF2eC1ZRk1VdVZ4U3Y1SHJWUDlZUFhfSkJsck83WWFnY0trSElhb2xuaWhCV0VZOHhCUE1BdEw0VU9HSmVoS0Y0ZEQzQkRhZzBzdA?oc=5)
 
 ---
 

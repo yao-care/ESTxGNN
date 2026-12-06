@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ozenoxacin. 1 indicaciones predichas."
 permalink: /news/ozenoxacin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Ozenoxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ozenoxacin?">
-<strong>Ozenoxacin</strong> tiene actualmente <strong>2 noticias</strong> y 1 indicaciones predichas.
+<strong>Ozenoxacin</strong> tiene actualmente <strong>3 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -27,13 +27,23 @@ Esta página combina las indicaciones predichas por IA para Ozenoxacin con las �
 <ul>
 <li><strong>Nivel de evidencia</strong>: L5</li>
 <li><strong>Indicaciones predichas (1)</strong>:<ul>
-<li>malaria</li>
+<li class="indication-matched">malaria<span class="indication-tag">📰 malaria</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ozenoxacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Tres personas contrajeron malaria tras regresar de África.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5)
+
+---
 
 ### [¿Por qué vuelven a salir granos a los 50? El acné de la menopausia y el error que puede empeorarlo](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUdxM1hQMGZBTTVFSDd2Rlo5U1VqRFNRdHB2N1ZRb1BORWlHYmhvbjdZczAxWFd6bEZjWlplZC1yWDhtSVB4R2R4QmV6VXd5OG1iQ3hoUWxOUWUxb0RvTUhYQVl2N2c2NGtXWVh6TVRZd1I1UXV3REVlSFpvUFBJN0ZtTUVOSXZkOXVKN1RkcTdmc3Z4NVdNNThaM3N2b29FX3ZVZjdzU1JZQWh1SFY1cWJ3emhpNEZtMDROcmNrX216TUJa0gHKAUFVX3lxTE9EcWZNVE1BZTJiUjBKNng1ZlU0eThyMXZKbUl0X1lyWFB5TTF5TTliTXlDVnFJdzlTaGQ3LTZMZGROSmVGWWdxRnJYTjJsSmdpRE1GcXU5cVhLT2FES0FzamZlRUJEMFVDVnJPWHZ4OUR2LUQ4eXFqdXVFRENobm55RXJMaENuOUhxUTJsNXFPNkpXbDFKTFM1VkVMN21sU1YxWkxnNEJNbE8wYnRmR0gwY2lSMlRlR0RUMjlhOURIV0doT1hVb2V0Z3c?oc=5)
 

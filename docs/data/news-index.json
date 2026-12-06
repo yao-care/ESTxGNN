@@ -1,7 +1,157 @@
 {
-  "generated": "2026-12-06T03:21:23.900434+00:00",
-  "count": 158,
+  "generated": "2026-12-06T13:42:51.437943+00:00",
+  "count": 169,
   "news": [
+    {
+      "id": "a047ffd7b7b7",
+      "title": "Dolor de cabeza: 7 señales que requieren atención médica",
+      "published": "2026-12-06T12:56:15+00:00",
+      "sources": [
+        {
+          "name": "Remolacha",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR4N1FLSnJfR1kyVFJJaFpDWmt2eTFQbDQ2YlFDbXlpMm9lWERKTVhFZlQyR2hZemxZUUdITDl5eklCZGZLbHNSSi05bmZwelZrdFRUMWgwZ0ZjTGk1bVdpdFFNdVVRQnBVdTg3T2NqWFpqZkplZXFqUXJVaUFUOEJmWDNkN2NIRGQ1Y9IBlAFBVV95cUxPYk5JTUdZV2VhOElKTkFieW1oUFY1bHlJTW5DcnA2dHZlVUVZWV9vcTZQVDhXd2R0VXhqZldlNjVYMGdTYnRfTXoyTEw4OEZIRDZHeTNmeVVqblBVRlBtbElHZ0E4TUZKM0ZHZUJ5N2ZlLUplT2FQdjBndGhoV3NIQmtMaWttdWRQbXlBaWJQb05vbHpZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "tramazoline",
+              "name": "Tramazoline",
+              "url": "/drugs/tramazoline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7cc55faab560",
+      "title": "Después de casi dos años de gestiones, un medicamento vital para las mujeres embarazadas llega a Rumanía / Aproximadamente 1,2 millones de comprimidos de Labetalol podrían importarse anualmente",
+      "published": "2026-12-06T10:07:48+00:00",
+      "sources": [
+        {
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZE0zWWh0Ry10Z05CRzB4eVp4WmpXQmdHcUlpeU9nMFQyRXBHbVhub0R5akxuU1drYTNCV2ptRmNVdWhFTGtQTnZ1OEhYV3pINk5QLS1KMGhPSUhHbW54RmpSSUVtdmd4WlkxbldIRmZYT2xUU3lkZ0JlbnJWX2FiNzd0TjFCMzhiQW1CNFVkaW91c1B6ZHUyMmNhZkJIdHBLQmoySmhRUkV1NUxlWXFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "labetalol",
+          "name": "Labetalol",
+          "slug": "labetalol",
+          "url": "/drugs/labetalol/"
+        }
+      ]
+    },
+    {
+      "id": "c4b02773a43c",
+      "title": "Tres personas contrajeron malaria tras regresar de África.",
+      "published": "2026-12-06T00:44:05+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "40679ae2cee3",
       "title": "Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento",
@@ -163,6 +313,578 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1ba88227564",
+      "title": "“Las palabras de Pogacar sobre Riccó deben haber sido un dolor de cabeza para UAE” - Ciclismo Internacional",
+      "published": "2026-12-05T21:54:50+00:00",
+      "sources": [
+        {
+          "name": "Ciclismo Internacional",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkVDeUt2TzQtRXJMenB6LVAtUUI2U1AtUjhSc1pxT0ZMdGkyU3N6ek5FU2M2NjVYX2c4amlPVW5nNlQ1LW5JN1VMcmxTNVY0ZkFNM0VtNkpkX21oQU1ud0NpLW85dEdCN2JOSzVfY2VRVDNzaUJqR0x0VzRPcXlQZFlYSGpaaExtR0MxVXhLb2J3VVp4a0I1Tnl4V3h2X3lBNHpoN0pzVEhFbV8wSDc5c2tJdkJ1NTlabXMyUnNDdi02LUk3ZzY1QVcxdC0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "tramazoline",
+              "name": "Tramazoline",
+              "url": "/drugs/tramazoline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c578f0d03a2a",
+      "title": "Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca",
+      "published": "2026-12-05T21:39:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "Retinopatía diabética",
+          "related_drugs": [
+            {
+              "slug": "catumaxomab",
+              "name": "Catumaxomab",
+              "url": "/drugs/catumaxomab/"
+            },
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "glucarpidase",
+              "name": "Glucarpidase",
+              "url": "/drugs/glucarpidase/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "lipegfilgrastim",
+              "name": "Lipegfilgrastim",
+              "url": "/drugs/lipegfilgrastim/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "pegvaliase",
+              "name": "Pegvaliase",
+              "url": "/drugs/pegvaliase/"
+            },
+            {
+              "slug": "sotatercept",
+              "name": "Sotatercept",
+              "url": "/drugs/sotatercept/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee300d2f0d0d",
+      "title": "\"La enfermedad coronaria es muy traicionera”",
+      "published": "2026-12-05T19:34:00+00:00",
+      "sources": [
+        {
+          "name": "LV16.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWktxVlljNE02RkJsR3RqOVdMZFlSOWl6TTBhT05Rb0VpemFQNlZFUXQwSWp1OXRTT1d0MFRyNTFuUUg5cDFPSnY3eFN2Y1YxQ3ZmMzZHQkZmZ2xYMWF2UXV4TUtpejRwNU84NHJRcFZSakhVNjlSbnhVMGdkQ0kwaFFSeGtUdlNL?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "enfermedad coronaria",
+          "related_drugs": [
+            {
+              "slug": "ebastine",
+              "name": "Ebastine",
+              "url": "/drugs/ebastine/"
+            },
+            {
+              "slug": "vinpocetine",
+              "name": "Vinpocetine",
+              "url": "/drugs/vinpocetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a7fa4587277",
+      "title": "Cuidado con el círculo vicioso de las enfermedades cardiovasculares y la ansiedad.",
+      "published": "2026-12-04T07:14:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0ljRTJpYlJEanlwOHI2OFdfZ3hpcmZldUM2M0xJRmh3SzZIcXRtNmloZ0M5RUYtV09zUE5xcDFyZ3k5cTdudmVYdFJNZUVhYXkwbFdjWmVRaldsaEZNaVh1WElHelBqNV9RdzY0OVF4ZVFaX1l2dlE1X0o5QTE1cg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "brotizolam",
+              "name": "Brotizolam",
+              "url": "/drugs/brotizolam/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4473be9b33fa",
+      "title": "Diabetes y prediabetes: cifras, tratamiento y cómo cuidar el corazón",
+      "published": "2026-12-03T22:15:56+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14bElDMWc2S2VFM2YtemRjMzhTQXJmM25jeDdCODFnWjhuZU1jNkhzclN0LVNqYjl5WmtWbUltTU9PdnY1QUZ4dm5pLUw0OFVSbWROUFZ3OWRPdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d6b3fcaa10f2",
+      "title": "Joven con elefantiasis comenzó tratamiento en Medellín: familia sigue buscando recursos para viajar a México",
+      "published": "2026-12-03T20:15:00+00:00",
+      "sources": [
+        {
+          "name": "Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "filariasis",
+          "keyword": "elefantiasis",
+          "related_drugs": [
+            {
+              "slug": "carbenoxolone",
+              "name": "Carbenoxolone",
+              "url": "/drugs/carbenoxolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e37eff6542b9",
+      "title": "La hipertensión arterial en el embarazo es una alerta temprana de enfermedad cardiovascular - Diario Extra",
+      "published": "2026-12-03T18:15:38+00:00",
+      "sources": [
+        {
+          "name": "Diario Extra",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGJHODNPNW5pVlV2TmxacHRDMkdfWDdZTWhOOXNCM0JwaGFxVkZlcUZaVE5NLTYyV05aUHljZGpjMjRJQjBOTmxGX2t2RTljYU1EOHBkYTBsaFJzR0xsVW51eGIyOTdVanVxenlpSUVzS3d4ckIzVTk4MmZJZGNoMU9ybWlQR3pOYUZjQk5BMjBXU0FaNVRsTU14VVM2QzJXUTMyeHFkcS1mSHZxMGpDY3BqSjNqaDU3X1kwbjdDTEdHTkNLMy1R0gHHAUFVX3lxTFB4Ykc4M081bmlWVXZObFpwdEMyR19YN1lNaE45c0IzQnBoYXFWRmVxRlpUTk0tNjJXTlpQeWNkamMyNElCME5ObEZfa3ZFOWNhTUQ4cGRhMGxoUnNHTGxVbnV4YjI5N1VqdXF6eWlJRXNLd3hyQjNVOTgyZklkY2gxT3JtaVBHek5hRmNCTkEyMFdTQVo1VGxNTXhVUzZDMldRMzJ4cWRxLWZIdnEwakNjcGpKM2poNTdfWTBuN0NMR0dOQ0szLVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bbea8c9271a5",
+      "title": "El viaje de Destiny: maternidad y anemia falciforme - Il Mattino",
+      "published": "2026-12-03T12:31:06+00:00",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1lsakF6cU13RVV4WXYyZ2h3QmdGMFlvaUdfOTlCdHl2dXFUdkNJMHVWbGxQZE1na2pqS3lyN2NYLTRuUFgzZjdCNkxySGprM0NiM3RlU0tIaHNYdGVEZzY2Wmxrc2tqb3VBWWdJTUlvRDU3TXc2c05jSzdJd1JyRURqZ2xXdmNWWjJNbGhXT1hLMk14SEHSAZsBQVVfeXFMTk1IUmJvQ2hSZEFiQUx6VS1PUk1jU3JUVlFVSXBiaTFoQ25BQW1scTZGbkpTWVFZYkRUWkFzZHZqUHVYOFZMTmYxX29RZWFrZURzREZ6U0FORW1fNnZnVTdtOGwyV2E0QVRBY1FtR080Ym9LOXdkZ0FuUlFhRnp1bjFnaEcxOS1iNnM1MEZJTFBCMGxuV0l1Z0JDSmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "anemia falciforme",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc88fae0eb94",
+      "title": "Video:El Dr. Bush habla sobre la enfermedad de Lyme-Manual MSD versión para público general - MSD Manuals",
+      "published": "2026-12-02T16:52:43+00:00",
+      "sources": [
+        {
+          "name": "MSD Manuals",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE9YTEtQRThlUzlhamZwUXJ5OF9Fc1M1VnRuOS1ycnpVZHFKR0FrUXhTQm1IMmRxMlFjSG10dGJGekRZQjVsVzZMYkNwRndUSkZYdkZGeVhESU1lUmV4MUY1ck5ia2wtTVBjbkpKSURxbEdheWhsMUNJZ2NDOWExb0paWjRhTTJiaHJNYUh3Ul9oZnpGWlVHMHo4Nzdzdk5vbW5mNng0S0ItY2p6emNZWWd6N2NtRUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "enfermedad de Lyme",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52c72fb5f7d7",
+      "title": "La hipertensión arterial en el embarazo: una alerta temprana de enfermedad cardiovascular",
+      "published": "2026-12-01T19:15:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmNjWmZXWkVRbUp5bm1MRUR2Z0tJOHVqX1BySUh6Q0l0Qk5Pc2pPdFdsVGxEc1FNS19DbmFCT09LQTVaTjFZczZPdm8zdlp4NmhtR2hZbVNfSnlmUkxCTGphdmZCRjFkeERITWlmczU2RHR6YlNYbDBtNEtuTWpodWFkczNXSnAzcHNDd1V3aTZEQVpoXzdwWERmbW9sUmItN3o4VGQ0ZDVZSW9HZ2ZWUUlWSks4enVCSlNjV2xXdEZpM1pIdWRQcWFaTkYzaWttYW9LX3pUYzbSAfMBQVVfeXFMT0RNeU1sMmtkaUdvZ01CZnZUSHVEX2laeGRZS2tGcFdXQW1oZFFCYVY0NW93RmNTS1c1QUVodjdIZkNCN2hFWXdQZ1kzc3RHOWhoU19EbkJpMWxBLW5STkIyREszOEg2RU1DY29kMzQ0dHlWcE1PRjAzdHlhbXZTdHZpTS1fcWxSTm5qMnRsOFZ3bmh6SElheTA2eU12R2NYQUJHYVBQODhKTzY4TDRCZTVRdmJVR3BMa2hxaHlNQWdvTXNoYWpNT0I1bUJ0Q2d6SDB5SkJwV0FtSzdDNF9UME9xYlM3aWpXWnkyV1ViVmw3T29F?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "88a8476019cf",
+      "title": "Medicamentos como Ozempic y Wegovy muestran resultados prometedores contra el cáncer de mama - Telemundo Chicago",
+      "published": "2026-12-01T16:36:16+00:00",
+      "sources": [
+        {
+          "name": "Telemundo Chicago",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61c01dd6f8e6",
+      "title": "Nuevos Tratamientos para la Miocardiopatía Amiloide",
+      "published": "2026-12-01T03:46:58+00:00",
+      "sources": [
+        {
+          "name": "Cedars-Sinai",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b79d123d30a",
+      "title": "La literatura rompe, desde lo íntimo, el estigma del sida y la heroína en los 80",
+      "published": "2026-11-30T07:31:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV0Z1QndaMFZxY0xjSUxRdGVPQzNIRTVDTUFPRENvUkY0NDgzWUVmS3p3ekpLZ1FXZ0ZjTUQ0WGttcnJNTmloMTdfTTlFaGVUdGFHeDhqY2lhLXFvYUNrLWoxMlA3QXFQNjNmb05uaWhtUlVHbHVwd3E5UWN0SFNhelVkZWVrZERaaV91YU1kV254eWZZekVWbTVOQnJqbTJkSzhIQzVNMFFBNUgwYWhWYkIzRUVDMDN4ZXJBNzBBUVVzQ2Fxc1ROeUtB0gHkAUFVX3lxTFBlMjhOUlhfTkJLZ09BOE5lSVRkeGloYlhVUHFoUjBUMUJCSVpBU1ZONjI1dXlSQkttb3J1Ykt2ZHl4YjF6UExYZjYtaWtxQ2pEN3VaOGI5eks4QlhxbDJ5Mmkwc2Q4cTIzb2dmUFZVNDZONHBhRnE5dWlLMGJnYml3Um03d01SN2lXc0xlOW4yT2RzckV0Qm9ubVF2eC1ZRk1VdVZ4U3Y1SHJWUDlZUFhfSkJsck83WWFnY0trSElhb2xuaWhCV0VZOHhCUE1BdEw0VU9HSmVoS0Y0ZEQzQkRhZzBzdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
             }
           ]
         }
@@ -976,166 +1698,6 @@
       ]
     },
     {
-      "id": "88a8476019cf",
-      "title": "Medicamentos como Ozempic y Wegovy muestran resultados prometedores contra el cáncer de mama - Telemundo Chicago",
-      "published": "2026-12-01T16:36:16+00:00",
-      "sources": [
-        {
-          "name": "Telemundo Chicago",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2ad066d1da67",
       "title": "VIH y sida, historia de otra pandemia - Señal Memoria",
       "published": "2026-12-01T08:00:00+00:00",
@@ -1225,71 +1787,6 @@
               "slug": "sulthiame",
               "name": "Sulthiame",
               "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c578f0d03a2a",
-      "title": "Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca",
-      "published": "2026-12-05T21:39:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "Retinopatía diabética",
-          "related_drugs": [
-            {
-              "slug": "catumaxomab",
-              "name": "Catumaxomab",
-              "url": "/drugs/catumaxomab/"
-            },
-            {
-              "slug": "denosumab",
-              "name": "Denosumab",
-              "url": "/drugs/denosumab/"
-            },
-            {
-              "slug": "glucarpidase",
-              "name": "Glucarpidase",
-              "url": "/drugs/glucarpidase/"
-            },
-            {
-              "slug": "guselkumab",
-              "name": "Guselkumab",
-              "url": "/drugs/guselkumab/"
-            },
-            {
-              "slug": "lipegfilgrastim",
-              "name": "Lipegfilgrastim",
-              "url": "/drugs/lipegfilgrastim/"
-            },
-            {
-              "slug": "pegfilgrastim",
-              "name": "Pegfilgrastim",
-              "url": "/drugs/pegfilgrastim/"
-            },
-            {
-              "slug": "pegvaliase",
-              "name": "Pegvaliase",
-              "url": "/drugs/pegvaliase/"
-            },
-            {
-              "slug": "sotatercept",
-              "name": "Sotatercept",
-              "url": "/drugs/sotatercept/"
-            },
-            {
-              "slug": "tildrakizumab",
-              "name": "Tildrakizumab",
-              "url": "/drugs/tildrakizumab/"
             }
           ]
         }
@@ -2185,31 +2682,6 @@
               "slug": "vancomycin",
               "name": "Vancomycin",
               "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d6b3fcaa10f2",
-      "title": "Joven con elefantiasis comenzó tratamiento en Medellín: familia sigue buscando recursos para viajar a México",
-      "published": "2026-12-03T20:15:00+00:00",
-      "sources": [
-        {
-          "name": "Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "filariasis",
-          "keyword": "elefantiasis",
-          "related_drugs": [
-            {
-              "slug": "carbenoxolone",
-              "name": "Carbenoxolone",
-              "url": "/drugs/carbenoxolone/"
             }
           ]
         }
@@ -3304,25 +3776,6 @@
       ]
     },
     {
-      "id": "e37eff6542b9",
-      "title": "La hipertensión arterial en el embarazo es una alerta temprana de enfermedad cardiovascular - Diario Extra",
-      "published": "2026-12-03T18:15:38+00:00",
-      "sources": [
-        {
-          "name": "Diario Extra",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGJHODNPNW5pVlV2TmxacHRDMkdfWDdZTWhOOXNCM0JwaGFxVkZlcUZaVE5NLTYyV05aUHljZGpjMjRJQjBOTmxGX2t2RTljYU1EOHBkYTBsaFJzR0xsVW51eGIyOTdVanVxenlpSUVzS3d4ckIzVTk4MmZJZGNoMU9ybWlQR3pOYUZjQk5BMjBXU0FaNVRsTU14VVM2QzJXUTMyeHFkcS1mSHZxMGpDY3BqSjNqaDU3X1kwbjdDTEdHTkNLMy1R0gHHAUFVX3lxTFB4Ykc4M081bmlWVXZObFpwdEMyR19YN1lNaE45c0IzQnBoYXFWRmVxRlpUTk0tNjJXTlpQeWNkamMyNElCME5ObEZfa3ZFOWNhTUQ4cGRhMGxoUnNHTGxVbnV4YjI5N1VqdXF6eWlJRXNLd3hyQjNVOTgyZklkY2gxT3JtaVBHek5hRmNCTkEyMFdTQVo1VGxNTXhVUzZDMldRMzJ4cWRxLWZIdnEwakNjcGpKM2poNTdfWTBuN0NMR0dOQ0szLVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "18a5004b8585",
       "title": "El 70% de los españoles tiene déficit de vitamina D en invierno: síntomas y dosis recomendada",
       "published": "2026-12-03T06:12:00+00:00",
@@ -3501,31 +3954,6 @@
               "slug": "norepinephrine",
               "name": "Norepinephrine",
               "url": "/drugs/norepinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "61c01dd6f8e6",
-      "title": "Nuevos Tratamientos para la Miocardiopatía Amiloide",
-      "published": "2026-12-01T03:46:58+00:00",
-      "sources": [
-        {
-          "name": "Cedars-Sinai",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "miocardiopatía",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
             }
           ]
         }

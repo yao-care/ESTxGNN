@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Candesartan. 9 indicaciones predichas."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Candesartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Candesartan?">
-<strong>Candesartan</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Candesartan</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Candesartan con las 
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
 
 ### [¿Puede dañarte las arterias una tensión que todavía no es hipertensión?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcnZTSFg0SFBTU2VIdHlqQVl5RW5xclBHbDFEY1F1NnVFeGZXaXJJdTZKMXdoX1pGMS1Wc285ZGtxMFpBeE9QbktrZHZwSTdBRGMtNnA3VGkxdHZJbEhrVWNCUmI3aFpjV2ZGcV9lTXoxQUN6Z1JhN3RuZ1lRYlNwU2twcnE4aXhsbGlHc3BTeHcxbHU0VVZ1RmhNcWFXMXPSAZ8BQVVfeXFMTXJ2U0hYNEhQU1NlSHR5akFZeUVucXJQR2wxRGNRdTZ1RXhmV2lySXU2SjF3aF9aRjEtVnNvOWRrcTBaQXhPUG5La2R2cEk3QURjLTZwN1RpMXR2SWxIa1VjQlJiN2haY1dmRnFfZU16MUFDemdSYTd0bmdZUWJTcFNrcHJxOGl4bGxpR3NwU3h3MWx1NFVWdUZoTXFhVzFz?oc=5)
 
@@ -90,6 +90,16 @@ Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi-AFBVV95cUxObVFzcmMzZ
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZxa2NWTUlRa201ZkZGdGNKcGFzY2N0XzVwVVJ0U2xtSjlnUjdSWFZZLUNZZVZiTjZWQm1iSDNOME9XV09xeURtaHZNSVg0LVVJN2pCOF9jSTZ3TkJ2RnE3YzUzTFZ0M3QweGlWQmx2TDVueXNXX3JwanFCeGpOb0YwdEtuUUpwWTQ3Z1NvSUhHekRTSV9lU0FnTFhmaHVVdkFreTJjakF4R1VGYU1zX2pRMUlpVTJmUUY5eFlJUEVCRVdYeVVMYVRRQXFLMXNz?oc=5)
+
+---
+
+### [La hipertensión arterial en el embarazo: una alerta temprana de enfermedad cardiovascular](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmNjWmZXWkVRbUp5bm1MRUR2Z0tJOHVqX1BySUh6Q0l0Qk5Pc2pPdFdsVGxEc1FNS19DbmFCT09LQTVaTjFZczZPdm8zdlp4NmhtR2hZbVNfSnlmUkxCTGphdmZCRjFkeERITWlmczU2RHR6YlNYbDBtNEtuTWpodWFkczNXSnAzcHNDd1V3aTZEQVpoXzdwWERmbW9sUmItN3o4VGQ0ZDVZSW9HZ2ZWUUlWSks4enVCSlNjV2xXdEZpM1pIdWRQcWFaTkYzaWttYW9LX3pUYzbSAfMBQVVfeXFMT0RNeU1sMmtkaUdvZ01CZnZUSHVEX2laeGRZS2tGcFdXQW1oZFFCYVY0NW93RmNTS1c1QUVodjdIZkNCN2hFWXdQZ1kzc3RHOWhoU19EbkJpMWxBLW5STkIyREszOEg2RU1DY29kMzQ0dHlWcE1PRjAzdHlhbXZTdHZpTS1fcWxSTm5qMnRsOFZ3bmh6SElheTA2eU12R2NYQUJHYVBQODhKTzY4TDRCZTVRdmJVR3BMa2hxaHlNQWdvTXNoYWpNT0I1bUJ0Q2d6SDB5SkJwV0FtSzdDNF9UME9xYlM3aWpXWnkyV1ViVmw3T29F?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmNjWmZXWkVRbUp5bm1MRUR2Z0tJOHVqX1BySUh6Q0l0Qk5Pc2pPdFdsVGxEc1FNS19DbmFCT09LQTVaTjFZczZPdm8zdlp4NmhtR2hZbVNfSnlmUkxCTGphdmZCRjFkeERITWlmczU2RHR6YlNYbDBtNEtuTWpodWFkczNXSnAzcHNDd1V3aTZEQVpoXzdwWERmbW9sUmItN3o4VGQ0ZDVZSW9HZ2ZWUUlWSks4enVCSlNjV2xXdEZpM1pIdWRQcWFaTkYzaWttYW9LX3pUYzbSAfMBQVVfeXFMT0RNeU1sMmtkaUdvZ01CZnZUSHVEX2laeGRZS2tGcFdXQW1oZFFCYVY0NW93RmNTS1c1QUVodjdIZkNCN2hFWXdQZ1kzc3RHOWhoU19EbkJpMWxBLW5STkIyREszOEg2RU1DY29kMzQ0dHlWcE1PRjAzdHlhbXZTdHZpTS1fcWxSTm5qMnRsOFZ3bmh6SElheTA2eU12R2NYQUJHYVBQODhKTzY4TDRCZTVRdmJVR3BMa2hxaHlNQWdvTXNoYWpNT0I1bUJ0Q2d6SDB5SkJwV0FtSzdDNF9UME9xYlM3aWpXWnkyV1ViVmw3T29F?oc=5)
 
 ---
 

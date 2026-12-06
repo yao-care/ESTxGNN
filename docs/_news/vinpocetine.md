@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vinpocetine. 7 indicaciones predichas."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Vinpocetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Vinpocetine?">
-<strong>Vinpocetine</strong> tiene actualmente <strong>1 noticias</strong> y 7 indicaciones predichas.
+<strong>Vinpocetine</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Vinpocetine con las 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### ["La enfermedad coronaria es muy traicionera”](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWktxVlljNE02RkJsR3RqOVdMZFlSOWl6TTBhT05Rb0VpemFQNlZFUXQwSWp1OXRTT1d0MFRyNTFuUUg5cDFPSnY3eFN2Y1YxQ3ZmMzZHQkZmZ2xYMWF2UXV4TUtpejRwNU84NHJRcFZSakhVNjlSbnhVMGdkQ0kwaFFSeGtUdlNL?oc=5)
+
+2026-12-05 <span class="news-indication-tag">enfermedad coronaria</span>
+
+<span class="news-basis">Relación: “enfermedad coronaria” → indicación predicha «Enfermedad de las arterias coronarias (coronary artery disease)» (L5)</span>
+
+Fuente: [LV16.com.ar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWktxVlljNE02RkJsR3RqOVdMZFlSOWl6TTBhT05Rb0VpemFQNlZFUXQwSWp1OXRTT1d0MFRyNTFuUUg5cDFPSnY3eFN2Y1YxQ3ZmMzZHQkZmZ2xYMWF2UXV4TUtpejRwNU84NHJRcFZSakhVNjlSbnhVMGdkQ0kwaFFSeGtUdlNL?oc=5)
+
+---
 
 ### [Dos paros cardíacos debidos a fibrilación ventricular, con riesgo tardío de isquemia miocárdica extensa.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPakFKdFRfTnY3UWtrTExDMHhjeHU2N0s1X3hHY2lfZlpCMmd2aEwwNzU2STNUbWVPVjg2ak1kc3c1T0dZR2kxR2QydHhWZFFHNW5haDY2ZS05RjdPNGtvanFNTC1BbnJFeVlTYTJHc2hvQ1BQTXAydHMyRm9ROXZmUEROVWJhenFCTlQ0VWZMeDNIWTRuYkE1RVVaUG9NVVZELUE?oc=5)
 

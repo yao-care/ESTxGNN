@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <li><strong>Indicaciones predichas (10)</strong>:<ul>
 <li>Anemia megaloblástica (megaloblastic anemia (disease))</li>
 <li>Colangitis esclerosante (sclerosing cholangitis)</li>
-<li>sickle cell disease and related diseases</li>
+<li class="indication-matched">sickle cell disease and related diseases<span class="indication-tag">📰 anemia falciforme</span></li>
 <li>sickle cell-hemoglobin d disease syndrome</li>
 <li>sickle cell-beta-thalassemia disease syndrome</li>
 <li>sickle cell-hemoglobin c disease syndrome</li>
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
 
 ### [Cientos de personas tienen que tomar antibióticos profilácticos para prevenir la enfermedad meningocócica, lo que genera preocupación sobre el riesgo de infección.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
 
@@ -91,6 +91,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0NSVH
 <span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHJfS1lzd09MTy1FTTd1Wl9aY2JHRFFoc0E0YUJIZWQtOUNrX2pwOVFQWWdaR0FaOHplekZpZWlzOFhyREpLMFB1WGRYVmJyd0dvWlN2V2RGUUc3NG85UGJWVjdxRkt6YWxEb2IyMjNPczJiMEsyUnVBRkhwMnRkTjRn?oc=5)
+
+---
+
+### [El viaje de Destiny: maternidad y anemia falciforme - Il Mattino](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1lsakF6cU13RVV4WXYyZ2h3QmdGMFlvaUdfOTlCdHl2dXFUdkNJMHVWbGxQZE1na2pqS3lyN2NYLTRuUFgzZjdCNkxySGprM0NiM3RlU0tIaHNYdGVEZzY2Wmxrc2tqb3VBWWdJTUlvRDU3TXc2c05jSzdJd1JyRURqZ2xXdmNWWjJNbGhXT1hLMk14SEHSAZsBQVVfeXFMTk1IUmJvQ2hSZEFiQUx6VS1PUk1jU3JUVlFVSXBiaTFoQ25BQW1scTZGbkpTWVFZYkRUWkFzZHZqUHVYOFZMTmYxX29RZWFrZURzREZ6U0FORW1fNnZnVTdtOGwyV2E0QVRBY1FtR080Ym9LOXdkZ0FuUlFhRnp1bjFnaEcxOS1iNnM1MEZJTFBCMGxuV0l1Z0JDSmM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1lsakF6cU13RVV4WXYyZ2h3QmdGMFlvaUdfOTlCdHl2dXFUdkNJMHVWbGxQZE1na2pqS3lyN2NYLTRuUFgzZjdCNkxySGprM0NiM3RlU0tIaHNYdGVEZzY2Wmxrc2tqb3VBWWdJTUlvRDU3TXc2c05jSzdJd1JyRURqZ2xXdmNWWjJNbGhXT1hLMk14SEHSAZsBQVVfeXFMTk1IUmJvQ2hSZEFiQUx6VS1PUk1jU3JUVlFVSXBiaTFoQ25BQW1scTZGbkpTWVFZYkRUWkFzZHZqUHVYOFZMTmYxX29RZWFrZURzREZ6U0FORW1fNnZnVTdtOGwyV2E0QVRBY1FtR080Ym9LOXdkZ0FuUlFhRnp1bjFnaEcxOS1iNnM1MEZJTFBCMGxuV0l1Z0JDSmM?oc=5)
 
 ---
 

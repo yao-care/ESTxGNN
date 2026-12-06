@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad de Lyme (lyme disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad de Lyme (lyme disease). 1 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad de Lyme (lyme disease). 2 noticias, 2 medicamentos relacionados."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre enfermedad de Lyme (lyme disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad de Lyme (lyme disease)?">
-<strong>enfermedad de Lyme (lyme disease)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
+<strong>enfermedad de Lyme (lyme disease)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad de Lyme» 
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Video:El Dr. Bush habla sobre la enfermedad de Lyme-Manual MSD versión para público general - MSD Manuals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE9YTEtQRThlUzlhamZwUXJ5OF9Fc1M1VnRuOS1ycnpVZHFKR0FrUXhTQm1IMmRxMlFjSG10dGJGekRZQjVsVzZMYkNwRndUSkZYdkZGeVhESU1lUmV4MUY1ck5ia2wtTVBjbkpKSURxbEdheWhsMUNJZ2NDOWExb0paWjRhTTJiaHJNYUh3Ul9oZnpGWlVHMHo4Nzdzdk5vbW5mNng0S0ItY2p6emNZWWd6N2NtRUU?oc=5)
+
+2026-12-02
+
+Fuente: [MSD Manuals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE9YTEtQRThlUzlhamZwUXJ5OF9Fc1M1VnRuOS1ycnpVZHFKR0FrUXhTQm1IMmRxMlFjSG10dGJGekRZQjVsVzZMYkNwRndUSkZYdkZGeVhESU1lUmV4MUY1ck5ia2wtTVBjbkpKSURxbEdheWhsMUNJZ2NDOWExb0paWjRhTTJiaHJNYUh3Ul9oZnpGWlVHMHo4Nzdzdk5vbW5mNng0S0ItY2p6emNZWWd6N2NtRUU?oc=5)
+
+---
 
 ### [Video:El Dr. Bush habla sobre la enfermedad de Lyme-Manual MSD versión para público general - MSD Manuals](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVZNSjg1N1ByYklVeDZ2ZjlZalNTaWZKVmNnZEJqVmprc1hYcEFRQnd5WXcxNDVuMGF3ME9LM19BMGl4bm1HZ0xLd19wcXBZTTVhWXh5MDlKRHY1Mk05N3Q0RGYxSmhHd2FWc2g1WGNOZ3JJS2tfUFlhcmhlSEtnQ19ORktKM2tpT05JTVNTWnVYaGZ2YVBma2ZR?oc=5)
 
