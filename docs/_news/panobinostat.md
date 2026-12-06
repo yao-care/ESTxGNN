@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Panobinostat?">
-<strong>Panobinostat</strong> tiene actualmente <strong>21 noticias</strong> y 1 indicaciones predichas.
+<strong>Panobinostat</strong> tiene actualmente <strong>24 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Panobinostat con las
 <p><a href="{{ '/drugs/panobinostat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (24)
 
 ### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
 
@@ -95,6 +95,16 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cU
 
 ---
 
+### [Cáncer de la sangre: el mapeo del genoma afina el riesgo](https://news.google.com/rss/articles/CBMixAFBVV95cUxQLV94RXJIYWVPTFRRa1RjbHV5bDlZVUtlUkY5c3RzTko2NGdCVDJvTHdqaHNIclZRU0pMLXVaaDlUbGVSRkkySldWa01wWE9HUUNtWVRsNVRYUXZNMlJmSGV5dGxCaTRHYkREQjVQTEkxdUlORnJNRHkxWHdQVF9pZW9qMWRFR1VUVnVQbGJtcy1HS1NVeldJaVZwUkNWVW9ZUExfOGJZU2p4TDhMY2VBQXhwdHlaelFuZ1djd2h3M05GMnVS0gHKAUFVX3lxTE5YWDZMODhsMFlxZHJ4Z1l2cDVscGNreEZpSFp6S3RwbWdyaExmbUdzbm1SWEpoOTRKZndWaVQwZkdIQUNUck9ETE5hRXdfLTNrWDdDVGpKNmVkamM0WE96a3doVnpjY2FKQ0NZWW43UUZHWDBlclM2TWpQeno2VDBBU3FGMTFnY1NjeXE3OUREWEU1dWY3WHo3X2lvRGZoTHdhMFdMNHNOZVRNRTdqaDIwa2ZoY1FPZVZFWnl0LXVlMHRRZmFBUEY3ZXc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMixAFBVV95cUxQLV94RXJIYWVPTFRRa1RjbHV5bDlZVUtlUkY5c3RzTko2NGdCVDJvTHdqaHNIclZRU0pMLXVaaDlUbGVSRkkySldWa01wWE9HUUNtWVRsNVRYUXZNMlJmSGV5dGxCaTRHYkREQjVQTEkxdUlORnJNRHkxWHdQVF9pZW9qMWRFR1VUVnVQbGJtcy1HS1NVeldJaVZwUkNWVW9ZUExfOGJZU2p4TDhMY2VBQXhwdHlaelFuZ1djd2h3M05GMnVS0gHKAUFVX3lxTE5YWDZMODhsMFlxZHJ4Z1l2cDVscGNreEZpSFp6S3RwbWdyaExmbUdzbm1SWEpoOTRKZndWaVQwZkdIQUNUck9ETE5hRXdfLTNrWDdDVGpKNmVkamM0WE96a3doVnpjY2FKQ0NZWW43UUZHWDBlclM2TWpQeno2VDBBU3FGMTFnY1NjeXE3OUREWEU1dWY3WHo3X2lvRGZoTHdhMFdMNHNOZVRNRTdqaDIwa2ZoY1FPZVZFWnl0LXVlMHRRZmFBUEY3ZXc?oc=5)
+
+---
+
 ### [Detección precoz del cáncer basada en el modelo japonés: Resultados tras 5 años de implementación.](https://news.google.com/rss/articles/CBMioAFBVV95cUxON0NqdlhLb0hraVU0c2NFVTcyR3hZZHJQQ0twdWgyUDY1TmlBQVNBTGdOVlFOemI5cVNfaFplc0E2U1lyTk5GdlFXbEM4ZENCcVczN1hHbXRxZzlrd3NJU3ZIMUp3RUp4WnpDSGduQjJMWmVnaXdVc1V5bFpkelRoU0xxZC1tclJUcDM4dFlFVVRNRzF5Uk93ZDJMQTBGTkFY?oc=5)
 
 2026-12-03 <span class="news-indication-tag">cáncer</span>
@@ -135,6 +145,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPenJXcn
 
 ---
 
+### [Joven fue operada de un tumor que tenía pelo, dientes y ojo: qué es el teratoma y cómo se desarrolla](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkJteURUdzk3bUh6dmZTbjFObkVWSDVjX2t2UG5uWXc2Nmo5SHlURnFqeDJ3NzVfOEFBTGVlQkI0RlBib0hWSGlvdmM3S1MxOUV3a3JuZ0N1NHdJazJNZWk3WkgwVUNtRVhHRThEREd0OU12NkNaQnJwNTJLekRKbkVqU0lUSDRCckVHRUN3cEs1cHd6TklfOEdrVTJoVk5jbFRvRUVNM1lsWFNodS1kbm9MMzQ1SmxCTk1oWENlaw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Teletrece](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkJteURUdzk3bUh6dmZTbjFObkVWSDVjX2t2UG5uWXc2Nmo5SHlURnFqeDJ3NzVfOEFBTGVlQkI0RlBib0hWSGlvdmM3S1MxOUV3a3JuZ0N1NHdJazJNZWk3WkgwVUNtRVhHRThEREd0OU12NkNaQnJwNTJLekRKbkVqU0lUSDRCckVHRUN3cEs1cHd6TklfOEdrVTJoVk5jbFRvRUVNM1lsWFNodS1kbm9MMzQ1SmxCTk1oWENlaw?oc=5)
+
+---
+
 ### [Tomar « Ozempic » después de una cirugía habitual de cáncer se asocia con un menor riesgo de recidiva - Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUtqbkN2QnJNb2FMcGExczhtUmVPOWlHd0E1NmZrek1SZ1lmUWNmU1ZCTFdIeHZOOVNxTzc3OG9LQ0tjaVZvV21HY2REY1Fob0U5anQ5OFVPV0E4N0FTR2ppMDF4N09CdDc3cXQxcGNGVVc0Z1Q1UlZPVndoenBtVFRySU0xdVlhRGl0empPeXVGZDZJZi0tdm1YMWpnV1FySTlFNTR6S1bSAa4BQVVfeXFMUGJjdlNKLTA2eC1vd3BZeFBEWE9VQXhEN0hNbnNuN0E1aVhtT0U3SjF2NUVaUFJIZEQ2OWpRQzFJMmJrNGRCRG1HckM5R0pRcWc4eldQQ0dRMjVqNjRBYkd3emEtSmpEZjZ1bThSNEhGWWx6UzlpLWpSMmpQYnJ4S3ZIeW90bG41dDhoU1dTcV9aUll0bm1xUmhadXkzUmwxVVJDNHk2eGFGQlh3OFBn?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cáncer</span>
@@ -152,6 +172,16 @@ Fuente: [Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUtqbkN2
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmxmVW1qTFlGSGk5UGdPejFqMkNHak83TGFiZElZbDN1MXp0b2xsSHRJdXlhV3QtaExxd2loUnNNbHlwMUU1TWRRbDkxUXIxNW03UHZCc19wTW9CNzlPRTRvU2FMNEVqdFVueEszVEVMSHpoLVE5SWVfS0txLXJBcUhTWktYMnhadGdvWnloZG9yOUZ1cS05NGxKSkhsVGE1bjZPaFFPaFRTQQ?oc=5)
+
+---
+
+### ["Es más frecuente entre los 20 y 40 años": el desconocido tumor que puede tener pelo y dientes](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDlwMjhDVEVkMU9zcl96N3NUZW5FN1hWMnFpUXBjOWE2ZXhCYklEQWNJYnF4Z1pxQVRUYUxGbjVBTk5XSVVNVGY1MnpTRGNRdlhTeTlMVUxORmZPWHNrUmxNUHZibGZRV1lKNEdoZFpwOUpPUHJ3emZUdk1la2hta3JNckYtcVUxVDI4d1JKeVUxbk3SAZgBQVVfeXFMT25BQVBoa0dwaVE4NDdWR3VPdUo4alpoT2E2U3EyZUZHOUgtRTcwbnlnTFMxTU40akJTdG5GSDh0YzRabmNCY0RRVHpfM3hQVkwzc05TMHJaR1NiTkpVTTFHblFNdnJXeHc5VXR4bE9VWERDN0dOUDJwTVNFUkRLYlV1Nkd0LWVIUTQ0Y0k0bkFvTmNMcHdCSUc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [24horas](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDlwMjhDVEVkMU9zcl96N3NUZW5FN1hWMnFpUXBjOWE2ZXhCYklEQWNJYnF4Z1pxQVRUYUxGbjVBTk5XSVVNVGY1MnpTRGNRdlhTeTlMVUxORmZPWHNrUmxNUHZibGZRV1lKNEdoZFpwOUpPUHJ3emZUdk1la2hta3JNckYtcVUxVDI4d1JKeVUxbk3SAZgBQVVfeXFMT25BQVBoa0dwaVE4NDdWR3VPdUo4alpoT2E2U3EyZUZHOUgtRTcwbnlnTFMxTU40akJTdG5GSDh0YzRabmNCY0RRVHpfM3hQVkwzc05TMHJaR1NiTkpVTTFHblFNdnJXeHc5VXR4bE9VWERDN0dOUDJwTVNFUkRLYlV1Nkd0LWVIUTQ0Y0k0bkFvTmNMcHdCSUc?oc=5)
 
 ---
 

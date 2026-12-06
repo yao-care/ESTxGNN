@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 10 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 11 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>10 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [El uso de fármacos como Ozempic se desplaza de diabetes a la obesidad en Europa, según EMA - UDG TV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSEc4X3hLU3dMbDVqWVhXTUlkQy00c1lpaDk3NmNkQlZwbFpWVV9NTXVCaXdkYzljeGhSemNkbU1MOHBmVHNwaDBPbjQxTnMyWTlVb2Zxb3FjazFoTWVXXzVDWWxlVlhLTGcycUFOb0dEM25TZUhWWFZKSHVqcEVheE1hdGJEQzZnX1VKU1dUc1Bxc0s0THc?oc=5)
+
+2026-12-06
+
+Fuente: [UDG TV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSEc4X3hLU3dMbDVqWVhXTUlkQy00c1lpaDk3NmNkQlZwbFpWVV9NTXVCaXdkYzljeGhSemNkbU1MOHBmVHNwaDBPbjQxTnMyWTlVb2Zxb3FjazFoTWVXXzVDWWxlVlhLTGcycUFOb0dEM25TZUhWWFZKSHVqcEVheE1hdGJEQzZnX1VKU1dUc1Bxc0s0THc?oc=5)
+
+---
 
 ### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
 
