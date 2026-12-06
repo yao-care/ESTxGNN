@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 8 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 9 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>8 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>9 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+2026-12-06
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+---
 
 ### [Sanidad incorpora la atención psicológica al abordaje del cáncer, la diabetes y otras enfermedades crónicas - Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
 

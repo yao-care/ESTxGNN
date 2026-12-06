@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Povidone. 1 indicaciones predichas."
 permalink: /news/povidone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Povidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Povidone?">
-<strong>Povidone</strong> tiene actualmente <strong>1 noticias</strong> y 1 indicaciones predichas.
+<strong>Povidone</strong> tiene actualmente <strong>2 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Povidone con las úl
 <p><a href="{{ '/drugs/povidone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
 
 ### [Ojo seco en la menopausia afecta a 64% de mujeres y sigue infradiagnosticado - Billie Parker Noticias](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzVqOEpmQWhyaDI1SWRybHdCb0pETjNQMVJKaHJqSjgtSHNVeG1Qa0V4eUdPQlZ4WTRiYWdieVBlU0ZsVllnN0wzMFZLS0xDbHZNcUNWYmxSN3NBRG0weExvVlpnR0FfU3d1ejF3ejlsb3B6SnBvWFFrTlJPNEZRY0kzbkdsTlFZRXB2TDRTNjhJQnRkcW9OTkhMTEczR21INTd1RkkxYnJwRmVZWkE?oc=5)
 
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Povidone con las úl
 <span class="news-basis">Relación: “ojo seco” → indicación original</span>
 
 Fuente: [Billie Parker Noticias](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzVqOEpmQWhyaDI1SWRybHdCb0pETjNQMVJKaHJqSjgtSHNVeG1Qa0V4eUdPQlZ4WTRiYWdieVBlU0ZsVllnN0wzMFZLS0xDbHZNcUNWYmxSN3NBRG0weExvVlpnR0FfU3d1ejF3ejlsb3B6SnBvWFFrTlJPNEZRY0kzbkdsTlFZRXB2TDRTNjhJQnRkcW9OTkhMTEczR21INTd1RkkxYnJwRmVZWkE?oc=5)
+
+---
+
+### [Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">sequedad ocular</span>
+
+<span class="news-basis">Relación: “sequedad ocular” → indicación original</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5)
 
 ---
 

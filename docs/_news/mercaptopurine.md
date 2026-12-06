@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Mercaptopurine. 8 indicaciones predichas."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Mercaptopurine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mercaptopurine?">
-<strong>Mercaptopurine</strong> tiene actualmente <strong>17 noticias</strong> y 8 indicaciones predichas.
+<strong>Mercaptopurine</strong> tiene actualmente <strong>21 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Mercaptopurine con l
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (21)
+
+### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+---
 
 ### [Sanidad incorpora la atención psicológica al abordaje del cáncer, la diabetes y otras enfermedades crónicas - Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
 
@@ -49,6 +59,16 @@ Esta página combina las indicaciones predichas por IA para Mercaptopurine con l
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fuente: [Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
+
+---
+
+### [Madres de niños con cáncer denuncian falta de medicamentos e insumos básicos en IPS - Más Encarnación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEVUeWpGSzkxbmY0enItd3NDUVB2bm16N2lWa3daY1p2TXBOTDRac1NSa3czY3VkMUNTR3h2SGFDM3JlR2R0ZzZoWE5UX1h4S0dodmI3ODNXdENJQ1JHaGJ2amdQNXlGdUhOZFp3TDhIS1puY21tckR1N2JMdmhsUmYxaVkyY1dKTnhEV2RpRnFzU3ZZZzQwTEhnTlpGalBwcWtKTEVWYjdaelR6SG96a0R4T1YwUXJCampRNENGWGI?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fuente: [Más Encarnación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEVUeWpGSzkxbmY0enItd3NDUVB2bm16N2lWa3daY1p2TXBOTDRac1NSa3czY3VkMUNTR3h2SGFDM3JlR2R0ZzZoWE5UX1h4S0dodmI3ODNXdENJQ1JHaGJ2amdQNXlGdUhOZFp3TDhIS1puY21tckR1N2JMdmhsUmYxaVkyY1dKTnhEV2RpRnFzU3ZZZzQwTEhnTlpGalBwcWtKTEVWYjdaelR6SG96a0R4T1YwUXJCampRNENGWGI?oc=5) · [Última Hora](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3QtZV9CbGlUOFA4amtKdG1Bci12OFNZMzNOVlJOajlSNlFMSmpDaGRDSlZVSFU1a1JRMlc2VC05bGpyWjFib25EMXFIODBHelhnZnZ6NGFqaEtSZGJoRmpxdDFGekhvS2lHcGxCTHVETmhqWTBKVEVmUmxHQjlscnpDRTNlVkhhWVpOVjFyMGZaWnhiYmkwZktiRHpzNG0xb0pzajhtU2VSRWFkanZRYkstS3FTYmtS0gG4AUFVX3lxTFBDdC1lX0JsaVQ4UDhqa0p0bUFyLXY4U1kzM05WUk5qOVI2UUxKakNoZENKVlVIVTVrUlEyVzZULTlsanJaMWJvbkQxcUg4MEd6WGdmdno0YWpoS1JkYmhGanF0MUZ6SG9LaUdwbEJMdUROaGpZMEpURWZSbEdCOWxyekNFM2VWSGFZWk5WMXIwZlpaeGJiaTBmS2JEenM0bTFvSnNqOG1TZVJFYWRqdlFiSy1LcVNia1I?oc=5)
 
 ---
 
@@ -169,6 +189,26 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPQU0yN0
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcGNvMmp4dllTRlNaMnROOWppcjJESW1GVEpZLWhBbnhualphVEFrV0R5eFk0bHNGa2pTWE9mWmpvT09fcUE3QmU3anhpQkVyOXI4anFPQ2VPYWZ4YU45dklaMndCNG1URkF1aVNMM1k3aEVmNy16REFmeFZsREh2bXp4a0cyVE1TRDdsejE3WnQxeFRncmxlaW1tQWc0dnNiMld0RUpXZFQ5VnJialZfcm1OMVhVdUV2dHowcDZGUHlDZS11aHBmakNMbTVRd3pZX00tUFhiYnl4dkJ4VnVfSFZ30gH2AUFVX3lxTFBfbjlHUF9NeEpCQlNXdW9KRV9KUm5nOWhsQ2VkcHRwNDFBbWo1LWZ6d2ZXYURDT2hGdWJVa1lWMFdkemtXWDdHMVprTEk5SWFOc05UdVczMWpfYktzOERQYmZKVElrTHZQVkx3MTAwYUhzZU1wWWFDdEppbVV2ZnowQ25DX3ozUDRlUVhBV1VwcXM3YVktZndLeFVaM2h6bDZBN243YVVkLTZYWGpZMnhpOVRkY2FqeTVtbElBclg0T21ESVhjM2J4OWllcFU1SlItVDBRSHE5a1lwQVdxd1F3RGw3TjdmNTE0NHRsNWlSVFI2ZEV3UQ?oc=5)
+
+---
+
+### [El 70% de sobrevivientes de cáncer infantil sufre secuelas por tratamientos, alerta oncólogo - Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZU44WU1Xanpsem0zMUs1YmxGUnFTYzhJVkotZ3FnaFNmaU00M3EzSUhSY3dJTUVGT0dFb3hNeHdMS1J6YUlMSGZKSC1xUXNZTTZoRUZhRW8zbER6M3VsSHRPbDdYQlFJb01uTXh5aDhma2tsMUcyMmJGcm5kVzVEc2NvWlpVemM0cGtQaV9qamZ5d3BvRnZrVEdmTDRXVFlLQTVFeU95M2pCWVlKLXRBU2FwcWVRZnVxUkY3VVhTX1l0Ym9nMjVQd18xSGNRc1ljdjlqVWR3N1HSAd4BQVVfeXFMTmVaMDRKbVF2ZHRULWMyUnlhMk84QkRrdC1EcXBMZkpFZGhxc3M2b1ltdHZQanVCOTVKU2o5THdDekk3MkYySWtlMkxmSndBVG9EaFI5Y3JDdTRVYzlpbVVqbndodjVwaUo1aGxvWlRSZy1lcGRNdU05MDFvTXROUGNXcXBQa0Ntc21CWDBIUHJmTmJIYVlTdk5zZnpiQms4bzVkTjM0MW1qdU53WVFWaHZ0d0FMRnh0S1BDaFduLXVRUlpqQkpPaW9jOFpUZVRuN25SX1JwNEN4SlJSUWZn?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fuente: [Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZU44WU1Xanpsem0zMUs1YmxGUnFTYzhJVkotZ3FnaFNmaU00M3EzSUhSY3dJTUVGT0dFb3hNeHdMS1J6YUlMSGZKSC1xUXNZTTZoRUZhRW8zbER6M3VsSHRPbDdYQlFJb01uTXh5aDhma2tsMUcyMmJGcm5kVzVEc2NvWlpVemM0cGtQaV9qamZ5d3BvRnZrVEdmTDRXVFlLQTVFeU95M2pCWVlKLXRBU2FwcWVRZnVxUkY3VVhTX1l0Ym9nMjVQd18xSGNRc1ljdjlqVWR3N1HSAd4BQVVfeXFMTmVaMDRKbVF2ZHRULWMyUnlhMk84QkRrdC1EcXBMZkpFZGhxc3M2b1ltdHZQanVCOTVKU2o5THdDekk3MkYySWtlMkxmSndBVG9EaFI5Y3JDdTRVYzlpbVVqbndodjVwaUo1aGxvWlRSZy1lcGRNdU05MDFvTXROUGNXcXBQa0Ntc21CWDBIUHJmTmJIYVlTdk5zZnpiQms4bzVkTjM0MW1qdU53WVFWaHZ0d0FMRnh0S1BDaFduLXVRUlpqQkpPaW9jOFpUZVRuN25SX1JwNEN4SlJSUWZn?oc=5)
+
+---
+
+### [Hasta el 70% de supervivientes de cáncer infantil presenta secuelas por la toxicidad de los tratamientos](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQTlHZngzeWlreGFIWTd3cS1XRzdtVWhBTTJ6WDQtRVZtUGNhM0xBazNCUV9TdHVmeFIwNGMxVDN1MS0wbG9BMEVLT0Fwa3pOaERQZHlqZ1hsUkpRMWVJeUE1V0tsTEQ3UGtiNDZvUFpmWXVabnBENnd6RWtUWkpndTdiNkstN0I4anZ6TVptSGkzZUVIU0RPa2Q4bWx2bjB6aVUxeHJVakxhX0VpbG1SbzhGZ01ZVTAwUjlleUVMX0hDQkpFM0hZeVVHUXR5Y3FDNWVPX20wcW1uSzdjemQ0cy13?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQTlHZngzeWlreGFIWTd3cS1XRzdtVWhBTTJ6WDQtRVZtUGNhM0xBazNCUV9TdHVmeFIwNGMxVDN1MS0wbG9BMEVLT0Fwa3pOaERQZHlqZ1hsUkpRMWVJeUE1V0tsTEQ3UGtiNDZvUFpmWXVabnBENnd6RWtUWkpndTdiNkstN0I4anZ6TVptSGkzZUVIU0RPa2Q4bWx2bjB6aVUxeHJVakxhX0VpbG1SbzhGZ01ZVTAwUjlleUVMX0hDQkpFM0hZeVVHUXR5Y3FDNWVPX20wcW1uSzdjemQ0cy13?oc=5)
 
 ---
 
