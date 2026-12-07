@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fluvoxamine. 9 indicaciones predichas."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Fluvoxamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fluvoxamine?">
-<strong>Fluvoxamine</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
+<strong>Fluvoxamine</strong> tiene actualmente <strong>3 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Fluvoxamine con las 
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ansiedad</span> <span class="news-indication-tag">trastornos de ansiedad</span>
+
+<span class="news-basis">Relación: “trastornos de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
+
+---
 
 ### [Ciclo Pilares de Los Andes: por qué Carlos Pagni habló de la agorafobia de los gobernadores al salir de sus provincias - Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
 

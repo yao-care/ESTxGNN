@@ -128,12 +128,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Noticias sobre Apomorphine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/aprepitant/": [
@@ -287,24 +287,24 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Noticias sobre Bromocriptine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/brotizolam/": [
     {
       "url": "/news/brotizolam/",
       "title": "Noticias sobre Brotizolam",
-      "count": 16
+      "count": 20
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 16
+      "count": 20
     }
   ],
   "/drugs/bupropion/": [
@@ -525,7 +525,7 @@
     {
       "url": "/news/clomipramine/",
       "title": "Noticias sobre Clomipramine",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -533,13 +533,13 @@
       "count": 12
     },
     {
-      "url": "/news/agoraphobia/",
-      "title": "Noticias sobre Agorafobia (agoraphobia)",
-      "count": 1
+      "url": "/news/anxiety-disorder/",
+      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
+      "count": 2
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre Agorafobia (agoraphobia)",
       "count": 1
     }
   ],
@@ -672,12 +672,12 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "Noticias sobre Desvenlafaxine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/depression/",
       "title": "Noticias sobre depresión (depression)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/agoraphobia/",
@@ -689,7 +689,7 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Noticias sobre Dexketoprofen",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/fibromyalgia/",
@@ -699,7 +699,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/dexrazoxane/": [
@@ -747,12 +747,12 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Noticias sobre Dihydrocodeine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/diosmin/": [
@@ -819,12 +819,12 @@
     {
       "url": "/news/dronabinol/",
       "title": "Noticias sobre Dronabinol",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertrichosis/",
@@ -832,11 +832,23 @@
       "count": 1
     }
   ],
+  "/drugs/dronedarone/": [
+    {
+      "url": "/news/dronedarone/",
+      "title": "Noticias sobre Dronedarone",
+      "count": 1
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "Noticias sobre accidente cerebrovascular (stroke)",
+      "count": 1
+    }
+  ],
   "/drugs/droperidol/": [
     {
       "url": "/news/droperidol/",
       "title": "Noticias sobre Droperidol",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -846,7 +858,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertrichosis/",
@@ -1007,12 +1019,12 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Noticias sobre Etoricoxib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/everolimus/": [
@@ -1058,6 +1070,18 @@
       "count": 1
     }
   ],
+  "/drugs/flecainide/": [
+    {
+      "url": "/news/flecainide/",
+      "title": "Noticias sobre Flecainide",
+      "count": 1
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "Noticias sobre accidente cerebrovascular (stroke)",
+      "count": 1
+    }
+  ],
   "/drugs/fludrocortisone/": [
     {
       "url": "/news/fludrocortisone/",
@@ -1098,16 +1122,16 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Noticias sobre Fluvoxamine",
+      "count": 3
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
       "count": 2
     },
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre Agorafobia (agoraphobia)",
-      "count": 1
-    },
-    {
-      "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
       "count": 1
     }
   ],
@@ -1230,12 +1254,12 @@
     {
       "url": "/news/hydromorphone/",
       "title": "Noticias sobre Hydromorphone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/idelalisib/": [
@@ -1312,12 +1336,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1346,12 +1370,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 16
+      "count": 20
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 16
+      "count": 20
     }
   ],
   "/drugs/ioversol/": [
@@ -1370,12 +1394,12 @@
     {
       "url": "/news/isoprenaline/",
       "title": "Noticias sobre Isoprenaline",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ivosidenib/": [
@@ -1406,12 +1430,12 @@
     {
       "url": "/news/ketorolac/",
       "title": "Noticias sobre Ketorolac",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/labetalol/": [
@@ -1538,29 +1562,29 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Noticias sobre Lormetazepam",
-      "count": 16
+      "count": 20
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 16
+      "count": 20
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
-      "count": 1
+      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
+      "count": 2
     }
   ],
   "/drugs/lornoxicam/": [
     {
       "url": "/news/lornoxicam/",
       "title": "Noticias sobre Lornoxicam",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/maraviroc/": [
@@ -1701,7 +1725,7 @@
     {
       "url": "/news/milrinone/",
       "title": "Noticias sobre Milrinone",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
@@ -1711,7 +1735,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/minoxidil/": [
@@ -1800,6 +1824,18 @@
     {
       "url": "/news/hypertrichosis/",
       "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/naftidrofuryl/": [
+    {
+      "url": "/news/naftidrofuryl/",
+      "title": "Noticias sobre Naftidrofuryl",
+      "count": 1
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "Noticias sobre accidente cerebrovascular (stroke)",
       "count": 1
     }
   ],
@@ -1973,12 +2009,12 @@
     {
       "url": "/news/oxymetazoline/",
       "title": "Noticias sobre Oxymetazoline",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ozenoxacin/": [
@@ -2149,7 +2185,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Noticias sobre Pramipexole",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2159,7 +2195,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/prednisolone/": [
@@ -2327,19 +2363,19 @@
     {
       "url": "/news/risperidone/",
       "title": "Noticias sobre Risperidone",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/ropinirole/": [
     {
       "url": "/news/ropinirole/",
       "title": "Noticias sobre Ropinirole",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2349,14 +2385,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Noticias sobre Rotigotine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2366,7 +2402,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/roxadustat/": [
@@ -2421,12 +2457,12 @@
     {
       "url": "/news/selegiline/",
       "title": "Noticias sobre Selegiline",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/silodosin/": [
@@ -2575,7 +2611,7 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Noticias sobre Tenoxicam",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
@@ -2585,7 +2621,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/teprotumumab/": [
@@ -2628,12 +2664,12 @@
     {
       "url": "/news/terlipressin/",
       "title": "Noticias sobre Terlipressin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/theophylline/": [
@@ -2652,12 +2688,12 @@
     {
       "url": "/news/thiopental/",
       "title": "Noticias sobre Thiopental",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Noticias sobre adicción a las drogas (substance abuse/dependence)",
-      "count": 1
+      "title": "Noticias sobre toxicomanía (substance abuse/dependence)",
+      "count": 2
     }
   ],
   "/drugs/ticagrelor/": [
@@ -2741,12 +2777,12 @@
     {
       "url": "/news/tramazoline/",
       "title": "Noticias sobre Tramazoline",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tranylcypromine/": [
