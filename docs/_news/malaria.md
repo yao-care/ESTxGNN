@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre malaria"
+title: "Noticias sobre paludismo (malaria)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre malaria. 1 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre paludismo (malaria). 9 noticias, 3 medicamentos relacionados."
 permalink: /news/malaria/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# Noticias sobre malaria
+# Noticias sobre paludismo (malaria)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre malaria?">
-<strong>malaria</strong> tiene actualmente <strong>1 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre paludismo (malaria)?">
+<strong>paludismo (malaria)</strong> tiene actualmente <strong>9 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «malaria» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «paludismo» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,77 @@ Esta página reúne las últimas noticias de salud sobre «malaria» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (9)
+
+### [Autoridades federales certifican a Guanajuato como un estado libre de transmisiones de paludismo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5)
+
+2026-12-06
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5) · [NW Noticias](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSXdDMHZhQk1DUHpzNVRqcDNGMnI0ODh0bmtpYjdES215SXZfVlEzWUN2ZFdXZi1uTHowTkVONEIxczNyY0pBQ2t4Ui1aMUo5VVRPdndxUUZkSTBxVEwtMFBUMlZZT3RLaHkySjZLNmF2Z0Q2ZzV4WWtOSUQ2cU94THlKNFlwaTZjQmlhVGd0Z1V5Mkk3ak1xOFh4X25TNC1PTkd0LWxydjViaThuZXBGVHZqRDFRNTFKZ3gyRFpJdm1nSFRyS1E?oc=5)
+
+---
 
 ### [Tres personas contrajeron malaria tras regresar de África.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5)
 
 2026-12-06
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5)
+
+---
+
+### [Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWlibXdqOGpLMmp4Wnd6aWJYQ212bTlncVFCSXg2X3d1V2xoQ1JGNm9mNG5SNEdsZzZSZjNEemlVN3JSTWFlSmY0UzhidEl0RFhWcnFwMnhMalpxZG5HNHZtdjBzYVRCZjE5b0k3WVQyaTl4eTFhMW1CQ2NmTHdJX1JYbjNSeUJ6Uk1OVmxuaEdCYWtNVklBN0xLd0FHaVBYbVY3QW1Ka3NiXzVJdzBpVXJLRGpjLXBvQnVOZ194Rk5OWWRCZTRR?oc=5)
+
+2026-12-05
+
+Fuente: [agendahidalguense](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWlibXdqOGpLMmp4Wnd6aWJYQ212bTlncVFCSXg2X3d1V2xoQ1JGNm9mNG5SNEdsZzZSZjNEemlVN3JSTWFlSmY0UzhidEl0RFhWcnFwMnhMalpxZG5HNHZtdjBzYVRCZjE5b0k3WVQyaTl4eTFhMW1CQ2NmTHdJX1JYbjNSeUJ6Uk1OVmxuaEdCYWtNVklBN0xLd0FHaVBYbVY3QW1Ka3NiXzVJdzBpVXJLRGpjLXBvQnVOZ194Rk5OWWRCZTRR?oc=5)
+
+---
+
+### [Reconocen a Coahuila por mantener tres años sin paludismo autóctono - El Siglo de Torreón](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUNtdV9LTkc0ZWR5TlN5XzZLUTRScTRsU2FzSEFmMWtjenV1NW5xRm9BaE9HaUxLVXlmc3RkWjBXb3FzUlNEVzMxZk55VUtfV2V5YWRXWGh4VE1qcDI4TlJQelY0V3c1QndyQTNwcFdxRlhPT0RscUhPbWVyczdzUmhhUVRTekxTRWk1ZHJtd0FzZU1EcG53dEZTSnRCUnNNLUVvdFZObThJUnJxemlTVEh4WjdmXzhyUVNtRkJR?oc=5)
+
+2026-12-05
+
+Fuente: [El Siglo de Torreón](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUNtdV9LTkc0ZWR5TlN5XzZLUTRScTRsU2FzSEFmMWtjenV1NW5xRm9BaE9HaUxLVXlmc3RkWjBXb3FzUlNEVzMxZk55VUtfV2V5YWRXWGh4VE1qcDI4TlJQelY0V3c1QndyQTNwcFdxRlhPT0RscUhPbWVyczdzUmhhUVRTekxTRWk1ZHJtd0FzZU1EcG53dEZTSnRCUnNNLUVvdFZObThJUnJxemlTVEh4WjdmXzhyUVNtRkJR?oc=5)
+
+---
+
+### [Hidalgo recibe certificación por 27 años sin transmisión autóctona de paludismo - Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVS0zT2hZRmRaM2dYV01KMTFRRW9wQnZ3Y1VaSF9KRkcwcTJCWmxhX2xSX3JNZWc4U2lzNzh6Mmg2UllRSEdtQVFtVzNmaHc4LUpnb19ycngwbGZLVnlGOW94aXVBNzlVVlJ6aFhaaDJyUWFPeXVTN25UbklHZWt6ZWdTeUJmQnNrVXlZZ0Q3MjVXY2RaWGJPZ0ZnT0gwX0d1N0dKQzQ5UERsaW1ZZU1TRk80SDl4Zw?oc=5)
+
+2026-12-04
+
+Fuente: [Noticias - Énfasis](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVS0zT2hZRmRaM2dYV01KMTFRRW9wQnZ3Y1VaSF9KRkcwcTJCWmxhX2xSX3JNZWc4U2lzNzh6Mmg2UllRSEdtQVFtVzNmaHc4LUpnb19ycngwbGZLVnlGOW94aXVBNzlVVlJ6aFhaaDJyUWFPeXVTN25UbklHZWt6ZWdTeUJmQnNrVXlZZ0Q3MjVXY2RaWGJPZ0ZnT0gwX0d1N0dKQzQ5UERsaW1ZZU1TRk80SDl4Zw?oc=5)
+
+---
+
+### [Hidalgo 27 años sin paludismo - Diario Vía Libre](https://news.google.com/rss/articles/CBMibEFVX3lxTE5xa1R0Sklkc0JlY0ctR0dlck93VVNpd1k4RWU3aE1UUlVFSlY2WWxZTUlIU3dfWFM0dHYyTmx4SFZjWHhySHlsTmJ6dmRxUjdsTUZTYmhGR05WVjYtZEpPckIxQnM4UjhQWjBiVw?oc=5)
+
+2026-12-04
+
+Fuente: [Diario Vía Libre](https://news.google.com/rss/articles/CBMibEFVX3lxTE5xa1R0Sklkc0JlY0ctR0dlck93VVNpd1k4RWU3aE1UUlVFSlY2WWxZTUlIU3dfWFM0dHYyTmx4SFZjWHhySHlsTmJ6dmRxUjdsTUZTYmhGR05WVjYtZEpPckIxQnM4UjhQWjBiVw?oc=5)
+
+---
+
+### [NAYARIT ES RECONOCIDO POR SUS ACCIONES CONTRA EL PALUDISMO - Periódico Express de Nayarit](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMVZLQ2NuTTBtZXdzQzFQS0J0UEd2LUoyd0pQS3FaRFdEX2pyeFRwQVRPelhING91aUVnRnpfWjIyTEplMTNoQVJvNmRKMUpkdkY5OUVB?oc=5)
+
+2026-12-04
+
+Fuente: [Periódico Express de Nayarit](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMVZLQ2NuTTBtZXdzQzFQS0J0UEd2LUoyd0pQS3FaRFdEX2pyeFRwQVRPelhING91aUVnRnpfWjIyTEplMTNoQVJvNmRKMUpkdkY5OUVB?oc=5)
+
+---
+
+### [Puebla recibe certificado por tres años sin transmisión local de paludismo](https://news.google.com/rss/articles/CBMic0FVX3lxTFBQd3h4UnRzUGsxWEVFMzFJVE1lbldoekpMVHQ2VXZlckhERHJzRWNNVGNiTXM0OXctOFpFMm1EMkVCZ1hoaDN2cnVqQ1Y3dC1MOVBCeHdqVV9CVWZ3QTNtSVBSdzhQVnBCSFczTzV0NnNwam8?oc=5)
+
+2026-12-04
+
+Fuente: [Poblanerías](https://news.google.com/rss/articles/CBMic0FVX3lxTFBQd3h4UnRzUGsxWEVFMzFJVE1lbldoekpMVHQ2VXZlckhERHJzRWNNVGNiTXM0OXctOFpFMm1EMkVCZ1hoaDN2cnVqQ1Y3dC1MOVBCeHdqVV9CVWZ3QTNtSVBSdzhQVnBCSFczTzV0NnNwam8?oc=5)
+
+---
+
+### [Michoacán, territorio protegido de paludismo tras 22 años sin transmisión local](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFRzbWFBMjhqN1pYSjlxNnhIdXJSWnFGVkNRTndKT0R1NlM3Z1lEOE5YVVVPTGhYUC14X1B6UG95RzF2d3c1UVQxRV9GRU40SGxJYnc3S3pWNC1OVDNBZ05Tc0tmdVlxYUI0dnpMS0VQUUhsWWMwQ0Z0VFJRWllBOQ?oc=5)
+
+2026-12-04
+
+Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFRzbWFBMjhqN1pYSjlxNnhIdXJSWnFGVkNRTndKT0R1NlM3Z1lEOE5YVVVPTGhYUC14X1B6UG95RzF2d3c1UVQxRV9GRU40SGxJYnc3S3pWNC1OVDNBZ05Tc0tmdVlxYUI0dnpMS0VQUUhsWWMwQ0Z0VFJRWllBOQ?oc=5)
 
 ---
 

@@ -92,12 +92,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/ambrisentan/": [
@@ -229,12 +229,12 @@
     {
       "url": "/news/biperiden/",
       "title": "Noticias sobre Biperiden",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -513,12 +513,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "Noticias sobre Clofazimine",
-      "count": 1
+      "count": 9
     },
     {
       "url": "/news/malaria/",
-      "title": "Noticias sobre malaria",
-      "count": 1
+      "title": "Noticias sobre paludismo (malaria)",
+      "count": 9
     }
   ],
   "/drugs/clomipramine/": [
@@ -911,12 +911,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/epinephrine/": [
@@ -1778,17 +1778,17 @@
     {
       "url": "/news/nadifloxacin/",
       "title": "Noticias sobre Nadifloxacin",
-      "count": 3
+      "count": 11
+    },
+    {
+      "url": "/news/malaria/",
+      "title": "Noticias sobre paludismo (malaria)",
+      "count": 9
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
       "count": 2
-    },
-    {
-      "url": "/news/malaria/",
-      "title": "Noticias sobre malaria",
-      "count": 1
     }
   ],
   "/drugs/nafarelin/": [
@@ -1985,17 +1985,17 @@
     {
       "url": "/news/ozenoxacin/",
       "title": "Noticias sobre Ozenoxacin",
-      "count": 3
+      "count": 11
+    },
+    {
+      "url": "/news/malaria/",
+      "title": "Noticias sobre paludismo (malaria)",
+      "count": 9
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
       "count": 2
-    },
-    {
-      "url": "/news/malaria/",
-      "title": "Noticias sobre malaria",
-      "count": 1
     }
   ],
   "/drugs/panobinostat/": [
@@ -2219,12 +2219,12 @@
     {
       "url": "/news/procyclidine/",
       "title": "Noticias sobre Procyclidine",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2236,12 +2236,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/reboxetine/": [
@@ -2397,12 +2397,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/salbutamol/": [
@@ -2717,12 +2717,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Noticias sobre Tolcapone",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/tolvaptan/": [

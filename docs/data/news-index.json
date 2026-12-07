@@ -1,7 +1,451 @@
 {
-  "generated": "2026-12-07T03:38:14.370955+00:00",
-  "count": 199,
+  "generated": "2026-12-07T12:07:24.536036+00:00",
+  "count": 208,
   "news": [
+    {
+      "id": "5f88f12871e6",
+      "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
+      "published": "2026-12-07T10:21:47+00:00",
+      "sources": [
+        {
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec685ac9b4ab",
+      "title": "Autoridades federales certifican a Guanajuato como un estado libre de transmisiones de paludismo",
+      "published": "2026-12-06T16:50:34+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5"
+        },
+        {
+          "name": "NW Noticias",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSXdDMHZhQk1DUHpzNVRqcDNGMnI0ODh0bmtpYjdES215SXZfVlEzWUN2ZFdXZi1uTHowTkVONEIxczNyY0pBQ2t4Ui1aMUo5VVRPdndxUUZkSTBxVEwtMFBUMlZZT3RLaHkySjZLNmF2Z0Q2ZzV4WWtOSUQ2cU94THlKNFlwaTZjQmlhVGd0Z1V5Mkk3ak1xOFh4X25TNC1PTkd0LWxydjViaThuZXBGVHZqRDFRNTFKZ3gyRFpJdm1nSFRyS1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludismo",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c578f0d03a2a",
+      "title": "Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca",
+      "published": "2026-12-05T21:39:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "Retinopatía diabética",
+          "related_drugs": [
+            {
+              "slug": "catumaxomab",
+              "name": "Catumaxomab",
+              "url": "/drugs/catumaxomab/"
+            },
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "glucarpidase",
+              "name": "Glucarpidase",
+              "url": "/drugs/glucarpidase/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "lipegfilgrastim",
+              "name": "Lipegfilgrastim",
+              "url": "/drugs/lipegfilgrastim/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "pegvaliase",
+              "name": "Pegvaliase",
+              "url": "/drugs/pegvaliase/"
+            },
+            {
+              "slug": "sotatercept",
+              "name": "Sotatercept",
+              "url": "/drugs/sotatercept/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "602598f81321",
+      "title": "Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo",
+      "published": "2026-12-05T05:08:08+00:00",
+      "sources": [
+        {
+          "name": "agendahidalguense",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWlibXdqOGpLMmp4Wnd6aWJYQ212bTlncVFCSXg2X3d1V2xoQ1JGNm9mNG5SNEdsZzZSZjNEemlVN3JSTWFlSmY0UzhidEl0RFhWcnFwMnhMalpxZG5HNHZtdjBzYVRCZjE5b0k3WVQyaTl4eTFhMW1CQ2NmTHdJX1JYbjNSeUJ6Uk1OVmxuaEdCYWtNVklBN0xLd0FHaVBYbVY3QW1Ka3NiXzVJdzBpVXJLRGpjLXBvQnVOZ194Rk5OWWRCZTRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludismo",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8499d552b49c",
+      "title": "Reconocen a Coahuila por mantener tres años sin paludismo autóctono - El Siglo de Torreón",
+      "published": "2026-12-05T00:11:10+00:00",
+      "sources": [
+        {
+          "name": "El Siglo de Torreón",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUNtdV9LTkc0ZWR5TlN5XzZLUTRScTRsU2FzSEFmMWtjenV1NW5xRm9BaE9HaUxLVXlmc3RkWjBXb3FzUlNEVzMxZk55VUtfV2V5YWRXWGh4VE1qcDI4TlJQelY0V3c1QndyQTNwcFdxRlhPT0RscUhPbWVyczdzUmhhUVRTekxTRWk1ZHJtd0FzZU1EcG53dEZTSnRCUnNNLUVvdFZObThJUnJxemlTVEh4WjdmXzhyUVNtRkJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludismo",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3271789be9b",
+      "title": "Hidalgo recibe certificación por 27 años sin transmisión autóctona de paludismo - Noticias",
+      "published": "2026-12-04T23:59:20+00:00",
+      "sources": [
+        {
+          "name": "Noticias - Énfasis",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVS0zT2hZRmRaM2dYV01KMTFRRW9wQnZ3Y1VaSF9KRkcwcTJCWmxhX2xSX3JNZWc4U2lzNzh6Mmg2UllRSEdtQVFtVzNmaHc4LUpnb19ycngwbGZLVnlGOW94aXVBNzlVVlJ6aFhaaDJyUWFPeXVTN25UbklHZWt6ZWdTeUJmQnNrVXlZZ0Q3MjVXY2RaWGJPZ0ZnT0gwX0d1N0dKQzQ5UERsaW1ZZU1TRk80SDl4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludismo",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a5d8694135e",
+      "title": "Hidalgo 27 años sin paludismo - Diario Vía Libre",
+      "published": "2026-12-04T23:39:30+00:00",
+      "sources": [
+        {
+          "name": "Diario Vía Libre",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xa1R0Sklkc0JlY0ctR0dlck93VVNpd1k4RWU3aE1UUlVFSlY2WWxZTUlIU3dfWFM0dHYyTmx4SFZjWHhySHlsTmJ6dmRxUjdsTUZTYmhGR05WVjYtZEpPckIxQnM4UjhQWjBiVw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludismo",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20f515fe6d11",
+      "title": "NAYARIT ES RECONOCIDO POR SUS ACCIONES CONTRA EL PALUDISMO - Periódico Express de Nayarit",
+      "published": "2026-12-04T17:42:18+00:00",
+      "sources": [
+        {
+          "name": "Periódico Express de Nayarit",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMVZLQ2NuTTBtZXdzQzFQS0J0UEd2LUoyd0pQS3FaRFdEX2pyeFRwQVRPelhING91aUVnRnpfWjIyTEplMTNoQVJvNmRKMUpkdkY5OUVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludismo",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baccea25b395",
+      "title": "Puebla recibe certificado por tres años sin transmisión local de paludismo",
+      "published": "2026-12-04T17:07:26+00:00",
+      "sources": [
+        {
+          "name": "Poblanerías",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQd3h4UnRzUGsxWEVFMzFJVE1lbldoekpMVHQ2VXZlckhERHJzRWNNVGNiTXM0OXctOFpFMm1EMkVCZ1hoaDN2cnVqQ1Y3dC1MOVBCeHdqVV9CVWZ3QTNtSVBSdzhQVnBCSFczTzV0NnNwam8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludismo",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a74c4a9bd60c",
+      "title": "Michoacán, territorio protegido de paludismo tras 22 años sin transmisión local",
+      "published": "2026-12-04T16:48:41+00:00",
+      "sources": [
+        {
+          "name": "CONSULTORSALUD",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFRzbWFBMjhqN1pYSjlxNnhIdXJSWnFGVkNRTndKT0R1NlM3Z1lEOE5YVVVPTGhYUC14X1B6UG95RzF2d3c1UVQxRV9GRU40SGxJYnc3S3pWNC1OVDNBZ05Tc0tmdVlxYUI0dnpMS0VQUUhsWWMwQ0Z0VFJRWllBOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludismo",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecde4fd0084a",
+      "title": "Caacupé: Pasó pelada en comunión y pa’i se disculpó - Diario Popular",
+      "published": "2026-12-01T08:11:35+00:00",
+      "sources": [
+        {
+          "name": "Diario Popular",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFk3UGE3V3NSRVgxX0F4M3dkbHIyU2Y0ekhiTXhrTU1Dai1RU09HRjU0Q1YzRTNINU44VTBCQzBYdkE2M1lKOEswZmpjUzc1NG5KbnMxbmxHRVktWnQ0VThKWU9PdzBRRHJuZk1wY0w4S3c5NVlvcE9QRzQwMGNUMHNyV3dVTEhlVkdpd1gwSEwtaURldENNaGJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "pelada",
+          "related_drugs": [
+            {
+              "slug": "fluocinonide",
+              "name": "Fluocinonide",
+              "url": "/drugs/fluocinonide/"
+            },
+            {
+              "slug": "hydrocortisone",
+              "name": "Hydrocortisone",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "841593e6f85c",
       "title": "Martina la Peligrosa tiene alopecia: así se cuida para no perder su cabello - Caracol TV",
@@ -664,71 +1108,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c578f0d03a2a",
-      "title": "Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca",
-      "published": "2026-12-05T21:39:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "Retinopatía diabética",
-          "related_drugs": [
-            {
-              "slug": "catumaxomab",
-              "name": "Catumaxomab",
-              "url": "/drugs/catumaxomab/"
-            },
-            {
-              "slug": "denosumab",
-              "name": "Denosumab",
-              "url": "/drugs/denosumab/"
-            },
-            {
-              "slug": "glucarpidase",
-              "name": "Glucarpidase",
-              "url": "/drugs/glucarpidase/"
-            },
-            {
-              "slug": "guselkumab",
-              "name": "Guselkumab",
-              "url": "/drugs/guselkumab/"
-            },
-            {
-              "slug": "lipegfilgrastim",
-              "name": "Lipegfilgrastim",
-              "url": "/drugs/lipegfilgrastim/"
-            },
-            {
-              "slug": "pegfilgrastim",
-              "name": "Pegfilgrastim",
-              "url": "/drugs/pegfilgrastim/"
-            },
-            {
-              "slug": "pegvaliase",
-              "name": "Pegvaliase",
-              "url": "/drugs/pegvaliase/"
-            },
-            {
-              "slug": "sotatercept",
-              "name": "Sotatercept",
-              "url": "/drugs/sotatercept/"
-            },
-            {
-              "slug": "tildrakizumab",
-              "name": "Tildrakizumab",
-              "url": "/drugs/tildrakizumab/"
             }
           ]
         }
@@ -11016,46 +11395,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ecde4fd0084a",
-      "title": "Caacupé: Pasó pelada en comunión y pa’i se disculpó - Diario Popular",
-      "published": "2026-12-01T08:11:35+00:00",
-      "sources": [
-        {
-          "name": "Diario Popular",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFk3UGE3V3NSRVgxX0F4M3dkbHIyU2Y0ekhiTXhrTU1Dai1RU09HRjU0Q1YzRTNINU44VTBCQzBYdkE2M1lKOEswZmpjUzc1NG5KbnMxbmxHRVktWnQ0VThKWU9PdzBRRHJuZk1wY0w4S3c5NVlvcE9QRzQwMGNUMHNyV3dVTEhlVkdpd1gwSEwtaURldENNaGJB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "pelada",
-          "related_drugs": [
-            {
-              "slug": "fluocinonide",
-              "name": "Fluocinonide",
-              "url": "/drugs/fluocinonide/"
-            },
-            {
-              "slug": "hydrocortisone",
-              "name": "Hydrocortisone",
-              "url": "/drugs/hydrocortisone/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "Prednisolone",
-              "url": "/drugs/prednisolone/"
-            },
-            {
-              "slug": "prednisone",
-              "name": "Prednisone",
-              "url": "/drugs/prednisone/"
             }
           ]
         }
