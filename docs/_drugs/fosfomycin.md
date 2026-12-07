@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "fosfomycin"
 predicted_indications: ["uterine inflammatory disease", "xanthogranulomatous pyelonephritis", "epiglottitis", "urogenital tuberculosis", "laryngitis", "polyclonal hyperviscosity syndrome", "hyperamylasemia", "pyelitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Fosfomycin: nueva indicación predicha, Uterine inflammatory disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -92,8 +92,13 @@ Los textos de indicación aprobada no estaban disponibles en los datos compilado
 | 75651 | FOSFOMICINA KERN PHARMA 3 g GRANULADO PARA SOLUCION ORAL EFG | GRANULADO PARA SOLUCIÓN ORAL | Kern Pharma S.L. | Comercializada |
 | 82353 | FOSFOMICINA CINFA 3 G GRANULADO PARA SOLUCION ORAL EN SOBRES EFG | GRANULADO PARA SOLUCIÓN ORAL | Laboratorios Cinfa S.A. | Comercializada |
 | 77795 | FOSFOMICINA FARMALIDER 3 G GRANULADO PARA SOLUCION ORAL EFG | GRANULADO PARA SOLUCIÓN ORAL | Farmalider S.A. | Comercializada |
+| 76799 | MONUROL 3 G GRANULADO PARA SOLUCION ORAL EFG | GRANULADO PARA SOLUCIÓN ORAL | Zambon S.A.U. | Comercializada |
+| 50878 | FOSFOCINA 4 G POLVO PARA SOLUCION PARA PERFUSION | POLVO PARA SOLUCIÓN PARA PERFUSIÓN | Laboratorios Ern S.A. | Comercializada |
+| 54219 | FOSFOMICINA CALCICA SOLUFOS 500 MG CAPSULAS DURAS | CÁPSULA DURA | Laboratorios Q Pharma S.L. | Comercializada |
+| 54163 | FOSFOMICINA LEVEL 1 G POLVO Y DISOLVENTE PARA SOLUCIÓN PARA PERFUSIÓN | POLVO Y DISOLVENTE PARA SOLUCIÓN PARA PERFUSIÓN | Laboratorios Ern S.A. | Comercializada |
+| 72847 | FOSFOMICINA QUALIGEN 3 g GRANULADO PARA SOLUCION ORAL EFG | GRANULADO PARA SOLUCIÓN ORAL | Neuraxpharm Spain S.L. | Comercializada |
 
-Se muestran 5 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
+Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 
 <!-- licenses:end -->
 

@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 8
 monitor_inn: "Fluoxetine"
 predicted_indications: ["schizotypal personality disorder", "schizoid personality disorder", "paranoid personality disorder", "histrionic personality disorder (disease)", "benign paroxysmal torticollis of infancy", "manic bipolar affective disorder", "phobic disorder", "Ohdo syndrome and variants"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Fluoxetine: nueva indicación predicha, Schizotypal personality disorder (nivel de evidencia L3). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -99,8 +99,13 @@ Los datos compilados solo recogen parte de las autorizaciones de la fluoxetina c
 | 62427 | FLUOXETINA NORMON 20 mg/5 ml SOLUCION ORAL EFG | SOLUCIÓN ORAL | Laboratorios Normon S.A. | Comercializada |
 | 64443 | FLUOXETINA TEVA-RATIOPHARM 20 mg COMPRIMIDOS DISPERSABLES EFG | COMPRIMIDO DISPERSABLE | Teva Pharma S.L.U. | Comercializada |
 | 63407 | FLUOXETINA KERN PHARMA 20 mg CAPSULAS DURAS EFG | CÁPSULA DURA | Kern Pharma S.L. | Comercializada |
+| 64231 | FLUOXETINA VIR 20 mg CAPSULAS DURAS EFG | CÁPSULA DURA | Industria Quimica Y Farmaceutica Vir S.A. | Comercializada |
+| 63315 | FLUOXETINA ALMUS 20 mg CAPSULAS DURAS EFG | CÁPSULA DURA | Almus Farmaceutica S.A.U. | Comercializada |
+| 81547 | FLUOXETINA AUROVITAS 20 MG CAPSULAS DURAS EFG | CÁPSULA DURA | Aurovitas Spain, S.A.U. | Comercializada |
+| 64228 | FLUOXETINA PHARMAVIC 20 MG CÁPSULAS DURAS EFG | CÁPSULA DURA | Pharmavic Iberica S.L. | Suspendida |
+| 63126 | FLUOXETINA TARBIS 20 mg CAPSULAS DURAS EFG | CÁPSULA DURA | Tarbis Farma S.L. | Suspendida |
 
-Se muestran 5 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
+Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 
 <!-- licenses:end -->
 

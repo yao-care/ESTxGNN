@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 194
 evidence_level: L1
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Clofarabine: nueva indicación predicha, Leucemia mieloide (nivel de evidencia L1). Indicación original: Leucemia linfoblástica aguda (según la base de conocimiento del modelo"
 monitor_inn: "Clofarabine"
 predicted_indications: ["myeloid leukemia", "ganglioneuroblastoma (disease)", "neuroblastoma", "vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm", "blast phase chronic myelogenous leukemia, BCR-ABL1 positive", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma"]
@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectivo para **leucemia mieloide**, con
 | Nueva Indicación Predicha | Leucemia mieloide |
 | Puntaje de Predicción TxGNN | 0.9988 |
 | Nivel de Evidencia | L1 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 2 de 10; autorizadas no comercializadas: 2; revocadas o suspendidas: 6) |
-| Número de Autorizaciones | 10 (comercializadas: 2) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 1 de 10; autorizadas no comercializadas: 2; revocadas o suspendidas: 7) |
+| Número de Autorizaciones | 10 (comercializadas: 1) |
 | Decisión Recomendada | Proceed with Guardrails |
 
 ---
@@ -116,7 +116,6 @@ Se muestran las publicaciones más relevantes (de un total de 18 disponibles):
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
 | 82208 | CLOFARABINA TEVA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Teva Pharma S.L.U. | Comercializada |
-| 84596 | CLOFARABINA ACCORD 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Accord Healthcare S.L.U. | Comercializada |
 | 06334002 | EVOLTRA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Sanofi B.V. | Autorizada, no comercializada |
 | 06334005 | EVOLTRA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Sanofi B.V. | Autorizada, no comercializada |
 | 83299 | CLOFARABINA ZENTIVA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Zentiva K.S. | Suspendida |
@@ -125,6 +124,7 @@ Se muestran las publicaciones más relevantes (de un total de 18 disponibles):
 | 82174 | CLOFARABINA ARISTO 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Aristo Pharma Iberia S.L. | Revocada |
 | 1191396001 | IVOZALL 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Orphelia Pharma | Revocada |
 | 84707 | CLOFARABINA KOANAA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Koanaa Healthcare Gmbh | Revocada |
+| 84596 | CLOFARABINA ACCORD 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Accord Healthcare S.L.U. | Revocada |
 
 Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

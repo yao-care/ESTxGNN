@@ -5,10 +5,10 @@ parent: Evidencia alta (L1-L2)
 nav_order: 594
 evidence_level: L2
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "oxaliplatin"
 predicted_indications: ["malignant pleural mesothelioma", "malignant epithelioid mesothelioma", "sarcomatoid mesothelioma", "malignant visceral pleura tumor"]
-description: "Oxaliplatin: nueva indicación predicha, Mesotelioma pleural maligno (malignant pleural mesothelioma) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 13 (comercializadas: 6; autorizadas no comercializadas: 2)"
+description: "Oxaliplatin: nueva indicación predicha, Mesotelioma pleural maligno (malignant pleural mesothelioma) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 13 (comercializadas: 6; autorizadas no comercializadas: 1)"
 ---
 
 # Oxaliplatin
@@ -49,7 +49,7 @@ El modelo TxGNN predice que podría ser efectivo para **Mesotelioma Pleural Mali
 | Nueva Indicación Predicha | Mesotelioma pleural maligno (malignant pleural mesothelioma) |
 | Puntaje de Predicción TxGNN | 0.9968 |
 | Nivel de Evidencia | L2 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 6 de 13; autorizadas no comercializadas: 2; revocadas o suspendidas: 5) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 6 de 13; autorizadas no comercializadas: 1; revocadas o suspendidas: 6) |
 | Número de Autorizaciones | 13 (comercializadas: 6) |
 | Decisión Recomendada | Proceed with Guardrails |
 
@@ -102,10 +102,10 @@ Los datos publicados de Fase 2 muestran una actividad modesta, y no existe una c
 | 71346 | OXALIPLATINO KABI 5 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Fresenius Kabi España, S.A.U. | Comercializada |
 | 88574 | OXALIPLATINO AUROVIT 5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Eugia Pharma (Malta) Limited | Comercializada |
 | 86380 | OXALIPLATINO HIKMA 5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Hikma Farmaceutica (Portugal) S.A. | Comercializada |
-| 89397 | OXALIPLATINO KALCEKS 5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Kalceks As | Autorizada, no comercializada |
 | 75278 | OXALIPLATINO SUN 5 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Sun Pharmaceutical Industries (Europe) B.V. | Autorizada, no comercializada |
 | 77233 | OXALIPLATINO CADIASUN 5 MG/ML POLVO PARA SOLUCIÓN PARA PERFUSIÓN EFG | POLVO PARA SOLUCIÓN PARA PERFUSIÓN | Cadiasun Pharma Gmbh | Revocada |
 | 74655 | OXALIPLATINO AUROVITAS 5 mg/ml CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Aurovitas Spain, S.A.U. | Revocada |
+| 69518 | OXALIPLATINO HOSPIRA 5 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Pfizer S.L. | Revocada |
 
 Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

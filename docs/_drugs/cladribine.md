@@ -5,10 +5,10 @@ parent: Solo predicción del modelo (L5)
 nav_order: 186
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-07
 monitor_inn: "Cladribine"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "liver sarcoma"]
-description: "Cladribine: nueva indicación predicha, Parameningeal embryonal rhabdomyosarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4; autorizadas no comercializadas: 5)"
+description: "Cladribine: nueva indicación predicha, Parameningeal embryonal rhabdomyosarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 4; autorizadas no comercializadas: 6)"
 ---
 
 # Cladribine
@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectivo para el **rabdomiosarcoma embri
 | Nueva Indicación Predicha | Parameningeal embryonal rhabdomyosarcoma |
 | Puntaje de Predicción TxGNN | 0.9977 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 9; autorizadas no comercializadas: 5) |
-| Número de Autorizaciones | 9 (comercializadas: 4) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 10; autorizadas no comercializadas: 6) |
+| Número de Autorizaciones | 10 (comercializadas: 4) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -100,8 +100,9 @@ Como referencia, en la séptima predicción (sarcoma hepático) solo se recuper�
 | 91677 | CLADRIBINA ZENTIVA 10 MG COMPRIMIDOS EFG | COMPRIMIDO | Zentiva K.S. | Autorizada, no comercializada |
 | 91678 | CLADRIBINA SANDOZ 10 MG COMPRIMIDOS EFG | COMPRIMIDO | Sandoz Farmaceutica S.A. | Autorizada, no comercializada |
 | 91781 | CLADRIBINA PHAROS 10 MG COMPRIMIDOS EFG | COMPRIMIDO | Pharos Pharmaceutical Oriented Services Ltd. | Autorizada, no comercializada |
+| 91804 | CLADRIBINA VIATRIS 10 MG COMPRIMIDOS EFG | COMPRIMIDO | Viatris Limited | Autorizada, no comercializada |
 
-Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
 

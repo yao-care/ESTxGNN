@@ -61,7 +61,7 @@
     "l": "L1",
     "i": "myeloid leukemia",
     "lt": 10,
-    "lv": 2,
+    "lv": 1,
     "r": 2,
     "rs": "Eliminado: \"Hay 10 autorizaciones vigentes en total (todas de principio activo único, ninguna cancelada); se…",
     "x": 0
@@ -1288,7 +1288,7 @@
     "l": "L4",
     "i": "Enfermedad fibroquística de la mama",
     "lt": 0,
-    "lv": 15,
+    "lv": 14,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
@@ -1417,8 +1417,8 @@
   "by_level": {
    "L5": 708
   },
-  "with_current": 639,
-  "none_current": 68,
+  "with_current": 638,
+  "none_current": 69,
   "without_data": 146,
   "with_reviews": 643,
   "rows": [
@@ -2182,17 +2182,6 @@
     "x": 0
    },
    {
-    "t": "Clindamycin",
-    "u": "/drugs/clindamycin/",
-    "l": "L5",
-    "i": "Queratoconjuntivitis epitelial punteada",
-    "lt": 16,
-    "lv": 13,
-    "r": 3,
-    "rs": "Eliminado: \"Las 16 autorizaciones son de medicamentos con clindamicina como único principio activo, y todas…",
-    "x": 0
-   },
-   {
     "t": "Desmopressin",
     "u": "/drugs/desmopressin/",
     "l": "L5",
@@ -2278,17 +2267,6 @@
     "lv": 13,
     "r": 2,
     "rs": "«las 20 … están vigentes» → algunas revocadas o suspendidas",
-    "x": 0
-   },
-   {
-    "t": "Omeprazole",
-    "u": "/drugs/omeprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 0,
-    "lv": 13,
-    "r": 2,
-    "rs": "Eliminado: \"Hay 20 autorizaciones vigentes en total, todas de omeprazol como principio activo único\"",
     "x": 0
    },
    {
@@ -2457,6 +2435,17 @@
     "x": 0
    },
    {
+    "t": "Clindamycin",
+    "u": "/drugs/clindamycin/",
+    "l": "L5",
+    "i": "Queratoconjuntivitis epitelial punteada",
+    "lt": 16,
+    "lv": 12,
+    "r": 3,
+    "rs": "Eliminado: \"Las 16 autorizaciones son de medicamentos con clindamicina como único principio activo, y todas…",
+    "x": 0
+   },
+   {
     "t": "Dimenhydrinate",
     "u": "/drugs/dimenhydrinate/",
     "l": "L5",
@@ -2556,17 +2545,6 @@
     "x": 0
    },
    {
-    "t": "Metronidazole",
-    "u": "/drugs/metronidazole/",
-    "l": "L5",
-    "i": "Neumocistosis",
-    "lt": 17,
-    "lv": 12,
-    "r": 2,
-    "rs": "Eliminado: \"Se muestran 5 de las 17 autorizaciones vigentes (todas de monofármaco)\"",
-    "x": 0
-   },
-   {
     "t": "Nitisinone",
     "u": "/drugs/nitisinone/",
     "l": "L5",
@@ -2575,6 +2553,17 @@
     "lv": 12,
     "r": 1,
     "rs": "Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto",
+    "x": 0
+   },
+   {
+    "t": "Omeprazole",
+    "u": "/drugs/omeprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 0,
+    "lv": 12,
+    "r": 2,
+    "rs": "Eliminado: \"Hay 20 autorizaciones vigentes en total, todas de omeprazol como principio activo único\"",
     "x": 0
    },
    {
@@ -2751,6 +2740,17 @@
     "lv": 11,
     "r": 2,
     "rs": "«de las 20 registradas … 11 vigentes y 9 canceladas» → sin cifras",
+    "x": 0
+   },
+   {
+    "t": "Metronidazole",
+    "u": "/drugs/metronidazole/",
+    "l": "L5",
+    "i": "Neumocistosis",
+    "lt": 17,
+    "lv": 11,
+    "r": 2,
+    "rs": "Eliminado: \"Se muestran 5 de las 17 autorizaciones vigentes (todas de monofármaco)\"",
     "x": 0
    },
    {
@@ -4173,6 +4173,17 @@
     "x": 0
    },
    {
+    "t": "Fexofenadine",
+    "u": "/drugs/fexofenadine/",
+    "l": "L5",
+    "i": "Conjuntivitis rosácea",
+    "lt": 5,
+    "lv": 5,
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+    "x": 0
+   },
+   {
     "t": "Folic Acid",
     "u": "/drugs/folic-acid/",
     "l": "L5",
@@ -4368,17 +4379,6 @@
     "lv": 5,
     "r": 1,
     "rs": "«todas vigentes» → sin estado",
-    "x": 0
-   },
-   {
-    "t": "Salmeterol",
-    "u": "/drugs/salmeterol/",
-    "l": "L5",
-    "i": "malformación respiratoria",
-    "lt": 9,
-    "lv": 5,
-    "r": 2,
-    "rs": "Autorizaciones vigentes: 9 → 5 de 9 (4 revocadas)",
     "x": 0
    },
    {
@@ -4595,7 +4595,7 @@
     "u": "/drugs/cladribine/",
     "l": "L5",
     "i": "parameningeal embryonal rhabdomyosarcoma",
-    "lt": 9,
+    "lt": 10,
     "lv": 4,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
@@ -4723,17 +4723,6 @@
     "x": 0
    },
    {
-    "t": "Fexofenadine",
-    "u": "/drugs/fexofenadine/",
-    "l": "L5",
-    "i": "Conjuntivitis rosácea",
-    "lt": 5,
-    "lv": 4,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
-    "x": 0
-   },
-   {
     "t": "Fluorouracil",
     "u": "/drugs/fluorouracil/",
     "l": "L5",
@@ -4855,17 +4844,6 @@
     "x": 0
    },
    {
-    "t": "Nimodipine",
-    "u": "/drugs/nimodipine/",
-    "l": "L5",
-    "i": "Hipercolesterolemia familiar homocigota",
-    "lt": 7,
-    "lv": 4,
-    "r": 2,
-    "rs": "Eliminado: \"Hay 7 autorizaciones vigentes en total; también existen dos presentaciones en solución para…",
-    "x": 0
-   },
-   {
     "t": "Norfloxacin",
     "u": "/drugs/norfloxacin/",
     "l": "L5",
@@ -4973,6 +4951,17 @@
     "lv": 4,
     "r": 2,
     "rs": "«20 autorizaciones vigentes en total» eliminado",
+    "x": 0
+   },
+   {
+    "t": "Salmeterol",
+    "u": "/drugs/salmeterol/",
+    "l": "L5",
+    "i": "malformación respiratoria",
+    "lt": 9,
+    "lv": 4,
+    "r": 2,
+    "rs": "Autorizaciones vigentes: 9 → 5 de 9 (4 revocadas)",
     "x": 0
    },
    {
@@ -5537,6 +5526,17 @@
     "x": 0
    },
    {
+    "t": "Nimodipine",
+    "u": "/drugs/nimodipine/",
+    "l": "L5",
+    "i": "Hipercolesterolemia familiar homocigota",
+    "lt": 7,
+    "lv": 3,
+    "r": 2,
+    "rs": "Eliminado: \"Hay 7 autorizaciones vigentes en total; también existen dos presentaciones en solución para…",
+    "x": 0
+   },
+   {
     "t": "Olopatadine",
     "u": "/drugs/olopatadine/",
     "l": "L5",
@@ -6058,7 +6058,7 @@
     "u": "/drugs/empagliflozin/",
     "l": "L5",
     "i": "focal stiff limb syndrome",
-    "lt": 12,
+    "lt": 16,
     "lv": 2,
     "r": 2,
     "rs": "Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto",
@@ -7074,17 +7074,6 @@
     "lv": 1,
     "r": 1,
     "rs": "«comercializado en solución inyectable» → consta en CIMA",
-    "x": 0
-   },
-   {
-    "t": "Chloroquine",
-    "u": "/drugs/chloroquine/",
-    "l": "L5",
-    "i": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {
@@ -8584,6 +8573,17 @@
     "x": 0
    },
    {
+    "t": "Chloroquine",
+    "u": "/drugs/chloroquine/",
+    "l": "L5",
+    "i": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
+    "lt": 1,
+    "lv": 0,
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": 0
+   },
+   {
     "t": "Clobetasone",
     "u": "/drugs/clobetasone/",
     "l": "L5",
@@ -9261,16 +9261,16 @@
     "u": "/drugs/catumaxomab/"
    },
    {
+    "t": "Chloroquine",
+    "u": "/drugs/chloroquine/"
+   },
+   {
     "t": "Clobetasone",
     "u": "/drugs/clobetasone/"
    },
    {
     "t": "Clofazimine",
     "u": "/drugs/clofazimine/"
-   },
-   {
-    "t": "Conestat Alfa",
-    "u": "/drugs/conestat-alfa/"
    }
   ],
   "cross": {

@@ -13,12 +13,12 @@
  "licence_snapshot": "es_licenses.json.gz",
  "licence": {
   "drugs_with_data": 675,
-  "drugs_with_current": 600,
-  "drugs_none_current": 75,
+  "drugs_with_current": 599,
+  "drugs_none_current": 76,
   "drugs_without_data": 184,
   "drugs_partial": 0,
-  "items_total": 3747,
-  "items_current": 2397
+  "items_total": 3754,
+  "items_current": 2391
  },
  "reviews": {
   "records": 1222,
@@ -89,15 +89,6 @@
    "i": "Deficiencia de la proteína de transferencia de ésteres de colesterol"
   },
   {
-   "t": "Clindamycin",
-   "u": "/drugs/clindamycin/",
-   "l": "L5",
-   "lt": 16,
-   "lv": 13,
-   "r": 3,
-   "i": "Queratoconjuntivitis epitelial punteada"
-  },
-  {
    "t": "Etanercept",
    "u": "/drugs/etanercept/",
    "l": "L5",
@@ -105,6 +96,15 @@
    "lv": 13,
    "r": 2,
    "i": "hypermobility of coccyx"
+  },
+  {
+   "t": "Oxcarbazepine",
+   "u": "/drugs/oxcarbazepine/",
+   "l": "L4",
+   "lt": 15,
+   "lv": 13,
+   "r": 2,
+   "i": "restless legs syndrome"
   }
  ],
  "no_current": [
@@ -217,7 +217,7 @@
    "i": "Retinopatía diabética no proliferativa grave"
   }
  ],
- "no_current_more": 63,
+ "no_current_more": 64,
  "most_reviewed": [
   {
    "t": "Lomustine",
@@ -502,7 +502,7 @@
   },
   "L5": {
    "n": 708,
-   "current": 639
+   "current": 638
   }
  },
  "cross": {

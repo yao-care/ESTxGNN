@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 667
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 monitor_inn: "Progesterone"
 predicted_indications: ["breast fibrocystic disease", "benign mammary dysplasia", "renal hypoplasia, bilateral", "renal hypoplasia (disease)", "apocrine adenosis of breast", "blunt duct adenosis of breast"]
 description: "Progesterone: nueva indicación predicha, Enfermedad fibroquística de la mama (breast fibrocystic disease) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: al menos 20"
@@ -50,7 +50,7 @@ pero hasta ahora **no hay ensayos clínicos** y la literatura disponible (**20 p
 | Nueva Indicación Predicha | Enfermedad fibroquística de la mama (breast fibrocystic disease) |
 | Puntaje de Predicción TxGNN | 0.9998 |
 | Nivel de Evidencia | L4 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 15; autorizadas no comercializadas: 4; revocadas o suspendidas: 1) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 14; autorizadas no comercializadas: 4; revocadas o suspendidas: 2) |
 | Número de Autorizaciones | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -89,7 +89,6 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 |---------|------|------|------|------|
 | 60879 | PROGEFFIK 100 mg CAPSULAS BLANDAS | CÁPSULA BLANDA | Laboratorios Effik S.A. | Comercializada |
 | 89065 | PROLUTEX 25 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA | SOLUCIÓN INYECTABLE EN JERINGA PRECARGADA | Ibsa Farmaceutici Italia S.R.L. | Comercializada |
-| 78108 | PROLUTEX 25 MG SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE | Ibsa Farmaceutici Italia S.R.L. | Comercializada |
 | 5352265IP2 | PROGEFFIK 200 mg CÁPSULAS BLANDAS | CÁPSULA BLANDA | Laboratorios Effik Sociedade Unipessoal Lda. | Comercializada |
 | 5352265IP | PROGEFFIK 200 MG CAPSULAS BLANDAS | CÁPSULA BLANDA | Laboratorios Effik Sociedade Unipessoal Lda. | Comercializada |
 | 88298 | UTROGESTAN 200 MG CAPSULAS VAGINALES BLANDAS | CÁPSULA VAGINAL BLANDA | Besins Healthcare Ireland Limited | Comercializada |
@@ -97,6 +96,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | 89979 | UTROGESTAN 400 MG CAPSULAS VAGINALES BLANDAS | CÁPSULA VAGINAL BLANDA | Besins Healthcare Ireland Limited | Comercializada |
 | 5352265IP1 | PROGEFFIK 200 MG CAPSULAS BLANDAS | CÁPSULA BLANDA | Laboratorios Effik Sociedade Unipessoal Lda. | Comercializada |
 | 88928 | UTROGESTAN 300 MG CAPSULAS VAGINALES BLANDAS | CÁPSULA VAGINAL BLANDA | Besins Healthcare Ireland Limited | Comercializada |
+| 64560 | PROGEFFIK 200 mg CAPSULAS BLANDAS | CÁPSULA BLANDA | Laboratorios Effik S.A. | Comercializada |
 
 Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 

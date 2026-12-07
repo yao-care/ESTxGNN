@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 149
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Carteolol: usos conocidos y estado de comercialización en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ Todos los candidatos que el modelo TxGNN propone para Carteolol (puntuación ≥
 | Nuevas indicaciones predichas | Ninguna (todos los candidatos del modelo que pueden rastrearse son usos conocidos) |
 | Usos conocidos entre los candidatos del modelo | 0 |
 | Nivel de evidencia | No aplicable |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 6; autorizadas no comercializadas: 1; revocadas o suspendidas: 1) |
-| Número de Autorizaciones | 6 (comercializadas: 4) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 3 de 6; autorizadas no comercializadas: 1; revocadas o suspendidas: 2) |
+| Número de Autorizaciones | 6 (comercializadas: 3) |
 
 ## Usos conocidos entre los candidatos del modelo
 
@@ -76,11 +76,11 @@ Todos los candidatos que el modelo TxGNN propone para Carteolol (puntuación ≥
 
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
-| 71070 | ARTEOPTIC 20 mg/ml UNIDOSIS COLIRIO DE LIBERACION PROLONGADA EN ENVASE UNIDOSIS | COLIRIO DE LIBERACION PROLONGADA | Bausch + Lomb Ireland Limited | Comercializada |
 | 66383 | ARTEOPTIC 1% COLIRIO DE LIBERACION PROLONGADA | COLIRIO DE LIBERACION PROLONGADA | Bausch + Lomb Ireland Limited | Comercializada |
 | 59039 | ELEBLOC 20 mg/ml COLIRIO EN SOLUCION | COLIRIO EN SOLUCIÓN | Immedica Pharma Ab | Comercializada |
 | 66366 | ARTEOPTIC 2% COLIRIO DE LIBERACION PROLONGADA | COLIRIO DE LIBERACION PROLONGADA | Bausch + Lomb Ireland Limited | Comercializada |
 | 89580 | ARTEOPTIC PF 2% COLIRIO EN SOLUCION DE LIBERACION PROLONGADA | COLIRIO EN SOLUCION DE LIBERACION PROLONGADA | Bausch + Lomb Ireland Limited | Autorizada, no comercializada |
+| 71070 | ARTEOPTIC 20 mg/ml UNIDOSIS COLIRIO DE LIBERACION PROLONGADA EN ENVASE UNIDOSIS | COLIRIO DE LIBERACION PROLONGADA | Bausch + Lomb Ireland Limited | Suspendida |
 | 71069 | ARTEOPTIC 10 mg/ml UNIDOSIS COLIRIO DE LIBERACION PROLONGADA EN ENVASE UNIDOSIS | COLIRIO DE LIBERACION PROLONGADA | Bausch Health Ireland Limited | Revocada |
 
 Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.

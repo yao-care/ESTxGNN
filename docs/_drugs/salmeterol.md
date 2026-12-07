@@ -5,10 +5,10 @@ parent: Solo predicción del modelo (L5)
 nav_order: 724
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "SALMETEROL"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome", "atopic eczema"]
-description: "Salmeterol: nueva indicación predicha, malformación respiratoria (respiratory malformation) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 5)"
+description: "Salmeterol: nueva indicación predicha, malformación respiratoria (respiratory malformation) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4)"
 ---
 
 # Salmeterol
@@ -50,8 +50,8 @@ pero la evidencia directa es muy limitada: hay **2 ensayos clínicos** y **8 pub
 | Nueva Indicación Predicha | malformación respiratoria (respiratory malformation) |
 | Puntaje de Predicción TxGNN | 0.9991 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 5 de 9; revocadas o suspendidas: 4) |
-| Número de Autorizaciones | 9 (comercializadas: 5) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 9; revocadas o suspendidas: 5) |
+| Número de Autorizaciones | 9 (comercializadas: 4) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -99,10 +99,10 @@ Salmeterol cuenta con autorizaciones como principio activo único; están revoca
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
 | 59489 | SEREVENT ACCUHALER 50 microgramos/inhalación, polvo para inhalación | POLVO PARA INHALACIÓN | Glaxosmithkline S.A. | Comercializada |
-| 83247 | SOLTEL 25 MICROGRAMOS/INHALACION SUSPENSION PARA INHALACION EN ENVASE A PRESION | SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN | Cipla Europe N.V. | Comercializada |
 | 59675 | BETAMICAN ACCUHALER 50 microgramos/inhalación POLVO PARA INHALACION | POLVO PARA INHALACIÓN | Glaxosmithkline S.A. | Comercializada |
 | 59522 | BEGLAN ACCUHALER 50 microgramos/inhalación, polvo para inhalación | POLVO PARA INHALACIÓN | Glaxosmithkline S.A. | Comercializada |
 | 59526 | INASPIR ACCUHALER 50 microgramos/inhalacion, POLVO PARA INHALACION | POLVO PARA INHALACIÓN | Glaxosmithkline S.A. | Comercializada |
+| 83247 | SOLTEL 25 MICROGRAMOS/INHALACION SUSPENSION PARA INHALACION EN ENVASE A PRESION | SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN | Cipla Europe N.V. | Suspendida |
 | 59490 | SEREVENT 25 microgramos/inhalación, suspensión para inhalación en envase a presión | SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN | Glaxosmithkline S.A. | Revocada |
 | 59527 | INASPIR 25 microgramos/inhalacion SUSPENSION PARA INHALACION EN ENVASE A PRESION | SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN | Glaxosmithkline S.A. | Revocada |
 | 59676 | BETAMICAN 25 microgramos/inhalación SUSPENSION PARA INHALACION EN ENVASE A PRESION | SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN | Glaxosmithkline S.A. | Revocada |

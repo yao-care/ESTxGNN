@@ -5,10 +5,10 @@ parent: Solo predicción del modelo (L5)
 nav_order: 189
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "Clindamycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "non-human animal disease", "neurotrophic keratopathy", "epidemic keratoconjunctivitis", "postmenopausal atrophic vaginitis"]
-description: "Clindamycin: nueva indicación predicha, Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 13)"
+description: "Clindamycin: nueva indicación predicha, Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 12)"
 ---
 
 # Clindamycin
@@ -50,8 +50,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) |
 | Puntaje de Predicción TxGNN | 0.9997 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 13 de 16; revocadas o suspendidas: 3) |
-| Número de Autorizaciones | 16 (comercializadas: 13) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 12 de 16; revocadas o suspendidas: 4) |
+| Número de Autorizaciones | 16 (comercializadas: 12) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -100,10 +100,10 @@ Para contexto, estas fueron las demás indicaciones predichas por el modelo, tod
 | 81568 | CLINDAMICINA QUALIGEN 150 MG CAPSULAS DURAS EFG | CÁPSULA DURA | Neuraxpharm Spain S.L.U. | Comercializada |
 | 63669 | CLINDAMICINA NORMON 600 mg/4 ml SOLUCION INYECTABLE EFG | SOLUCIÓN INYECTABLE | Laboratorios Normon S.A. | Comercializada |
 | 58783 | DALACIN 300 mg CAPSULAS DURAS | CÁPSULA DURA | Pfizer S.L. | Comercializada |
-| 66610 | ZINDACLIN 1% GEL | GEL | Industrial Farmaceutica Cantabria S.A. | Comercializada |
 | 60361 | CLINWAS 10 MG/ML SOLUCIÓN PARA PULVERIZACIÓN CUTÁNEA | SOLUCIÓN CUTÁNEA | Chiesi España S.A.U. | Comercializada |
 | 49152 | DALACIN 150 mg CAPSULAS DURAS | CÁPSULA DURA | Pfizer S.L. | Comercializada |
 | 60362 | CLINWAS 10 MG/G GEL | GEL | Chiesi España S.A.U. | Comercializada |
+| 89847 | CLINDAMICINA KALCEKS 150 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG | SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN | Kalceks As | Comercializada |
 
 Se muestran 10 de 16 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

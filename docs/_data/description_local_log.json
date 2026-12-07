@@ -532,14 +532,14 @@
       "date": "2026-11-19"
     },
     "cladribine": {
-      "tail": "En España, autorizaciones de la AEMPS: 9 (comercializadas: 4; autorizadas no comercializadas: 5)",
+      "tail": "En España, autorizaciones de la AEMPS: 10 (comercializadas: 4; autorizadas no comercializadas: 6)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-12-01"
+      "date": "2026-12-07"
     },
     "clindamycin": {
-      "tail": "En España, autorizaciones de la AEMPS: 16 (comercializadas: 13)",
+      "tail": "En España, autorizaciones de la AEMPS: 16 (comercializadas: 12)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "clioquinol": {
       "tail": "En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)",
@@ -862,9 +862,9 @@
       "date": "2026-11-19"
     },
     "empagliflozin": {
-      "tail": "En España, autorizaciones de la AEMPS: 12 (comercializadas: 2; autorizadas no comercializadas: 10)",
+      "tail": "En España, autorizaciones de la AEMPS: 16 (comercializadas: 2; autorizadas no comercializadas: 14)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "entacapone": {
       "tail": "En España, autorizaciones de la AEMPS: 5 (comercializadas: 3)",
@@ -987,9 +987,9 @@
       "date": "2026-11-19"
     },
     "fexofenadine": {
-      "tail": "En España, autorizaciones de la AEMPS: 5 (comercializadas: 4; autorizadas no comercializadas: 1)",
+      "tail": "En España, autorizaciones de la AEMPS: 5 (comercializadas: 5)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "finasteride": {
       "tail": "En España, autorizaciones de la AEMPS: al menos 20",
@@ -1567,9 +1567,9 @@
       "date": "2026-11-19"
     },
     "metronidazole": {
-      "tail": "En España, autorizaciones de la AEMPS: 17 (comercializadas: 12; autorizadas no comercializadas: 2)",
+      "tail": "En España, autorizaciones de la AEMPS: 17 (comercializadas: 11; autorizadas no comercializadas: 2)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "mianserin": {
       "tail": "En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)",
@@ -1707,9 +1707,9 @@
       "date": "2026-11-19"
     },
     "nimodipine": {
-      "tail": "En España, autorizaciones de la AEMPS: 7 (comercializadas: 4)",
+      "tail": "En España, autorizaciones de la AEMPS: 7 (comercializadas: 3)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "nintedanib": {
       "tail": "En España, autorizaciones de la AEMPS: al menos 20",
@@ -1797,9 +1797,9 @@
       "date": "2026-11-19"
     },
     "oxaliplatin": {
-      "tail": "En España, autorizaciones de la AEMPS: 13 (comercializadas: 6; autorizadas no comercializadas: 2)",
+      "tail": "En España, autorizaciones de la AEMPS: 13 (comercializadas: 6; autorizadas no comercializadas: 1)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "oxcarbazepine": {
       "tail": "En España, autorizaciones de la AEMPS: 15 (comercializadas: 13)",
@@ -2217,9 +2217,9 @@
       "date": "2026-11-19"
     },
     "salmeterol": {
-      "tail": "En España, autorizaciones de la AEMPS: 9 (comercializadas: 5)",
+      "tail": "En España, autorizaciones de la AEMPS: 9 (comercializadas: 4)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "sapropterin": {
       "tail": "En España, autorizaciones de la AEMPS: 10 (comercializadas: 6; autorizadas no comercializadas: 4)",
@@ -6970,6 +6970,62 @@
       "date": "2026-12-01",
       "from": "\"Ribociclib: nueva indicación predicha, Leucemia mieloide (myeloid leukemia) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)\"",
       "to": "\"Ribociclib: nueva indicación predicha, Leucemia mieloide (myeloid leukemia) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 4 (comercializadas: 3; autorizadas no comercializadas: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cladribine.md",
+      "date": "2026-12-07",
+      "from": "\"Cladribine: nueva indicación predicha, Parameningeal embryonal rhabdomyosarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4; autorizadas no comercializadas: 5)\"",
+      "to": "\"Cladribine: nueva indicación predicha, Parameningeal embryonal rhabdomyosarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 4; autorizadas no comercializadas: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clindamycin.md",
+      "date": "2026-12-07",
+      "from": "\"Clindamycin: nueva indicación predicha, Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 13)\"",
+      "to": "\"Clindamycin: nueva indicación predicha, Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 12)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/empagliflozin.md",
+      "date": "2026-12-07",
+      "from": "\"Empagliflozin: nueva indicación predicha, Focal stiff limb syndrome (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 2; autorizadas no comercializadas: 10)\"",
+      "to": "\"Empagliflozin: nueva indicación predicha, Focal stiff limb syndrome (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 2; autorizadas no comercializadas: 14)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fexofenadine.md",
+      "date": "2026-12-07",
+      "from": "\"Fexofenadine: nueva indicación predicha, Conjuntivitis rosácea (rosacea conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 4; autorizadas no comercializadas: 1)\"",
+      "to": "\"Fexofenadine: nueva indicación predicha, Conjuntivitis rosácea (rosacea conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metronidazole.md",
+      "date": "2026-12-07",
+      "from": "\"Metronidazole: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 17 (comercializadas: 12; autorizadas no comercializadas: 2)\"",
+      "to": "\"Metronidazole: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 17 (comercializadas: 11; autorizadas no comercializadas: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nimodipine.md",
+      "date": "2026-12-07",
+      "from": "\"Nimodipine: nueva indicación predicha, Hipercolesterolemia familiar homocigota (homozygous familial hypercholesterolemia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 7 (comercializadas: 4)\"",
+      "to": "\"Nimodipine: nueva indicación predicha, Hipercolesterolemia familiar homocigota (homozygous familial hypercholesterolemia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 7 (comercializadas: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/oxaliplatin.md",
+      "date": "2026-12-07",
+      "from": "\"Oxaliplatin: nueva indicación predicha, Mesotelioma pleural maligno (malignant pleural mesothelioma) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 13 (comercializadas: 6; autorizadas no comercializadas: 2)\"",
+      "to": "\"Oxaliplatin: nueva indicación predicha, Mesotelioma pleural maligno (malignant pleural mesothelioma) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 13 (comercializadas: 6; autorizadas no comercializadas: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/salmeterol.md",
+      "date": "2026-12-07",
+      "from": "\"Salmeterol: nueva indicación predicha, malformación respiratoria (respiratory malformation) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 5)\"",
+      "to": "\"Salmeterol: nueva indicación predicha, malformación respiratoria (respiratory malformation) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

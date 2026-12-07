@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 173
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "Chloroquine"
 predicted_indications: ["rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "rheumatoid nodulosis", "juvenile chronic polyarthritis", "juvenile idiopathic arthritis"]
 description: "Chloroquine: nueva indicación predicha, Artritis idiopática juvenil poliarticular con factor reumatoide positivo (rheumatoid factor-positive polyarticular juve… (nivel de evidencia L5). Indicación or…"
@@ -50,8 +50,8 @@ pero actualmente **no hay ensayos clínicos** y solo **1 publicación** recupera
 | Nueva Indicación Predicha | Artritis idiopática juvenil poliarticular con factor reumatoide positivo (rheumatoid factor-positive polyarticular juvenile idiopathic arthritis) |
 | Puntaje de Predicción TxGNN | 0.9941 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 1 de 1) |
-| Número de Autorizaciones | 1 (comercializadas: 1) |
+| Estado de Mercado en España | No comercializado (registros anulados: 1 de 1) |
+| Número de Autorizaciones | 1 (comercializadas: 0) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -78,7 +78,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
-| 15797 | RESOCHIN 155 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA | COMPRIMIDO RECUBIERTO | Kern Pharma S.L. | Comercializada |
+| 15797 | RESOCHIN 155 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA | COMPRIMIDO RECUBIERTO | Kern Pharma S.L. | Revocada |
 
 Se muestra la única autorización con este principio activo en los datos de CIMA (AEMPS).
 

@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 541
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "MONTELUKAST"
 predicted_indications: ["bronchitis", "atopic eczema"]
 description: "Montelukast: nueva indicación predicha, Bronquitis (bronchitis) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
@@ -115,8 +115,13 @@ Montelukast figura como comercializado en España. Los datos compilados registra
 | 75844 | MONTELUKAST NORMON 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Laboratorios Normon S.A. | Comercializada |
 | 76680 | MONTELUKAST TEVA-RATIOPHARM 4 MG COMPRIMIDOS MASTICABLES EFG | COMPRIMIDO MASTICABLE | Teva Pharma S.L.U. | Comercializada |
 | 71408 | PLURALAIS 5 mg COMPRIMIDOS MASTICABLES EFG | COMPRIMIDO MASTICABLE | Laboratorios Alter S.A. | Comercializada |
+| 76467 | MONTELUKAST TEVA-RATIOPHARM 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Teva Pharma S.L.U. | Comercializada |
+| 75381 | MONTELUKAST SUN 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Sun Pharmaceutical Industries (Europe) B.V. | Comercializada |
+| 61980 | SINGULAIR 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Organon Salud S.L. | Comercializada |
+| 71403 | MONTELUKAST QUALIGEN 4 mg COMPRIMIDOS MASTICABLES EFG | COMPRIMIDO MASTICABLE | Neuraxpharm Spain S.L. | Comercializada |
+| 63673 | SINGULAIR 4 mg COMPRIMIDOS MASTICABLES | COMPRIMIDO MASTICABLE | Organon Salud S.L. | Comercializada |
 
-Se muestran 5 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
+Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 
 <!-- licenses:end -->
 
