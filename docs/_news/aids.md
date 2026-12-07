@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 18 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 19 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>19 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
+
+### [Hung Yen se une a la causa para lograr el objetivo de acabar con la epidemia del SIDA para 2030.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1VRenlhT0VmOVRpWVFqVkFjZjA3SV9wMEVQWGo2a3NSTlN4Yy1wemRYVW85ZXF1TzdNdi1pZFg5VU16Vk1nczduMTZrS3lQQlZYYlVZcy1YQU5UdWVJcnZlMWpBVjVMX3VyaGItazFjaXV4NjJCWTR3WHF6UkNMZWEtVUhpaDhaRnpaVlpVZ2IxUVprajY1b1daVzRzMWZieEE?oc=5)
+
+2026-12-06
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1VRenlhT0VmOVRpWVFqVkFjZjA3SV9wMEVQWGo2a3NSTlN4Yy1wemRYVW85ZXF1TzdNdi1pZFg5VU16Vk1nczduMTZrS3lQQlZYYlVZcy1YQU5UdWVJcnZlMWpBVjVMX3VyaGItazFjaXV4NjJCWTR3WHF6UkNMZWEtVUhpaDhaRnpaVlpVZ2IxUVprajY1b1daVzRzMWZieEE?oc=5)
+
+---
 
 ### [El documental sobre la heroína y el sida en Urretxu y Zumarraga ha ganado el premio del público en el Festival de Cine y Derechos Humanos de Errenteria - Noticias de Gipuzkoa](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN28xcjllRzZPek15dDZfcFk4NV9raVpDM1RrNFYzZzlDbklpREZmdTViSUhpMDRObWRXYkVKeFAyV3JtdmdNZ0hONzZXTnR6RXNSeGtPTHF5NnVMSDBxT2xNc2k5MW1HN1NCS2p1dU95Y1BBTy1SM29EaC1wdk1HVU9yUHgwRUsxS0FPQUVYYnBWWlZrUnFla1VMSFZvdkRIQW43bEFrNERYWjExWHBjaTBpMThwQkJk0gG-AUFVX3lxTFB4OVAzdGtmUGlDQVM4SGlaMkVsVlRScXBsbWNNZml5X2ZDWklzN1BBajNQRDNsNlBYdzA0aWxKUDNrVV95Tmw3dVVnNFNxY2dKNkVPYTlacU81QW1Najgzb01RRkRkVGhRMHJoQmdEWjV2aEQ3enNzOGl6eHVMaFhLa3BaRGZxZW44eGtYYmUyM2FOXzJzOFA0cFlaeDhiSDFqZlhCaEtxQVVvWk5RcFR4ZVhnUkpJaVpjbmZfWFE?oc=5)
 

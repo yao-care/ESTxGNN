@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Terazosin. 10 indicaciones predichas."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Terazosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Terazosin?">
-<strong>Terazosin</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Terazosin</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 <li>Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 calvicie</span></li>
 <li>Migraña (migraine disorder)</li>
 <li>migraña con aura del tronco encefálico (migraine with brainstem aura)</li>
 <li>Enfermedad de Raynaud (Raynaud disease)</li>
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (4)
+
+### [Martina la Peligrosa tiene alopecia: así se cuida para no perder su cabello - Caracol TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNazhleFlNM2hXNmdwcFpacXNTeWZIOTV6b25zOUVLY1pJazZUMGdWeUNCYlNyM2tTSFp2WXB4SEwwUUx4VnpPU2laWDk0YzdzQkRzN0IzSHZhWUtkWmRqaUp0WVZIZUcxYm05V3FDQmNoWGFWanV1RDFUNzZ6dTdYSE9UTHNORk9PcDRQdG83MEZVT1NhRmcwY1NMR1V0U193MEZpUVRfMTBPYWJiZ0FxUldn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Caracol TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNazhleFlNM2hXNmdwcFpacXNTeWZIOTV6b25zOUVLY1pJazZUMGdWeUNCYlNyM2tTSFp2WXB4SEwwUUx4VnpPU2laWDk0YzdzQkRzN0IzSHZhWUtkWmRqaUp0WVZIZUcxYm05V3FDQmNoWGFWanV1RDFUNzZ6dTdYSE9UTHNORk9PcDRQdG83MEZVT1NhRmcwY1NMR1V0U193MEZpUVRfMTBPYWJiZ0FxUldn?oc=5)
+
+---
+
+### [Revolución en la salud capilar: la ciencia perfecciona la mesoterapia y el PRP de última generación para frenar la alopecia](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNndwdV9QNTgyS2xpazRUXy0xcWZTcFMxa0JvYWkxRVl1Vk1EZHNXMVlZZjBwU28zT1V0aGhGVXZnTHNjdDdrYkdheS1iVnJET0pBVkRnbmJ4Y2w2OEVhZExJWk5zMU0wTVdVSV9MNkctNml1RTJESzJHLUJxcVZIQ3VyZnRTR3lzeF8wN1ozakh5bC02N0N3WDBKdENadzRsY2dlLXNuaVNncjRhbm8xbXdZMGF5OEstdWRNRm5uSUFSTG5QNGpFNFJ2cVFMeVNlV2RXRk9IdmRQTVgwNVVIMUE4VzlBMmFhd3U5N2J5OGlEMlE0OUkyOGhIcw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNndwdV9QNTgyS2xpazRUXy0xcWZTcFMxa0JvYWkxRVl1Vk1EZHNXMVlZZjBwU28zT1V0aGhGVXZnTHNjdDdrYkdheS1iVnJET0pBVkRnbmJ4Y2w2OEVhZExJWk5zMU0wTVdVSV9MNkctNml1RTJESzJHLUJxcVZIQ3VyZnRTR3lzeF8wN1ozakh5bC02N0N3WDBKdENadzRsY2dlLXNuaVNncjRhbm8xbXdZMGF5OEstdWRNRm5uSUFSTG5QNGpFNFJ2cVFMeVNlV2RXRk9IdmRQTVgwNVVIMUE4VzlBMmFhd3U5N2J5OGlEMlE0OUkyOGhIcw?oc=5)
+
+---
 
 ### [¿Por qué se te cae el pelo realmente? Un experto revela los 6 tipos de alopecia más comunes](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZxa2NWTUlRa201ZkZGdGNKcGFzY2N0XzVwVVJ0U2xtSjlnUjdSWFZZLUNZZVZiTjZWQm1iSDNOME9XV09xeURtaHZNSVg0LVVJN2pCOF9jSTZ3TkJ2RnE3YzUzTFZ0M3QweGlWQmx2TDVueXNXX3JwanFCeGpOb0YwdEtuUUpwWTQ3Z1NvSUhHekRTSV9lU0FnTFhmaHVVdkFreTJjakF4R1VGYU1zX2pRMUlpVTJmUUY5eFlJUEVCRVdYeVVMYVRRQXFLMXNz?oc=5)
 
@@ -51,6 +71,16 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZxa2NWTUlRa201ZkZGdGNKcGFzY2N0XzVwVVJ0U2xtSjlnUjdSWFZZLUNZZVZiTjZWQm1iSDNOME9XV09xeURtaHZNSVg0LVVJN2pCOF9jSTZ3TkJ2RnE3YzUzTFZ0M3QweGlWQmx2TDVueXNXX3JwanFCeGpOb0YwdEtuUUpwWTQ3Z1NvSUhHekRTSV9lU0FnTFhmaHVVdkFreTJjakF4R1VGYU1zX2pRMUlpVTJmUUY5eFlJUEVCRVdYeVVMYVRRQXFLMXNz?oc=5)
+
+---
+
+### [¿Un peine contra la calvicie?: científicos afirman haber creado uno que recupera el 97,85 % del cabello](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2NTcVJoS0ZyMDF0c194UWNMeVlqdHlUMlJaQTB2d0hqclR5aURhU3JmRF83U3dNZkN6My15Zlk2QWxheHREdDI5R01HN01HQWNjOHc3X2NWSUFhd3pjYzF0QnJPU3BSNF9GOVFjd24xY0VIakJad1dwRG5HNC1hZGZ3cVR1cnRCOTNIMWJlS0pYUWo4Qk9RSzNtWGdiWmNxRGNXd0VvenVkVDFaeEQ2YmlaRV85VmlSaDU2SmdrZm1LdnJZZThSS0tEcDAtVk9sUFViRzN1X1o5a2piMlpLaEtOcFpIQdIBgAJBVV95cUxNeXNCMXdpSGVyNXRZblZ0SFJWZEp5VFB2NDhqRXF5MkdmNy1kRFZrVkg0U1BqQVZsMnFxWk1OZ1FQNk55WEZqTnAzZVRCZWlJVGdXOE9vMEZQdEo4LXY1NkY2U0dTcWlwZ2xrZm1WNlRmNTFGY05IcE1qWlNfamZsMU9wSHZtZmNFbWtFOF84ZzBjWF93bUZEcmk1dXV1V19jNG9fWVpMUjNTV1Zid3YxWk5od2xudHRVazVvTGdQODlldzZ0MHY4UThueHRxa1NQbDlGeEVaMF9TMS1obHA4WjZsanM3UUE4S0ZQZDV0dFBVMU9LbDhkLUx3SnU5bDM2?oc=5)
+
+2026-12-01 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2NTcVJoS0ZyMDF0c194UWNMeVlqdHlUMlJaQTB2d0hqclR5aURhU3JmRF83U3dNZkN6My15Zlk2QWxheHREdDI5R01HN01HQWNjOHc3X2NWSUFhd3pjYzF0QnJPU3BSNF9GOVFjd24xY0VIakJad1dwRG5HNC1hZGZ3cVR1cnRCOTNIMWJlS0pYUWo4Qk9RSzNtWGdiWmNxRGNXd0VvenVkVDFaeEQ2YmlaRV85VmlSaDU2SmdrZm1LdnJZZThSS0tEcDAtVk9sUFViRzN1X1o5a2piMlpLaEtOcFpIQdIBgAJBVV95cUxNeXNCMXdpSGVyNXRZblZ0SFJWZEp5VFB2NDhqRXF5MkdmNy1kRFZrVkg0U1BqQVZsMnFxWk1OZ1FQNk55WEZqTnAzZVRCZWlJVGdXOE9vMEZQdEo4LXY1NkY2U0dTcWlwZ2xrZm1WNlRmNTFGY05IcE1qWlNfamZsMU9wSHZtZmNFbWtFOF84ZzBjWF93bUZEcmk1dXV1V19jNG9fWVpMUjNTV1Zid3YxWk5od2xudHRVazVvTGdQODlldzZ0MHY4UThueHRxa1NQbDlGeEVaMF9TMS1obHA4WjZsanM3UUE4S0ZQZDV0dFBVMU9LbDhkLUx3SnU5bDM2?oc=5)
 
 ---
 

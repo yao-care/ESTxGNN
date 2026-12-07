@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (15)
 
 ### [Cientos de personas tienen que tomar antibióticos profilácticos para prevenir la enfermedad meningocócica, lo que genera preocupación sobre el riesgo de infección.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
 
@@ -114,6 +114,26 @@ Fuente: [Río Negro Ahora](https://news.google.com/rss/articles/CBMiowFBVV95cUxP
 
 ---
 
+### [La UCAM y la UMH participan en el primer programa de Guinea Ecuatorial para el cribado de la anemia falciforme](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFE5b0RQb0NWUFZGUGhhQjRiNFJsMG1Qa0tuSWlVVmU5M0VRcVFrRlNVNDd6QVJNb2JpR2pJVlh6cDNZOGpDbmZYNjZNbzh2RkszOTNGVnpkNk80aHBadkpET1BGZEEtSWF2TEtreXFCaTB3b2NPT0FJcEZrVEQtcTVKVVB2bWxLUElvdTF0bXRkLUVGTU1oVnJmN2JTaFJDS1BnNmVxU1ZpNkpDRzRCcUdBLWdpX1JUUnBjVmthQlVsTkhobjJwcVlfTmVyYVE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFE5b0RQb0NWUFZGUGhhQjRiNFJsMG1Qa0tuSWlVVmU5M0VRcVFrRlNVNDd6QVJNb2JpR2pJVlh6cDNZOGpDbmZYNjZNbzh2RkszOTNGVnpkNk80aHBadkpET1BGZEEtSWF2TEtreXFCaTB3b2NPT0FJcEZrVEQtcTVKVVB2bWxLUElvdTF0bXRkLUVGTU1oVnJmN2JTaFJDS1BnNmVxU1ZpNkpDRzRCcUdBLWdpX1JUUnBjVmthQlVsTkhobjJwcVlfTmVyYVE?oc=5)
+
+---
+
+### [La UCAM impulsa con hospital Santa Lucía y otras universidades un cribado neonatal contra la anemia falciforme en Bata - Europa Press](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV3lycWRLaHV6eFFJU2NMQUdfV3Jkb25tb1dKb3RWbGREbWk4OFF5NmFYN2dnaEhydzlEa2RieGtYM3NXYXpvVktXa2NPXy1PQXJDQ0pmeUVvMGJjc1k2S0F0N1dRY0RYeWhvVFZSbWphRWhRT0lRYkdQVjVuLXRRbzduS2dpQk1GY1JxdmtibVc3SEE4ZUh5MXl4TWcwV3I5R1NjNkdURm1LNGJSMGt1OFdHckJaY1ZXczJvNGxmeURDR0NzWXZiVWVRUTlMVndyRndWNmFKelQxaFdiNjhIdkJtdGtyOGdHd2xyTzA0WklzaEZH?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV3lycWRLaHV6eFFJU2NMQUdfV3Jkb25tb1dKb3RWbGREbWk4OFF5NmFYN2dnaEhydzlEa2RieGtYM3NXYXpvVktXa2NPXy1PQXJDQ0pmeUVvMGJjc1k2S0F0N1dRY0RYeWhvVFZSbWphRWhRT0lRYkdQVjVuLXRRbzduS2dpQk1GY1JxdmtibVc3SEE4ZUh5MXl4TWcwV3I5R1NjNkdURm1LNGJSMGt1OFdHckJaY1ZXczJvNGxmeURDR0NzWXZiVWVRUTlMVndyRndWNmFKelQxaFdiNjhIdkJtdGtyOGdHd2xyTzA0WklzaEZH?oc=5)
+
+---
+
 ### [Meningococo en Uruguay: cómo anotarse a vacuna gratis para jóvenes de 16 a 18 años - Montevideo Portal](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTBaT01mY0t0ckhjM3lyeUZBaDJudjJ4dV9ZdFo5a005UUxFRWstc1RCeXlOZlBHdVpDLVYwa185TUtfdHFVWUlLWjh4TmpwYklYYnkzRUVzWERSZl9yMkkyMWJfVS04eENoenhVbHZwZWczM3lRZEUxT0M4NU9BOE50ekxRX1I0VEJsSHJSRGU4SVQ1LTRyOW5QMThSQ0tGYTNVSFNaMFZMVS1vMDJsRGFaRG8teGxVTzA1UUFyU3MxVEhoc09LdXU0cnJmTjdh0gH0AUFVX3lxTE9fT2owM0ZGRDFzeUV5Z1hrTEJyXzdic2VKd0hlbnQ1UXpuZEUxNnRlN3BvaUhRSlNDSDZtenA3Nlp0SEU0ZWNzMVFJeXdsd0FZOHFaalE2MDZrMGJoSmpCelg2UDd6amNJbnRKU2pkbG9tY0NRbks3cFkwdVlnNENCWHlJZmt0cDFRUjhpbTBZVG51bkYxZTlFTDREazY1blBEbnFETUY0RWU3RGthaXFKNkdUak5LaVpNR3pjVEZ1LTd5UHhzT2lfdU5NT1BiVGZFTW1VVUlXam9JSkN6enV1cUc0R19PUDhGV3VEaE82XzZMdGE?oc=5)
 
 2026-12-01 <span class="news-indication-tag">meningococo</span>
@@ -151,6 +171,16 @@ Fuente: [The Clinic](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWltal
 <span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [El Rionegrense](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV0E2MGJHd3pFZThyRWJPYjNBMmd0Q1huNVJUd0pWVnY4UkROb2RDS1hLV19hb0ozMHBnMlY0Y2xMVUpWbmxrdkJxSFYtMDRHNlBSYndCdmdhU0NLLXhqbUplMTdkWTZqQ251VU9jS0tTN084LTNSX3NsUllsRFZVVHA4ZU1UN09TNG40TDZtMzhBcVFyZWhFVXRTZllmSlk5N2REeEtfM3d2WGJrMmdMLTNEVnptSkZJQmlqTGpDR0ZjdVRtWDNEUXR3a01kMWxU?oc=5)
+
+---
+
+### [Resumen semanal: Posible solicitud para el tratamiento de la anemia falciforme y avances según lo previsto para la presentación de risto-cel](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Uc1BaTDlYYkJBYk10VzJUQlN6eXFjbmJfY3htN3JZSlRBRlNSSXhBYVNsM2xjM0F4M0dQeXJOYUdHYW5MMXdtVWlqN2xKclFsVGtUQzRQZTRVVXRTWGkya0Fzd1hRTnJtQmNYaWpn?oc=5)
+
+2026-11-30 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Uc1BaTDlYYkJBYk10VzJUQlN6eXFjbmJfY3htN3JZSlRBRlNSSXhBYVNsM2xjM0F4M0dQeXJOYUdHYW5MMXdtVWlqN2xKclFsVGtUQzRQZTRVVXRTWGkya0Fzd1hRTnJtQmNYaWpn?oc=5)
 
 ---
 

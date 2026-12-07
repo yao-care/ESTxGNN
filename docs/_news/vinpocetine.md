@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vinpocetine. 7 indicaciones predichas."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Vinpocetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Vinpocetine?">
-<strong>Vinpocetine</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
+<strong>Vinpocetine</strong> tiene actualmente <strong>3 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Vinpocetine con las 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### ["La enfermedad coronaria es muy traicionera”](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWktxVlljNE02RkJsR3RqOVdMZFlSOWl6TTBhT05Rb0VpemFQNlZFUXQwSWp1OXRTT1d0MFRyNTFuUUg5cDFPSnY3eFN2Y1YxQ3ZmMzZHQkZmZ2xYMWF2UXV4TUtpejRwNU84NHJRcFZSakhVNjlSbnhVMGdkQ0kwaFFSeGtUdlNL?oc=5)
 
@@ -48,6 +48,16 @@ Esta página combina las indicaciones predichas por IA para Vinpocetine con las 
 <span class="news-basis">Relación: “enfermedad coronaria” → indicación predicha «Enfermedad de las arterias coronarias (coronary artery disease)» (L5)</span>
 
 Fuente: [LV16.com.ar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWktxVlljNE02RkJsR3RqOVdMZFlSOWl6TTBhT05Rb0VpemFQNlZFUXQwSWp1OXRTT1d0MFRyNTFuUUg5cDFPSnY3eFN2Y1YxQ3ZmMzZHQkZmZ2xYMWF2UXV4TUtpejRwNU84NHJRcFZSakhVNjlSbnhVMGdkQ0kwaFFSeGtUdlNL?oc=5)
+
+---
+
+### [Los médicos del Instituto del Corazón de Ciudad Ho Chi Minh han descubierto que muchas personas corren el riesgo de desarrollar enfermedad de las arterias coronarias.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmVyem5EMXZ5Z1BLbXFxZnlSNnpKeWNKZlpPRGxhUzNwZ2RZYUhkY3JiQ0VHQ05iSnhGQ2pSLWlSTm0xblNzUFFpeElXQUZ2S3N4M21qUktIMndBX2prSEhKV19XaEEyUnROeElKb3l4WjlDOFFQZnR2ZE1FUXJJdHBCQlpteDltNTQ2QVp6WnE2Q1BaUlBvYTUxa1doTXdqOUE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Enfermedad de las arterias coronarias</span>
+
+<span class="news-basis">Relación: “Enfermedad de las arterias coronarias” → indicación predicha «Enfermedad de las arterias coronarias (coronary artery disease)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmVyem5EMXZ5Z1BLbXFxZnlSNnpKeWNKZlpPRGxhUzNwZ2RZYUhkY3JiQ0VHQ05iSnhGQ2pSLWlSTm0xblNzUFFpeElXQUZ2S3N4M21qUktIMndBX2prSEhKV19XaEEyUnROeElKb3l4WjlDOFFQZnR2ZE1FUXJJdHBCQlpteDltNTQ2QVp6WnE2Q1BaUlBvYTUxa1doTXdqOUE?oc=5)
 
 ---
 

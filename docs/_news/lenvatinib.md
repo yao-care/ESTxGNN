@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lenvatinib. 5 indicaciones predichas."
 permalink: /news/lenvatinib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Lenvatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lenvatinib?">
-<strong>Lenvatinib</strong> tiene actualmente <strong>22 noticias</strong> y 5 indicaciones predichas.
+<strong>Lenvatinib</strong> tiene actualmente <strong>24 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Lenvatinib con las �
 <p><a href="{{ '/drugs/lenvatinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (24)
 
 ### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
 
@@ -46,6 +46,16 @@ Esta página combina las indicaciones predichas por IA para Lenvatinib con las �
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
 
 Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+---
+
+### [“Casi me morí”: Adriana Barrientos destapa doloroso episodio con Joche Bibbó mientras enfrentaba un cáncer - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXN0NDFYT0Zua0cyMTd5QXBXd3ZDUnZ5dkEtbHFQZHI0dmtfY04zaGJ6RGF3NFJ4Qy1OdlR6V004NG5kd3RKTjNheVBhWlJPQ0pEd2JMZG1aS3BzelFBeGs2OXFkc2FHYXhsZUhKeXRiNUtEV21maFJEQkxFNHhHTXZhOVNXVTM4b1lqQkd1emR0b25xY2I3V0E0RjBVWll2c09Wa1pXb2YxU0N4WVkya0YxUW4?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXN0NDFYT0Zua0cyMTd5QXBXd3ZDUnZ5dkEtbHFQZHI0dmtfY04zaGJ6RGF3NFJ4Qy1OdlR6V004NG5kd3RKTjNheVBhWlJPQ0pEd2JMZG1aS3BzelFBeGs2OXFkc2FHYXhsZUhKeXRiNUtEV21maFJEQkxFNHhHTXZhOVNXVTM4b1lqQkd1emR0b25xY2I3V0E0RjBVWll2c09Wa1pXb2YxU0N4WVkya0YxUW4?oc=5)
 
 ---
 
@@ -186,6 +196,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYklKLW
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPQU0yN0VSU200THh6d0tFTmRLLTdnRG9wYVYtdm5taFlWbXloaEpSVVlqVFZzbUd0VW1oazNyOThfUnN5S1oyZWgzUWg3TnNLR2dzODJ4REdEMkVDVi1sZWxYVEVhSUx3YTJSNk95Y3RMc0xha1R4T0s0MUVrdTdsY0xPNGk2V19PaTBRV3FadFB6U2s?oc=5)
+
+---
+
+### [Reincorporación laboral tras un cáncer: guía para empresas - Forbes España](https://news.google.com/rss/articles/CBMifEFVX3lxTFBfclNOSndoZDJjclZMNUMtV2lNQkozbi1pQUhBSkZwLVFfaDA0WTh2YXBLeEtlSVFFQlplSnFPRGJpblVHcDZfM1FPaWtzLUJXamE2ei11eFlUWXpTYmZMYlhDcWExUUZxRW5aQ1I2OWdyN1AtRllZWkVldFk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Forbes España](https://news.google.com/rss/articles/CBMifEFVX3lxTFBfclNOSndoZDJjclZMNUMtV2lNQkozbi1pQUhBSkZwLVFfaDA0WTh2YXBLeEtlSVFFQlplSnFPRGJpblVHcDZfM1FPaWtzLUJXamE2ei11eFlUWXpTYmZMYlhDcWExUUZxRW5aQ1I2OWdyN1AtRllZWkVldFk?oc=5)
 
 ---
 

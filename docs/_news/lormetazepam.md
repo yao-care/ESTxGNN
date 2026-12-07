@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lormetazepam. 8 indicaciones predichas."
 permalink: /news/lormetazepam/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Lormetazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lormetazepam?">
-<strong>Lormetazepam</strong> tiene actualmente <strong>9 noticias</strong> y 8 indicaciones predichas.
+<strong>Lormetazepam</strong> tiene actualmente <strong>16 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ Esta página combina las indicaciones predichas por IA para Lormetazepam con las
 <p><a href="{{ '/drugs/lormetazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (16)
+
+### [El giro nacionalista de Europa revela qué ocurre cuando la ansiedad económica se encuentra con los nuevos medios - El Obrero](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPejVGaFRQNU1XQXUzalJJcUVQUkFJMjBNWjU2SHNBcDhMZ0RPOHI5SnlGc3V1VTJfU3k0V1ZHdEJDZFB3YmQyWTB2cEVIaUlxWE83bE12QVdSTUwwZllLTE1UdTNMc1VHeG1paWQ4RGV0alZaTFdOM0FJelVKd2YyNlZZUXEzalpFSDdOUUVMYm5aem91Z0VmeGdnN2ZISWh6WjNCeGdEQ1QzeU9ZNkgxNTFHYlNENVZnSXNxTUlIY3BWaEZDV2NpNEQ5bXcxOGdUSWxFeGR5czM4WG1FdjBzWXh6YkNhdU5P?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El Obrero](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPejVGaFRQNU1XQXUzalJJcUVQUkFJMjBNWjU2SHNBcDhMZ0RPOHI5SnlGc3V1VTJfU3k0V1ZHdEJDZFB3YmQyWTB2cEVIaUlxWE83bE12QVdSTUwwZllLTE1UdTNMc1VHeG1paWQ4RGV0alZaTFdOM0FJelVKd2YyNlZZUXEzalpFSDdOUUVMYm5aem91Z0VmeGdnN2ZISWh6WjNCeGdEQ1QzeU9ZNkgxNTFHYlNENVZnSXNxTUlIY3BWaEZDV2NpNEQ5bXcxOGdUSWxFeGR5czM4WG1FdjBzWXh6YkNhdU5P?oc=5)
+
+---
+
+### [Jesse Eisenberg contó que lo internaron de niño por su ansiedad: “Era un chico triste y ansioso” - Radio Mitre](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVklRV1dudnBZVnJDVWY5ZndmVTVhRklEZERyRFo4Q0RPTlZkc3Q2OWtmcm84UlpGcHF6RXlRVDZodU1FdVpja1FMUEVma0tkZFE4MzhaVDJXbl9yX3N5b1o1T2xHeE4ydERSZWJUWm1RTlJiNmpRMmEyMFRLUHllc19lSTdNYVp5U2xsVUtrVjFsYW0zamp0X2JXaVdLa2FNT1BRRWd3T1RzbW5Vb2VpcEQwcU1Ra050bzA2NFRNQ1RWa0hvZXBSS3F4akkwaGFvVE5qc2ZuWQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVklRV1dudnBZVnJDVWY5ZndmVTVhRklEZERyRFo4Q0RPTlZkc3Q2OWtmcm84UlpGcHF6RXlRVDZodU1FdVpja1FMUEVma0tkZFE4MzhaVDJXbl9yX3N5b1o1T2xHeE4ydERSZWJUWm1RTlJiNmpRMmEyMFRLUHllc19lSTdNYVp5U2xsVUtrVjFsYW0zamp0X2JXaVdLa2FNT1BRRWd3T1RzbW5Vb2VpcEQwcU1Ra050bzA2NFRNQ1RWa0hvZXBSS3F4akkwaGFvVE5qc2ZuWQ?oc=5)
+
+---
+
+### [Qué señales de ansiedad pueden aparecer en jóvenes y cuándo consultar](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0VZOG9MNmlHQXBrU3MzT1VuWmF5Y3d0c3kwZWZxOGZFOGRDSHplTWJ4aERDWVlPaVEwZ0VWMFFid0tyQlI3c2ZCbVpQUXREdXFsY1VxVldQVlRxN0JnMXVjbzAyYThlbXRuUDhGLTRLb2xicldrLVRZWU1uVVZ5ajN3b290RHlOZjhMb1JTMVhjSm1xWEQ3QmpYQVlFY2FkdE9nUjhhWGd0NDROdUkzdUNTVEVfc0tldGZZ0gHWAUFVX3lxTFBZbzdmZ0RuUE40TEV3NmxRckFIQ2tPcXVSSENfbjNweWVGMDlTUkRHMGNSMXlXNTBIbXpGZ3pDV0tJelVSam05dml3UGxzaU5tTHFITHRfNTlvaV9MTnhUQlFaYTB2Z2I5WVdGQ1kyby03ZndvUWNsLTU0b3c2YkNYUXVzSUliVy1RYVlKbWtuTWdIV0xKUjJYbExpU2w3TkVwaVlqYmZ1TFNJbV8yeVFjYkN1dldSLU1xVkpzTl9qWExlM09EWmo3VXFPUC1fczk4ZjVKaWc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0VZOG9MNmlHQXBrU3MzT1VuWmF5Y3d0c3kwZWZxOGZFOGRDSHplTWJ4aERDWVlPaVEwZ0VWMFFid0tyQlI3c2ZCbVpQUXREdXFsY1VxVldQVlRxN0JnMXVjbzAyYThlbXRuUDhGLTRLb2xicldrLVRZWU1uVVZ5ajN3b290RHlOZjhMb1JTMVhjSm1xWEQ3QmpYQVlFY2FkdE9nUjhhWGd0NDROdUkzdUNTVEVfc0tldGZZ0gHWAUFVX3lxTFBZbzdmZ0RuUE40TEV3NmxRckFIQ2tPcXVSSENfbjNweWVGMDlTUkRHMGNSMXlXNTBIbXpGZ3pDV0tJelVSam05dml3UGxzaU5tTHFITHRfNTlvaV9MTnhUQlFaYTB2Z2I5WVdGQ1kyby03ZndvUWNsLTU0b3c2YkNYUXVzSUliVy1RYVlKbWtuTWdIV0xKUjJYbExpU2w3TkVwaVlqYmZ1TFNJbV8yeVFjYkN1dldSLU1xVkpzTl9qWExlM09EWmo3VXFPUC1fczk4ZjVKaWc?oc=5)
+
+---
+
+### [Cuatro señales que pueden ocultar ansiedad detrás de la productividad constante](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOVZtTGVoVnFVSzN5ZHhJWGJScl9tRmlHVjBSazZSR3dicEJQUE5IRndBR3hyaXJpdks5MFdxbXhRYjYybTVGNU9qTFNmbXlLbm4yeEVRMWNyWnV6TVdqV0w5cEl2eUI3b1V5Q3Nud1dXTzhFVC10T21lTE5LcEoxZjZIa21qUzhndnp6UnJ3X09vU1Y1NkVpem5qTzhJaTJVSFBWellqZHRUS3hwR0dkNExfTXRGX2hnMmg3ZVFCZFlJN1JCZWF6YdIB4wFBVV95cUxQRl9zU29NSC1YUkY0MEJucTVjZUVnNzlFTVFqM0g1NGgxZHVaSVBSa0FMUGRMaVF2YUlYOUUyNTMzWjNHLUhzcGxYMHE5STUtYmU5VFF0OFAzRzF4RG1kVEtNYzBoNzVUN1p4blhTUnpEMWpoOHAzSFBwVTJTQl9WVXlHMjNjZGVMNWZneXNaLVRNWGhnUENzbzFrYnJhT3dfYUt5TTJ1UFh5dEhpMDhIRzVJSVB5SEdIU19hZENmWkROcWVvM0VxY2JwbUFBNkFnZ2VaY0VqWEswQi1RT1R2d3lCdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOVZtTGVoVnFVSzN5ZHhJWGJScl9tRmlHVjBSazZSR3dicEJQUE5IRndBR3hyaXJpdks5MFdxbXhRYjYybTVGNU9qTFNmbXlLbm4yeEVRMWNyWnV6TVdqV0w5cEl2eUI3b1V5Q3Nud1dXTzhFVC10T21lTE5LcEoxZjZIa21qUzhndnp6UnJ3X09vU1Y1NkVpem5qTzhJaTJVSFBWellqZHRUS3hwR0dkNExfTXRGX2hnMmg3ZVFCZFlJN1JCZWF6YdIB4wFBVV95cUxQRl9zU29NSC1YUkY0MEJucTVjZUVnNzlFTVFqM0g1NGgxZHVaSVBSa0FMUGRMaVF2YUlYOUUyNTMzWjNHLUhzcGxYMHE5STUtYmU5VFF0OFAzRzF4RG1kVEtNYzBoNzVUN1p4blhTUnpEMWpoOHAzSFBwVTJTQl9WVXlHMjNjZGVMNWZneXNaLVRNWGhnUENzbzFrYnJhT3dfYUt5TTJ1UFh5dEhpMDhIRzVJSVB5SEdIU19hZENmWkROcWVvM0VxY2JwbUFBNkFnZ2VaY0VqWEswQi1RT1R2d3lCdw?oc=5)
+
+---
+
+### [Leticia Martín Enjuto, psicóloga: "Sentir ansiedad al caer el sol se relaciona con la interacción entre nuestros ritmos biológicos, las emociones pendientes y nuestras circunstancias psicológicas"](https://news.google.com/rss/articles/CBMitwJBVV95cUxOeEtzZ2ltOTU1andoMG1OUkwxU1llODhwSHdlTFd0ajFSUnVZV0xrSFdaOFdDOEcyVl9qaFNnZF9ya2g2c1JCNUFINV9keUhzQUZ3R0FwTzdKZGVnMnpHUEVnUW9aNDhqa2dNWXJKLW9FcmtheGZYS3ZsZkpkWC1pOS1HWVBZNlNfU3N3QU5DNG5veGFDMDhVT2ZYMHN4d0lKMWs0T3d5bTI1RXNqSHNwR1FKd0xTR3pvRERHVEV2Zk0xNlBReXFwU0NyY2VNZ0hmRF9NOTlLa2hHVlVMNlNTLTdPbHBrVEZLTWRfZmN6b3c4emM1dzZqVzBDdVVSWnA4RERrRTZBT0FTVHlnVTJwUWxlUGc1ZzlHRUNNN1VoR055TlBKMlpZXy1QdVRxb2g1aTQ3WHNydw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Semana](https://news.google.com/rss/articles/CBMitwJBVV95cUxOeEtzZ2ltOTU1andoMG1OUkwxU1llODhwSHdlTFd0ajFSUnVZV0xrSFdaOFdDOEcyVl9qaFNnZF9ya2g2c1JCNUFINV9keUhzQUZ3R0FwTzdKZGVnMnpHUEVnUW9aNDhqa2dNWXJKLW9FcmtheGZYS3ZsZkpkWC1pOS1HWVBZNlNfU3N3QU5DNG5veGFDMDhVT2ZYMHN4d0lKMWs0T3d5bTI1RXNqSHNwR1FKd0xTR3pvRERHVEV2Zk0xNlBReXFwU0NyY2VNZ0hmRF9NOTlLa2hHVlVMNlNTLTdPbHBrVEZLTWRfZmN6b3c4emM1dzZqVzBDdVVSWnA4RERrRTZBT0FTVHlnVTJwUWxlUGc1ZzlHRUNNN1VoR055TlBKMlpZXy1QdVRxb2g1aTQ3WHNydw?oc=5)
+
+---
+
+### [La dura confesión de Sansón: “tuve depresión y ansiedad, pensé en dejar el Boxeo” - Nueva Rioja](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGhMbTVjZnhQMHZRQUVmUEN5Mk56Tm9jYzVqU2ZmX3kyWmVGM2tERDRCUzhxYlBxYzFzQ0JfTlBoc1dCNm1PNTJVTko5SExVWFdmb1ROU0lwR191NUNNZDlodkpKUXhXRDFkMEhYQ1RTVGkxY0JPMHVJd2dGM3RnMnJVemwtUWtVczRyRmpMQ1ZmbFllQWZxaUwzN2w2U1FCUEZXc1JXTVYyRDA5WXAzUlIxUE8yWXPSAbABQVVfeXFMTnlCNTJ1MFFmSkFtTFM0aU9sdmlzUTdHb05WUlo1RHg1NGU4WWhaTHl4b204MWxnVldpazZ5RV9OZWVIX01aZ0FDSnZaZHJPMDM3VTFhRGlJMnRLTEk1RmQzUHlteDczeHVXVmtwN3JfM2RpU21VQzZiZEhIVTVjT3NONEdQV3JnaW9nUjhqekVBN3R2Z2JQZFlYTTVkLUExSlI2Umd5RHFYSjlQQ0FJc2c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Nueva Rioja](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGhMbTVjZnhQMHZRQUVmUEN5Mk56Tm9jYzVqU2ZmX3kyWmVGM2tERDRCUzhxYlBxYzFzQ0JfTlBoc1dCNm1PNTJVTko5SExVWFdmb1ROU0lwR191NUNNZDlodkpKUXhXRDFkMEhYQ1RTVGkxY0JPMHVJd2dGM3RnMnJVemwtUWtVczRyRmpMQ1ZmbFllQWZxaUwzN2w2U1FCUEZXc1JXTVYyRDA5WXAzUlIxUE8yWXPSAbABQVVfeXFMTnlCNTJ1MFFmSkFtTFM0aU9sdmlzUTdHb05WUlo1RHg1NGU4WWhaTHl4b204MWxnVldpazZ5RV9OZWVIX01aZ0FDSnZaZHJPMDM3VTFhRGlJMnRLTEk1RmQzUHlteDczeHVXVmtwN3JfM2RpU21VQzZiZEhIVTVjT3NONEdQV3JnaW9nUjhqekVBN3R2Z2JQZFlYTTVkLUExSlI2Umd5RHFYSjlQQ0FJc2c?oc=5)
+
+---
+
+### [Coche eléctrico: un ingeniero de Volvo culpa a la ansiedad del perrito caliente, no a la autonomía - Noticias de Almería y provincia](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUFJ0OXpjWUpaWjNmdTlvMzQtLWZOcl9yZlFucFp6Q2tjR2dqcWVnSmtzaFcxNFNhbWloZDIxaDhDc0hkVE1zaHNOWW0ycjF4b0NHcWhwUnJ1ZUZ2VU93bU9tWXBiSi03ZGlIckJaV0VSbWgxNTBOYnBKMWk4eDU3MWpqYVZhV0xWY0V4d3RhTklhS1hyd2pkb1UzaGlCTmZBX2k0RzZaZXk0a0JoZk90Sjd4WUFDSDdpYnJScV9VdGEtdGJBYXQtdFdtVWdCNFJ1RlpqMA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Noticias de Almería y provincia](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUFJ0OXpjWUpaWjNmdTlvMzQtLWZOcl9yZlFucFp6Q2tjR2dqcWVnSmtzaFcxNFNhbWloZDIxaDhDc0hkVE1zaHNOWW0ycjF4b0NHcWhwUnJ1ZUZ2VU93bU9tWXBiSi03ZGlIckJaV0VSbWgxNTBOYnBKMWk4eDU3MWpqYVZhV0xWY0V4d3RhTklhS1hyd2pkb1UzaGlCTmZBX2k0RzZaZXk0a0JoZk90Sjd4WUFDSDdpYnJScV9VdGEtdGJBYXQtdFdtVWdCNFJ1RlpqMA?oc=5)
+
+---
 
 ### [Cuidado con el círculo vicioso de las enfermedades cardiovasculares y la ansiedad.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0ljRTJpYlJEanlwOHI2OFdfZ3hpcmZldUM2M0xJRmh3SzZIcXRtNmloZ0M5RUYtV09zUE5xcDFyZ3k5cTdudmVYdFJNZUVhYXkwbFdjWmVRaldsaEZNaVh1WElHelBqNV9RdzY0OVF4ZVFaX1l2dlE1X0o5QTE1cg?oc=5)
 
