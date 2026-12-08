@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nitrendipine. 3 indicaciones predichas."
 permalink: /news/nitrendipine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Nitrendipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nitrendipine?">
-<strong>Nitrendipine</strong> tiene actualmente <strong>6 noticias</strong> y 3 indicaciones predichas.
+<strong>Nitrendipine</strong> tiene actualmente <strong>11 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Nitrendipine con las
 <p><a href="{{ '/drugs/nitrendipine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (11)
+
+### [Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
+
+---
 
 ### [¿Puede dañarte las arterias una tensión que todavía no es hipertensión?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcnZTSFg0SFBTU2VIdHlqQVl5RW5xclBHbDFEY1F1NnVFeGZXaXJJdTZKMXdoX1pGMS1Wc285ZGtxMFpBeE9QbktrZHZwSTdBRGMtNnA3VGkxdHZJbEhrVWNCUmI3aFpjV2ZGcV9lTXoxQUN6Z1JhN3RuZ1lRYlNwU2twcnE4aXhsbGlHc3BTeHcxbHU0VVZ1RmhNcWFXMXPSAZ8BQVVfeXFMTXJ2U0hYNEhQU1NlSHR5akFZeUVucXJQR2wxRGNRdTZ1RXhmV2lySXU2SjF3aF9aRjEtVnNvOWRrcTBaQXhPUG5La2R2cEk3QURjLTZwN1RpMXR2SWxIa1VjQlJiN2haY1dmRnFfZU16MUFDemdSYTd0bmdZUWJTcFNrcHJxOGl4bGxpR3NwU3h3MWx1NFVWdUZoTXFhVzFz?oc=5)
 
@@ -57,6 +67,16 @@ Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREpw
 
 ---
 
+### [Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
+
+---
+
 ### [La hipertensión arterial en el embarazo es una alerta temprana de enfermedad cardiovascular - Diario Extra](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGJHODNPNW5pVlV2TmxacHRDMkdfWDdZTWhOOXNCM0JwaGFxVkZlcUZaVE5NLTYyV05aUHljZGpjMjRJQjBOTmxGX2t2RTljYU1EOHBkYTBsaFJzR0xsVW51eGIyOTdVanVxenlpSUVzS3d4ckIzVTk4MmZJZGNoMU9ybWlQR3pOYUZjQk5BMjBXU0FaNVRsTU14VVM2QzJXUTMyeHFkcS1mSHZxMGpDY3BqSjNqaDU3X1kwbjdDTEdHTkNLMy1R0gHHAUFVX3lxTFB4Ykc4M081bmlWVXZObFpwdEMyR19YN1lNaE45c0IzQnBoYXFWRmVxRlpUTk0tNjJXTlpQeWNkamMyNElCME5ObEZfa3ZFOWNhTUQ4cGRhMGxoUnNHTGxVbnV4YjI5N1VqdXF6eWlJRXNLd3hyQjNVOTgyZklkY2gxT3JtaVBHek5hRmNCTkEyMFdTQVo1VGxNTXhVUzZDMldRMzJ4cWRxLWZIdnEwakNjcGpKM2poNTdfWTBuN0NMR0dOQ0szLVE?oc=5)
 
 2026-12-03 <span class="news-indication-tag">hipertensión</span>
@@ -74,6 +94,36 @@ Fuente: [Diario Extra](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGJH
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYtIB-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYg?oc=5)
+
+---
+
+### [Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Sotatercept</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
+
+---
+
+### [Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
+
+---
+
+### [Hipertensión resistente: qué cuarto fármaco baja más la presión arterial según un metaanálisis en red](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
 
 ---
 

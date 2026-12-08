@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sotatercept. 10 indicaciones predichas."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sotatercept?">
-<strong>Sotatercept</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Sotatercept</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Sotatercept con las 
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5)
 
@@ -61,6 +61,16 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMV
 <span class="news-basis">Relación: “Retinopatía diabética” → indicación predicha «Retinopatía diabética (diabetic retinopathy)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWEdmV0dMVUdSWE1XTGVfV2xnTkF3UVFpeGFWazBtQVoxa3JQdEw5SDdMdGVoaTFySi1GdzFreFFQLU9yNmtwYnRtNUFpT09pbW5QX1BHeVJMem9GcDZSQUswMF9HcDVOVUFhNS1VVjJhcTZWTU5QcGVvY0I0bGdueGtfcGtBOTM2T2F6cUxCUTY?oc=5)
+
+---
+
+### [Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Sotatercept</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
+
+<span class="news-basis">Relación: “sotatercept” → la noticia menciona este medicamento</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
 
 ---
 

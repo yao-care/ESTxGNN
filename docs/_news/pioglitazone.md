@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pioglitazone. 9 indicaciones predichas."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>11 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (13)
+
+### [Fármacos para la diabetes y menor riesgo de Parkinson](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUzFia1pNcHpVbmhZS1F6VWNHSmxKc0I2Y0JMNzR0M0hzalhuRF9fWm1MODdYd1c0THdLLWFlV2lxWmpBcEk2cFRWMXdkS0lfXzQxZElJSzQtY2R4SFlzUE1GZ3RlS0FZZXpzZzY3dXVLcXpwYTRWcFBhTDF3SzRjS1cxQ2JZTFNQY01GUWs4dnRtREJhTnRObWxQX25KY0JpdElqamtuY0g2cWRRYXE4Uk9uUE9RaWMyRElF0gHAAUFVX3lxTE1pdWtDbHdGWWRqRnBSanZQRkhQZjBMbG9XamlDMkRWUHpWM1RvYTNNbDhmaC1DQkdUbGxiSmlYU1R0ZmhhRWNkOVVkNmQwTmxDRDBNYk9Db0RiWm1WbVdINVBtT1NtMURpSl9xTWVFY3QzZjFtbldaamIyOWNZQlh0MW1uNTNneE9UY1ppUDJiYWFJbkNpazBMbThwVUt5WDZZVzJKcXN3TWNVcktqUjZHQTQxQ3kxa0thM0tTZEVYcA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUzFia1pNcHpVbmhZS1F6VWNHSmxKc0I2Y0JMNzR0M0hzalhuRF9fWm1MODdYd1c0THdLLWFlV2lxWmpBcEk2cFRWMXdkS0lfXzQxZElJSzQtY2R4SFlzUE1GZ3RlS0FZZXpzZzY3dXVLcXpwYTRWcFBhTDF3SzRjS1cxQ2JZTFNQY01GUWs4dnRtREJhTnRObWxQX25KY0JpdElqamtuY0g2cWRRYXE4Uk9uUE9RaWMyRElF0gHAAUFVX3lxTE1pdWtDbHdGWWRqRnBSanZQRkhQZjBMbG9XamlDMkRWUHpWM1RvYTNNbDhmaC1DQkdUbGxiSmlYU1R0ZmhhRWNkOVVkNmQwTmxDRDBNYk9Db0RiWm1WbVdINVBtT1NtMURpSl9xTWVFY3QzZjFtbldaamIyOWNZQlh0MW1uNTNneE9UY1ppUDJiYWFJbkNpazBMbThwVUt5WDZZVzJKcXN3TWNVcktqUjZHQTQxQ3kxa0thM0tTZEVYcA?oc=5)
+
+---
 
 ### [El uso de fármacos como Ozempic se desplaza de diabetes a la obesidad en Europa, según EMA - UDG TV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSEc4X3hLU3dMbDVqWVhXTUlkQy00c1lpaDk3NmNkQlZwbFpWVV9NTXVCaXdkYzljeGhSemNkbU1MOHBmVHNwaDBPbjQxTnMyWTlVb2Zxb3FjazFoTWVXXzVDWWxlVlhLTGcycUFOb0dEM25TZUhWWFZKSHVqcEVheE1hdGJEQzZnX1VKU1dUc1Bxc0s0THc?oc=5)
 
@@ -70,6 +80,16 @@ Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBo
 <span class="news-basis">Relación: “diabetes” → indicación original</span>
 
 Fuente: [Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
+
+---
+
+### [Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
 
 ---
 

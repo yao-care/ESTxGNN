@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasone. 10 indicaciones predichas."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Clobetasone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobetasone?">
-<strong>Clobetasone</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobetasone</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Clobetasone con las 
 <li>Linfoma cutáneo primario de células B (primary cutaneous B-cell lymphoma)</li>
 <li>granulomatous slack skin disease</li>
 <li>Crohn's colitis</li>
-<li>adrenocortical insufficiency</li>
+<li class="indication-matched">adrenocortical insufficiency<span class="indication-tag">📰 insuficiencia suprarrenal</span></li>
 <li>primary cutaneous T-cell non-Hodgkin lymphoma</li>
 <li class="indication-matched">nephrotic syndrome<span class="indication-tag">📰 síndrome nefrótico</span></li>
 <li>cystic teratoma</li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Clobetasone con las 
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Video: Mitos médicos: insuficiencia suprarrenal-Manual MSD versión para público general - MSD Manuals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOblY1WVNENkZzekFCc0FaSGNwY2lNMU1FTlVOZnVTaHJ1emxsZUYxRkJhLXJxTXNUdDJmSkNUeXVyWmE2cERveldNNDc3anpLOUlBam9YenV1cHNJalQ5Q1h2N0JHUjBOTDVSVVRHcThKYmMybkhaOS1HOXBFUG9Dc3RvTTVjdzNhMWZiUFdZTDZNTnJpVkh6NXNaaGZPWGk5c1FybzYySF9fbEduT3VrWHRnN3ZINkE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “insuficiencia suprarrenal” → indicación predicha «adrenocortical insufficiency» (L5)</span>
+
+Fuente: [MSD Manuals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOblY1WVNENkZzekFCc0FaSGNwY2lNMU1FTlVOZnVTaHJ1emxsZUYxRkJhLXJxTXNUdDJmSkNUeXVyWmE2cERveldNNDc3anpLOUlBam9YenV1cHNJalQ5Q1h2N0JHUjBOTDVSVVRHcThKYmMybkhaOS1HOXBFUG9Dc3RvTTVjdzNhMWZiUFdZTDZNTnJpVkh6NXNaaGZPWGk5c1FybzYySF9fbEduT3VrWHRnN3ZINkE?oc=5)
+
+---
 
 ### [Recital solidario en Béjar en apoyo de los niños con Síndrome nefrótico - La Gaceta de Salamanca](https://news.google.com/rss/articles/CBMivwFBVV95cUxOVlZnNW5qWldIUHVfXzI3cHprV1FqZFVBaWl2cXZxRENjdk84dlMxU3NqcFVZNXlFMTF3X3JsdTdWaTlfeWdLbFhoSktZZDhCTGZoZEd4M3pyWmZvV2RMejJKZ0pDOWdwRWRDNXlPemU0MUR0RFV3UlRyclFMMkJMM1Q3LVRJdl9EakhnNDltS1VMNEQzbHc3MHQ0ODEtR3FyV1M1Q1p4MjE5TUtjYWpBeEtZOEJWVnJMejhBMzBnTdIBxAFBVV95cUxQMXVxcjByZ0NJbnJUOERLT0NwbEl1T1FGOFQxLXZIWm9tSG9hVHdjSy1tRXAyUUZDSGpCOFFYeFlUY04tdkwyOUVNVUpYOFJJMmQ2R180VzhaYnFmcGczTi01Tzh5c1Bxb0cwMEhJdmdTdFpFczlMNWcwa1ppeThyMkxaZFZYQzMwMGFsTjhySHJBakltSUQxSGhMNnBoaWw0c2hzYkZfYXlOaXc2a040SmV4ak9RcVVjWERLa0xkUmlzS3NH?oc=5)
 

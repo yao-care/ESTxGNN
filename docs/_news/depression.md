@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre depresión (depression)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre depresión (depression). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre depresión (depression). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/depression/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre depresión (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre depresión (depression)?">
-<strong>depresión (depression)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>depresión (depression)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «depresión» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
 
 ### [La dura confesión de Sansón: “tuve depresión y ansiedad, pensé en dejar el Boxeo” - Nueva Rioja](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGhMbTVjZnhQMHZRQUVmUEN5Mk56Tm9jYzVqU2ZmX3kyWmVGM2tERDRCUzhxYlBxYzFzQ0JfTlBoc1dCNm1PNTJVTko5SExVWFdmb1ROU0lwR191NUNNZDlodkpKUXhXRDFkMEhYQ1RTVGkxY0JPMHVJd2dGM3RnMnJVemwtUWtVczRyRmpMQ1ZmbFllQWZxaUwzN2w2U1FCUEZXc1JXTVYyRDA5WXAzUlIxUE8yWXPSAbABQVVfeXFMTnlCNTJ1MFFmSkFtTFM0aU9sdmlzUTdHb05WUlo1RHg1NGU4WWhaTHl4b204MWxnVldpazZ5RV9OZWVIX01aZ0FDSnZaZHJPMDM3VTFhRGlJMnRLTEk1RmQzUHlteDczeHVXVmtwN3JfM2RpU21VQzZiZEhIVTVjT3NONEdQV3JnaW9nUjhqekVBN3R2Z2JQZFlYTTVkLUExSlI2Umd5RHFYSjlQQ0FJc2c?oc=5)
 
 2026-12-06
 
 Fuente: [Nueva Rioja](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGhMbTVjZnhQMHZRQUVmUEN5Mk56Tm9jYzVqU2ZmX3kyWmVGM2tERDRCUzhxYlBxYzFzQ0JfTlBoc1dCNm1PNTJVTko5SExVWFdmb1ROU0lwR191NUNNZDlodkpKUXhXRDFkMEhYQ1RTVGkxY0JPMHVJd2dGM3RnMnJVemwtUWtVczRyRmpMQ1ZmbFllQWZxaUwzN2w2U1FCUEZXc1JXTVYyRDA5WXAzUlIxUE8yWXPSAbABQVVfeXFMTnlCNTJ1MFFmSkFtTFM0aU9sdmlzUTdHb05WUlo1RHg1NGU4WWhaTHl4b204MWxnVldpazZ5RV9OZWVIX01aZ0FDSnZaZHJPMDM3VTFhRGlJMnRLTEk1RmQzUHlteDczeHVXVmtwN3JfM2RpU21VQzZiZEhIVTVjT3NONEdQV3JnaW9nUjhqekVBN3R2Z2JQZFlYTTVkLUExSlI2Umd5RHFYSjlQQ0FJc2c?oc=5)
+
+---
+
+### [Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
+
+2026-12-05
+
+Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
 
 ---
 

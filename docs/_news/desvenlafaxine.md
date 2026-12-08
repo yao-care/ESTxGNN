@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Desvenlafaxine. 8 indicaciones predichas."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Desvenlafaxine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>5 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>6 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
 
 ### [La dura confesión de Sansón: “tuve depresión y ansiedad, pensé en dejar el Boxeo” - Nueva Rioja](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGhMbTVjZnhQMHZRQUVmUEN5Mk56Tm9jYzVqU2ZmX3kyWmVGM2tERDRCUzhxYlBxYzFzQ0JfTlBoc1dCNm1PNTJVTko5SExVWFdmb1ROU0lwR191NUNNZDlodkpKUXhXRDFkMEhYQ1RTVGkxY0JPMHVJd2dGM3RnMnJVemwtUWtVczRyRmpMQ1ZmbFllQWZxaUwzN2w2U1FCUEZXc1JXTVYyRDA5WXAzUlIxUE8yWXPSAbABQVVfeXFMTnlCNTJ1MFFmSkFtTFM0aU9sdmlzUTdHb05WUlo1RHg1NGU4WWhaTHl4b204MWxnVldpazZ5RV9OZWVIX01aZ0FDSnZaZHJPMDM3VTFhRGlJMnRLTEk1RmQzUHlteDczeHVXVmtwN3JfM2RpU21VQzZiZEhIVTVjT3NONEdQV3JnaW9nUjhqekVBN3R2Z2JQZFlYTTVkLUExSlI2Umd5RHFYSjlQQ0FJc2c?oc=5)
 
@@ -49,6 +49,16 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <span class="news-basis">Relación: “depresión” → indicación original</span>
 
 Fuente: [Nueva Rioja](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGhMbTVjZnhQMHZRQUVmUEN5Mk56Tm9jYzVqU2ZmX3kyWmVGM2tERDRCUzhxYlBxYzFzQ0JfTlBoc1dCNm1PNTJVTko5SExVWFdmb1ROU0lwR191NUNNZDlodkpKUXhXRDFkMEhYQ1RTVGkxY0JPMHVJd2dGM3RnMnJVemwtUWtVczRyRmpMQ1ZmbFllQWZxaUwzN2w2U1FCUEZXc1JXTVYyRDA5WXAzUlIxUE8yWXPSAbABQVVfeXFMTnlCNTJ1MFFmSkFtTFM0aU9sdmlzUTdHb05WUlo1RHg1NGU4WWhaTHl4b204MWxnVldpazZ5RV9OZWVIX01aZ0FDSnZaZHJPMDM3VTFhRGlJMnRLTEk1RmQzUHlteDczeHVXVmtwN3JfM2RpU21VQzZiZEhIVTVjT3NONEdQV3JnaW9nUjhqekVBN3R2Z2JQZFlYTTVkLUExSlI2Umd5RHFYSjlQQ0FJc2c?oc=5)
+
+---
+
+### [Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
 
 ---
 

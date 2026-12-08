@@ -1,16 +1,110 @@
 ---
-layout: id_redirect
-permalink: /news/galantamine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Galantamine"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Galantamine. 9 indicaciones predichas."
+permalink: /news/galantamine/
+last_modified_at: 2026-12-08
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/galantamine/">
-<meta http-equiv="refresh" content="0; url=/drugs/galantamine/">
-<script>location="/drugs/galantamine/"</script>
-<a href="/drugs/galantamine/">/drugs/galantamine/</a>
-</html>
+
+# Noticias sobre Galantamine
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
+<strong>Galantamine</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Galantamine con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (9)</strong>:<ul>
+<li>Trastornos psicógenos del movimiento (psychogenic movement disorders)</li>
+<li>chronic tic disorder</li>
+<li>primary orthostatic tremor</li>
+<li>benign shuddering attacks</li>
+<li>extrapyramidal and movement disease</li>
+<li>tremor-nystagmus-duodenal ulcer syndrome</li>
+<li>Discinesia lingual-facial-bucal (lingual-facial-buccal dyskinesia)</li>
+<li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
+<li>porfiria aguda intermitente (acute intermittent porphyria)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (2)
+
+### [Los 4 medicamentos comunes que nuevos estudios asocian con la demencia](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFluSDlzZ0dDWmRWRGFtR1l4UFFQVzU0Uk82SGw1OTFmaTRUazIteFVFUnNQVDVJS2xFNmdBTlFSaElYWC02UWdFWXZnMTdxbVU5dHdZTW9qeDg3Sl9rZmN4cDRtUEdsa3RabVJiN0dkRFNpTnRESFJHbzFpNHcwTGxaNzVrYmVyTUxNRk1zSW1lMlN3aE5qUE01RHU5RUFEUkhFdXhKNkjSAa4BQVVfeXFMTkNWbGdVTFMwTFRwWWRzSVhwU0xzQ1ZsQUt6bVB3MDcxVGVsMFBsZzlTQ3UtS1BQSENBWTdNeW9nZzhqaC1XVmxDN0Z0NTJwU0ZfMWxIZ1JPVWwyc0EtaGw1ZXpSRVktTWZ6N3ZNa3JWSlFPLWZxS1FXLVlnX3d2NEItMnMxUFY5bHprZ1pWUXZleHM3UmpOSVBwb2ZPSE02LWxDaXVoeGFaZ3QzZ19B?oc=5)
+
+2026-12-06 <span class="news-indication-tag">demencia</span>
+
+<span class="news-basis">Relación: “demencia” → indicación original</span>
+
+Fuente: [iProfesional](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFluSDlzZ0dDWmRWRGFtR1l4UFFQVzU0Uk82SGw1OTFmaTRUazIteFVFUnNQVDVJS2xFNmdBTlFSaElYWC02UWdFWXZnMTdxbVU5dHdZTW9qeDg3Sl9rZmN4cDRtUEdsa3RabVJiN0dkRFNpTnRESFJHbzFpNHcwTGxaNzVrYmVyTUxNRk1zSW1lMlN3aE5qUE01RHU5RUFEUkhFdXhKNkjSAa4BQVVfeXFMTkNWbGdVTFMwTFRwWWRzSVhwU0xzQ1ZsQUt6bVB3MDcxVGVsMFBsZzlTQ3UtS1BQSENBWTdNeW9nZzhqaC1XVmxDN0Z0NTJwU0ZfMWxIZ1JPVWwyc0EtaGw1ZXpSRVktTWZ6N3ZNa3JWSlFPLWZxS1FXLVlnX3d2NEItMnMxUFY5bHprZ1pWUXZleHM3UmpOSVBwb2ZPSE02LWxDaXVoeGFaZ3QzZ19B?oc=5)
+
+---
+
+### [Menos músculo = alerta de demencia - El Mostrador](https://news.google.com/rss/articles/CBMijwFBVV95cUxQb2FDZ1BWekhqTFlsakdOQXNvWV9VMmRla0tzZ2NZeXUyYUtKUXpfblE2LVU4U28yYm1jTnhBdGhkbUg0UVctdjV2ek5zQjZvZ2d2eXZsWEszSzA4U0RhRC02MmFjRmc4dzdvd0w5dklsdnJpdXBkUmJXR0prWTJUUEk5cGx1QV9kTDFpdkN3NA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">demencia</span>
+
+<span class="news-basis">Relación: “demencia” → indicación original</span>
+
+Fuente: [El Mostrador](https://news.google.com/rss/articles/CBMijwFBVV95cUxQb2FDZ1BWekhqTFlsakdOQXNvWV9VMmRla0tzZ2NZeXUyYUtKUXpfblE2LVU4U28yYm1jTnhBdGhkbUg0UVctdjV2ek5zQjZvZ2d2eXZsWEszSzA4U0RhRC02MmFjRmc4dzdvd0w5dklsdnJpdXBkUmJXR0prWTJUUEk5cGx1QV9kTDFpdkN3NA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

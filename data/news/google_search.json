@@ -1,213 +1,785 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-07T15:42:20.340580+00:00",
-  "count": 72,
+  "fetched_at": "2026-12-08T02:34:44.472591+00:00",
+  "count": 110,
   "queries": [
-    "temblor ortostático primario",
-    "tendinitis calcificante",
-    "tendinopatía",
-    "tendinopatía calcificante",
-    "tensión baja",
-    "teratoma quístico",
-    "testotoxicosis",
-    "tetraparesia espástica",
-    "tics transitorios",
-    "tifus abdominal",
-    "tiña corporal",
-    "tiña corporis",
-    "tiña negra",
-    "tortícolis paroxística benigna",
-    "tortícolis paroxística benigna de la infancia",
-    "toxicomanía",
-    "toxocarosis",
-    "trastorno de cefalea",
-    "trastorno de personalidad dependiente",
-    "trastorno de personalidad narcisista",
-    "trastorno de tics crónico",
-    "trastorno de tics transitorio",
-    "trastorno del ciclo de la urea",
-    "trastorno dependiente de la personalidad",
-    "trastorno depresivo persistente",
-    "trastorno específico del desarrollo",
-    "trastorno esquizotípico de la personalidad",
-    "trastorno fóbico",
-    "trastorno narcisista de la personalidad",
-    "trastorno obsesivo compulsivo",
-    "trastorno paranoide de la personalidad",
-    "trastorno postbacteriano",
-    "trastorno primario de liberación plaquetaria",
-    "trastornos de ansiedad",
-    "trastornos del ciclo de la urea",
-    "trastornos del movimiento",
-    "trastornos extrapiramidales",
-    "trastornos funcionales del movimiento",
-    "tricoleucemia",
-    "tricomoniasis",
-    "trombocitopenia",
-    "trombocitopenia aloinmune fetal y neonatal",
-    "trombocitopenia autoinmune",
-    "trombocitopenia hereditaria",
-    "trombocitopenia inmune",
-    "trombocitopenia inmune primaria",
-    "trombocitopenia inmunitaria",
-    "trombocitosis reactiva",
-    "trombocitosis secundaria",
-    "tromboembolismo venoso",
-    "trombofilia hereditaria",
-    "trombopenia",
-    "trombopenia hereditaria",
-    "trombopenia inmune",
-    "trombosis de la vena porta",
-    "trombosis del seno cavernoso",
-    "trombosis del seno lateral",
-    "trombosis portal",
-    "tuberculosis genital femenina",
-    "tuberculosis genitourinaria"
+    "hepatitis tóxica",
+    "hepatotoxicidad",
+    "herpes genital",
+    "herpes zóster oftálmico",
+    "hidatidosis",
+    "hiperamilasemia",
+    "hiperargininemia",
+    "hiperlipidemia familiar combinada",
+    "hipermovilidad del cóccix",
+    "hiperoxaluria primaria",
+    "hipertensión arterial pulmonar",
+    "hipertensión pulmonar del grupo 3",
+    "hipertensión pulmonar persistente del recién nacido",
+    "hipertensión pulmonar por enfermedad pulmonar",
+    "hipertensión renal maligna",
+    "hipertermia maligna",
+    "hipertiroxinemia",
+    "hipofosfatemia ligada al cromosoma X",
+    "hipogonadismo hipogonadotrópico",
+    "hipokalemia",
+    "hipoplasia renal bilateral",
+    "hipopotasemia",
+    "hipotensión",
+    "hipouricemia renal",
+    "histiocitosis X",
+    "histiocitosis de células de Langerhans",
+    "ictericia obstructiva",
+    "ictiosis ligada al X",
+    "ictiosis ligada al cromosoma X",
+    "ictus",
+    "ictus de tronco",
+    "iminoglicinuria",
+    "impétigo",
+    "impétigo ampolloso",
+    "impétigo bulloso",
+    "incidentaloma suprarrenal",
+    "incompatibilidad Rh",
+    "incompatibilidad de grupo sanguíneo",
+    "incompatibilidad sanguínea",
+    "infarto de tronco cerebral",
+    "infecciones urinarias",
+    "infección por citomegalovirus",
+    "infección por virus de inmunodeficiencia simia",
+    "infección urinaria",
+    "infección vaginal por hongos",
+    "inmunodeficiencia felina",
+    "insuficiencia adrenal",
+    "insuficiencia cardiaca congestiva",
+    "insuficiencia cardíaca",
+    "insuficiencia cardíaca congestiva",
+    "insuficiencia ovárica prematura",
+    "insuficiencia ovárica primaria",
+    "insuficiencia pancreática exocrina",
+    "insuficiencia respiratoria",
+    "insuficiencia suprarrenal",
+    "intestino irritable",
+    "isquemia",
+    "isquemia miocárdica",
+    "jaqueca",
+    "laberintitis"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "49588ae45bbe",
-      "title": "La Universidad CEU UCH mejora la precisión del diagnóstico de lesiones de rodilla mediante termografía infrarroja - El Debate",
-      "published": "2026-12-07T11:24:39+00:00",
-      "summary": "La Universidad CEU UCH mejora la precisión del diagnóstico de lesiones de rodilla mediante termografía infrarroja&nbsp;&nbsp;El Debate",
+      "id": "e3642a4a2431",
+      "title": "Hospital Regional de Ayacucho realiza por primera vez cirugía torácica a adolescente - jornada.com.pe",
+      "published": "2026-12-07T21:52:36+00:00",
+      "summary": "Hospital Regional de Ayacucho realiza por primera vez cirugía torácica a adolescente&nbsp;&nbsp;jornada.com.pe",
       "sources": [
         {
-          "name": "El Debate",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNU0NBMDNkY1hLdlg4QVRyQV9hd1BxUW5ISTlGUE5GY0pPWHVsVlJ1X2lhc2hlSTV0X243eExBbDQ4dGhiWlUzaGVLcUc2LXg0M05pb0Z1a2lZclJoQTZYS2h0Zk1SbjVydVgyb1JFYUR1Sy1oc1FPWEZPLVJtODZCcklLdmpQbWtZSGhDVDdJeWQtdDZ5bkV2M2MyWmJUakloa2V6elBIZ04xTHoxbDJoUFJNTzVhZXdzY2pkOXp5WnNVWUVHd0pVaGNiWkdVeUNmSEZpTGpJak5mQ0UyVHJ5N0dHeWhsd2g2bzUwampLZzlVV1ZHRDdkOW9aMGU3STZJ0gGGAkFVX3lxTE51cEJrN1kxVVVZc0I1VU04X1l1VkZrOWZqZHBHQ09XQVlieWVXZmh3X1YydldFNnZfdTctWjAtbTZveDdCdktsYVpTZEJFNDlLS1MxUXE3SDVHaFphVGhPNk95cWxtSk1TMk1iVUZVR2dzM3BJRGsxQmg0WXdQb3hrNTB0c2hWeFY3a1dVRnhVV1NMTmdfMkkzX0VSMy11RDFiU29rZnZERjg4ZDVjTzZXUkU4NUpGNVBpMXFHQzdEcTd0Y21VRFFjVjBBY2VMTXlNdUs3WDZXR1dxSWtZdEl4QnJnSkxBUUZ4TmN6NHJIdUQ3QzlFSk42RGE4ZlpLNjNSRXFvdVE?oc=5"
+          "name": "jornada.com.pe",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0Q0Y1R2VnVpYUhXVUpucVVtTUtqWGFaQ0JwZ1d3U0xVUEJxTldGbWpCb2VUYjZOTzhKbHBWRjc1NGdqOVN2amk5cjJFNlpNc1JYVS0wd1plM2NMUVBuU0M0d2tpSU40QVV6THJtM19IcUxXOG90VzVYNFhlTUlwWk9HYVZ5Wjl5QWRSbXNUUlM?oc=5"
         }
       ],
-      "query": "tendinopatía"
+      "query": "hidatidosis"
     },
     {
-      "id": "57943e2ac70e",
-      "title": "El Barça, Makoundou y la historia interminable - Diario AS",
-      "published": "2026-12-03T04:25:38+00:00",
-      "summary": "El Barça, Makoundou y la historia interminable&nbsp;&nbsp;Diario AS",
+      "id": "cb49b8782871",
+      "title": "Médicos y bioanalistas culminaron módulo del Postgrado Nacional de Parasitología en Amazonas - MPPS",
+      "published": "2026-12-03T21:33:14+00:00",
+      "summary": "Médicos y bioanalistas culminaron módulo del Postgrado Nacional de Parasitología en Amazonas&nbsp;&nbsp;MPPS",
       "sources": [
         {
-          "name": "Diario AS",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQME8tR1pLVDJkeTAybVljZW1TTnROR0FxVGFNdDh1QUgtaExobEYzTVN2S1hEdWJXLWNGeW5DZE5na0ZSY0lRaHIwWVJjYVpRbXVSaW5mU0NtVmxOTVRia0VXT25JeDVyU3lwbl9VdlVIendNRWRnLVM4YlM0bHM5VEM4LWtEbWQ3ZFHSAZ4BQVVfeXFMTjJzM3RLOTZXcmZ6dWpzUmZ0WGNpNzd4MDRncHdjcmlWUUdnckxUZ2ZZM21rYVBLclJZRnhEbVlVLXg0NjVTSk9peFAxM2dqcU9Ka1BxMW1rYVVhTm1SMUU2ZTJWX2JNTWZGRG4wUC1TZmdpQ3dPWk9MQXNhWHl5Z1E0bE1iYlZibVhHRDVkWDV5dllhVlE3SkJBZHUyd1E?oc=5"
+          "name": "MPPS",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3QydDNpbEl2T2VvVDBMV3NwcDNiemlsQVhMN0QtbmFzV2NKekF2d3FTcTZIeDg1ZkpNd2NmbG43ZVQ4TGN5Ql85YjVpbThRZm1oaWdUZy1CMWpiOFdncnpBbHF6dkpEWDVLTDdjSHJlTHp0TGRWamgzNzJnV2VVam1qWWRSM28xVlF5aXJ5cHBHbGp1d0FSbXhjUzk2alRnSkgxV1NVdm1QNUNuSlgyYXlIcw?oc=5"
         }
       ],
-      "query": "tendinopatía"
+      "query": "hidatidosis"
     },
     {
-      "id": "415a77e3720b",
-      "title": "Pistons toman dura decisión sobre Cade Cunningham lesionado - AhoraMismo.com",
-      "published": "2026-12-02T19:16:14+00:00",
-      "summary": "Pistons toman dura decisión sobre Cade Cunningham lesionado&nbsp;&nbsp;AhoraMismo.com",
+      "id": "0a758f49d728",
+      "title": "Investigan una nueva terapia oral contra una enfermedad rara renal - Extra Jaén",
+      "published": "2026-12-05T17:18:40+00:00",
+      "summary": "Investigan una nueva terapia oral contra una enfermedad rara renal&nbsp;&nbsp;Extra Jaén",
       "sources": [
         {
-          "name": "AhoraMismo.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWFrTURLM0RzaDl2OVhZZS1rQjJqTk9pQWo0UnN5a0FhdDZDVkQ5M3Atb2VxMm11WlFqaWFiZ1JKRndvby1XRHBBaFRSSVJLa0p6TlU0T19Uc0l5a2dMWkdhcGZqR19UbmxYRnNfMkxRZ0p1WlpBRzRycU5XdUl1dm9haEYzcUhyODdvcTNodkh6Q0FrQTlEMU55UTFld3ktV1VQMG1ZZmtZd0NYd2RqWHh3?oc=5"
+          "name": "Extra Jaén",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaGhNT2FiU041OUxzZ1VoS2RzUWt5RzBoX0JaUVBRY3VkQURlNnNxNFl1WUxkaE51VnFRQUJYSHIxRDlFbVRoNW9MelFTUWNQQkhQY2xlMFhaYlh4d2VGdE15WHB2ZjE3VWgxNWw3NFRvcVAxMThxMExyZDJveThadG9EM096cFdIRTlQeGJ6MDhoWHA3cHhnQ3dCdTM1Vm1GVFE?oc=5"
         }
       ],
-      "query": "tendinopatía"
+      "query": "hiperoxaluria primaria"
     },
     {
-      "id": "b396143719a2",
-      "title": "El Barça confirma la recaída de Makoundou sin concretar el tiempo previsto de baja - Infobae",
-      "published": "2026-12-02T17:01:00+00:00",
-      "summary": "El Barça confirma la recaída de Makoundou sin concretar el tiempo previsto de baja&nbsp;&nbsp;Infobae",
+      "id": "591ed5c4ba9b",
+      "title": "Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete",
+      "published": "2026-12-05T09:21:52+00:00",
+      "summary": "Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista&nbsp;&nbsp;El Digital de Albacete",
       "sources": [
         {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWnZERXlFVWlTZmRqQ0xrb3Nla091MzFIdHcwbWt3cVowWHBNMHpXTjV2blI5RnNVR2NnSXZvbVVYUmQ2a1ExR2FzRGduQm55OTVtRlhXWS1HUGE5T0QwV3lmdzdXR1FxOVByeW9CWjU2d202Q2R0UDJtVHJTeVpBUUN5eURiQXg1UXRjb0NqME5DVmpDZFZHcFBBYWhGc2c3QUNIY1ZsR3hOOGkyNDljc0lQUi1kaVM0RkJMRDNBZlo0TWpHVmdFR1BxZkI0OFXSAeoBQVVfeXFMTnRyME5IVFRka0J6MjU4NktmQ0JjNDFwV3Q5QUh3RjNwX21GLWUtRktBdXFSZDBia3J6X1VvSERkTmJGdFM4dV9UMHdsaC00ODl5MmtTUGdCMWp0dHVFeHlFd0p6UUN2MjBXR3RQb0RHZXJsTnpLSmVUY015aEVVSVBiRDljMktUQ01ybzRhTWo1bHhWSmdycVZuWkhjamxybVJZS3dPY19ER2tnel83dEQxOUZHV2tkODhvb2IwanRWZmxJMzJrcjc2Z1hVVkphcXpJWWhWaEZ4d2k2OFdJRERNOGtJcGpKM3ln?oc=5"
+          "name": "El Digital de Albacete",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5"
         }
       ],
-      "query": "tendinopatía"
+      "query": "hipertensión arterial pulmonar"
     },
     {
-      "id": "fed785793eb3",
-      "title": "El Barça suma a Hayes, pero viaja a Madrid con cinco bajas tras la recaída de Makoundou - Infobae",
-      "published": "2026-12-02T17:00:00+00:00",
-      "summary": "El Barça suma a Hayes, pero viaja a Madrid con cinco bajas tras la recaída de Makoundou&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSDl3eS1tQzlrQkNrXzM4dEkyT2lRVnI3V09ZYTBSVXVzejFrVmpER2lFM1hkaDBLd1hhbkJhcDBzMUcydnBvMmZBVnE4dm95ejRNZXRvRFd4QjNUUGhndnlrdnJTQjNjVFVMYnlnOE45bFZmWVRlclZWX3Z1d0JnMi1oWWkyM0NVQlhnVnBBLU1OX0ZzdEpTd21hUlFtRk5Vc08xX1pWaFpRLWFzLWNrU0FEdWpaUk0yZnVsdmt3U2w1eVk2RkQ2RDBxdlRWZVNWOXJnZ9IB7wFBVV95cUxPMVNKTl9kVXZtYm1zdHFoZ0FKaUx0YTF6R0xGdVBvZ0dGOUtVYUtjN3RJOVV0VXFjc2JEdkgweHh0dUR2Vjh3WnRIRHVmNFZILWxhV2Z0NThwT1g5OGdGWU5XTWFrbEluQUlWN05RdEtTcUJXQkFzYS1nOWxaUTVKRS1JVXpNVk5kUU9TaHBuS1hNLWF5UzBobzB5T3JVRU5XdVVRYUFXQTJ2RHExczliWnJNbkNxa3pvR0RfMUwzZHBZUGdKRXJvRk83enhYcFYtN0tCVjZaelFHNC1ZeVhwMkJpX0hTNFNmR0psQ0hxQQ?oc=5"
-        }
-      ],
-      "query": "tendinopatía"
-    },
-    {
-      "id": "af7322488bbf",
-      "title": "Barça y Madrid cojean por las lesiones en el primer clásico del curso - El Periódico",
-      "published": "2026-12-02T16:20:20+00:00",
-      "summary": "Barça y Madrid cojean por las lesiones en el primer clásico del curso&nbsp;&nbsp;El Periódico",
-      "sources": [
-        {
-          "name": "El Periódico",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdENFRE9kYXM0Ykczb1RCRmN5MXBWQjBIbE12bXYybzYwZ01pbkdUTmhVTXVyQkRQd1FIc25wVFBZOUo0T2ZCeVlLQXY4OUxNUUZ4X0hTN3VsYzlMQ0FwQWdabjRMRkcyM1pRX3AxTkJfZ0FGZVVmcTRsemhPVXNUdnNjdDktOTlTZjN1REc2UXgyS193ODJvdC130gGaAUFVX3lxTE5DajMxU18xTUJjUFI1MFphNkZhcWR5M0dFWExOSldkX3VIZUFXWVZzR1pZUUIzY0JYQWNnTDFjZTl2a3BSQ2plVWpkR0xHTUdlbHROZ0c3UV94QUppT3JMR0djbzNNaE8xano1TmVkRVVId2t5OWpkdFhtQk4zR0M0OTFqcjNaZDNzd2tRU1E3ZFNGWlFuMk1ScXc?oc=5"
-        }
-      ],
-      "query": "tendinopatía"
-    },
-    {
-      "id": "8420636b919a",
-      "title": "Sekulic: \"Esperemos que Hayes pueda mostrar su calidad en este partido\" - Infobae",
-      "published": "2026-12-02T12:46:00+00:00",
-      "summary": "Sekulic: \"Esperemos que Hayes pueda mostrar su calidad en este partido\"&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbk1IVEJGd0VqY1l3YnUzbDFHUXBQRTdJTUJwWGlFR1BUbkVtMHdkalN0bVFzNjlSTUIwODhnUmtYYTNRUlpsVzQ2X0tWZW1WSDFVa2VmQkNhRWRXaWZoS1duWENaeHZ0cXkweGU3QzhXMmJUTTF4c2U5QTZQSzJaeDFXVWFDem96MVowRVVVVVI0a2ZaeDdkcFZVd2tPYkpVT25oVkRmakdYX3ZkQ1dLdzZRQW5MZFp1R00tONIB1wFBVV95cUxNbUN6aDBlWVE3WEtTd3EyZmdLUnZWQjdpWDN5Sk1GTm1Td3RvczkydWsxT2J4Y3hpZG1ZaUNJLS10dmV1R0FtVV9RUXlLNUV4ZGktT0ZaNEZWX0dXSXV2Ql9NM01UeWNlNVNxZzZZbmJjWmdlb2hkNGpvUGVGeWNNSWNOMldyNmxJUGV5QWk1SkFJNWVYdVN3dDBEakNqNGU2MXBBZlRjNVdPdWQtcjNpeDhXazl1QXdLU2hiSngwbGpRTnF1OWpfVkJvaExhekVTSVBZZ0dQdw?oc=5"
-        }
-      ],
-      "query": "tendinopatía"
-    },
-    {
-      "id": "01dd0f4c1cce",
-      "title": "\"Pichi\" Erbes viaja a EE.UU. para tratar su rodilla - Nuevo Diario Web",
-      "published": "2026-12-02T00:54:13+00:00",
-      "summary": "\"Pichi\" Erbes viaja a EE.UU. para tratar su rodilla&nbsp;&nbsp;Nuevo Diario Web",
-      "sources": [
-        {
-          "name": "Nuevo Diario Web",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSEdfUlAtN19tdlRMZGZ1Y0JGUzFSMF9TS2cwUDE2dHFRMGJiYV9qaWVDOFVHRXpLMXNqSVhBRkZZbnNsSlpIQW5KSWlvYWtqbXU2ZE5pQ3FSNkpCQzBLSFlfM0l1UlBXYVJ4UUhOU0doTUYxVklnMERaLXY4TjBCUWg1ZGlJUE5ESTdjODJKZTJmc3h3cmU0S0k1VQ?oc=5"
-        }
-      ],
-      "query": "tendinopatía"
-    },
-    {
-      "id": "70f80851f4e0",
-      "title": "Lesión de Cade Cunningham revela el fondo de los Pistons - AhoraMismo.com",
-      "published": "2026-11-30T20:13:59+00:00",
-      "summary": "Lesión de Cade Cunningham revela el fondo de los Pistons&nbsp;&nbsp;AhoraMismo.com",
-      "sources": [
-        {
-          "name": "AhoraMismo.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcHNZTnUtbm5IRFpxd1pJMzlMUlF0WjFCazFFVXVvYkl5RHp3UEVSVUFRQkRPRkZmV0QtVEhBNE43TWcxQlRwLVMzbjUzeVZ4R2NDT1hOOS1qQk9MVS1tNmlvUWx6cEctaFQzUXNMLS12dDh5RXptcDNoTWNvT2dBbmVmS1YySl9uNzFGdUJXSWdSalZWeHY3Vng3dWhLRXl6UDN3MjBsQ2tUN1ZBaEE?oc=5"
-        }
-      ],
-      "query": "tendinopatía"
-    },
-    {
-      "id": "5e3c0379593f",
-      "title": "Mitos y verdades sobre entrenar a 35 grados o con infrarrojos - La Razón",
-      "published": "2026-12-06T15:30:15+00:00",
-      "summary": "Mitos y verdades sobre entrenar a 35 grados o con infrarrojos&nbsp;&nbsp;La Razón",
-      "sources": [
-        {
-          "name": "La Razón",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ0ZfNVhuSEZfZFJWeDc2Z0FUNERkM3hNU2FLR29Yb1hEZ2pkWjFwZFR0T0ZnOXhfM1hfcjRRTjJUQWNSZjMtVkI2eURzMG1WWHhKOG9FUnphcFZNZXlKUzg1TUpFRjdSOTBEdk0tc1RkRkk3cjIydDdsNldYUHZxbEpZZTYyNlNoWW12dDJSUFBCREdnMS1CazA4WG9DR1JUNlRMUFVRbTF1S2h2ZzlXMkgzY2xFWkhUSWVsUHpTUTNuX0luOUJzSDZLTERYQnNBTkMw0gHTAUFVX3lxTE5nRl81WG5IRl9kUlZ4NzZnQVQ0RGQzeE1TYUtHb1hvWERnamRaMXBkVHRPRmc5eF8zWF9yNFFOMlRBY1JmMy1WQjZ5RHMwbVZYeEo4b0VSemFwVk1leUpTODVNSkVGN1I5MER2TS1zVGRGSTdyMjJ0N2w2V1hQdnFsSlllNjI2U2hZbXZ0MlJQUEJER2cxLUJrMDhYb0NHUlQ2VExQVVFtMXVLaHZnOVcySDNjbEVaSFRJZWxQelNRM25fSW45QnNINktMRFhCc0FOQzA?oc=5"
-        }
-      ],
-      "query": "tensión baja"
-    },
-    {
-      "id": "122c41e727a5",
-      "title": "Semáforo de la insuficiencia cardiaca: hoja para saber qué hacer cada día - CardioTeca",
-      "published": "2026-12-05T16:22:00+00:00",
-      "summary": "Semáforo de la insuficiencia cardiaca: hoja para saber qué hacer cada día&nbsp;&nbsp;CardioTeca",
+      "id": "f97d6560bd07",
+      "title": "Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar - CardioTeca",
+      "published": "2026-12-03T23:05:00+00:00",
+      "summary": "Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar&nbsp;&nbsp;CardioTeca",
       "sources": [
         {
           "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdmZaSU40M2Fmd3VXbWo1LWh3S1Z6amNZcndpVE1vSEtBZUtLc3BwSXJrS0F5Wjh3TFNKV0dRQzZhbXNCNHN3U2NSLUtJd0oyc21rbV95TFpaUkxYMG5QUk1NTE81RWZUOFE4NVd1OWlvU0ZBcUxRVHpDYVFVMXN2bllBUENDR0s3Q1QwM0pRWVR0dw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5"
         }
       ],
-      "query": "tensión baja"
+      "query": "hipertensión arterial pulmonar"
+    },
+    {
+      "id": "bbb04fa885ec",
+      "title": "Después de la unidad: el alta y el seguimiento - CardioTeca",
+      "published": "2026-12-03T22:09:41+00:00",
+      "summary": "Después de la unidad: el alta y el seguimiento&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeks4eFpXY2tSejdZYkZJeUp3RjNMUm1pajg2OGt5d05kSlVpaU5kNU5JalQtLU8wUUJuUWlQb21pTHJab05PSDVqN1BSaFZYY2Y0WWFJZGFDMmdYbml0Y1NwZ3RoZ0RYYXZUWk5IOFpBYk5PMFNKSzRPbEFCVWZ4OE5XTnF6LTd6aDJ4WHJaZno3T01oMUFWOUg4cFI5UWFpRUFNTXJieXNlN1c0ckVYNi1wNjZWLW9jYTZjX0dzRlQzaTQ2UVlVVVdB?oc=5"
+        }
+      ],
+      "query": "hipertensión arterial pulmonar"
+    },
+    {
+      "id": "c1daa6e9be9a",
+      "title": "Cómo se organizan los cuidados agudos cardiovasculares en España: encuesta a la comunidad - CardioTeca",
+      "published": "2026-12-03T20:23:42+00:00",
+      "summary": "Cómo se organizan los cuidados agudos cardiovasculares en España: encuesta a la comunidad&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTEdEVk1YbjJYdnlKZWZhS05wTTA5ZGE1Z1llenBPU0FhMjdkNzJaOUJQLV9TUWk5ZmhlN3ozeUYxOE5YdFJCUE9FaHg4ZzBzWmpROXRJeXhfeTJzcUtqSGJ0N0cwVWpWdXlvYWo2OW1pYkpLSjRqSnNFRl9MdjZQQnJDN18wcTBNS0NIV0tiNXpFWkFCSmZCM0NpSEpyVm90ZnJZUHNqZzdrNF9CTW5ZaDgyVUREQXBnSHZQQ0VicVFXWTgy?oc=5"
+        }
+      ],
+      "query": "hipertensión arterial pulmonar"
+    },
+    {
+      "id": "7b2f7061d336",
+      "title": "Lo que se presentó en los congresos sobre cuidados agudos - CardioTeca",
+      "published": "2026-12-03T20:04:44+00:00",
+      "summary": "Lo que se presentó en los congresos sobre cuidados agudos&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaEVPc0g1ZFcyWERfeWlwUktQWTVsSEdaWF9KVU9qYmkxVFl6cWowRGI5MHM4VG82c3hZTzd6M3BxTV9rMUtzNG11TTRZaGJ5V0V2ODFPc0Q4TWo5ODhlcjBSZTNtLXhPTHNLMWpUajJfeWNSWnRIZGgyZjZXaTNZam1ISTRwOVhyRzAzVVJGMk9TZjRYR1A0OWRYMFhFejF1MlU4RHdLWmk1S0w3V25rcUtJbkc1VEUtb1JGbzV5QWNCN002a2V1SjRaYldscUdrdUE?oc=5"
+        }
+      ],
+      "query": "hipertensión arterial pulmonar"
+    },
+    {
+      "id": "a1dea78f9340",
+      "title": "La hipercolesterolemia familiar se infradiagnostica en España: claves del diagnóstico y el tratamiento - CardioTeca",
+      "published": "2026-12-02T23:30:00+00:00",
+      "summary": "La hipercolesterolemia familiar se infradiagnostica en España: claves del diagnóstico y el tratamiento&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbWVZcjNWV3Y4TlVWbXNLRTNzZXhQQXNRMUJ1R0Z3RmxCVXBzNWVPRXEzLUg2OUFUME5LWU1NNDJXaHU1X1AzNzBBNHN0dkdSWnM0NjFqSHUyTDhJS1NzdlNOMmx6anpJRHNDN2FWX25GSWRsOWR1WTh2SGYxRFpSbzV2S2FKVGFZYXg2eHdScE12eExYS0J5VUNhUjhYR214MWxIVk92N0VueFplQksyM0ZYWF9KOEVaTHE1ag?oc=5"
+        }
+      ],
+      "query": "hipertensión arterial pulmonar"
+    },
+    {
+      "id": "1c62cb27bf6a",
+      "title": "Finerenona y empagliflozina a la vez: cuánto baja la presión arterial en el estudio CONFIDENCE - CardioTeca",
+      "published": "2026-12-02T23:01:00+00:00",
+      "summary": "Finerenona y empagliflozina a la vez: cuánto baja la presión arterial en el estudio CONFIDENCE&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjFpeEVnZjRReHBKbUx4VmgwSWRDQ2MzeTB3UnpLTXhXbnFiT1dPU2h2ZFJkeW8ySXJlOWpfb0pGaG5EV25PUW5XWTdCS0NPOFRVWUd1SW1KUURlRU9nYnZMeXdPcGlVSlJGdVUxZy1CaWhuMHp1VDB4X3lQeUtBcUlHRVJCd3FjUzd3MWNEQ09ZMXBIREt5VGt2V2NhTlRCbmhNWjRmYzd6N1ZnbGtOT05aU2Vadw?oc=5"
+        }
+      ],
+      "query": "hipertensión arterial pulmonar"
+    },
+    {
+      "id": "7ae301f2a32a",
+      "title": "Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026) - CardioTeca",
+      "published": "2026-12-01T23:09:00+00:00",
+      "summary": "Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5"
+        }
+      ],
+      "query": "hipertensión arterial pulmonar"
+    },
+    {
+      "id": "2fe96a02886a",
+      "title": "Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo - CardioTeca",
+      "published": "2026-12-01T23:05:00+00:00",
+      "summary": "Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5"
+        }
+      ],
+      "query": "hipertensión arterial pulmonar"
+    },
+    {
+      "id": "6403e731b4ec",
+      "title": "Hipertensión resistente: qué cuarto fármaco baja más la presión arterial según un metaanálisis en red - CardioTeca",
+      "published": "2026-12-01T23:01:00+00:00",
+      "summary": "Hipertensión resistente: qué cuarto fármaco baja más la presión arterial según un metaanálisis en red&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5"
+        }
+      ],
+      "query": "hipertensión arterial pulmonar"
+    },
+    {
+      "id": "8f0364558712",
+      "title": "Bajar la presión arterial en todo el espectro del riesgo cardiovascular - Gestión y Economía de la Salud",
+      "published": "2026-12-08T02:18:45+00:00",
+      "summary": "Bajar la presión arterial en todo el espectro del riesgo cardiovascular&nbsp;&nbsp;Gestión y Economía de la Salud",
+      "sources": [
+        {
+          "name": "Gestión y Economía de la Salud",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkRsWVhpYWozYkRfSmx5REdmVEh1SnMwQmc4UnczcHdrUWpRczZkMG5YQ2VVb1ZkTVNMVVktLUhfWlEwaWg5SFdRd01qRWxpT2pWUHRNdG8tdDZMN3ctaE5yMC1jNHdrUk1iN1JlNTJyUWNYLU02a2ZqbEpCbGozWEJjVFJwV05GWkVTaTQ2LXpJZXZ5X3lkWExuM1dOUW9xS2ppaTNZUU1jQnc?oc=5"
+        }
+      ],
+      "query": "hipotensión"
+    },
+    {
+      "id": "36ce3a02beea",
+      "title": "Antihipertensivos antes de cirugía en adultos mayores - Medscape",
+      "published": "2026-12-07T22:44:14+00:00",
+      "summary": "Antihipertensivos antes de cirugía en adultos mayores&nbsp;&nbsp;Medscape",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3hSUUJ3YWdjczdmRkRzS05vY2tYekFuWlFqTTRFWDlaenVLbnFydHVZZWE3ZnJmQVE3dkhOZllRQ2tGSTdpNHBkOUdBUWo5TnJ3YTZvZ285OE5TT0pSVDRmUmNYMWpsVVNsZV9DalFtMFFEaEV6Ri1SUEd0VVpEdGhBWG5UbE5aSXRCUElkMjRJVC1iZ3VFelp1WDNMbk11bFRuN2h6cXlwZVhQWDBxMW93?oc=5"
+        }
+      ],
+      "query": "hipotensión"
+    },
+    {
+      "id": "57fc0f9bfbb2",
+      "title": "Mareos en verano: por qué ocurren al levantarse y cómo evitarlos - MDZ Online",
+      "published": "2026-12-07T22:37:00+00:00",
+      "summary": "Mareos en verano: por qué ocurren al levantarse y cómo evitarlos&nbsp;&nbsp;MDZ Online",
+      "sources": [
+        {
+          "name": "MDZ Online",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTc0QzlFYVh3emtGZ25YRUxuWEZLSHB5VnhVTG1udFZOdHRJRnB2Q2NkRk1qaU1yZXdLTXFkLVMtb0VxWlJLM21WejdlTHFlbktUWnJZdVdDcnQ1OVcxMWM4NHJ5bHpnNVFkUlRqS05kemZZc2NVSzJKV3FDeGpiVTdZemg5TFdNVnZENHpRTG9HSVZ5MW1wSWMxYjNJancwUG8xUXRvejI1YXdTZXo3R0JJZ2J6YWJJWkE0?oc=5"
+        }
+      ],
+      "query": "hipotensión"
+    },
+    {
+      "id": "9fb998357e7d",
+      "title": "Hipotensión ortostática: por qué baja la presión al levantarse - eltiempomx.com",
+      "published": "2026-12-07T00:42:31+00:00",
+      "summary": "Hipotensión ortostática: por qué baja la presión al levantarse&nbsp;&nbsp;eltiempomx.com",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZldQR09EaEx0c3g4dkdjdHJuZFRKWmdWcm9KeWs3QmkwSkxlVmh2RndXTE9rRHNNa1VNQWJNT3JXRVJKMFRqMjgtTUt5WEEwazBRNzJRT0RoUWNjeGJQTlM3T2pzQWllNmhyOFRBRDNUTkJKeWlUa2I3c0htR25JdzM3Ujk0UTN1T2lXanlwaVZEem9QMk5OTk9rX3V4Rk83MFRQU9IBmAFBVV95cUxQWDRuSUM0QlVHSXZieEZXRUZIRndrYVNTVnJFOVEtT3BKTDZKdlZnb2lNeTJ5b2FRdG1nMG8yaHZiYjhKTzFISnM1M1dqT0VmRjAwclJfQ3ltX0EwcHRxaTU4YUM1LTMxM0ZUVEUyazFfNWg5WFpOYms5Qk5sTFZIS0djd1BBVDloQkk1eDlINGRWa2N0V0s2SA?oc=5"
+        }
+      ],
+      "query": "hipotensión"
+    },
+    {
+      "id": "49c111921a49",
+      "title": "Aceite de oliva virgen extra: claves de calidad y beneficios reales - Dosya Haber",
+      "published": "2026-12-06T08:35:25+00:00",
+      "summary": "Aceite de oliva virgen extra: claves de calidad y beneficios reales&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTlhiemlnbW1XckhSTDRLelVNdEF1b3pvZ2dHcEVsY1B2S1B5akNOWlhDT2tMWmpONTZIRDRnaWhzdk81UkJZd05lbGJ2ZVpRNEE1dGUtRC1LV3B0dnVFZVhJckVkblRyWFd3TXluZjR1U3RwTHNlWjd5UHFVcEtMTS1mMFNNRGdyR0J6RzREaThCbExvRlVZcTBZeUdBdXFtWV8zR3FWQ0R2cWwwWUE?oc=5"
+        }
+      ],
+      "query": "hipotensión"
+    },
+    {
+      "id": "ec069399c7b0",
+      "title": "Hipotensión ortostática: por qué ocurren los mareos al levantarse - Dosya Haber",
+      "published": "2026-12-06T08:35:09+00:00",
+      "summary": "Hipotensión ortostática: por qué ocurren los mareos al levantarse&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWxyQjF4WGpkS3JOVElGTnVGWE1aZWxBTnJUY0RlVGg2TXdWQkJMS0o5QWdiUGdJS1Y5dDNJekZEZzZKeXY3R2t5RTdKT3NLUWNTaHVjV01hakc4OWdZdmxmaVdxNkZyZ0NuSEpDQmx2VlVId09MbTB1MlJQUnFlX2dKb21oSDlSQWZNc0tVS3BaSndLMndKVEYzeElsQXg3RUVSOWp1ZnhhR2c?oc=5"
+        }
+      ],
+      "query": "hipotensión"
+    },
+    {
+      "id": "c29545f14c82",
+      "title": "Mareos al levantarse: qué indican y cuándo pueden ser una señal de alarma - Infobae",
+      "published": "2026-12-06T07:00:00+00:00",
+      "summary": "Mareos al levantarse: qué indican y cuándo pueden ser una señal de alarma&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFd6Z2ZfSmY0djhBUk01eHZPRkRjd04ybWs2RGZMRnpVM3N6c0FBMmg3TjA3X1ZZRnRWT1hYOXpFa2c1LWF3bGEwLVJzc3BoSmh0XzlvRjY4aGpfYi0wd2dMTjNhdHVjNjNVRmhjWnhVODFycEFrek9LNFotcVRaamU2N0oxbGFpclc1UFhnaGFfLTEwdTBCMkdlaFdkeTNvWlpNVkViVk5jeW9hV09yaTJ4WnXSAc8BQVVfeXFMTW1oRURmRE0xeHhWcHhlOFFfb0NlRGdodWFLbXVoQzFwVnRpNkdtdTBsSVlJLWhGZngtdXl1Ums5NFhTdnAyODFfUXBMMHlWdWxhdDZLN2dyT0tWTU1Qd1VmUTFGY2NaUmNlaVdKYkFQSkVwLU41b0FmbkFsakVyQWN2QkY1MXBjU05UR0NwTXc4WVVRTm5KTTktaUFveGJWMER1LXNzNkJrV3JQc2E1QVBMdmlRYkVsZXNkckVrOW1vay1TQzNPdDVTV3NjbW9z?oc=5"
+        }
+      ],
+      "query": "hipotensión"
+    },
+    {
+      "id": "9d202380309e",
+      "title": "Supera Sonora los 3 mil 200 casos de dengue - Diario del Yaqui",
+      "published": "2026-12-05T05:03:00+00:00",
+      "summary": "Supera Sonora los 3 mil 200 casos de dengue&nbsp;&nbsp;Diario del Yaqui",
+      "sources": [
+        {
+          "name": "Diario del Yaqui",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcGR1eUVrM0w0R3o4aUMxNHl6RnV3SU1VaC15bWZWSDhqekhsdVhDOXEtNVpqQ0hQUEVKLW4ta2pKeFB4ekpDVkd2WHc0SFlWNUxlS0taa2Q3Z1J2bWM0ckNzcERCcHJDeU12UnJMZjdRUGJ1bzgyYW9CdXB5UE5HWWJaSUNaXzNEc3JJcGJCWjhTT19v0gGaAUFVX3lxTFBoVlZvcERhazVUcE1LWU14MGtJd2xpSkF2TkRfekpLZUhpNEN1WlFHNDlycGM0WXhWRHNCdG4xNm5SLXFxQkZob1N6Nm5sV3hzczlpLUJYYU5KQVFVOE8xWWI3SWNjR0lJNEFsNGtfWlZKQ1ZacW5GaC16NjYxb1M2ZDMwaGVwWjRuTUVSRGg5c0tUeFU1WkItOGc?oc=5"
+        }
+      ],
+      "query": "hipotensión"
+    },
+    {
+      "id": "9c7c87678984",
+      "title": "Ave Badú realizará su última jornada de reciclaje del año en Hermosillo - Radio Sonora",
+      "published": "2026-12-02T20:00:00+00:00",
+      "summary": "Ave Badú realizará su última jornada de reciclaje del año en Hermosillo&nbsp;&nbsp;Radio Sonora",
+      "sources": [
+        {
+          "name": "Radio Sonora",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTJfa1ppWkt2eXFHS080ZnhzQWE0bTZRbFdNRm4wSDhIZWFBeVp6b3VZQkNqZVlYam1YX1pQYjB1dW9uRFRTdmQ4N2p1SnpBdXNIenQxYTdrRVJTZ0pJc1VhMUFPdHZmZVBmOXh0ZkdVMXZhbzBxaXBBMFlDMmdMMTNnWmVqUUFOaTREc1hmSVgwSGJIMUpDVWhxQmhZWUhaUG80ajBB?oc=5"
+        }
+      ],
+      "query": "histiocitosis de células de Langerhans"
+    },
+    {
+      "id": "ced4b5076394",
+      "title": "Colecta en Hermosillo apoyará a niño con cáncer mediante reciclaje - El Imparcial",
+      "published": "2026-12-02T01:29:00+00:00",
+      "summary": "Colecta en Hermosillo apoyará a niño con cáncer mediante reciclaje&nbsp;&nbsp;El Imparcial",
+      "sources": [
+        {
+          "name": "El Imparcial",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTJnM3kySnAxbEJKWHZjbUJIdU5PaHVIa3N2aFFoLWhERTdNS2E4S2g1OHB4aTNhdXBpQUFhb1YyYnhwTi0xMTdsc19oTE1NVjZpZUNrRGlmOFZHVTNDaS1URkhhT29sY0FXaVJVMHU1eWNwZjZIZzFSb0tNWUhIb2M3X2J1ajRJZzlrVDgyN2FlNVltT1BpeG4wS3RXSjJUTzhWNXpOWEx6alAxakJiSjFicHRhc0tvRHdtMVV30gHYAUFVX3lxTFBXb09PVk55VS1SMHF4c1hpM2JWWE5vQUhWMy1qd0FuLVp0dTE3ekJhWWllcWU2clo3Wk1sUk56LVhiOFVMenlaZjhLWHNvMEdTaEZEa0lpNjFyZm12dmlCcjRvQ29Yc3JFcm9ObHFnYm9yVFcyS2N5S08yeVNhM0k3Ml9vY19VeU1KWkw0MzFoSVdEbnVTS0NZRktpMDRZQXN0WEFxbGl5bUFzWkV2V0tLY1Q3OTNuSTMtbS1wNjVya3FHRFdzY1l5VXJEaWdnXzBEMFhxdkJOdg?oc=5"
+        }
+      ],
+      "query": "histiocitosis de células de Langerhans"
+    },
+    {
+      "id": "fc2f1560e5ba",
+      "title": "Obtiene Hospital General del ISSSTE en Tlaxcala reconocimiento por atención de eventos cerebrovasculares - EstiloTlax",
+      "published": "2026-12-08T00:42:07+00:00",
+      "summary": "Obtiene Hospital General del ISSSTE en Tlaxcala reconocimiento por atención de eventos cerebrovasculares&nbsp;&nbsp;EstiloTlax",
+      "sources": [
+        {
+          "name": "EstiloTlax",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczlxU1Y3eDFiNlU0TGdyVlNXaTZhNjNiekljWkhtdjFDQ0tIdVpLeDZzXzF3OHVSbHZCT3JPQk1vOWg1NHYzbTBlLUJWOHBRMkFGZ3huVlBHNTJhS2wzSmNnWGRlMkVVLS12WF92RzBRTkJqcUE2SHJOYW5RdHphREp2Wk4wdHpFVnhITDVucXZMcmpQX1daYXBKNExHc2xTTzRDRFZVa1ZtU0JJRnFsQ2ZWUTRIRG9oWFNaSTZvamVySWJRZ2c?oc=5"
+        }
+      ],
+      "query": "ictus"
+    },
+    {
+      "id": "8a91b2ca9764",
+      "title": "Tu corazón envía señales hasta 30 años antes de un infarto: estudio - www.sumedico.com",
+      "published": "2026-12-07T20:08:04+00:00",
+      "summary": "Tu corazón envía señales hasta 30 años antes de un infarto: estudio&nbsp;&nbsp;www.sumedico.com",
+      "sources": [
+        {
+          "name": "www.sumedico.com",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbEVLVjBCUUhrRXo5dEtLbm5lR3kzQlVfWHpxUENqaDRBZDZUTkFlQmREeEcxZ3JWWm1GY2FlWkhLWUJJZS1MbXA4OExMRGlDSjVVazV4RHptdGxuQWdyVXN6UzM2MUllYVZpMHNQaFhxLVhVTFpWMEZsLW5qbTltNGxJdlhjcllXOTJxdkRIbUpvTS1tVmdwMlRCTWtxVUpFZUVka1g5OUhRWm9rRUdPMHJXYVNsc0FsM0hsVWg1X3VSUGZMWmljcDVJdDB2Yjg?oc=5"
+        }
+      ],
+      "query": "ictus"
+    },
+    {
+      "id": "46a1b97410a8",
+      "title": "Hospital del ISSSTE en Tlaxcala obtiene reconocimiento Oro internacional por atención de infartos cerebrales - Sociedad Noticias",
+      "published": "2026-12-07T06:30:00+00:00",
+      "summary": "Hospital del ISSSTE en Tlaxcala obtiene reconocimiento Oro internacional por atención de infartos cerebrales&nbsp;&nbsp;Sociedad Noticias",
+      "sources": [
+        {
+          "name": "Sociedad Noticias",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVGdCMUdkb0ZGOHl4d3RhWF9sQWJwT1ppVDJhM2tuUDg4MnkycE54bmV3QU16cmxmcVFSNWhfUVFjczc4WXhzQlJld3k0MXYybVlqY1hEVkpNUUNqYl85YmxpdW9XcnZzSFNucU14WVA2aWtHWGhqZXpyd0szY2o4XzhNdVc5Mjh2N0pCZG1oNFdhbEFHaTFhZVBhTEloM2RWTEZCaEhFT0liUE9WNG40VU5ORkU2bWhVY3dxMHduT2RYa21pbFFvb0F1dHp5dGRyVFVJZ1Faa19nX2Y2QmttUS1CLVA?oc=5"
+        }
+      ],
+      "query": "ictus"
+    },
+    {
+      "id": "26e32e405fad",
+      "title": "¿Puede el ARN mensajero reducir el daño cerebral tras un ictus? - La Vanguardia",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "¿Puede el ARN mensajero reducir el daño cerebral tras un ictus?&nbsp;&nbsp;La Vanguardia",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTIxNWJoQnVGa1lmWUJKWmQ5aUFzT25LblkxZ284YU1kWEYtTlY1ajZsT2FVUWhCVHZMdUwwQS1RZlAzT0JfSldZaHdZSEZwNDB5Ml92SURnNHV3N3lXaTZfUGk0bzgtY3hKbmpBT0ZRQ2RCLW54TmlXdzFXcHc4eVdBeWJwVHV4ZDQtZ0djUmt3ZVFIcU5nVmozdWowYnVtRXJv0gGoAUFVX3lxTFBNM0FKRG9wUDYybjhOTHdwLUNkbl9pM3JuazcyZlgyNDBDMXNqdXlpaERydmRIbGlHYUdtbTFCNmRqS0MyU2xBa2l2dkpwTk4xZm1Za1BoakdDU1ZWcjdVc2V2Ynk2TXp5ckRfU0JldTRUNXk5WFNEd1VJQy0tUWRHVlZVdmpfMng1cDZTbjhJTnN4WnpsZHFqNnV3c0Z2TzUzdFFHUnpsRg?oc=5"
+        }
+      ],
+      "query": "ictus"
+    },
+    {
+      "id": "a3ddd38a7cd1",
+      "title": "Trasladar de inmediato a las personas que presenten síntomas de ictus a los centros médicos de urgencias. - Vietnam.vn",
+      "published": "2026-12-07T03:24:09+00:00",
+      "summary": "Trasladar de inmediato a las personas que presenten síntomas de ictus a los centros médicos de urgencias.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMzE2RFVtTUZjVTZaT2xDYXAyMXRvc1A4UEYzNlF6MTQxQjczby1tY3hxQWhlRjVPc0F1SWZlN3BzRVhfWXJOelpuZXJLMTlSRDRucU4teG5veHZoeFA0NmVpcUdWRk9hVVpWUUd2MEdna1BjTUlrZ001eWlKTDFtTWREamNtSmlzZ203em9sbkVhX1g3SVE?oc=5"
+        }
+      ],
+      "query": "ictus"
+    },
+    {
+      "id": "025c0d47e2a4",
+      "title": "Trasladar de inmediato a las personas que presenten síntomas de ictus a los centros médicos de urgencias. - شبكة تواصل الإخبارية",
+      "published": "2026-12-07T03:11:43+00:00",
+      "summary": "Trasladar de inmediato a las personas que presenten síntomas de ictus a los centros médicos de urgencias.&nbsp;&nbsp;شبكة تواصل الإخبارية",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxcUw4U3pScnY5MHN6bE5MdVhVX2ZEengwLVg3ZkRCRmdSX0VQdnpqbU1fbmEzZWZUSjRYM3YxUG0wOXppd2JhOGZwT3NOQVgwNTFj?oc=5"
+        }
+      ],
+      "query": "ictus"
+    },
+    {
+      "id": "c7e02a565183",
+      "title": "Son Llàtzer realiza simulacros de 'código ictus' para reducir el tiempo de atención - Ultima Hora",
+      "published": "2026-12-06T13:48:00+00:00",
+      "summary": "Son Llàtzer realiza simulacros de 'código ictus' para reducir el tiempo de atención&nbsp;&nbsp;Ultima Hora",
+      "sources": [
+        {
+          "name": "Ultima Hora",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenZScHlnd1g4dHpKelZZUC03Rkg5WmtRbVlFNnM3OFBhNjV3UUxpWmtFWU5RT29GeUhjUnc3RjhsU3RvR1IxMk1Ydnhfb2hDejFpQ2dPSi01a1JkY3AxVkdOakpJRFNNVndpWUR1UDNjbmVrMnNsbzRZWFdEd016TGlnZzItQTcxT3lXenpTV0hFc3VtVU5qR1JFN09fek5leDJFUnQyWGdLd1VwRHZiUjhXTlRfYloyYVpyakE3bUdUZmlSeDFhcW9hdmJDeS1tRVBj0gHTAUFVX3lxTE5Ga29WdTZ3OG8tVmdSc3VXeEs0Yy1DcjVId0ZfbkdxTkplM1FuQ3cwaEQ4Y1ViaXN2dkg0VzM0QUkzMVBkNTNIQkxqWkhmNTVOV1Y3Y2ptTnNjY3BCcERzaEhSaDVjdnk5dUkzYnAtNGhKUmdUVS1XTXg1Zmp3LU0tSUdNUzdCVjduZjFqb1hoMzdCeHFrNFhtNFBnMTdRQS1IRkhrR2ZsbXRTOXNRaDM2dWRVWXFuei1RWkdVWG1ObjUxN2EwdFVHbF94NGMwLTdUV2s?oc=5"
+        }
+      ],
+      "query": "ictus"
+    },
+    {
+      "id": "e1c39f9e0d6f",
+      "title": "¿El sueño limpia igual el cerebro a los 20 que a los 70? Una \"vía de investigación prometedora\" en busca de la respuesta - Redacción Médica",
+      "published": "2026-12-06T12:42:54+00:00",
+      "summary": "¿El sueño limpia igual el cerebro a los 20 que a los 70? Una \"vía de investigación prometedora\" en busca de la respuesta&nbsp;&nbsp;Redacción Médica",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObXdvU1ZpSUVfRXVTYnpOMGZZampoUF9ORU11ajV0aFFldkhHU3ROREhHcE04LVdKOWxXUUNJOG5wMkIxZnJheDlYTXJqam5iQkFvc3J5ZFEydlVvQ19yeGw1ZUw3QlZtaV9qY0VRYXJEV0RlMUNfRUMtdzhwRWhZTHM2Tm51RXRsajFJczBFSEhtMXFTNHRYM2Q4bXJBUHJiTmtfQmxNMllNbkZFcVhJekMwcTFPQ3Qwd1ViVlppZXBvQ1lUa2lPTXV3OWhKM3JDVmN3N0E5NXR1cExULTJlcEF5dE0wSXpZUlhtSnhHaFlpbl83dG8ydzM2eVhzdHd1WUpj0gGIAkFVX3lxTFAtd1U4RVlySTdkaklfRUduMUljWVgxa0Y1a19kdFcxczN2RUtvc3lqU2ZSTmkyWVpMZ3FwMnl1ZExlMU83bjZhRWRQRnhHZDd5X3JwZWlKM3ZiVXF0N2RHMTkxUzJYdEJPTFlsajBZNVpBSmlmb2FLZVQtOFMxaExYSkhIUXFuMzNuTEhfYzJqRlpoc2h6ZEp3SWp1NmxYTWluaHAwZEYzUV9DMGp6TFZTSzFkRVhyaWstRE1ScG1YZm1QRVlJWDJTQ1BQNW5fOUJRVjZoU08ydkZpUnBSa0x3cFVTUF9RSllwTldzYjA4TEt2a0d6NlhacEo4MWNSTy1Qc2Y0dDJFbA?oc=5"
+        }
+      ],
+      "query": "ictus"
+    },
+    {
+      "id": "09e47af34308",
+      "title": "Son Llàtzer logra reducir a 16 minutos el tiempo de respuesta en un simulacro de Código Ictus - Canal 4 Diario",
+      "published": "2026-12-06T09:08:59+00:00",
+      "summary": "Son Llàtzer logra reducir a 16 minutos el tiempo de respuesta en un simulacro de Código Ictus&nbsp;&nbsp;Canal 4 Diario",
+      "sources": [
+        {
+          "name": "Canal 4 Diario",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNW50YlgyejI3NUI3UjRNanpnNHN3SjlBMWt0YWgyeWxaaXhVbkx0LU5zVDdneXN6cDRGOUJ6TXdaVkRVWFp5V1NPZzlDNlFVeGsxemNFcGdkTUdYdndnQm8yak5XbTJjTkZXZnIxMUFncGFZSGFEdEwxbXVTWFVJdmlVT1NSZHlQX0tmZkdkczZGSGZfYzRoMWx3Y253RkxpaldTc1RrTUxFVWI3WGp1M1ByaEFUVWc5WEpTR1BPbVhJc3k2MzNWLU9vWnBXSW1PMzgxdi1B?oc=5"
+        }
+      ],
+      "query": "ictus"
+    },
+    {
+      "id": "eadadf0e2e03",
+      "title": "Un análisis de sangre podría ayudar a predecir un infarto o un ictus hasta 30 años antes, según estudios ci... - OkDiario",
+      "published": "2026-12-06T06:30:08+00:00",
+      "summary": "Un análisis de sangre podría ayudar a predecir un infarto o un ictus hasta 30 años antes, según estudios ci...&nbsp;&nbsp;OkDiario",
+      "sources": [
+        {
+          "name": "OkDiario",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZHhLdkhLUmpzNDEyMVphNjRtdXJtM0VLV2NPZHhiZmRhN1VfWTJhRTJ0YWFtbWdGQWhuYmdGZFdYTWZRei1Jd3pSUW4wZDRsbWJwZUZObW5SaXFnVlk2N3pUUENRdkhvX0dTYjJ0bERLS0ZiSkxxVEI4OHppWGIxYzBhellTaWdoR0hxeHlwdkVNZXFOQ0NhVFdMREtfWkNlbHNhMzVpbk42YjBGbm5PY0NMdEE1SGh0OWtjMG50YVZ2Y1JyMVJKZWtmaElPLUpOLURQajJ30gHbAUFVX3lxTFBwUERUMUlualdmaGczdUtJeVlJM196Ym9seV8zc3VBV05aSUh1Q2o0Q0pWNVdfMTB4Sm1ValhUcnhxdVhuU1F6aVdLLU5pVlFVQmR6WFFuT2g5cXZtSGJqZ0I4ZnM3cVNwN0lBU1BsNzdnbFhSOEhnOHZhbTZYeE9zWGQ3STAtaWNNTWRjbUdjTTdMV1lieHRJX1ZJNW1ON09ycVE0TzJlLUVqOXJjYzVtTTlJbk8yM3dKemlOSTdTeldmWUpNZ2FiS2UtbXNycjd0MzA5Y2NGVkpTOA?oc=5"
+        }
+      ],
+      "query": "ictus"
+    },
+    {
+      "id": "9e6a3db68111",
+      "title": "Dr. Jaime Rivera Dueño: vocación por la salud, pasión por la música - Medicina y Salud Pública",
+      "published": "2026-12-06T09:00:00+00:00",
+      "summary": "Dr. Jaime Rivera Dueño: vocación por la salud, pasión por la música&nbsp;&nbsp;Medicina y Salud Pública",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQXlITHdMcTVSWGlQY2dkVUpfVWl2aVVfS3BRTTB6azIyVXU1Y0pyN3hEZzg4bEFrcHRQMDRPdy0xdlNQNmo1RnNLR1BmS1plWVl6aG1RYUw5ckZZLUlEN3ZJNzQxMS1RaWdKa0xFcjlqeWp4RGp0cUhXZk9GaklMMzA0Rm9BYzRlQW1fMUdydEpwWmRRbWREbVV1eDRRSTVjUjhqMldlQUR3blpJc1FhYmtrYzhCTXllVk1YVkdwNi0tTHlHVEF2dHhjOEVGUdIB0wFBVV95cUxQQmFveG0xbDJjVXJvbFd4dV9ocjRhd3lTWVlZdG42YlROY0p5QnBRU0tza0tGQmlGdjU5Rml2dDgtd3VHWTJ1VFFYOEZTNXJKOVJOSXJCdkNJRkQwUFFlWHRLaGtZcEpQNEc0NkVNMXRrYlJiU1Q3R3RkMzI3cDhjbzRtMVUtLUhhMU9rQXNjT19YUk8zelBFWVVvYUpqdmFsV2FJZnlkSC1QLUtEOXhscWg4Z09sTmdaYmliWkt4emIxQm9PUk1rX2VYcy1OUGtZNXlZ?oc=5"
+        }
+      ],
+      "query": "incompatibilidad sanguínea"
+    },
+    {
+      "id": "1282aae0ee14",
+      "title": "Nueva opción antibiótica para infecciones urinarias complicadas: cefepima-zidebactam - SAVALnet",
+      "published": "2026-12-07T03:05:35+00:00",
+      "summary": "Nueva opción antibiótica para infecciones urinarias complicadas: cefepima-zidebactam&nbsp;&nbsp;SAVALnet",
+      "sources": [
+        {
+          "name": "SAVALnet",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeUZJWFRfYkZnVzVVY1RaOFNWelBoUk5vQ2NPaUhxQ0tYVmJoaHhvblBZYXhBVm1zcjdVWnhnN1ppenhTODZlUjBucnE1TTdmRjZpTnFsUTlzbV9LUWJ4cHQ3M1JwMU82TnVhbkxFNWFGbHhtUllxVy1ZODFRa21CMWtSbzVDckV2VWtab0J6Q2taTVNQYVVlWGgxM3NtY2xJeFJuZDFQal81c3pvT3REZ1k5ZDRNUkFSNi1NdXNYNW5YYWliR3FrVzkzaG03cnJNd1o2eEtCTjFKbWVMdEJr?oc=5"
+        }
+      ],
+      "query": "infecciones urinarias"
+    },
+    {
+      "id": "41535ede0ec5",
+      "title": "El 72% de hombres no sabe si PSA alto significa cáncer, pero el 61% se ha hecho la prueba, según encuesta de Doctoralia - Infosalus",
+      "published": "2026-12-04T17:01:28+00:00",
+      "summary": "El 72% de hombres no sabe si PSA alto significa cáncer, pero el 61% se ha hecho la prueba, según encuesta de Doctoralia&nbsp;&nbsp;Infosalus",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSUtBbDNXTkNWNFZBLWs4dGxxRVc1YmRSdWFVaW1zaDlONVBnQkhpdk1qd1pQWkxqbU5UUUxNcjNkYnVLOEV1RFp4OWswVVF4REJLTGllLUlVLUFfT3R2NGNUYnFiQktKci1yUFdESzVpRGZORXZiM2xrdHNuYkY0UEZmekllal9UVnJyVHhhWkgtaHhJdG15c2otRnZFbVRaMVB1UWtBZ3NiWVpYM2ItUlpDMXhCcEw5bHpqUk41NFh2U1dXZ0RtU1JLRGx0RGRNRWJMelRVdlFValo4UjFtS05feldiZE1CeVI2Vjh3?oc=5"
+        }
+      ],
+      "query": "infecciones urinarias"
+    },
+    {
+      "id": "20e9ea15c8a7",
+      "title": "¿Hay que hacer pis después de mantener relaciones sexuales? Un urólogo aclara si realmente sirve para prevenir infecciones - CuídatePlus",
+      "published": "2026-12-04T15:50:23+00:00",
+      "summary": "¿Hay que hacer pis después de mantener relaciones sexuales? Un urólogo aclara si realmente sirve para prevenir infecciones&nbsp;&nbsp;CuídatePlus",
+      "sources": [
+        {
+          "name": "CuídatePlus",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMjhqZU9NLXVYbXA4VFo0VmxlSXpvZ3kteHpJNnNHcExmNDZpY2ZYVHJ0d0dnV3QxQklONm9peGx2MXVJR2cxTndnX1FZX09mX3pmTjN5aEkwOFFyS1FpaXZoX3ppc3lVRV9VQms1MlBySWM0YjU3bl8zbkhsUUhPd2diR2kxN1pRbE1VSWhkbjMtQ3YxQjhTaDNraUZSbjl3UGgzcmdidnpjUmRpRkE5aUJmNUVuSmNTVFBDZlBycE1YUGc4ZEtiakRNVFEzYXJTR1k5aElzWU41R3cycU0wRnd1aDNDZzJ3ZmZ3Q0lzUjHSAfYBQVVfeXFMT0Y5bDM5ODlfdWk4cTdZc2Z4OG1jemxrX0VPRzBlOWMzeFgwdW5oZHI5ZWt3OUJ6SGRDR1JWNVVpRFh0WkZVb1JtNHA4M25PWE9TcjJpQmJHdjdLeVdpc2dXM3Z1U2FxNWU0V2p5OGR5VUhYaEZkOUZOdmxqd0NpZEZfNm8wMGpyUVlLTlFnVWFPcGVIc3puWmxmcXE2bVVVRmp4STJ3Zm1oNnBSeUFVc3pMM2ExdXJNelBEUndLdWNlcnFMWkFlVWFDaWVqaEF6WjZWQ1Q1eXRqaS1EYzBpYkxsQTR0M2ZCSlJjWDVRS1hXRGxxYjFn?oc=5"
+        }
+      ],
+      "query": "infecciones urinarias"
+    },
+    {
+      "id": "b4996f043a73",
+      "title": "Infecciones urinarias: IMSS Yucatán alerta sobre síntomas que no deben ignorarse para evitar complicaciones - Tinta Pública Noticias",
+      "published": "2026-12-04T01:08:05+00:00",
+      "summary": "Infecciones urinarias: IMSS Yucatán alerta sobre síntomas que no deben ignorarse para evitar complicaciones&nbsp;&nbsp;Tinta Pública Noticias",
+      "sources": [
+        {
+          "name": "Tinta Pública Noticias",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON2ZEa0M3c3d4a25wSFotWXA5aldRRlJvaFRadzF3OVpJNHF0Q3NsUFRTQ0JkUVR2MS0zQUxiVkJMV2pRQnFxT0QwOEdOYW5IR3I4NjFickRZaE84dC05OG1IZHhkblcwb1BNYzdaaXAteHlFNGx0eW8wZnV6VFg0YmNaZGNWQTh0Y2R2NURZelFzUTI2TGdSU1J1R1FIWmowQ3B0bW9VOHpfa1p1WXhOaUJlcExJX0ZMQ2RyQ1hqWXlJWDhuWUlHMlozelJYZWtNMUlqREdMTQ?oc=5"
+        }
+      ],
+      "query": "infecciones urinarias"
+    },
+    {
+      "id": "e8de87845d3d",
+      "title": "Crean unas innovadoras bacterias termoestables para tratar infecciones\nvaginales - IM Farmacias",
+      "published": "2026-12-03T16:00:00+00:00",
+      "summary": "Crean unas innovadoras bacterias termoestables para tratar infecciones vaginales&nbsp;&nbsp;IM Farmacias",
+      "sources": [
+        {
+          "name": "IM Farmacias",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN2U4LXFfV24yYklUbFkwUEZrRXVlZzdWeHpfLXVrOFRvOUpnM1VlLVlxamZKTXphNVBZcUE3aThZU0cycXN4cFE2WHRMR1VzZ1MybEkyVGQ3UDE4YzdqMnMzWHdMcWJYX3dUaW9Xc3Eyd0ltMm5ZY0k2cms3UVMzUHJwenlaUW05c2lXMUZ1eHFhWnl1NDlQdG5pcmNYN1Z3TnFVWW5FT01rNEZwTHNlaGVB0gGsAUFVX3lxTE5WamxrVmRud3l2TEh0OHBjRUtodVk0dXo1MzJjdUNTZTFmcG1jaC0xUFEtbTFUQkJwMUh0WkVNYndXallLRVVrLVRwVWRQRmxUZnVvRW5nYnh1QlpCQ3V0cGQ4T3M5SFhPeGFWWHU0MzR4cHZGbTVfYVVpWFc5MU1MbTk2MGppVXk2d3ptNFFidE5Ob1RKS2dtSko1TEI4U1FPVFRDZE9wNXN2b2w?oc=5"
+        }
+      ],
+      "query": "infecciones urinarias"
+    },
+    {
+      "id": "056220cd53e1",
+      "title": "El periplo frustrante de Juan Ojeda en el SAS: un total de 58 días esperando una operación de próstata con la sonda vesical puesta - El Libre",
+      "published": "2026-12-02T22:14:56+00:00",
+      "summary": "El periplo frustrante de Juan Ojeda en el SAS: un total de 58 días esperando una operación de próstata con la sonda vesical puesta&nbsp;&nbsp;El Libre",
+      "sources": [
+        {
+          "name": "El Libre",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWGY2WU9sbzNBR2hVN0dQOHJOY0J3WjdNQ3RPcUs0SnpTZDM3MkV6X2NYWFJwN2lCeWNSbmRlRTNPLThBYmVZQnBmZVMxQWNHci1JRmJHT2thdU1KRG9OYUh6YnNLMlprdGtYMjN2bHN6UXhPcDBQV0hJODVxaGRadXRiNkpveEU3S1ZzMjBBb2hEeDVqSGdrUm1MNmtQbFh5b1p3Qm5qNFdtb1kzRG1WZ1kwamd4U2xwbEgxYWRlMEswdlBIOWswVXhuekc5Zmd6Y3ppWWlmYVpGcDdFdXpFa1c4OA?oc=5"
+        }
+      ],
+      "query": "infecciones urinarias"
+    },
+    {
+      "id": "93a6d882ee83",
+      "title": "Infecciones urinarias embarazo: Secretaría de Salud advierte sobre riesgos y prevención - CONSULTORSALUD",
+      "published": "2026-12-02T15:31:52+00:00",
+      "summary": "Infecciones urinarias embarazo: Secretaría de Salud advierte sobre riesgos y prevención&nbsp;&nbsp;CONSULTORSALUD",
+      "sources": [
+        {
+          "name": "CONSULTORSALUD",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WldaT213VXQyaGs5TUpmME04NEVkcEJuMVpka1RYc0pmMVNzakNUQUNWaXNJdHhiVWVfYVd5TEl1cXhLYTZlanNULWFnVzlXYVRCdVFZcXgwSlNVbmRQNDFKS2V4b19xZnBXX1diR1FfWEpRbkE?oc=5"
+        }
+      ],
+      "query": "infecciones urinarias"
+    },
+    {
+      "id": "6b5d8c847fca",
+      "title": "Necesario Prevenir Infecciones Urinarias En El Embarazo - La Capital",
+      "published": "2026-12-02T05:57:08+00:00",
+      "summary": "Necesario Prevenir Infecciones Urinarias En El Embarazo&nbsp;&nbsp;La Capital",
+      "sources": [
+        {
+          "name": "La Capital",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmt4cXJ4MWNpUno1Wm94aVVqZG1QbzhLZjJuM1gwVEJfdDltRTIwdWdfbmJpZ0thZ1NjQjBIU2JhUDNxdjZ2dHhJT0ZlMW5QU3NIckUzTm1PSnFQZU9lU2l0YmlQbkdSaWdWcERtWGt1Qkg1eXhDMXZsWnpvbEJwdkZiUTdXLV9qM1dnREgzQ1BnZVJOVGo5VWxRejFyc0Zy?oc=5"
+        }
+      ],
+      "query": "infecciones urinarias"
+    },
+    {
+      "id": "538c2da0f2e9",
+      "title": "Infecciones urinarias afectan a 50% de embarazadas; pueden provocar parto prematuro - El Sol de México",
+      "published": "2026-12-02T05:24:12+00:00",
+      "summary": "Infecciones urinarias afectan a 50% de embarazadas; pueden provocar parto prematuro&nbsp;&nbsp;El Sol de México",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmRTVm9QWmloVVhvUkZBX2F2UU1Cb3dMREgxM21rOHZIVGp5R0pyRGFFV01QYkdRb2ZobS13UnhMYlBPakRIamNzNnFGT01VQ2JJdEVJODRST1Z6Q2tKVHVjcDZjcFpqVGl0bHBhS2dmdTF5MURxWFpTNE5XTTd6VTFpLUhnOHl5R1U3YVFGZHJ1RFI3bElEaXlLVXdlTGFPLS1WbHMtY1pRU183eGJzZ2I3M2RvWEoxcnY1ckRqR0RhWFpPTkh1elAxcDRRUTktMHljd3l3?oc=5"
+        }
+      ],
+      "query": "infecciones urinarias"
+    },
+    {
+      "id": "4376e677356e",
+      "title": "Lo que el estudio del VIH revela sobre las defensas del organismo - TecScience",
+      "published": "2026-12-07T21:30:58+00:00",
+      "summary": "Lo que el estudio del VIH revela sobre las defensas del organismo&nbsp;&nbsp;TecScience",
+      "sources": [
+        {
+          "name": "TecScience",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91WEZ6Z0FlaUR1b1EybzFJVGpDVXZETEdPaWZqRWVvUzByYm0tVVYtakxGTHZfbjVoRjJDWmRoN2JpZGRPRDBlRTF4b0tHUGRyYUdCVmsxUUplMlVyVGk5Wi1vMFJkdHRJZFVVaW5FTQ?oc=5"
+        }
+      ],
+      "query": "infección por citomegalovirus"
+    },
+    {
+      "id": "13d06aa1d44f",
+      "title": "Pesquisar infección por citomegalovirus congénito en todos los recién nacidos es una estrategia costo ahorrativa - Universidad de Chile",
+      "published": "2026-12-04T12:37:57+00:00",
+      "summary": "Pesquisar infección por citomegalovirus congénito en todos los recién nacidos es una estrategia costo ahorrativa&nbsp;&nbsp;Universidad de Chile",
+      "sources": [
+        {
+          "name": "Universidad de Chile",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMzl0TE5FdDEtVTJIOVJfWTdFOTNseUxiUXMzTnZ2bDZTcnNwbmZ0Y2phUWc4WnpoY3JZcHJ1a0h5Wk9VWC1ENWhqLU9HVVZCS1g1ck1zTHdiVXc3ek5xSjhhU2t0QnU2TTc2VHlDVlh4ckM3Mmw2ZUZQbDF2bVhYQTVTdTd6U2g0SlNhNTFRTGFtak9uMzJqemlfUk9kajR4UlI5RkxJRlVXcGoyN3c?oc=5"
+        }
+      ],
+      "query": "infección por citomegalovirus"
+    },
+    {
+      "id": "cb70b12c0725",
+      "title": "Un pequeño grupo de rinovirus lleva tres décadas dominando los resfriados infantiles - ConSalud",
+      "published": "2026-12-04T09:52:32+00:00",
+      "summary": "Un pequeño grupo de rinovirus lleva tres décadas dominando los resfriados infantiles&nbsp;&nbsp;ConSalud",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0F2QnZwMGpFVmIxd2JkRHkzQkVXU3JoZUQ2Tlo4Sy1xVzRuODBuODBXbmpJdnpQUW5oYWZCMTlwTk5oV1ItWWxpeV9nNnZvLWJQazlEYXlzMjBOZ2JFUW5wa0VfaktueTQ3ekQtZm1hT3ZfRGg1Q2p0Mk5hM1RLbU9wSFhXVlZTN0N2anA1ODhFSlVLRXp4U1hkU21Fc0JwVDl6Wk02RmdCWGxCOFlLZEt0MTd6eGZEbXJCOFFmSWo?oc=5"
+        }
+      ],
+      "query": "infección por citomegalovirus"
+    },
+    {
+      "id": "a55637909d96",
+      "title": "La ciencia no se rinde - CódigoF",
+      "published": "2026-12-01T23:34:54+00:00",
+      "summary": "La ciencia no se rinde&nbsp;&nbsp;CódigoF",
+      "sources": [
+        {
+          "name": "CódigoF",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wRFgwZkFfd1Q2NHdMMzJEV3NYTEdCX05IT1NfT0tvZUc2S1pXbVpCUk1uRkItRlk4VThxSXZCdnFJWlVJYlZXYXRaV1pjSkVHNnpKTw?oc=5"
+        }
+      ],
+      "query": "infección por citomegalovirus"
+    },
+    {
+      "id": "86370d88020d",
+      "title": "Psiquiatra Rose Nina afirma que Jean André Pumarol podría presentar nuevos brotes psicóticos incluso medicado - El Nuevo Diario",
+      "published": "2026-12-06T18:31:02+00:00",
+      "summary": "Psiquiatra Rose Nina afirma que Jean André Pumarol podría presentar nuevos brotes psicóticos incluso medicado&nbsp;&nbsp;El Nuevo Diario",
+      "sources": [
+        {
+          "name": "El Nuevo Diario",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYXdMTnlpQ0RDM2Z2MWFGcFNaQkpCVGFtOGF5dG11Mkp3M0xHNnJZTHM1cHhfRnl1WExrODlzaVFPOWhjei1OQTJNVDlxUXE5c3JNVmxLS3kwaUNRM2dsVmZOQnRHM2YwOWtZOGJheXlBWmprVGJ4VHkwNEFJSFVDRi1vSENWb0FZdndZUk5PSU5vSGF6SlBqcWVFYzE2MFhDNkp0UnY4VF9WVUxwdXF1cURSM2xzMXFZWmtZQVZRWldjTFFRb3FONTZBZHNBX0U0VHBmVVFR?oc=5"
+        }
+      ],
+      "query": "infección urinaria"
+    },
+    {
+      "id": "e072bec95034",
+      "title": "Hallan un cálculo renal de 5.300 años dentro de un esqueleto de la Edad del Bronce - Los Andes",
+      "published": "2026-12-06T17:35:00+00:00",
+      "summary": "Hallan un cálculo renal de 5.300 años dentro de un esqueleto de la Edad del Bronce&nbsp;&nbsp;Los Andes",
+      "sources": [
+        {
+          "name": "Los Andes",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNVQ3aVFhbmJUUHE1dUlZaVY0OUg2djFmVmNvYTRzUmdnNnQyVHR3cXZWQ0FFM1kyekFGSEhMTnkzamJuSmtoVXp3c2FVS1BoSmpCUnNxdFJ3RjFQN09GV0pCRUdSU1c2S2ZxUmI3ZE5veml5UjJUUk9Qd2gwWHIyZmRfTVJkQkE0VE9GT1ljUkRuUlJUTkhYVHlyUzhuMnY5aHE4NkE4cWkxTm1vdWJjVmdMcFhHWUdpSkpvNnQ3WFA?oc=5"
+        }
+      ],
+      "query": "infección urinaria"
+    },
+    {
+      "id": "e14e6d32ce68",
+      "title": "Caso de recién nacido hallado en contenedor destapa otras denuncias contra hospital del IMSS - Zona Franca",
+      "published": "2026-12-05T15:29:33+00:00",
+      "summary": "Caso de recién nacido hallado en contenedor destapa otras denuncias contra hospital del IMSS&nbsp;&nbsp;Zona Franca",
+      "sources": [
+        {
+          "name": "Zona Franca",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU3dwNTd2VFBfek1hTVU3SXFmVGNtVWhWaEM3cTdZTEN4eFhucEFCQVpWZ3RWbVA1SzhwNXgyS3B1NkFlRWNrR2xUUmNYUzJRalkxYVV1Y0xPX0ZESC1wb0o5OS13Vks5ZXNLamFtQjA1bHo4QUpYajVmNkR1ckdkeDhYZmVER25pTmY0RzZCVUZkOHFuYWpfZUROVlpKOXRheXdQSTRSRVRXS1lSeWJxSHpsSW1lLUpJaVc2TUxpSlVVOHB0R0pTWUVuTzNGQQ?oc=5"
+        }
+      ],
+      "query": "infección urinaria"
+    },
+    {
+      "id": "27026541c276",
+      "title": "IMSS de Tamazunchale tiene antedecendes de negligencia con bebés; director habría negado atención médica - El Universal San Luis Potosí",
+      "published": "2026-12-03T17:59:32+00:00",
+      "summary": "IMSS de Tamazunchale tiene antedecendes de negligencia con bebés; director habría negado atención médica&nbsp;&nbsp;El Universal San Luis Potosí",
+      "sources": [
+        {
+          "name": "El Universal San Luis Potosí",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNElGNE1IUEJMNXZscE1ZWnpQNlc3Z0pkMjB5WG5aWnVsY0JnWFVNTHBhQV9YQ2Y2RVNkaDNfVnZXS1pHTjFtSkV3M0xyVnV1OVpQbzhOTExfZl95M0gtR29WWUFwa2gzbTVad2ZOT1NrN1lTQmI1Z0JNVXhKSkotT1JxcEc0RnJFQlZMdUZScE83Qjl0dWpiTXMyc19ONWNMVVkxM2VUb2xmVnZaUUZ2Zlowc0FwNzJfeG5tMkNUQ0tpckVJdFZ1YTVBWUJ3dzBIUlVHdlludW5rclZYZm1rbkIydmFZQW9BSmlySGNPY01KalHSAfMBQVVfeXFMTTRJRjRNSFBCTDV2bHBNWVp6UDZXN2dKZDIweVhuWlp1bGNCZ1hVTUxwYUFfWENmNkVTZGgzX1Z2V0taR04xbUpFdzNMclZ1dTlaUG84TkxMX2ZfeTNILUdvVllBcGtoM201WndmTk9TazdZU0JiNWdCTVV4SkpKLU9ScXBHNEZyRUJWTHVGUnBPN0I5dHVqYk1zMnNfTjVjTFVZMTNlVG9sZlZ2WlFGdmZaMHNBcDcyX3hubTJDVENLaXJFSXRWdWE1QVlCd3cwSFJVR3ZZbnVua3JWWGZta25CMnZhWUFvQUppckhjT2NNSmpR?oc=5"
+        }
+      ],
+      "query": "infección urinaria"
+    },
+    {
+      "id": "5ac03646d717",
+      "title": "Karina Ramos contó qué le falta para recibir el alta tras cirugía de emergencia - La Teja",
+      "published": "2026-12-03T15:28:46+00:00",
+      "summary": "Karina Ramos contó qué le falta para recibir el alta tras cirugía de emergencia&nbsp;&nbsp;La Teja",
+      "sources": [
+        {
+          "name": "La Teja",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWnZPUS1wRFBGd1NaV1hZYUJ0X2tTZ2p5ZFpzVGxXNzJuMUFwLTlVd09TU3l6cWlCWkxpcVg3V3RnR1JTWDhXTjE1TWxIMVdkcnlXbnA3Y0dOT0VrUDBka1RobTQtSVlfLVZxcVg4R1ZFTGxpRUpFRjU3MGpwMVVxclFFRUdYQ2I0Z2xNcllzQnAtT2ZGdUtGbWh4WnJIUjZrT1FJb0w2SEhzS0xIZm9hWG50Yw?oc=5"
+        }
+      ],
+      "query": "infección urinaria"
+    },
+    {
+      "id": "9f64b393c98f",
+      "title": "2000 animales de compañía en un solo día: Chile se activó por su fauna - Mestizos Magazine",
+      "published": "2026-12-07T12:51:20+00:00",
+      "summary": "2000 animales de compañía en un solo día: Chile se activó por su fauna&nbsp;&nbsp;Mestizos Magazine",
+      "sources": [
+        {
+          "name": "Mestizos Magazine",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa1lFd3VCU05FR2R1cTgteGJwc3VSVFlFWDl3YllZNFZsU3Zib1AyVHUxRDZwNlF0UFlyUTk1WS1qWmU2ZjJDZVhNbTV1T1VZX1kwN2d0OHFsQlNzLVo2T05uQVpuNUFjSDlyTkc1YzBxX3pCVmxfUzZSRkhtdUROdmlCaDU5V3N0eDZHZzNiUmlFWXVMS21MLW9FS0hHbl9Oa2dhbnFGR2x6cWxlNzc1WUp2UWhQcE43RXZwM21ZLXJ5UHhKYnfSAc4BQVVfeXFMTWhaWTBneW1zVnBnQTZ1dXZQUGd5dktORmxvLXpCR3dFLVZiVXdkNUJRdDRNcXRXVGQ2Z0dUSkhvaFdlczRLVUMzemtDYmNIdENBQktTelMxNEFjRE1YV0NkekdBNnRLTVdMaHBFeEp4MnlzRGI0NklodGFsRVVqbGk4dVVXVnB3ejdfaHBtLVQxWDFPYTBlVmdxcVpoTkRrOWlEemREYkx1NmhyUmhkWG9hNHh1T0FzUm9KQWFTVkotRFlicjVwaW1NeG1YOVE?oc=5"
+        }
+      ],
+      "query": "inmunodeficiencia felina"
+    },
+    {
+      "id": "749b554cd00a",
+      "title": "Veterinarios españoles describen el caso de un gato infectado por tuberculosis bovina - Animal’s Health",
+      "published": "2026-12-07T12:30:00+00:00",
+      "summary": "Veterinarios españoles describen el caso de un gato infectado por tuberculosis bovina&nbsp;&nbsp;Animal’s Health",
+      "sources": [
+        {
+          "name": "Animal’s Health",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzhZZ25jUW95c0cxSFRJNlkyTlNFTU50SUJYSnU3cDRQMkhkSzR4a3lpVkw3Qkh0THdWcld2Vjl5eTJmOGtDLW1LeTNJY0IyMDFmeGlvVXBhQmlEbmlWVWN2Rmp2SXhseWs5NTBTZl9JNjFvNjlzZmZ3NkRDQ0tnVlpmd3Y2R0JHMFFTM3BtMWNvY1FTRHlvUGhlZ0lfaXEtTWxjZUVvLTRRQUh2OHNBRHdFUFhkUdIBuwFBVV95cUxOWW9feEVRSWJyUi1Ic2dNN3FYT0dPNWd6bkJQQ2JhR3FfU3lrVEpQR2p2eVFpdlA5ME00b3BnbWRucWNvcVU3Q0JDclhpVUdaX1RBc3VLR3FzMmJmMXdMZWJWM0E1WGFCa2x0MXY4aGRpUEN0RHdnU0M2eFI2Ykl5Y2hLMk56dnkwT0FLZEFjSk1yWktydEpzNzFZV01LZUxMYmNNVnNmUXNnQjM0SDFHY1ladnU3SjdteTJV?oc=5"
+        }
+      ],
+      "query": "inmunodeficiencia felina"
+    },
+    {
+      "id": "98b6ba2bbdcf",
+      "title": "Dos mujeres detenidas por maltrato animal: habrían dejado caer de cabeza a una perrita - Teletrece",
+      "published": "2026-12-06T21:30:59+00:00",
+      "summary": "Dos mujeres detenidas por maltrato animal: habrían dejado caer de cabeza a una perrita&nbsp;&nbsp;Teletrece",
+      "sources": [
+        {
+          "name": "Teletrece",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaUE4RE9yb0N4cFlSVTFZeTNoNzJNTGpZRWFmVGNhUFhnYWNhSkJtXzVTX3A2Z3Z5VXVaT0FDRlVBR1BzR01rTzctcHRPWXh3dzZ2bU9zNDFRXzdvdGRzRWlCNGFGTlFQVGZYa1lmRWdoYmJJR0VFUGJMd213ODFYQjhOZ0hhQnNwTWlHS3VmOE8zVklEZlNGWVBWaHg3azdxaWJBaXhYcWJvdjNFcGJpcW1aR2F6UUt2Q0syQ2pUem50SEU?oc=5"
+        }
+      ],
+      "query": "inmunodeficiencia felina"
     },
     {
       "id": "fd44a7a5ab58",
@@ -220,787 +792,709 @@
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1B3SEw1NklnU1VGRFdIdm9NNmxkN3htWEw4Z0pjb0otbE9hZlRmMDgySmxGd3c4UkZmVk9mMnE4SDNKbi1qQTRkZ0RYeVhHN29aR2k4SnVVRE4xWXk5dGdkUGM0clp4b0hkcnQzRV9sNDdQeFFLQ1VLaDFldTJUX2lqVFVSN1lINnJ3TFNnOVM3UVE4VFRsdTlIWENCM2t6RGc?oc=5"
         }
       ],
-      "query": "tensión baja"
+      "query": "insuficiencia cardiaca congestiva"
     },
     {
-      "id": "2003d5fa472b",
-      "title": "Después de un ingreso por insuficiencia cardiaca: las primeras semanas en casa - CardioTeca",
-      "published": "2026-12-05T07:44:00+00:00",
-      "summary": "Después de un ingreso por insuficiencia cardiaca: las primeras semanas en casa&nbsp;&nbsp;CardioTeca",
+      "id": "7f7c3189e7e5",
+      "title": "Menos músculo = alerta de demencia - El Mostrador",
+      "published": "2026-12-03T21:03:28+00:00",
+      "summary": "Menos músculo = alerta de demencia&nbsp;&nbsp;El Mostrador",
       "sources": [
         {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOUxiaDdkQjV3bjRVYUpYa1hzZHN6SkxqSm1FM212QndMbWhfUE1ySU5Gc3JQeFZOc0lrdXpDZDJUdS16ZW1aWEQ2dW5FQ1Z5RW9idUpUQzczaGM5N2pDWW9BTHZSN3M2eU1XQmEtTk02b3lyT3VxWXNQRnkxelloaXNwSXp4cHpoc2VYUHpLdnhIUDNHc3NuYWV3?oc=5"
+          "name": "El Mostrador",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb2FDZ1BWekhqTFlsakdOQXNvWV9VMmRla0tzZ2NZeXUyYUtKUXpfblE2LVU4U28yYm1jTnhBdGhkbUg0UVctdjV2ek5zQjZvZ2d2eXZsWEszSzA4U0RhRC02MmFjRmc4dzdvd0w5dklsdnJpdXBkUmJXR0prWTJUUEk5cGx1QV9kTDFpdkN3NA?oc=5"
         }
       ],
-      "query": "tensión baja"
+      "query": "insuficiencia cardiaca congestiva"
     },
     {
-      "id": "e808d5854120",
-      "title": "Horóscopo de hoy sábado 5 de diciembre - Diario Inforama - Catamarca",
-      "published": "2026-12-05T03:30:42+00:00",
-      "summary": "Horóscopo de hoy sábado 5 de diciembre&nbsp;&nbsp;Diario Inforama - Catamarca",
+      "id": "a5b2a40d7e4d",
+      "title": "Especialistas abogan por la prevención conjunta frente al síndrome cardio-reno-metabólico y las barreras socioeconómicas - Noticias24hrs.com.ve",
+      "published": "2026-12-08T00:58:37+00:00",
+      "summary": "Especialistas abogan por la prevención conjunta frente al síndrome cardio-reno-metabólico y las barreras socioeconómicas&nbsp;&nbsp;Noticias24hrs.com.ve",
       "sources": [
         {
-          "name": "Diario Inforama - Catamarca",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTFNqcjNkb3I3SllzT0tqZXljakNFRFFpQmt5eEhYZnJkTWxaSFh4VEYxUEhIeVVFZlRlNmJlaFNOZTV0UEdKTUFJSDlJaF9YTUFmNkRCMXhRNFRRcVM4Qm4tZ1N3Uk9LM1lrSGpoNzBKVzdTMDlWVzBaOWJHQl9JazVNSXFPSFNybGc?oc=5"
+          "name": "Noticias24hrs.com.ve",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMmVwTFhtQ05YSjg0ZTdUX0t5UENXa3BpS215UHVXR0wyd3dzWnV1OGZjSnRqQ0NIekVpa0FaYWhFeHdhZ1hSNTlmZ1VQMnVCcWN5QktTYjBBeUM5V0NmV1dDMWd3cWV5eTFGenJJanZ3ZHdrUDFPMXJzbnNFVEJZbF8zaWpMSkl1ODJtSmF6QUFWWllQN2VLTmV3SHhrZ2VtWlVIbm5UcWdsMmVxT2pfT0s0T1hHdVR4LTg5T0RfSzlfYVh3NC1jTkdmTERjR1lRUWZQREJBTnlMQWwxalVkaDJVRE8zdkNzeGc?oc=5"
         }
       ],
-      "query": "tensión baja"
+      "query": "insuficiencia cardíaca"
     },
     {
-      "id": "ff43930dfffe",
-      "title": "Astrología. Horóscopo de hoy: descubre qué te depara el universo este viernes 4 de diciembre de 2026 - La Voz del Interior",
-      "published": "2026-12-04T04:01:43+00:00",
-      "summary": "Astrología. Horóscopo de hoy: descubre qué te depara el universo este viernes 4 de diciembre de 2026&nbsp;&nbsp;La Voz del Interior",
+      "id": "5ac419f83f6e",
+      "title": "La investigación que busca descubrir en Albacete qué ocurre antes de que el corazón empiece a fallar - El Digital de Albacete",
+      "published": "2026-12-07T21:07:21+00:00",
+      "summary": "La investigación que busca descubrir en Albacete qué ocurre antes de que el corazón empiece a fallar&nbsp;&nbsp;El Digital de Albacete",
       "sources": [
         {
-          "name": "La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYjk1dEdycFQ2OGxYWHNDSjl1U0h3ZnhLd2JSVVU1cHBvXzZpaGNqS2M3anpBcVk0M3N1RE9UdWN2aHhCSm1SbnRod3lST21sNzBuMU1qWWdLSGRzbk1DM0thMmFLdEtEbTJXUVl5cFRpbkZnSXFLUW5XbGVuaHNtaTYzZF95OEZvRFp3aGhCUE52LWNDRUg3TzB4MzJDYjVCaGptbVEwMTBuSHRaVlA5SUpB?oc=5"
+          "name": "El Digital de Albacete",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaEJJRHJwdGFGTUlhWWZoS2Z3ZzJkU1dRTWRTQWpNelltNFg2elg3OHF6MUJ5TXZzd1pDUDlLTjNTV292QktNaGFtMlV0VnJIdUNNZ3BqdDR2aUxwOVo5NnI1TXIzcXZPbXpTRDdkNlFqSV9YVkowblFDNy1hdndQdURaUjJmcmE3aldZT0wwd0ZuUTNZa0t5b2MwWF9TT2tNLVAwTklyS3pEdmltc1cxdWlGZjYtZHJidkdoRGZKdndpdmN1VFdpU2Z5LTZxZklpZnRnaUVxdGV4d0JwdDZoVXFR?oc=5"
         }
       ],
-      "query": "tensión baja"
+      "query": "insuficiencia cardíaca"
     },
     {
-      "id": "204457e5edb8",
-      "title": "Ana María Escobar, superdonante leonesa: \"Donar sangre es el mejor acto de amor que se puede hacer por otra persona\" - Diario de León",
-      "published": "2026-12-03T13:16:34+00:00",
-      "summary": "Ana María Escobar, superdonante leonesa: \"Donar sangre es el mejor acto de amor que se puede hacer por otra persona\"&nbsp;&nbsp;Diario de León",
+      "id": "d6153bf5a5c8",
+      "title": "Expertos alertan sobre riesgos de enfermedades cardíacas, renales y metabólicas - Noticias Telemicro",
+      "published": "2026-12-07T20:10:11+00:00",
+      "summary": "Expertos alertan sobre riesgos de enfermedades cardíacas, renales y metabólicas&nbsp;&nbsp;Noticias Telemicro",
       "sources": [
         {
-          "name": "Diario de León",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUdGWEY3TzNwVkpwMW5OMGw1cDJFRUt5ZXRDTjFxTElpbHVaY19sMnF3b2pEVGlBM2RCOExkcmhXSmtrVDB0dmk4UTVOY0RPb2NzRkxIaGd6OXdCZEQtTTFEbU1LNmN4YlhWcmRiNjVHNFBXYmtvd2JKUTFBcFpZVHl0VjR5QXl0aGJzT0VlUFJTSmx6ZHpBVdIBngFBVV95cUxPT29ZX2lONXFUOXZya01vQ3dRbFBlVWhTSzhpc3ZQVmF1eVBFSVVGN0ZHQmJhQVg3Ulhib1JuSWYtWkNLWlBUYU9XVVU0TFljbmxqMHEtbXhKUS1uYkVhYUt2c0MxdWFMckszdFZEeklZUGJfZW83N3RKVjFBcG92TG5ROGhXRlZZRjR5ZWNPRkFWYm5QaE9fXzM3Q2pjQQ?oc=5"
+          "name": "Noticias Telemicro",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaVU5WC02SWc2SzFJamFOc2ZMUEF2ck9RWXN6elVnTU5rS0cySUwyWUctVGFwTHpZNmVpREY3ZFBHV0hPU3JfbEMzZmZ4ZlNONkV5V3lQTWJKVUU2U1VjbzM0bFMwTlZQbnlkdTBfOEYyclNQZnZMX2tTQmc5dWRzeE9zNjJGMnJ1bmVTaDFweWFXOTBCVi1HbUljRmFQNHVvZWFaaQ?oc=5"
         }
       ],
-      "query": "tensión baja"
+      "query": "insuficiencia cardíaca"
     },
     {
-      "id": "d770f966cda3",
-      "title": "Lara Álvarez, presentadora, 40 años: “Cuanto mejor estéticamente me ha visto la gente, más débil he estado yo físicamente” - La Vanguardia",
-      "published": "2026-12-01T18:30:00+00:00",
-      "summary": "Lara Álvarez, presentadora, 40 años: “Cuanto mejor estéticamente me ha visto la gente, más débil he estado yo físicamente”&nbsp;&nbsp;La Vanguardia",
+      "id": "01359988b811",
+      "title": "Cada vez más complicado su cuadro clínico - Fundación Nacional para la Cultura Popular",
+      "published": "2026-12-07T18:47:36+00:00",
+      "summary": "Cada vez más complicado su cuadro clínico&nbsp;&nbsp;Fundación Nacional para la Cultura Popular",
       "sources": [
         {
-          "name": "La Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdE5vTzNEdEozUjRNWC11M3h1Rll2RERINWd0OFN4eGpEQ2tXbXZZcHlzT2s1a1dXWlZWN2hsSHFDREZYbHp6NG9xWlNDLVdXVGxNUkxBNXpJR0hIZThERzA5VDNneUdJTnhOUTZmMlJLV1FSUjZ1bzRKWGFTTDlYWjZDSjgydDRZUnRnZ2tCTkFMNks5MkxSU2RFdWVUOEVaZEZYcHRfeTM2R3h0bGR6SGFhMExWYVF0d2N3RU93NkVtUlBZd3Q3UUJPcW9LMmtvVXdKRzNuSjQ1aHp5TE5fM2pVWWZhNG52THE3UNIB8gFBVV95cUxOamJaSlpWaEFBeldCYmc3cTFMblJHSW9wLVZtRklrZ1hoZ0dzdlJfSGQ5M2JiTTBpSEd5WUdldzI2MndXNHZXYzhGa1NGUl9tY2xoVUhQR2NmdEpIYThHZnBoS2stdFlPOEYtWTlEcXZRQ3ZBY2VzS2F3bXRiOEtkVlBOTTZ1VXNXMlRYNF9wZzBRS011MkMxc1lzdjZFeVd1UGpxbXNvMVNpeGFBVFA5NXNrdG8zb2MyeUp5d1dYMFl4TUhDQzN6emdVZElzYUtsUVdUYmVWanhWeEc5dXY3VWJ5aWUtOHlxdHE4dGRoTHVOZw?oc=5"
+          "name": "Fundación Nacional para la Cultura Popular",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42NTN4MWRleDBBNnZLLXdJR3RkV09ZU2R5QXpCVjRfV3lqVXdZRFZhLU1wQ1o4b1lwY2RKQTZPNWdaNzdoMVNHS0d6ckxudEtDbXlxOERxejJTVjRKeEVWdU15WFAxcGcyejFuemI5NFZUNm9kUk8w?oc=5"
         }
       ],
-      "query": "tensión baja"
+      "query": "insuficiencia cardíaca"
     },
     {
-      "id": "8ff26831616a",
-      "title": "Joven fue operada de un tumor que tenía pelo, dientes y ojo: qué es el teratoma y cómo se desarrolla - Teletrece",
-      "published": "2026-12-02T22:04:42+00:00",
-      "summary": "Joven fue operada de un tumor que tenía pelo, dientes y ojo: qué es el teratoma y cómo se desarrolla&nbsp;&nbsp;Teletrece",
+      "id": "629bc68325a9",
+      "title": "Los fármacos para la insuficiencia cardíaca también podrían mejorar la función de las válvulas cardíacas - Salud a Diario",
+      "published": "2026-12-07T16:56:11+00:00",
+      "summary": "Los fármacos para la insuficiencia cardíaca también podrían mejorar la función de las válvulas cardíacas&nbsp;&nbsp;Salud a Diario",
       "sources": [
         {
-          "name": "Teletrece",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkJteURUdzk3bUh6dmZTbjFObkVWSDVjX2t2UG5uWXc2Nmo5SHlURnFqeDJ3NzVfOEFBTGVlQkI0RlBib0hWSGlvdmM3S1MxOUV3a3JuZ0N1NHdJazJNZWk3WkgwVUNtRVhHRThEREd0OU12NkNaQnJwNTJLekRKbkVqU0lUSDRCckVHRUN3cEs1cHd6TklfOEdrVTJoVk5jbFRvRUVNM1lsWFNodS1kbm9MMzQ1SmxCTk1oWENlaw?oc=5"
+          "name": "Salud a Diario",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSWRVbGdUT3poVmZGOVk5Z2tZU3AwTGR1eW5UemdzY01lejZXVGxjWXROeEhXUnBKNjhMN3VKME91S1BfM2N3NFpsci1wcFNTYlhRamNHTl9xRGVrMmt3R1BZYmxZTHFYMjY2YUZ3ZHpsZmhocS10NV92RHlBbU5sLXpUcnVrODNmLWxfbkZZTUhZSW0wVXZyTk01Rkt3VUI5N3ZGTjdLckJmZk03VzJuejBHV0pwYmZWeVlEVjdTeVk1T2Flb1BqVy1sMWR5NTlQSmV6VEcycjRWMU10dmIySw?oc=5"
         }
       ],
-      "query": "teratoma quístico"
+      "query": "insuficiencia cardíaca"
     },
     {
-      "id": "042a2513f56e",
-      "title": "\"Es más frecuente entre los 20 y 40 años\": el desconocido tumor que puede tener pelo y dientes - 24horas",
-      "published": "2026-12-02T15:26:00+00:00",
-      "summary": "\"Es más frecuente entre los 20 y 40 años\": el desconocido tumor que puede tener pelo y dientes&nbsp;&nbsp;24horas",
+      "id": "4fed00818fd1",
+      "title": "Síndrome cardio-reno-metabólico: prevención y factores de riesgo - EFE Comunica",
+      "published": "2026-12-07T16:33:21+00:00",
+      "summary": "Síndrome cardio-reno-metabólico: prevención y factores de riesgo&nbsp;&nbsp;EFE Comunica",
       "sources": [
         {
-          "name": "24horas",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDlwMjhDVEVkMU9zcl96N3NUZW5FN1hWMnFpUXBjOWE2ZXhCYklEQWNJYnF4Z1pxQVRUYUxGbjVBTk5XSVVNVGY1MnpTRGNRdlhTeTlMVUxORmZPWHNrUmxNUHZibGZRV1lKNEdoZFpwOUpPUHJ3emZUdk1la2hta3JNckYtcVUxVDI4d1JKeVUxbk3SAZgBQVVfeXFMT25BQVBoa0dwaVE4NDdWR3VPdUo4alpoT2E2U3EyZUZHOUgtRTcwbnlnTFMxTU40akJTdG5GSDh0YzRabmNCY0RRVHpfM3hQVkwzc05TMHJaR1NiTkpVTTFHblFNdnJXeHc5VXR4bE9VWERDN0dOUDJwTVNFUkRLYlV1Nkd0LWVIUTQ0Y0k0bkFvTmNMcHdCSUc?oc=5"
+          "name": "EFE Comunica",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONkdFODU2Si1TSEpmSnlNTW1jLXdBTUpld2oxS3RlYUhGb3p3Q1Y2WlN1RFc4aXd2dldSTE9Tc2xIMHYwZkdqS2YzckJ0d1JjbmxvNkxiTEo5RUV4QlRsYklyUkE2TWNFOHlpbVhJWURBUHFESzhTUWcyOU9vS1V4U29TWTJMaEt4amJXd2ZBWHlnWW1abGM5eVhIVQ?oc=5"
         }
       ],
-      "query": "teratoma quístico"
+      "query": "insuficiencia cardíaca"
     },
     {
-      "id": "28584f90999a",
-      "title": "Dos jóvenes trataron de huir de la Policía y tenían estupefacientes en su poder - Bariloche2000",
-      "published": "2026-12-07T10:52:34+00:00",
-      "summary": "Dos jóvenes trataron de huir de la Policía y tenían estupefacientes en su poder&nbsp;&nbsp;Bariloche2000",
+      "id": "1144399d5ab3",
+      "title": "El Hospital San Pedro de Alcántara de Cáceres crea una unidad especializada en amiloidosis cardíaca - Radio Interior",
+      "published": "2026-12-07T14:09:00+00:00",
+      "summary": "El Hospital San Pedro de Alcántara de Cáceres crea una unidad especializada en amiloidosis cardíaca&nbsp;&nbsp;Radio Interior",
       "sources": [
         {
-          "name": "Bariloche2000",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQUpjclZhYks5TXZvank3dDI4RXNCVS1feDI5YV9rZmVYRkRQbnVQcmotS2VSdnNTTVFvUzBpSlR3cG5idk5DMEtWUlR6akVLTTVBRVlEdl9ySXd0ZGYzbXpuMmVUQ3EwRlhLNTVMNXA4ckR6QnZCQmx2bnVHRV9JMGZMZzE5YWNjQzYwTzBZanFMcUliN3gtVFJ4SUpKTF9JTWRQRm43NDZBTk91NFZkV25sTzdjQldRb25yRE1QT2UxU0tMWFJjR1Z1UUc4MXdhOE9jUzZkRW1HSS1vRlFOYWJpONIB6AFBVV95cUxObHEwVTNia2hkT05oeU4yNVY1VDU5bnc0UjdxYUNESlZzUHJDcWg4dURRRVNack9adjhKd25WLTRqUi10ZVJEckJ1cnVvb1RxVjN2VnFlQWdGU0pFc1I3S1dPQzZqdGs1aWx6Wi1CSXRDZTc4eURUaEgzOE1nLVp4eElmNXJOMzdZc0lNajVJN1F4M0ZHVmZ5UXl1RHpiaFQ5NDUwUDJpY3ZyYkZLY1h2bnVtSnI2dGhKa1Zkd2M2WUs2UHFzaVdTSldQVlJ0LUlRUV9wbGZabTNzLXMwcVd1TVdJT0hpZVF6?oc=5"
+          "name": "Radio Interior",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQUdZUUl1WkdTZEV0NDNLUFowR0l3aGRsaUdVQ0RwLS12dnZlWEdvNUNVUDc3THVycFNRVC0zS3hmUnNMMEtJNy1rU3A4ZzJrUXY0c1p1QTUxWWVNa2otRnpNT1VXNnZiT0xJR0ZXYUtZN1VNTWltUnBhYlhaaHBWRXRVaC10STBRd1NuWTBwQjdXVlVmNjNDUEYtSVpnbzRMcG5FTi1BTU4xcWo5WGdNd0ZXMEVjS3lBeHViVk5yd1Y4REI3Vkh5MDgzNTZ4d3lxY0JHMmlLX2Y?oc=5"
         }
       ],
-      "query": "toxicomanía"
+      "query": "insuficiencia cardíaca"
     },
     {
-      "id": "0afc6558f0df",
-      "title": "Dos kioscos de drogas desarticulados en Roca: secuestraron cocaína, marihuana y elementos para fraccionar - Diario Río Negro",
-      "published": "2026-12-06T20:53:20+00:00",
-      "summary": "Dos kioscos de drogas desarticulados en Roca: secuestraron cocaína, marihuana y elementos para fraccionar&nbsp;&nbsp;Diario Río Negro",
+      "id": "1b48a7b83450",
+      "title": "El Hospital San Pedro de Alcántara de Cáceres pone en marcha una Unidad de Amiloidosis Cardíaca para mejorar el diagnóstico precoz y la atención a los pacientes - Junta de Extremadura",
+      "published": "2026-12-07T10:47:00+00:00",
+      "summary": "El Hospital San Pedro de Alcántara de Cáceres pone en marcha una Unidad de Amiloidosis Cardíaca para mejorar el diagnóstico precoz y la atención a los pacientes&nbsp;&nbsp;Junta de Extremadura",
       "sources": [
         {
-          "name": "Diario Río Negro",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQODRBM0JtTDVROGJNYmxueS1CVXNTV3ROeW5WdEJ5cTgtZHhaVkNOd2tZZGM0ZGpJNUl4elYyY1o3VlY2VnhnVmZiT2NXenptam5IeWhxSG16RlJwM0JESVhvV0xfYmYzV2pNdXZacDJFNVdOY0RLUGkzc0xBanVNUFFNampPa0RzQmdSUXM5eWM5aFU3VnQwcVllNUx4M2kwaF93bHI3THZHUWJTbTJLeE03MVdGanNPNHlUV3pVQlZwQ0pLUFBaOGFHeVEydnBWVlRkeEI1MGZuY0NtcGljNmw5emg5QQ?oc=5"
+          "name": "Junta de Extremadura",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbzgxdTBkRFJsWlJjRXdjcjV6UHNROGtwbVpCOGdDcUExdGdVeWdWZHlZeUh0X0dFV19UMVROcGFwbHNQWWtjZVBLeVpvQXNiSXp2Z2MxQ0M4bjFyNkVvYjE4RWlVZVRZTHB5RnNwLW42WGRYMk9Ud3lIaGdPVzJibFpJcEx0THVQbWVnenRWa2lVMTJ1UWJSeGFyeGxoNWtpTDlrbEhJeG5nLXpidTJiZWR4eDRjODEtU040VGtKWUR3ZHljaURRWEFQUU9NVVpvNUxaQWNHSXpWbndEWlBBU3lWakdoYnBWcGxwTmlDZHJ4YUc4NFZ1dHNYa1Q3YmxZTnFYanFpdHI4bXNiOUI4eHNNbV9qNlVRRlZsR1Fxdw?oc=5"
         }
       ],
-      "query": "toxicomanía"
+      "query": "insuficiencia cardíaca"
     },
     {
-      "id": "300cfe32aa4e",
-      "title": "Toxicomanía realizó controles simultáneos en rutas y localidades - 7 en punto",
-      "published": "2026-12-06T12:05:44+00:00",
-      "summary": "Toxicomanía realizó controles simultáneos en rutas y localidades&nbsp;&nbsp;7 en punto",
+      "id": "6fb06d1afbe1",
+      "title": "Fibrilación auricular: hacer el ejercicio reduce ayuda a reducir esta arritmia cardíaca - Infosalus",
+      "published": "2026-12-07T07:29:51+00:00",
+      "summary": "Fibrilación auricular: hacer el ejercicio reduce ayuda a reducir esta arritmia cardíaca&nbsp;&nbsp;Infosalus",
       "sources": [
         {
-          "name": "7 en punto",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdrS2IySHc1QWRkS043QllKeE4za0dhcGdpblpTZ3I0THprdVdpZWxJNFFXVlZUbFMyWUN2Vy0yamgyVS1yREhfOEpwWTJFd1dBZG10V3MxbTNGc1NnSnQ0YlhsbjFPZGk3TXZwXzdVQTJTZU9qNmp1VGN3T29HSFJTZndadW9rb3E5bXdjMVNGVHJkOWs0S1RrQ0NnVnRGOFZtUk1xcEtDd00ya0dsVkZtZXFUOTDSAbwBQVVfeXFMTm1rdFFaVG9zcE9PMDlaVVA2RjduSUYtTllTTmUzTTRwa2p5ZFJWaVFyWUdmT3RYb09JdUlQdnhKdHV0dFN4X0dLMWxDa0hRMW91bHJfdGhxVHhOQkpiSF9xLVVGYVlLandMS1JIUlNTUE1hWU9lVk5RY0QwRHBNQlNUMzZCTGtGdi1id1dINFBrNGsxLU1KaGJJWFQyXzZGTVB4V0x1WXpaMVFtU3ZYMXFmMy14QzRtWUJGVjI?oc=5"
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUHpBWnkxV25taDhkNUVFNzZlN0tIcmlhMlY3OFFKbFhKY2NYMk96bTdvUnBMNXRMWHhYdTgydWxRc3JOaUVsODB2cmVEdFBhSHFRS1VLSlNUQ3J1YWNlT2pfYTBNZDNpU1NYUWRCZzJiVklpdDNDYjZ2OE1pMGdIaVppUnNkUE1zVVNfS1pENk83emZjQlFqQVk4X1NTVzhNX2M5V2tfbTZLeEZRbkpKQ3VjbWdsZjVSTzM4TGtvVjVqZFlyOFZIYjF6cHNvdHZxRWtfU0UtdGc?oc=5"
         }
       ],
-      "query": "toxicomanía"
+      "query": "insuficiencia cardíaca"
     },
     {
-      "id": "8bb9cb7177ec",
-      "title": "Detuvieron a un joven tras seis allanamientos en zona norte - Todo Noticias Roca",
-      "published": "2026-12-05T18:57:00+00:00",
-      "summary": "Detuvieron a un joven tras seis allanamientos en zona norte&nbsp;&nbsp;Todo Noticias Roca",
+      "id": "95c2f9075552",
+      "title": "Un modelo de IA predice el riesgo de enfermedad usando únicamente la forma del cuerpo - La Región",
+      "published": "2026-12-07T01:30:00+00:00",
+      "summary": "Un modelo de IA predice el riesgo de enfermedad usando únicamente la forma del cuerpo&nbsp;&nbsp;La Región",
       "sources": [
         {
-          "name": "Todo Noticias Roca",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTkt5YTExd3BDSW4wMy02aVBDQ3QxM2p6d0ZCZ2VqdHB2RFBTSGZLWkRTb3dTYmVpODZERk9lMVgxU2hWdzVzRi1rcjRtTkxvaWtQRUtybXBhb1EycHpHbDMtMjlxQWFIa1NTcERjeWFtY2xaQmVCVTNGaVI5MTlta2tERHdCNzJ6SVdJQzczdGc5dkh0Z2JwNURvWHVsci1aVFNsbFF6N2dHcVU?oc=5"
+          "name": "La Región",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaHgzN1poUmNRN08zcDdaRk5MSy1CeFhnM3JhS05fc3ktczg2bXQ0R2lxb19TdzNWRm5sRVFjWTlnWkQ1WUpNeGluUTlmOG1VYlVPWkF3WHVCbHNJNGRlQmpJUHlhZmRWak9rbEt1QUtSck5IOUFRNlN6NE0wNlhvNjNKUjZ3dGdTYy1Pand1ZzVJbzRoTjk0?oc=5"
         }
       ],
-      "query": "toxicomanía"
+      "query": "insuficiencia cardíaca"
     },
     {
-      "id": "81ffdbe15e06",
-      "title": "Detuvieron a un joven tras seis allanamientos por el tiroteo en la zona norte de Roca - Diario Río Negro",
-      "published": "2026-12-05T18:06:19+00:00",
-      "summary": "Detuvieron a un joven tras seis allanamientos por el tiroteo en la zona norte de Roca&nbsp;&nbsp;Diario Río Negro",
+      "id": "78de7e2d3178",
+      "title": "Tipos de cambio, tipo de cambio USD/VND hoy, 8 de diciembre: El dólar estadounidense bajó ligeramente tras alcanzar su nivel más alto en 21 meses. - Vietnam.vn",
+      "published": "2026-12-08T01:41:14+00:00",
+      "summary": "Tipos de cambio, tipo de cambio USD/VND hoy, 8 de diciembre: El dólar estadounidense bajó ligeramente tras alcanzar su nivel más alto en 21 meses.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Diario Río Negro",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeWtyQ1VXRVNBdEJsSkVlZzU2TkkzNXJvelNEamg5TnJBTDdvMEJOMWhBNlNsM3FUOVpYREM4RmhwaFhrc2Z2OUxqSk1SdEdtQjFQdDVjYjgtT0dYTzZNZjhXWUpiLWE1X1hEMmQ3RlU4U3EydENvQ0ozeEstT3FEZ0h2SGh2cGNZbnR5LWRMOTcxTXUxcXBhNDA4M3hVQWZPYW9NU011U21XeFFDdm9EUDFiVUwwZEhOWXpqdlhVWnM0ZFdqRkRRR2F30gHSAUFVX3lxTE1fYUN3M1ZLTFhSek84cmFuT2RNdGlsaVg2UnBTZEZjRjlsS1UzMjRMQU1uTm16LWFhcWpmVTUtOE04MFEwUGZDcEg0Z1Vsd0J4bE1HcWl0U2dSc2Y3R1l4V0M2U1FNN09aOXpmWXVhWnE2VkJzZ0ZQd0s2SXhvekIyNHFxb1ZUWHUySG5fdTJIMVR1d280dGVQcmJHZ1hvV2JnZjBUZm5ka29xei1kekRwOUFZdWRWUG42NzZjZ2JBOE85UHh2TFFvZFd4RHAtVVNfZw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnkzTEhUdkkzUks4NU5YX3JNdHZ1UTJJV004VnI1RS1uQVg1dzlrUDRKbUFTLTBRYjdScEtxbFhueno1dDVhN21EYmxKMHgyNlhDeEpnV0YyaWswZmx4UURjLVo5MUxWeG14TENKUGpSZ2Fpd1BSV3NaSXFfbXd3a2I3SXp1N2h1VURkR2pVVlltUnp0a2ZwdzhhdzVzemlLVndrYmZqN08wd3kyNzRwdXAtS0ZWNjBhMTVBT0dodFluUVU0RE8w?oc=5"
         }
       ],
-      "query": "toxicomanía"
+      "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "a81d3bdc2a03",
-      "title": "La Unidad Regional III intensifica la prevención en seis barrios de Bariloche - Bariloche2000",
-      "published": "2026-12-04T11:56:30+00:00",
-      "summary": "La Unidad Regional III intensifica la prevención en seis barrios de Bariloche&nbsp;&nbsp;Bariloche2000",
+      "id": "5318ece95f25",
+      "title": "Muere James T. Russell, el físico que sentó las bases del CD y el almacenamiento óptico digital - Zonamovilidad.es",
+      "published": "2026-12-07T09:30:00+00:00",
+      "summary": "Muere James T. Russell, el físico que sentó las bases del CD y el almacenamiento óptico digital&nbsp;&nbsp;Zonamovilidad.es",
       "sources": [
         {
-          "name": "Bariloche2000",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY1g3SWRUNHU3a1otbFN2UTdyLXRaYVRaUDg3V2t0aXJGNVlGNlhyblpzVDU2YnpMVkNoRHZpVzlmLVhrX1NoR0FYanlLWTN3SkEwQkRmX1dwMHNhcWh1R1gxWlo0YURFT290M3pEaGllZ0twYmp5MU1faVhGV1BkWFhiTzU3eVF1emViVU1YZ2s4aFVNV1c5ekhqY0NaMnlHWklaRFh1NUFlQ2FBWHM4RFZuMDNEMjBPR01lN2JrM1h3ck9DSF9PTnJNUjctM2EzZ0NqTTVsTnBMbktRWUFJctIB5gFBVV95cUxNckNaLVY2THN4WWh5d0x6TmM1SVMyNDdDYjRtWU03MmFOcU93OEVrN29WQ3E2YUlsTDhXeDRLNFVJMm5MV294elRFVlFMeTRVTlJlLVlHWm44TjRFSktBUHRuM3RoQVpIODZOU1BtMXE0eGFVWEM2NWNwWFRob1l3NkNRT09EM2hFWWpHRVVwcGJ4MFhWa2ZPTmRlYk9salNYZEJwWDFOY3E2MVhzX3FaWVhLZG1iMDJWa0NHelMyNlh0WlliV1BuaDhmSmRlVHZMOW1fVGFUOWVxTHo5R3FJYXBkcEgxZw?oc=5"
+          "name": "Zonamovilidad.es",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZWpqYy1lVHhxNXBuNFVtOVpIbXJlYjQ2RmNfRy10aUxST3pTUzVkUlBSNXFBcnJkd0lmMVYxVl9tQ0RaRE5lZjlVRTZTQU1UUnBKYmNES1lIVkxvMDNDMUE1eU5fOXZnRkZOMWtObmRieEx4R0FjaVowUEFsdU0xdHVJWmg2dUxtUEpHN0VVN3g4U1NUaWhCNXFFMDM3Ym9pVVpudQ?oc=5"
         }
       ],
-      "query": "toxicomanía"
+      "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "e5437b72ba5c",
-      "title": "Río Negro cerró en Cipolletti el ciclo de formación en narcotráfico con especialistas de Colombia - LM Cipolletti",
-      "published": "2026-12-04T10:52:00+00:00",
-      "summary": "Río Negro cerró en Cipolletti el ciclo de formación en narcotráfico con especialistas de Colombia&nbsp;&nbsp;LM Cipolletti",
+      "id": "e427f4c2b412",
+      "title": "Tipos de cambio, tipo de cambio USD/VND hoy, 7 de diciembre: El dólar estadounidense aún mantiene su dominio en el mercado internacional a pesar de esto. - Vietnam.vn",
+      "published": "2026-12-07T03:23:01+00:00",
+      "summary": "Tipos de cambio, tipo de cambio USD/VND hoy, 7 de diciembre: El dólar estadounidense aún mantiene su dominio en el mercado internacional a pesar de esto.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "LM Cipolletti",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMmxRZ1ZyRWZqT1Z3TnBvbkZOUnhyZnd6MnpLMGlzMU9DQzFxQ2tEY19sc3NYS1VVeUVLQThYeEpVUVVCVzllYkR1ZFJtQUozclo5X1NPN0psa2ZmNmxuUU1BUWl5RzFybVRSTDVLbmQzemtyWWtqOC1QSzE2bk8yQzdxUURKcV9MM0dETlFnWVZKWF9ENk1UQnRKQ1o2NTVDRk1UWTJwekI3aVZVaEx0ZjN3d3JBX0I2c0dfTUJzTkZHRDRlelpDYzZR0gHPAUFVX3lxTFBsWGUxdTJfeF8wODg1bGJ2WHlpaWF5d0xQOEs0Q3FIV3JHdi1aVmlqdXFBUUY4bHBtLU91UTF4UTJ5OTBTMk55UEpQbzVoSzNfZ1BvVk80dFQtdVExUW5VU0p2VHNlalRZdm1jVWRfUGxBQVBNbWhILWZVM3F5UUhrWmRHQUJlR2d5SThxblBqb2JDV3B3MUJpemZCME5UalFEcEZzSWdFVUM3aFhkMHlObU5TUzZFN0ExWVY2ZTVCZTE5U0I5SDFTSTYtb2RlNA?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQnNsTnlHLU5MY1RUOGlzUHcxbWFpQ3lVTkZDLWkwWlRJeExXbEpEU0MtMDBIRlFPSTlKc1NwdkIwYnNsVTFxYmpUQVk0bzBEUF83REluUWFQWFFBUGdxSjk4N3J3c0w5cURVMm51UVlHa0VhVklUbGtOS3ZieUNEeVA4czRZVk8xalM0UUt5RUl6NGk2azQ1QlRHaHBxcmp6cUR3Y2VmTW05ZFJYV0VaRVNKYW1UX3hkYUVJcHNhSEdhWm00S3RuREZLOHFLRHc3MHZZSm5B?oc=5"
         }
       ],
-      "query": "toxicomanía"
+      "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "4bd20c5aa45e",
-      "title": "Allanamiento en Bariloche: secuestraron cocaína, más de $2,5 millones y dinero de cuatro monedas extranjeras - Diario Río Negro",
-      "published": "2026-12-02T13:19:25+00:00",
-      "summary": "Allanamiento en Bariloche: secuestraron cocaína, más de $2,5 millones y dinero de cuatro monedas extranjeras&nbsp;&nbsp;Diario Río Negro",
+      "id": "c3ea47df0e95",
+      "title": "Los 9 actores de “Cheers” que han muerto: causas de muerte - AhoraMismo.com",
+      "published": "2026-12-04T20:24:17+00:00",
+      "summary": "Los 9 actores de “Cheers” que han muerto: causas de muerte&nbsp;&nbsp;AhoraMismo.com",
       "sources": [
         {
-          "name": "Diario Río Negro",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPejNzNEhrMVRybWtOb2Q5bkJvMk1kVkZZMTNfMHpzZ3RpXzh6cVdxU2k4RVZ6aWI5ejVaWDB3eWtraDF1T1RlcFF0a1Jac3Q0dG1iQnozaEh6ODVHMmdnUzVIT0NtVmFLQU1sR3Z2Sm5xVXJBb3g0djV3cy1SQW1zWElPLXFXdTZrQVZweERUeFpBdjBvU2M1ZlF0ZERzenZ1TnM5NURZWExiX240cEJkYUNkQkNMdHhnZHZRSU5FcHZBdHRiZExuWEhJMTdNUDl6UjlHRFFnTy0xRXQ5bzR6ZmdmY1NDbVHSAe8BQVVfeXFMUElOaVNhZVhtcnBScDBOeDUteThNaWNpa0tZZkNGczF4ekw1VjhDeW5oclJiVUJjUUdjb3JLcHpaZXh6RjUxdnBScEdKaDg1TkFQOENRcV9IWjc0VDZuYWJnbXp5ZkE1MlRhMzgyVnhmckswRVhWTWFiWGNRME1DUDNFVW1aM2hzUURkeXd4blFDQ09nSXRrbkVHTkx1bmQzUGEyYXBXSFV4bFVmMDlCT1l2ODVNa1J4dGdlbFJ6eVR2Y29zaEdiR2Z4RnI3WXk1RWc4Ry1hQ2JrUjMxaDhiU25wOTFxNHNkLWlrOE5EcFU?oc=5"
+          "name": "AhoraMismo.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnhBV2k3WG5uN25ka1dTZUQ2bFM4UWZMRV9wU3NaYWkyNk9mRTRnYVNNN3hoSjIydWlGMzJPRHQ2aUZfQmp5bF9RbERlRTA0TWZFRzQ0WmFtcUtxQ2cwbFVjSUtoOUpKVGhYcXRueDZaUEFJQ2lyeGp0cGFYU3dNLTNCSDVwaExmaXhNb2RKZUVvelBVR2RTZ09JeFNjblU2RUdwdg?oc=5"
         }
       ],
-      "query": "toxicomanía"
+      "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "c634b3a95ccd",
-      "title": "Diez alimentos que pueden desencadenar dolor de cabeza y cuándo conviene evitarlos - La Nación",
-      "published": "2026-12-07T00:00:00+00:00",
-      "summary": "Diez alimentos que pueden desencadenar dolor de cabeza y cuándo conviene evitarlos&nbsp;&nbsp;La Nación",
+      "id": "b62b3b47eda2",
+      "title": "Insuficiencia cardíaca: los avances incluyen una detección más temprana y nuevas opciones de tratamiento, explica un experto de Mayo Clinic - Portal Red Salud",
+      "published": "2026-12-04T17:30:17+00:00",
+      "summary": "Insuficiencia cardíaca: los avances incluyen una detección más temprana y nuevas opciones de tratamiento, explica un experto de Mayo Clinic&nbsp;&nbsp;Portal Red Salud",
       "sources": [
         {
-          "name": "La Nación",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3RGR3dJNEJGMHZQWVBDeWVKUzhpdFVTaWY2WTNOX3NPUUNsRHdRUTF4RDU0eVBnamFPaW02eWZvUVdjb1lJWE9hM2h5dEYyNUVkVkZ2UWhORWJIV0JSa05XYmtwMDhGckN3Ti1xajBwUUhaSzlncjBiZ3VuOWhHSGdSLU1GRGVxN1JhWmlySUkxb1NtdDRDY2REblNaOVZkQXRpS3lreEJqYTZkTEdrTUU2QXNzNlJENU5OZnY4aWVBbDdMY0ZMTklsRFU?oc=5"
+          "name": "Portal Red Salud",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNc3RpcF85VTNUMlQ2aVB4R09HeUVyUzJWR2hqMURJWjM3M014WWF3Njkzc1RhU3ZnelZNZk5abVowWC03a2gtV18wM1FzV3U3UFgtRTd3V3RtNmRTQ1JxckprV3A4akFxYUNDRmFxdWl1cnBSYmYwYk5yRzBHWlNwUkg5QkNMcGUtTnIwdThGT0xLbFF2b1hkVmNVUHJoRjZ0THZFWm9CQTE1RnNhb0tFaklmaU1RWmI4OVhORC1WSklWZDBGSUYyR3FHOWRUQmFDZzFMcDI2bGRHZUhZaTdsSlRycUM4ZTUyM0Fxa0U5azF0UVNUZC1YY1BMTXdKNU5mWXdGSkV3?oc=5"
         }
       ],
-      "query": "trastorno de cefalea"
+      "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "edf709f9e1f2",
-      "title": "Mami, ¿y entonces yo qué soy? - Opinion Caribe",
-      "published": "2026-12-06T15:28:32+00:00",
-      "summary": "Mami, ¿y entonces yo qué soy?&nbsp;&nbsp;Opinion Caribe",
+      "id": "5014866bf121",
+      "title": "Tipos de cambio, tipo de cambio USD/VND hoy, 4 de diciembre: El atractivo del dólar estadounidense como activo refugio se ve reforzado. - شبكة تواصل الإخبارية",
+      "published": "2026-12-04T02:45:51+00:00",
+      "summary": "Tipos de cambio, tipo de cambio USD/VND hoy, 4 de diciembre: El atractivo del dólar estadounidense como activo refugio se ve reforzado.&nbsp;&nbsp;شبكة تواصل الإخبارية",
       "sources": [
         {
-          "name": "Opinion Caribe",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LWlhuaXVQYkZSYkltNmNnSHRDYVRzNXZoV2JUSFBQZlVDbDV0WVpabFFVcTA5enBuSUdndWdwekI2U2JfNVNnTHg5aEd1ZHBNWWJlVjN5NG45QlBkRjhtRnMxTUdBNjN6Vm9FTjdNaW9ncXRyZjlF?oc=5"
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZdTlOMklsS1lBQjlTZnBJa2J3NVBmeDNYblVMRXF2RUsxd1czMUdvaDRORk9xVWxGUUlYcjh3MVJEajM5ZGw1elVKTmhNR1lPN1Nn?oc=5"
         }
       ],
-      "query": "trastorno de personalidad narcisista"
+      "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "3c3f27a9f8f5",
-      "title": "¿Narcisismo, culto a la personalidad o ambos?, por Adriana Arjona - CAMBIO Colombia",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "¿Narcisismo, culto a la personalidad o ambos?, por Adriana Arjona&nbsp;&nbsp;CAMBIO Colombia",
+      "id": "28511ad637d4",
+      "title": "IA analiza grasa abdominal en tomografías y encuentra señales asociadas con etapas del síndrome CKM - DiarioBitcoin",
+      "published": "2026-12-02T11:25:25+00:00",
+      "summary": "IA analiza grasa abdominal en tomografías y encuentra señales asociadas con etapas del síndrome CKM&nbsp;&nbsp;DiarioBitcoin",
       "sources": [
         {
-          "name": "CAMBIO Colombia",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXlvODJDaEJnczViOGxQeWtPX0lHVGhsVEVRb3BxbjROdXpaQS1wUGZIejNyckFCN19VOExadUljYnQ3RW5oeGI2d21pMW55M01CR0tIR3BQYlJpVmowX0Z4SDZCSnd3dzN3blluaXprWTR1Y01OTWpOaDVHd1JBMVRMYUg2dzNleGdBV1FNRHhZRE1TbzFQQzAtRVZWd0I4UmhZMA?oc=5"
+          "name": "DiarioBitcoin",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNkxYTWFlbmZ5bEtrelZaZ2VFYkNjeDRORDR3aENiLVd2UVAzTW0tY2wxbmU3WXpVamxBdVNxbms0dmcxQkx1cDlvenB4cmFvRGN3ZnBPQTBYTFl1cExPVE5oU2V2NlJPVFgwUlMyME5IX2t3OFplUnpTcDkzMnhMcmxoMUllR2RBYTFFbFVPMXFKRFFZRmpqQWRIbXRKeEF0aWtIakhCWGlPVXpYbzlvRjAtb2I4SnY2eEppNk5VX2M4UW1JUlY4WnpsV2Q2S1hkNXAzMDF3?oc=5"
         }
       ],
-      "query": "trastorno de personalidad narcisista"
+      "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "15a388836c5b",
-      "title": "La \"depresión blanca\" el malestar detrás de una navidad aparentemente feliz - Meganoticias.mx",
-      "published": "2026-12-01T01:00:00+00:00",
-      "summary": "La \"depresión blanca\" el malestar detrás de una navidad aparentemente feliz&nbsp;&nbsp;Meganoticias.mx",
-      "sources": [
-        {
-          "name": "Meganoticias.mx",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQajFtYVZEcmRpZEpNclZhcHVDb0plNVcxM1Z4a3dGUUJYM0g2RzZwRUY4RVdLOHZEOUFBRmZFR0hNOU1fUDBySzJxSTNBR0ZKQmE5OF9KZW9BOS1STHhyZmIzRURneXZwU1JIa01hcGtUd3NMLUZDcXdtc3hQU2MzeHZDdXI0MHYwSjBXQmxkdTFObFBPb25Xc3dkRTVPVmpLQ1drRmFYUGIyVkUzb2d2bGtFeW41Y1Jld1NKUGw3NGJfMFo0SDF0QkM3c3dhZw?oc=5"
-        }
-      ],
-      "query": "trastorno depresivo persistente"
-    },
-    {
-      "id": "66117e156371",
-      "title": "Nick Cannon: el presentador que inventó Wild ‘N Out y ahora es el espectáculo - Martin Cid Magazine",
-      "published": "2026-12-06T19:05:45+00:00",
-      "summary": "Nick Cannon: el presentador que inventó Wild ‘N Out y ahora es el espectáculo&nbsp;&nbsp;Martin Cid Magazine",
-      "sources": [
-        {
-          "name": "Martin Cid Magazine",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTmRTc280WGZ5QVZCSUx1eDZsUnQtdFVnVGhFWl90aTNvMDU1MkRQM3NHeVlSVVNkNFY2U1AwNHVVdF9md0dsSzZaem9sZEZuY2tiV3pINDg4d21MeDlZOUx3c3BqU21PaklNTTJrZk5vNjNrelZ3QzBaVERKR3g1a1hUZ25uZEJNWUNtdG8xQkVSdVE0TDVHYkFoUXg0QXhMajNWb0k2UWRPTTZ0?oc=5"
-        }
-      ],
-      "query": "trastorno narcisista de la personalidad"
-    },
-    {
-      "id": "fa0b2ffc0577",
-      "title": "Es falso que Ana Milagros Parra haya publicado un tuit sobre un supuesto “libreto” de la peregrinación de María Corina Machado en Guanare - Cazadores de Fake News",
-      "published": "2026-12-05T02:30:36+00:00",
-      "summary": "Es falso que Ana Milagros Parra haya publicado un tuit sobre un supuesto “libreto” de la peregrinación de María Corina Machado en Guanare&nbsp;&nbsp;Cazadores de Fake News",
-      "sources": [
-        {
-          "name": "Cazadores de Fake News",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZUo3QlVyS2hITGxqVHdobHVJdlo1TU1YdkF1Q1JOTFZoSVhpYV9OcUdYLVRHSDJnQnRKZi0yTnUwSjF2MFJaVHNqejg1aV9OcW10RkN1TmZhX0ExYlMyWkNlSW9qY2lxYWt5QW9NTU1Dc003ZHRCZTNqY1RHeUdkblZRalpHSzYzUnBlY081NHdFcHd4cmZjVjRmTm1oSGg3RVNUMXZzd2xQTkhKazR1elBQUzZWZEV2eEU1eUg4V0FvUlNCUXpYQw?oc=5"
-        }
-      ],
-      "query": "trastorno narcisista de la personalidad"
-    },
-    {
-      "id": "0e833dc17047",
-      "title": "Alberto Soler, psicólogo: \"Son muchas más las personas que tienen rasgos narcisistas pero que no cumplen los criterios para considerarse un trastorno\" - El Confidencial",
-      "published": "2026-12-03T01:00:00+00:00",
-      "summary": "Alberto Soler, psicólogo: \"Son muchas más las personas que tienen rasgos narcisistas pero que no cumplen los criterios para considerarse un trastorno\"&nbsp;&nbsp;El Confidencial",
-      "sources": [
-        {
-          "name": "El Confidencial",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDNnR0Rib1hFUWhHanJlM1Rvakljdy1lRzZyQWZsQS14bzZHS2laZm5VSERwU0FQVll0S2ZPcHZVUWkxbkhNUVFmYkdXTEUyTFlQZzNYcEFMTXhMN3NFdElQemo2R290UWpEalZneGR3QjdVX2k0VTRJLWNfRXE1b2xLMDB3V29FZ2V3N1dNOUs4OVlMaF83Z2JaY01DTklvMWlEMzc1Q2ZQU0tOODhnZ3dRWVlUOVM3UmNhRGFCLU16V3V0QXFIbnVfX0g?oc=5"
-        }
-      ],
-      "query": "trastorno narcisista de la personalidad"
-    },
-    {
-      "id": "5ff88333e74a",
-      "title": "Ana Isabel Sanz, psiquiatra: \"Es frecuente que los hijos e hijas de padres narcisistas sientan una permanente sensación de insuficiencia, de no ser nunca suficientemente valiosos o buenos\" - HOLA",
-      "published": "2026-12-01T12:18:03+00:00",
-      "summary": "Ana Isabel Sanz, psiquiatra: \"Es frecuente que los hijos e hijas de padres narcisistas sientan una permanente sensación de insuficiencia, de no ser nunca suficientemente valiosos o buenos\"&nbsp;&nbsp;HOLA",
-      "sources": [
-        {
-          "name": "HOLA",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXVpQjBFRzRuMXQ1TlpHb3hKWG1sQ1FvblE1TlFobmNnZzlHWGUtLXByZjdJVUJza3FJOGY2d19EYVp0UDQ0ZGlSSFdsVFlmcHktd3VxSElkdVB4dVd3VmlwZkN1VklLX1pYWm14VjdaY09iUzJNWFVqMzVBbVRrNy1UdEtBQXhCYXh0QVVBX0t6RlNIY0JDNg?oc=5"
-        }
-      ],
-      "query": "trastorno narcisista de la personalidad"
-    },
-    {
-      "id": "6c18edb95668",
-      "title": "Descubren nuevas pistas sobre por qué el cerebro nos impulsa a repetir acciones de forma compulsiva - Gizmodo en Español",
-      "published": "2026-12-07T12:32:17+00:00",
-      "summary": "Descubren nuevas pistas sobre por qué el cerebro nos impulsa a repetir acciones de forma compulsiva&nbsp;&nbsp;Gizmodo en Español",
-      "sources": [
-        {
-          "name": "Gizmodo en Español",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU0ZhZklZUUh2eTIxdjMyZ0wxTEFSUERkdld6cDNVOG9SVGxCa0tGMHl3aGsyNmV6bmNkVlh1VEoyRzBYeHV5R293V3dGWHV2Z2QtcXpYQTVQeGdpY3dkOG9SQ0hWbld0cHE1MHowU1JQZGdMN3VEZnJEVE5veFVYNFp0YXJrczRsZDR2VlVua1NNa3RQd0hkUEhKaFRmc2N5dFNRRVdNVnZRNmRFelRteHNkX1NCZFFvaVdDNmphZm52ME1Fcm5xZzRiS3VOUQ?oc=5"
-        }
-      ],
-      "query": "trastorno obsesivo compulsivo"
-    },
-    {
-      "id": "47ca1adf8dff",
-      "title": "Tiene TOC, pasó un mes y medio viviendo sin muebles y logró entrar su primer sillón: \"Quedé agotada\" - La Voz del Interior",
-      "published": "2026-12-07T11:23:32+00:00",
-      "summary": "Tiene TOC, pasó un mes y medio viviendo sin muebles y logró entrar su primer sillón: \"Quedé agotada\"&nbsp;&nbsp;La Voz del Interior",
-      "sources": [
-        {
-          "name": "La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRktyb3lreVJOV1lGZTFtLUlrd2xtc2Y5WGJ5eThRMlpEUjRKeUFLY1JqQzdrU1ZZb21WSDZZMWozLWFkbVBVTnZ0TzhxSTFXT3BNRWRvNVlpVkZKeVk0WkNWb1VPT2hnUTZYNDVSNnpRZVpxeTFFWUxpY1Awdk15WlZDNWMxUzNXZGU4MmhDaExxVVY5b2FZYlV0eE1TeGFDRTRKOWg3c0d2clZCamUybU9OZTJFUnh6VkVjN1doWDBhOVU?oc=5"
-        }
-      ],
-      "query": "trastorno obsesivo compulsivo"
-    },
-    {
-      "id": "adc3ff6c45ec",
-      "title": "Así funciona la neuromodulación al servicio de la salud cerebral y emocional - La Razón",
-      "published": "2026-12-07T06:00:16+00:00",
-      "summary": "Así funciona la neuromodulación al servicio de la salud cerebral y emocional&nbsp;&nbsp;La Razón",
-      "sources": [
-        {
-          "name": "La Razón",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlMRDdyeEVoTjM0YjZDSUFfWVpuTk9XU280SlByc3M1VkY4YjZoeWtoSEVUUk56WUplalVnV01WeXJpV1lPSGdvc3J0RkdJdDF4bnhUako5Y2lfOGlZTHdNOHA2eHdVZ3JVVV9kNWpienVmemZIQ2NHWHVQQ3JtYm9MMjJpNXpwZ0hsSlg2cE1ZVU9WZy1idzRPQlFfUmRlNXFYSkdzMEN6eldjY21oMzAxRUhMR0lVQXk4eHR1TVY3dlJCTkE0UdIB3AFBVV95cUxPcWllVTExd1lLckNwS0owcUtTWkxjbExHVXJiaU9ONEltUFdEOUQ3ZGtWcWFpYnF5b2dPU0VWSjBrVEkxNjZGZ0dQSWt5T19WMXJibXZwSzZoWnp5dUhrTDh1MFRlTVE4MXJUSy1CdzZma2ltNS14blVUYU1zM1dQYm5vV3pjZnZQWDRzVW53UHhIT1dhRXQzR1JkSXhVTEJMZlhOdXlCNklQWDVIQXJBaHRUcjIybnFEOXgtRVliaVkyTGtWSGRFU2lpNGsxZ2dIS1VJaUo4VVFNOVhn?oc=5"
-        }
-      ],
-      "query": "trastorno obsesivo compulsivo"
-    },
-    {
-      "id": "40dde9a86637",
-      "title": "Neurociencia y conductas compulsivas: el papel del TOC - www.examedia.com.ar",
-      "published": "2026-12-06T20:10:02+00:00",
-      "summary": "Neurociencia y conductas compulsivas: el papel del TOC&nbsp;&nbsp;www.examedia.com.ar",
-      "sources": [
-        {
-          "name": "www.examedia.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIWlBHc2l6QnIyb3ltSC1xclp1NGx5MGlkMTFPWUtfUERJZjlVZE1sZmEzWENMUUJqcGJSY0p3ZEhGLUFiT3I5aGZlaDRUSFQ4bEFLbldoeHFFMlZCT0E?oc=5"
-        }
-      ],
-      "query": "trastorno obsesivo compulsivo"
-    },
-    {
-      "id": "19aadec4ca20",
-      "title": "Padres convertidos en terapeutas: una intervención pionera con una 'app' logra reducir los síntomas del TOC infantil - El Periódico",
-      "published": "2026-12-06T07:00:46+00:00",
-      "summary": "Padres convertidos en terapeutas: una intervención pionera con una 'app' logra reducir los síntomas del TOC infantil&nbsp;&nbsp;El Periódico",
-      "sources": [
-        {
-          "name": "El Periódico",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTzV0ejJEZ3VkSXduU3dGVXhDMkg1TFU3ckIwalZqWFFrTlV4LXpFRGdoN2xiT0pKU1laRDFMSmVETmdNcVJVOTVKMGt6SE8zaFRkZVE2TDlDdTRTM0EwX0xJbHR4M3AzUDVlRWloMFE3Z081QS1hWjJkNnpwZGdMWlU2WS1Mc2pJNWZYTExIRl9YNnZNeGJTd2hVNnlvNl9sLUVIaFBzd1RUTWJVeF9qUGxwOUZKSmN0V2phRmFtam9BcVlXUHhBNjhlU1dOd9IBzgFBVV95cUxQb1gwX0RmT1NKMnE2bHNGdkxpbUx5aDFGQllYWFdDLTFDQnBmNWU0Y0d4NmEzdEN4aVFmb0J3R1JLMEdBVkpDTWRNX3RBaGdnWjUweEZfQzllaXA4bHljR3hua1d0MUJscy1zNnZzZkwtY1BMeFFfQjhMS2JhNkdSSmFhTVMtTl8zanBnMlFqbFBzek9BRElYbk5CbE90enhYVktiUl9oMGoteXRHOVJOLWxzb3JhMG5qeUZ6bTlqZi1JbjZoYnhKdTF5T3dyZw?oc=5"
-        }
-      ],
-      "query": "trastorno obsesivo compulsivo"
-    },
-    {
-      "id": "44e83c8e9349",
-      "title": "Apuestas online: la Justicia le dio a la madre el control de su plata - Derecho en Zapatillas",
-      "published": "2026-12-02T13:52:46+00:00",
-      "summary": "Apuestas online: la Justicia le dio a la madre el control de su plata&nbsp;&nbsp;Derecho en Zapatillas",
+      "id": "91465f646566",
+      "title": "La ANMAT prohibió la rosiglitazona, un antidiabético asociado a infartos y retirado en Europa en 2010 - Derecho en Zapatillas",
+      "published": "2026-12-02T08:31:26+00:00",
+      "summary": "La ANMAT prohibió la rosiglitazona, un antidiabético asociado a infartos y retirado en Europa en 2010&nbsp;&nbsp;Derecho en Zapatillas",
       "sources": [
         {
           "name": "Derecho en Zapatillas",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPXy05VFJ0akVudjF5QTNHYzNpYmxaSW80SFQ5QjQ3UTE3WmhLTk14OXNvLVBSVmdQNGZLbWFUQjlaMExYSy1ia1BNeHVEeGtwWFlWWWVmWFRCR1A4azdrLU9XY3NLTm1ZNTBZX1RqV2E0VnRGa3d1SmZGN0dmSmFJWHB1SDhYZWpKcWdfX3gwTjBiUkJ2Z0ZsNG5QRVlwcHc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhVVBSWVFiSzJhdmtjczlQRGx4MEFoXzBGM0dYUTRfQTRYMnNVZFBKNXNma3R1VjlrQmhReVpLSFNBYUtVbVpoSXBkY1pUVGJ3SWF0M2U0T1poSWt6SmtiR1NQNUlwVEhoT3RpUnJ1bmJkOVNiZUk3RA?oc=5"
         }
       ],
-      "query": "trastorno obsesivo compulsivo"
+      "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "f18a43a94bb4",
-      "title": "Trastornos mentales: reconocer las señales de alerta y buscar ayuda puede cambiar vidas - HSB Noticias",
-      "published": "2026-12-01T20:33:40+00:00",
-      "summary": "Trastornos mentales: reconocer las señales de alerta y buscar ayuda puede cambiar vidas&nbsp;&nbsp;HSB Noticias",
+      "id": "6f54b80ffd4d",
+      "title": "Tipos de cambio, tipo de cambio USD/VND hoy, 2 de diciembre: El dólar estadounidense alcanza su nivel más alto en casi 21 meses. - Vietnam.vn",
+      "published": "2026-12-02T02:56:30+00:00",
+      "summary": "Tipos de cambio, tipo de cambio USD/VND hoy, 2 de diciembre: El dólar estadounidense alcanza su nivel más alto en casi 21 meses.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "HSB Noticias",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVpkYnZOeEFjYy1seFlsam5jbmM2U3VGYjZFR19RYngwUkR3cW01X0ZlVnpVRHprZ1BOSnV3UDcycl9pcE5YS2tvTkJIeHdDNjh6VmVxT3F3T2lIU3I0TGNYdjZKWWsxX3NwbGlvZTQ0Mkt4ODRpR2ZyeWluenduWC1HNk9VWUhNTVFTakRFVXAxQTFpaG9kOExrTnlKb1NlcjNoeXpsZDl0dWtsT3dLTldwTnpzNXYyZzVj?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWpiWGxlUmJONXgxcG96dG84UzlmTnNhZEc5OEFpd0pGLUtQTkxfQlppaktCNzk1NksweGVpQ0hBLUdRSmJ1dGZpT21VMjAzb0pMcF9yZGdITnJQY3BmRjhwRUk0aF9tQ01aREpEYXZfdXdYX0djWU9BWERHOEdGRjF2SmJOOHNhUG44SVRnQTBRWE82djhXVGNIWUYzQTVWRS1oX2FIcHRlejVQVTdvdzVEcXR2Zw?oc=5"
         }
       ],
-      "query": "trastorno obsesivo compulsivo"
+      "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "c8595e3d0370",
-      "title": "\"Tengo esquizofrenia y sigo conduciendo\". Sólo el 0,63% de los conductores declara una enfermedad mental al renovar el carnet - Motorpasión",
-      "published": "2026-12-01T12:32:20+00:00",
-      "summary": "\"Tengo esquizofrenia y sigo conduciendo\". Sólo el 0,63% de los conductores declara una enfermedad mental al renovar el carnet&nbsp;&nbsp;Motorpasión",
+      "id": "10cf2e2a63e2",
+      "title": "Un vídeo estremecedor: salen a la luz los desesperados intentos por reanimar a Maradona - La Razón",
+      "published": "2026-12-01T07:58:56+00:00",
+      "summary": "Un vídeo estremecedor: salen a la luz los desesperados intentos por reanimar a Maradona&nbsp;&nbsp;La Razón",
       "sources": [
         {
-          "name": "Motorpasión",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEFyZDg4WkZCWlV2TjhtY21GTTExZy1LVzhSdnRpa1NOZ1ExMVdNZ0ZaZ1A0Y0s0VkZTMkU1dzBEQmVaSXBXd08yTk1XVTB2YXk5RU1Ram5VcUJDajZJaWZITVhEdEFvYmpEazBsVUJxVlBiQjgycjU2VWpnLU13SjRmbWl5d3FUWVlJVXAteDhMZkZWaXppc1R1TGU2TjFHOXRDSW1lcXplMmJGSXN1dmp2SURRaEtqLUpFVnB4WmNRQlFfN0JiMHJZWHBXOFFwRFhsQ1NVb9IB3AFBVV95cUxOVWJrckVsdW5uWklPeVpQakw4cEdkSzd2UWszbWpEZ3JUcnpkdVVWOUZ4TDVqSzh3TF9GUFB0ZWEyNm02ZEFVTGNQcFpwc1VNQzBWR0pEOXd6U2JnRmNsMnhyTHJNZXo5N0NuOG5HXy1TYmlyZVBLNHRUM05DRThfTzRSUy1jYjBpdnI2bGhfcXd1bE05WHo3dVpKWUF5dnlTOEVRRVpqNGV4UEV6VEE2WG9La1llcnBYWGZ0eW9SQkRTZGlwN0tvQmEybUtvYWxwdjJRMHVzV1M1RG9N?oc=5"
+          "name": "La Razón",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMHFHWmRJdFlrdzhxeENGOXZhUHlGTXk2bm0yaFBfdU5NLXhNUG5TSWIwd2JJdlJsakQxR3Y4MVdSVHRXTGNRNE9hNGM1clJJZUxuanZWSm5OQi1FWHJNRzZhZW1Lb2xueVRTWEY0dU95SXFmVlRQQm9WNE5oTUZtclROMmpibkJlMzRGanNPX1VVejRGY3FrbzFFU3c5bXh2c2UxTlhiMk9SZjRZQV9tcUhtcENoYmlhOW1IUzNXMFh0Y19VeTJyajJlRVZubUVrU2I0aUp6X0NEYTZKbmfSAfIBQVVfeXFMUFlpTmJMMEJSanRsQ0dKM3hvaTRtSUdkaGNPMlk3SXFQX0ZHd1ZiaHBDLVIyWVBsVUI4amZBVlpkeDlIT01nMTRBdlA1S2pjV2NUTnE3dXk4dVRlc2xsRkFoV09BUEVOWUVncU5ycm9DR25Vb2xvODNKV0tsbE01RGdmV3FhRHpjY3dBVm1MRlh1dkVRZGY3UVlheEFaNjY2SXBMR0MtTk5KTWVfU21HdEtJOG0zMG9PM3MxblRPZjBTM1hiUGhxeFIwemFkUC02cVg3Z3BlSUlwTDZlU2RfUmZQVFhBVnpLaGxLcUtycHJld2c?oc=5"
         }
       ],
-      "query": "trastorno obsesivo compulsivo"
+      "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "2e5e96c36f36",
-      "title": "India realiza por primera vez una operación cerebral con ayuda de un sistema robótico - teleSUR",
-      "published": "2026-12-01T12:10:59+00:00",
-      "summary": "India realiza por primera vez una operación cerebral con ayuda de un sistema robótico&nbsp;&nbsp;teleSUR",
+      "id": "a6cdc21ba67d",
+      "title": "Localizan a mujer sin vida en la colonia Carranza - El Sol de México",
+      "published": "2026-12-08T01:13:03+00:00",
+      "summary": "Localizan a mujer sin vida en la colonia Carranza&nbsp;&nbsp;El Sol de México",
       "sources": [
         {
-          "name": "teleSUR",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwM1JWSjlkamtaemF1M3RtNGU2NXkxYTROclA3SDF0cVM1VS1KZmYwZl9US29oc2ppN0VvcU9xY1ZDNTAzWlVwYXF1bnpXczA5UEZ5Z09VT0Y1ZEVTNnoxM3N2YV90N09iQ2FKcEZBRVZOSmNXN0w3RHo0Q2xjbXc?oc=5"
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmJwQXJ4SW1VOTBRVjBCYWQyNmlPbFhFQ0d6SnBBRlhreUdPenNpNllDSjNSQU12cXVoaU1PV0stUms0dEpCUFZHWUpCU1hjS1FrWXRrOGtEZFBzU3liUUlkMGdmeWtnSXJIeG9Nektsc1NGeTU3SWtGdmZUMXJrU2pIUGh2TkZMUDFZWm1TR2xReFVtXzl0UmJpQXZtcmltQkVfTGV2Y0w?oc=5"
         }
       ],
-      "query": "trastorno obsesivo compulsivo"
+      "query": "insuficiencia respiratoria"
     },
     {
-      "id": "c0437e25a85c",
-      "title": "(VIDEO) Nashla Bogaert habla de su lucha contra el autosabotaje, el TOC y la procrastinación - El Nuevo Diario",
-      "published": "2026-11-30T22:29:32+00:00",
-      "summary": "(VIDEO) Nashla Bogaert habla de su lucha contra el autosabotaje, el TOC y la procrastinación&nbsp;&nbsp;El Nuevo Diario",
+      "id": "7487c73486f5",
+      "title": "Preocupa la salud de Rodrigo Tapari: continúa internado en terapia intensiva - Red Uno",
+      "published": "2026-12-07T17:14:51+00:00",
+      "summary": "Preocupa la salud de Rodrigo Tapari: continúa internado en terapia intensiva&nbsp;&nbsp;Red Uno",
       "sources": [
         {
-          "name": "El Nuevo Diario",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXVkMWZnRlBTdHVNWlY1Rk1JbVdXaEk1NkF1TWE0NlhDNkU2enlpTGZsMEJDNXY0bGxrbEpjeERtZXZyOXppTzhDWjZzN1Fpa081TU5uRzBPZmNSRlNBVUtXem15aU11alRzRnRUMHlabkJEQmxwWmM1bFNzbFVULXRSMW0tX3B6X1FfX29jQlVMaU1VTm1Gem9YUnlLVmE1Ul9aeGR3WktRM0RWZTc4UFFiblVaZzRBc1BZ?oc=5"
+          "name": "Red Uno",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR0pOQTY0UThkbDFEeV9kMHFvZ1oyMFlLaFVSOFloSGR4M1BFRWl0U1ZqNXRwQXZacjZDajBDOUtEbk43RTh3UzFQNnVxeUZFTWRMMmFaajBGbFJNREdRZGVqT01ITGVOTC1TV1ZDVHBTbTItcVVzQkc1dHFwTmdWeDZFQ0hleDhETmJWekdEVlhlbFAtRTVpX2ZaR3VJWGJSQUl3c2phenNCZGlDNW1YOU9LaXhsdW9YRzlqVG1ydUplZXpTNFBGVkxn?oc=5"
         }
       ],
-      "query": "trastorno obsesivo compulsivo"
+      "query": "insuficiencia respiratoria"
     },
     {
-      "id": "bb23105251ac",
-      "title": "Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo - consultorsalud",
-      "published": "2026-12-07T13:41:41+00:00",
-      "summary": "Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo&nbsp;&nbsp;consultorsalud",
+      "id": "1559c3712ceb",
+      "title": "Cómo sigue la salud de Rodrigo Tapari - Diario El Independiente",
+      "published": "2026-12-07T16:55:32+00:00",
+      "summary": "Cómo sigue la salud de Rodrigo Tapari&nbsp;&nbsp;Diario El Independiente",
       "sources": [
         {
-          "name": "consultorsalud",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5"
+          "name": "Diario El Independiente",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02dHZvWUFmSmJ6ZWlIQUFrQnQzYkRydHBOUWNMT3AzSGVZVWt2VTh4WGtyUDl5cWRJZFpXdGp3dndkM2pZSEY5anFRY1hicUdySUw5NWlGMFMwMHpJNVdER1I0Q04wdw?oc=5"
         }
       ],
-      "query": "trastornos de ansiedad"
+      "query": "insuficiencia respiratoria"
     },
     {
-      "id": "89b71a085289",
-      "title": "Antoni Bolinches tiene 79 años y es psicólogo: “El estrés solo es un problema de gestión de tiempo, pero la ansiedad aparece cuando te complicas la vida o estás gestionando un tiempo que no es el que te gustaría vivir” - La Vanguardia",
-      "published": "2026-12-07T06:30:00+00:00",
-      "summary": "Antoni Bolinches tiene 79 años y es psicólogo: “El estrés solo es un problema de gestión de tiempo, pero la ansiedad aparece cuando te complicas la vida o estás gestionando un tiempo que no es el que te gustaría vivir”&nbsp;&nbsp;La Vanguardia",
+      "id": "6dad859c3655",
+      "title": "Bebé recién nacida es trasladada de emergencia a Durango por insuficiencia respiratoria - Telediario",
+      "published": "2026-12-07T15:46:58+00:00",
+      "summary": "Bebé recién nacida es trasladada de emergencia a Durango por insuficiencia respiratoria&nbsp;&nbsp;Telediario",
       "sources": [
         {
-          "name": "La Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNX1U3dm12VWcxN25seVBvTXlqVll1Q1JkRHpYVFpTTUZsVTQzYW5iQ2Q3V2k0QlppZmZ6S0lOc3RWWVJGVE5ISDdmX3MwelpSWWJzbUtDeUdzMFV1RW9POGNFQnBnNWkxUzg4dUh3ZFVTVzVzX29Vck1ENnd1b1R6SW5TZ0pCWjN1RjRRSmJkYXh5RDkzaGNwUGZUMkFMVWM5VGlSb0huUGlCMGhyV25EVWZzNlRBM193NTdSQXNjOFpoOGIycTVMYlVWVDBDN3FnUEVjREp1RndhNUNtMTBvRkdXMkNOLTJ5WWJGQ2EzOHZpSV9CSjJMS0xoemZXSFJEaUNlY3l0bHRxQdIBjwJBVV95cUxOVlROLVRob19jNDJqcW4ya01jcnhZdXFXZlpfMDVvenNKUm1vUUR5WG54S0s0TVAxZVg2NEpFN0RHaktzVGtsWWw2ZnV1NmMyajdVNHRHWnBFWVF3VmdHNUZ6eUhBV1dJdUNtTzJCSWc1Q204U0R5VVdyQXdySVFaRkhQVXhqNHhsQU9mZXNwTm5fem9DSkFCMEJJRlhQNHZUQlJzdlh0U0tsYlp2UWk5RWdLdHg5VWdiMjh5M1Q2LUVnZDJxUjcwRkczMnVLRVZ2czdTSElvekZJZE5HOXZnZnNBRmcwSndreXBSd1VQMmdJRUlWekk1WnlNeXJzenBFU2tYNkloWXRMZVZEdVpj?oc=5"
+          "name": "Telediario",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONm1vRENpLVVNbVppSVg3bkJIU0hXNFkyb0VGMS0yLWZpNE9WbzVUYjl4TkNxZWxLSVFkSVNWd1ljNldPbEdKUUdmalh0YjJodWFXQXFwR0k1Y1RlTVNnQmExYnF3cmV1d3ZzNzJNTjNJSFpNSlQxcDNwVTh0cHJIV2JnNVdUZ9IBhgFBVV95cUxNN3M2Rzk2bGRXamZ4Q2tqYkhmN191RVYteFdUN04yVGJSY053QnNka2N2eEpwN0hUQVlya3lzcE9vTFNBRk1aQUNDdDlTQ0FHazJCbW5jSzFiMURNWl9CaDlOUHQ1d1JCWjlzOThWT3UtYWRkdENLLXRBRUZ2TmxYVHhnbUNYdw?oc=5"
         }
       ],
-      "query": "trastornos de ansiedad"
+      "query": "insuficiencia respiratoria"
     },
     {
-      "id": "852e9f8f6d17",
-      "title": "Qué señales de ansiedad pueden aparecer en jóvenes y cuándo consultar - Infobae",
-      "published": "2026-12-06T19:51:00+00:00",
-      "summary": "Qué señales de ansiedad pueden aparecer en jóvenes y cuándo consultar&nbsp;&nbsp;Infobae",
+      "id": "77c2c200d8f0",
+      "title": "Rodrigo Tapari habló sobre su estado de salud tras la internación: “Falta poquito” - Elonce.com",
+      "published": "2026-12-07T14:04:12+00:00",
+      "summary": "Rodrigo Tapari habló sobre su estado de salud tras la internación: “Falta poquito”&nbsp;&nbsp;Elonce.com",
+      "sources": [
+        {
+          "name": "Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlBEV2VNdzZoNmJUNjdxSVJ0aFFrdXZqTGFyVXc2MUItbDJEa1JUQmNjOUlxRW9EbC12SmJGNjNXZ2J5Y2E5NGhJenFxcS1ReE1pdHRpeUoxdW5FLWtCallRdllBdXlDQ0VrcUFkM1lfN1dESWRNSVl4Z1Z3QXhQVlB4RXJyd0d6OTJQMWZZd25UWmU3YjlwNTNqZmvSAZwBQVVfeXFMTzZQRFdlTXc2aDZiVDY3cUlSdGhRa3V2akxhclV3NjFCLWwyRGtSVEJjYzlJcUVvRGwtdkpiRjYzV2dieWNhOTRoSXpxcXEtUXhNaXR0aXlKMXVuRS1rQmpZUXZZQXV5Q0NFa3FBZDNZXzdXRElkTUlZeGdWd0F4UFZQeEVycndHejkyUDFmWXduVFplN2I5cDUzamZr?oc=5"
+        }
+      ],
+      "query": "insuficiencia respiratoria"
+    },
+    {
+      "id": "57ba53ad40f8",
+      "title": "Rodrigo Tapari se recupera tras complicaciones respiratorias y espera el alta médica - Cadena 3 Argentina",
+      "published": "2026-12-07T13:40:27+00:00",
+      "summary": "Rodrigo Tapari se recupera tras complicaciones respiratorias y espera el alta médica&nbsp;&nbsp;Cadena 3 Argentina",
+      "sources": [
+        {
+          "name": "Cadena 3 Argentina",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNUk3MGl2WEg4bGJJZVVoWmNfWDE1X1p6cjNZbC1faktoUlFJRUVBWXRXTEhvQ1BDSGx4S3ZBdVUtS1FOMnZYRkptQ0VRUTBuNE10T2ZEQkhoMnA3cVM2UVZuS19KU2lscUpWOGh1YjJ2c1E4bzVRTXpxQkJ4V1l1Qmc2WXVPZlE5U0FXLVdhV3pOY1JKQjJaNENxZ0JRc2VCN21jUGJVS1B5UC02NmxrVS10aFRJaW5rbjJUMjk2MmhNcW9FSmN2dExPajJYZEt0TmFEWEpDQdIB1wFBVV95cUxPNUk3MGl2WEg4bGJJZVVoWmNfWDE1X1p6cjNZbC1faktoUlFJRUVBWXRXTEhvQ1BDSGx4S3ZBdVUtS1FOMnZYRkptQ0VRUTBuNE10T2ZEQkhoMnA3cVM2UVZuS19KU2lscUpWOGh1YjJ2c1E4bzVRTXpxQkJ4V1l1Qmc2WXVPZlE5U0FXLVdhV3pOY1JKQjJaNENxZ0JRc2VCN21jUGJVS1B5UC02NmxrVS10aFRJaW5rbjJUMjk2MmhNcW9FSmN2dExPajJYZEt0TmFEWEpDQQ?oc=5"
+        }
+      ],
+      "query": "insuficiencia respiratoria"
+    },
+    {
+      "id": "f0fb16816661",
+      "title": "Ten en cuenta el riesgo de complicaciones por neumonía cuando tienes gripe estacional. - Vietnam.vn",
+      "published": "2026-12-07T12:42:49+00:00",
+      "summary": "Ten en cuenta el riesgo de complicaciones por neumonía cuando tienes gripe estacional.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2NTctMkpOWjhEaHRwTjJDT3ZKRWloR01UQ2wtdVB3U2c3SFZObW43cnRFSUNReGdXQ2VtbjNBdFJOVXVQZVV6S2xfZHZjMm0xWGxvMHBlNFNCS0pqT3VxZXA0OGZpN2E2QWgzb3JSTWtCT3VCVWo2NFFyZDY?oc=5"
+        }
+      ],
+      "query": "insuficiencia respiratoria"
+    },
+    {
+      "id": "96b5807fe842",
+      "title": "Cómo sigue la salud de Rodrigo Tapari tras su internación - Agencia Noticias Argentinas",
+      "published": "2026-12-07T12:23:00+00:00",
+      "summary": "Cómo sigue la salud de Rodrigo Tapari tras su internación&nbsp;&nbsp;Agencia Noticias Argentinas",
+      "sources": [
+        {
+          "name": "Agencia Noticias Argentinas",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObmxZZ09qd1YzczFFYk9vODJ6aTgtTUlGSEg4dUxDV3Y2Uk5jZW5zUGNSSXBmNjNZSG1GQXNXbjdUSGFvQjZDVEg3blFCS1A3bEFsZTVBQU9nTThFdEY3NFNQX2J6Z3lBa1d4T2kxOThET05mSnpUbG1pUFRIS0laNW85TGlSN3dTdlNQRmgtUnM0VlV4MHpXaHFPV2tCa2pZaW5nYUN1cGRiS3ZWdVhSa1RPZzJ4a0FyV1BrNFJIcUI0SkVnZ0HSAdQBQVVfeXFMT05DQTFLMnBwMm5md2RGMWlZY3pGMVBtZ3UxMXc3SnhSMWpIRk5GdlZHNUJqRUZrZkRxeXFaWE84ZFBBUTlzSHYwYzNycl9GZFF3Sk8zZFhxUDVFdnhnbmw0bkJxeVlTUVVNU2xGeFpxZjJhTndZZ182UFV6aURBSi1JYVBRMEVqYWdoaXotYzJuUmNyVG9DeVV0eVFmMzFYN1duX3F2T2ZvczU1RXQ0SmFRU2VnaEFQVnZPNmhCWnlnNjRRMVZINDNSeEt4TkJ0WmJuYzY?oc=5"
+        }
+      ],
+      "query": "insuficiencia respiratoria"
+    },
+    {
+      "id": "6a5a23e2cd6d",
+      "title": "El desesperado pedido de la hija de Rodrigo Tapari tras su internación: \"Situación delicada\" - C5N",
+      "published": "2026-12-07T12:06:00+00:00",
+      "summary": "El desesperado pedido de la hija de Rodrigo Tapari tras su internación: \"Situación delicada\"&nbsp;&nbsp;C5N",
+      "sources": [
+        {
+          "name": "C5N",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDBWMU1CN3lvaWJnLUlnRlNEeDIyQ3lkc0lqSHRrSm55NDJfTWt4blk2YmhPQ1llbUhsZ2pIdkxROEpDQU9tS2tXVUwxTmo5WFpOMEcycW8wSkdXWjdqVEJLeGpuV2hzNHlxRzA0bUN1clY0NVRvREtwRVdjQXljUUVKWUktNjdaSEc4RjZIckpFT2gxOC1jMnFSRzcxTEFqSlJMNnVaQk9UNlhIV3FSc2ZUNWZYSzIz0gG-AUFVX3lxTE1IUkZwNWtxZXJDSjlfbFNuTTdiWDBoZTFPbzV5MTRiRHd5U0VQaG0tUkxNU3ZfM1lLU2lRVXN0TGFsMWhxY3lxWjUtU0pBZy1mVlpvazRjWkVtOVlLR0V1TTdJU0h2YWkyWC10THlta2lsZDlzYUtpSjFacUNDakdSU2RLY0NjU1RaclJvUWNGNFBmYS1tR1pnX1o2S1o2ajJkbkNkYjJUMlE4aXJVNU9YNzlOWUtlOTdDRktZanc?oc=5"
+        }
+      ],
+      "query": "insuficiencia respiratoria"
+    },
+    {
+      "id": "1a2d26fbdced",
+      "title": "Preocupación por la salud de Rodrigo Tapari: continúa internado - Jujuy Al Momento",
+      "published": "2026-12-07T11:58:00+00:00",
+      "summary": "Preocupación por la salud de Rodrigo Tapari: continúa internado&nbsp;&nbsp;Jujuy Al Momento",
+      "sources": [
+        {
+          "name": "Jujuy Al Momento",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDJjRlBXNzQzZUVtMXMtZVJoaWg3OTRPMVg3ZnFJZlh5b1NUN0N1UmxCeDFCNHJHLUMxVjNwRmJOZ0o2dDk4UVpsaWctSW1EQmN0SEg1UExVNUxsN1hwR25tS2J3cXByWTFmaWdBTUtuU0hHV1F6LTdlWEJTMUprWW1JS3dQd3ZocFl6QThxODdsbDVhYlVqdWExVVdMWEZ5eVNUV0xMV2dsMlU4TUE?oc=5"
+        }
+      ],
+      "query": "insuficiencia respiratoria"
+    },
+    {
+      "id": "921fb945717c",
+      "title": "Video: Mitos médicos: insuficiencia suprarrenal-Manual MSD versión para público general - MSD Manuals",
+      "published": "2026-12-02T16:52:41+00:00",
+      "summary": "Video: Mitos médicos: insuficiencia suprarrenal-Manual MSD versión para público general&nbsp;&nbsp;MSD Manuals",
+      "sources": [
+        {
+          "name": "MSD Manuals",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOblY1WVNENkZzekFCc0FaSGNwY2lNMU1FTlVOZnVTaHJ1emxsZUYxRkJhLXJxTXNUdDJmSkNUeXVyWmE2cERveldNNDc3anpLOUlBam9YenV1cHNJalQ5Q1h2N0JHUjBOTDVSVVRHcThKYmMybkhaOS1HOXBFUG9Dc3RvTTVjdzNhMWZiUFdZTDZNTnJpVkh6NXNaaGZPWGk5c1FybzYySF9fbEduT3VrWHRnN3ZINkE?oc=5"
+        }
+      ],
+      "query": "insuficiencia suprarrenal"
+    },
+    {
+      "id": "5dc7c0387699",
+      "title": "Un niño de 4 años con una enfermedad rara se queda sin empezar el colegio porque nadie puede ponerle una inyección de urgencia: \"Está aburrido y quiere ir a la escuela\" - La Razón",
+      "published": "2026-12-02T16:19:55+00:00",
+      "summary": "Un niño de 4 años con una enfermedad rara se queda sin empezar el colegio porque nadie puede ponerle una inyección de urgencia: \"Está aburrido y quiere ir a la escuela\"&nbsp;&nbsp;La Razón",
+      "sources": [
+        {
+          "name": "La Razón",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNN0ZBZUZ5N3FtenBVQmRQUVNTY0pUSWJSQ25TNmxNMG93blRUOHFpTzdVT1VXZHFrOEstRjJzNkVIVVl4QUtvMlRSMkc2WXlMMWZzdGRkaHd4R2pNOHNRaWY0NmJyQXI3bE5fN2pHZHBraHhTVm9tOVhRQlVfUXNSckdxTkxfY2tCdGtLMUl3X1BIYmJNMm0zUjJoRzRVcnVrRDZjZFloRVh3XzJtVzJWQmNGNm41ZmNZY3BoLWdibUxabjFxZVlYMmVoLTlkNzBHSUw1TUc2MWVxUWp3Q05ZS0NFRHZELVRnOUNFX2Z4X0NFZ0tvV1VHRzMxTGRvVjBrbnR4V242MDdadHFVbVFsOEhhVW90TWR0dzB4Q3JWa1pCUmZrRjczdtIBvAJBVV95cUxNcVVzY1UwMEZBOE5xQjg0MG8yWnNyaEpqcVE0cl91MHhob09yRzdKVFhqOWphcklvSFlUcWNJbFVRZzNxam5TNFZ4SW9ucHpuY2t0bFpfQjBzMkwxZGotMVBxX2c4cm5EaFJwckF3TUhDNWJxS3R3SUxuM3AwUnlUWENqdDUzRjNGamI0b19TelBQeXl4M0pUbzdWc1dRVzRFLVpuUTdFY3lUVHpFdTlabzM5MGptQk9XNVdiSU12OTVQTENteXZ1dHlwRUpLbEZTQTBEd0JLSGxROFZVNUs3a2JFMVEzUHRVZXZJRjNic1pwV00wd2ZxMnVqR3Z2V2F2OVQzM1NFamt1aGlTbzNMV3VVa0JoaFlpb1hyN3VqWkVETm9zU2RvV3J1Y0Z4UGNxdWwwNVdHenlxRDJl?oc=5"
+        }
+      ],
+      "query": "insuficiencia suprarrenal"
+    },
+    {
+      "id": "cefa909c7139",
+      "title": "\"Nunca se es demasiado joven\": Sophie, de 21 años, narra su historia de cáncer terminal - Debate",
+      "published": "2026-12-08T00:43:37+00:00",
+      "summary": "\"Nunca se es demasiado joven\": Sophie, de 21 años, narra su historia de cáncer terminal&nbsp;&nbsp;Debate",
+      "sources": [
+        {
+          "name": "Debate",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaWFpc1FSUHFRVTE1YVB5Nl82Yk0yMEtOWVBEQ2lPa2ZDREFnVWkwVkFMRXh1dUhobjBxbTNzdmlEdFNfN1NKeVprSWI5Z0ZoeGdaTzJDUUJUdHVIT0RlVXFkX29FWjhoWHJheng1NW5iRnVkNTQzT281WnVWZDdJQWJnUFZITnNBMWUxU1U0QnE0ampXaktIckkzd0Zhd1VONjV3RnEzX1gyMVNZSW04SzUxdHp5azRuNy12TzFydjZLM01fcTZrTnhCSkh6Zw?oc=5"
+        }
+      ],
+      "query": "intestino irritable"
+    },
+    {
+      "id": "5af2e18cc210",
+      "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\" - BBC",
+      "published": "2026-12-07T19:42:08+00:00",
+      "summary": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53X1ZEQ0pmME4yTVdjRnlQeW9TZzk2RVRYM3N5cGdPdFVUTnl1WWtfblhFNUpZamxTXzBUb0ppQVNrRk9Cd2lPVVFlSDAyV29wallXUnZmT2Z1Vk9x0gFiQVVfeXFMUEhMb3g0S2Z6OXpycUhwS05pQjdnVmJoMHY2RWo1dGk5amxFc2VZMURjeWZxSk1HQ2NiWXFnOUFLWGM4YzV1WFdmeUtLLVBVZFNPNHdueVhLcTh5b2ItRTA2a1E?oc=5"
+        }
+      ],
+      "query": "intestino irritable"
+    },
+    {
+      "id": "320e8955cfd7",
+      "title": "Un hombre de 34 años fue diagnosticado con cáncer colorrectal porque ignoró las señales de alerta. - Vietnam.vn",
+      "published": "2026-12-05T23:50:08+00:00",
+      "summary": "Un hombre de 34 años fue diagnosticado con cáncer colorrectal porque ignoró las señales de alerta.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHMtZTJkeVFZR1B2RlVnVFJVZnI1ajRZZ0pqOVZxTjFsZDd2N2FzalRvSkRVdzJnRDVBdzNyVkNyb054Yk0xRDVJRkZERkpwb3k5d0treUpUZTZtekFTMzJ3My1RMUFaMHRLeUdzRU1udDYxbnJqdkpGbjRxcVUyWU96aXFTQllvaERzbHRvSkVBUQ?oc=5"
+        }
+      ],
+      "query": "intestino irritable"
+    },
+    {
+      "id": "da499947415e",
+      "title": "Síndrome de intestino irritable: qué es, cómo tratar cada tipo y qué señales exigen ir al médico - Medicina y Salud Pública",
+      "published": "2026-12-05T00:00:00+00:00",
+      "summary": "Síndrome de intestino irritable: qué es, cómo tratar cada tipo y qué señales exigen ir al médico&nbsp;&nbsp;Medicina y Salud Pública",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMVNNOGF3bk11QkNkSUktdmw0Q0o2U2R5UE1nVGprV05POTFzSnBGeFJSN0hySHpxX0VuM2MyT21vbXNadEJ0Q016anBxQ3laQk4yXzg0UXEzaDBZRnVDckZuSThyS0lYTHM1VU9sbkJqeHFBclFWZXp0MTE0VGZCRi01M09UNVpxam5EVE9mR0ZlOGJoS0hqbVdyNGJ2TTB5TlktM010U0cycVB4MDE0SzlqS083VjMyNXB2di1SVGNjellrQjh3eGoxemN4V1h0VldkSkZxSzY1LXIyZE1LWEZva2dEYk9EaUVnUE1PaFQ0SmPSAfgBQVVfeXFMUGU5WjM4NDZld0VNUlhtRTRrdi12RzVlMHBlUG9oVFpfVDRGMGxuYjN4ODlwZkJGbUFfZzlMVU96NmFQS18taGIwZzdpZlJjRGFvNkZWQWpaTS10NEFNN3A2Y2NrZUlYaGFacHV3UVI0M0I5Qzl1Q1NqT1FmcXV0eG44RXVreHNJRGFUV3hGNHJ0NWROVS1rSmFrWXc2MVFpd3BDakNlRGppQWMzLXFvX1o0MGZTalhnZVFEMTdxa1BpTDVINTk4bVM0UjEtUVZQdHJ4OV95WWF0VWd4X3FYMWdKOV82bndDUjJVMjk3cEExcWJ6WWFxRHI?oc=5"
+        }
+      ],
+      "query": "intestino irritable"
+    },
+    {
+      "id": "92cd0942e3b8",
+      "title": "Ardelyx recorta el 20% de su plantilla en una reorganización de 51 millones de euros - ConSalud",
+      "published": "2026-12-04T10:06:20+00:00",
+      "summary": "Ardelyx recorta el 20% de su plantilla en una reorganización de 51 millones de euros&nbsp;&nbsp;ConSalud",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY3NFVnZ4M3JpZGFUSXhaNDU3MmlpcjhKaUZGekNmMlo3MW9udEh3UUJqQjBpM3E1Q1pYTlNPeUNpbkhtcU1malR5MEtwVnFZOFAwRHRTUXFrOFpBYWNCckdwMy02Nl9mdnhKeFdyYVVDZzFGRmZYT2wxbHRSYVVlNEZzd3FRMU5GVDM1Q00zbHA4Mm5PbzRWZ0ZvVVU3TEJIc3BZLVk5OXNkbU9wN3JNblZlRVRSX0R0VHhrcC1LNk5JVWFwSlpjZ3JZaTdBMmM?oc=5"
+        }
+      ],
+      "query": "intestino irritable"
+    },
+    {
+      "id": "3838c6f0e047",
+      "title": "¿Por qué algunos gases huelen peor que otros? Lo que tu intestino puede estar intentando decirte - 20 Minutos",
+      "published": "2026-12-04T05:00:00+00:00",
+      "summary": "¿Por qué algunos gases huelen peor que otros? Lo que tu intestino puede estar intentando decirte&nbsp;&nbsp;20 Minutos",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEpqYjF1ZThHNnU0SnkxSDVid25feEowdmxBcXo1bURTLXJtd3JLMFE5aGpBQVZBQjN0SnZqWVBoRmdLUC16Tk5ZTmN1S3N5LXczRmpwT1M4NWlfdERLWWRGaFpFZkdIcFZHdGlUSXZNWEJMaEFXR3hnTFNDRlRwMHFpdFFhck5HMU1Gd0JjNW5NT0Q4aUJzZHJRc3loQjVjX2dEMjh4d19KUlRjSWRMbEM1UFFIeXVGQnlVVEU3alRHMk4yOGI3VFBWQUh4WFFwclBv?oc=5"
+        }
+      ],
+      "query": "intestino irritable"
+    },
+    {
+      "id": "aeeaea311965",
+      "title": "Piden evitar los excesos en la alimentación durante las fiestas de fin de año - El Comercio Perú",
+      "published": "2026-12-03T23:49:06+00:00",
+      "summary": "Piden evitar los excesos en la alimentación durante las fiestas de fin de año&nbsp;&nbsp;El Comercio Perú",
+      "sources": [
+        {
+          "name": "El Comercio Perú",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWWQ0Z3JLSXV4cllrMy1uOWs1VDFTNUp6MTcyZ3J4aUcxd281c1hnWGRxbnJRNjZYdWNwM2tXY0t0OE1GWjV1dkphajRqTWh6cjNCMnpLc0ZEbXJyOEE2QXlMOXQtd3VXVlE1RUdMckxCQVItakFtM3BUNFIxOERZZmNtVmJWRUN6NXMyYWlKcFVZZmpWZTQ4UnlRN08tUVNfSHNYOHA3T2ZWWmJ1cVhubktmQTdMWU0tbGtnMTV30gHSAUFVX3lxTE9ua2swUTZCYVdrTllUTnNQRl9ETGtZMWlJbjhmLWJ5ZXU1blV3TF9GdHRYWWVhNEpteXJsR19OSFFkZWwtaXV1VVl3d1Z3cFJvRjRmU3c5Yl9zYy1IcDZ5X1VvWUlSM2MzUFB3NkgxOFJqRUgtVzczNm92amlFaDBZcC0zVGg1bEpVVVhGMi1tTjdtbGFjbGROWGF4eWpyVXo3ODZSUnp5YUt6Q0kyZE55WnluVW10LThCRE1JTVJINHlaZVY1RUVQTTZHSE9rN1B1Zw?oc=5"
+        }
+      ],
+      "query": "intestino irritable"
+    },
+    {
+      "id": "e5911f4b3710",
+      "title": "¿Por qué algunos alimentos crudos te sientan peor que los cocinados? - El Debate",
+      "published": "2026-12-02T03:30:00+00:00",
+      "summary": "¿Por qué algunos alimentos crudos te sientan peor que los cocinados?&nbsp;&nbsp;El Debate",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY0RkdFgybmY1M1pwVVpER0xEdDh3SGtkNWVGcTBPYS1WRWZQLUJRbXk1Z0FPcy02VzVzOWMybTVnMGt5U0VpYXdJV2UtSGJFS05BMXJkV3hlck91bVkxaDFMbXFEdzVpMlA4d3hFR2V2Q0RmTjhscF84Z0FKY0hVb1dzZFpZZVlVRmh4ZEIzazdsOXQ5dnF0Q1dJN3VHaEtnYWlNUEQzRUVQMXFsVC1zY3FnQV9zRi1zSmVqSTJNdmZ3MmpRRlZ1b21XWExxdnRrZVFR0gHYAUFVX3lxTE9HekhtdnQ0TXJYVWxWZnBFak5tal9sYUhIeFFlSHdwcnV6X0dvTjdhTmh0UFNmVDhDVDY3dVFwWUl2R2NIYlhyUmpLYllCYmtITm9jSlNfa09ORVFhczZUakdvaF9JaEgxZFVtS1dyNDk1Rk82aUxkOHZFTzk4bFBFelJBVVdET29HbWg2TE52ODdmWWJYN0trTlZKbDNwbjBGSDBiOTVKSVdkVFFFMzd5ZXY2RkxZVU5wX1N3Ni1CVUd2aWJWOUMxX0JPUlNfWGpKbmVHaVpqdQ?oc=5"
+        }
+      ],
+      "query": "intestino irritable"
+    },
+    {
+      "id": "bbf7091e947a",
+      "title": "Prebióticos vs. probióticos: en qué se diferencian y cómo cuidan cada uno al intestino - Infobae",
+      "published": "2026-12-01T09:00:00+00:00",
+      "summary": "Prebióticos vs. probióticos: en qué se diferencian y cómo cuidan cada uno al intestino&nbsp;&nbsp;Infobae",
       "sources": [
         {
           "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0VZOG9MNmlHQXBrU3MzT1VuWmF5Y3d0c3kwZWZxOGZFOGRDSHplTWJ4aERDWVlPaVEwZ0VWMFFid0tyQlI3c2ZCbVpQUXREdXFsY1VxVldQVlRxN0JnMXVjbzAyYThlbXRuUDhGLTRLb2xicldrLVRZWU1uVVZ5ajN3b290RHlOZjhMb1JTMVhjSm1xWEQ3QmpYQVlFY2FkdE9nUjhhWGd0NDROdUkzdUNTVEVfc0tldGZZ0gHWAUFVX3lxTFBZbzdmZ0RuUE40TEV3NmxRckFIQ2tPcXVSSENfbjNweWVGMDlTUkRHMGNSMXlXNTBIbXpGZ3pDV0tJelVSam05dml3UGxzaU5tTHFITHRfNTlvaV9MTnhUQlFaYTB2Z2I5WVdGQ1kyby03ZndvUWNsLTU0b3c2YkNYUXVzSUliVy1RYVlKbWtuTWdIV0xKUjJYbExpU2w3TkVwaVlqYmZ1TFNJbV8yeVFjYkN1dldSLU1xVkpzTl9qWExlM09EWmo3VXFPUC1fczk4ZjVKaWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHByUmJYOHhwSnBKRXRWdEtMSW1ZcmQ0Rm95WWZtcm11eFVhWnI1SlA0VENwZnBKQ0QzS1Nnb2VkV3V5Z214UjhrQTdIckVqM1hqakZ0OTlXWnJyRzIySHJXMG5ITEFEQkZnZFJ3b0g5Vi0wVGs1LUtiZERhaVBPWWdEVll4ZnhxT2l3d0xpNjRqMk9MZnJCc1BibDFMU2VMdTZ4VFhUdmxhczZ0eG52RTl4Mll3M3NnS2sxUVhyaFhPcFNf0gHfAUFVX3lxTE5UR2NCY0JGbjhLTERJLWdfYXJkaGZHckZaWnVBc2N4OUQydGU0TmhGLUFVVE40M2VnRmJROWdibmkxZzY4cXZMdW9penZFZDViTEd0SWJZcjRWVmlYWTk2a0tZcWdCZFBkYzFWd3JGOUk3WnNPb1ZfM09QYVkyUFZ4d0tjemc0YTBjcmtUd24tZ1VvX2Q1NTdISjRSOExtYkthakRSZU5xaHllWjJwVkk0SlI3bDh0N2pFV3VQNldxOGs5TTJYamFFWVdUX2t3M25FR3RGRFZuYjAtUUxmMjg?oc=5"
         }
       ],
-      "query": "trastornos de ansiedad"
+      "query": "intestino irritable"
     },
     {
-      "id": "5454f01e7a66",
-      "title": "Cuatro señales que pueden ocultar ansiedad detrás de la productividad constante - Infobae",
-      "published": "2026-12-06T18:45:00+00:00",
-      "summary": "Cuatro señales que pueden ocultar ansiedad detrás de la productividad constante&nbsp;&nbsp;Infobae",
+      "id": "3b73406c2066",
+      "title": "El síndrome de incapacidad para eructar: se actualizan los criterios para diagnosticar los trastornos de la interacción intestino y cerebro - La Voz de Galicia",
+      "published": "2026-12-01T04:01:56+00:00",
+      "summary": "El síndrome de incapacidad para eructar: se actualizan los criterios para diagnosticar los trastornos de la interacción intestino y cerebro&nbsp;&nbsp;La Voz de Galicia",
       "sources": [
         {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOVZtTGVoVnFVSzN5ZHhJWGJScl9tRmlHVjBSazZSR3dicEJQUE5IRndBR3hyaXJpdks5MFdxbXhRYjYybTVGNU9qTFNmbXlLbm4yeEVRMWNyWnV6TVdqV0w5cEl2eUI3b1V5Q3Nud1dXTzhFVC10T21lTE5LcEoxZjZIa21qUzhndnp6UnJ3X09vU1Y1NkVpem5qTzhJaTJVSFBWellqZHRUS3hwR0dkNExfTXRGX2hnMmg3ZVFCZFlJN1JCZWF6YdIB4wFBVV95cUxQRl9zU29NSC1YUkY0MEJucTVjZUVnNzlFTVFqM0g1NGgxZHVaSVBSa0FMUGRMaVF2YUlYOUUyNTMzWjNHLUhzcGxYMHE5STUtYmU5VFF0OFAzRzF4RG1kVEtNYzBoNzVUN1p4blhTUnpEMWpoOHAzSFBwVTJTQl9WVXlHMjNjZGVMNWZneXNaLVRNWGhnUENzbzFrYnJhT3dfYUt5TTJ1UFh5dEhpMDhIRzVJSVB5SEdIU19hZENmWkROcWVvM0VxY2JwbUFBNkFnZ2VaY0VqWEswQi1RT1R2d3lCdw?oc=5"
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNOVVNZ21WZWdOeThYOTB0VGpkcmNIelN6amIxOHZ6VElOOEtWaUVKclZBSl9mSGF0bkZFWlp3U3JKT1FhTGxwa2NKNjR5cVJBVDdnRnJSWnZRQ1RBVUhheGlfWXhVdGxINXh5N0ZrWkkwTHJROVRjT0xobDMtM1hHai1xckVwZENzVjVmMnRPazBVbnhCUk9TeVp6THF0XzFxQ3VzNWFfaWRzdExqTEhBekhVdkZwanF2NVhaRUpkRmFabzBLRWlGU2YtZFB4R3lZVHZRV09LV0ZBRWdzcUoybkx0aGIwQ1BrZklmREtMcm1BYmJwSzlQN1A3cFFYVVNiU3dEWEg5TTF0cnB0dm5VLXFiZE1ITE9rRTYtQ2Y2RllLU0pGeXVjZUFQWWpPbWVwM2fSAbcCQVVfeXFMT0Ryd0s5LVZVZVBKVkhLZThheWZpakRkSFlmaUx1eVQ4RTlaR3FjSnNCdnl3ZTFmV21aNG9IUkJER0Z1SGRJNEYtM2JpQ01PRlVfUnF2U0w4dTlTUl9wM2I3cmNuTzc1MWtxeGFNcTBVSUhNemxqbHFiSGJPZjZXLV93VmZ4TjJkLWJ3SC1zQmk4NFVmUS1UbDMtUUtYNWVIa1R1bzRFNDhyUnV4TGdnM2JKUktvNDYzX0NXa3d5YnlDMC1VVEdCay01emdzam1RU1VtYjZ2VzlULXRVT1VnX0ExNzYzejhpbEJ0OFdPUmZZcFdLek5ZdDVqN0lHcDhlMWtuOHJxNmlDdUxUNEdRWjdYbEd0WUdTWDJ3R21jZnI3bnpMYUtzRGx4TThwakZ5ZTNvN1hZV00?oc=5"
         }
       ],
-      "query": "trastornos de ansiedad"
+      "query": "intestino irritable"
     },
     {
-      "id": "6a3113c6423d",
-      "title": "Las ARL deberán cubrir trastornos mentales derivados de enfermedades laborales: ¿Cómo funciona? - Minuto60",
-      "published": "2026-12-05T00:57:13+00:00",
-      "summary": "Las ARL deberán cubrir trastornos mentales derivados de enfermedades laborales: ¿Cómo funciona?&nbsp;&nbsp;Minuto60",
+      "id": "58ab8efb2d4b",
+      "title": "Norberto Bornancini, cardiólogo: “La actividad física debe adaptarse a cada persona y condición clínica” - TN",
+      "published": "2026-12-07T10:12:02+00:00",
+      "summary": "Norberto Bornancini, cardiólogo: “La actividad física debe adaptarse a cada persona y condición clínica”&nbsp;&nbsp;TN",
       "sources": [
         {
-          "name": "Minuto60",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTW9oUEVnc2FtUEh0SjZUTTJmNjJMOUdPWENBRFdtY3ROamtMYi0yUGhzc2VZRnFxTHgxLUJpMFRjQlUxMXEzWVZGZl9SU3ZPRjF1Xy1Ndm8tdG9vMnFPbzJ1empRUWxWa2Z0NW5UOGM3X05CU2FBMkxmUjd3MHhEQ055Z2RWT01TcjhKSnd4QmJjNmNleGhDM3FyT29nY1FINDBUS2NoSE1MV1p0?oc=5"
+          "name": "TN",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcHRhcGJ1WVFoNlk3QlhUVkZyU0xvd2l6S3FkaVJoTTZFQU50M21BNzJMLVNiSTIzT1dub3JQdXkzTVhMWWNnbGpyYlFZNmlGalhna2dwTE5OMDlib2hiVHExY0hScjZfaUJyZUw1YkNKLXJ0bm5PR3NKbWdIWVJZakw4NlJHTTczenFOd1NBWl8yUUcyZ3Mta2MwVzJFc3Bqc3RieDdSRTJNRm1MLVdmak01VTRKV2Z3SHFnd3hwcjVxZFBzMFBNT2gyb0ppTXNOZW1jLVVKTXhyTGEw0gHwAUFVX3lxTE12ZjRLUFBIQ25JQ09xcE02Vmd0OHhsT1J3NHdQakNNZlhxbXBSX0lEQlhDSTdlOHhPcTJGSWVYRk9FclhRODFFakVEVFhsTDQ3T09QVVZjdm12QXRPRFhsVXgxM2RIMW1lZHBNV0tYSkJhakJ1RW5QV2p2cjV6a3FOOTFWVERsOGduZWstcTNXaDlPYVVaNnNsV0FjeDNUdkotcGxVZkVZb1c3Z3M3eWFKX2JvdEROZnd0SHRGRTM2cGJpMkc0VUI5clQ4US1CNXo4S1V2RnlJdnZWUktCeEtSc3VQVUhsR2dHWk9wbk1pNA?oc=5"
         }
       ],
-      "query": "trastornos de ansiedad"
+      "query": "isquemia"
     },
     {
-      "id": "ffca34ef3ae3",
-      "title": "ARL deben responder por trastornos mentales derivados de enfermedades laborales - Eluniversal.com.co",
-      "published": "2026-12-05T00:08:00+00:00",
-      "summary": "ARL deben responder por trastornos mentales derivados de enfermedades laborales&nbsp;&nbsp;Eluniversal.com.co",
+      "id": "e5a780024a44",
+      "title": "Este es el peligroso \"reto del acetaminofén\" que relacionan con muertes en Valledupar - El Pilón",
+      "published": "2026-12-07T02:49:56+00:00",
+      "summary": "Este es el peligroso \"reto del acetaminofén\" que relacionan con muertes en Valledupar&nbsp;&nbsp;El Pilón",
       "sources": [
         {
-          "name": "Eluniversal.com.co",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTlhaFJ1VUM3WmdCdGZZRHp5UTBWamxjM1IySlF6TFBSZWdhQ3F0YjF6UThuakFHNjhzaVVUZ0xDX0k4Z3JGam55OUhmTzQ0ZUpvQUtjSWJsTFUtWWRBVDVNX1c3RVFOY1ZPR2J5WGR1VEVJM3lmR213VHZ4d0h4X1BIbEdxWnhFWUxUaG0zTUE4RmE4bGQzVWlRNG95dUxFbGE0YU9TX3JMUGNteUhuQlYxOENKdS1yeWJXejl2SjBNQndaYzJ5Yllsaw?oc=5"
+          "name": "El Pilón",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNalM4bmJHTFFuRmNPeWhrb1lwU2c1OUhZckdQVUlrRzhwNzYyODRtUUV4aWJvS2tUUGdPV19UdlI0UWFRWkVsd1A2UmU5M0RYUmZVbk53VHFnZDU4UmhMSG5kdUdRbkc4Y0Fsa1k1OURpY2QxbUdLdmxSeVhJc0JnR2VhOWduMHFFSF9BdVR1S3FWbnB5SlJBUDB6eUh6dnpKYUp6dzVJNktwbFJMUFowVkFkZno?oc=5"
         }
       ],
-      "query": "trastornos de ansiedad"
+      "query": "isquemia"
     },
     {
-      "id": "0a7fa4587277",
-      "title": "Cuidado con el círculo vicioso de las enfermedades cardiovasculares y la ansiedad. - Vietnam.vn",
-      "published": "2026-12-04T07:14:26+00:00",
-      "summary": "Cuidado con el círculo vicioso de las enfermedades cardiovasculares y la ansiedad.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f12bf0767989",
+      "title": "Padre de Elon Musk fue a UCI por un \"miniictus\" y sigue en observación - Cityenlinea",
+      "published": "2026-12-05T19:30:29+00:00",
+      "summary": "Padre de Elon Musk fue a UCI por un \"miniictus\" y sigue en observación&nbsp;&nbsp;Cityenlinea",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0ljRTJpYlJEanlwOHI2OFdfZ3hpcmZldUM2M0xJRmh3SzZIcXRtNmloZ0M5RUYtV09zUE5xcDFyZ3k5cTdudmVYdFJNZUVhYXkwbFdjWmVRaldsaEZNaVh1WElHelBqNV9RdzY0OVF4ZVFaX1l2dlE1X0o5QTE1cg?oc=5"
+          "name": "Cityenlinea",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObWJwdE5tOEd1SjVMZWIybmVCZXZDc3BFTUJfOU9uR3p3blJxY3p2LWxiN0VyWHFROUVIemV6TTdzUkhZUUdkVzBxdEtHU18yQmpFYzlHYlA0Zjlta1lGeFppQWQ1X3VjalJMSTkwSTBTeldKU2ViLVZnTF9wQ1ZMR0h0S1ZOMjlrZmVYM1lOUGNfR2tjWVBiVm9FTHZHSTBSYVI5WGdRVVgyZElwUlE?oc=5"
         }
       ],
-      "query": "trastornos de ansiedad"
+      "query": "isquemia"
     },
     {
-      "id": "7632fb911d69",
-      "title": "Salud mental: qué es, señales de alerta y cómo cuidar tu bienestar emocional - Sur Noticias",
-      "published": "2026-12-03T17:40:28+00:00",
-      "summary": "Salud mental: qué es, señales de alerta y cómo cuidar tu bienestar emocional&nbsp;&nbsp;Sur Noticias",
+      "id": "f14b808c3fac",
+      "title": "Un grupo de investigación del Doctor Negrín se une a una red europea de colaboración e investigación del sistema nervioso - ConSalud",
+      "published": "2026-12-04T11:30:19+00:00",
+      "summary": "Un grupo de investigación del Doctor Negrín se une a una red europea de colaboración e investigación del sistema nervioso&nbsp;&nbsp;ConSalud",
       "sources": [
         {
-          "name": "Sur Noticias",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa00zQ1l0NGpIa0xoV3QyNnZBejhMZ19zei15VExuN3VWS0RraENDNjJsU0dOWGF5QXNOZDhBTGV0VEJrUlg0aENULU5UWm5LQnF4dEctQ1BoVmh3cEFOSzdtdU5IakE2M0VqdlhlRGFwVkZOY2RwZFFyc3FVek5BRkxaZFJ6cG5iUUJPSUhvUkpUaVlyazFNczN5WTRRaG1RZ1Nybjc5RlBkeVQ1THJr?oc=5"
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ196YmZOZEh4V0RXOWNzY0FUNHM1TXN3RHZmYV92S1RuTG11NW5xNEdQYUczQ3dqTHp6R2ZTX256ZUZJMzBibmx0NVVpYXhzVjFReEtrOWJCSW9fMVJJT3NwTEN6Wi1YcEpGZjJHclFJX3hrMjRiRF9NX05iVFFlcWotN3FzcHB5NHlIdGV5eDd4TGRpSHp6Qm1ybFRNV1FtalBxQTZ4amV2Z3N2VjZOX24wMl9rb1hGVG80OU9nUEhaakNTZjRlSUF6eHotQkVCZVBGaUNlLWJRZnVaRmRIYzRJTGxHRVZPM2o3di11NlZsdDAxQmNuX0lWYTVDZjQ?oc=5"
         }
       ],
-      "query": "trastornos de ansiedad"
+      "query": "isquemia"
     },
     {
-      "id": "e928f645d847",
-      "title": "Antonio de Dios, psicólogo: “La ansiedad también tiene una parte física y puede aparecer junto con molestias digestivas como hinchazón o dolor de barriga” - Vozpopuli",
-      "published": "2026-12-02T11:22:05+00:00",
-      "summary": "Antonio de Dios, psicólogo: “La ansiedad también tiene una parte física y puede aparecer junto con molestias digestivas como hinchazón o dolor de barriga”&nbsp;&nbsp;Vozpopuli",
+      "id": "0ad56d979a42",
+      "title": "Hospital de A Coruña logra ocho trasplantes en un día gracias a tres donantes - Diario en Positivo",
+      "published": "2026-12-04T08:49:38+00:00",
+      "summary": "Hospital de A Coruña logra ocho trasplantes en un día gracias a tres donantes&nbsp;&nbsp;Diario en Positivo",
       "sources": [
         {
-          "name": "Vozpopuli",
-          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOTEJTOUFCbjVKNVBDZUtQSU82QVUzeU05b0trOVJ5a3JmZDRFclZWRTFpNHUzWld5RzJDZTUwczVVVFlfX2NUVkNmSjlRTnBjcW4wLW9hV2U4UVBtOWNCaGFRckxRT3ZZMlp3M1RoVTdvX1VJLU1lWmxxNzlSanVVdXAycmlrZE5Cbmo0ZmNBQnF0NEF6WEF3NXg4MDJjZTJDdkxQRkJEWlMyQXljeGFkQTdWUVV5cnRFR2VPTHpKQmlxa2lJcGRzcGtxVUNQaE0xb0NMaDRGRVF0ZTVidDN0S2pLbTYzSUFyNUo5b3BQSGVJVjhUZWg2ckszTEZTNzJ5QlNzVDBua0U3Zm1rMkI4NmJjcGktOVZyLXlCTWRxOVhzUFI2YkhxWXpBaDTSAbICQVVfeXFMTklEdkh4SlVKVUU2MkJzUjhKY2hFLXM3MUtrYlg0LWFUTHBwUC1NN01QekNkcUE0eWRGUFVkYzhlWkJoZUIzSGdxcm80WGVTcjBEQThFR1JYY19nMUQtZlRsR25ueEp6eF91VGppWmVNbGlhZ3hwcEdVZXVIWVNoVGhSbjdxVEMwd2Nxal9ZSHVoc3lyc2tqZGFRR2doSC1fU0tJNlNjWUtJZm5aUUROLWRJUGZyQWpNLWxNalVxV1ZPUjZQdjFPNEQyV0ZOSkhSM2JLSGw4bUtfdW9ScTY2QWt6MkJRTUJ0dkpJMXo5RXZHeGNIRnBveTV4X0d3UnZ6T204a0ZPUDN5dTA3c0xwWFVMWU5vY1NuNk1hTnVld2RiT3ZJTWRSaXdLV3pqQjFmakRR?oc=5"
+          "name": "Diario en Positivo",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd2pNZmhLbVdacUttR1ozTW1aT25McVU0UVV0ZENGUFE0M0E1cVVhM3YtUDgxR2huZ1lENjdOVS1RRmVIU201aXlfSk9KLUJNdVk2aWN2eThDX19LMF9oMmZtT1ZuUUhaU0taRThKOHhZY1h2WDBNckF2dHV5c2pMRVR3ZEM4aExDMnFPM2dvaHd4bGY1TEVqZTBhak04UEkyQ29ybWFzaG51a2NIUU5ISVBybENYdWh2MmlNV1ZsM2p6QUI5c2F6aFUzbFNoMUUwZHVUdEFPMW1CX1JXY2Z1Mk8xajNhUmNkeEk0THVBSWZSUFhGUUHSAfsBQVVfeXFMTUg1T3BsVl90cmZpVDh2bUF3T0dhWGpnczlqWm1JOWJGT0hwRVdoSzhWR3RsZ3pyQlYtSlZxU0VBWUhYSVB6eWRGOHd2MHd0bU9nSlA2Q0lLbV9ZMmFsMXpzMzJHbEp5bTIwdk5ZemhXNHdmdjFtdFBYLXJaMTJld3NvTEdCSjJfRXM2VnlubF9RZnpMZlpnZkIwb2wzT0RLSjNDNl9FSnBYdnVOQkZTaV9lak10ZXhqLWp1SUowLV84U01nVEh4djBUNW9GQTRXbnZVZ0VONkxzSlE3V0VrWTVRX0NVQld1QUVUVlBnLWdoWDBJekVIQmVvamc?oc=5"
         }
       ],
-      "query": "trastornos de ansiedad"
+      "query": "isquemia"
     },
     {
-      "id": "28af237f51f4",
-      "title": "La ansiedad aumenta el riesgo de accidente cerebrovascular en un 71%: los pacientes cardíacos no deben confiarse. - Vietnam.vn",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "La ansiedad aumenta el riesgo de accidente cerebrovascular en un 71%: los pacientes cardíacos no deben confiarse.&nbsp;&nbsp;Vietnam.vn",
+      "id": "aac44d5946f9",
+      "title": "Piden ayuda en Cuba para expelotero afectado por una isquemia cerebral (aquí detalles) - Cubalite",
+      "published": "2026-12-02T12:30:06+00:00",
+      "summary": "Piden ayuda en Cuba para expelotero afectado por una isquemia cerebral (aquí detalles)&nbsp;&nbsp;Cubalite",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5"
+          "name": "Cubalite",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5"
         }
       ],
-      "query": "trastornos de ansiedad"
+      "query": "isquemia"
     },
     {
-      "id": "3435b15d7b0c",
-      "title": "El Hospital de Cruces se convierte en el quirófano de referencia en España para una compleja cirugía de tráquea - COPE",
-      "published": "2026-12-05T08:00:00+00:00",
-      "summary": "El Hospital de Cruces se convierte en el quirófano de referencia en España para una compleja cirugía de tráquea&nbsp;&nbsp;COPE",
+      "id": "a1154fc12e74",
+      "title": "Daniela Álvarez comparte cómo se sentía al verse en el espejo sin su pierna tras amputación - Univision",
+      "published": "2026-12-01T23:37:00+00:00",
+      "summary": "Daniela Álvarez comparte cómo se sentía al verse en el espejo sin su pierna tras amputación&nbsp;&nbsp;Univision",
       "sources": [
         {
-          "name": "COPE",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZkNoR2xSTk5IMC1UdlVkNDJ3d0ctWVJEY3gtb1BzZld4dFFWZFRvT1VVM0pEM2FmNVI3Y3RkRDVLbWo4VHowcDBZVHJGRWwtWUkzdUtpV212bktrSWdxQllaaXl3a2kxS3M2OWFuZlJOV0gwcUJ2Ym5LeDJZRHlaNDJuLXR5ajhRQk5iZDdNTWc0YkJseS1fTjR2Qkk3VDJhYktHeTNNYVVEaW53ZzR2alpqd2MyeU5pVW96dXFSTm9ucnBRbEhlWVhUc2JMaTh1dnZ5THlzTG9Hb2lGcENNZjd2Yk5nMFVF0gHoAUFVX3lxTE5mQ2hHbFJOTkgwLVR2VWQ0Mnd3Ry1ZUkRjeC1vUHNmV3h0UVZkVG9PVVUzSkQzYWY1UjdjdGRENUttajhUejBwMFlUckZFbC1ZSTN1S2lXbXZuS2tJZ3FCWVppeXdraTFLczY5YW5mUk5XSDBxQnZibkt4MllEeVo0Mm4tdHlqOFFCTmJkN01NZzRiQmx5LV9ONHZCSTdUMmFiS0d5M01hVURpbndnNHZqWmp3YzJ5TmlVb3p1cVJOb25ycFFsSGVZWFRzYkxpOHV2dnlMeXNMb0dvaUZwQ01mN3ZiTmcwVUU?oc=5"
+          "name": "Univision",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbkNqclpDVThTMl9ER3I4eEYzNlgwRlFTUHFxa0VDRlBYRC1BVVJtSnlyYUVKRmxPdi1VQ0FEOEJoQ0JvMkxnZ3Z0eVV2ZllTaWk0a29fMDlPMGRlc0daQ0Nvc1BDdmN2VjhjQ3pEd09KOERzRi1pMkVqcTdCcEhkRVZ1aXBTeEw4TWRvZUx4LU9oZ2NhWU9PcVcxN3JwXzI0OHpTYnJqa0lqUFBQdUF3LUtidFFkZXo0bjZ1ODRmMTV4MkdjVzdKOXFnYw?oc=5"
         }
       ],
-      "query": "trastornos del movimiento"
+      "query": "isquemia"
     },
     {
-      "id": "dc36b23006a3",
-      "title": "Desarrollan un innovador dispositivo para tratar trastornos del\nequilibrio - IM Médico",
-      "published": "2026-12-04T13:03:00+00:00",
-      "summary": "Desarrollan un innovador dispositivo para tratar trastornos del equilibrio&nbsp;&nbsp;IM Médico",
+      "id": "4296d8098f57",
+      "title": "Infarto silencioso en hombres: factores que lo detonan y cómo detectarlo a tiempo - Líderes Mexicanos",
+      "published": "2026-12-01T22:25:21+00:00",
+      "summary": "Infarto silencioso en hombres: factores que lo detonan y cómo detectarlo a tiempo&nbsp;&nbsp;Líderes Mexicanos",
       "sources": [
         {
-          "name": "IM Médico",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYjlDelkyanp6NFZ5YkVfbDkteUg3bG8ycmx6cFMzUVU2dFRDWUhxR1c0VlRmSWZXYXVFUEtjdVBuUmZiTXdXaXFlZnM1Wng4QkRhUldRMWpxdGNWUGpFV1ljclVxSEFpakdjYnpreC0zc0lJRUNsZmJzcExjTi1pdnlRMy1fZ3lFVGZBTmFjbXhGUTI3bldabW4zMHJFLUlhTU1zVExUMkpmUVdXR3BDYnZ6N1NzalNFSWdmcFNvX2LSAbsBQVVfeXFMT1NxM1l6STVkZ1YwdE93LVNuX25hOGQ1SGV4MTNCR2kwa3ZpZ2syLVpBS0VXN3BoTEJUSFh5aC1TLXR0YlpnR2R1cTg4TUVhUUw3TXpkU2JXRDNDR1hHRkJrdFNlWGpaTlF1QkJRRVN6SUxJOG5RRnVhaWtqUmlOeU9LRFJEMUJQQnZFVUN1M1VuQ1VFRkxnOTNTeHNPdmNxbk91cXZaNGhOMVZHdDFCZ3hsVElhdEtLeHZkcw?oc=5"
+          "name": "Líderes Mexicanos",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOejdUSGVnSnJWR04wc042aTVyTjY1VllKSXZEMmZiQ1pWakNCS0h1LUJlUWp5TjdGUS05SVhOVWZwTU1qZjVUUjZCWXg2dmhDZldLV1lzWWNNdDFGLTJGMjg5ZFNCMk85c1ZXb1Y0R2MzcEQ1eTlaeVM5c0F0TU15SGd3LWJLeVowTXc?oc=5"
         }
       ],
-      "query": "trastornos del movimiento"
+      "query": "isquemia"
     },
     {
-      "id": "8422498dd160",
-      "title": "Nueva rebelión cívica de los pacientes contra el\ndolor y la enfermedad - IM Médico",
-      "published": "2026-12-03T22:38:00+00:00",
-      "summary": "Nueva rebelión cívica de los pacientes contra el dolor y la enfermedad&nbsp;&nbsp;IM Médico",
+      "id": "95877880c611",
+      "title": "Dr. Pedro Ureña realiza encuentro científico “Disfunción microvascular coronaria” - Diario Libre",
+      "published": "2026-12-01T21:29:00+00:00",
+      "summary": "Dr. Pedro Ureña realiza encuentro científico “Disfunción microvascular coronaria”&nbsp;&nbsp;Diario Libre",
       "sources": [
         {
-          "name": "IM Médico",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMW0xcUNRR1lxdGtmbjEyaWFSLUpOSUZUUWUyX01IdEZTeDAwMzItb3RzcFZWWUNMMmJnRXcyRjJrTV80eFE2TG14RDFRTFFmQ3AtSG5qYmdmbVUzRDBqbFE2YXJKNTkyejRhaDFndm5senh5RkpWYzZPenR2djN3dU5OdVJvbWRYa2NmLVFTOWh2S0U3X3M1MWkyU1F5V3BxT1B5R3RvU3d1OUxvWDlEOVZMcW1ETlp6MWxVR0N30gG4AUFVX3lxTE1OcjkxdS1wOVg3TWprbkNYT1pYSkxJRXlRTmdBczd6ZGdqR0RuYkNLSlRmQ3RFWVgxamQzenVCU3ZqWjlDeFlyek1NaTlqN3EzaUJVNlZzZzI0RjgteUtoRGJMWnp2cGNDWmRFc1lXenVJRGZwQnRFNEV5ZFpadjc4RXBJeDVMOXBVY01oYWpmQkRaZnBieUV1N0pwX2hoaW53SktTWWdJSEZ4cExyQmtxZG5wTE1oSnM?oc=5"
+          "name": "Diario Libre",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTd6UDlOUHhzUGpmbFJ6bG50RFgzR1AwODJkYjRwV0o3RXdHWEQ4X1dRbFhya1hVUHBNdV9kU2NhX3lVQV9MZzVhVVlZSWp4bTdBUE5QSU45MTBPc1o0T01sVWtOdnhmMHJYdnRwemxLdE56WkplRXFxQy1LbmNNTm4wRXVBZUV2MHh5WFpBcjlUYUZPOG13NnVJckhJejhVaHJGNEVRRkRmcWfSAbABQVVfeXFMUGFDZFUyTnNUdlp1TU53c05kcHNTalZpZm9wUkRPN0VwRV9MZFFSdVEwZURuR3EyN0dYUnZxaE1XSkd6Q3FMaDJnRnRtT0gycmVMZGV3UWduZDNzTGZ4OU5uYnVXWm5FY3dBRDliU1pIcXVtWFNZQUNrRVllSUdLTTBvY1luT1Z4MHYyTUVXcFZESHJjb2FKbm90ZzVNS1hGUS1IU2JaQ09zdDd4dW9sdzE?oc=5"
         }
       ],
-      "query": "trastornos del movimiento"
+      "query": "isquemia"
     },
     {
-      "id": "b3ac723fdfee",
-      "title": "Cátedras dotadas - Baptist Health",
-      "published": "2026-12-03T16:06:01+00:00",
-      "summary": "Cátedras dotadas&nbsp;&nbsp;Baptist Health",
+      "id": "93fbdc807e7a",
+      "title": "Poduje, el mejor compañero para una mocha. Por Beatriz Veneta - Ex-ante",
+      "published": "2026-12-07T18:54:24+00:00",
+      "summary": "Poduje, el mejor compañero para una mocha. Por Beatriz Veneta&nbsp;&nbsp;Ex-ante",
       "sources": [
         {
-          "name": "Baptist Health",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOWtYOWlJc2xYazUwZ29aMXB6dDNDeFdIUTVwNkpsdl9uanBDOFlPOUg3TzdIWUthX1cwdDhUUkd4b25yVm5rTDdKZzVUN3BGeU1LM1NUTjBLRk5mbHpmMGFuNFRHTkxrMkhPRjdwRm5RMTVpQmh1U1hWa3pNOWI0Rjhn?oc=5"
+          "name": "Ex-ante",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mNzlscEI2YWROby1XeW9FT3k3bkwwOWNVUEIyZTUwc09mUG81Qk5KMUxFM21OWmwzLUdwUnQ0R2ZNZzFQcHNwQVNLaXVZVFVqOFVSZTBLbkNJQTRoRGlnM05GSkV6NXNzQVd0U0xkTnlEWExqUER4TEZyQmZLQQ?oc=5"
         }
       ],
-      "query": "trastornos del movimiento"
+      "query": "jaqueca"
     },
     {
-      "id": "b25fe4e4f57e",
-      "title": "Utilizan avances tecnológicos para dar respuestas a lesiones\nen las extremidades inferiores - IM Médico",
-      "published": "2026-12-03T15:48:00+00:00",
-      "summary": "Utilizan avances tecnológicos para dar respuestas a lesiones en las extremidades inferiores&nbsp;&nbsp;IM Médico",
+      "id": "66c8051f307b",
+      "title": "Ciberseguridad, el dolor de cabeza que todos ignoraron - ContraRéplica",
+      "published": "2026-12-07T05:37:53+00:00",
+      "summary": "Ciberseguridad, el dolor de cabeza que todos ignoraron&nbsp;&nbsp;ContraRéplica",
       "sources": [
         {
-          "name": "IM Médico",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGxTeU1saV81c0pFTnNsbUZIcUM1elJIeE5nWEFtTWt6Y3dJMjl3OFBpanU3VjFWU3BjLU00N2pqSmlhdTd5c0ZCZUxCaE1pYVN6ZDlaLWhLQWxFY19pZlBMNzB1UFNGZW9uemZWMlJleTZKZUo2ZTQtR0tsa29ROVBMM3JFNUFxV0lZSm1Mek5kMXlkeGUtNFZBTjRRRzlvQXd6VWZCVkFNT1pjQ2FUdExUZkZRdGNa0gGzAUFVX3lxTE9RWkFqY21Eb3BTZE5ad3ZtZlFxaUhBbXpMVFF5NVFXa1VRS0pYWk1CTWttNEptUEhHaWpTOHctMkYwSTRSWUZCckxsS0dXZHktTUFhYjFmalJQME43cmUxb0FwaklkNE9YVHp0dkJSdGozNk5BZGpuRXdrTnFLLVNScUdlbmNqSkxsdUJYSXFjV1J1ZFNrRVNLMWhSWnZVTXFmT19ZREhaZUVLcXNmMlVVaDVR?oc=5"
+          "name": "ContraRéplica",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbXVNZW5od0dqYWNnMkR0dUxNM0R2ZUV2Uk1sbjY2QlZqNDNhUzlfTkxDbkd5Ukc2T0cwUzhuaVFqRFphTGh4OXYyZU5YLWpTZjRROTk1NFFDV3dSeERza2lWX051ZnVTMGRPSHNvSE9iLTV3aEVvTGNURmNZYnRoU0x4bHdzY3hCc1NiRjhLS0ZHZHR5TTNRQ19GbndWQQ?oc=5"
         }
       ],
-      "query": "trastornos del movimiento"
-    },
-    {
-      "id": "ced53b86738e",
-      "title": "¿Quiénes integran el comité evaluador del Premio Personalidades Influyentes DiarioSalud 2026? - Diario Salud",
-      "published": "2026-12-03T07:39:58+00:00",
-      "summary": "¿Quiénes integran el comité evaluador del Premio Personalidades Influyentes DiarioSalud 2026?&nbsp;&nbsp;Diario Salud",
-      "sources": [
-        {
-          "name": "Diario Salud",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVE5DZURnS21wQ0ZUNHhEZGVPWXI4X0xBZWF4TlNxV1VwRVAwWnUtVzhwXzVmYUhxQ25tcDU1MXBXS05HRm5SbXZxX3Z2bjlhNzhQaDV0bTBxWUdKU1llY3RKb0tfYTlUWXlnaTdYcnhKMHpDQ182VWxGQ3NvUVVydGM5UGRKZw?oc=5"
-        }
-      ],
-      "query": "trastornos del movimiento"
-    },
-    {
-      "id": "57045c253d50",
-      "title": "La inteligencia artificial abre nuevas vías para el tratamiento de enfermedades neurológicas. - Vietnam.vn",
-      "published": "2026-12-02T14:41:23+00:00",
-      "summary": "La inteligencia artificial abre nuevas vías para el tratamiento de enfermedades neurológicas.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXI4ZTVTemw1LTZjRWt1NVVhd1ZmSGxNSjBWS0lGM2s4RDIxeEdWWVF0N01zOEdzdGlEcDFMUkdMLUwxcWVsZU9GTndjYzEzd0lHZVl2NElROEoyUGxOWDdRLWZRcl9uc2Yycm54Qko0ZUN0aGQ0RUhMN2trTVF2V2hPU3V3VmpyWEJVZUpMRklseHJO?oc=5"
-        }
-      ],
-      "query": "trastornos del movimiento"
-    },
-    {
-      "id": "382bf1baa677",
-      "title": "Viceministro de Salud: El envejecimiento de la población aumenta la carga de enfermedades neurológicas. - Vietnam.vn",
-      "published": "2026-12-02T11:46:36+00:00",
-      "summary": "Viceministro de Salud: El envejecimiento de la población aumenta la carga de enfermedades neurológicas.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbm5FUF9pSlVHOV9EdWN3NE9RWGlxZ3BYOUxBLVQzLXpKcTdvcmtHSEJpYmNxTTVyZE9VaTctNGN3aUxCSnpGY2hyb1I4aTNnNktVckRXcTZSZ1ZUb08yWEV2ekRBMG9Ra2lQZXlpR05WTWxDN3hPblk0Qm9lMW1qbFVvM3RqWms0WFJpTEUtbnFHTGRVTkRvcEpZMkJJdw?oc=5"
-        }
-      ],
-      "query": "trastornos del movimiento"
-    },
-    {
-      "id": "fbddb4561cbc",
-      "title": "Optimismo ante el síndrome de Dravet - El Imparcial - Diario liberal e independiente",
-      "published": "2026-12-02T07:27:00+00:00",
-      "summary": "Optimismo ante el síndrome de Dravet&nbsp;&nbsp;El Imparcial - Diario liberal e independiente",
-      "sources": [
-        {
-          "name": "El Imparcial - Diario liberal e independiente",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXZKaE9xRlh5eVlJT3FGZDBuU2hfRmdWZ1MtTUp1TW5kOUw1MVRnZ2lSTlRPQnl5WW9aMkVmS1p4QVh2azhTY05lT0x6UGVLMFQ2YnByRVpzdFVjVnc1aUpzbFo3SUhGVWg2alZHX3ZsRjQwelBqSndhYmM3bXVvSlZpVFppdlZ0Ny1NQnhWZ0hobG5pWk5R?oc=5"
-        }
-      ],
-      "query": "trastornos del movimiento"
-    },
-    {
-      "id": "fc471807552d",
-      "title": "El abordaje del párkinson pasa por conocer cómo evoluciona la enfermedad entre consultas - IM Médico",
-      "published": "2026-12-01T10:36:00+00:00",
-      "summary": "El abordaje del párkinson pasa por conocer cómo evoluciona la enfermedad entre consultas&nbsp;&nbsp;IM Médico",
-      "sources": [
-        {
-          "name": "IM Médico",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbW4xTmVzSnBoZml0cThSYkhxaXZHNGxpLXhuTVViMHotVUhUYjhrbTJ4Rm4zMWtKYmh6bnFUTWdJWXVFd2N6dTFKbHJDdkxYQi1WTW9rbzExYXcwbWt4Q3VEVGVZVEhQbWsxUUVBNmtrT3h1TWRMMUZwQjVxMWFKSWlDN0lrU1FoSHJmV3I0RF9EVXpDWC1TT0lHVE9oNk5BdXVPNlNJZzhXTWVFN3FqcUUxLTluMVpsOGVvMnpxRjDSAbsBQVVfeXFMTXdoMXFjSVZBVldOS3l1TVdUV19wTkROSjhGbnpubGMyVjlKVW5JTkxxdmhRUkQ1SGhHNl90T1pXZFNDZjBfNWlFNEpCTmNfNkEycDk2WXlCb2h6d3M2RXdYc0M1bndlcTFhQ0xvXzdQZHN0ZjYyaHhYLVIyNGIxSWZpREVvb2ttdGoyX0N1ZDZDUHFqZEk5a0ZkdXZpS2NjRmRMa1dGNHhrRWI3bzh5SUpoUDV0T2lMZURkSQ?oc=5"
-        }
-      ],
-      "query": "trastornos del movimiento"
-    },
-    {
-      "id": "8d19ed06d354",
-      "title": "Identificar señales de enfermedades hematológicas puede acelerar el diagnóstico - de reporteros",
-      "published": "2026-12-05T07:36:18+00:00",
-      "summary": "Identificar señales de enfermedades hematológicas puede acelerar el diagnóstico&nbsp;&nbsp;de reporteros",
-      "sources": [
-        {
-          "name": "de reporteros",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlU3QlRBMVhXVWVCZ2xZdVhmMHRKbktHR2kxalptdXNrOGkxZkxqa2VTUzNyX0RRUU92aVZYZUlIWUlrSzNGS3gtRDV6OGg0cEFDNTJmTUcyLW9TdGU2OTk4VHpQRUlQSGRpR2JWNVhsTDZqaU10T0FhOUNJU2JjME9GendhU3hUbTVXM205M2QwMU9RaEV5dnR2elBlZlRkUDNHYm1SRWhGT1QwS0M2d3RQMlgzME0tcVdz0gG7AUFVX3lxTE52VTdCVEExWFdVZUJnbFl1WGYwdEpuS0dHaTFqWm11c2s4aTFmTGprZVNTM3JfRFFRT3ZpVlhlSUhZSWtLM0ZLeC1ENXo4aDRwQUM1MmZNRzItb1N0ZTY5OThUelBFSVBIZGlHYlY1WGxMNmppTXRPQWE5Q0lTYmMwT0Z6d2FTeFRtNVczbTkzZDAxT1FoRXl2dHZ6UGVmVGRQM0dibVJFaEZPVDBLQzZ3dFAyWDMwTS1xV3M?oc=5"
-        }
-      ],
-      "query": "trombocitopenia"
-    },
-    {
-      "id": "148a37858c6a",
-      "title": "Dengue el otro virus que acecha a Cartagena - Eluniversal.com.co",
-      "published": "2026-12-04T10:45:45+00:00",
-      "summary": "Dengue el otro virus que acecha a Cartagena&nbsp;&nbsp;Eluniversal.com.co",
-      "sources": [
-        {
-          "name": "Eluniversal.com.co",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTmZBekJyYzJobHp3VUcwS1pmWmlZVWIzWDBhOGZtRDBwcjA3TmVwV3pOd1NONlZIbG9KcndtVVQwclA5WmNLZ3FMdC1SVmkxMnhIYTRocXhLdFFCVHoxclprbDBTc29nQkZ3QjlZajNpUTN1S0l6cmFFdDBxNE10QTZPTmdoc1BQRFRLdmlMUWdubTVJNVZiSklIS3Z4c3JodGg0aURHYm03SXAtX09EdTZHUHpzRjZiMWZsbFZ0Y09PdFZDY1FzamxFTTdOTERPOWduWUZaQVV2OThmQ0EwNEI4ZzR2ZFA3VFJUU3BWeUZhYWgyM3JlLTBoY2NSZw?oc=5"
-        }
-      ],
-      "query": "trombocitopenia"
-    },
-    {
-      "id": "26d9f6db8a91",
-      "title": "Thủy đậu ở người lớn, không chủ quan với nguy cơ biến chứng nặng - Vietnam.vn",
-      "published": "2026-12-03T15:19:11+00:00",
-      "summary": "Thủy đậu ở người lớn, không chủ quan với nguy cơ biến chứng nặng&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWJnZk5PZEx1WE9QRm5hX2N2WlpBUDI3cUZEX3BmdEh6S0NIcU41SExXT0d0MEhjcl81YU1jSWozRmFza201NnlHQlJtckVtWnYxZURETHZaRV9jV2xBWHdYVkZhdzNyYUVKSE1Wc182aFNpa0hCcGtaQ25TZlZDOFpGR3NCaC16Z04tS0VqUllYWWc?oc=5"
-        }
-      ],
-      "query": "trombocitopenia"
-    },
-    {
-      "id": "839a4432fd69",
-      "title": "Dengue grave o hemorrágico: riesgos, complicaciones y atención hospitalaria - Infobae",
-      "published": "2026-12-02T00:43:00+00:00",
-      "summary": "Dengue grave o hemorrágico: riesgos, complicaciones y atención hospitalaria&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcmZXU2ROZlVqSEVFUWI3XzZqZDlXR3ZrT2s4NE1EaEhpVGZmdG96dmF0a0Vxa21EcUZ0SmE5NEsxOElQQUo3c0s3M19oRld0aEVIREtyX080a0dBU3dCS2N3dC1pd1pWbHY2Z25PeUtLTzVkVjhjQWVQM0w3SE1KcTZacnhHWF9MTnhKYVB1SDFPNk1wZ3RBR2hVOS14cmdfR1dxSV9kQTYxMVhMTjRCdnlySHDSAc8BQVVfeXFMTTVlSGF4LWNPbE9UVk9UMDZxRE1iQ3htNDRZc2VUM3lPUjJQc2FLV2pILUVYSlhTUGtOMGVwWTNncHhjUjRpQzdmVWUxazNmaWdaOXc1ekVOa3U4Wk1Lel94ckREVE54UlJFcmVJd2RMdmtLd29HSnlvaEFJc0VmTzhBclB5RkRlUllRcXE5eDVCUUhCSk9rNUxSRFUzWUxuNEhuM19RdGZYU3FHUlhQZGhXT0l6VEMyejJKZHpCM0U4dkYyQVlHLU1XTWFubW5z?oc=5"
-        }
-      ],
-      "query": "trombocitopenia"
-    },
-    {
-      "id": "85ef6e3115ff",
-      "title": "Desafíos y Avances en la Atención Sanitaria de Napoli 2026 - Il Mattino",
-      "published": "2026-12-05T15:59:48+00:00",
-      "summary": "Desafíos y Avances en la Atención Sanitaria de Napoli 2026&nbsp;&nbsp;Il Mattino",
-      "sources": [
-        {
-          "name": "Il Mattino",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeW43S003TjczTXpVTTdXdUJveGRoQUtGMkxqUzc3RDJnVmRQMzBkUVJXVVV2MHFpVmdvRXJJVXJXa3RNRjJVQVFLaXRLTURLWU40MHJTY3lyNXlQSm56bU9YcW9rZE0wS3hHeVRYZnRueEZXNERJMUlZWWF1V0tGWk9haVhaUFFYaVlscDNrUGlLV3pDZ0tqd3VmREVHejNK0gGmAUFVX3lxTE9iR21QN0pUaVJJSDJUc2FZb3V0Rm5IX3pvc0R1Y09xYjFJTTBodUJHd1Vocm9xb1BacG02aWhCQUtNOGZqTTlrTGd5eDNtZHZyWlFIbWxDN0UtS1doV3ZhY3lNTWlNNjJWa1NnNTN1Z202SWhKcjhuUFdscEZzaVpOaHl6RXg5X2MwaW9ETXo1d05UUlU5LWFOcGV2U3lBYWI4QzFGSXc?oc=5"
-        }
-      ],
-      "query": "trombocitopenia inmune"
-    },
-    {
-      "id": "057d92d8cb3a",
-      "title": "Climb Bio en la conferencia Piper Sandler: avances en su cartera y catalizadores para 2027 - Investing.com España",
-      "published": "2026-12-03T17:47:00+00:00",
-      "summary": "Climb Bio en la conferencia Piper Sandler: avances en su cartera y catalizadores para 2027&nbsp;&nbsp;Investing.com España",
-      "sources": [
-        {
-          "name": "Investing.com España",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRm1HbDNIUFB2ZHRCLVRPQ2hkek1ObXlUenp0LTlxTTN2MDk0N1NLQlhoMnlpQll4ekZpLUVqRHVNcy1RZnU2SkFjYUJSTGUwRWt3cC1pQjl2T0t5Um02U3llZ21QdlhlZ016U0c3TFFneGJsb0ttTy1maXJCV1BuWExtSU92eHE4RmlqUlNtaDZyVzNJbHk3WjFfcjRSTThib3dYR1lOT1A5azM4SUl4Y1JJYXRfU0dHOXREQVdtZFROZGNJUlFEZFlSREE1SW0yMWlNQ3ZrTElSVTJP?oc=5"
-        }
-      ],
-      "query": "trombocitopenia inmune"
-    },
-    {
-      "id": "cad3de6ea27a",
-      "title": "Aspirina desde el primer día después de una artroplastia de cadera o rodilla: qué mostró el ensayo EPCAT III - INFOMED",
-      "published": "2026-12-04T10:05:40+00:00",
-      "summary": "Aspirina desde el primer día después de una artroplastia de cadera o rodilla: qué mostró el ensayo EPCAT III&nbsp;&nbsp;INFOMED",
-      "sources": [
-        {
-          "name": "INFOMED",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMmllQlBhcDVPNTZvTkdrRGtVTzVpWTJXWlBOalkyR3V1akpQUjJJcjVIeTVRSDNSS0Jveno2ZHprN0ZGVW1HMjBjaFBTSjhEaTh6X1VWb1lxSDNJSkoxT3V4YllPNUx4QWNYdGJGUHJWQ1dJREFFd2g1VjhkanBmRVBzWERoVXQzNGhBLVlKQmJSU1d6QU9nbnJIeEVEempIN0hSeXNQZGlicU41VmtJc2FsdjJKR3o4b3ZHQ211andEWnFmbmNDaTltaw?oc=5"
-        }
-      ],
-      "query": "tromboembolismo venoso"
+      "query": "jaqueca"
     }
   ]
 }
