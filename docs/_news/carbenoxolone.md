@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbenoxolone. 7 indicaciones predichas."
 permalink: /news/carbenoxolone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Carbenoxolone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carbenoxolone?">
-<strong>Carbenoxolone</strong> tiene actualmente <strong>1 noticias</strong> y 7 indicaciones predichas.
+<strong>Carbenoxolone</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -32,14 +32,24 @@ Esta página combina las indicaciones predichas por IA para Carbenoxolone con la
 <li>Enfermedad metabólica de la biotina (biotin metabolic disease)</li>
 <li class="indication-matched">filariasis<span class="indication-tag">📰 elefantiasis</span></li>
 <li>bile duct disease</li>
-<li>bile duct neoplasm</li>
+<li class="indication-matched">bile duct neoplasm<span class="indication-tag">📰 cáncer de vías biliares</span></li>
 <li>tinea nigra</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/carbenoxolone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vías biliares</span>
+
+<span class="news-basis">Relación: “cáncer de vías biliares” → indicación predicha «bile duct neoplasm» (L5)</span>
+
+Fuente: [saluddigital.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
+
+---
 
 ### [Joven con elefantiasis comenzó tratamiento en Medellín: familia sigue buscando recursos para viajar a México](https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5)
 

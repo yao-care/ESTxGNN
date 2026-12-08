@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flecainide?">
-<strong>Flecainide</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
+<strong>Flecainide</strong> tiene actualmente <strong>12 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Flecainide con las �
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (12)
+
+### [Alex Oviedo muestra nuevos avances en su salud tras sufrir un derrame cerebral](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSm5vcG92dWoxeWRMU2R4Nk4zY2JDamI5RGJfRVljOVNyeVZnU2EzbUxMVENKNGZzVFM5c1N0Um9sZDJtbmxvZmNEWkJXUUF5dmZDMlp2bzhzYjZKTEJDQjhWWG5Vb0M5WnFyckdsajVVRnd5UGFHbnRMeDFleEg4Z0t3YnByUVExaXdfdVduNVIwbW93dXZnVlFn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [elsalvador.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSm5vcG92dWoxeWRMU2R4Nk4zY2JDamI5RGJfRVljOVNyeVZnU2EzbUxMVENKNGZzVFM5c1N0Um9sZDJtbmxvZmNEWkJXUUF5dmZDMlp2bzhzYjZKTEJDQjhWWG5Vb0M5WnFyckdsajVVRnd5UGFHbnRMeDFleEg4Z0t3YnByUVExaXdfdVduNVIwbW93dXZnVlFn?oc=5)
+
+---
 
 ### [Chris Murphy anuncia que saldrá de rehabilitación tras un accidente cerebrovascular](https://news.google.com/rss/articles/CBMiekFVX3lxTE9NelFXeGtlSk5EcDNUMVdmQVoteUNsTi1NUjlPLUExQW90MmdIbzZ4dVViR2NZcDFqVXpmcWhITWt5Q09mNEp1dHMtVHJJUlAtODFOOUZ4dmRlakRnTG41bTRXM2JUcFd2bnZISW4xek5EV2IxRUJuSEZn?oc=5)
 
@@ -50,6 +60,36 @@ Esta página combina las indicaciones predichas por IA para Flecainide con las �
 <span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «ictus (stroke disorder)» (L3)</span>
 
 Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiekFVX3lxTE9NelFXeGtlSk5EcDNUMVdmQVoteUNsTi1NUjlPLUExQW90MmdIbzZ4dVViR2NZcDFqVXpmcWhITWt5Q09mNEp1dHMtVHJJUlAtODFOOUZ4dmRlakRnTG41bTRXM2JUcFd2bnZISW4xek5EV2IxRUJuSEZn?oc=5)
+
+---
+
+### [El hombre sufrió un derrame cerebral mientras nadaba en el mar en Nha Trang.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWVvMlM4a3lGZ3U3N2dXWGRMbmM5X3Y1VmdRc0RQTDNHNGFLSkZTYVRjZzJpY0dvUUJfVnFEMHZ1MzFjSXgydzd5STNPcGlGZThEOXdjSmlSdzlpU1NhQ2xDeU5JdHlsaUZfanlDNElJdzNXbmFwRmVlSnpQUFpqUw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWVvMlM4a3lGZ3U3N2dXWGRMbmM5X3Y1VmdRc0RQTDNHNGFLSkZTYVRjZzJpY0dvUUJfVnFEMHZ1MzFjSXgydzd5STNPcGlGZThEOXdjSmlSdzlpU1NhQ2xDeU5JdHlsaUZfanlDNElJdzNXbmFwRmVlSnpQUFpqUw?oc=5)
+
+---
+
+### [Un turista fue rescatado a tiempo tras sufrir un derrame cerebral mientras vadeaba en el mar en Hon Chong.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQd0tUekdsRnNxdVM5ck8tTFZtYWFXZHRNWFZWb25fNXVkU3Zoamd0OS1LelVLUWZfOTVxZUY0cVdhZDlwaEQtelZrZ1Q3alBkYWVtc0hqbjJCX004REZMT0NTU0NVTHNWMVFvYmtOUWdxdm9hUDVlUXd6X3BUTC1uT1ZOUzk?oc=5)
+
+2026-12-08 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQd0tUekdsRnNxdVM5ck8tTFZtYWFXZHRNWFZWb25fNXVkU3Zoamd0OS1LelVLUWZfOTVxZUY0cVdhZDlwaEQtelZrZ1Q3alBkYWVtc0hqbjJCX004REZMT0NTU0NVTHNWMVFvYmtOUWdxdm9hUDVlUXd6X3BUTC1uT1ZOUzk?oc=5)
+
+---
+
+### [Muere querido cantante de regional mexicano tras semanas hospitalizado por un derrame cerebral - Revista Fama](https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0FBQ1ZXMV9fSHI4Vzc0MElwaDNtc0N2UG9ZUE9iV18xRS1KQ1lxeUpUMWpndXlRYzZWLVQyT0h2Snc1aGVMVlNoNlBxOUplM2JSQ3ZBY1JhclFTN1R6NlpWUVdDdDNwbURZQWp1WHRGOUxkRWZiUzQ2MHVNRFc4Q0J1d245TmNQcGMxbHV3TGd3X0xvYnlod0R1RWh4R2tQYm5BbHVMS0pLLVhRazA4T2UxNA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Revista Fama](https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0FBQ1ZXMV9fSHI4Vzc0MElwaDNtc0N2UG9ZUE9iV18xRS1KQ1lxeUpUMWpndXlRYzZWLVQyT0h2Snc1aGVMVlNoNlBxOUplM2JSQ3ZBY1JhclFTN1R6NlpWUVdDdDNwbURZQWp1WHRGOUxkRWZiUzQ2MHVNRFc4Q0J1d245TmNQcGMxbHV3TGd3X0xvYnlod0R1RWh4R2tQYm5BbHVMS0pLLVhRazA4T2UxNA?oc=5)
 
 ---
 

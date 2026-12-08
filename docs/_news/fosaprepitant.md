@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Fosaprepitant</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [¡SOS PARA VERACRUZANA! - *Familia pide ayuda urgente para Ana hospitalizada por absceso cerebral en República Dominicana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaGpxdTJueW5vN2NzQkJFMVRPYkxubmgwRDFJN2NMVW9IZ2FzeG5vLXprQlp0ZVZjQ01VR2kwNjFyYzA1N1NOOHYyTVlxRUNhS2M5SWs3R1dtdXk0Q3NUM0ppeGRueEpod2RxM29wT1B3dG41Um5FSlh6NTR4eHlybFdOVVo1emlzUmtWb1RhSl8zQkJmc05vamZwY3hUdTVFVUhOd1NsZnZmX1llQTRvdUlzWThBSkNKYngxZXJ5Z2ZGajdnQkdoRHVaSnowQUxiZTA5RXBjVjdQdXJpXzlObmRn?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <span class="news-basis">Relación: “absceso cerebral” → indicación predicha «intracranial abscess» (L5)</span>
 
 Fuente: [NOTIVER](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaGpxdTJueW5vN2NzQkJFMVRPYkxubmgwRDFJN2NMVW9IZ2FzeG5vLXprQlp0ZVZjQ01VR2kwNjFyYzA1N1NOOHYyTVlxRUNhS2M5SWs3R1dtdXk0Q3NUM0ppeGRueEpod2RxM29wT1B3dG41Um5FSlh6NTR4eHlybFdOVVo1emlzUmtWb1RhSl8zQkJmc05vamZwY3hUdTVFVUhOd1NsZnZmX1llQTRvdUlzWThBSkNKYngxZXJ5Z2ZGajdnQkdoRHVaSnowQUxiZTA5RXBjVjdQdXJpXzlObmRn?oc=5)
+
+---
+
+### [No hay que confiarse con respecto a la lepra, aunque el número de casos nuevos haya disminuido drásticamente.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHJYc3ZOUFZtNGY1NWczZkFmcnQ2cEdvbDQyTC1tSXVSUERBSW55MnpWWDZSNDBwd1pma1hhN1ZSZklqelgtOU1DZkVrTklTVzFJLVR5QzQxT2hkM1psaUFCclVEZENGMEJMTnhGZWhKVW1EakxLQzZKd25RQkdaV3VuRXI0bzQ1OGc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHJYc3ZOUFZtNGY1NWczZkFmcnQ2cEdvbDQyTC1tSXVSUERBSW55MnpWWDZSNDBwd1pma1hhN1ZSZklqelgtOU1DZkVrTklTVzFJLVR5QzQxT2hkM1psaUFCclVEZENGMEJMTnhGZWhKVW1EakxLQzZKd25RQkdaV3VuRXI0bzQ1OGc?oc=5)
 
 ---
 
