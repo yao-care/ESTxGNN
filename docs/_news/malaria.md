@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre paludismo (malaria)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre paludismo (malaria). 9 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre paludismo (malaria). 12 noticias, 3 medicamentos relacionados."
 permalink: /news/malaria/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre paludismo (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre paludismo (malaria)?">
-<strong>paludismo (malaria)</strong> tiene actualmente <strong>9 noticias</strong> y 3 medicamentos relacionados.
+<strong>paludismo (malaria)</strong> tiene actualmente <strong>12 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Esta página reúne las últimas noticias de salud sobre «paludismo» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (12)
+
+### [Obtiene Jalisco certificación como Estado Libre de Paludismo - Quadratin Jalisco](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWk5OGhXcmwtTmJVd0p4ZTJIN25SNk9feHBQLWkwWU1rNUVreTBMbGRNSmUzQkNHY0VXUDVVaU1hUkVKNUhLdG82LXdnTzhQU1FLOUp0XzF4eVkycTlOSF8xakh4a1A5SVVrbGxBUkVoMVFnV2lZbmtjdVc1aDlDbVlkVWFLVS1VZ1NMVFRFREowLUV4NHo0RWJJLTZFcW1qZkE?oc=5)
+
+2026-12-07
+
+Fuente: [Quadratin Jalisco](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWk5OGhXcmwtTmJVd0p4ZTJIN25SNk9feHBQLWkwWU1rNUVreTBMbGRNSmUzQkNHY0VXUDVVaU1hUkVKNUhLdG82LXdnTzhQU1FLOUp0XzF4eVkycTlOSF8xakh4a1A5SVVrbGxBUkVoMVFnV2lZbmtjdVc1aDlDbVlkVWFLVS1VZ1NMVFRFREowLUV4NHo0RWJJLTZFcW1qZkE?oc=5)
+
+---
+
+### [Yucatán logra certificación nacional por eliminar transmisión de paludismo - Reporte Indigo](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnVhREZXbVBwQlliWFJHZS1tUTZBX3pGQjdja2xrWjkxOTVfQnhEc2VzVmRocXc2QXVwc0xLYUlPLUYybGFBalp6cHllb0lMY3dmUTAtOHpTelVSb2dNNUNGelQ5TF81a3ZPVjlkSC0zWUFMRm9GX05QUGRPTmRuemkyMVA3dDNNNWVfcG42b3V2VFdyYzJ0VDliaWo0c1JmcmgzY3FhVGtQbm1JaUx6VTBkSWZybFBKT3FUc25Obm45eXFsMXZzSUpSX0E?oc=5)
+
+2026-12-07
+
+Fuente: [Reporte Indigo](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnVhREZXbVBwQlliWFJHZS1tUTZBX3pGQjdja2xrWjkxOTVfQnhEc2VzVmRocXc2QXVwc0xLYUlPLUYybGFBalp6cHllb0lMY3dmUTAtOHpTelVSb2dNNUNGelQ5TF81a3ZPVjlkSC0zWUFMRm9GX05QUGRPTmRuemkyMVA3dDNNNWVfcG42b3V2VFdyYzJ0VDliaWo0c1JmcmgzY3FhVGtQbm1JaUx6VTBkSWZybFBKT3FUc25Obm45eXFsMXZzSUpSX0E?oc=5)
+
+---
 
 ### [Autoridades federales certifican a Guanajuato como un estado libre de transmisiones de paludismo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5)
 
@@ -55,6 +71,14 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRm
 2026-12-05
 
 Fuente: [agendahidalguense](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWlibXdqOGpLMmp4Wnd6aWJYQ212bTlncVFCSXg2X3d1V2xoQ1JGNm9mNG5SNEdsZzZSZjNEemlVN3JSTWFlSmY0UzhidEl0RFhWcnFwMnhMalpxZG5HNHZtdjBzYVRCZjE5b0k3WVQyaTl4eTFhMW1CQ2NmTHdJX1JYbjNSeUJ6Uk1OVmxuaEdCYWtNVklBN0xLd0FHaVBYbVY3QW1Ka3NiXzVJdzBpVXJLRGpjLXBvQnVOZ194Rk5OWWRCZTRR?oc=5)
+
+---
+
+### [Reconoce SS a Coahuila y otros 17 estados, por sumar tres años sin transmisión autóctona de paludismo - La Rancherita del Aire, desde Piedras Negras, Coahuila, México.](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdkg4a2NDbGoyME9aekpFcm1tUDlmMUJhRDNKaDdBbEtMUkdpVnJIR1VucjZ4U3lSUEpZTVI1eFNxdmhhdUdHdnpzSEp3RE56OGlEUjF4ZFBaWFF3M3E5T0czd09fY0I0ekVKM3JIdXpCSEtGT2ZTQjRSWWd2alZJOGhNU2RiNmVPM0xQeFJ3SmttSEFuZnY0U0JyRU91cDdHa3FFWXM5Y2h4OUNhU05IZXZQSkRqZGs5WmVtV2h0UmJvN1c4akNXbWtIYnh4LXJsSFZyaEREZC1RenRFSll4R3hjNmZaMUpRWjhUcQ?oc=5)
+
+2026-12-05
+
+Fuente: [La Rancherita del Aire, desde Piedras Negras, Coahuila, México.](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdkg4a2NDbGoyME9aekpFcm1tUDlmMUJhRDNKaDdBbEtMUkdpVnJIR1VucjZ4U3lSUEpZTVI1eFNxdmhhdUdHdnpzSEp3RE56OGlEUjF4ZFBaWFF3M3E5T0czd09fY0I0ekVKM3JIdXpCSEtGT2ZTQjRSWWd2alZJOGhNU2RiNmVPM0xQeFJ3SmttSEFuZnY0U0JyRU91cDdHa3FFWXM5Y2h4OUNhU05IZXZQSkRqZGs5WmVtV2h0UmJvN1c4akNXbWtIYnh4LXJsSFZyaEREZC1RenRFSll4R3hjNmZaMUpRWjhUcQ?oc=5)
 
 ---
 

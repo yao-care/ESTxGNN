@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre ictus (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ictus (stroke). 6 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre ictus (stroke). 7 noticias, 3 medicamentos relacionados."
 permalink: /news/stroke/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
-<strong>ictus (stroke)</strong> tiene actualmente <strong>6 noticias</strong> y 3 medicamentos relacionados.
+<strong>ictus (stroke)</strong> tiene actualmente <strong>7 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
 
 ### [¿Puede el ARN mensajero reducir el daño cerebral tras un ictus? - La Vanguardia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTIxNWJoQnVGa1lmWUJKWmQ5aUFzT25LblkxZ284YU1kWEYtTlY1ajZsT2FVUWhCVHZMdUwwQS1RZlAzT0JfSldZaHdZSEZwNDB5Ml92SURnNHV3N3lXaTZfUGk0bzgtY3hKbmpBT0ZRQ2RCLW54TmlXdzFXcHc4eVdBeWJwVHV4ZDQtZ0djUmt3ZVFIcU5nVmozdWowYnVtRXJv0gGoAUFVX3lxTFBNM0FKRG9wUDYybjhOTHdwLUNkbl9pM3JuazcyZlgyNDBDMXNqdXlpaERydmRIbGlHYUdtbTFCNmRqS0MyU2xBa2l2dkpwTk4xZm1Za1BoakdDU1ZWcjdVc2V2Ynk2TXp5ckRfU0JldTRUNXk5WFNEd1VJQy0tUWRHVlZVdmpfMng1cDZTbjhJTnN4WnpsZHFqNnV3c0Z2TzUzdFFHUnpsRg?oc=5)
 
@@ -79,6 +79,14 @@ Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZHhLdkhL
 2026-12-02
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
+
+---
+
+### [Cómo evitar otro ictus: los medicamentos y el nuevo asundexián](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXpydFctd3A2VDNPVDJ4QlM3R0lDV0NYbjB3WlhVRzJwZnI1TVVaNXcyZ192a3Uxa0VWWjVncWtXamVILUJrcFRCbWZ1eC1yYUpNOHVnLThxYklmSFZzUmVtMXZCR0pEUkFLZ19McW9pZHNSZlREOTFLa0hJd203MWVVZ29IQQ?oc=5)
+
+2026-11-22
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXpydFctd3A2VDNPVDJ4QlM3R0lDV0NYbjB3WlhVRzJwZnI1TVVaNXcyZ192a3Uxa0VWWjVncWtXamVILUJrcFRCbWZ1eC1yYUpNOHVnLThxYklmSFZzUmVtMXZCR0pEUkFLZ19McW9pZHNSZlREOTFLa0hJd203MWVVZ29IQQ?oc=5)
 
 ---
 
