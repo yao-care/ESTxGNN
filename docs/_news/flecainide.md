@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flecainide?">
-<strong>Flecainide</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
+<strong>Flecainide</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Flecainide con las �
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [Chris Murphy anuncia que saldrá de rehabilitación tras un accidente cerebrovascular](https://news.google.com/rss/articles/CBMiekFVX3lxTE9NelFXeGtlSk5EcDNUMVdmQVoteUNsTi1NUjlPLUExQW90MmdIbzZ4dVViR2NZcDFqVXpmcWhITWt5Q09mNEp1dHMtVHJJUlAtODFOOUZ4dmRlakRnTG41bTRXM2JUcFd2bnZISW4xek5EV2IxRUJuSEZn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">accidente cerebrovascular</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiekFVX3lxTE9NelFXeGtlSk5EcDNUMVdmQVoteUNsTi1NUjlPLUExQW90MmdIbzZ4dVViR2NZcDFqVXpmcWhITWt5Q09mNEp1dHMtVHJJUlAtODFOOUZ4dmRlakRnTG41bTRXM2JUcFd2bnZISW4xek5EV2IxRUJuSEZn?oc=5)
+
+---
 
 ### [¿Puede el ARN mensajero reducir el daño cerebral tras un ictus? - La Vanguardia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTIxNWJoQnVGa1lmWUJKWmQ5aUFzT25LblkxZ284YU1kWEYtTlY1ajZsT2FVUWhCVHZMdUwwQS1RZlAzT0JfSldZaHdZSEZwNDB5Ml92SURnNHV3N3lXaTZfUGk0bzgtY3hKbmpBT0ZRQ2RCLW54TmlXdzFXcHc4eVdBeWJwVHV4ZDQtZ0djUmt3ZVFIcU5nVmozdWowYnVtRXJv0gGoAUFVX3lxTFBNM0FKRG9wUDYybjhOTHdwLUNkbl9pM3JuazcyZlgyNDBDMXNqdXlpaERydmRIbGlHYUdtbTFCNmRqS0MyU2xBa2l2dkpwTk4xZm1Za1BoakdDU1ZWcjdVc2V2Ynk2TXp5ckRfU0JldTRUNXk5WFNEd1VJQy0tUWRHVlZVdmpfMng1cDZTbjhJTnN4WnpsZHFqNnV3c0Z2TzUzdFFHUnpsRg?oc=5)
 

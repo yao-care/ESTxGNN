@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [Novo Nordisk presentará estudios sobre anemia falciforme y hemofilia A en reunión de ASH - Diario de Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFlETHNIc1lzMVpYeGZteEY4eXRXYUVKR2xPYTF5ZWNMYlVPYjFMTEVUZTY5MkhnWEk3X1BVSlV5VGg3dDdfUEpQSEMxTERYU3FWNVNSZlZjWkVtb3JaM2F5VjhFcF9XcG5pRjBoSGR0bFU4RTZMczRVdXJpQlBpRHpYYVNqdEFFYnVjRzNESkJ2aGphZEVYa0hQRzFCRGl5UzdkcW9RZ1MxQ2RveTRyMUpwSEd1V2xPYVFZV29kaVVpQXNxLWRUa0hIbnBnZmlFcjlsQ25kaw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hemofilia</span> <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFlETHNIc1lzMVpYeGZteEY4eXRXYUVKR2xPYTF5ZWNMYlVPYjFMTEVUZTY5MkhnWEk3X1BVSlV5VGg3dDdfUEpQSEMxTERYU3FWNVNSZlZjWkVtb3JaM2F5VjhFcF9XcG5pRjBoSGR0bFU4RTZMczRVdXJpQlBpRHpYYVNqdEFFYnVjRzNESkJ2aGphZEVYa0hQRzFCRGl5UzdkcW9RZ1MxQ2RveTRyMUpwSEd1V2xPYVFZV29kaVVpQXNxLWRUa0hIbnBnZmlFcjlsQ25kaw?oc=5)
+
+---
 
 ### [Cientos de personas tienen que tomar antibióticos profilácticos para prevenir la enfermedad meningocócica, lo que genera preocupación sobre el riesgo de infección.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
 

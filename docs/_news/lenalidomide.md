@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lenalidomide?">
-<strong>Lenalidomide</strong> tiene actualmente <strong>33 noticias</strong> y 4 indicaciones predichas.
+<strong>Lenalidomide</strong> tiene actualmente <strong>36 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina las indicaciones predichas por IA para Lenalidomide con las
 <p><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (36)
 
 ### ["Nunca se es demasiado joven": Sophie, de 21 años, narra su historia de cáncer terminal](https://news.google.com/rss/articles/CBMizgFBVV95cUxNaWFpc1FSUHFRVTE1YVB5Nl82Yk0yMEtOWVBEQ2lPa2ZDREFnVWkwVkFMRXh1dUhobjBxbTNzdmlEdFNfN1NKeVprSWI5Z0ZoeGdaTzJDUUJUdHVIT0RlVXFkX29FWjhoWHJheng1NW5iRnVkNTQzT281WnVWZDdJQWJnUFZITnNBMWUxU1U0QnE0ampXaktIckkzd0Zhd1VONjV3RnEzX1gyMVNZSW04SzUxdHp5azRuNy12TzFydjZLM01fcTZrTnhCSkh6Zw?oc=5)
 
@@ -68,6 +68,16 @@ Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWndDdTR
 
 ---
 
+### [Yoga oncológico: una herramienta para manejar la ansiedad en pacientes de cáncer - Telemundo Puerto Rico](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUFIbjhEUU5zdDlReVZBNHYyYXVUS0xYRUFWNl85NEh4SlB3emdpUWJGLXFyRDF5RkMtNWxqdHFLYlFWTy0yalJpVGxMWU02N0lubWdaMnEybkcxS0YyNm1WcnJXTVU2VFIwQ09uVXRKXzYzYnpFc193UmpPUUZTQ1lmcXZUaWk0Wk5SbkwyUlNoUVpxNUlrdkhkRG1qVFlsbWxhQVVwdHBJdEd1OFdUTVNZMWtTZEFwc1gteWdHdW5xc2ZIMURqdS1QdF8wUDVJdkg4ZVpFLTExdHR60gHkAUFVX3lxTE55alZXa2Uzby1qcGVJcnhBcUc0b3FhXzVMSEtPSjhLbXJuQ1VocmIwRWRtNzhyNXVzMTh2a1l2Tm9IZ3hYYW56czE4T0M3SS0zbFkzdUV1WlVSdzJjaVFpVDRMZDAxdkV4dnRWSF9aeTRBR3E0ZXVPdExlVHFaa2dFR2dwS0FnTE5vS0o0NHplSUR1Rmo3bm83T0dldHdoQzBYdUVFN2tRNnN5TklNOWZtNjRpUUJmdkNlTUJOOXNFcF9QbG1jcjRiQm1KMTJHa0tURnROMDVMSkhUQm5mS3VubFREWQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Telemundo Puerto Rico](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUFIbjhEUU5zdDlReVZBNHYyYXVUS0xYRUFWNl85NEh4SlB3emdpUWJGLXFyRDF5RkMtNWxqdHFLYlFWTy0yalJpVGxMWU02N0lubWdaMnEybkcxS0YyNm1WcnJXTVU2VFIwQ09uVXRKXzYzYnpFc193UmpPUUZTQ1lmcXZUaWk0Wk5SbkwyUlNoUVpxNUlrdkhkRG1qVFlsbWxhQVVwdHBJdEd1OFdUTVNZMWtTZEFwc1gteWdHdW5xc2ZIMURqdS1QdF8wUDVJdkg4ZVpFLTExdHR60gHkAUFVX3lxTE55alZXa2Uzby1qcGVJcnhBcUc0b3FhXzVMSEtPSjhLbXJuQ1VocmIwRWRtNzhyNXVzMTh2a1l2Tm9IZ3hYYW56czE4T0M3SS0zbFkzdUV1WlVSdzJjaVFpVDRMZDAxdkV4dnRWSF9aeTRBR3E0ZXVPdExlVHFaa2dFR2dwS0FnTE5vS0o0NHplSUR1Rmo3bm83T0dldHdoQzBYdUVFN2tRNnN5TklNOWZtNjRpUUJmdkNlTUJOOXNFcF9QbG1jcjRiQm1KMTJHa0tURnROMDVMSkhUQm5mS3VubFREWQ?oc=5)
+
+---
+
 ### ["Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad"](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53X1ZEQ0pmME4yTVdjRnlQeW9TZzk2RVRYM3N5cGdPdFVUTnl1WWtfblhFNUpZamxTXzBUb0ppQVNrRk9Cd2lPVVFlSDAyV29wallXUnZmT2Z1Vk9x0gFiQVVfeXFMUEhMb3g0S2Z6OXpycUhwS05pQjdnVmJoMHY2RWo1dGk5amxFc2VZMURjeWZxSk1HQ2NiWXFnOUFLWGM4YzV1WFdmeUtLLVBVZFNPNHdueVhLcTh5b2ItRTA2a1E?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cáncer</span>
@@ -75,6 +85,26 @@ Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWndDdTR
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
 
 Fuente: [BBC](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53X1ZEQ0pmME4yTVdjRnlQeW9TZzk2RVRYM3N5cGdPdFVUTnl1WWtfblhFNUpZamxTXzBUb0ppQVNrRk9Cd2lPVVFlSDAyV29wallXUnZmT2Z1Vk9x0gFiQVVfeXFMUEhMb3g0S2Z6OXpycUhwS05pQjdnVmJoMHY2RWo1dGk5amxFc2VZMURjeWZxSk1HQ2NiWXFnOUFLWGM4YzV1WFdmeUtLLVBVZFNPNHdueVhLcTh5b2ItRTA2a1E?oc=5)
+
+---
+
+### [Expertos de Roswell Park compartirán sus conocimientos sobre trasplantes y terapia celular, así como sobre posibles nuevos biomarcadores, en ASH 2026. - Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDk3b01UUzJDTk5ON3BwSVczeW04UXZuRmp1RHk4X3ZValhKaGw1N1N1WktCTnNYcTBOQTg3d3FLWUVXS0VoLVJLd2VYRkJyVGM0MjRvSnBCcmZfSE9abER6cDBqelR4ZE9DMWpaa3d3Z3FLOXhYR1RqNFFZVG1FRTBBRU5yUUtBZmVTYnF5ZFVuYlF2NkhidEItTTZZSGVWcjJ0aW43bmNyOFhXb0VYdHdRbkNZREhMdm5ibg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Relación: “cancer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDk3b01UUzJDTk5ON3BwSVczeW04UXZuRmp1RHk4X3ZValhKaGw1N1N1WktCTnNYcTBOQTg3d3FLWUVXS0VoLVJLd2VYRkJyVGM0MjRvSnBCcmZfSE9abER6cDBqelR4ZE9DMWpaa3d3Z3FLOXhYR1RqNFFZVG1FRTBBRU5yUUtBZmVTYnF5ZFVuYlF2NkhidEItTTZZSGVWcjJ0aW43bmNyOFhXb0VYdHdRbkNZREhMdm5ibg?oc=5)
+
+---
+
+### [Reincorporación laboral cáncer hematológico - Somos Pacientes](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdzNyWXZCRmRibjlUeVJwcjVMcnhaNWtTUnBJeVEwc1pqaGwzN3IyUXRHU1hnYnpFUW83YkN2X2xFOGlROXpLSFd3SlV1THR2R1VOakJIWnFNTTEtenVkaW9ZNzgtb2dFLWNLMkRMMU5FYl9OWU9ZazI2N0lhakJiVlRtQ3JVdlRRUDZPT2E1R0NyTF9BcFNQOXk2MEcwRkZwOTFjek96b25BWUx1MlYyV0c2YVAyRmc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Somos Pacientes](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdzNyWXZCRmRibjlUeVJwcjVMcnhaNWtTUnBJeVEwc1pqaGwzN3IyUXRHU1hnYnpFUW83YkN2X2xFOGlROXpLSFd3SlV1THR2R1VOakJIWnFNTTEtenVkaW9ZNzgtb2dFLWNLMkRMMU5FYl9OWU9ZazI2N0lhakJiVlRtQ3JVdlRRUDZPT2E1R0NyTF9BcFNQOXk2MEcwRkZwOTFjek96b25BWUx1MlYyV0c2YVAyRmc?oc=5)
 
 ---
 

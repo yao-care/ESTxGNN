@@ -54,13 +54,13 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTn
 
 ---
 
-### [¿Por qué está de moda el minoxidil?](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCTFl1aXZjYjJXemFwenNoSzVSTDhnbkcyMG5mYUdIaWpPMlJFRmhsNGZfOHlvZmIwR0U0bVBBcU1ka09RMWlkMk9wZTU?oc=5)
+### [¿Por qué está de moda el minoxidil? - EFE Salud](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCTFl1aXZjYjJXemFwenNoSzVSTDhnbkcyMG5mYUdIaWpPMlJFRmhsNGZfOHlvZmIwR0U0bVBBcU1ka09RMWlkMk9wZTU?oc=5)
 
 2026-12-03 <span class="news-drug-tag">Minoxidil</span>
 
 <span class="news-basis">Relación: “minoxidil” → la noticia menciona este medicamento</span>
 
-Fuente: [EFESalud](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCTFl1aXZjYjJXemFwenNoSzVSTDhnbkcyMG5mYUdIaWpPMlJFRmhsNGZfOHlvZmIwR0U0bVBBcU1ka09RMWlkMk9wZTU?oc=5)
+Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCTFl1aXZjYjJXemFwenNoSzVSTDhnbkcyMG5mYUdIaWpPMlJFRmhsNGZfOHlvZmIwR0U0bVBBcU1ka09RMWlkMk9wZTU?oc=5)
 
 ---
 

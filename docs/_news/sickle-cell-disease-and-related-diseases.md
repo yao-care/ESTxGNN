@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre anemia falciforme (sickle cell disease and related diseases)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre anemia falciforme (sickle cell disease and related diseases). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre anemia falciforme (sickle cell disease and related diseases). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/sickle-cell-disease-and-related-diseases/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre anemia falciforme (sickle cell disease and related diseases)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre anemia falciforme (sickle cell disease and related diseases)?">
-<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «anemia falciforme» y
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Novo Nordisk presentará estudios sobre anemia falciforme y hemofilia A en reunión de ASH - Diario de Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFlETHNIc1lzMVpYeGZteEY4eXRXYUVKR2xPYTF5ZWNMYlVPYjFMTEVUZTY5MkhnWEk3X1BVSlV5VGg3dDdfUEpQSEMxTERYU3FWNVNSZlZjWkVtb3JaM2F5VjhFcF9XcG5pRjBoSGR0bFU4RTZMczRVdXJpQlBpRHpYYVNqdEFFYnVjRzNESkJ2aGphZEVYa0hQRzFCRGl5UzdkcW9RZ1MxQ2RveTRyMUpwSEd1V2xPYVFZV29kaVVpQXNxLWRUa0hIbnBnZmlFcjlsQ25kaw?oc=5)
+
+2026-12-07
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFlETHNIc1lzMVpYeGZteEY4eXRXYUVKR2xPYTF5ZWNMYlVPYjFMTEVUZTY5MkhnWEk3X1BVSlV5VGg3dDdfUEpQSEMxTERYU3FWNVNSZlZjWkVtb3JaM2F5VjhFcF9XcG5pRjBoSGR0bFU4RTZMczRVdXJpQlBpRHpYYVNqdEFFYnVjRzNESkJ2aGphZEVYa0hQRzFCRGl5UzdkcW9RZ1MxQ2RveTRyMUpwSEd1V2xPYVFZV29kaVVpQXNxLWRUa0hIbnBnZmlFcjlsQ25kaw?oc=5)
+
+---
 
 ### [El viaje de Destiny: maternidad y anemia falciforme - Il Mattino](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1lsakF6cU13RVV4WXYyZ2h3QmdGMFlvaUdfOTlCdHl2dXFUdkNJMHVWbGxQZE1na2pqS3lyN2NYLTRuUFgzZjdCNkxySGprM0NiM3RlU0tIaHNYdGVEZzY2Wmxrc2tqb3VBWWdJTUlvRDU3TXc2c05jSzdJd1JyRURqZ2xXdmNWWjJNbGhXT1hLMk14SEHSAZsBQVVfeXFMTk1IUmJvQ2hSZEFiQUx6VS1PUk1jU3JUVlFVSXBiaTFoQ25BQW1scTZGbkpTWVFZYkRUWkFzZHZqUHVYOFZMTmYxX29RZWFrZURzREZ6U0FORW1fNnZnVTdtOGwyV2E0QVRBY1FtR080Ym9LOXdkZ0FuUlFhRnp1bjFnaEcxOS1iNnM1MEZJTFBCMGxuV0l1Z0JDSmM?oc=5)
 

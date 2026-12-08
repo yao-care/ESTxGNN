@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fosaprepitant. 10 indicaciones predichas."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Fosaprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Fosaprepitant</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <li>Lepra (leprosy)</li>
 <li>Cryptococcal meningitis</li>
 <li>Neoplasia endocrina múltiple (multiple endocrine neoplasia)</li>
-<li>intracranial abscess</li>
+<li class="indication-matched">intracranial abscess<span class="indication-tag">📰 absceso cerebral</span></li>
 <li>retinitis</li>
 <li>Malaria por Plasmodium falciparum (Plasmodium falciparum malaria)</li>
 <li class="indication-matched">echinococcus granulosus infectious disease<span class="indication-tag">📰 quiste hidatídico</span></li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [¡SOS PARA VERACRUZANA! - *Familia pide ayuda urgente para Ana hospitalizada por absceso cerebral en República Dominicana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaGpxdTJueW5vN2NzQkJFMVRPYkxubmgwRDFJN2NMVW9IZ2FzeG5vLXprQlp0ZVZjQ01VR2kwNjFyYzA1N1NOOHYyTVlxRUNhS2M5SWs3R1dtdXk0Q3NUM0ppeGRueEpod2RxM29wT1B3dG41Um5FSlh6NTR4eHlybFdOVVo1emlzUmtWb1RhSl8zQkJmc05vamZwY3hUdTVFVUhOd1NsZnZmX1llQTRvdUlzWThBSkNKYngxZXJ5Z2ZGajdnQkdoRHVaSnowQUxiZTA5RXBjVjdQdXJpXzlObmRn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">absceso cerebral</span>
+
+<span class="news-basis">Relación: “absceso cerebral” → indicación predicha «intracranial abscess» (L5)</span>
+
+Fuente: [NOTIVER](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaGpxdTJueW5vN2NzQkJFMVRPYkxubmgwRDFJN2NMVW9IZ2FzeG5vLXprQlp0ZVZjQ01VR2kwNjFyYzA1N1NOOHYyTVlxRUNhS2M5SWs3R1dtdXk0Q3NUM0ppeGRueEpod2RxM29wT1B3dG41Um5FSlh6NTR4eHlybFdOVVo1emlzUmtWb1RhSl8zQkJmc05vamZwY3hUdTVFVUhOd1NsZnZmX1llQTRvdUlzWThBSkNKYngxZXJ5Z2ZGajdnQkdoRHVaSnowQUxiZTA5RXBjVjdQdXJpXzlObmRn?oc=5)
+
+---
 
 ### [Un quiste hidatídico roto en el hígado de un adolescente de 14 años](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYzJvaHRFU1phek5jLUV6cTJQemtQa2VJeTd2SVAzVGZLbmZPSHAwcGV6MFVCS2w1NXpLSU5BbExLWElCZDZGZmRZNDdONkdaY3BFU3JmWEVOMllFemwtajJfLU5HRHBTR05FdHNCU0VydzdYaXlkdTE5QmhfVzl4VlBjWldYOXo3VExGSmlZbk1mY0swdVJBYzFzMzBvMGQ3WTBSMVRCMWM?oc=5)
 

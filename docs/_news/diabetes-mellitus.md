@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 13 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 14 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>13 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>14 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
+
+### [Un medicamento para la diabetes podría prevenir ataques cardíacos y accidentes cerebrovasculares - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM1lhSmRzWGx2ZUUxQXJpSnE4UXlocEsxVVp6aEhNcDJjTFU1WGlYcFNJbjl3NUxMQkEwTVltenA3a0RwMEQ3cWV0U0FER2lzN1pNUzhJTTRuMVFMZE94NlRMdU9TNHcxWEdSM25CZVJBQjczSE8zM3dOaXpHZk1nckdvWVJrRmp5ZGV3TS1rN3pIc3hBWFVkbFMyMjZ6RlBfYV9hLUtvX3NmVi1XU3VpUkRqakJqT0VRanVnQVloZW1QQ2Z4MFRNT2tGbmNQV0NvRlBydEUtYnRqMURVb0FHbtIB4AFBVV95cUxNM1lhSmRzWGx2ZUUxQXJpSnE4UXlocEsxVVp6aEhNcDJjTFU1WGlYcFNJbjl3NUxMQkEwTVltenA3a0RwMEQ3cWV0U0FER2lzN1pNUzhJTTRuMVFMZE94NlRMdU9TNHcxWEdSM25CZVJBQjczSE8zM3dOaXpHZk1nckdvWVJrRmp5ZGV3TS1rN3pIc3hBWFVkbFMyMjZ6RlBfYV9hLUtvX3NmVi1XU3VpUkRqakJqT0VRanVnQVloZW1QQ2Z4MFRNT2tGbmNQV0NvRlBydEUtYnRqMURVb0FHbg?oc=5)
+
+2026-12-08
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM1lhSmRzWGx2ZUUxQXJpSnE4UXlocEsxVVp6aEhNcDJjTFU1WGlYcFNJbjl3NUxMQkEwTVltenA3a0RwMEQ3cWV0U0FER2lzN1pNUzhJTTRuMVFMZE94NlRMdU9TNHcxWEdSM25CZVJBQjczSE8zM3dOaXpHZk1nckdvWVJrRmp5ZGV3TS1rN3pIc3hBWFVkbFMyMjZ6RlBfYV9hLUtvX3NmVi1XU3VpUkRqakJqT0VRanVnQVloZW1QQ2Z4MFRNT2tGbmNQV0NvRlBydEUtYnRqMURVb0FHbtIB4AFBVV95cUxNM1lhSmRzWGx2ZUUxQXJpSnE4UXlocEsxVVp6aEhNcDJjTFU1WGlYcFNJbjl3NUxMQkEwTVltenA3a0RwMEQ3cWV0U0FER2lzN1pNUzhJTTRuMVFMZE94NlRMdU9TNHcxWEdSM25CZVJBQjczSE8zM3dOaXpHZk1nckdvWVJrRmp5ZGV3TS1rN3pIc3hBWFVkbFMyMjZ6RlBfYV9hLUtvX3NmVi1XU3VpUkRqakJqT0VRanVnQVloZW1QQ2Z4MFRNT2tGbmNQV0NvRlBydEUtYnRqMURVb0FHbg?oc=5) · [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMWZsQkROUEMzdnRvX1ZhOGRfYXBmYnQ1WlVWWk9TSVRpdDAyZDZjeWRqWDNRd1RyYU9YNzIxMkpVOTJwNjhkSlRLTHY2TUM2RUVzMTl2ZjBRZ2RZTUdpNkI2aldSUm43VHJ2ZTl3VEZvZUg5MmMtZG1GYzZzZHgtaTlLcnFFajRNR1BtWm9JbGp2LWp0cndoSHotZ2ctMXRGb0pvY1R0aXJyLXplQ3JCay1OdVpOMHJqd0F3clFENnNXLTBCWnYtTFR4VTJ4d2p1c1JoZHlRTF9NSTDSAeABQVVfeXFMTTNZYUpkc1hsdmVFMUFyaUpxOFF5aHBLMVVaemhITXAyY0xVNVhpWHBTSW45dzVMTEJBME1ZbXpwN2tEcDBEN3FldFNBREdpczdaTVM4SU00bjFRTGRPeDZUTHVPUzR3MVhHUjNuQmVSQUI3M0hPMzN3Tml6R2ZNZ3JHb1lSa0ZqeWRld00tazd6SHN4QVhVZGxTMjI2ekZQX2FfYS1Lb19zZlYtV1N1aVJEampCak9FUWp1Z0FZaGVtUENmeDBUTU9rRm5jUFdDb0ZQcnRFLWJ0ajFEVW9BR24?oc=5)
+
+---
 
 ### [Fármacos para la diabetes y menor riesgo de Parkinson](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUzFia1pNcHpVbmhZS1F6VWNHSmxKc0I2Y0JMNzR0M0hzalhuRF9fWm1MODdYd1c0THdLLWFlV2lxWmpBcEk2cFRWMXdkS0lfXzQxZElJSzQtY2R4SFlzUE1GZ3RlS0FZZXpzZzY3dXVLcXpwYTRWcFBhTDF3SzRjS1cxQ2JZTFNQY01GUWs4dnRtREJhTnRObWxQX25KY0JpdElqamtuY0g2cWRRYXE4Uk9uUE9RaWMyRElF0gHAAUFVX3lxTE1pdWtDbHdGWWRqRnBSanZQRkhQZjBMbG9XamlDMkRWUHpWM1RvYTNNbDhmaC1DQkdUbGxiSmlYU1R0ZmhhRWNkOVVkNmQwTmxDRDBNYk9Db0RiWm1WbVdINVBtT1NtMURpSl9xTWVFY3QzZjFtbldaamIyOWNZQlh0MW1uNTNneE9UY1ppUDJiYWFJbkNpazBMbThwVUt5WDZZVzJKcXN3TWNVcktqUjZHQTQxQ3kxa0thM0tTZEVYcA?oc=5)
 
