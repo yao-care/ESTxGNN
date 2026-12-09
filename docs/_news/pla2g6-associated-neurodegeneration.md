@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre PLAN (pla2g6-associated neurodegeneration)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 14 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 15 noticias, 7 medicamentos relacionados."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>14 noticias</strong> y 7 medicamentos relacionados.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>15 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Esta página reúne las últimas noticias de salud sobre «PLAN» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [Plan de salud de 120 días alcanza avances en contratación, mantenimiento y abasto de medicamentos](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHJRc2Zjcm01MHdoUDU4bWRxZjJkYlVoSkhFZlI0Y20zcE9WZXMtVG1iYnhyR1BLUUsybmx0QXNnbjNtZng2SFBCY0xXeFlfUFVETjJubUgwdklhNDNDS2ZiQjg3QURzc195MXA3RGt1UUVITUVRc1dCODFnWTdMLWhUaDhtRk4wYUhaZU5zSDItZy04RC1mRWhkVkV3LWI0WGlTdmdnU0U3RUlqNnFVb3E1TFFLRVpwR2oxZ3h0Snl3X21tMnhF?oc=5)
+
+2026-12-08
+
+Fuente: [gamavisión](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHJRc2Zjcm01MHdoUDU4bWRxZjJkYlVoSkhFZlI0Y20zcE9WZXMtVG1iYnhyR1BLUUsybmx0QXNnbjNtZng2SFBCY0xXeFlfUFVETjJubUgwdklhNDNDS2ZiQjg3QURzc195MXA3RGt1UUVITUVRc1dCODFnWTdMLWhUaDhtRk4wYUhaZU5zSDItZy04RC1mRWhkVkV3LWI0WGlTdmdnU0U3RUlqNnFVb3E1TFFLRVpwR2oxZ3h0Snl3X21tMnhF?oc=5)
+
+---
 
 ### [Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5)
 

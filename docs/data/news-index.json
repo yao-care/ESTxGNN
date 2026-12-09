@@ -1,11 +1,286 @@
 {
-  "generated": "2026-12-08T16:54:16.725058+00:00",
-  "count": 303,
+  "generated": "2026-12-09T00:59:42.629318+00:00",
+  "count": 317,
   "news": [
+    {
+      "id": "a165731dbaeb",
+      "title": "Plan de salud de 120 días alcanza avances en contratación, mantenimiento y abasto de medicamentos",
+      "published": "2026-12-08T20:54:08+00:00",
+      "sources": [
+        {
+          "name": "gamavisión",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHJRc2Zjcm01MHdoUDU4bWRxZjJkYlVoSkhFZlI0Y20zcE9WZXMtVG1iYnhyR1BLUUsybmx0QXNnbjNtZng2SFBCY0xXeFlfUFVETjJubUgwdklhNDNDS2ZiQjg3QURzc195MXA3RGt1UUVITUVRc1dCODFnWTdMLWhUaDhtRk4wYUhaZU5zSDItZy04RC1mRWhkVkV3LWI0WGlTdmdnU0U3RUlqNnFVb3E1TFFLRVpwR2oxZ3h0Snl3X21tMnhF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4b2ab873ee1",
+      "title": "Salud anuncia incorporación de nuevos medicamentos para pacientes con hemofilia y enfermedades raras - Proceso Digital",
+      "published": "2026-12-08T18:20:17+00:00",
+      "sources": [
+        {
+          "name": "Proceso Digital",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXFRV0lrRVFMU25NRHQzNExCczJ3S0VLTlpXVXAxR2hjUUdJMUdDZnBzUkhPX2U3b3NwaWRLQ3dHRFdRMUdtQ2s3LTVTRnEwNHBxbkt6eENtVl9YVTgzRFhCMjgzQk5HRVlWOXhnZGFHZEh5WGh6cEpkUmEzMVN6Sks4Ui1Wa25GY1JrWUN2T1NIZGdPUGlGdjUtNTNKVTVwbzJxazA0bzJ0bUJSVmE0ZnpmVENqVzhuNnQtTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            },
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74f633e49765",
+      "title": "Pacientes con hemofilia y enfermedad de Von Willebrand llevan cinco meses sin medicamentos, denuncia sociedad hondureña - Proceso Digital",
+      "published": "2026-12-08T18:12:48+00:00",
+      "sources": [
+        {
+          "name": "Proceso Digital",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOVlBdnNudzluM1hFbGFScGRMbVRTMnNHcnFhMlJBTUJ4bFY0LWlzXzRhMnY1WDJtR1dla0VPd3ctQWZfQlV2MmdUdkVsQzlQZDRIRTZZNHRFbTJLZ2JMaFoyRUZpc2RSRV9QaE84bndyT2pwcjdyWW1uZXNudjBxYldQODJIRnRtX254V2dIZUcyR0plTi1MbzRwbmRwaEZiTVFTalBMQTJOX0xQNHBpU3NnV1hKS2g5aWo4OVB3ZEhJYzhZUEgzWjhCLWdOYVZKVk1KZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            },
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0baef84c0cc9",
+      "title": "La lucha de pacientes de Tarragona con tumor cerebral: Sanidad financiará el tratamiento que esperan - Diari de Tarragona",
+      "published": "2026-12-08T18:04:50+00:00",
+      "sources": [
+        {
+          "name": "Diari de Tarragona",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOU03blcySzB5cldlSDZKLUFVdlgtb0J1Y1JXd3FnckJOZlZneUhZbk9RVTVrUmZuTUM4TW1wX25GNEJIMjJGbDg3SnpEQ2ZzLVZnYS1GMXdQRzlCVUloU2FfdHFCeEROSUlwV2JUYzZDTTVTSEpLaVlIZmlDaVhjbGFFUkMwR0VGdUJCOVFINC1fWjVOanMteVBjcDR0MHFmeXRISDBRc3BhVUFQTHV4SGhSTmlsVmlJNUtVZEtOWmtqbDN1cDROakliZk93elVUTnFnU0tnRVhYSDFibFFQVDZ6NmnSAeoBQVVfeXFMTWNpbERVYnBfQjVqTkNCXzVSdXFkSEs1eUxud0E3blFKbFVBcVdwdnllOXlOdVZkSUE3WTUzODNBZ1MxWm5xTmVSeElyZWpFM25IQk03eTVCbE0yT3pRcDNNSzk0dXVXcVRMems5VUlESVlHYWlqLXgxUFV2Rk9uTy1QZFd2ajZaOWNDNDVtbVZfek14WmktWW41ZWU0Y2lOcEJBS0tTTnZ6Y0JuOWo3YkdUa3FlT1dlSmVUWVdZb2czM00wdjU2WU9rVEJTZDNyXzVkQ0l0Wmh6dU9QQThBQzJPTVp1OGtaaUVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "e5ab3bd85c46",
       "title": "Rusia registró tres nuevos medicamentos contra el cáncer de mama, estómago y sangre - Info del Estero",
-      "published": "2026-12-08T15:59:19+00:00",
+      "published": "2026-12-08T16:22:22+00:00",
       "sources": [
         {
           "name": "Info del Estero",
@@ -157,6 +432,709 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c7d589dc87f",
+      "title": "Plural LGTBI conmemora el Día Mundial del Sida en Alcázar con la proyección de ‘Sidosa’",
+      "published": "2026-12-07T16:48:00+00:00",
+      "sources": [
+        {
+          "name": "ManchaInformación",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVAyelRfZDg0OWRJNWs0RnRHcnVqZ2ZtdnY3bWt5T2pWRTZ6UTJTYWM1bnV6QUpqeldCSGw4Z2dmQmpZakVwQWlvelpUcWVXWWRvdHV6bWZIMmN1al9FZXBNeWlxSC11ZVVTWWxjY283aHUtaW01Mk9iRnhHdzZlcl9aM2xEMzBYXzM3UGlOUEJlXzV6X3lSUEFVaHBSVWZUcUthRXBXTEZzelNtblpTSHZPQng0VW8?oc=5"
+        },
+        {
+          "name": "Lanza Digital",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeHNYREJ5T2NxZWYxS1BiMHowQzNGc01mQ1FOdGtndV9JaWo3M2hHTm1ubnByRzhfTlBVWDdzbklyZTVvSlhJWGFodFNXWXZhVnU4SjJOZW9VaXlTME94OVA2S1l0M0RFdzJId1JNek5XcFpjQ0h0RmVjQzd4WG9mekdpclhtRXRpeUNpVkNQU1lDUS1UUUdDSnpRUWRwNjVVMTJ6TkVGMzBzMVY2T0R6ajBvTXNVV2RNTFZ1ZllXVEVzWEdaOHhOMzNGSHFKb2JX0gHWAUFVX3lxTE51VkNoNjJ3bXI4RVl3dV9MdzFoOEwxZm1UT1Q0SHVxYVR4dVphMTJsX3FlUVIwS2gteU5CdXZ1Ri0xN3hSRTdKVktrUUlzeGZkaGRKbEdHSDhCUnYxRm14OGh2bW4xcEhKcUJxMS1rc3p2REZRZ2wzMFNHS0tDSzUyQk5wdDhSdzh6TXljTG9yRTl0d0xiNk9VU2RjWGJ0OGdNcmdpa3pmWEZIVFRRRTN2RFRRLTZoQkhQcmRXVGRIbElWaDl0MmhhODVydDN4NUtla2d3eVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51a30dee6d8d",
+      "title": "El consumo de medicamentos para el TDAH en España se dispara tras la pandemia: cerca de duplicarse en sólo cinco años - El Español",
+      "published": "2026-12-08T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "El Español",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f59d86adbed",
+      "title": "UABJO PARTICIPA EN CONMEMORACIÓN DEL DÍA MUNDIAL DEL SIDA",
+      "published": "2026-12-07T22:50:09+00:00",
+      "sources": [
+        {
+          "name": "Uabjo",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORnM0SUxtTnJ4T0JWcjY1LUdka0ZjaVhRRUdDVkpDd25IZ3NhOEZFN2FxOEpoQmM2enRIc3ZYYUVCVTZDT0J6MmwycjA5M3JsOHdUcTB2WFFiT2szZWd4TlBtZ3FKeXpPTDBoQ1FMdWw5dnZTLUk5WE1oLTFNdk1BUWxtUXA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b990126e510",
+      "title": "VIH y sida: el estigma que todavía no hemos conseguido vencer - Telde Actualidad",
+      "published": "2026-12-07T19:12:49+00:00",
+      "sources": [
+        {
+          "name": "Telde Actualidad",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDRuVDVXZVZOTUo3Z3hjeTdqLWtiZU1hZE53MXNQQ2pJaVZ3NkM4S3cyVXg4LXN5TUR0ZXlJVy1BbWIwM1pWOWdheVFnMXdkU09KZlBNb2hCSFdSamc3NmtQVlQ3ZFlRTnk3aHd4SHZuRS0wbkcyUnNCWlgtMU5icC14V29SSG15RkZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d87d34f1955",
+      "title": "Los 4 medicamentos comunes que nuevos estudios asocian con la demencia",
+      "published": "2026-12-07T16:45:00+00:00",
+      "sources": [
+        {
+          "name": "iProfesional",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFluSDlzZ0dDWmRWRGFtR1l4UFFQVzU0Uk82SGw1OTFmaTRUazIteFVFUnNQVDVJS2xFNmdBTlFSaElYWC02UWdFWXZnMTdxbVU5dHdZTW9qeDg3Sl9rZmN4cDRtUEdsa3RabVJiN0dkRFNpTnRESFJHbzFpNHcwTGxaNzVrYmVyTUxNRk1zSW1lMlN3aE5qUE01RHU5RUFEUkhFdXhKNkjSAa4BQVVfeXFMTkNWbGdVTFMwTFRwWWRzSVhwU0xzQ1ZsQUt6bVB3MDcxVGVsMFBsZzlTQ3UtS1BQSENBWTdNeW9nZzhqaC1XVmxDN0Z0NTJwU0ZfMWxIZ1JPVWwyc0EtaGw1ZXpSRVktTWZ6N3ZNa3JWSlFPLWZxS1FXLVlnX3d2NEItMnMxUFY5bHprZ1pWUXZleHM3UmpOSVBwb2ZPSE02LWxDaXVoeGFaZ3QzZ19B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "demencia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2f887f8043ec",
+      "title": "Plural LGTBI conmemora el Día Mundial del Sida en Alcázar de San Juan con la proyección de la película ‘Sidosa’ - Ayuntamiento de Alcázar de San Juan",
+      "published": "2026-12-07T16:26:57+00:00",
+      "sources": [
+        {
+          "name": "Ayuntamiento de Alcázar de San Juan",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVEtFUkJKd3ZwcElSSFZqRE1aejBRVndra2QtNDlmNXpfRVRobDlmMXBXbnVJNDkyeWJDY3k2UWJoYVdPSVdXdElRWm5VV3hNZkNfNlluaXU2cGZya2tqZVRTNlFzZmc0Q2hENzlrcTNLMi1UbXpZcS1oTzVYVjFrcTIxVTVBdTRqOHBlV0c0SWwwdzhWaVN6Sm9FSG9Hd290YVg3Q2NHZzRNYmpCTno2QVN2Y0V5V2xQT2dic2xDdURzTmYxVnVGMEVienc2eG52Wnczbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f88f12871e6",
+      "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
+      "published": "2026-12-07T10:26:44+00:00",
+      "sources": [
+        {
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c7f32a477cd",
+      "title": "Actualización de noticias médicas del 7 de diciembre: Se detectó cáncer de piel a partir de un pequeño hematoma alrededor de la uña.",
+      "published": "2026-12-07T07:47:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTBpQjBGbzQwTk1YZnVIRzNZeU1uMG10d0tWU3NDR3I5d0c1SmNwRFVSS1JiS2pDY2hnWlZqdTM1SmlLRFlSLWMzeTNKckJBcnFMbmxEd3cyZ3FUVXNPaGphUnRSckdBWVlRN2lhWVoxLTZTYk9SZUlGb01HdGJJQUQ4M2stWEhwSjNNR3VXV0hsQlliU1RqOGpCWWdGUXpQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aa56a3731e85",
+      "title": "Hipotensión ortostática: por qué baja la presión al levantarse",
+      "published": "2026-12-07T00:28:48+00:00",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWDRuSUM0QlVHSXZieEZXRUZIRndrYVNTVnJFOVEtT3BKTDZKdlZnb2lNeTJ5b2FRdG1nMG8yaHZiYjhKTzFISnM1M1dqT0VmRjAwclJfQ3ltX0EwcHRxaTU4YUM1LTMxM0ZUVEUyazFfNWg5WFpOYms5Qk5sTFZIS0djd1BBVDloQkk1eDlINGRWa2N0V0s2SNIBmAFBVV95cUxQWDRuSUM0QlVHSXZieEZXRUZIRndrYVNTVnJFOVEtT3BKTDZKdlZnb2lNeTJ5b2FRdG1nMG8yaHZiYjhKTzFISnM1M1dqT0VmRjAwclJfQ3ltX0EwcHRxaTU4YUM1LTMxM0ZUVEUyazFfNWg5WFpOYms5Qk5sTFZIS0djd1BBVDloQkk1eDlINGRWa2N0V0s2SA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypotensive disorder",
+          "keyword": "hipotensión",
+          "related_drugs": [
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "497236fb6459",
+      "title": "Liga contra el Cáncer en Bogotá y Cancerológico de Nariño cerraron por deudas de EPS: pacientes sin quimios - Noticias RCN",
+      "published": "2026-12-06T11:17:25+00:00",
+      "sources": [
+        {
+          "name": "Noticias RCN",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLS1yeWFuUVVhM0hjWDkzdnMwRmNSdURUaUxfUmg4NkFBeEpLbnkzY0s2VGNQb2F1UzRuVEl5aWNXa1lDQlNVX0FicHozNUtIWGxpQUozUXdYbGRNbG16ZGJieUdDTGp3dUU4LTBHZlk3VDN4S0JvX2lvVHRmU3RYeEpkRFJ0eFRyeFM0R2NKaXlkWGlpbFd2a05GRmNkWW5qZ2NMX2NqcXZXa0l6UUcwUVVWSVVWeldkajBzWG81dmRoT01qU3E5cVJLUHNfb194WWhTbW1zLTVtMC10RWx5emxjYXNZUdIB5gFBVV95cUxPcGdqem5OMWFXa1BsOHdjMVRrODY3ZkVtSkVUWTZoamZDZ2gzZGhneVZIR2VCX3d1REZPOVZKa3BiQ3dCV1pKTy1mTzlXNGRyRkJXZWtOTEk1blFUMUd4R0NNQjh3eWFXbUEzcHZodm12TXNBTThocWVOeDFjV3R3TjFBc2diRWY0UXhMeGJBcWZzamdhS1JqdnFXOFBIWTMyNGlYUWZfTmhuajhpNXNtUGV1NG5aTGc2dXM1VHFrblFTM2RGb1llQ1dGdk5JWmlhVDlhZzJHcE5CX3R3SmNfUFZxRnNLZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8920c5036d8",
+      "title": "Sinusitis aguda o crónica: cuándo evitar antibióticos y qué señales de alarma exigen ir al médico - Medicina y Salud Pública",
+      "published": "2026-12-06T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU3hUb3QzS3ktVktHcUlPbzN6X1FQZUZyVmxkUGx1d1hjeU5PbVBlZ0JTV1lEU2tkY3BuRDhZeHZ4SVA0T2p6UHB3Y2xXbGxTdTJBdURHWXBhTlRBejRNcWw4MlpyUV84TURVOHRPdWhpb20xalp5YVgzZW9sRXlrUGFJbXQ2V2lLWnJ0dWtIYnFZMEpuaUE4eGhiSjdaVTJIQ1RBdnV3a09leEExeVhyODZobkJZSlNPYWxkRDFIX29Sc0VfNGs1UVI5Q29BQWNxSVYxcUFwbS1hRDd4RE5wXzg4RF9qUTV2VmtzazFjU3VRcnVNS0V1WEJB0gH_AUFVX3lxTE1yWVFMeldaX2xJeWxYSWNEVVJqcWFUTkZqc2JjMGwwd2I1eTBMVUF2MHlRajFCSkdkS1VOeFo0WDhyMVRGY0dULUFpN01mekJvNkkyQjhSM2MyTXMxcUxXTkcyUmxaUDcweWpVNk9pTFR2ZFFaQ1QzUmdTVHpETkxpQ00yekI1WDFmTHVCQ0hfUEtxallpem5QRFA2bWRxbEtWUGd3YWNxNTR1MWRXbklsVVlBemYyOHdmSFpZU1hrLXFKTjlWalJWcVVFNTYzRUJYZnFiM1JBVXkwMERpVmhNdmFaZFdzTHpla1QtbDNLX3pMRTNfQXF5bkZoX3Baaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusitis",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3723ae1f005f",
+      "title": "VIH y sida en el mundo: cifras, avances y desafíos a 45 años del inicio de la epidemia",
+      "published": "2026-12-04T20:32:09+00:00",
+      "sources": [
+        {
+          "name": "Publimetro",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZnUldZNTVwVFZ4eXU5R0tVYXdYVlNlNlFDaUctTTQyTmRmbUgzLTRWNFVMRk9xM2w5bU13bWtmbmdTRk85NmVNSVBqeTJBUnpWX0hXdVpieG5paDlVVVUyQ2tTMkN5QzFQaVdYTWdYXzRKbWdkUG1Zb0g3SjU3bDlpbTNPSnVyWWRsbFBGbGk0ZERkUmV6cnd4Ql95cEFSTHYteFNPSHVncFAwZUtsTDZjS0NiTnYwX1hhRXducFJtaVoyVEpqVzNibw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "131702928a23",
+      "title": "1 de Diciembre: “Día Mundial de la lucha contra el SIDA” - La Voz de Puertollano",
+      "published": "2026-12-02T17:38:54+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Puertollano",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVzNuaFh2NnlsZWRabjZYWEwtaWg0bnFfZ0xyWkNVSkFFelN2ZHBDcS1YMnJkdkZpQjgwUnhxb0xWRHNTczZYX3Q4cW5VeVZTT0h3MXVuU2RvaWdUS3hFbnRQc241RUxOOVlNZFdzU3Q0aTZZbnRoaGZrQnRBQ3VhOXBNRUlqRnhyd2UtMWxhaEJYQWN2NWRsRDRoLWxiR0wyeTdlN1VtdWxzOUNvRjVQdXR3Z0dpaDdGT2lKY2Yzb3FyWmM5dTBRZElR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
             }
           ]
         }
@@ -2334,61 +3312,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5f88f12871e6",
-      "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
-      "published": "2026-12-07T10:26:44+00:00",
-      "sources": [
-        {
-          "name": "Diariofarma",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
             }
           ]
         }
@@ -5426,25 +6349,6 @@
               "url": "/drugs/tinidazole/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "6d87d34f1955",
-      "title": "Los 4 medicamentos comunes que nuevos estudios asocian con la demencia",
-      "published": "2026-12-06T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFluSDlzZ0dDWmRWRGFtR1l4UFFQVzU0Uk82SGw1OTFmaTRUazIteFVFUnNQVDVJS2xFNmdBTlFSaElYWC02UWdFWXZnMTdxbVU5dHdZTW9qeDg3Sl9rZmN4cDRtUEdsa3RabVJiN0dkRFNpTnRESFJHbzFpNHcwTGxaNzVrYmVyTUxNRk1zSW1lMlN3aE5qUE01RHU5RUFEUkhFdXhKNkjSAa4BQVVfeXFMTkNWbGdVTFMwTFRwWWRzSVhwU0xzQ1ZsQUt6bVB3MDcxVGVsMFBsZzlTQ3UtS1BQSENBWTdNeW9nZzhqaC1XVmxDN0Z0NTJwU0ZfMWxIZ1JPVWwyc0EtaGw1ZXpSRVktTWZ6N3ZNa3JWSlFPLWZxS1FXLVlnX3d2NEItMnMxUFY5bHprZ1pWUXZleHM3UmpOSVBwb2ZPSE02LWxDaXVoeGFaZ3QzZ19B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "demencia",
-          "related_drugs": []
         }
       ]
     },
@@ -9939,31 +10843,6 @@
           "name": "diabetes mellitus",
           "keyword": "diabetes",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3723ae1f005f",
-      "title": "VIH y sida en el mundo: cifras, avances y desafíos a 45 años del inicio de la epidemia",
-      "published": "2026-12-04T20:32:09+00:00",
-      "sources": [
-        {
-          "name": "Publimetro",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZnUldZNTVwVFZ4eXU5R0tVYXdYVlNlNlFDaUctTTQyTmRmbUgzLTRWNFVMRk9xM2w5bU13bWtmbmdTRk85NmVNSVBqeTJBUnpWX0hXdVpieG5paDlVVVUyQ2tTMkN5QzFQaVdYTWdYXzRKbWdkUG1Zb0g3SjU3bDlpbTNPSnVyWWRsbFBGbGk0ZERkUmV6cnd4Ql95cEFSTHYteFNPSHVncFAwZUtsTDZjS0NiTnYwX1hhRXducFJtaVoyVEpqVzNibw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
         }
       ]
     },

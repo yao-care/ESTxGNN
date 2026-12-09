@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Droperidol. 10 indicaciones predichas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Droperidol?">
-<strong>Droperidol</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
+<strong>Droperidol</strong> tiene actualmente <strong>26 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Droperidol con las �
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
 
 ### [Selección Colombia femenina sufrió duro golpe y Fifa reveló dolor de cabeza que le viene en Mundial](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaTBQOGt0UHYzQjRmWGhiY3ZWelJqb0I0Q2xHSUZjUUhyd3psWENnQ1JxWk80cldDOVBIcUFUbEZDREhUdHhYRzlsVmNNZEg3MXk0U01FbWtvNkVxazdrY01uWWxkUnVDTFlxMlpxY1ZoOEd5WDY0cW1aN1RQUXlVdnp6Qng1YTZqRk53Wll3YVVkWkxjV0tSdGhUOVBycVQ0NDNFSDR0dWd6bVY4VjFKLVBpQTFlcThYcEU00gHAAUFVX3lxTE1meFN6ci13cE5zS1U2QVNmdzN4M2F1RE5sX3Nod1NzaHp5elcyM0tiTkNGY2tjLXg5dkpaOE54TDRKbkFPUVo4Q0JoM2JOaTdOOHp6UFNOQjVnMEZGZERDVGJTOVRxN2x6ako0ZGZIZi1QYXdVYmFtbVBrRUVWYmVPMWFBUnZ2ZHpHbDZ3eFRDdXRRbmdhVnFnOGw2SzRIZF9EWUdJRGwyWEZEaE12UTMtY1lpVjkzZWYyX0tCTnlpdA?oc=5)
 
@@ -81,6 +81,16 @@ Fuente: [Diario Uno Santa Fe](https://news.google.com/rss/articles/CBMixAFBVV95c
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUdRSjlWLUkzTk4yaEZLZ0VXb1BPeWdybVd4alNndDVBVkhyVnpoeTB4N1dlS29lZWk4cVpOS1BmRzhhZ2p3VktUejBzSUJXX2xwTU5kSWduM2tZWWJXTmVZSmxTYmxxLUxnOEtDSy04LXhLemZMTmo5bV80d3VYWHdNejFOcWdyck9XX2FINzBzLWNEMnNDNE8wakUxSTRyblRhTWtpa0lwUGNyR1hsa2JqTVhaMjRmemYtbDlsTGNabHpnUnhNOEpZZUFyRDFENmF0YXNzRdIB-wFBVV95cUxQbHdjT0VBclVOaVdfLVkyQzFfRDhHdy1iQkhMS2VramhRdlJJa1NOTW43YmZPWVF0UGF3VGthMkVpTWhIc05ILWQ5c0VfdDlXNEJjRlFGN25HTW9TYVg3SVBnRnhnalZoak9ieDIteEtST1B0ejd6bm5lWWxQT3FzTGJfYWJicUNZMEFXeW83NTBuanZ5Vl9YUVN5elVILXl1UzdzSGJkQW5xeENCa0JIY0hBNmhIamdOWWpCRXFKdjdIaFItc1p5UGJtYnpITzdHRkYzTjV2NWVpc2NGa0xyVXdMV0VhaUVDdmVBeVEtMDBYNFhBMjBrbXBKOA?oc=5)
+
+---
+
+### [El consumo de medicamentos para el TDAH en España se dispara tras la pandemia: cerca de duplicarse en sólo cinco años - El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFE?oc=5)
 
 ---
 

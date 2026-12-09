@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemofilia (hemophilia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemofilia (hemophilia). 1 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre hemofilia (hemophilia). 3 noticias, 3 medicamentos relacionados."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre hemofilia (hemophilia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemofilia (hemophilia)?">
-<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>1 noticias</strong> y 3 medicamentos relacionados.
+<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «hemofilia» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (3)
+
+### [Salud anuncia incorporación de nuevos medicamentos para pacientes con hemofilia y enfermedades raras - Proceso Digital](https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXFRV0lrRVFMU25NRHQzNExCczJ3S0VLTlpXVXAxR2hjUUdJMUdDZnBzUkhPX2U3b3NwaWRLQ3dHRFdRMUdtQ2s3LTVTRnEwNHBxbkt6eENtVl9YVTgzRFhCMjgzQk5HRVlWOXhnZGFHZEh5WGh6cEpkUmEzMVN6Sks4Ui1Wa25GY1JrWUN2T1NIZGdPUGlGdjUtNTNKVTVwbzJxazA0bzJ0bUJSVmE0ZnpmVENqVzhuNnQtTQ?oc=5)
+
+2026-12-08
+
+Fuente: [Proceso Digital](https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXFRV0lrRVFMU25NRHQzNExCczJ3S0VLTlpXVXAxR2hjUUdJMUdDZnBzUkhPX2U3b3NwaWRLQ3dHRFdRMUdtQ2s3LTVTRnEwNHBxbkt6eENtVl9YVTgzRFhCMjgzQk5HRVlWOXhnZGFHZEh5WGh6cEpkUmEzMVN6Sks4Ui1Wa25GY1JrWUN2T1NIZGdPUGlGdjUtNTNKVTVwbzJxazA0bzJ0bUJSVmE0ZnpmVENqVzhuNnQtTQ?oc=5)
+
+---
+
+### [Pacientes con hemofilia y enfermedad de Von Willebrand llevan cinco meses sin medicamentos, denuncia sociedad hondureña - Proceso Digital](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOVlBdnNudzluM1hFbGFScGRMbVRTMnNHcnFhMlJBTUJ4bFY0LWlzXzRhMnY1WDJtR1dla0VPd3ctQWZfQlV2MmdUdkVsQzlQZDRIRTZZNHRFbTJLZ2JMaFoyRUZpc2RSRV9QaE84bndyT2pwcjdyWW1uZXNudjBxYldQODJIRnRtX254V2dIZUcyR0plTi1MbzRwbmRwaEZiTVFTalBMQTJOX0xQNHBpU3NnV1hKS2g5aWo4OVB3ZEhJYzhZUEgzWjhCLWdOYVZKVk1KZA?oc=5)
+
+2026-12-08
+
+Fuente: [Proceso Digital](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOVlBdnNudzluM1hFbGFScGRMbVRTMnNHcnFhMlJBTUJ4bFY0LWlzXzRhMnY1WDJtR1dla0VPd3ctQWZfQlV2MmdUdkVsQzlQZDRIRTZZNHRFbTJLZ2JMaFoyRUZpc2RSRV9QaE84bndyT2pwcjdyWW1uZXNudjBxYldQODJIRnRtX254V2dIZUcyR0plTi1MbzRwbmRwaEZiTVFTalBMQTJOX0xQNHBpU3NnV1hKS2g5aWo4OVB3ZEhJYzhZUEgzWjhCLWdOYVZKVk1KZA?oc=5)
+
+---
 
 ### [Novo Nordisk presentará estudios sobre anemia falciforme y hemofilia A en reunión de ASH - Diario de Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFlETHNIc1lzMVpYeGZteEY4eXRXYUVKR2xPYTF5ZWNMYlVPYjFMTEVUZTY5MkhnWEk3X1BVSlV5VGg3dDdfUEpQSEMxTERYU3FWNVNSZlZjWkVtb3JaM2F5VjhFcF9XcG5pRjBoSGR0bFU4RTZMczRVdXJpQlBpRHpYYVNqdEFFYnVjRzNESkJ2aGphZEVYa0hQRzFCRGl5UzdkcW9RZ1MxQ2RveTRyMUpwSEd1V2xPYVFZV29kaVVpQXNxLWRUa0hIbnBnZmlFcjlsQ25kaw?oc=5)
 
