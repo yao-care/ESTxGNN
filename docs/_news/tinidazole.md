@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazole?">
-<strong>Tinidazole</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazole</strong> tiene actualmente <strong>26 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Tinidazole con las �
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
+
+### [El IES Valle del Segura arranca los actos de su 30º Aniversario recordando casi dos décadas de compromiso frente al VIH/SIDA - Murcia Actualidad](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb0pRUGhwSlZHUXRfd2xFMTJGMXR4cXFtaXBTbTRCQnFBczdpWkV0ei1neUQzUlQ4VU1WOTZVVUVKdWZldEgwal9wN1lQWXNVNGdKbWpJRmY0U2F1a0Z3akYycnhfTEg0NkxkY3B6WDZ5NjdvRE9GXzRxeEM5SXRELVR5bi13QndQYUZVRFlFbllVRmJGOS1LWE1wdzM2eDFWLWRpTk05Si1LRS1pSERVeTRtdjZaMGxSNGZSVERnRkluNENTVEI4bFJNS0hJNmNkWVJXZXFSek41SGo0MFZPQzI5NmVwUmVJZ2ozVEVIMlhUckxYcUtGeWgzbFFkSm1abTZORzI1NWtQT0E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L4)</span>
+
+Fuente: [Murcia Actualidad](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb0pRUGhwSlZHUXRfd2xFMTJGMXR4cXFtaXBTbTRCQnFBczdpWkV0ei1neUQzUlQ4VU1WOTZVVUVKdWZldEgwal9wN1lQWXNVNGdKbWpJRmY0U2F1a0Z3akYycnhfTEg0NkxkY3B6WDZ5NjdvRE9GXzRxeEM5SXRELVR5bi13QndQYUZVRFlFbllVRmJGOS1LWE1wdzM2eDFWLWRpTk05Si1LRS1pSERVeTRtdjZaMGxSNGZSVERnRkluNENTVEI4bFJNS0hJNmNkWVJXZXFSek41SGo0MFZPQzI5NmVwUmVJZ2ozVEVIMlhUckxYcUtGeWgzbFFkSm1abTZORzI1NWtQT0E?oc=5)
+
+---
+
+### [Plural LGTBI conmemora el Día Mundial del Sida en Alcázar con la proyección de ‘Sidosa’](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVAyelRfZDg0OWRJNWs0RnRHcnVqZ2ZtdnY3bWt5T2pWRTZ6UTJTYWM1bnV6QUpqeldCSGw4Z2dmQmpZakVwQWlvelpUcWVXWWRvdHV6bWZIMmN1al9FZXBNeWlxSC11ZVVTWWxjY283aHUtaW01Mk9iRnhHdzZlcl9aM2xEMzBYXzM3UGlOUEJlXzV6X3lSUEFVaHBSVWZUcUthRXBXTEZzelNtblpTSHZPQng0VW8?oc=5)
+
+2026-12-08 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L4)</span>
+
+Fuente: [ManchaInformación](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVAyelRfZDg0OWRJNWs0RnRHcnVqZ2ZtdnY3bWt5T2pWRTZ6UTJTYWM1bnV6QUpqeldCSGw4Z2dmQmpZakVwQWlvelpUcWVXWWRvdHV6bWZIMmN1al9FZXBNeWlxSC11ZVVTWWxjY283aHUtaW01Mk9iRnhHdzZlcl9aM2xEMzBYXzM3UGlOUEJlXzV6X3lSUEFVaHBSVWZUcUthRXBXTEZzelNtblpTSHZPQng0VW8?oc=5)
+
+---
 
 ### [UABJO PARTICIPA EN CONMEMORACIÓN DEL DÍA MUNDIAL DEL SIDA](https://news.google.com/rss/articles/CBMihAFBVV95cUxORnM0SUxtTnJ4T0JWcjY1LUdka0ZjaVhRRUdDVkpDd25IZ3NhOEZFN2FxOEpoQmM2enRIc3ZYYUVCVTZDT0J6MmwycjA5M3JsOHdUcTB2WFFiT2szZWd4TlBtZ3FKeXpPTDBoQ1FMdWw5dnZTLUk5WE1oLTFNdk1BUWxtUXA?oc=5)
 
@@ -61,16 +81,6 @@ Fuente: [Uabjo](https://news.google.com/rss/articles/CBMihAFBVV95cUxORnM0SUxtTnJ
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L4)</span>
 
 Fuente: [Telde Actualidad](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDRuVDVXZVZOTUo3Z3hjeTdqLWtiZU1hZE53MXNQQ2pJaVZ3NkM4S3cyVXg4LXN5TUR0ZXlJVy1BbWIwM1pWOWdheVFnMXdkU09KZlBNb2hCSFdSamc3NmtQVlQ3ZFlRTnk3aHd4SHZuRS0wbkcyUnNCWlgtMU5icC14V29SSG15RkZB?oc=5)
-
----
-
-### [Plural LGTBI conmemora el Día Mundial del Sida en Alcázar con la proyección de ‘Sidosa’](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVAyelRfZDg0OWRJNWs0RnRHcnVqZ2ZtdnY3bWt5T2pWRTZ6UTJTYWM1bnV6QUpqeldCSGw4Z2dmQmpZakVwQWlvelpUcWVXWWRvdHV6bWZIMmN1al9FZXBNeWlxSC11ZVVTWWxjY283aHUtaW01Mk9iRnhHdzZlcl9aM2xEMzBYXzM3UGlOUEJlXzV6X3lSUEFVaHBSVWZUcUthRXBXTEZzelNtblpTSHZPQng0VW8?oc=5)
-
-2026-12-07 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L4)</span>
-
-Fuente: [ManchaInformación](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVAyelRfZDg0OWRJNWs0RnRHcnVqZ2ZtdnY3bWt5T2pWRTZ6UTJTYWM1bnV6QUpqeldCSGw4Z2dmQmpZakVwQWlvelpUcWVXWWRvdHV6bWZIMmN1al9FZXBNeWlxSC11ZVVTWWxjY283aHUtaW01Mk9iRnhHdzZlcl9aM2xEMzBYXzM3UGlOUEJlXzV6X3lSUEFVaHBSVWZUcUthRXBXTEZzelNtblpTSHZPQng0VW8?oc=5) · [Lanza Digital](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeHNYREJ5T2NxZWYxS1BiMHowQzNGc01mQ1FOdGtndV9JaWo3M2hHTm1ubnByRzhfTlBVWDdzbklyZTVvSlhJWGFodFNXWXZhVnU4SjJOZW9VaXlTME94OVA2S1l0M0RFdzJId1JNek5XcFpjQ0h0RmVjQzd4WG9mekdpclhtRXRpeUNpVkNQU1lDUS1UUUdDSnpRUWRwNjVVMTJ6TkVGMzBzMVY2T0R6ajBvTXNVV2RNTFZ1ZllXVEVzWEdaOHhOMzNGSHFKb2JX0gHWAUFVX3lxTE51VkNoNjJ3bXI4RVl3dV9MdzFoOEwxZm1UT1Q0SHVxYVR4dVphMTJsX3FlUVIwS2gteU5CdXZ1Ri0xN3hSRTdKVktrUUlzeGZkaGRKbEdHSDhCUnYxRm14OGh2bW4xcEhKcUJxMS1rc3p2REZRZ2wzMFNHS0tDSzUyQk5wdDhSdzh6TXljTG9yRTl0d0xiNk9VU2RjWGJ0OGdNcmdpa3pmWEZIVFRRRTN2RFRRLTZoQkhQcmRXVGRIbElWaDl0MmhhODVydDN4NUtla2d3eVE?oc=5)
 
 ---
 

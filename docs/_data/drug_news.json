@@ -550,17 +550,17 @@
     {
       "url": "/news/cilastatin/",
       "title": "Noticias sobre Cilastatin",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Noticias sobre sinusitis",
+      "count": 2
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonelosis (salmonellosis)",
       "count": 2
-    },
-    {
-      "url": "/news/sinusitis/",
-      "title": "Noticias sobre sinusitis",
-      "count": 1
     }
   ],
   "/drugs/clobazam/": [
@@ -1567,17 +1567,17 @@
     {
       "url": "/news/imipenem/",
       "title": "Noticias sobre Imipenem",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Noticias sobre sinusitis",
+      "count": 2
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonelosis (salmonellosis)",
       "count": 2
-    },
-    {
-      "url": "/news/sinusitis/",
-      "title": "Noticias sobre sinusitis",
-      "count": 1
     }
   ],
   "/drugs/imipramine/": [
@@ -3422,12 +3422,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/tivozanib/": [

@@ -1,590 +1,83 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-09T15:29:52.255207+00:00",
-  "count": 89,
+  "fetched_at": "2026-12-09T17:00:07.266728+00:00",
+  "count": 44,
   "queries": [
-    "neumonía por micoplasma",
-    "neumonía por neumococo",
-    "neuralgia del trigémino",
-    "neuralgia trigeminal",
-    "neuropatía dolorosa",
-    "neurosis",
-    "neutropenia congénita grave",
-    "neutropenia cíclica",
-    "nevus de Ito",
-    "niños de la luna",
-    "obesidad monogénica",
-    "obstrucción duodenal",
-    "obstrucción intestinal",
-    "oclusión de la arteria cerebral",
-    "oclusión intestinal",
-    "ojo seco",
-    "oncología",
-    "orzuelo",
-    "osteodistrofia renal",
-    "osteoporosis asociada al embarazo",
-    "osteoporosis del embarazo",
-    "osteoporosis secundaria a fármacos",
-    "osteorradionecrosis mandibular",
-    "osteítis deformante",
-    "otitis del nadador",
-    "otitis interna",
-    "otitis media",
-    "otitis media aguda",
-    "otitis media con derrame",
-    "otitis media crónica",
-    "otitis media serosa",
-    "otitis media supurativa",
-    "otitis serosa",
-    "otitis supurativa",
-    "paludismo",
-    "paludismo por Plasmodium falciparum",
-    "papilitis óptica",
-    "papiloma invertido",
-    "papiloma invertido nasosinusal",
-    "paquimeningitis relacionada con IgG4",
-    "paratendinitis",
-    "parálisis cerebral tetrapléjica espástica",
-    "parálisis periódica hipocaliémica",
-    "parálisis periódica hipopotasémica",
-    "parálisis periódica tirotóxica",
-    "pediculosis palpebral",
-    "pelada",
-    "peliosis hepática",
-    "perforación de úlcera péptica",
-    "pericoronaritis",
-    "perineuritis óptica",
-    "peritonitis pélvica aguda femenina",
-    "peste septicémica",
-    "piedras en el riñón",
-    "piel laxa granulomatosa",
-    "pielitis",
-    "pielonefritis xantogranulomatosa",
-    "piropoiquilocitosis hereditaria",
-    "pitiriasis liquenoide",
-    "pitiriasis liquenoide aguda"
+    "sarcoma fibromixoide de bajo grado",
+    "sarcoma hepático",
+    "schwannoma del trigémino",
+    "schwannoma trigeminal",
+    "secuelas de la covid",
+    "secuencia de Pierre Robin",
+    "secuencia de Potter",
+    "seminoma espermatocítico",
+    "sepsis meningocócica",
+    "sequedad ocular",
+    "seudoacondroplasia",
+    "seudoalergia",
+    "seudopelada de Brocq",
+    "shock anafiláctico",
+    "sida",
+    "sida felino",
+    "sinusitis crónica",
+    "soriasis",
+    "síndrome BPES",
+    "síndrome PAPA",
+    "síndrome WHIM",
+    "síndrome antisintetasa",
+    "síndrome de Aarskog",
+    "síndrome de Ambras",
+    "síndrome de Bland-White-Garland",
+    "síndrome de Blau",
+    "síndrome de Crigler-Najjar",
+    "síndrome de Dunbar",
+    "síndrome de Eisenmenger",
+    "síndrome de Gilbert",
+    "síndrome de Griscelli",
+    "síndrome de Kallmann",
+    "síndrome de Kelley-Seegmiller",
+    "síndrome de Lesch-Nyhan",
+    "síndrome de Malan",
+    "síndrome de May-Thurner",
+    "síndrome de Mills",
+    "síndrome de Ohdo",
+    "síndrome de Paget-Schroetter",
+    "síndrome de Phelan-McDermid",
+    "síndrome de Pierre Robin",
+    "síndrome de Posner-Schlossman",
+    "síndrome de Potter",
+    "síndrome de Raynaud",
+    "síndrome de Refetoff",
+    "síndrome de Richter",
+    "síndrome de Scheie",
+    "síndrome de Swyer-James",
+    "síndrome de Sézary",
+    "síndrome de Turner",
+    "síndrome de Wildervanck",
+    "síndrome de aspiración meconial",
+    "síndrome de blefarofimosis",
+    "síndrome de boca ardiente",
+    "síndrome de braquiolmia-amelogénesis imperfecta",
+    "síndrome de calcio y alcalinos",
+    "síndrome de cauda equina",
+    "síndrome de compresión del tronco celíaco",
+    "síndrome de congestión pélvica",
+    "síndrome de dumping"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "56f2333a649c",
-      "title": "Descubrieron cómo el sistema inmunitario evita que las defensas dañen los pulmones - Infobae",
-      "published": "2026-12-04T09:00:00+00:00",
-      "summary": "Descubrieron cómo el sistema inmunitario evita que las defensas dañen los pulmones&nbsp;&nbsp;Infobae",
+      "id": "56e465e25acc",
+      "title": "De etiquetas reciclables a botellas de cartón: las cuatro innovaciones premiadas en Packaging Innovation Awards - Crónica Digital",
+      "published": "2026-12-03T15:26:23+00:00",
+      "summary": "De etiquetas reciclables a botellas de cartón: las cuatro innovaciones premiadas en Packaging Innovation Awards&nbsp;&nbsp;Crónica Digital",
       "sources": [
         {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlFuSUo1ajBtWnlZZDlwQUdQbTJvM0RyTFBHVWNxNlJ1M2JxQ1lMbmlGcFJpaUxQUld1bVBzYTI0c1NyYTBQeU02c2RVcHE1clY2YXhOQk4yZEVOc3ZDOGJUenZ5X0U0V0VKQm9tcGdlQ2tzV0ZyMzRCdzJDb0d1bzlwQnlGUDlES2hFU1FZYVk3NkVoQzhNUWZXVndfQ2xKM1o4Zm91d1ZVSHcxT2JvYlBvVWxxMHhlMWttVXR4dTFNSTZhSlkzbUZ4ZEXSAecBQVVfeXFMTzRrOU51R3V5SGVvODNKOHhoY2xTeHMwVjQxV25FMzUyRFU1NHViLWQ5b2Z1VVFLejBCODM2ODF0ZEZyZ3NlZ2NPY21vRXBnX1dkeG1maTlEekZJY2QwT2xVTFI1M2Q2enJZcVI2NlE4TXFUUmRCV0x3NVhjQllSRzhfUlV4VzFKY20tM2l5MWZVUmtITlhLRXBtY0M0SlcyblpwbmNmdUlsWWRwbS1rUjktSTVZWmU4TXZidlVsdENkeWVmS2NqOFphQlJxT1pXdEpMMnpuV25vUUwtY2FIZHBLZnJBeVd3?oc=5"
+          "name": "Crónica Digital",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamVhRkRxbFNNVjJXOTY1ZVZPdE9VRjZyNnhleWFsWUFTSGFocFhCUFBxN0gyT2tUdVJhSmtOWmFjRlBBNnlQeWxWWGxMMHp1T1VJZXI0SEI1c0RPaUtaTjI1Z3FwdUE1VWRTT2pqU1Q2cG03QlpsanVkTlFVQlJSN1haVC1TWUppMmVPRDFXa3ptOTlGRDI5S1pXMWRyVl9uQURaX08xQ212dFgyMVp0cEFPSTU1enFFWlQyNk9HVkRvdFJ1SThOZ1hVbjFCRU9GbWdR?oc=5"
         }
       ],
-      "query": "neumonía por micoplasma"
-    },
-    {
-      "id": "a8fb16d51fab",
-      "title": "Yolanda Andrade ya se sometió al nuevo tratamiento contra la ELA: “Inmediatamente vi el cambio” - Infobae",
-      "published": "2026-12-09T03:45:00+00:00",
-      "summary": "Yolanda Andrade ya se sometió al nuevo tratamiento contra la ELA: “Inmediatamente vi el cambio”&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUU1Z0JkVHUwcTdjSVZibnZ3bzJuZWg1NE9DNVBONHQyV3hWdF9rcE15cDNHckNpSVZRVm5yV25mTjZ6M1BtWWZHZ0Yzb0pmQWxhT2s1UHlySkJpS3dLWENFVHZaZkQ2YUZtYkgtSFVKcUNnWnlsXzI3MXRTUUV1ZjBkV2plUTR3amp5OWVRNXotQWx4bWEtQnlZSGtDcnRkdVZpckZRbXF2RWpPRE5QQlRfYngtYWZfMG5ucVdSNmJsMTNmeGxvdFJnOVJxRnFi0gHrAUFVX3lxTFBYRFoySjMxejRQLUtobXVZZGQyRkV4RTJCdkJrbjlHTVFERFFpQ0FyN2dsYVJZaHZUanRUTDZBTVJVbjBIbXM4U2FfVkZrc3VJVS1ENTNRSlVfMGhTY3NoaGc5S01EVmJwdUJKSjVnWFNYdXNhX0d4OHU0RTRYUVRLMHNkMXc3Y0dNb0hqOWhFNHNQMFV6YW10X2d4VFh6VVZHOS14RVRYcUlyM2wwMlY4WnNsY2VhdHpIeE8yWnVWcFRCVGd4bTY0VnMxZl9uTVFXR3RpUWxFWV8xM1NIcVdnMW1hTnFCZXdndms?oc=5"
-        }
-      ],
-      "query": "neuralgia del trigémino"
-    },
-    {
-      "id": "8fb783821008",
-      "title": "Yolanda Andrade prueba nuevo tratamiento contra la ELA - XEVT",
-      "published": "2026-12-09T02:25:00+00:00",
-      "summary": "Yolanda Andrade prueba nuevo tratamiento contra la ELA&nbsp;&nbsp;XEVT",
-      "sources": [
-        {
-          "name": "XEVT",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2ZvSHFlYlJ2bElGTGxBejBiWG5HaHRKakhYZUFmMC1QamlpSFdERGVrUkFTRzJUUHFhZGlxRGpBdGN3QVE1b3hsR0hteVdwVXV3SDNwT3ZCOWlnNFRzWjBERFlBNy0tRENMSThRQUlyVWhJZHJFYVkxbHdiSHc2NVdlLUxiVUxGdmNvZEpCdG52dmI3MXJLeFZPNA?oc=5"
-        }
-      ],
-      "query": "neuralgia del trigémino"
-    },
-    {
-      "id": "9ebfdd5b1109",
-      "title": "Yolanda Andrade se somete a nuevo tratamiento y confiesa que no tiene miedo de morir: \"Es mi último intento\" - El Universal",
-      "published": "2026-12-08T21:25:00+00:00",
-      "summary": "Yolanda Andrade se somete a nuevo tratamiento y confiesa que no tiene miedo de morir: \"Es mi último intento\"&nbsp;&nbsp;El Universal",
-      "sources": [
-        {
-          "name": "El Universal",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcENIemx5YmNrNWdwZFk4UnpSVlYwYWIySi0zdk9udl9weUxHS20tMVRGQWhacTdhRHA4c0k1OS1lSVR6dWNFMUR4eGxkTGNhQVF3RThIN2lBQjM1Z1F5WFFwN3RxOTZpMEM0UmMtcXhpQWxrUW4yRWh5TUNfYUdzb1ctS2V2dF9CRF80MHpUMGRZTWp4TzI3cml5Q2l5X0ZDdV9SVWJjcmNFemdJUWI5NnZtbUVDaXQ4ZkNxenpDUGlud09XX2V4dk52NGJORzZudmpfdm90WUt3VlYxdFQyRU5ycW4?oc=5"
-        }
-      ],
-      "query": "neuralgia del trigémino"
-    },
-    {
-      "id": "de01e29a367c",
-      "title": "¿Qué es la neuralgia del trigémino y por qué provoca dolor facial intenso? - TeleOnce TV",
-      "published": "2026-12-08T17:08:39+00:00",
-      "summary": "¿Qué es la neuralgia del trigémino y por qué provoca dolor facial intenso?&nbsp;&nbsp;TeleOnce TV",
-      "sources": [
-        {
-          "name": "TeleOnce TV",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUUhwWXg3UW5xQW1KTExXQkZZOG9tT3FVRTN4QzBpbmF1cG4zUjF1VzJyTERCSmFGUkdFdzI2Tjh6eU4tRkdneEUzSWJxcm8tNmFQVzZGSHZtV1JOR0V3d2psMlFnVnlYTHpuS2hVa2dycS02VHVYOEpQYVhTLVFRWVhMU2NTUlRCUGlhWUdIYmJ0bGdnTTljVzMtejRDejZYVmNEOWZHU28wazkzSUE?oc=5"
-        }
-      ],
-      "query": "neuralgia del trigémino"
-    },
-    {
-      "id": "aa24144f0ea7",
-      "title": "Dolor intenso: por qué varía entre personas y cuándo requiere atención urgente - Infobae",
-      "published": "2026-12-05T18:56:00+00:00",
-      "summary": "Dolor intenso: por qué varía entre personas y cuándo requiere atención urgente&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaXpiZTRORlV2NWpxMzZuaHMtZ0l0YVVHWk5yY0Z4Nkk4Mmo3OG1ydzFmLUVPWjg2RHhhRmNIa0syZDNxU21UcV9sZm8zNTkzNnFTUHZ4RENESURUTmR6VTUxb3RucjRoVjhlWHJvejBtWG9RdGxsVHpFemt4WUYyYkM5cS03U2p1MXk4bFp5dG1YTXI3X3lxZDFYaGdRMmgtWmdDMHRNN1ZpMExuUjhQTHFrOXNMRy1MV0F6R2tnUUhjS1d6M3fSAeABQVVfeXFMT29pYlN0T2lHMXBKWk5ZQVNvVEw3VzN6YjFDdE9TZ3p0Nmk0alZMVS1lc29GX3Bmb0FpQ0lEM3FManN3STdZV3JoenJiODQ5WURiNUdSajhZdkxoVGJyUFdTSDFyWWM4MkphMlVXalpreTNvTmdHS0ZBcmdLTFRZQWNWOVZMX01nUGdPcXhBZ0F1bGtaU1h4VllhRWNQM1lmck55VEF2YkFsbTNVRlROLTU3ekhJTUZhV3A0Z1BlX2dMVndLRnYtbGNxcU0xcXJYLVd0TGRrRFlRdndfamFiY3o?oc=5"
-        }
-      ],
-      "query": "neuralgia del trigémino"
-    },
-    {
-      "id": "4484afc66cf1",
-      "title": "Fue una de las actrices más famosas de Televisa y ayudó a Eugenio Derbez al inicio de su carrera, pero una enfermedad la alejó de la fama - www.chismecito.mx",
-      "published": "2026-12-03T00:08:00+00:00",
-      "summary": "Fue una de las actrices más famosas de Televisa y ayudó a Eugenio Derbez al inicio de su carrera, pero una enfermedad la alejó de la fama&nbsp;&nbsp;www.chismecito.mx",
-      "sources": [
-        {
-          "name": "www.chismecito.mx",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTUhhSWV6VFVmal9Pei0ySks2d1JUUy1VNS11akZQek12b0FTNWlSZHdlaWJlZ2t3S1hlOFluUVZ0R0N4Y2tpWGU3bTM2X2JuZTNOMzgyZDVFUkR4S0JhOFhzWi1JT1QtdzFuYXRhMXI5VEhEODBJdjVDUkpXVWtnc3dMT19xY2prdEIyX0dHaVVVdlV6T3BnRV9QZFZlbkRGTXRLNC10QUwxRDdVWWlSX0JyU1lPcUN6TW9ROXg1NmZ3cnlSeHBtdGQ0Sko1THhoRUlOMUF1bzVwUk81ZEUwWC1xdnY4YnZYNEpONzYtaEs0cGVLYjBDN1VYYzQ2cE0wR1ROaWozLUxHSmpqWWRHVHlpbzZLUUIzazNR?oc=5"
-        }
-      ],
-      "query": "neuralgia del trigémino"
-    },
-    {
-      "id": "b2ebeeb0feec",
-      "title": "Yadira García, ¿quién es la influencer mexicana que solicita la eutanasia a la Suprema Corte? - Radio Fórmula",
-      "published": "2026-12-02T22:47:30+00:00",
-      "summary": "Yadira García, ¿quién es la influencer mexicana que solicita la eutanasia a la Suprema Corte?&nbsp;&nbsp;Radio Fórmula",
-      "sources": [
-        {
-          "name": "Radio Fórmula",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNczdOUkdRbm5ZTGZGWjJPcWxuOEVINXU4MXlFbnhuWmJfaURmbnFDTldSdkJoWmw3Y3QzWjhzRW5jLWdaWEZGUjVWTXZxLTNOc1BlTFBLTEZFSFItMHlKdUpCRlJub0lqTlppZ20zNVNuQ1NqYjY0aEtfNEhlRG1BOE01RlBGTG5BakNtcWRkSWFnUmo2M1pFM0ZuYUM3TldSY1QteDA4NUNhSHpYQ3c4dkpRUGY0aGRPRDFCTjB2ZDJpbUhucUVoS0JlQ0pfWXBOX0YwVW8zbnN5cmNQS3JCY1ZTd1rSAeoBQVVfeXFMTUQ1V0g5TE1MODFwVnFSWnR5Tjl6SXFLa2wtUmNDRlNtWG0zaFV3NmVtZ1o5LVFSREIxVDVJYzY3aGI2bkNtZ0hhV1RtTEk3dTIwcDU5TzVJVlRqVXpnMV84cTItU21mWFlfMmFReUk2ZlBEQmUycmZ0UjVBeE1DOE85QTh0VWxNODhiSjVzcDhRaXd4ZGpvdEROemU1d1p4aWMtSGxBamg5bnFQTEJVLVotR3dJdWlicThjQ0ZWS2JLajVaaG5RUHdZd1dBVUdiQ2JUQUdzRjQ3NmlXcDZGQnlHMkN3VlhacHBB?oc=5"
-        }
-      ],
-      "query": "neuralgia del trigémino"
-    },
-    {
-      "id": "726df5561ebc",
-      "title": "La reflexión de Floppy Tesouro luego de un año marcado por problemas de salud: \"Me demostró mi capacidad de salir adelante\" - Infobae",
-      "published": "2026-12-02T19:50:00+00:00",
-      "summary": "La reflexión de Floppy Tesouro luego de un año marcado por problemas de salud: \"Me demostró mi capacidad de salir adelante\"&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWlNxS1Q0VGNxSUlocUhidzZSUXprbEIyOW9NdnhfNnI0aFhNM2RVNUl0SUptWUwwWklEZmxnRFFJeGZpUVJ2Ti01OE90cE1FLU9sSlI2Ty1xM2piZWJLMXgzcWFjSFc2ODFEcERZbGFCWTJBdVBoa1AyVU01SXV2X1hmSzdwN1FwaHRmOUMxU19TZTgyNm0xRHVudElCRGppbEpCQ0hXdldaWHZQVUtIa3NnTVBwcVp6T2YtQWdWdS1SUWpfUHR4U3ZLazVNc1NJRnMyYWItdThYaXRRbE8xSi1aN3ZxcUo2R0NJb01mc3dIYkt1NGJmYdIBkwJBVV95cUxOZEo5NlJ0VF9fcXJNSFJ2eUxEbkpzaHhTOFNRcDBSMDBRdkRydkZMMEhDLVp6YmJ5emJCc00zbldsZXFXdXdxd0Z2M2lMQlhVbkZrNk5rQll2d01VVTI4UTFxV3N1THZsMHNCNEZlNlVMU3oxYzNmUTZWaGRTa1JFRTZwX3V0ck5OakRiSHcxOVczVVctWlUyakJPdUlzUnpfckhOS0lWYnM2bE5JY3J4TTBRUnJPYkd2bWNCeXltTmhrTmF1Q2FCaUlSeHlZai1pUENWYTVEUGZvNzU5SE9CZlFWU1B0X29zdUVxT04xTVN3S24wRTlyV29HeE5yOWpFQy1Kai16eHAyVVhBYVBCNlFXcw?oc=5"
-        }
-      ],
-      "query": "neuralgia del trigémino"
-    },
-    {
-      "id": "d2aa3bcf138d",
-      "title": "Yolanda Andrade confiesa que está cansada y se despide de Sinaloa; \"Es la última vez que estoy aquí, ya lloré mucho\" - Contraparte | Periodismo en Equilibrio",
-      "published": "2026-12-02T16:29:00+00:00",
-      "summary": "Yolanda Andrade confiesa que está cansada y se despide de Sinaloa; \"Es la última vez que estoy aquí, ya lloré mucho\"&nbsp;&nbsp;Contraparte | Periodismo en Equilibrio",
-      "sources": [
-        {
-          "name": "Contraparte | Periodismo en Equilibrio",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVkpJYTYySVJTSDZGak5lckYxVXFtWVRoazVka3pPUmdYTGJ0VW1TS0RoV0dEUzhWbVRFRGtpU1ladFZfQnJxV2lTRllzaUxMRTM1cXU4SndkLWdqRTJJVlk5XzFENV81M3g0djJzanhwRFdzRFkzMkFQRnhiWV9KMFhJZTd1OWFFd3g4S1RPTlJ1a0FBd0lUOE9ETmtBXzgyaHRBcUtxWGZENF9pVGgyZTZNc2JHWFkxQUlVUFRITm1pNjdZVVFhVFpmRVVmWHFENmtlNVJlek9LYXZCblJmel9wNEg2WjFGNnEzWUQxUy1XYUZ5T0JKd0tGTXF2TEtlcUxxT1h3Y0dINGdILTFXVQ?oc=5"
-        }
-      ],
-      "query": "neuralgia del trigémino"
-    },
-    {
-      "id": "dfecad03df5e",
-      "title": "Menopausia y dolor crónico, la tormenta perfecta - Diario Sanitario",
-      "published": "2026-12-02T15:30:55+00:00",
-      "summary": "Menopausia y dolor crónico, la tormenta perfecta&nbsp;&nbsp;Diario Sanitario",
-      "sources": [
-        {
-          "name": "Diario Sanitario",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrNDFncDFoS3F3aEZvQ0dEaUlVam9IY25CUjBVd1ZvU0g2X0hoMWdHc3FGX3B3UVRmWmVlTXVzTy1yQUZlZUhlN3NyUFliOFA2T1p4b00yblY2aFByTlgyUms0ckQwZw?oc=5"
-        }
-      ],
-      "query": "neuralgia trigeminal"
-    },
-    {
-      "id": "de6115824ad5",
-      "title": "Como a Menem y Kirchner, la obsesión por el dinero promete complicar a Milei - Por Christian Sanz - NotiAR",
-      "published": "2026-12-07T14:44:00+00:00",
-      "summary": "Como a Menem y Kirchner, la obsesión por el dinero promete complicar a Milei - Por Christian Sanz&nbsp;&nbsp;NotiAR",
-      "sources": [
-        {
-          "name": "NotiAR",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdjJZeUtCclNaLXpuUnN0MlJib2RpT0tiLVJLNll5dDZ1b205M3BQdVgtQlJ2UlY5aXlpbTNlQ0tMWGgxRzBEcS0ybXpYQ1RzYTVZSnlSLVZBbnA2UnpuZmc5VjNGalRkUW5mUDJJUXp4N2NvUS04NVczQ011ZDNzdFBCLV9SZ1B1LU9wSVFVcXNSZG1BVXhVYW40aXpxbEl2QzdXUzFqN0JBMVZybHdya2VDdEpONkMwTHpwLXNiU1ZMRlY3UW9DcmdoNkVMLU5QeVNBdXl2LS0yMjBOOGE5bVkyZkg?oc=5"
-        }
-      ],
-      "query": "neurosis"
-    },
-    {
-      "id": "2b6d2d24752b",
-      "title": "Los mejores discos de METAL de 2026 (internacional) - MondoSonoro",
-      "published": "2026-12-07T08:19:42+00:00",
-      "summary": "Los mejores discos de METAL de 2026 (internacional)&nbsp;&nbsp;MondoSonoro",
-      "sources": [
-        {
-          "name": "MondoSonoro",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVUEttYXVhMEdIMnZzTDhoNXpqY2RfZUxSU3FIcWdyUjljcEJXWGFiT3J2TXhIWS1uNXBycHRNdUV5RHhVOUo3b25Dd0dGRzZsNmFtaUVFSkNvWW9VZnBSS0ppNEV3X0RWUm9YYTc1VWI0VHdk?oc=5"
-        }
-      ],
-      "query": "neurosis"
-    },
-    {
-      "id": "6f351b81ed88",
-      "title": "Prensa - FIL Guadalajara",
-      "published": "2026-12-05T05:56:24+00:00",
-      "summary": "Prensa&nbsp;&nbsp;FIL Guadalajara",
-      "sources": [
-        {
-          "name": "FIL Guadalajara",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfN1FXTmRGYnZsYTFQcWVWRGxkaGVfbWgzN1hVRHNWdGt5NXNsQUNVQ2Q5QXNzUjRua3pmOWN6WUxFYWVPamNRMVRocGtZbnFHN0V6MFg5anJIRHZraWk1ZVpPTnphQQ?oc=5"
-        }
-      ],
-      "query": "neurosis"
-    },
-    {
-      "id": "4bae329c3df4",
-      "title": "Humor gráfico enfrenta la política, la polarización y el avance de la inteligencia artificial - El Sol de México",
-      "published": "2026-12-05T02:49:50+00:00",
-      "summary": "Humor gráfico enfrenta la política, la polarización y el avance de la inteligencia artificial&nbsp;&nbsp;El Sol de México",
-      "sources": [
-        {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMG1PY25qV1YyYl9sV2Y3SDdyd1czUDU1WGhvV1dFWjRkZXU1X0FRUlQ3WTR0dU5hOTRRVnA3cnk2MmJTdUJzYXR4OHdqTEJ1dDBaMTFwTHN5Y20tdDlwUVRybXpLcXh1cUJiZzlKWkFrd1ZYUnoyNzFzRWs2Q0JhMzlSM2pfQUNHLTI2VVRzemEtWHFuN1ZtNThQcTdNNGREX0g1RjZfRDlvdC1SWWU2aFZPYWhNRHhUeGRuaWRFSl9iekdJSUQ0Wl94OUpYOGFRVmtxcjBmZno?oc=5"
-        }
-      ],
-      "query": "neurosis"
-    },
-    {
-      "id": "a14fa2046944",
-      "title": "Moneros alertan: la inteligencia artificial podría transformar la manera de crear y entender el humor - UDG TV",
-      "published": "2026-12-05T00:12:00+00:00",
-      "summary": "Moneros alertan: la inteligencia artificial podría transformar la manera de crear y entender el humor&nbsp;&nbsp;UDG TV",
-      "sources": [
-        {
-          "name": "UDG TV",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBhNFVvWjZqVGVKdDExMy0xMndyWUVzVXBEcHdYXzc3eWxsbGdUVkNPRmpXa0xRYXlIdDlITUVSdl9MbGE4UG4yWkpsZG1Vc2k0WUZCYTBoaHdHX3RQZHllbGs4b2NpUm5Td1RCNHJvT0hfTmcxTnp0MGo5V1pnM0dNdWowX1g1UldHWnl6ZmI4ejN3VmZZZzRn?oc=5"
-        }
-      ],
-      "query": "neurosis"
-    },
-    {
-      "id": "5f79044ad5d5",
-      "title": "Neurosis nuestra de cada día / Cuando te quitan el nombre, ¿qué te queda? - El Sol de México",
-      "published": "2026-12-04T11:18:52+00:00",
-      "summary": "Neurosis nuestra de cada día / Cuando te quitan el nombre, ¿qué te queda?&nbsp;&nbsp;El Sol de México",
-      "sources": [
-        {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGtTX0hEY1pKR21hR2dYMEhiVTlkYkdJRXhVakpKMWxiUHRSdE5ZRlktLUl4SW9HNzdKb2xqSHFGVmEwdlFKUTA4T2JNUTJFcWt5em9XR2NEQkVwYXZpLVJOak5ILUxYT05Rb0FTZmJRYWdYc3R3NkRqamhxcGVjSnRqWUtmbklaWkNjZk9fX2xZYlB3TTljRmpJZlpwdDNuY0tqT1ByU1lMaG5vYXNRSkhTS0dDbVJrTm9r?oc=5"
-        }
-      ],
-      "query": "neurosis"
-    },
-    {
-      "id": "b68fd26b4c25",
-      "title": "Estrenos de cine: ¡Behemoth! revela el lado menos conocido de la música escrita para el cine de la mano de Pedro Pascal - La Nación",
-      "published": "2026-12-03T14:14:00+00:00",
-      "summary": "Estrenos de cine: ¡Behemoth! revela el lado menos conocido de la música escrita para el cine de la mano de Pedro Pascal&nbsp;&nbsp;La Nación",
-      "sources": [
-        {
-          "name": "La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTmUxQi1TRG16Z2QxMmhodEJhXzBkS3JiTDB0SGllSE4tREZaRlMwZGtyZXhLb0hEWWpoa2RKREdGYVROVlFQMk1vT2c2R1d2dkRqWC1TZktHcXpUakJfT3RjYWlvVTc1N1Q5XzFwWEk4T2RFaklDN2ItbnRHY2RrR09YWTJ2WDZhXzNYVzR3VDdYSnJZNi01RUtPNFhUaUtWMzlZanFYY0kzZ3hNZDZacG5yQmZVZEpsRF9IRjFwMmV3N0g2NjN0ZGV3TTJDQkd3UFJSa1lJaWNESl9PTG1fdw?oc=5"
-        }
-      ],
-      "query": "neurosis"
-    },
-    {
-      "id": "fb39e3c3ade2",
-      "title": "Tras estar hospitalizado, Bolsonaro regresó a casa para cumplir prisión domiciliaria - Diario Huarpe",
-      "published": "2026-12-07T12:59:36+00:00",
-      "summary": "Tras estar hospitalizado, Bolsonaro regresó a casa para cumplir prisión domiciliaria&nbsp;&nbsp;Diario Huarpe",
-      "sources": [
-        {
-          "name": "Diario Huarpe",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDg3R3ozczMyX2RZU081TTAtTldMRE9HVUFYTjFHQUU5SDNjb00yOGlPaS12VDM3ZGhjbVRnck81aE5hYzVTRHFGYTJza18tcTlGZk5Pcy1QVE9WNS1kY2lXT2U1Zk01bHk0MUwxMWJvZ2c3QklxWmJYcTctRDhMRWVxREtQb05lejZMMGs0eGlkd2ZOdTlHLTdNRElLOG1tTEtveVlxNmNrTFZMM0FLRVFVZ2Q3eC1HaUswbQ?oc=5"
-        }
-      ],
-      "query": "obstrucción intestinal"
-    },
-    {
-      "id": "5d9028b385ec",
-      "title": "Tras 16 días internado, Bolsonaro regresó a su casa y retomó prisión - Diario Huarpe",
-      "published": "2026-12-07T02:27:47+00:00",
-      "summary": "Tras 16 días internado, Bolsonaro regresó a su casa y retomó prisión&nbsp;&nbsp;Diario Huarpe",
-      "sources": [
-        {
-          "name": "Diario Huarpe",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeFJyOUlnWXAyT3RWVlIwUFlaemgxNzMwamFOM19wXzdFdTRBUGdYVFhmWDVEWDMxRU9MenJrV1NCM0MwWUJSRzM3OVRqbWMxU01Za1FreXN1UWNPSGJwanpud2toaUk0Vmg5anV3S3psZXpJM25rMGY3eUJ1WEhGY0lZRDhPb1ZWZ1F6U3k5OEtiX0tRR2NaRjltZ1NpNDVxN3FfVVdzTmxhLW9jbjhFU2VZWDlqdw?oc=5"
-        }
-      ],
-      "query": "obstrucción intestinal"
-    },
-    {
-      "id": "4f9f6a342236",
-      "title": "Dieron de alta a Jair Bolsonaro: dónde seguirá cumpliendo su condena - MinutoUno",
-      "published": "2026-12-07T01:27:00+00:00",
-      "summary": "Dieron de alta a Jair Bolsonaro: dónde seguirá cumpliendo su condena&nbsp;&nbsp;MinutoUno",
-      "sources": [
-        {
-          "name": "MinutoUno",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0Zac292Rl9BRjA3Wm14LUVIUU9BLUxWM05jajFGc0h6a21rYjdWLVJhVTdnMlA0d05KaXFkZVk1eG1vekNnTjBUcDRaZ09Ybi1QR0dKMjBCVVo5Y3ZsUHJGcW5RVmZwQkUxa1RMSmsxU01LZnZwV0RkMGRWdXV4Z0JFMUF3RGpFQWVvZWRmaXA5Zl91M1lkOWZ3eTc1SG9sNmN2YUVR0gGmAUFVX3lxTE1PRlpzb3ZGX0FGMDdabXgtRUhRT0EtTFYzTmNqMUZzSHprbWtiN1YtUmFVN2cyUDR3TkppcWRlWTV4bW96Q2dOMFRwNFpnT1huLVBHR0oyMEJVWjljdmxQckZxblFWZnBCRTFrVExKazFTTUtmdnBXRGQwZFZ1dXhnQkUxQXdEakVBZW9lZGZpcDlmX3UzWWQ5Znd5NzVIb2w2Y3ZhRVE?oc=5"
-        }
-      ],
-      "query": "obstrucción intestinal"
-    },
-    {
-      "id": "d61f9e6f2fda",
-      "title": "Jair Bolsonaro, expresidente de Brasil, recibe el alta médica y regresa a prisión domiciliaria - Quinta Fuerza",
-      "published": "2026-12-07T00:53:29+00:00",
-      "summary": "Jair Bolsonaro, expresidente de Brasil, recibe el alta médica y regresa a prisión domiciliaria&nbsp;&nbsp;Quinta Fuerza",
-      "sources": [
-        {
-          "name": "Quinta Fuerza",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVkQ5UWx4bUVNMnN0d1NjZUlpZ3lzdmlJcDJYUHRmcVJ0bkI4T1oxZWtIUW1VTzZuTkt6enZlUV9ic25tOFB2TDZ5R3p1T29DVndHcDk4djdibnBZVi1oTTZwSi1tajd3Q2JEaHllTkc1RmdqS3RoUDk3ZDNXNWZ3MXRZYWJsYktPa0hjbXIwWnE4MGVzLU52a2tpNkpDVGNSTC1WTzFLc29tRlpmMWZUSG50bXlWVk5qUm9MTVg3Mmg?oc=5"
-        }
-      ],
-      "query": "obstrucción intestinal"
-    },
-    {
-      "id": "c21853d84386",
-      "title": "Jair Bolsonaro recibe el alta médica en Brasilia y regresa a prisión domiciliaria tras ser tratado por neumonía - Tenemos Noticias",
-      "published": "2026-12-06T23:32:22+00:00",
-      "summary": "Jair Bolsonaro recibe el alta médica en Brasilia y regresa a prisión domiciliaria tras ser tratado por neumonía&nbsp;&nbsp;Tenemos Noticias",
-      "sources": [
-        {
-          "name": "Tenemos Noticias",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNOHVSTmhZWE5sVHBlSDFDdm55ZWl4WXpNWE9EY2kyTlBfMl9SRjd1QW5qUm9YQ3Y0UFdBTExrcm9Id2NMTENneFNPaXBiVXZwa0FmaGFpSkg4eVhab3pSTXg5TGhWeUFDc2UwQjZjSUdHN01mOHFDOUo5UU5aenUzQWllZkVqeVA3Qmt1REpaZ2dNOEpMbXN4N041NnFBamdqT0dBYTV1Q0x6U1g4eXVTc0cxYllTcGZvYTg1blpIX0tTYlhXNXl3c2hZOWpjQTgzRU5GVWpvcTBDeVFaRzAxREdySFYyWDJvV1VTY3dqQ1RMNVNlSllqdWNLMGtwWEY5MlZBaTc4QnJ5eUxyc1pn?oc=5"
-        }
-      ],
-      "query": "obstrucción intestinal"
-    },
-    {
-      "id": "01b7c2213d12",
-      "title": "Dieron de alta a Jair Bolsonaro mientras el Tribunal Supremo de Brasil resolvió achicar su condena - Nexofin",
-      "published": "2026-12-06T21:46:22+00:00",
-      "summary": "Dieron de alta a Jair Bolsonaro mientras el Tribunal Supremo de Brasil resolvió achicar su condena&nbsp;&nbsp;Nexofin",
-      "sources": [
-        {
-          "name": "Nexofin",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWUtlTzZBbmlSdnJCbEw0ZmV1Qk0zaUUtT2pHRUNMTjFsQkkxcTB1WUpJUFlWTVAwNmpkVlVJM3BQcU5hT0NWWk0xaU02NTZjODdxUlFsUFowUThma3RfRFFLekZzaG5BMGp6TzJpUE5QcGVYVXRQWHBVSS14TnhFWUNrak9QUzNqaUV6SlF5X19yN21FVE1LNUxzaTNhQzFRSURiQ3ktbEZaVUdqOGtHOWJmcmNweUpQRXJ2RGdfSXVVbTZBWVIwZUduUnFWR010b0FoRdIB2gFBVV95cUxONFhRU2tpRWc2aGhCT2l2N3dfZE9qamVDNkRuUlpjWHFtMk9PeEpzUXYzenBqMktUUHBoeElId0h0c3RENkd3SDBXc2h4X21HaHZMNERpZ0V2djdkV2pCLTlRQWtKN0RoSkpUS05Md2hrRGZ5YWlTRC1STFVsZk5QUEtJUUhZSGo2bUpMZ1JJR1lMamRvMXpLOGZmZUdYUndWLTh3TmxPaDJ6WG9MXzNDbGxxT2JaTk55R3NQRlBYa2tBeTJUSEZpMDN3X203eUpRR0w2WTU2YU9UUQ?oc=5"
-        }
-      ],
-      "query": "obstrucción intestinal"
-    },
-    {
-      "id": "71cf1775a1a7",
-      "title": "Jair Bolsonaro recibió el alta médica en Brasilia tras 16 días internado y volvió a la prisión domiciliaria - Diario Río Negro",
-      "published": "2026-12-06T17:21:22+00:00",
-      "summary": "Jair Bolsonaro recibió el alta médica en Brasilia tras 16 días internado y volvió a la prisión domiciliaria&nbsp;&nbsp;Diario Río Negro",
-      "sources": [
-        {
-          "name": "Diario Río Negro",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPXzY2eG40SHN0TC1TUEU2dlR1NUtLQkVid3pib3AyeTE0TlV4d0czWnMwY2VhekpTVmZweXJyZlV5R1loeXhjc3hIbDJlS2pqSmhNSldNT2NCUjBRT3dhbDQ5ZkdJVTc5NGJ2NlVEWnRlRXhtbHk2MTdpMWFqWFkzYk5LTGdYXy1lYlM4ZmJyNmhXRnRNN2RBNWh0S2RkWDFhdi1RQmtsaHlhSUJCYTF2M3ZRWThveU55UEkzRXZJZ2FEa3NKUzNtaDUwejFsRFE2QWdoZXQ5VzhfVWNwZVNjSmZmcFHSAewBQVVfeXFMUHY5MzBhS3djR2lNQUVKWXlhbDRqTHBMYnhIbUxvRmtfTGJVd25fQ1pWbEdPZWozOWFKZlpCaEN4TTRTQlFRTnZBTU1LSE4zYXNqbnMxTXhXTkhIQzhrdlVaNllNTTJvT1NITWdGa1poUFd4T1NOeGI5cjZjMUtmazJnYkxVRUkxVFpYRnY3TURORjVWOUxhTlNiR1pwa0VaUFJUYmE1RjJpT1lkWVZuUkkzeTBzRDR2Xy1RcmV0V1JvWGlKb0J0NGttRTRIeFduQzV5REtIeGRVVWlsNUd0bjZMeG05aUJzVmFlX1U?oc=5"
-        }
-      ],
-      "query": "obstrucción intestinal"
-    },
-    {
-      "id": "3cb7be68ec19",
-      "title": "Jair Bolsonaro recibió el alta tras 16 días internado y retomará su prisión domiciliaria en Brasilia - El Liberal",
-      "published": "2026-12-06T16:41:29+00:00",
-      "summary": "Jair Bolsonaro recibió el alta tras 16 días internado y retomará su prisión domiciliaria en Brasilia&nbsp;&nbsp;El Liberal",
-      "sources": [
-        {
-          "name": "El Liberal",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVTBxMG9XcXlqbEhXN2hVMU5BQndPYWFxdmZrVHp3TzJ4OTlNbFlUckdNYWlab0pyNHNydEl6Ymx0T1ZwVFA5WFZ4TzFZcTFhTmxYLWFmcXU3VUo3M2pDRlJTNmpuMWNEUXVtOUVkdHQ5Y1gwZzRrYzlkc2Jyamo1Zk4taFlvMC1FRF83d0VwakpOZVJxeG80dl9LNXN4aURtcGhtay02S3d1SlBWdDJoZ21uNzdQeWpSNEdCTjJVQ1hBMzdWYmJVeHJJQ0lSbDdHZlRXT2hzd2MyQVE3cy1Md0ItbEs3ZWZKc3NldNIB7AFBVV95cUxPVTBxMG9XcXlqbEhXN2hVMU5BQndPYWFxdmZrVHp3TzJ4OTlNbFlUckdNYWlab0pyNHNydEl6Ymx0T1ZwVFA5WFZ4TzFZcTFhTmxYLWFmcXU3VUo3M2pDRlJTNmpuMWNEUXVtOUVkdHQ5Y1gwZzRrYzlkc2Jyamo1Zk4taFlvMC1FRF83d0VwakpOZVJxeG80dl9LNXN4aURtcGhtay02S3d1SlBWdDJoZ21uNzdQeWpSNEdCTjJVQ1hBMzdWYmJVeHJJQ0lSbDdHZlRXT2hzd2MyQVE3cy1Md0ItbEs3ZWZKc3NldA?oc=5"
-        }
-      ],
-      "query": "obstrucción intestinal"
-    },
-    {
-      "id": "45e02b5022c7",
-      "title": "Bolsonaro sale del hospital tras 16 días de internación por obstrucción intestinal y neumonía - La Nación",
-      "published": "2026-12-06T13:40:43+00:00",
-      "summary": "Bolsonaro sale del hospital tras 16 días de internación por obstrucción intestinal y neumonía&nbsp;&nbsp;La Nación",
-      "sources": [
-        {
-          "name": "La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG82VFFfSklkMkRVamRJVVVFOWtPZW1ObEFCSEpLSDZudGlvVHBnS3BhdG1hUHI2NWgtLXc3ZWxhbnpWSlNuWmwtMGNGelhySGUxSWV4eHZTcjhOQklWaml0SzVRM29tZEowNjU0ZEhSdlhMajlnWFdpNVptLWt4blQxOGNOV0RVUWJRQmRUOGVtYlNBM0hfTDh0aVhwMWxXZElEZ0p4WXg1VGxvaEVHdU9ick9ST3JublA2UVdDZklSRkRLUkpVTEZDckJTZWc0MXRXRzlR?oc=5"
-        }
-      ],
-      "query": "obstrucción intestinal"
-    },
-    {
-      "id": "e7280b82eb80",
-      "title": "Jair Bolsonaro recibe el alta tras dos semanas hospitalizado y vuelve a prisión domiciliaria - El Universo",
-      "published": "2026-12-06T11:27:00+00:00",
-      "summary": "Jair Bolsonaro recibe el alta tras dos semanas hospitalizado y vuelve a prisión domiciliaria&nbsp;&nbsp;El Universo",
-      "sources": [
-        {
-          "name": "El Universo",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaUNydWE2TV9TRHgxa0EzS1A5ZFBtZms0RWtsRVd1RzdRdWxuc3h0TmdLWWNYSHB6amhiak5ITnItVVlxNjJwSURyYXUwRVI4YUhtRUxNNjhjV084clNzZlNJU1Z0U3NmUEVJbGF3WlBFb25aWXRVS1BsQ1BUQmdKTjRlN0dWXzhTT0wwTnFWckVOa2d2b2hfNWN1ZzVFNUN5XzF0RlRvVVljRXRWa3NVaDBzY2IzZjdhVkhMOU1pdmhwWFhxR2JkaW95T1RDQWRJNnNQVlNvQzFoekkweUI2RVVzaGttWFZh0gH8AUFVX3lxTE9iWjFTS0JhVkxvd0lucnAzbkRpdWdrOGZoWGxBQ25mclNwdzhzTzY4VEJ5amFWZVRwV080d3JGUmk2Y1dxMmk4R3BwU3JUWlNpaDMzTXhZRU0zSFFSTlg3ZmV3N0JIbHdiVXFUU3ZzbnlHSTlpYW9MVjJoRDhPV0FsTTdZSFlHMEZnclpfTjdHLW05NU0wVUcycmlJVG5EQVV6Y3hLaWM4WkxlRUZNSWNrMHpBS0xMbmJWNUpNQUdJOUVQSFFTdmpXTldmNURsT1ZDUXI2dEZBQUVOYUltajNTZm4xV0ZmSDZkZkwyUDNTRXFOemd5TVNNWTlnaw?oc=5"
-        }
-      ],
-      "query": "obstrucción intestinal"
-    },
-    {
-      "id": "fc0697427f38",
-      "title": "Un retraso en detectar un ictus deja a un hombre dependiente y obliga a la sanidad valenciana a pagar 820.000 euros - El Debate",
-      "published": "2026-12-09T13:10:16+00:00",
-      "summary": "Un retraso en detectar un ictus deja a un hombre dependiente y obliga a la sanidad valenciana a pagar 820.000 euros&nbsp;&nbsp;El Debate",
-      "sources": [
-        {
-          "name": "El Debate",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNUtqeVEzSkFtNENiWmV1NkhJdVFxZ3ZYTm1oVjZhN2h2akV4a2hIUk1pRVo1TVgtd011VExqQmoxekt3V0VlcDVNeXBjS3l0QTZFUy1FQVZ5R1dzbG83QzFIeHQ1ek56cEVnSnBzekpFSEhUS1dKWENrSF9RRFgyeDdMNFVwdnp1c1hMMjN4NWVmaFQ1M3VkNElJX1h3OFdaTXBYcXUwOGJ2VjhkZWlUY18zaFkwSkNRNlF5X2xLMHJKWHNLUGxiWjBGNURpT3NKS1dob05KdEI4Z3hsMkZyeDg5OHQ5SkhKYnhQY2ZXdVB5eHZ3c0lGN9IB_gFBVV95cUxQN3F3S1dGMW5BaHNXQ24tYUdhT29SdlNINGk3RE5KSjhOd2tzN1dqTmFXVERma1hqNDZXNTVzdDBQMkR2ZkZySzJrcktPclZlQ3VhWU9VejRmNmdBVXdMNnFZaHlDVkpJTWhGMTI1Mk53X0FBZHA2TjBFc2dDQnRRblBvYWp4aWdkZl91VVIxSURFbm9GdFdhendxN25ZSEVsS3J5Z2hJX1lFTHl3SzBpRWpWejRJeXVFX3p3OEtHYXI0YUZuN18zcjFwTzAxTDdwdXM2MHpod3dkb1lVSjFaLURYaGRublVzVUVQR0FjVnlvVk92SDRTQjh5T3p2UQ?oc=5"
-        }
-      ],
-      "query": "oclusión de la arteria cerebral"
-    },
-    {
-      "id": "9b96aae933f5",
-      "title": "Indemnizan a un paciente de Valencia con 820.000 euros por una \"deficiente atención\" tras sufrir un ictus con graves secuelas - Levante-EMV",
-      "published": "2026-12-09T11:07:20+00:00",
-      "summary": "Indemnizan a un paciente de Valencia con 820.000 euros por una \"deficiente atención\" tras sufrir un ictus con graves secuelas&nbsp;&nbsp;Levante-EMV",
-      "sources": [
-        {
-          "name": "Levante-EMV",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS3gtd1hPeU54bmNkSWNBSkxmU3VRUEx1TWpKX3lkcklrUzFwdnlGV3NyOFlFRC1hOE1iUWxFZFh4ZWtuakgzWFpvMGZNZ0F3WHRGZUh5Qndlby1JcDhQbmNHMnduRFdBcVY4VzZIVE40cnpEZTVUYVZxenZMRHR4dmtiU3NRMlJEVlkzMTY3ZjBjeWNDa21OQUdEcHk4WGpacGFHdlI2ZnZrb2prN1ZwcWt4M19xQWxranVDZ0VLYWpYbEU3OTBlV0U1UlDSAdIBQVVfeXFMTVhCTGZyV2hKWlFOTjd6OWVYaEhmU1JaV3VIdmtpMS05R2FsRGRfS2JjcmJGVUxiaGFqc0hMcEdJa245NlBlSm44Sk5FNERpaVpJNlozOW9vZDhMZnhvSjM3SWZKaWZhalRORXVvTmtCT1FLOVI5eW9NbEtpWHR1bm9PSURpODdwMlZHTUlsSWNDYTZOQUJNeC1wRHhsQkpSNEZSYmZuN2YzZ2k2SnNUQzRPYzNUaGpZaVRKNXg4YlA2VV9UejF0bUhPX2RVeDdSNklB?oc=5"
-        }
-      ],
-      "query": "oclusión de la arteria cerebral"
-    },
-    {
-      "id": "ad0e68e5c7bf",
-      "title": "Un paciente con secuelas de un ictus recibirá 820.000 euros por la atención recibida - Actualidad Valencia",
-      "published": "2026-12-09T10:40:22+00:00",
-      "summary": "Un paciente con secuelas de un ictus recibirá 820.000 euros por la atención recibida&nbsp;&nbsp;Actualidad Valencia",
-      "sources": [
-        {
-          "name": "Actualidad Valencia",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FMXQta0I2M0hZaXhyLWQtZEFZRlB5VHVhYXdiMjdhNV9hTEpQdXBVUEJCbUhTbGlnYmItcmhjNy1wRllGR0VWQmJGTkhBNDVYZlBOUFU4bHhRU1lSZjF6QWcwZmo4NXFrMkxEWFN4TUJLMFo1VG4zcg?oc=5"
-        }
-      ],
-      "query": "oclusión de la arteria cerebral"
-    },
-    {
-      "id": "2ccf35f6c884",
-      "title": "Indemnizan con 820.000 euros a un paciente con graves secuelas por un ictus: no activaron el protocolo pese a los síntomas - Infobae",
-      "published": "2026-12-09T10:16:00+00:00",
-      "summary": "Indemnizan con 820.000 euros a un paciente con graves secuelas por un ictus: no activaron el protocolo pese a los síntomas&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX0pwd28xaFk3ZC16SURtOGFQa2pEZjd0dHZsTlhEYnR5WHlEc2RMZWs1MVV3dDZnNU01YjBsZVBiOUVkVTlvMkk5MEZqMTBqak9DRlJWSGtIUW1EaVI2a3cyR2Jfd2NtSmZ0TGdEdnZoT051MkljM2FxOWVfVmI2NmRBV1BERmxxUnAxUHIwRnI2eTEtRjVxUzhEZmJGeENYRm9sRC1UM3czNGFHb1lrODVfeDFRc1JBUkdVM2IwU3dCYk5jV0ZoRjlzRklvWnBxUkJYdnJDblRMUE42SFhZNjQxeUpkZXFYNDlBaU5Pc21zZTJCTFHSAZACQVVfeXFMTUpyMXlrdjhOY085ZEtGRGJfYU85d0ktUHpDbFY0ajkzek11bHhkX2RLZXp3N3M0TEc1UDc0TEtuYUdwWllmcUdPVjZsaW9MQWlucTE5ZXNmOGQ0N0Rjb2I2WWhrOFZvZE5HTjQ3UzhTaGxfaXRfR0ZEZ2xPUHdWOXdEc3JKWDNjWXM5WG9wbTR1UFF6bXNtUmc5RG15SERDbFZjZjAzUW5UQjF0MUNLMWFsa0d1eUlMNnRlMlgxQWVFWERJekhRQXREMWdFZnlKUVJONzBCYmJnMjhLdXpWcHhyMGFQbXZZVVFYZWFldUR5UkpGYkRxQ3hCV01vaDNTN2F4MTdyQVFCLXlxR1JnQVY?oc=5"
-        }
-      ],
-      "query": "oclusión de la arteria cerebral"
-    },
-    {
-      "id": "6b31affed7d5",
-      "title": "Un paciente es indemnizado con 820.000 euros por una deficiente atención tras sufrir un ictus - La Razón",
-      "published": "2026-12-09T09:53:19+00:00",
-      "summary": "Un paciente es indemnizado con 820.000 euros por una deficiente atención tras sufrir un ictus&nbsp;&nbsp;La Razón",
-      "sources": [
-        {
-          "name": "La Razón",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONE10RzgxaWVKSFhuSnR1b0pkME1JeTRwcXdjT3BkcDNtdHFCRDJsQ1JTUHpicm1pRUhoZmljX1kzRVpLTS1tTEhzaU8zWk5McS1GWWFLdjM3dEdrbXVjZ2NDNTFwMU1lYkpLYUpUMjZOaEVUUE5CYUtCYVlfYW5sMlB5Ym50Vy1VRElweUJncUFFUVprNkw4NTJnSVJocThEajRIaXlUTjZkN0NlandvakdQNkdOVjA5VkJTNHJSNWZoRno0SUtyeGFRWTZKMHNIRVU1OUpIVGYyWHRfUDU5Ty1mU2QwZ0tTSXl5eVRCV2FJMkEwRkHSAfYBQVVfeXFMTjRNdEc4MWllSkhYbkp0dW9KZDBNSXk0cHF3Y09wZHAzbXRxQkQybENSU1B6YnJtaUVIaGZpY19ZM0VaS00tbUxIc2lPM1pOTHEtRllhS3YzN3RHa211Y2djQzUxcDFNZWJKS2FKVDI2TmhFVFBOQmFLQmFZX2FubDJQeWJudFctVURJcHlCZ3FBRVFaazZMODUyZ0lSaHE4RGo0SGl5VE42ZDdDZWp3b2pHUDZHTlYwOVZCUzRyUjVmaEZ6NElLcnhhUVk2SjBzSEVVNTlKSFRmMlh0X1A1OU8tZlNkMGdLU0l5eXlUQldhSTJBMEZB?oc=5"
-        }
-      ],
-      "query": "oclusión de la arteria cerebral"
-    },
-    {
-      "id": "346e09ed8ab6",
-      "title": "Indemnizan con 820.000 euros a un paciente que quedó con graves secuelas al no detectarle un ictus - Las Provincias",
-      "published": "2026-12-09T09:45:42+00:00",
-      "summary": "Indemnizan con 820.000 euros a un paciente que quedó con graves secuelas al no detectarle un ictus&nbsp;&nbsp;Las Provincias",
-      "sources": [
-        {
-          "name": "Las Provincias",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGZrQjZ1Tmt4QlZya0dYRWItQklaMXdTU3lUc2RpNjZ6TWt3MmdQT0hBdE8wdncwT2xHdWpURVhKZWluZHgwRFo0MDNFZFZieHZHTkVEOVlFTllWQ0t1TDJ0ODVzVGNWT2Z6cW4yMlozNEkyTnJKRGZGWTZGeHViMWlrTGVycVdTbjNMMUI3djhoYW80bVhaOTRyaHNmRjFiR0x5bm9wcGFSVl9mT1NHeF9MRnBBLUXSAbwBQVVfeXFMTlVidy03VjBva0V3S1F4MUQzZXpSS2VVc3RKRkhhWDZCd2VQU3JEYlJnVmZUOXNDX055RFdxQkpVcWhHalJ2X1lId0J6NVZRcWlsRVlBa0V0QzllZzJlSFhzTGR6WGdydHFWejAydEpXZXBQalZBLTJ2YS1WQUdralA3a01ydGtibjVWY1J2VmFnV25KTWNPZWFlRmlzUHdBbC15eUk1QVdLTjdJa1hXWmVHMHJ0WEpZTW4yeW8?oc=5"
-        }
-      ],
-      "query": "oclusión de la arteria cerebral"
-    },
-    {
-      "id": "705f53dc13ba",
-      "title": "Una aseguradora indemniza con más de 800.000 euros a un paciente de Valencia por un ictus - El Periódico de Aquí",
-      "published": "2026-12-09T09:33:10+00:00",
-      "summary": "Una aseguradora indemniza con más de 800.000 euros a un paciente de Valencia por un ictus&nbsp;&nbsp;El Periódico de Aquí",
-      "sources": [
-        {
-          "name": "El Periódico de Aquí",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVGNMY2VNOVlnUGtrZlp3anpOc2FjWTloTy0xOHpMaU13TF9CLU1GX2tXWXR1UmJYT2lKNE00Q0JIeXVfeTAxamNEeWVmODZ1OVBuNnVMT0MyUU1sTnYzUnNzM0hMVTFvREx3Y0JrSl9kWmJFcmJBbXZWOEwydEROQ1BFMVgwOS1NYjR5OXRDV0NrbTJMLWpMdGRWZ3RMdnhQQXJJSjl5MkY4TFE2WTN1cHg3TmJpb0oyOWp0cTNhVjdPWUdtNFZ5d2d1UVJONkhObTNUaW51SHZxOWxzaVZUOGU3S0oyUQ?oc=5"
-        }
-      ],
-      "query": "oclusión de la arteria cerebral"
-    },
-    {
-      "id": "f4a694d6349f",
-      "title": "El Supremo de Brasil avanza para recortar la pena de Bolsonaro y otros 450 golpistas condenados - EL PAÍS",
-      "published": "2026-12-07T18:59:48+00:00",
-      "summary": "El Supremo de Brasil avanza para recortar la pena de Bolsonaro y otros 450 golpistas condenados&nbsp;&nbsp;EL PAÍS",
-      "sources": [
-        {
-          "name": "EL PAÍS",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWXBmb2lkQlNOUUJQSlhxREFTMFk0aElrdzB6ZUNmVVRmRU9oYlhKdGdKTHBReTAtZW4weDBDOC1ucXNNb3BsRGxtVllVSmNoTjcycVR6R0lsRk5aRGdzcU1ZczZzai0wams0MWtnRDdTZzl4MjdJYnVnMW04dmhyZkR2SzV5N2R0OXZfeExzRkowUm1idl8xbGVxWHV0TTdEWm9GUml6azg0cm54RW5BSzBvM3RackJ2Vjk5c3FldkE4ZlFKcFBITWU2Z054NjUycjRradIB6AFBVV95cUxNMFNxMDNIU2U3NTJIclpPODJnWm1IZVk5dGFiXzEwODRUdGtISGFCdTgzMlNCa0VYQ1lJaXozUG9EWkRVTlJMWG9pcWRXVVpBcE9aT2EwZ3JoS3BYVW00c0hSeGtUZm1ud0xrRGhJZ0VkY2xadGcxR1BvbFhTZ1RweTJkeEFZTlk5MHdWVUpzQll6WlRmQ295Y1c3WnozaFZWSXV1S2VpWmtZYW9PLVBmbFlneGpaVW1mVmZQN1lDdGZyRTVyTE1EOUtibDk2WXRXckd5NFhQZmRSc2tSXzgtUG9JZGktUjk0?oc=5"
-        }
-      ],
-      "query": "oclusión intestinal"
-    },
-    {
-      "id": "26f47f05b136",
-      "title": "Despide el año con una visión saludable: cuida tus ojos durante las fiestas - Periódico Digital Centroamericano y del Caribe",
-      "published": "2026-12-09T14:18:55+00:00",
-      "summary": "Despide el año con una visión saludable: cuida tus ojos durante las fiestas&nbsp;&nbsp;Periódico Digital Centroamericano y del Caribe",
-      "sources": [
-        {
-          "name": "Periódico Digital Centroamericano y del Caribe",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNHZudV9qbFdTUkdTRV83RDB2SG1OWEhvRDlPSERoYzFtVVR5SUJnZ1ZySGRmYTZYUmpLajZua0xrSS1pUnZ6bTB3aDRaVl9scEttS3JlYkdIU25jZ2VtZlEtV292Q1EycE9RZHdQMUROX2tSY19YOTk2dnZiNDZWMWQ2ZWlzVDlWQW1IeF9oTE1LN1Q2SE9xTXVZN2d4bDJRNWZxMk5tejcxWjJzdEU1UWw5QWllWTN4ZDh2STRxemFnbDZj?oc=5"
-        }
-      ],
-      "query": "ojo seco"
-    },
-    {
-      "id": "64a07951890a",
-      "title": "Aldeyra Therapeutics recibe solicitud de información de la FDA sobre su apelación para el fármaco contra el ojo seco - Investing.com España",
-      "published": "2026-12-09T12:13:00+00:00",
-      "summary": "Aldeyra Therapeutics recibe solicitud de información de la FDA sobre su apelación para el fármaco contra el ojo seco&nbsp;&nbsp;Investing.com España",
-      "sources": [
-        {
-          "name": "Investing.com España",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTmJSZ3N1VXdWX01uejUtWmt2QVJBYmthRjBUd1hvSTlRdGlhQ0pvZ013TFVlTW5sWmIzcUtJMzkxUVM3el9RRDQ5Yl9hd01TSFlnZ2JrYjg3SnlNbjJCYk1UVjhCMkxFZzBxdm9ZRkY5TDBNUlRHV1dNN1E1MmxRVDFLNGt0ZDczVXRQcmZOQnVwdjN0NXZ2RUk0MzRuaWh4YmMwVFd0b2dXT3duMHcwT2JuejNOTHdLdElxclJkMmp5RUVKalZJX2thQWJRZXlnU0Q3WGstUG92Mzg1ODM5SkJKNmVpNElEZnNTME1lbjVHRnMwcy1RYnQ3cUlHRjY2?oc=5"
-        }
-      ],
-      "query": "ojo seco"
-    },
-    {
-      "id": "582432c0c230",
-      "title": "Del ojo seco al éxito en contactología: CORE analiza el papel de las glándulas de Meibomio - Modaengafas.com",
-      "published": "2026-12-09T12:08:58+00:00",
-      "summary": "Del ojo seco al éxito en contactología: CORE analiza el papel de las glándulas de Meibomio&nbsp;&nbsp;Modaengafas.com",
-      "sources": [
-        {
-          "name": "Modaengafas.com",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOTRvNHI0YWE0YS1Vck85aldIUWJpQVkzY0Zlc3NVOElfb0duVWFjNi1DbnBZM1RlTlJ6N2NnVnNVWkxTVWVvUk9hYU91SEgxUVJLZnMzVC1uS1hJYzlGSUZoNFNWbnhSeGp4dktwaVBrQmhQNDR1UnFyd255eFFFQkVQZy1HTVYxOTVDM1dma0VoNkduajhwR1dEbmFtcE5UX2NWc0xtMmtfcGFBeUdFeW1iNA?oc=5"
-        }
-      ],
-      "query": "ojo seco"
-    },
-    {
-      "id": "5cabdf00ad89",
-      "title": "Frío, viento y calefacción: los enemigos invisibles de tu salud ocular este invierno - OkDiario",
-      "published": "2026-12-08T04:40:00+00:00",
-      "summary": "Frío, viento y calefacción: los enemigos invisibles de tu salud ocular este invierno&nbsp;&nbsp;OkDiario",
-      "sources": [
-        {
-          "name": "OkDiario",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0pmTGppdzdGOEVmUDI5ZnZBc3pxdkE2WFFzdVVYeHZZR0tlWnJWRnVlS25xeV9kOW0tU3VsU0tsY2NsMXFYMExLS3A1R0ZwWTc0b2R1Qzl6UGV2b19JN3lIaC1VTnlLT2RIMmxpODZpTTgzXzVVVTc4SkpOLW5oT3d3ZFMtX3NIbTQ5NUs0cXh3N2tZOFVwcUJ4SnhWRkNqTWtQZ3hwVmZTdDdIa3fSAbMBQVVfeXFMT3dEdFI3bkhVOWtoUUUtSkNfRGVTZ25faVdhbVd3eVZ1bXhZNmZ3bmgzQjFvdnBOMlBKWXRncUQ5azk1VHpTejEzcG43cllSS2RncEpXNE50ZTU5bktRUm91aUU2d1IyaHlEN2dIYnJOVTJtZ3FqYUwxVjE4WkZBcDkyaWJMdngzdVk0YkJMaWlwQ1NDcW5zTDk0V0toM0l5S0wyZElUU19ZcDBjanlEcTRVWU0?oc=5"
-        }
-      ],
-      "query": "ojo seco"
+      "query": "secuelas de la covid"
     },
     {
       "id": "e16d7ced0f1a",
@@ -597,33 +90,46 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHdCXzdjSm10bE9nWi1nNzZLT09ZRzdteUZEbkFxeXRHRllheXVrN24zUGZHTnMwY1BzQk5IUU5sZEs5OFBzVnppMzk0TkxpOEo5S3MzWE5BSGthQUJjN2M3ay1DVGZydjVlTUlpRjIxTVM2ZlJGUWctWEEyOG5va1pJQUJhMTdoWDc0cS1RQ3ZjcDNTajdzRmhEQm9GYlhSdThuRGRoWk5TbkxyNE43TVF1WW1PM3ZUUHdNcXlLa1AyUHJiMVphckFQbHQxOGc4X1BzSHJ6WUJ1czA?oc=5"
         }
       ],
-      "query": "ojo seco"
+      "query": "sequedad ocular"
     },
     {
-      "id": "735c137b0fb0",
-      "title": "La epidemia ambiental del ojo seco y su abordaje clínico - SAVALnet",
-      "published": "2026-12-07T03:05:40+00:00",
-      "summary": "La epidemia ambiental del ojo seco y su abordaje clínico&nbsp;&nbsp;SAVALnet",
+      "id": "635272c6db52",
+      "title": "NOTinta electrónica: un alivio para la vista, pero caro encarecido por el monopolio - La Gaceta",
+      "published": "2026-12-06T18:59:03+00:00",
+      "summary": "NOTinta electrónica: un alivio para la vista, pero caro encarecido por el monopolio&nbsp;&nbsp;La Gaceta",
       "sources": [
         {
-          "name": "SAVALnet",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2JjZFRzNzZhU2RDb0NTQ0V1MWhQSjFSUHlkMTlmTDFhM0wyQnhJNmVsYWkxN205aUZmcEdmUkoxZnMxVUhCc0lTSU1PNXZoTFBwcmZZNmhpcFJ3ZS1VeFRvTzBEd0RGdFAtMHVQUks0TUxPcWd5a0ZNVjlKV1JUbzM2c1FxbmI4V3BUN3JWdS1PMEppU0tmNUNiVm9iWlZMZENpTlA0eDEwLTFOR0R5NEFJSQ?oc=5"
+          "name": "La Gaceta",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONkp0X0JTSFFkcU1lUkJRdlNtZG51ZkFkcXhuVE9zdUtPU1lRalpMcXg5bGp6R2lZWlhPQ0RUcU9faGEyd2lkUHJBS2tyOEZxczZjRW9OeGZDMkZNeDFFSk1YTlZ1eXFMWXJHcjFPNzNOekVZS1NYbHJSYm96d0ZFa2twWjZjMzA2b1ZITURiclNHNDJsZkd2TER5SDVYekNmUnBydEtLLWNDMk1IcV9kalF5QjJ5T1lNWlUtRU9nZ0LSAcYBQVVfeXFMTUk0cms2OW1udXhPbnJhbDkwRzlXVEJVX1lvcHJISVJ6endVWDdhZjRWdmpZaTEyaENKYnF6NllpdWRCQUVOZ19rMGY3M213MFZrQ0o5cEdZdzJObmw2bTdWRk4xbGlETWhWUmxTbXJhWW9aOUFLY0hjSks0bTZUb3djOHMxNDRUUUpiOTVPZXlIX1RDa1FiUU1qbWVnNG1RR2cwLXNQN1U3YTZGRkhMWEk1RVFGOWpHZDl0T2RzbG9Va1BxWmF3?oc=5"
         }
       ],
-      "query": "ojo seco"
+      "query": "sequedad ocular"
     },
     {
-      "id": "8bb025775283",
-      "title": "Un estudio demuestra el beneficio de los suplementos de vitaminas para el ojo seco, aunque no como único tratamiento - Redacción Médica",
-      "published": "2026-12-06T16:31:57+00:00",
-      "summary": "Un estudio demuestra el beneficio de los suplementos de vitaminas para el ojo seco, aunque no como único tratamiento&nbsp;&nbsp;Redacción Médica",
+      "id": "c7ff38c1ffd3",
+      "title": "Cómo prevenir problemas en los ojos y por qué no hay que esperar a sentir molestias - La Nación",
+      "published": "2026-12-04T22:51:00+00:00",
+      "summary": "Cómo prevenir problemas en los ojos y por qué no hay que esperar a sentir molestias&nbsp;&nbsp;La Nación",
       "sources": [
         {
-          "name": "Redacción Médica",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZTRsbUJvWlMtRldaU2M1S3RpVjhLVnJmTExlN1BiUnVRaUdZNXdsTkxvSnM4QldMUUR6ajNiTlNhclkwOWF0UHRFZ0pLZWE0bGtpNFYyRXlWaWlzd2VmU2JkUzE0bzBDZkFfMHpfMTQwcjk0a3ZMeUMtem5xeXo1bGlmeXlzSGxLSlVHTlFGS2tJeDVJUTlpUVUyODBOUXRVT1hKMVZveEJNY2lMbDVIc1lwVGhYMFI2bDRtRk1HeUlIWVRoZ3BjOHh3NE1ia3p2ZEN2b1VKQ1RHcDFENXJtZzF6ZmhmNER2cUx3TGVuTVQ5Z1l2MDhKbDlBVml5bW1Fb09ZNtIBigJBVV95cUxPUmJlcW1GMXF2OEY2djBnWmtieUJBcG1JaUstdTNGc3laNTd5T0I4d0xXaVZYeS1nR3B2aVI1blBneVhvYWJUcUN4VE9sM0txdURLdUpKSklROGM3b2JxcElSOVhZUnBVUXJ3Y3F4MGctYUozbnpyRUpId0NfNEZxRmR2cnFUZnpHeWJOSnlKRy0xRGVLYjBwUnIta3lfeWZoU2gxYUZVRVl2QkVqcGphXzFhei1vcjAtMmJ5Ty1XcXBLdnM4aGFwNTlUczBSWmx3dTJVNkFONHY1VUJjTGlNakRqbFB1ZEtfSnBzMTdZLUhHbUJrdEphYng1Y052WTI3SWxCMGtjaWJvQQ?oc=5"
+          "name": "La Nación",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMGlMeGt1cXVNcGtXNldjRGdWbG1mS2NKOXpIeE5LN3FhVXFZVVBEaFFNb3pKdE5WaE9xeWIzV2wzQjdQYURZc2RhOXJuRkRLVmxOMUd3NG90anl6NW54SDFkNWp5ZC00bk5FRHduN0c1MFp5U215VEhPNXBhc1hiR0RTcXJBNlpoWTRuUExjSlVJUFpzWWctWHV0TjBRMDhZUVl0dWctaU9fVk9Sb2RsRnFUUXl3RkpQTDN2eVpQd2xpYlluWHk4Q2RnNFZRZw?oc=5"
         }
       ],
-      "query": "ojo seco"
+      "query": "sequedad ocular"
+    },
+    {
+      "id": "c9621bb27eee",
+      "title": "El invierno y la montaña ponen a prueba nuestra salud ocular - Revista Q",
+      "published": "2026-12-04T16:40:32+00:00",
+      "summary": "El invierno y la montaña ponen a prueba nuestra salud ocular&nbsp;&nbsp;Revista Q",
+      "sources": [
+        {
+          "name": "Revista Q",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTW9WZ1QtOXMzMVpHZVVhUkI2aWFHR1k5VHpIQ0FLU0NKSkk2WGdoVlNmUnkxZEl2LVhqbmVVTjUzTjAwMF80RGtaakhtNloyYkNyMW1tSk9RNUxDTlFMeFYzbEtuc1BKNTVtQjBZdTRnTVdjV2ViNHlJZzFtbHZGZldFNUFJRFFxRHBhVVVBb1k?oc=5"
+        }
+      ],
+      "query": "sequedad ocular"
     },
     {
       "id": "c17ea63acafe",
@@ -636,592 +142,501 @@
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzVqOEpmQWhyaDI1SWRybHdCb0pETjNQMVJKaHJqSjgtSHNVeG1Qa0V4eUdPQlZ4WTRiYWdieVBlU0ZsVllnN0wzMFZLS0xDbHZNcUNWYmxSN3NBRG0weExvVlpnR0FfU3d1ejF3ejlsb3B6SnBvWFFrTlJPNEZRY0kzbkdsTlFZRXB2TDRTNjhJQnRkcW9OTkhMTEczR21INTd1RkkxYnJwRmVZWkE?oc=5"
         }
       ],
-      "query": "ojo seco"
+      "query": "sequedad ocular"
     },
     {
-      "id": "d770349659a9",
-      "title": "Salud ocular: más allá de ver bien - El Comercio",
-      "published": "2026-12-04T11:15:08+00:00",
-      "summary": "Salud ocular: más allá de ver bien&nbsp;&nbsp;El Comercio",
+      "id": "9915aac65f12",
+      "title": "Zanahoria: la explicación médica de por qué es tan buena para la salud - A24.com",
+      "published": "2026-12-04T14:22:00+00:00",
+      "summary": "Zanahoria: la explicación médica de por qué es tan buena para la salud&nbsp;&nbsp;A24.com",
       "sources": [
         {
-          "name": "El Comercio",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcEkzLXFpbW5kNi1VTU1rYzFZYnJRNGxEYXdmNlVTNWUtTVl5OHhWYTcyTlFfODItWUNtUXcxT1NnazNHNlczZzFLUXFoTG1lb211Zi15bUlmcEVGSU1qdmc5M2V3eUtoU2RFVlhtb1d0aDhYQXp5ZzVEYVZMa1hmYlYtWVB6N25xUVY4MS1TVHV2aURaWFJ30gGcAUFVX3lxTE12TGg5RUROaF9jOHdPM1Frc28zakFhQl9qV2lkTmRiLXhUSkxCLWVnQVk5Y0htZG1jNFRGMjNvQW54WnFNaE8zV0ZaT05OTUJDaHM2RTNnMVVNT1M0MHdIRzkzN1pocXNOTGhEWHNvU1cycnRvak14MzgzZlJCODNlbW1LZkJoWVpFckRteTh2OS1OdFpIVWUweDAwVg?oc=5"
+          "name": "A24.com",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN1dULXVYTVJwQW5PUVpKTnJqTkVFVEoycVF2RVR6V2RFQ0t6bkk0eDgwOE5jbUYyNFg4c2hKQ3o5Uk9zQ0RtOU10TnZqTEo3R2FlS3pBTzdzRkRhcm1LNjZQajBVNXB1clVja3FwWERHYkduRE50bTlLbE02YW9MbXJnWVh3MGFuLW9PeVgwTWpMVkJ4MFVSNtIBngFBVV95cUxOMFJEWno4RVJadkt1MGNNUTFFbEM4RzlDTGFnOGN0bWI1ekZBUnJwNF9QNDFMWUc4Wk5kdDdIV19FbGlxUFROTERIVVNLVXladjRvaFQ5Vmp0Z1VsU0Q2dHZjZGF5dXItd3ZpTWpSNkR5NklSbGF1WnRYUDBXb1p6dTlhY002ZV9ucFRaVFJ3SUlWczE0WDUtRUtaY2JDQQ?oc=5"
         }
       ],
-      "query": "ojo seco"
+      "query": "sequedad ocular"
     },
     {
-      "id": "f46861e71647",
-      "title": "El TSJCV avala el cierre cautelar de la clínica Mediterránea Médica de Valencia - Actualidad Valencia",
-      "published": "2026-12-09T14:14:30+00:00",
-      "summary": "El TSJCV avala el cierre cautelar de la clínica Mediterránea Médica de Valencia&nbsp;&nbsp;Actualidad Valencia",
-      "sources": [
-        {
-          "name": "Actualidad Valencia",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWm5hWVVlMmV2OEVLaUg3bl9wSHBLMUZMNXd4YnF4amo4eXhRZmRjaFZSOEo1eERuZHRaR05JMkpJRE1SS0NCUUMwMmJwTzNWVjAzcGhVRy1ZRDRCVjBCZl9FM2p3Yzc5X2VNRVE1NmdJTzVvUk9WR19xM0JDZi1IWFhzNW9oeVhUd29FZ2I2aWNLYWM2WHZEdnFONHVEeG1PYjI0empiUWp1RThLcWRiUg?oc=5"
-        }
-      ],
-      "query": "oncología"
-    },
-    {
-      "id": "3c0614ce7749",
-      "title": "Más de tres cuartas partes de las nuevas terapias oncológicas europeas siguen sin acceso completo en España - Demócrata",
-      "published": "2026-12-09T12:11:43+00:00",
-      "summary": "Más de tres cuartas partes de las nuevas terapias oncológicas europeas siguen sin acceso completo en España&nbsp;&nbsp;Demócrata",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOGZ5TDd0OW5EYmVwam5OME5xTFJrVG80ZERLRlRLZHA2bXZIY1RGMno3MFRiSVpBUkp5ZmE0a3JPRzdaWlhyRmtRMUVMUmkyZDVWUVAzV1RuRFhtS3pWWk5Nbk9tTldaVGZaZEM2N2dMT0pEa1NfTkltc0R5YllxZkZjODc5c0h4WFd4ZFZqM1Fmc0dPVTFkS0NLOXlyVzNmODBoTlA5djZ5anFIeXRjSlZlSGs5ZHZvRDFiTWRmem5GbTV3MHk1QTBIZVJpS2xJOHZvWGljWGdVRXJ6NGfSAd4BQVVfeXFMTjhmeUw3dDluRGJlcGpuTjBOcUxSa1RvNGRES0ZUS2RwNm12SGNURjJ6NzBUYklaQVJKeWZhNGtyT0c3WlpYckZrUTFFTFJpMmQ1VlFQM1dUbkRYbUt6VlpOTW5PbU5XWlRmWmRDNjdnTE9KRGtTX05JbXNEeWJZcWZGYzg3OXNIeFhXeGRWajNRZnNHT1UxZEtDSzl5clczZjgwaE5QOXY2eWpxSHl0Y0pWZUhrOWR2b0QxYk1kZnpuRm01dzB5NUEwSGVSaUtsSTh2b1hpY1hnVUVyejRn?oc=5"
-        }
-      ],
-      "query": "oncología"
-    },
-    {
-      "id": "f0c6316c6ee0",
-      "title": "Más del 75% de las terapias oncológicas recomendadas en Europa siguen sin acceso pleno en España - Infosalus",
-      "published": "2026-12-09T12:09:46+00:00",
-      "summary": "Más del 75% de las terapias oncológicas recomendadas en Europa siguen sin acceso pleno en España&nbsp;&nbsp;Infosalus",
-      "sources": [
-        {
-          "name": "Infosalus",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ0JpQ0VGQXo5VkRLMzYwaVQ4NHBvQzRXZ3ppWE9vcFUtUTBxbHlwSnVDcFN4ZHI4SGVsd0lxM1FpM2dPQ2JnQ2ZrOVNVTS1NWHJSM2oxUzhQZzBmOFJLaGoyWjZDWkNwOEswZVhYSjRuTzYxeXRHRTEtVWxvSjBiZnJYdkYxQlllUkJGSGR1TXVvV3JpYktiMV9XellodWxNVklXaDFWdl9Vcy15blJobU9RX1FUTHRPX3BveV9mLUx5ZkZFZVROU0swRVIzNlJxel9fZjFB?oc=5"
-        }
-      ],
-      "query": "oncología"
-    },
-    {
-      "id": "2a75dc718fcb",
-      "title": "Identifican rasgos genéticos que reducen el riesgo de cáncer de páncreas y mejoran su pronóstico - LaSexta",
-      "published": "2026-12-09T12:08:47+00:00",
-      "summary": "Identifican rasgos genéticos que reducen el riesgo de cáncer de páncreas y mejoran su pronóstico&nbsp;&nbsp;LaSexta",
-      "sources": [
-        {
-          "name": "LaSexta",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeWNjWVFsVnYtbXB5aFJENjBLS2RubTRaWFhlT3dDR0hJdjdWWXJvckx6dGlwUmRfZ3hoeHVnc0haMl9CQk1wSDMxOGZOQ2tRQVYtYm1HSEtIOUMtREVHelkxTTlRWndXSkFfN29aaW52dTk1bWdMWnozemVwT3RVMnBtaEVUcW9Sd0JTMXVKRmFBemd0T1pvYldrOVRNWjBtMzBVSGF2N0tqMUN1UjVQT0d0T1ZoYndOQ000SjdkQng0LWJlTkxDa0tORlBVM3FoWkZEbnpVVU5zcl9JbUl4NmxIY0RnMnRMVkZSWG1iUEYxSlFweWJBZTU5UURjdHBhRmfSAYICQVVfeXFMT2xjVnducjVJejloRGdGaGowWTF6MnNBcUpWeFF2SGZ0NDdhMjNJZHktNExwcDJWeEF6Z1JXVnZHZXd3eHE5X3Q0S3NpbVBveU9Ub010UTI3cVBUZnV5VjFkYmJKYjFHdVpSWEJrTHBDQXItOFpIZzRvRzlzUEd4YWgweHFUbEVnLUxkVFlTVkFJajREbHBCRkZJSzBYWVRJS1RvREJCNmNOM3A0c21RS0pHdUdIWExfNk03N05XS0g2Q3daa1RFTVJSb2ZXTnBRWk5IZFNMR2VoZEtfeFhuMGRMYy14Rmp1MTFWc1cydFNCZHhFcEJURmZYczIxUko5REh3?oc=5"
-        }
-      ],
-      "query": "oncología"
-    },
-    {
-      "id": "8ce91c23cf4d",
-      "title": "Siete señales que pueden advertir de un cáncer de páncreas - CuídatePlus",
-      "published": "2026-12-09T11:40:16+00:00",
-      "summary": "Siete señales que pueden advertir de un cáncer de páncreas&nbsp;&nbsp;CuídatePlus",
-      "sources": [
-        {
-          "name": "CuídatePlus",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWU1WWhKMmx6TWswek9FLVlBbWkxeUxnNzc5Wndad1MxQzBmQTdYejJJTHk5b05PeFZfUjd5MTY4ZERvSzkzQ2JDOExnZWJJNFpva1I4X2dURS1qWFVUeVR4SW4yenFkY0RKSWJBU0I1aGMwR1ZwdmxCdFh6UVo1cGd5akdQa0tvZ3dIRndMUjVfTXpvbDJ1SldPWlBVdThxZEww0gGoAUFVX3lxTE1CcDc5aEhmVGVqeVliTFVuMHQ1M3ltN0x4RGNINGppM1ROWjFEektLZHFVT3lZNHVhb1V0MmVRT3ZoVkhzbUNab0x1YzIxdFNHNDBENEtCV1hsR0VKUVRsZE5iMl9GR1FOdVliSW1Jc1U3R3VrUGZEbVBqUC1aRUlxcnNnVzR0WXBIMTF3YkRmMC1Ic0Q4OG5sX1ZLQW9nR1BuSTNtN2w5dw?oc=5"
-        }
-      ],
-      "query": "oncología"
-    },
-    {
-      "id": "a3be61659b7f",
-      "title": "Tres de cada cuatro terapias oncológicas modernas siguen sin acceso pleno en España al cierre de 2026 - Comunicae",
-      "published": "2026-12-09T10:13:12+00:00",
-      "summary": "Tres de cada cuatro terapias oncológicas modernas siguen sin acceso pleno en España al cierre de 2026&nbsp;&nbsp;Comunicae",
-      "sources": [
-        {
-          "name": "Comunicae",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNODlUTERMZXJnWnRlVTlHNmd5dFhoYUpPdHhuQ1czWXdIbWlsMUQtbUxiXzFXaUlVdHJuU3A1eWRrTG1UX19jUkttOEVwUl9jWFZaNmYxc3g2YVkza0tIc2tNakJHakVaR3Q2OW9pZjlQVVBSV1hab3o4Q0lEc01RRUZXRQ?oc=5"
-        }
-      ],
-      "query": "oncología"
-    },
-    {
-      "id": "03f43ceae3d0",
-      "title": "El humo de los incendios podría elevar el riesgo de cáncer de mama - Artículo 14",
-      "published": "2026-12-09T04:24:00+00:00",
-      "summary": "El humo de los incendios podría elevar el riesgo de cáncer de mama&nbsp;&nbsp;Artículo 14",
-      "sources": [
-        {
-          "name": "Artículo 14",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWdvbkpQTkwwZ0JPdGR0aE5mT013eXY0SWdhZHJwTmdfU1FXQWJKN2huQXJ4NGwxNTRiRlZ3X3JWOXZLZXNBNi1NTHRXOFpwVmk3OFFhSGxSZTVNZzk1S3BiWEVub1NwX2FQY2pLdnFISDNDbmZ1Vlc0YmZUM3k5VXJ2QmRDMDRXdm5UMk1pUjZYUGRrdmdZM0M0T1BhR3hyaXphZDM1Y3dTcEtMOUZrdzhB?oc=5"
-        }
-      ],
-      "query": "oncología"
-    },
-    {
-      "id": "cf49d6d3752a",
-      "title": "Protones contra el cáncer infantil: el Hospital de Fuenlabrada lidera el estreno de la protonterapia en el SNS - Redacción Médica",
-      "published": "2026-12-09T04:03:00+00:00",
-      "summary": "Protones contra el cáncer infantil: el Hospital de Fuenlabrada lidera el estreno de la protonterapia en el SNS&nbsp;&nbsp;Redacción Médica",
+      "id": "d570b88ca136",
+      "title": "De las bajas temperaturas al uso de la calefacción: los factores que afectan a la salud ocular en invierno - Redacción Médica",
+      "published": "2026-12-03T14:56:59+00:00",
+      "summary": "De las bajas temperaturas al uso de la calefacción: los factores que afectan a la salud ocular en invierno&nbsp;&nbsp;Redacción Médica",
       "sources": [
         {
           "name": "Redacción Médica",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUHpmSlVXckR6UHpCQkkxczVfazZXRTlxVU5CWlVwX2JJU2ZnNkE5S2RlYkl5bW1LUERYRTBJYXNWd1hqZVl1cEw5bmgtR3B0NE1FQkx5X1hLN093U2J6cDVJeVRVNXRQUGs2OEdhVjY1dmZMRHd6OWFxdnQyX3dySmFxT0FQT0J1RlRwMmY4WUcxeWxaRTY4Z2h2djV3Tk5KQ3EwbFJEczBJdUpSekljYmlzNDdweTd3Vk9ORERwTmZIbUg1OHdqamltVGViei1nUm1rdHk1LVptd1RIUUI2bjhnajNDdW9SWmxxUWtuZFA1TWJrTFFCMGRITlZhTFHSAYQCQVVfeXFMT3lBY0tNSnVCRUlOS0lxNUlhd3BkZjdKdncxLUdtM2VLWUVNR1AxcXVQNTB3SVBKZVloMExkZDBKQkk4Q1NEdVdCUzAwZUNoRmNYbjloU29IMmROaHUtdmRPV2FpRFlvdzJuaXNiakJaUzVGcmJPNHVOaXhFWGZsN1R5RGFZaUMzb2lsYXhiMWRmTkE5UlJ3RjM3WUZiREZIQWt3el8xOWVIS3h5Sk1aVEVGY1B3LU8xclpYVGJxWlQyYTI1OGx0Mk5oanNiam1HRVlwODIyVHdmMk1pZGN2RWU2UGQwbjlmX3lwRTk2RXF4R25zdnN1a0Noazc0RGpRQWM0YVA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSWFmSjNWTTR4RkIzSTc0cGdpN1g3bWt6Z0oyM3FmZnQxVW5YRk4zWDJ2YVlSTGFObVVnZ1FKNTVMTXg3b2JnanIyMzVXczQ3R3J5Vy1Dc18yVzQzTFJQVFY5dnM2MXJ3S3g2V2pvOXRJWmdJT3BucmhnZE9lNzNYQUZxVlBmRnZKeFJMU2wyQ1pPdW83dktiVFJYZ2ZXeGhOYXFtZkR2czlkRW1Odk9HeGlSUUROeUZOSUtPZFlJOGVtdEg1YnpQTzNDeTBWc21nNndVUDB0UThhamxpb2gzX0NtcENXTzhQODVGT1RMNU0zcEFMUkRR0gH8AUFVX3lxTE5CWEdEV0JZN3dLdlNRdEtyQTFOODhnVTAtR1FCTzdjV25jLVdOOEtGM3pBVDRUV1FFWGY5UVdpTmh4T0xfdnBTb1pHZDNWTnB4eU5keFNJTTItRndaUzRmT0sxbTNjWXVod2psZDFfTnhyWDZKd3huQk9XQ093dW43YVdaanFWazdHQXBuUTIzZ1lYTXlIT19zY0w4MlhzUk5MbzlaTTlrNEZFUWs0bkNWQ2szZHFnLTIxV2JBRmUzNmNWOHJ4TGZGaktSMG9iUzBtT0V4Sll0Vm5FLUk0OTZDTDJKbDZqOTlCQ3ZLenZSdGRzZHA1YmgzaV9aQg?oc=5"
         }
       ],
-      "query": "oncología"
+      "query": "sequedad ocular"
     },
     {
-      "id": "e598e5cb44ae",
-      "title": "Regina García, nueva jefa de Oncología en el Área de Jerez - boletinbien.com",
-      "published": "2026-12-09T03:52:47+00:00",
-      "summary": "Regina García, nueva jefa de Oncología en el Área de Jerez&nbsp;&nbsp;boletinbien.com",
+      "id": "c5b8f2d32733",
+      "title": "Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve - ConSalud",
+      "published": "2026-12-03T12:12:50+00:00",
+      "summary": "Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve&nbsp;&nbsp;ConSalud",
       "sources": [
         {
-          "name": "boletinbien.com",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNODd2THJaNks1cl9QQXN1N1FwNi02ZzlraUZiU1NjSktSaTY0WjZsQTZEZTlxX1hxanlsX2VzZENtQXpLX0ZNc0lVYy1GdWh2cmo0QnFHLWR4ZHRaeE4wUjcwU3pycGowdGo2R1dWR1NuVUw1WHdaVWVKaHVsOXJNb081endUNXhkX3A3ZzNoOXlzMG9aX2lGZ0VIMktLMHc3NHh1OEhLbm9ySnNsTkp0bi1uXy0ydzV1NzJLNVNWOEUtcE9GR1hHcUFSUDhwZXZISm5yV2huSl9FV0N2cnc?oc=5"
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5"
         }
       ],
-      "query": "oncología"
+      "query": "sequedad ocular"
     },
     {
-      "id": "08cfe47d898d",
-      "title": "Cáncer de páncreas: detectar estas señales de alerta pueden salvarte la vida - El Debate",
-      "published": "2026-12-09T03:30:00+00:00",
-      "summary": "Cáncer de páncreas: detectar estas señales de alerta pueden salvarte la vida&nbsp;&nbsp;El Debate",
+      "id": "e31a43914263",
+      "title": "Alerta europea sobre los efectos secundarios de este ingrediente utilizado en sérums para pestañas y cejas - Mujerhoy",
+      "published": "2026-12-03T08:00:02+00:00",
+      "summary": "Alerta europea sobre los efectos secundarios de este ingrediente utilizado en sérums para pestañas y cejas&nbsp;&nbsp;Mujerhoy",
       "sources": [
         {
-          "name": "El Debate",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY1ZRS2dhOUo1S1JfSlh0VW5ySmZtX2c1VXVfMjF2UUFabU5rMzJ6RzlMYm85c0hUeGkyajhMVzBNem5vYmJPdjBjME1ld2p3R1hPRGcxU1I0dXZKWHhPRURHMlc1eHJPY0JxNXVpTFNnUVR5ZFM0cE1fLW1jUVJZbzE0SWdLNDFaMnJUaE9XekdqRUlOUmt6QldFa0FqRElIZFpDbTlQLWQtT1BNSHVpNm9CVlNyejFDc1RHTDhMV0VFbF9uTWE3RmllbFM0a0pRS3fSAdcBQVVfeXFMTzV0X01lS05xVVAwYWlwM2dhTTBZc1FNTmpzcVVaOEdSelh1Rnk4MjBrcDJlMHQ3MW52aG5Cd0xuOU1mamNpVGdieW11TUdDZlBPNG1va1V4M1VWMEtJcU1kOUlsOGMwMEszeVhES21SelBzVFE5TVdlNndxX1dlb2s4ZDJxRjR4Y0U3UEtGdFRuQzFpdlY2VlptTXY2S29WR1NMWDUwOEE1OUpXS3FjM0RMMnctU1Y5S205SERpdWNreDA0S2VkR29YLXpZSnVQMG5rcTRJM1E?oc=5"
+          "name": "Mujerhoy",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDlaZklaSk85Q0xweE1KUmFvalFwRFJQbUZub1FHdlI4NUFaNFBzbDVuY2ZTVDVJWV9sbHBDZ3B4QXBsa3BaSUF5MXQ4bk9PUHJBMk1OVU42a0M1UEFjSU9nNGVlTF9xWUpUWnQ4WHdsWDcxaFpwLUM5Y3phWUFNTk5ObHFpT1RKaUM2cDlMWGpBVHA4SXByQ1k3cVFEU2h1NDNXQmVUMnd3a0h2SDMw0gG0AUFVX3lxTE1YajFFRUE5RXBPZjFnb2U1QVg2TGN5d01FaUtJSUZFZDZSS0pmUnBjUkNBc3pCblRRRk8taEhiWHZPN3F3enBwRFQ3Y0FmMnNYYnp3VVRXODFHS0RXaS1xSURHQmU5S1h1NVdVS3pTWU1JTmxMdzRlaGN4T0lLVVg4NmxrTVc1SFpUVFBEN2p3RFdlZ2w2Q1dvcVllajFCZEo5MTdFV2hpVlB1aEpQVm8tbzk5eQ?oc=5"
         }
       ],
-      "query": "oncología"
+      "query": "sequedad ocular"
     },
     {
-      "id": "fbaa41024f57",
-      "title": "A 30 años de la tarde en que Maradona bajó a la peatonal y cambió la postal de un diciembre marplatense - 0223.com.ar",
-      "published": "2026-12-06T11:56:00+00:00",
-      "summary": "A 30 años de la tarde en que Maradona bajó a la peatonal y cambió la postal de un diciembre marplatense&nbsp;&nbsp;0223.com.ar",
+      "id": "b18695105a4f",
+      "title": "Desensibilización nocturna para una mujer que sufrió una mordedura de serpiente venenosa y que tenía alergia a un suero. - Vietnam.vn",
+      "published": "2026-12-08T22:59:05+00:00",
+      "summary": "Desensibilización nocturna para una mujer que sufrió una mordedura de serpiente venenosa y que tenía alergia a un suero.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "0223.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZkRxWmVlNXNLUGNHU05tVUhfUmo0aVpMWVRjRXl0OGdUSk40SktCcllwdnpWcEhaSlg2TF9TVmVpeWppMXRtVFRCRXlvNGtrNzVNMXhTUVNxNVFrMksyTFhXa0xoMndRcEItNTRZWEtPUGE5LXZ6Wjc0TktQb0Z3OFN5RjR1NWJNRE9OZVQ4MVl4UDVvanVKa0V6WlNrWHhqRW1MaEZnclJ5d1dWSUxYZU5RLTZpck1lN0xoZ0FvbmZsZTJSVFRWNER0WUFQVzZTNEYxRTVoeWkxZTI3bTBPLXRnRQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdjhQN0RHYWdDcmZWUzdQSTY3ekkxc0kyMlkzMDJmVngxOTJYQjlsTFQ2VVdmbUZCckpkRUlhcEFKUG5IUVdqeXRLajl3SzR0a1RSRERKejVQVnJlbFlJM25JRzRuMmRQUHZMTTFNOGREWWRteUV6R2ZScV9ZYV9wLWNPMUNhOWd2aDlsenFKWDNTa1c0bFNzNFpUQ0d0OXJV?oc=5"
         }
       ],
-      "query": "orzuelo"
+      "query": "shock anafiláctico"
     },
     {
-      "id": "b8f26c5a83bc",
-      "title": "‘Yi Ji-hoon♥’ Ayane, diez días después del parto de su segunda hija… acude al hospital por problemas de salud: “No escucho bien” - 스타뉴스",
-      "published": "2026-12-03T21:00:00+00:00",
-      "summary": "‘Yi Ji-hoon♥’ Ayane, diez días después del parto de su segunda hija… acude al hospital por problemas de salud: “No escucho bien”&nbsp;&nbsp;스타뉴스",
+      "id": "25de550e5813",
+      "title": "Un hombre de 60 años falleció tras el ataque de un enjambre de abejas en Córdoba - Border Periodismo",
+      "published": "2026-12-08T15:42:55+00:00",
+      "summary": "Un hombre de 60 años falleció tras el ataque de un enjambre de abejas en Córdoba&nbsp;&nbsp;Border Periodismo",
       "sources": [
         {
-          "name": "스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKRGFWaTBLREFlbm43c3cxY1UtNVBHbzlsU0dQS1BlS3Y2di1YRDVFUjVpWUFtem42WTdwYzRYZkZmMHhvTzhOdXJaMEpEc01POUJ0TEVkSldsYTVKTkFPb19kdTBJanl6Um1fc2tlelVsREd6TDBj?oc=5"
+          "name": "Border Periodismo",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZGJrS2ozd3hWV1RPWm11V1VrOHpEa1phanhJMUd0M3g1NzgxQWFKM3J5dlF2VFpDVm10YlM5aHdQSHpTZmxtN1U1LUw3U2FvX3hlN1JTb0x3Zmp4X2I4LXFYenFpSzdqOEE2dExUZHZmOHVrLURyWXhtUXduckZTOUxPQTl1bjlXcmJvQUtmWThzYmF2Z05sblVfckUxMWx6YjNzekVma3VwTEtJUEVsd0tiSF9pOTZwRHZZRFdR?oc=5"
         }
       ],
-      "query": "orzuelo"
+      "query": "shock anafiláctico"
     },
     {
-      "id": "02c180f78470",
-      "title": "El impacto del frío en nuestros oídos y cómo prevenirlo - Su Médico",
-      "published": "2026-12-08T17:06:26+00:00",
-      "summary": "El impacto del frío en nuestros oídos y cómo prevenirlo&nbsp;&nbsp;Su Médico",
+      "id": "487359a1b9ce",
+      "title": "Un empleado municipal murió tras un ataque de abejas en Porteña - Medios AZ",
+      "published": "2026-12-08T11:45:14+00:00",
+      "summary": "Un empleado municipal murió tras un ataque de abejas en Porteña&nbsp;&nbsp;Medios AZ",
       "sources": [
         {
-          "name": "Su Médico",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY21WYUpndzAzbHVJcXZQNFVOZ3BkQmM2c01WT3E2Z05pMUMwT2wzRTNYQ3J1a2NONFZRZU9rU3k5OXVxMHRPZnVxdzllUmlPMHdQczRTNGwzSXk5a0d1X3I5SG5tM1V1Q2Z1ekxMYnBRdWVvRmRUUUNjUWMwUU9KSnkxcDlabGhQamNZN2U5Vk1PbVFMcW1sUmRtQUlUb0VYTzZNOXkwUWttVnNsNWc?oc=5"
+          "name": "Medios AZ",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdE9TcVhQcGZ5MjFZeFNOSVBIMkZlcGlJRWFEX3h5R0M0anQ4NVFlRnBTcDFLQXhwbkUwcU5JVnowSkdMbXhSZEFaLXdPb3BDZUZnRVlhLXkxLWZxRkRkcEpMNzY2LTA2VWJobmxkdlk2UVZDektaNDdORHU4Z2tTRTFzNC16ZDl4dk1kRGZudy1WcV9tVk9rb1ZHNXpWUQ?oc=5"
         }
       ],
-      "query": "otitis del nadador"
+      "query": "shock anafiláctico"
     },
     {
-      "id": "f1b8208c5afb",
-      "title": "Ola de calor: cómo reconocer el agotamiento y evitar un golpe de calor - Info del Estero",
-      "published": "2026-12-07T22:02:04+00:00",
-      "summary": "Ola de calor: cómo reconocer el agotamiento y evitar un golpe de calor&nbsp;&nbsp;Info del Estero",
+      "id": "3305cd298635",
+      "title": "Tragedia en Córdoba: un empleado municipal murió tras ser atacado por un enjambre de abejas mientras trabajaba - C5N",
+      "published": "2026-12-08T02:48:00+00:00",
+      "summary": "Tragedia en Córdoba: un empleado municipal murió tras ser atacado por un enjambre de abejas mientras trabajaba&nbsp;&nbsp;C5N",
       "sources": [
         {
-          "name": "Info del Estero",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkFZeWZOMzRSUzhsdE8yUXZEcGNPQlI1YkM3ZmVTVDVFUWEyZ2wzX2tmQlRtY2F5ZlZzTDdmaWRnX1dMRFc2UDFwWFBmSTB1OTdEWWZXUzV0Qi1PbEw5c3l3Nkg3S0VGNDFYR1JYcGtRRHpjWnpCUldCcV9fU3M2XzUzYl9qSkRxRHE3QjlTUzltTms3b3hrb1IyTEFjUDNOa1p5eUR0LUZUUQ?oc=5"
+          "name": "C5N",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQV9lR1g0SEhLbURrVkpQLTdzdEpEN0FDSTJLZkw1aV9ZN1J1U1BhZ2V6aWhjMGZqNU5WZmlWa0sxWk42Q0toYmJmRkFOc0I0bkFiWGJlRENodWxQdElvVk5URWhTZ0pBSWJwWFNrVGg0UlpUcHZsT1RiMC1ZNlFyY2FzUU9Ba011SVBCckdneEtvMExNdkp1cVc0T2hMdVNSaW0wVmVoRzluOVJwb1dpZnlOMC1VZWV0NEtDRXRxOEEtZVBRSW9IbDFvaHg2X1pG0gHQAUFVX3lxTFBBX2VHWDRISEttRGtWSlAtN3N0SkQ3QUNJMktmTDVpX1k3UnVTUGFnZXppaGMwZmo1TlZmaVZrSzFaTjZDS2hiYmZGQU5zQjRuQWJYYmVEQ2h1bFB0SW9WTlRFaFNnSkFJYnBYU2tUaDRSWlRwdmxPVGIwLVk2UXJjYXNRT0FrTXVJUEJyR2d4S28wTE12SnVxVzRPaEx1U1JpbTBWZWhHOW45UnBvV2lmeU4wLVVlZXQ0S0NFdHE4QS1lUFFJb0hsMW9oeDZfWkY?oc=5"
         }
       ],
-      "query": "otitis del nadador"
+      "query": "shock anafiláctico"
     },
     {
-      "id": "d484c2fc4c75",
-      "title": "Piletas en verano: cuáles son las enfermedades más frecuentes y qué hacer para evitar contagios - Info del Estero",
-      "published": "2026-12-05T16:11:07+00:00",
-      "summary": "Piletas en verano: cuáles son las enfermedades más frecuentes y qué hacer para evitar contagios&nbsp;&nbsp;Info del Estero",
+      "id": "d8945eed3552",
+      "title": "Tenga cuidado con las complicaciones que pueden surgir al realizar tratamientos de belleza en casa. - Vietnam.vn",
+      "published": "2026-12-07T03:49:02+00:00",
+      "summary": "Tenga cuidado con las complicaciones que pueden surgir al realizar tratamientos de belleza en casa.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Info del Estero",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLWI3eldGeU1Ebk5lTjFFWFdOaERBdlh3WGJsZ1F3eC15VG9zR1l5eldBd1pIMXZpYnVSQk1rN21DV1E4V2s1SldndjhhdDNNTWNrZ0c3a1FDem8zc2lzUUhJLTliSExwUTJ5LURjX3dRTmV6OWF1azgzckNrSEdsaUpoQWQwUk1WQW9PckYyaTByN1lqN1g0TlBCNzFTMERHWmJobjdoWjhOMnBNcmx5NlNCZUlVel82cTB3UldSZXl5ODdfOTkyZHhlYw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CTzc1S2Ita0dFenVHZDJLQ0NhQlc4bF9fRVp2SzdzMzA1WjU3ZkpyZWpNMVF4T0R2QnN5M3VRejVGWUtZSWhXbGlqNXFsa29OX01BNmtvbTFoQmd3YkpsMkhsNmJ5UUhMdHJYMUE3ai0xQ0duQUdxZg?oc=5"
         }
       ],
-      "query": "otitis del nadador"
+      "query": "shock anafiláctico"
     },
     {
-      "id": "a46cfddaf507",
-      "title": "Qué enfermedades se pueden contraer en las piletas y cómo prevenirlas - Infobae",
-      "published": "2026-12-05T07:00:00+00:00",
-      "summary": "Qué enfermedades se pueden contraer en las piletas y cómo prevenirlas&nbsp;&nbsp;Infobae",
+      "id": "a418559835c5",
+      "title": "Fallece un adolescente de 16 años tras sufrir una emergencia médica en plena A-5 - La Voz del Tajo",
+      "published": "2026-12-06T18:46:09+00:00",
+      "summary": "Fallece un adolescente de 16 años tras sufrir una emergencia médica en plena A-5&nbsp;&nbsp;La Voz del Tajo",
       "sources": [
         {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNDFTNVdYaUFEWW16N3FRRGw4aGFnaVhjUmVtSm5rWV9JMi1YMjYxOUhpb0pQX0dTNEU0dDZJTld5bW80cTE1YktvY2JkTFI2SXQ2cnRIV3RfREtBeTdQTktJZlJoQ2lmeDJxR1JEcXg4d2dDREp1bEtFSVItWDdCNGJiMEpSdnhOT0NGZ013R0dYbWFWRlAzWW1sZnBROVU4ZE1zSUYwVTh0ZjM0Q2x5MtIBywFBVV95cUxQQWhCRzRnTXEzMk5DbUFoZkZDbU1TWFBycUtnbVVYVV8yMHFBc0E5aHdybGxjZFJicEhldVM2a21iT0d1dnVpanBtV21VVlBjT25oLThFZlQwU0E5WWZRUmJMRzd5RzZ1OVRNb2ZQaVhUMk9oZzNEVVZWUE9LczMwZm1WZW1Ic1l3TFUwS3R0N3M0ek5Jc1VMb2U3MU4zYjMydFBTdXlxYXdINzVhV2xPZGxxejBmNE1LX3VteVJNNmVjeFFSUEdmYWdVbw?oc=5"
+          "name": "La Voz del Tajo",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMV9IZ1BPZjc0cFBIamMtdkxJcXF3X1ZDQ2lEWDVnLW1FdTdaNFA0VVBLaEZDRHdsenBWaUtaSi1zcm5ES1hKdm41LVJhdEtHcGNFY29JZDFBQnlaVGt6bW50NERmdWVEa0lTWnNXakJVRnZJNHBjTUQ4UW9OX1JfTUFvMmhjc0Rpb01LVldWYmtOTm9GNndRUzFWUTZoTi1RZ0NHVlBKVkwtVE4yckJ5V3JpQ0tRQnpBVnRuU3ZRQjRtUm43dXZkazhTamhaSlV1cVE?oc=5"
         }
       ],
-      "query": "otitis del nadador"
+      "query": "shock anafiláctico"
     },
     {
-      "id": "965bd27e874f",
-      "title": "Cierran bachillerato en Zapotitlán Salinas por falta de maestros - El Sol de México",
-      "published": "2026-12-09T02:27:40+00:00",
-      "summary": "Cierran bachillerato en Zapotitlán Salinas por falta de maestros&nbsp;&nbsp;El Sol de México",
+      "id": "6090c81dabb1",
+      "title": "Muere un menor de 16 años en la A-5 a la altura de Valmojado - CLM24",
+      "published": "2026-12-06T15:44:50+00:00",
+      "summary": "Muere un menor de 16 años en la A-5 a la altura de Valmojado&nbsp;&nbsp;CLM24",
       "sources": [
         {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdXVDU2x1N04zelVUd3hwSU0yTGJOdU1QNEsxOGFTNmFrYmtTR3ZFcGNYQUNGU3l5dWd1X3FkQlUwT2F4el9kaEFPUkctVF9JOC1uQ1E0SVZvNnpxRDBmb05RZHIxNmxXekJCM19zRmNJbjJOaVhELU1fZThmNFhOQVJEMkgxRDIzMnVQWkRVUHN1R1dkQjJ1dzB2VURSU1kzM0Y0bE1FNW52RFAyNlBuRjdhQ2NvSDI2Slh2YklHMjRhRVNM?oc=5"
+          "name": "CLM24",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT29Ic0NXMlNSLVFtNjR3Ynl6UXdBLUJtR19IN0E4aDVwWmp1V1RMaTZNT0FKdU1GYW9yZFhGWEhsN2tkM3Azb1pBZ25aR0MxLXVLNk94S1lfZ04zLTRQVHFmcmI1UnRiSmlpQXFPUGdaVEhZV3l1SWd1R1o0R2xYckdFRjBRcEt3T3FpRnQwZktROEhIVmQ1ZmYyTzFWUWI2cUVZelpB0gGrAUFVX3lxTE1YRFBvaUtUR3VzQkMtbWhJTGZMeWQ1Wk5Pbm9qNmR6VDYtUXJIMWt6STJPVUc0c2xGSDg2Q2Nwd0ZDR2NtNkRlajRjVlNPWHVqQ3hrblhQQkJVMEw4RkgwdXVZT0l4VUZzWFBUd2hrQU1WUk44bG5BMTlTRDIwNlFZZk1NMTJweUhHazJuNS1WbUc5cnZuMGUtZHl2T1VHa1NyUlBxOHEwcVowZw?oc=5"
         }
       ],
-      "query": "otitis media aguda"
+      "query": "shock anafiláctico"
     },
     {
-      "id": "ef3ac996b51c",
-      "title": "Preside Rectora Lilia Cedillo informe de la Facultad de Artes - El Sol de México",
-      "published": "2026-12-09T02:27:40+00:00",
-      "summary": "Preside Rectora Lilia Cedillo informe de la Facultad de Artes&nbsp;&nbsp;El Sol de México",
+      "id": "8ca4be10c6c7",
+      "title": "Arriban decenas de medusas \"aguamalas\" sin vida a playas de Coatzacoalcos - La Silla Rota",
+      "published": "2026-12-03T15:58:38+00:00",
+      "summary": "Arriban decenas de medusas \"aguamalas\" sin vida a playas de Coatzacoalcos&nbsp;&nbsp;La Silla Rota",
       "sources": [
         {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWlmZld0M2VXVlRoNUlwNEhEQV9JOTN5ZEZGWkdaZmN5ZDNSaGxBZVpFNmIyUGI2cnhvRDhFaWxIdmdqRDNmN1RRUWJHemhFUVRydU5Bd1BuZ1hxSDBPSnVjb0FNOTkwaVZPRUQ2d2ZKb0I2TmxLeUF1UUY5R1BnYkNvT3BMdWZsclVSU1FSR01HUXlYTWNBeXp2Qk5aMjUyM1hhM2pYRzFFSjNtY1JzWnY3S3pZWklrcHRwR0pPQXA?oc=5"
+          "name": "La Silla Rota",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTYxV2JHZGdZb3Z6REtWdFdxajRqS1doSnVDZjV5cFo1NjV1cDlGckVRRHY3YjJxdjhUa0lYbnAweHVMVTZPS1JOLXBnSlFWWE1QNFBfalRyZmg1YjhVa0ZwQkdEN0o3RFcyT1ROZVhQanRqOXppMFREMXYtR29ZdUFjbDI2OXhaVk8xWkZKZTIxSFU4ZEI4TjE4NU9TOVVhVVJ6Ri1JWVFCenMtLUFYaTMxNjN5SDY2RFJqOUlTV2s3aFI2WHY1OWUzR21MUQ?oc=5"
         }
       ],
-      "query": "otitis media aguda"
+      "query": "shock anafiláctico"
     },
     {
-      "id": "fd12e58718f9",
-      "title": "Infecciones de garganta casi se duplican en Puebla; influenza mantiene al estado en segundo lugar nacional - El Sol de México",
-      "published": "2026-12-09T01:43:42+00:00",
-      "summary": "Infecciones de garganta casi se duplican en Puebla; influenza mantiene al estado en segundo lugar nacional&nbsp;&nbsp;El Sol de México",
+      "id": "b8493106d176",
+      "title": "Del insecticida a Internet: cinco inventos militares que se convirtieron en tecnología que usas todos los días - El Economista",
+      "published": "2026-12-03T14:36:27+00:00",
+      "summary": "Del insecticida a Internet: cinco inventos militares que se convirtieron en tecnología que usas todos los días&nbsp;&nbsp;El Economista",
       "sources": [
         {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObHdVR01ULVFESFl6VF9MOF9yRGVKNlpybjdkNzRCeUVadWprX1hWYkRIY3dqaGQ1Z2EwTDNRbl8wY1Z4NFRWdVRKSXhHQUFWQnJpQ09tUzZTVldRMElzeDg3Zi1tYVg5M2dtblJQYjFpcjRoOS1XUVFDWmh5T1ZpZE9pSnFTaFJscndnRW9rdVJwV3M4OHRWZUZPNWJYY3hkVFRFUTktOFhqTG1remE4em5ST1dHa1h3eXQ5ZDhhUVhGeVRyQmdsb2VNeEFsMUl0WWtSa3pudXMzT3ViOVEybWxuNXRlWENv?oc=5"
+          "name": "El Economista",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUFA2LW9fV0dnRmZ1bXZfQjFqZlJURTBYZ1BudEhUVmxyRUVXNkNHWHNLclRoSHJqOWNJdnQ5bE43QU5XR2M4ZUVkaWRBZlFyaGd4OUZXS1VGWEE4VHNZazRxeGFqbm5ULTlLT01TTFE3ZXpjdTFWY2c0OVM4YU5XeU1uSmZRM09pVTdIenZqdHAzZzdXZXdGUGJJMFY2TmVxQTFuZUdHNzZwZW42UUxHd2QtLXgyREM0d3ZpdzZwT0N0cndlMlg3Yk9SSm9PTFZpSVRIR0xzaGktWl8xNzVPTUJrOXFoazNwaVNwLWVGRFBnbjMzci1aTg?oc=5"
         }
       ],
-      "query": "otitis media aguda"
+      "query": "shock anafiláctico"
     },
     {
-      "id": "8d52e9a33337",
-      "title": "Pepe Chedraui apoya la economía de las familias poblanas con el programa “Alimentación Imparable” - El Sol de México",
-      "published": "2026-12-09T00:40:15+00:00",
-      "summary": "Pepe Chedraui apoya la economía de las familias poblanas con el programa “Alimentación Imparable”&nbsp;&nbsp;El Sol de México",
+      "id": "3a981a6ee2d7",
+      "title": "Murió tras comer pizza con amigas en Italia; olvidó decir su alergia - TV Azteca",
+      "published": "2026-12-02T20:44:35+00:00",
+      "summary": "Murió tras comer pizza con amigas en Italia; olvidó decir su alergia&nbsp;&nbsp;TV Azteca",
       "sources": [
         {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSzJhME9GVlZ4TkVsaEsxeG5CVTN2YXdfekZLcG9DbWR5eWdoajNVUVI4OVdxdl8zbjVEc05RSEhBbnFkY0E2TG9YTWRObFdWdHVfOVY5aWdhV0piZ0xkY0d5ZWlqbmw0Tm9vT2Z6NmllNmdrZ2NOSFk5bUQ3b25lM1hOQXBIWHkxbDc1OVRZWGlUUXV4akdPbWwyd3hCWm9RckVvQkJuSlYzcmI1blY5eU4xMk9iNW1BVm1FOXJTcWMwNEkzbnF0SEFUY3ZvaEhUb0MwSEt2UEdVclAxbzZtQnpteXgtajVVbzJqS25B?oc=5"
+          "name": "TV Azteca",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjRUZHlOeTJVYkJLamxua3p4d0FxeVlDVlRaZ3JGWFBFZlkyRThWeDVkem9mbmNsWk1GT2tBa2tJMTZINU9WX2lmUWFmd0pmYXl5RThxd0I0Vm9nUjJTSzNxbVl6S1pyOVJtemsweFJWZDRaejY0dGJ6bW9DemlVNVlRVTBYYWpScVI0Ynd3bUVFU2c2SkFwZWVlVG91RmJvX3kwY05iYUtEcUtLaENhS1BCMXhTR2VHOUs4NlNXOVdGOE9RZ0JNYVFqX3Vla3ROVjFycThjYjBZUQ?oc=5"
         }
       ],
-      "query": "otitis media aguda"
+      "query": "shock anafiláctico"
     },
     {
-      "id": "19ddf3009f10",
-      "title": "Infección de garganta, la enfermedad respiratoria que más aumentó en Puebla - Ambas Manos",
-      "published": "2026-12-08T16:48:20+00:00",
-      "summary": "Infección de garganta, la enfermedad respiratoria que más aumentó en Puebla&nbsp;&nbsp;Ambas Manos",
+      "id": "fbea2785c342",
+      "title": "El IES Valle del Segura arranca los actos de su 30º Aniversario recordando casi dos décadas de compromiso frente al VIH/SIDA - Murcia Actualidad",
+      "published": "2026-12-09T15:40:35+00:00",
+      "summary": "El IES Valle del Segura arranca los actos de su 30º Aniversario recordando casi dos décadas de compromiso frente al VIH/SIDA&nbsp;&nbsp;Murcia Actualidad",
       "sources": [
         {
-          "name": "Ambas Manos",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzBUS2xJUHFjSXNzbFhGUEYyT0hwcGMxd1dNY3c0dE5wYllGeTZaeXp5VWtJZUZpZjFBLTN4aVNNLTZPajFrRzVzaml4LTQ4LTBfMFlMVmE1M2ozYnVBdEQxUy1NNTlQMzBvUjdsR3U4LThiZEJjS1hOWWVBY19BNkJWa0pleUFhdGtjRk1xS2oxM3ViaVBoRjhaY2F4SjlfZUZPaW5VeDNGMDJKNzVJOTZwXzFMZw?oc=5"
+          "name": "Murcia Actualidad",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb0pRUGhwSlZHUXRfd2xFMTJGMXR4cXFtaXBTbTRCQnFBczdpWkV0ei1neUQzUlQ4VU1WOTZVVUVKdWZldEgwal9wN1lQWXNVNGdKbWpJRmY0U2F1a0Z3akYycnhfTEg0NkxkY3B6WDZ5NjdvRE9GXzRxeEM5SXRELVR5bi13QndQYUZVRFlFbllVRmJGOS1LWE1wdzM2eDFWLWRpTk05Si1LRS1pSERVeTRtdjZaMGxSNGZSVERnRkluNENTVEI4bFJNS0hJNmNkWVJXZXFSek41SGo0MFZPQzI5NmVwUmVJZ2ozVEVIMlhUckxYcUtGeWgzbFFkSm1abTZORzI1NWtQT0E?oc=5"
         }
       ],
-      "query": "otitis media aguda"
+      "query": "sida"
     },
     {
-      "id": "a1b19da6011d",
-      "title": "El MSP confirmó un caso de sarampión y refuerza la vigilancia ante el riesgo de una espiral epidemiológica - Diario La R",
-      "published": "2026-12-04T05:30:08+00:00",
-      "summary": "El MSP confirmó un caso de sarampión y refuerza la vigilancia ante el riesgo de una espiral epidemiológica&nbsp;&nbsp;Diario La R",
+      "id": "25b07d35e61f",
+      "title": "Las farmacias clave en la detección precoz del VIH: \"El 61% de los diagnósticos llegan tarde\" - Radio Popular de Bilbao",
+      "published": "2026-12-09T09:44:58+00:00",
+      "summary": "Las farmacias clave en la detección precoz del VIH: \"El 61% de los diagnósticos llegan tarde\"&nbsp;&nbsp;Radio Popular de Bilbao",
       "sources": [
         {
-          "name": "Diario La R",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUExMN0ViMXJZUFJXWGYyVTZfdTVLMzI1dDBIVWJDcDJIdHFuVTdtMDlzV0o5WXhxNm8yb3c4cnJXNld2VllzZVBweWxmTE5BNkR2V2VGdERnbmpLS1ZLZWw1ZlNhRTVIcUZDVVNNOTI2cG82Z2tYZEgxdGh3S3ZNSFRDMDI2QkZGUXphN2d4bW1FS2dLaENNa1A4VlVJOWdQYllMaVVadmdJVUdSZWVlcDZVU1BFaXMzNnRFdFFCdzhuZFYtR0Z4MjBEVHpaS1BVck9CSGs2SUxLOG80b0E?oc=5"
+          "name": "Radio Popular de Bilbao",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMDViRGlIUV93NG1wbWxqdFg2cW5GdmFzQjcwRjM2X0Q2dVVEQzg4eTVtUHFaWk0zclJ6cjhvWGVPeEtZN2NSenJLVjNDN3V3Yk91bU1YTnVqNlFmY3AtOWI2RHBHeXFKQ0R1azVQQ2NweEEzWkgtNEdCdm9vc25vUlBIb0F3T2V5emdFVm1EME5Bc2JHeHVZVW5XekxnYWRpS3dnb09lNFN4WEF3YnBsU1ZEdnJ1amt2eXl4YWdCTEkxajFMVmwtdkVNakZnLUE?oc=5"
         }
       ],
-      "query": "otitis media aguda"
+      "query": "sida"
     },
     {
-      "id": "117c09663ac0",
-      "title": "Tamaulipas supera el medio millón de casos de infecciones respiratorias durante 2026 - PostaMx",
-      "published": "2026-12-02T17:29:00+00:00",
-      "summary": "Tamaulipas supera el medio millón de casos de infecciones respiratorias durante 2026&nbsp;&nbsp;PostaMx",
+      "id": "083b2c0a92ff",
+      "title": "VIH, estigma y serofobia en el siglo XXI: \"Por estadística todos conocemos a alguien con el virus\" - El Mundo",
+      "published": "2026-12-08T23:00:00+00:00",
+      "summary": "VIH, estigma y serofobia en el siglo XXI: \"Por estadística todos conocemos a alguien con el virus\"&nbsp;&nbsp;El Mundo",
       "sources": [
         {
-          "name": "PostaMx",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmRieHNfSDhwZkp3UTNOSjlLbkttT1lUSXNfUVZLUnNQa0U3elVLNkx3TTU2QUVXcmJaZDBSVExlUGtSYktfbUxHR2FKOFgtNnhoSnhjT1JmaTNPU2VIeFNuaVlDSHVPTEZMOGdsOFlRcVA0OXpqc0p4bmpBRFdBTmNqcm95RkhxTnpHMFZQSmlfVnFTN0ZFTTFvalhyNFBjTnRldFI2d2wtd2d0Y3ozckhWdVcyLTBpWksxZDZWSGRQUzVFSlFmdVI5d9IB0AFBVV95cUxQZzlZMkhyTVVNX3lZMHRfLUV4S2Y1cnRwLXRhcU5ndnRDaVJRQnVHalhpQzM2SkRUNUItSUpQXy1rb3ZPT0FQVnY5eVY5Y2pWWkpzRmh3ZjA4ajlwX3IyQlBoblFDNGdkWndZR1FqS19KUVZaNEk3QmNJTlhBS2loRy1kLXpCb3A2NnZUMTh3WGdpaU5PcDJTTUNYeE9WNnFUTGpSVTZxaXI4aEp0eW12U3pnNmx3M3U0dW5kSTVTNHUtWV9qMngtUG1rRGJwUWM3?oc=5"
+          "name": "El Mundo",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX2RrcGZmc0xPdTh3XzMzcFNLYWJCVnpPTTlHOXJBTXRLckoyU1BhRzV5YjhDakdIZmhhdFdmTjNhMm9vX3RjMzNVSmxjVm5nR0x0c0pfNHZaTlVNNnVUMDRlekZfTW5LSldzM2RIUUJ5MEt1M1RMWkxaa09OY1RyaXV30gGCAUFVX3lxTE9mS2FXMG1xeC1BTW44eG82NjJ5dktSTl9QSmFVNmRsbzZxdlhsZlhPc1JKOTZYVDBpTGhCR2dIOURCcW0xTUROaXVnU3dqcHR4b1JvRTNOaHlqQVFkZV9YTXdrckFDVU1HX2lVSTBZRnRYSm12c0R2VUhrdFduLVhfTVE?oc=5"
         }
       ],
-      "query": "otitis media aguda"
+      "query": "sida"
     },
     {
-      "id": "79a2ce2accb6",
-      "title": "Trasladan en helicóptero a Cartagena a un viajero de 30 años enfermo de malaria - La Opinión de Murcia",
-      "published": "2026-12-09T11:38:11+00:00",
-      "summary": "Trasladan en helicóptero a Cartagena a un viajero de 30 años enfermo de malaria&nbsp;&nbsp;La Opinión de Murcia",
+      "id": "45f114da55d5",
+      "title": "Cribado rutinario del VIH en urgencias facilita incorporación de pacientes a la atención médica - LabMedica International",
+      "published": "2026-12-08T21:33:45+00:00",
+      "summary": "Cribado rutinario del VIH en urgencias facilita incorporación de pacientes a la atención médica&nbsp;&nbsp;LabMedica International",
       "sources": [
         {
-          "name": "La Opinión de Murcia",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHcyS3ZFdUhnQS0zR1hhM1M5VVRTRVJLbzBnNXJodS1lV1Vkdm12U3FMdmpseGxsOEVfU1BnN001cm9XbDVhZUFXS09WWm83bzRyX08yWHlIb0Z1ckpHem5ZVTJ3bGNudXNlNzJKXzYyM0R1VmN3Uk52YWdpNGVDZWk0X0tCVFA1SzZNSElQNGNEeU1SMkR4TWM2a0hLMGFId09TTVYzWmtldzNLTFR5Q9IBtgFBVV95cUxNRFp3R2lCSFlCdU5tWW9lVEZIekdpQkxVTTV0UHpEczNPZ0djTF9NLTNuQ0U1Sl9LQ2VGX0NXZ3BRUXhlNWZYR1FIUEozdVVwbzJERU5DRUJ5TFRoSlU2UV9wMzczVEJmRWpQakQybHI4TzVBbjgyTEE3eTFvT3REVGIwOEV6OTl0c3lYYXpOWkxqbXE4NzVERkQyOElVZktXbkxjMVVTWjR4cUhjZ0kwMUtrclRldw?oc=5"
+          "name": "LabMedica International",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQkhvQTdMaWdBdWs5UEhvanktdXBQV1kyNkktdndSa2d6WUY2d0FjVmFUMzROQVkwME05d0tUdGhaMld5MDhKSlFKOTNrUjNMXzRfcXdjV0F1V291RGJpLWg1SEZwRkFGb0dzdHVCT3JfZUZDR3hvMnZiWVhQUXNSd1BzX1ZmQWc5UDU0Q2NqaEU0WloxQ04yckRQMzg5QUZ2UDZvTktzMHNFazVXbmUyb1lQOGRqZUlwMnp6RGxxdFNQV0lhUVVIZ2ZwclJ6dkxfZnhSdG9qTVFaTUt2N1hSbVNrV0hOQTRZSzZTSGFHTTYyQdIB-wFBVV95cUxNMEdoNTRjQXo0WVcwLS13c2ZJNGlMLUFuYVhHNWVYUlhzYU1wN3IyXzk1RjJzR2l0czRtelZ1UWVoekZPOXpqLTRvVnE5cjQwTE8yaUxFaG9vQ05FeUVxX2RNUjB4bU8tTEk5aTlfUkZGeldScF9zUVB2Y2tPcjRRX0taanZQNGlUSUdVaGo5Ym1NY2hUTUVDUnprRmI0SUdxakc1aS1sWGpRWjNRb1Zkd0tZYXpqeFJDMnc0aHJVTDZUdWZYV2VMa0MtaUxOYjQwOEx5OWtRb0dIaTVocmdQYzlvZjJUTGUtbnlBU0c3MW9BbkJxaEl1VmJ5RQ?oc=5"
         }
       ],
-      "query": "paludismo"
+      "query": "sida"
     },
     {
-      "id": "581395bd300a",
-      "title": "Soconusco: el mosquito del paludismo ya resiste dos insecticidas comunes - alertachiapas.com",
-      "published": "2026-12-08T21:56:22+00:00",
-      "summary": "Soconusco: el mosquito del paludismo ya resiste dos insecticidas comunes&nbsp;&nbsp;alertachiapas.com",
+      "id": "0f743470e2fc",
+      "title": "\"La creatividad del odio es increíble\": cinco jóvenes contra la estigmatización del VIH que \"nos mata\" - El Mundo",
+      "published": "2026-12-08T21:28:09+00:00",
+      "summary": "\"La creatividad del odio es increíble\": cinco jóvenes contra la estigmatización del VIH que \"nos mata\"&nbsp;&nbsp;El Mundo",
       "sources": [
         {
-          "name": "alertachiapas.com",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm9PTm81REFtSE02dlV0dHR1UWZBLWNRYy1QdVZlcXhuZ3Z1YnF5UkM0Q3M5OVZxbkRPZkh5N25yNEpER1ZWeVZYbUpaNzd6dTZrb3k5V1lhWjhEdWEtc2lFcFNBQ19uSnBLVlU2b2VqdUFrcFNoYmRmenNqeUtmc1dpWGdQdmVNemVlMFY4c0o3V01kMk42SnFQbWNNeDlLZmp2Qm9tQQ?oc=5"
+          "name": "El Mundo",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EYXZxYzNkVGpBUUEtQmhNWVVXbk4yRXpyd0lBMk04VVpJczZ2ZlZ5OHc4TFVrLUlHczRvTjJ1NVNzS296UG9xQnpTR0M0OUFVdkoxVEU1cVQxdG5LWVliNk9ESHk0RVRHVTVkM0NOV2w5ZFdPWEVKSVNR0gF6QVVfeXFMT0RhdnFjM2RUakFRQS1CaE1ZVVduTjJFenJ3SUEyTThVWklzNnZmVnk4dzhMVWstSUdzNG9OMnU1U3NLb3pQb3FCelNHQzQ5QVV2SjFURTVxVDF0bktZWWI2T0RIeTRFVEdVNWQzQ05XbDlkV09YRUpJU1E?oc=5"
         }
       ],
-      "query": "paludismo"
+      "query": "sida"
     },
     {
-      "id": "869da42899a1",
-      "title": "Certifican a Jalisco como Estado Libre de Paludismo - Notigram",
-      "published": "2026-12-08T12:24:49+00:00",
-      "summary": "Certifican a Jalisco como Estado Libre de Paludismo&nbsp;&nbsp;Notigram",
+      "id": "ca988ce120f2",
+      "title": "La Colaborativa organiza una noche de bachata y pruebas de VIH este jueves - El Planeta",
+      "published": "2026-12-08T21:06:43+00:00",
+      "summary": "La Colaborativa organiza una noche de bachata y pruebas de VIH este jueves&nbsp;&nbsp;El Planeta",
       "sources": [
         {
-          "name": "Notigram",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3FXLWo3T0xlTUxrVVdzY2VaTG92U1Jxa3VkcllMaGpKNXZCZnJNMVBLcjBTRHRtS191QXFnLUVHaHl4LUpPcklBTFVsaUR6Z0dHLUlaV2dmMG9SbFZhNFFUU05lVzVrOXNrd2FaVGtMYzJEdG9MdGNXRlBHcUFhcWNsR3N3VEozTnljdjgxcmhnaEhCa1JPRUlxejIxTWZyX3JRVjZpaUJqVHdLSTFZ?oc=5"
+          "name": "El Planeta",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGozeldvQzFOV0Mxc3BFTmoxbTJ4MlVJbkdJdjVqeldDUEhsRHJLM0plQ0FxWFlINkxjMW85VWxNY09FRzRxQ2NobW5LenJ3Zm9WNnZXbjFtSk96YkpFdVBLOWdBaUFyMlRhX1RWcXNoVkt6dzRyVUs0ZE5BQ1ZoeFpkMmdOSU83bnBfN0Q5WWdPVHlHbHo3Um5BOHdoSTd4TnJ5SThUQzVUYmNzNU9Qd2EtM1RZRkk?oc=5"
         }
       ],
-      "query": "paludismo"
+      "query": "sida"
     },
     {
-      "id": "d6c0769cd559",
-      "title": "Obtiene Jalisco certificación como Estado Libre de Paludismo - Quadratin Jalisco",
-      "published": "2026-12-07T23:03:00+00:00",
-      "summary": "Obtiene Jalisco certificación como Estado Libre de Paludismo&nbsp;&nbsp;Quadratin Jalisco",
+      "id": "5c7d589dc87f",
+      "title": "Plural LGTBI conmemora el Día Mundial del Sida en Alcázar con la proyección de ‘Sidosa’ - ManchaInformación",
+      "published": "2026-12-08T05:24:47+00:00",
+      "summary": "Plural LGTBI conmemora el Día Mundial del Sida en Alcázar con la proyección de ‘Sidosa’&nbsp;&nbsp;ManchaInformación",
       "sources": [
         {
-          "name": "Quadratin Jalisco",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWk5OGhXcmwtTmJVd0p4ZTJIN25SNk9feHBQLWkwWU1rNUVreTBMbGRNSmUzQkNHY0VXUDVVaU1hUkVKNUhLdG82LXdnTzhQU1FLOUp0XzF4eVkycTlOSF8xakh4a1A5SVVrbGxBUkVoMVFnV2lZbmtjdVc1aDlDbVlkVWFLVS1VZ1NMVFRFREowLUV4NHo0RWJJLTZFcW1qZkE?oc=5"
+          "name": "ManchaInformación",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVAyelRfZDg0OWRJNWs0RnRHcnVqZ2ZtdnY3bWt5T2pWRTZ6UTJTYWM1bnV6QUpqeldCSGw4Z2dmQmpZakVwQWlvelpUcWVXWWRvdHV6bWZIMmN1al9FZXBNeWlxSC11ZVVTWWxjY283aHUtaW01Mk9iRnhHdzZlcl9aM2xEMzBYXzM3UGlOUEJlXzV6X3lSUEFVaHBSVWZUcUthRXBXTEZzelNtblpTSHZPQng0VW8?oc=5"
         }
       ],
-      "query": "paludismo"
+      "query": "sida"
     },
     {
-      "id": "39888fc997d0",
-      "title": "Yucatán logra certificación nacional por eliminar transmisión de paludismo - Reporte Indigo",
-      "published": "2026-12-07T18:51:57+00:00",
-      "summary": "Yucatán logra certificación nacional por eliminar transmisión de paludismo&nbsp;&nbsp;Reporte Indigo",
+      "id": "8f59d86adbed",
+      "title": "UABJO PARTICIPA EN CONMEMORACIÓN DEL DÍA MUNDIAL DEL SIDA - Uabjo",
+      "published": "2026-12-07T22:50:09+00:00",
+      "summary": "UABJO PARTICIPA EN CONMEMORACIÓN DEL DÍA MUNDIAL DEL SIDA&nbsp;&nbsp;Uabjo",
       "sources": [
         {
-          "name": "Reporte Indigo",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnVhREZXbVBwQlliWFJHZS1tUTZBX3pGQjdja2xrWjkxOTVfQnhEc2VzVmRocXc2QXVwc0xLYUlPLUYybGFBalp6cHllb0lMY3dmUTAtOHpTelVSb2dNNUNGelQ5TF81a3ZPVjlkSC0zWUFMRm9GX05QUGRPTmRuemkyMVA3dDNNNWVfcG42b3V2VFdyYzJ0VDliaWo0c1JmcmgzY3FhVGtQbm1JaUx6VTBkSWZybFBKT3FUc25Obm45eXFsMXZzSUpSX0E?oc=5"
+          "name": "Uabjo",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORnM0SUxtTnJ4T0JWcjY1LUdka0ZjaVhRRUdDVkpDd25IZ3NhOEZFN2FxOEpoQmM2enRIc3ZYYUVCVTZDT0J6MmwycjA5M3JsOHdUcTB2WFFiT2szZWd4TlBtZ3FKeXpPTDBoQ1FMdWw5dnZTLUk5WE1oLTFNdk1BUWxtUXA?oc=5"
         }
       ],
-      "query": "paludismo"
+      "query": "sida"
     },
     {
-      "id": "55f837d9d82b",
-      "title": "¡En alerta máxima! Chiapas cerrará 2026 con cinco emergencias sanitarias encima - El Sol de México",
-      "published": "2026-12-07T11:05:09+00:00",
-      "summary": "¡En alerta máxima! Chiapas cerrará 2026 con cinco emergencias sanitarias encima&nbsp;&nbsp;El Sol de México",
-      "sources": [
-        {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnd6ZjZGWlZyV1ZIMHRnSmU3WWxkZ2tjUzF1dU1vSURiTkI3TzJETmV2eFVvZGxzRl9ZSGFlakZwWkppQTlfVzJoUWpaVVVfRFg2ZWw1OFhaUzA3bnRGazVsVWpEZzgtTVkzZ29IYzExTFhDZGRYdjBvLWZNTDJfbWpReDNiVWl5dXFEekdmYWx4RFBRV3k1UGI4Wlpnc0pnODdZS1pPTEJsZ0k?oc=5"
-        }
-      ],
-      "query": "paludismo"
-    },
-    {
-      "id": "ec685ac9b4ab",
-      "title": "Autoridades federales certifican a Guanajuato como un estado libre de transmisiones de paludismo - Yahoo",
-      "published": "2026-12-06T16:50:34+00:00",
-      "summary": "Autoridades federales certifican a Guanajuato como un estado libre de transmisiones de paludismo&nbsp;&nbsp;Yahoo",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5"
-        }
-      ],
-      "query": "paludismo"
-    },
-    {
-      "id": "c6f1fa99b991",
-      "title": "Consolida Baja California años de trabajo en salud y logra certificación como entidad libre de paludismo - Uniradio Informa",
-      "published": "2026-12-05T09:00:00+00:00",
-      "summary": "Consolida Baja California años de trabajo en salud y logra certificación como entidad libre de paludismo&nbsp;&nbsp;Uniradio Informa",
-      "sources": [
-        {
-          "name": "Uniradio Informa",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlpLRVNEOG8tY1J0SmxGUVNRSGNKX1g1eEdnYVQwX2xOZkJ5NFFRd1J1X0hnTTZHSmhFeVpKUzJrczZrSVNLUEhULU1hYWhiZ2ttSFR3MlA4UC1jS1pCTEZkbm5rMnVhNzVZWEowd0FvMlU2X0d4MGNlRTRfNkIwWGdhc0M1bUUyV1EyYVFRNVJjSVBzbFk0ZkRQMnRIM1Y1VUJRRWhnNXFvTWo0amJaeEU5Tk9nRFJWQW1uaGVXSC14am9KZHBOTXJRT1NFYS1vOHo2WEpBMUdNRFZWdUNN?oc=5"
-        }
-      ],
-      "query": "paludismo"
-    },
-    {
-      "id": "a3271789be9b",
-      "title": "Hidalgo recibe certificación por 27 años sin transmisión autóctona de paludismo - Noticias - Énfasis",
-      "published": "2026-12-04T23:59:20+00:00",
-      "summary": "Hidalgo recibe certificación por 27 años sin transmisión autóctona de paludismo&nbsp;&nbsp;Noticias - Énfasis",
-      "sources": [
-        {
-          "name": "Noticias - Énfasis",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVS0zT2hZRmRaM2dYV01KMTFRRW9wQnZ3Y1VaSF9KRkcwcTJCWmxhX2xSX3JNZWc4U2lzNzh6Mmg2UllRSEdtQVFtVzNmaHc4LUpnb19ycngwbGZLVnlGOW94aXVBNzlVVlJ6aFhaaDJyUWFPeXVTN25UbklHZWt6ZWdTeUJmQnNrVXlZZ0Q3MjVXY2RaWGJPZ0ZnT0gwX0d1N0dKQzQ5UERsaW1ZZU1TRk80SDl4Zw?oc=5"
-        }
-      ],
-      "query": "paludismo"
-    },
-    {
-      "id": "83cfeb4a7f46",
-      "title": "Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo - Diario Noti7",
-      "published": "2026-12-04T19:14:26+00:00",
-      "summary": "Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo&nbsp;&nbsp;Diario Noti7",
-      "sources": [
-        {
-          "name": "Diario Noti7",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5"
-        }
-      ],
-      "query": "paludismo"
-    },
-    {
-      "id": "5205095853c7",
-      "title": "Sebastião Salgado en Bassano del Grappa: 166 copias y cincuenta años de mirada - Foro3D",
-      "published": "2026-12-09T10:00:00+00:00",
-      "summary": "Sebastião Salgado en Bassano del Grappa: 166 copias y cincuenta años de mirada&nbsp;&nbsp;Foro3D",
-      "sources": [
-        {
-          "name": "Foro3D",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdWNwdm81eURnNVZpNEhKZW1wVWo2Yk5IS0Y3a3k2b3doSG9EU2JnRlBaU0VOam55VDdrNGZwOTNWdGhGdnJPbHNWalVGZTRJNGtaR1JTaUhwbnRjM1Q2U1ZTLWdMb2xTWlhjYWZGT0FEVHJWUUt6WWFtSF8tTDBUSlhYOHpFby1Pd1hVYUljNEl2WDJhZUR5WVNQT0o4VUhHT0lzSGVfZUVGc3Ff?oc=5"
-        }
-      ],
-      "query": "pelada"
-    },
-    {
-      "id": "d31d447684b6",
-      "title": "El exjugador de Rosario Central que reemplazará al Polaco y se enfrentará a Brian Sarmiento en Párense de Manos IV - TN",
-      "published": "2026-12-09T02:25:00+00:00",
-      "summary": "El exjugador de Rosario Central que reemplazará al Polaco y se enfrentará a Brian Sarmiento en Párense de Manos IV&nbsp;&nbsp;TN",
-      "sources": [
-        {
-          "name": "TN",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSHBGZERYbTRVWEpLcjNFV3hsVFExX2xqUmdQV1hSbzZKQm1OV3ZKWk1nVUlrZ1huU19MbWl2TmE4LXBib09IeHc2WHpHMURRbVA0MVdWWTAzejJtSG4wUFBOblRQSkdPVHZnZTJuMVZmcDNObjFROGpyV0ZTWnlIQlUtVVpHeHh5Ty1kMVJEYnFsVTlUSHdlbkJNVFNtQTNXbUFjLVFjODE1cFJfYWFFNjYzd3h0YzdxZDNFWWtLZFVKc2F3cGVER2F5NDU4UmdDdjNTMmJJSVdmRW5qMTF0TDZyTlgxQS1FY2lSaW9Sa1U1RkdOWGlaRzExUdIBjwJBVV95cUxOVGdYdC12Zjg0UWlnMEMwSTlPd2xWbURlUXdOaVNtcmdSQTVNTk5ha295Yl9NVGZ0VnpTTXhfYUtFaVpnZkluZnhmMTR1YWFmbWhaYm1YY2hNNnNKaFRZaGJzX3VyT2p0ZktvQTdZemVlbG5RNkEya1dVakFfRGNTNzh5aVNNcmZrZjg5cE5tN013aGpfZmQxXzdVZ3VCQXNtT2dGSHU1VzJxTjhKT3g0MUlseGw0Y2g0aVBYdXpyd3VpRHJJOTdERVBDdFE1bnFJX3JNTW1WUlAya1RDN29vbVJ2T2NCV3JSNVFhTUU2RGJNWklQNTY2eHBJZlN5OGk5VThZSlVveWRDcmx4SG1j?oc=5"
-        }
-      ],
-      "query": "pelada"
-    },
-    {
-      "id": "ac3741ccbbcb",
-      "title": "Obras en Los Prietos beneficiarán a alrededor de nueve comunidades de la zona poniente de Salamanca - El Sol de México",
-      "published": "2026-12-08T20:41:40+00:00",
-      "summary": "Obras en Los Prietos beneficiarán a alrededor de nueve comunidades de la zona poniente de Salamanca&nbsp;&nbsp;El Sol de México",
-      "sources": [
-        {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQTIwRTYxYVg0VjAzeV9ERm4xOGtKLWlUMmZkRnNuWUcyMGNMYWlJcWJTWGR6MEdlQ0Q5WTJjcXByWWFURlhCZWdaT2ZtUUpWRU5qVEZ5ZWREa2pZb1V3VmtfOXJyRTU0YnNTZXFLdzlISzY2MVhIcmo2dURhWXFDVzcxU21GSmtqb3BBT2haTUtINTlzbEotamktTDlRNDUtcHB1WHRWQkFkSnM5YXlUM2djNUNyV0pNazV1Zk1LYzEyYURIbWpOMmhaWXBVX0dOZkVIeU1ITXg4di1CcFM0WU5RX1g?oc=5"
-        }
-      ],
-      "query": "pelada"
-    },
-    {
-      "id": "889b7f18a218",
-      "title": "Turcón organiza una ruta de senderismo de cinco kilómetros por Marzagán - Telde Actualidad",
-      "published": "2026-12-08T07:22:20+00:00",
-      "summary": "Turcón organiza una ruta de senderismo de cinco kilómetros por Marzagán&nbsp;&nbsp;Telde Actualidad",
+      "id": "7b990126e510",
+      "title": "VIH y sida: el estigma que todavía no hemos conseguido vencer - Telde Actualidad",
+      "published": "2026-12-07T19:12:49+00:00",
+      "summary": "VIH y sida: el estigma que todavía no hemos conseguido vencer&nbsp;&nbsp;Telde Actualidad",
       "sources": [
         {
           "name": "Telde Actualidad",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemhtbFVKSUZxeHE4WWg2OHhYbTJ3bjkxbjdMSkRIel9oVS1Hc1ltRmVFSXdpVkZ3OFp1RXE4TVVyMnF5R1otX19KR05IQ21YTXZ3WHJlTzNaa0kyeXc5VEE3MFd6bERXZUF4cG1HVmJLTFo3YmRhMEotQlhKTGNtdno3eHdiODdQNm9vcnk0Y3JmaEV6NmFnTWhUUEM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDRuVDVXZVZOTUo3Z3hjeTdqLWtiZU1hZE53MXNQQ2pJaVZ3NkM4S3cyVXg4LXN5TUR0ZXlJVy1BbWIwM1pWOWdheVFnMXdkU09KZlBNb2hCSFdSamc3NmtQVlQ3ZFlRTnk3aHd4SHZuRS0wbkcyUnNCWlgtMU5icC14V29SSG15RkZB?oc=5"
         }
       ],
-      "query": "pelada"
+      "query": "sida"
     },
     {
-      "id": "2e35e8e99f20",
-      "title": "Adriana Barrientos destapa cruel actitud de Joche Bibbó en su peor momento y expone inéditos mensajes en vivo - ADN Radio",
-      "published": "2026-12-06T00:32:51+00:00",
-      "summary": "Adriana Barrientos destapa cruel actitud de Joche Bibbó en su peor momento y expone inéditos mensajes en vivo&nbsp;&nbsp;ADN Radio",
-      "sources": [
-        {
-          "name": "ADN Radio",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcFBKWGFNWU5NRmYyTThsTW1IWkdlbEJscEFTamh1aTNxSUVRRzh5c09ERk5OdkhSdUJic0VpaFZNakx2QzlhUllxRUJFWEhmbWdLeVhGV2RwSVJ5SW9aeDdKZ1lQeTVfZTJudEtLd25aVjZ0d3VSS25GaHVIamlRVUtjbUUzckhvaXhOckgzWENpcDZCTlpWeVRtU3R3aHEzRGxsZFA2TzFuZW02Y1c3aHpqd2F5N19WLXlhZmJESzR2NTVwaG84X3FDRjI1TmJOVWgxb0NtUW5hZ0dUR3fSAfIBQVVfeXFMUEgzejNjaHN0UVF6aDdXUWJwaU1BYnpaLXQ1MDRkUXdSQzF3RGtMNFBKbVVnMXR4YXJTcXBPQ0pxS2FPOGFBN3puc1FVZ1J2cERJOTFiZmlUMGxYMFduRnhGbnhFcGJ3OThwQUJxMWdKN3hfWTk3ZkxjNVFuRGRjUW9LNFZLUjFZZ1BQajRtRzNmbHdNY1N1TDFIaEpWQVVybURSTHRiYy00bnhsT3dKTnN6dHQwb2tJTDN6NzJyUm1RVW9lV09RQnBTTGlSRXhGRV9FNHk4YnY2M01uY3FMNWNnMy16U1pFb0lyb0ZQcWdGbmc?oc=5"
-        }
-      ],
-      "query": "pelada"
-    },
-    {
-      "id": "4d134d343ad7",
-      "title": "Desconocido pereció electrocutado bajo el piso de tambo de una vivienda en Bilwi, Caribe Norte - La Nueva Radio YA",
-      "published": "2026-12-05T16:49:18+00:00",
-      "summary": "Desconocido pereció electrocutado bajo el piso de tambo de una vivienda en Bilwi, Caribe Norte&nbsp;&nbsp;La Nueva Radio YA",
-      "sources": [
-        {
-          "name": "La Nueva Radio YA",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNUhLa0ZXZVFiYzlhd2dYLWNKVGVUSEpJSlNJcllsTFNOVmJEeDZSd3hScHEtcnU3LTZkN0VxaDVSSnI1bkVuNmhMNGFROUd3TjJOaV9LbUhiaEVTTU13ODBGU0VkYlBDZ041U09vaUxkX2JqaEhzTE1fbWtKZVF1UWpkMlRORV9PdHoxdkhZVGcwTzZCbEtNUnpvZmJScGJUeEZJZEk1ekpWUkRZSldQU09QdzktaW5FakJEVW92N0Rta2Niamxv?oc=5"
-        }
-      ],
-      "query": "pelada"
-    },
-    {
-      "id": "8b419679d15f",
-      "title": "Volvió a las sierras de Córdoba tras 18 años de viaje y convirtió una montaña inhóspita en una reserva natural con 4.000 árboles nativos, huerta y viñedos - El Destape",
-      "published": "2026-12-03T11:03:54+00:00",
-      "summary": "Volvió a las sierras de Córdoba tras 18 años de viaje y convirtió una montaña inhóspita en una reserva natural con 4.000 árboles nativos, huerta y viñedos&nbsp;&nbsp;El Destape",
-      "sources": [
-        {
-          "name": "El Destape",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPX1lfWjB0ZWVfN1JvX1k4YjllM0VQSHc1bXVTYkVvSXhoRVVuTnUzOGVmR013TlQwcnd0WGNHWGluSWhLdHhaRmtGRTZJanRNZmJuUVhyLXUwMlhIeDVCZVZ5QUM1WW1FMGZWQVdkRFcwUUd0VFJ3UWlSTFY4STJULVBLUmkzT3BOUHRYdktORmhmOEtZYzhCbFFLLXV3VU5yT0Nza2I0Nng5RktZZXJmNkxLX3hHQWFKbkF5dnNKRWg1aERYNmRKT1lZX2xJRWRVLWFhRFVuMjVQQ1ZkY2tWQTRHcnp5WGJPTmpraFdOZHJFZ0dHSldUMlU5WdIBjwJBVV95cUxOalFvODZ3eWdsSUdjelVvNllOdWgxdm55MkpIQUdHdHJTTW9ZUjltMGJVRl8yM0NzcWVoM1FHelFtMFJmbVFGeEtmUUV6M0RzdE1kYV94ellvWmoxcFNUbVlORWxFY2tfNWpaaGp4ZDVGZUJvOGd0enRTU284S1RJd3oxVnZNTFpTRHBtSThXdDAzSnUxdHluOVdNRTFNbWg3TzZtbU1hc2lGT2RCV1JTUk1aV0NTa3pCVWlqQ3EtakJiNWR6R2stY1ItOGRmUmY5M083S1EySGRaM0w5Wl9uMDY3U1gxdEdwaEcwZXdhV0swRXhrTVpoZnp1d0o1cXJuM181QlRVTG1ES3oydUhv?oc=5"
-        }
-      ],
-      "query": "pelada"
-    },
-    {
-      "id": "3c58dbd952c3",
-      "title": "Los geólogos no tienen explicación: una de las minas de cielo abierto más grande del mundo podría reabrir m... - OkDiario",
-      "published": "2026-12-02T19:22:00+00:00",
-      "summary": "Los geólogos no tienen explicación: una de las minas de cielo abierto más grande del mundo podría reabrir m...&nbsp;&nbsp;OkDiario",
-      "sources": [
-        {
-          "name": "OkDiario",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVV9tTHk5SG5aNXpUWVpxNDdRVWFUazNkemV4REJ5LUIxd1VtWlpfeGo4OEpId0pSX2VpbnhWTHpWWTdpaWxwTTJqNzk5MVpBUkpscGxUOWdCcmxZVHFHaFdZWWlLdDRndTVjT29mRjNSbkpMSUZPNWpqMk4xel8wRTBGQVhJRk8tY0VOLWluQ21iTnZOY2RjRmZZeE9qbkVOOGJBbXo4c1habkppVk1ZTnB1TzZmZHlLdGFVVVhSaTZLX0RoVi0wVjk3YXluM0JM0gHWAUFVX3lxTFAtb293VDBsb0tQZC1rMXBieWstek42M3RNWHpJdUJEQ0djTmJFTnZQUW1iVU1kSFlRUjY5b0ZCZmRmM1RDS3owVG5DaE1Sbl9GallhUlRxTGdhUktnV1BPLUZlMklRV2FyN1Vsb2FoeWxlUHBxVW9jblhoRWt1dTdVZTFtYzV0M0lZUzJ6cDhuZEJ5V2NqZ1hxNC1sZV9rcTJUV04zNjA4T0dXdjQwdkhFM1c5ZGpfS1lJbFpHRlBsTUNlQUVSbGVUWFhhYlNxN2pfWGZyU3c?oc=5"
-        }
-      ],
-      "query": "pelada"
-    },
-    {
-      "id": "f936b6d37df1",
-      "title": "El video viral de la aparición del arquero de River Santiago Beltrán en los festejos por la graduación de un amigo - Infobae",
-      "published": "2026-12-02T16:19:00+00:00",
-      "summary": "El video viral de la aparición del arquero de River Santiago Beltrán en los festejos por la graduación de un amigo&nbsp;&nbsp;Infobae",
+      "id": "5e47fa16adfc",
+      "title": "La detección temprana es el “eslabón perdido” de la lucha contra VIH: existen tratamientos eficaces, pero faltan testeos - Infobae",
+      "published": "2026-12-07T18:16:00+00:00",
+      "summary": "La detección temprana es el “eslabón perdido” de la lucha contra VIH: existen tratamientos eficaces, pero faltan testeos&nbsp;&nbsp;Infobae",
       "sources": [
         {
           "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSXdxSTd5ZzFaM3pfRndTUFpmc0J6azdXN0x6czU0Z21LWl9mRkk0ZFZqNGtkOGdjMkljS0cyUUpXUnVSSjg1UWxHOVF1TzI5eVNua1l5SGJabFoxblAwTG84NkR1VzJuZ3otOEhhXzNpTXZkOVlMVFB4ZTdWV3RfQTdySkY3c053TnFtUU5Jejh0LTJ4cmlXV3RTblBMc2V3a09fUk4yMjVBem9obDFJaEhLVmp6Y3NOT1BydjJVamtub3Y5eTNDcEt6cjZ3WV9VbjJEQlhmM2tlajJROG9qaHVEUGVia3IwV1hpNW1rRDfSAYsCQVVfeXFMTWJyUy1OX29pZTBIZUxDbEJDRnFzSGRyOGl4STc3aXdBeEVFenVaUWtVQmd5WUJwakRmcUNBb3huS3ZUckZxZjZvZ2hiT3ZtSHhMWVg3MzN2QWg4N1hQb3VFaW8ySWlBSEtUZkFlQ3R3UWpneTV6T1RWR3F1R1VTc2ZJN1AyRkVvR3Fua3BKQWc1ZS0xNlkwaTQ1eUtiMTdIbmh3dXRPVnVranNUVk9rc3pWU0ctLXgxbmI1NHRVVkMwT0dWR2p1VjNGNFlkOGZ6S1RJREk4eTZYcUV3NmcxRHlWV2wycFJSeVp5Qk9MNFZ2RWdvOXNHeUZoVGdYMzg3ZlhxbXE5VTRkaGo4?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdHJFcXJTRDNabWk3LUZYc2hYczQ5OW9ReldhalBzNkpsM2FJdnZQVi1ZT3JteGNRSnV6U2ZQdWNCZHBTd0hNLUotdGhTcjVRRGx4UVNXZm1hLS1CY1daVVY2V1RqdUhuRXhSaDdJZmdMZWlubjJTSF9aaTZuTVZGYkFSby1SeFdfTXQ2R25ZWnJNWDJSSlNFWnpMSHZSbm0xWGpPak1wOWNWTFBSQnh0VEVoTnFOSDliUXJmd0lMeW5BMWlLMDhtTGVFa0tKQXc1a1pLVnB3LWg4LU5QbzNfV1pNMDJ2eFpvcF9Na213c9IBigJBVV95cUxNM2dMbzF0Ny1uTzRwVUYzZkU1V2NvTkZBWGJmc2tHclJicEtsX3NyUW84ejd6SThIM1dXX19ZNmdvdjRtSFhIRkM4UTNYdTB4NTRuUG9xZFBzLW1wb0pJSTFmdXQxRDNTaUdtdklnY3dnbGo0X2MzV1YtdDY5MUF2S3kxcXp2WHRYM01JTmQ5Y2hzb09LNllpSGUxTUZXZmtSM0xfUy05cVYzRnR0enVXQ2ctbGM2RElSUkJyLWw1YUtXTm9lVlJpUFgxTXFtbUVtMnkxbVRsNlRYOE13LWpxMmJSbWNtOG9iVzNKbWNtZjZCZnlwcTFFb2pnNlVLeTdIVk9sZ1NNbFk4dw?oc=5"
         }
       ],
-      "query": "pelada"
+      "query": "sida"
     },
     {
-      "id": "3b2672a871be",
-      "title": "ECLIPSE: La enorme diferencia entre el 99,9% de totalidad y el 100% es de la noche al día - elDiario.es",
-      "published": "2026-12-08T13:40:01+00:00",
-      "summary": "ECLIPSE: La enorme diferencia entre el 99,9% de totalidad y el 100% es de la noche al día&nbsp;&nbsp;elDiario.es",
+      "id": "2e9ac02e2eed",
+      "title": "Mercado de alergias y sinusitis hasta 2035: la demanda se acelera con el cuidado durante todo el año y los formatos premium - Noticias y Estadísticas - IndexBox",
+      "published": "2026-12-08T22:31:05+00:00",
+      "summary": "Mercado de alergias y sinusitis hasta 2035: la demanda se acelera con el cuidado durante todo el año y los formatos premium - Noticias y Estadísticas&nbsp;&nbsp;IndexBox",
       "sources": [
         {
-          "name": "elDiario.es",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPak9Zc2V3VEhkQV9zQTVvZGFFTGF4c0VLOVVheHNWMmQ4eDZWNUtTdTd0cEVWd19qRWpzeUZPTk0yNlhQZ0dDTDEyNm1nY0h2Q3Yxa053NTI2MVFwYnpYN1hCY094ZmpSMkZDV1VUdlh4aEh4UWsycFVZanNzeUo5QmlYUnB4UHU0YkwxWlhRR3VvMlBySFNBR19OR2VJWVRLOVRFRWRqRmM3ZTdqb0U4VkNDdVoxN1AyTl9QSnFsNTR0MG5rcFRnYW1YWVpCNXRh?oc=5"
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQlZ0YndBNzBfdUJmVkVvQlJGOVFFOHZUOWNVMHNKWTlzdzZLN0hOZjEzWlZlUXRxSEJibVZfSzBNdUZMT1l3ZUMwVHhmNDV1VEllT3ZiTkdUVkg3R3poWFFCaVBpTHJib3JFT2lrMjh2SGVTYmJGdnlRNVE1cG9ERmowV2kwX3FyTndTbnBTM1MwVFpBVkMzd2VsVGV6b1FvZ1lNOUkteFZWNVR0cU5BWDRtdG9WVU8zajQ0bENhNnIzLVl1RXR2UzY5UmJpLWNCanJrYklYTzZDazBWb1VGYg?oc=5"
         }
       ],
-      "query": "piedras en el riñón"
+      "query": "sinusitis crónica"
     },
     {
-      "id": "300bebc1fd6b",
-      "title": "La bebida matutina que parece saludable pero puede dañar los riñones después de los 60 - Infobae",
-      "published": "2026-12-03T03:11:00+00:00",
-      "summary": "La bebida matutina que parece saludable pero puede dañar los riñones después de los 60&nbsp;&nbsp;Infobae",
+      "id": "b6dfdc4bae81",
+      "title": "Mercado mundial de dispositivos de dilatación sinusal: tamaño, tendencias y previsiones hasta 2035 - IndexBox",
+      "published": "2026-12-07T21:26:08+00:00",
+      "summary": "Mercado mundial de dispositivos de dilatación sinusal: tamaño, tendencias y previsiones hasta 2035&nbsp;&nbsp;IndexBox",
       "sources": [
         {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX0RncUxxUHUzNnRDc05wYWdzaVpyYy13dFNEU1V6a0ZJb1Q1aFZOeHNTcmVCVjRCc2RoSFhkRUpqYWZpbGo5VlVxR1FFQkg0NjJ5NUUxQ1gwbGtRVmhHMmVFMUtlckVkQ2kwdHhZWFBlelN3TERrU1lWXzZSWnBfb1hENHdfN3VQOHZhYjRIOXlLVm9xWWtnVDN3X2U4NWY2RXYzNWtqTmFMU1RHN2UyUE0wZHp1OGJ1V1JEQTZ0S0hXZ0dFbDMtbWFwN3ZwdjljUjZtRFAyONIB8gFBVV95cUxNX1lWRWlIQzNnOTlsYkR1bjJjSVdRRXhfc1dUTV9veGZoQm12TmZweG5sRUZ4NThYRGJ4Y1N6ZHlwTV96X1pQWGdBdnh2SEZ5MGd2VDlJMmZQVHQyY1FBY1JnVzlVMzJMWjNmazdzU05tQzFZWUczdnZEX01JcXpoRHVBQ3hGMVoyUUJybDVzWlI5NS1rdG1uaVFQRlZmSHNtdGNOdlVpS3dmbUpITGtTeUxNRkVNd3dQeTRkSmxXcHliQ0JYSmx6Z01tVmJTR1RYc1Q3R1pqZV9pZkdGbzdOMF82Z1NPaVJfNFAyc3FJblNwZw?oc=5"
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdUZXM3dtWHRRVHV2ZVlGVllnZlVETFRRd3MyR1BjQmFzRWNlalZBSUxFUVRLcjFHWTVyUFNvLXdreVJJaGM1WVFpYWgweV85SkNlVnkwTl8zem5PMzRYdWpjUHc0cUgwS1BWOEJ0WmFkeGtSYllnNjY3Ukt3UnF1eFJpUVB3eWMzcEdqdDBhTExkVTZPWlRuOEpiZlJCSEpicjg3V0NKTENvLU9WZ0lHdG5pWTU3SGZBYUp0d3Y4R1hnMXlTRHFkQVUtZ3hNZjJwdW1vV0lqVFpIbHJqekIyRw?oc=5"
         }
       ],
-      "query": "piedras en el riñón"
+      "query": "sinusitis crónica"
+    },
+    {
+      "id": "e8920c5036d8",
+      "title": "Sinusitis aguda o crónica: cuándo evitar antibióticos y qué señales de alarma exigen ir al médico - Medicina y Salud Pública",
+      "published": "2026-12-06T00:00:00+00:00",
+      "summary": "Sinusitis aguda o crónica: cuándo evitar antibióticos y qué señales de alarma exigen ir al médico&nbsp;&nbsp;Medicina y Salud Pública",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU3hUb3QzS3ktVktHcUlPbzN6X1FQZUZyVmxkUGx1d1hjeU5PbVBlZ0JTV1lEU2tkY3BuRDhZeHZ4SVA0T2p6UHB3Y2xXbGxTdTJBdURHWXBhTlRBejRNcWw4MlpyUV84TURVOHRPdWhpb20xalp5YVgzZW9sRXlrUGFJbXQ2V2lLWnJ0dWtIYnFZMEpuaUE4eGhiSjdaVTJIQ1RBdnV3a09leEExeVhyODZobkJZSlNPYWxkRDFIX29Sc0VfNGs1UVI5Q29BQWNxSVYxcUFwbS1hRDd4RE5wXzg4RF9qUTV2VmtzazFjU3VRcnVNS0V1WEJB0gH_AUFVX3lxTE1yWVFMeldaX2xJeWxYSWNEVVJqcWFUTkZqc2JjMGwwd2I1eTBMVUF2MHlRajFCSkdkS1VOeFo0WDhyMVRGY0dULUFpN01mekJvNkkyQjhSM2MyTXMxcUxXTkcyUmxaUDcweWpVNk9pTFR2ZFFaQ1QzUmdTVHpETkxpQ00yekI1WDFmTHVCQ0hfUEtxallpem5QRFA2bWRxbEtWUGd3YWNxNTR1MWRXbklsVVlBemYyOHdmSFpZU1hrLXFKTjlWalJWcVVFNTYzRUJYZnFiM1JBVXkwMERpVmhNdmFaZFdzTHpla1QtbDNLX3pMRTNfQXF5bkZoX3Baaw?oc=5"
+        }
+      ],
+      "query": "sinusitis crónica"
+    },
+    {
+      "id": "36f9cc4eaa77",
+      "title": "La contaminación atmosférica está aumentando la presión sobre el sistema sanitario. - Vietnam.vn",
+      "published": "2026-12-05T13:57:16+00:00",
+      "summary": "La contaminación atmosférica está aumentando la presión sobre el sistema sanitario.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnhuSS1RUERZdGxnLURjU0tERUpiQTNtWGNFTnMxQWpENzRNRGF5UVFkQU9fMjJuMlIybFhreEw2c2tfb1M3Y0xkcUxfMHEtMEo2d29XM3REX3g3eG5JQkxEcXpTSVZabFVmRFFCR2ZyV1o0bHpBZHVRcFB5dkZUcFphdw?oc=5"
+        }
+      ],
+      "query": "sinusitis crónica"
+    },
+    {
+      "id": "03ae1b7d92a4",
+      "title": "Tome medidas proactivas para prevenir enfermedades durante los días de contaminación del aire. - Vietnam.vn",
+      "published": "2026-12-05T06:03:23+00:00",
+      "summary": "Tome medidas proactivas para prevenir enfermedades durante los días de contaminación del aire.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY3AyQU5TSTV6c0xPU1NHMzZaQm5nSzdVejBOZmw1Y0RfVEFNZC14OHZJaFBGZVdEVzJ6SC1XMjZFNHR4clphQXkzb1QxQkV1NFR6SFQ0X2ZJUGR1bGFMYXgzeFVLUXRGQ2k4V0dGWDBDTXpIZE40d0hwMzZwVFhBQ2xteERWbDA?oc=5"
+        }
+      ],
+      "query": "sinusitis crónica"
+    },
+    {
+      "id": "a8c64b5dc804",
+      "title": "Faes asienta las bases para su proyección - CapitalMadrid",
+      "published": "2026-12-05T04:10:38+00:00",
+      "summary": "Faes asienta las bases para su proyección&nbsp;&nbsp;CapitalMadrid",
+      "sources": [
+        {
+          "name": "CapitalMadrid",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOUNReGJodE1zUThyQ0pvdnM0UzlyM2VEUjl4MEp1dVRHNXlHekhHX2tiRmJsN25ScF93YU14d2ctTndkNW44QXhSSmdTbEVUVjZHWTI1Q0NUY3RjNFo0QVFZZHBxYWRuRDVEU1FXR2NwWG9oZW5GRmNVdUs0SWZORDRsMlBDNXFtN1Rvak1tUlR3VGl4NURF?oc=5"
+        }
+      ],
+      "query": "soriasis"
+    },
+    {
+      "id": "61337b041698",
+      "title": "La San Silvestre Mostoleña celebrará su XXXII edición con cinco carreras, un kilo de alimentos por inscripción y meta en la Plaza del Ayuntamiento - Móstoles Diario",
+      "published": "2026-12-07T08:02:00+00:00",
+      "summary": "La San Silvestre Mostoleña celebrará su XXXII edición con cinco carreras, un kilo de alimentos por inscripción y meta en la Plaza del Ayuntamiento&nbsp;&nbsp;Móstoles Diario",
+      "sources": [
+        {
+          "name": "Móstoles Diario",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORXVPYy1sVGZGNUMtdXl2WmRJOW9CbDRYVGFWX3BjLUZNaTZjUzJVQm9wY1Y3c1h4aUJrRDVTYWlIOTl4ODFnTW1BZE81Mk9fMzVZMlRKZ1hrLXBFbEx5X3hOVWJRaTFOZmxwdGU2d1Y1NmRKdUF0T0xLckJDdlNCUlp3MDlZVnByam9ZOGxqVjhOUGJMdHh1V195OS12VnBzckQ5bkNuQ3BZWVZSWm8zRWcxV3JJNXIyWTF4Sk5ydXh4R1BWdlIzX1U4RzVBRzI1U1hnc0IyazdEWHRYc0JDZXdZc3dHS0JLVTF4dEtaaVdreW9zYk5jZ2tBSjlCLVcwa2E4?oc=5"
+        }
+      ],
+      "query": "síndrome de Phelan-McDermid"
+    },
+    {
+      "id": "f9c2d61fc4bc",
+      "title": "ice4city León abre su tercera temporada y vuelve a llevar los deportes de hielo al corazón de la ciudad - Real Federación Española Deportes de Hielo",
+      "published": "2026-12-02T17:08:00+00:00",
+      "summary": "ice4city León abre su tercera temporada y vuelve a llevar los deportes de hielo al corazón de la ciudad&nbsp;&nbsp;Real Federación Española Deportes de Hielo",
+      "sources": [
+        {
+          "name": "Real Federación Española Deportes de Hielo",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNamdMRHdkbjlTZmJ2dGd0R05DWFI2cksybkFCUk5kbk9sZDZ4RHJqTi04ZldxYUtfZTBwRzQ3TFp6c25HSmRibVdLTF9LMUM2UGMwOU4zZ0hScmFSemdZS1VzZnpFZXpoSUQzTTc5ZEhQYmNGMW9jNzhtUFU1eWI3eEtkaU5LQzN4ejdvSWVjMnl5enBZMzBwWXExcDd6dW9SVzFqbjRPVzFJQWhBQmNBcmpNc053NzdubU5fSWhmSzNhQzQ?oc=5"
+        }
+      ],
+      "query": "síndrome de Phelan-McDermid"
+    },
+    {
+      "id": "3523cf7b7258",
+      "title": "Defectos del corazón son los más comunes en Puerto Rico entre neonatos - NotiCel",
+      "published": "2026-12-08T10:57:40+00:00",
+      "summary": "Defectos del corazón son los más comunes en Puerto Rico entre neonatos&nbsp;&nbsp;NotiCel",
+      "sources": [
+        {
+          "name": "NotiCel",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcTBHTzZHU09keG16NjV0dEdNX2M1QThaTk83LU9HZmZjaGRLSDlTc1prTlRhT0JsRE5XYWhpQVktYjBsYWRZZ0luTDVzTHBPYXpPLXdnX29uWmozYjd4dElLakJLdGFHekFIX2NtajdEckRYNjZWRU5HcE90SW9YY0IzRWRCU3ZNX0pRY2hNVk42aUlMMTVGakhUaU84dHVJQ1BIcDRKSy1uVmRMVkhCbmJ3?oc=5"
+        }
+      ],
+      "query": "síndrome de Turner"
+    },
+    {
+      "id": "497236fb6459",
+      "title": "Liga contra el Cáncer en Bogotá y Cancerológico de Nariño cerraron por deudas de EPS: pacientes sin quimios - Noticias RCN",
+      "published": "2026-12-06T11:17:25+00:00",
+      "summary": "Liga contra el Cáncer en Bogotá y Cancerológico de Nariño cerraron por deudas de EPS: pacientes sin quimios&nbsp;&nbsp;Noticias RCN",
+      "sources": [
+        {
+          "name": "Noticias RCN",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLS1yeWFuUVVhM0hjWDkzdnMwRmNSdURUaUxfUmg4NkFBeEpLbnkzY0s2VGNQb2F1UzRuVEl5aWNXa1lDQlNVX0FicHozNUtIWGxpQUozUXdYbGRNbG16ZGJieUdDTGp3dUU4LTBHZlk3VDN4S0JvX2lvVHRmU3RYeEpkRFJ0eFRyeFM0R2NKaXlkWGlpbFd2a05GRmNkWW5qZ2NMX2NqcXZXa0l6UUcwUVVWSVVWeldkajBzWG81dmRoT01qU3E5cVJLUHNfb194WWhTbW1zLTVtMC10RWx5emxjYXNZUdIB5gFBVV95cUxPcGdqem5OMWFXa1BsOHdjMVRrODY3ZkVtSkVUWTZoamZDZ2gzZGhneVZIR2VCX3d1REZPOVZKa3BiQ3dCV1pKTy1mTzlXNGRyRkJXZWtOTEk1blFUMUd4R0NNQjh3eWFXbUEzcHZodm12TXNBTThocWVOeDFjV3R3TjFBc2diRWY0UXhMeGJBcWZzamdhS1JqdnFXOFBIWTMyNGlYUWZfTmhuajhpNXNtUGV1NG5aTGc2dXM1VHFrblFTM2RGb1llQ1dGdk5JWmlhVDlhZzJHcE5CX3R3SmNfUFZxRnNLZw?oc=5"
+        }
+      ],
+      "query": "síndrome de Turner"
+    },
+    {
+      "id": "408cf6940835",
+      "title": "Problemas de tiroides en niños: qué señales vigilar en su crecimiento, peso y rendimiento escolar - Medicina y Salud Pública",
+      "published": "2026-12-06T03:00:00+00:00",
+      "summary": "Problemas de tiroides en niños: qué señales vigilar en su crecimiento, peso y rendimiento escolar&nbsp;&nbsp;Medicina y Salud Pública",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlB4aFdZR1FsV0g3SXNVSGFwVkFOeTNlT1J4dnc4eFVhNWNhN2NUZzJMRGtMM3lpN3loM2xlQ2cyQzVpWGdxNzdYT2RESVBJZkI0WGdqbzR6cWJuT1hTVzIxaGZYSWNHTHMtSTBrNDZJbi1Sc3ZjOXpmZFBXbnFpbFVmczR4N3NJUkpRcVhCNE9DN2FFRjhQZ01WQk5IMnlSV3BRdUstb3poSEpyVVh1bnNZdTBzZW54dXRxVnIzWEhEaWE3SEtpdGhVMUlRTHU2UmMySmxkSnB5NG9HdHZJZjZEc1FORHlaZC1vVEFPNmrSAfYBQVVfeXFMTTZKMVNBMktvNWdDNER6ZU0yZjUtdjRqSmw1U0Z2dGFrb3ZIVjNnMF81TWZnVXc4bHg0dE9WVnI0RkViYk4zUmQ3N0tac1gzdk9Sd0IwazAtVk5xZkF6QnJQZTJ2V1ZxdmVtTUlROTVXNGxMS0pXWnQ0LTZGcmRHZHAzLTRoYXpaQll6czdJX1lBemRoRlJsdXF0LUFWekFpOUlUamt6QkY3VHR4ZEt4Tlo2T3ZpOGZGZk5fa2lzNXRFeTJqRDZiWHE2bGhkNkI5dm5lSzluSlJtVVNKdzBGQXpDWFg1MzhLdzVWNjhQaThuSVBVREFB?oc=5"
+        }
+      ],
+      "query": "síndrome de Turner"
+    },
+    {
+      "id": "b993181f3115",
+      "title": "13:50H | 09 DICIEMBRE 2026 | MEDIODÍA COPE EN SALAMANCA - COPE",
+      "published": "2026-12-09T13:08:31+00:00",
+      "summary": "13:50H | 09 DICIEMBRE 2026 | MEDIODÍA COPE EN SALAMANCA&nbsp;&nbsp;COPE",
+      "sources": [
+        {
+          "name": "COPE",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlJhTkgtNWplZXhXQlRxcXpJUml5Nl84RnNMbnhYekpJam52QU42bzBLa0x5cnd3UlpWZ2ZSSmZjaUZaVWlKdEVpcFA2V2ZlWDJ3aGpzSUVCcm5uQTdRMEZ3Y01kamVIT3U1a0RQNGJUZ3ljeVF6dXAzalBtMlFnLWtaRkE5dVBGSTZtXzZPbk5Lb09mSG42U2ltbkQ1d2pZZVZDdEVwVExNX2lNVW9ZWWlRcGF4aW91TV9BT2FOM0ZvTFZTMFBiT3RHaFplZWtfaERqTDdQaVE0TVFpa0xOWkZQRUg2QVVEVnJsNnB5QUpPSFZzbHfSAfsBQVVfeXFMTzhHeVlEZlNVeUVJT0ZJTHRPWUJwQTA0NVJEeElxV2ZCNnRmM3B4QVFBVnJIbmY0TzVkN180TmJTZXdoMjFrRm9tX3VES3B4T0lGSGs3SWVlUnlQZndpbzNZQVk2QURlWmhHUGZvaHJEZDRpWHBFcERMVVVvaXZaV1VRaEZnZkNxeDB4Wmt4N1BBS1Nxa21oVkFpOGFHTVZoV2ZRQ0NLUXlTdnFaSTRjc2xDRGl3aFprRjRHVm1QSWs3ek5ocjhBVzZicTU0SndIcEVQT0FuNk5teWg0ZDQ4WHVDY0Flc0k0aEZHVXFmc3NHZGdrQjdEZjFlWUE?oc=5"
+        }
+      ],
+      "query": "síndrome de boca ardiente"
+    },
+    {
+      "id": "dc5ece3c8677",
+      "title": "¿Dolor que baja del glúteo a la pierna? Así se reconoce la ciática y estas señales exigen urgencia - Medicina y Salud Pública",
+      "published": "2026-12-07T00:00:00+00:00",
+      "summary": "¿Dolor que baja del glúteo a la pierna? Así se reconoce la ciática y estas señales exigen urgencia&nbsp;&nbsp;Medicina y Salud Pública",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUDUtWmstM0NydVpmRmNrTS1MU0dvU0otYVNqN3V0WXZUbE9kcnBZem1qdnNjcHpIS3RXUXh6WjVvYlp1ZXhfdk1HZE9YS0NNZ3NyWTk4TWJydG5mWkJGWDhrSEJBb3BLX0dTRnNBWE5Jd3MxWVdHX3Z3VGptWHdHNlNxWHBsRmQ0UWNsYUZwWDUwRDFhN25xZUZtN1J1ZmVESmpJOG9IdGlsaEJ5eFQ1MkdxLXhfeG5tT3N2RmhPUDc5UWpaWk5UczZmRTdGVUpOR1hlTUVnanU4bDlYSHNpZnh2cHFlbkVTaVJjR1l3Vmk3UdIB8gFBVV95cUxNUDUtWmstM0NydVpmRmNrTS1MU0dvU0otYVNqN3V0WXZUbE9kcnBZem1qdnNjcHpIS3RXUXh6WjVvYlp1ZXhfdk1HZE9YS0NNZ3NyWTk4TWJydG5mWkJGWDhrSEJBb3BLX0dTRnNBWE5Jd3MxWVdHX3Z3VGptWHdHNlNxWHBsRmQ0UWNsYUZwWDUwRDFhN25xZUZtN1J1ZmVESmpJOG9IdGlsaEJ5eFQ1MkdxLXhfeG5tT3N2RmhPUDc5UWpaWk5UczZmRTdGVUpOR1hlTUVnanU4bDlYSHNpZnh2cHFlbkVTaVJjR1l3Vmk3UQ?oc=5"
+        }
+      ],
+      "query": "síndrome de cauda equina"
+    },
+    {
+      "id": "2ac5704bdc0c",
+      "title": "Merit Medical comprará a Boston Scientific su cartera de espirales de embolización - Noticias Endovasculares",
+      "published": "2026-12-08T20:29:08+00:00",
+      "summary": "Merit Medical comprará a Boston Scientific su cartera de espirales de embolización&nbsp;&nbsp;Noticias Endovasculares",
+      "sources": [
+        {
+          "name": "Noticias Endovasculares",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUhGQWxJdG5lWjhQSGVsV3JhWTh5REhKNWFMRUZpdElZQ1ppU01yZ21valA2U2J3VlNXM0JhSE1uRjBlWW1ia2xVRUZ4QW9vZng3VVhHUl9UeHRXejk4RTd2X01aS1A2eGxVdEpvMFZmdlh2Vm9fOElRcU9FdkprTXlmd2cyX3g1aXh2TzJqRXdNTWpEUzN6RGNwYlUxUnNUWHotNGdQdDU1UEl6V3Bj?oc=5"
+        }
+      ],
+      "query": "síndrome de congestión pélvica"
     }
   ]
 }
