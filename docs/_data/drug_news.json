@@ -1121,18 +1121,30 @@
     {
       "url": "/news/famciclovir/",
       "title": "Noticias sobre Famciclovir",
-      "count": 1
+      "count": 6
     },
     {
       "url": "/news/chickenpox/",
       "title": "Noticias sobre varicela (chickenpox)",
-      "count": 1
+      "count": 6
     }
   ],
   "/drugs/famotidine/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
+      "count": 2
+    }
+  ],
+  "/drugs/fenticonazole/": [
+    {
+      "url": "/news/fenticonazole/",
+      "title": "Noticias sobre Fenticonazole",
+      "count": 2
+    },
+    {
+      "url": "/news/trichomonal-vulvovaginitis/",
+      "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
       "count": 2
     }
   ],
@@ -1405,6 +1417,18 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
+      "count": 2
+    }
+  ],
+  "/drugs/idoxuridine/": [
+    {
+      "url": "/news/idoxuridine/",
+      "title": "Noticias sobre Idoxuridine",
+      "count": 2
+    },
+    {
+      "url": "/news/trichomonal-vulvovaginitis/",
+      "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
       "count": 2
     }
   ],
@@ -1916,6 +1940,18 @@
       "url": "/news/amenorrhea/",
       "title": "Noticias sobre Amenorrea (amenorrhea)",
       "count": 1
+    }
+  ],
+  "/drugs/mitoxantrone/": [
+    {
+      "url": "/news/mitoxantrone/",
+      "title": "Noticias sobre Mitoxantrone",
+      "count": 3
+    },
+    {
+      "url": "/news/head-and-neck-cancer/",
+      "title": "Noticias sobre cáncer de cabeza y cuello (head and neck cancer)",
+      "count": 3
     }
   ],
   "/drugs/moclobemide/": [
@@ -2756,6 +2792,18 @@
       "count": 2
     }
   ],
+  "/drugs/sulfanilamide/": [
+    {
+      "url": "/news/sulfanilamide/",
+      "title": "Noticias sobre Sulfanilamide",
+      "count": 2
+    },
+    {
+      "url": "/news/trichomonal-vulvovaginitis/",
+      "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
+      "count": 2
+    }
+  ],
   "/drugs/sulthiame/": [
     {
       "url": "/news/sulthiame/",
@@ -3008,12 +3056,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/tivozanib/": [
