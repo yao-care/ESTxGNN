@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ozenoxacin. 1 indicaciones predichas."
 permalink: /news/ozenoxacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Ozenoxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ozenoxacin?">
-<strong>Ozenoxacin</strong> tiene actualmente <strong>14 noticias</strong> y 1 indicaciones predichas.
+<strong>Ozenoxacin</strong> tiene actualmente <strong>19 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ Esta página combina las indicaciones predichas por IA para Ozenoxacin con las �
 <p><a href="{{ '/drugs/ozenoxacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (19)
+
+### [Trasladan en helicóptero a Cartagena a un viajero de 30 años enfermo de malaria - La Opinión de Murcia](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHcyS3ZFdUhnQS0zR1hhM1M5VVRTRVJLbzBnNXJodS1lV1Vkdm12U3FMdmpseGxsOEVfU1BnN001cm9XbDVhZUFXS09WWm83bzRyX08yWHlIb0Z1ckpHem5ZVTJ3bGNudXNlNzJKXzYyM0R1VmN3Uk52YWdpNGVDZWk0X0tCVFA1SzZNSElQNGNEeU1SMkR4TWM2a0hLMGFId09TTVYzWmtldzNLTFR5Q9IBtgFBVV95cUxNRFp3R2lCSFlCdU5tWW9lVEZIekdpQkxVTTV0UHpEczNPZ0djTF9NLTNuQ0U1Sl9LQ2VGX0NXZ3BRUXhlNWZYR1FIUEozdVVwbzJERU5DRUJ5TFRoSlU2UV9wMzczVEJmRWpQakQybHI4TzVBbjgyTEE3eTFvT3REVGIwOEV6OTl0c3lYYXpOWkxqbXE4NzVERkQyOElVZktXbkxjMVVTWjR4cUhjZ0kwMUtrclRldw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [La Opinión de Murcia](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHcyS3ZFdUhnQS0zR1hhM1M5VVRTRVJLbzBnNXJodS1lV1Vkdm12U3FMdmpseGxsOEVfU1BnN001cm9XbDVhZUFXS09WWm83bzRyX08yWHlIb0Z1ckpHem5ZVTJ3bGNudXNlNzJKXzYyM0R1VmN3Uk52YWdpNGVDZWk0X0tCVFA1SzZNSElQNGNEeU1SMkR4TWM2a0hLMGFId09TTVYzWmtldzNLTFR5Q9IBtgFBVV95cUxNRFp3R2lCSFlCdU5tWW9lVEZIekdpQkxVTTV0UHpEczNPZ0djTF9NLTNuQ0U1Sl9LQ2VGX0NXZ3BRUXhlNWZYR1FIUEozdVVwbzJERU5DRUJ5TFRoSlU2UV9wMzczVEJmRWpQakQybHI4TzVBbjgyTEE3eTFvT3REVGIwOEV6OTl0c3lYYXpOWkxqbXE4NzVERkQyOElVZktXbkxjMVVTWjR4cUhjZ0kwMUtrclRldw?oc=5)
+
+---
+
+### [Soconusco: el mosquito del paludismo ya resiste dos insecticidas comunes](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm9PTm81REFtSE02dlV0dHR1UWZBLWNRYy1QdVZlcXhuZ3Z1YnF5UkM0Q3M5OVZxbkRPZkh5N25yNEpER1ZWeVZYbUpaNzd6dTZrb3k5V1lhWjhEdWEtc2lFcFNBQ19uSnBLVlU2b2VqdUFrcFNoYmRmenNqeUtmc1dpWGdQdmVNemVlMFY4c0o3V01kMk42SnFQbWNNeDlLZmp2Qm9tQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [alertachiapas.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm9PTm81REFtSE02dlV0dHR1UWZBLWNRYy1QdVZlcXhuZ3Z1YnF5UkM0Q3M5OVZxbkRPZkh5N25yNEpER1ZWeVZYbUpaNzd6dTZrb3k5V1lhWjhEdWEtc2lFcFNBQ19uSnBLVlU2b2VqdUFrcFNoYmRmenNqeUtmc1dpWGdQdmVNemVlMFY4c0o3V01kMk42SnFQbWNNeDlLZmp2Qm9tQQ?oc=5)
+
+---
+
+### [Certifican a Jalisco como Estado Libre de Paludismo](https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3FXLWo3T0xlTUxrVVdzY2VaTG92U1Jxa3VkcllMaGpKNXZCZnJNMVBLcjBTRHRtS191QXFnLUVHaHl4LUpPcklBTFVsaUR6Z0dHLUlaV2dmMG9SbFZhNFFUU05lVzVrOXNrd2FaVGtMYzJEdG9MdGNXRlBHcUFhcWNsR3N3VEozTnljdjgxcmhnaEhCa1JPRUlxejIxTWZyX3JRVjZpaUJqVHdLSTFZ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Notigram](https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3FXLWo3T0xlTUxrVVdzY2VaTG92U1Jxa3VkcllMaGpKNXZCZnJNMVBLcjBTRHRtS191QXFnLUVHaHl4LUpPcklBTFVsaUR6Z0dHLUlaV2dmMG9SbFZhNFFUU05lVzVrOXNrd2FaVGtMYzJEdG9MdGNXRlBHcUFhcWNsR3N3VEozTnljdjgxcmhnaEhCa1JPRUlxejIxTWZyX3JRVjZpaUJqVHdLSTFZ?oc=5)
+
+---
 
 ### [Obtiene Jalisco certificación como Estado Libre de Paludismo - Quadratin Jalisco](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWk5OGhXcmwtTmJVd0p4ZTJIN25SNk9feHBQLWkwWU1rNUVreTBMbGRNSmUzQkNHY0VXUDVVaU1hUkVKNUhLdG82LXdnTzhQU1FLOUp0XzF4eVkycTlOSF8xakh4a1A5SVVrbGxBUkVoMVFnV2lZbmtjdVc1aDlDbVlkVWFLVS1VZ1NMVFRFREowLUV4NHo0RWJJLTZFcW1qZkE?oc=5)
 
@@ -61,7 +91,7 @@ Fuente: [Reporte Indigo](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdn
 
 <span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
 
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5) · [NW Noticias](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSXdDMHZhQk1DUHpzNVRqcDNGMnI0ODh0bmtpYjdES215SXZfVlEzWUN2ZFdXZi1uTHowTkVONEIxczNyY0pBQ2t4Ui1aMUo5VVRPdndxUUZkSTBxVEwtMFBUMlZZT3RLaHkySjZLNmF2Z0Q2ZzV4WWtOSUQ2cU94THlKNFlwaTZjQmlhVGd0Z1V5Mkk3ak1xOFh4X25TNC1PTkd0LWxydjViaThuZXBGVHZqRDFRNTFKZ3gyRFpJdm1nSFRyS1E?oc=5)
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5)
 
 ---
 
@@ -82,6 +112,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRm
 <span class="news-basis">Relación: “Acné” → indicación original</span>
 
 Fuente: [Mujerhoy](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUdxM1hQMGZBTTVFSDd2Rlo5U1VqRFNRdHB2N1ZRb1BORWlHYmhvbjdZczAxWFd6bEZjWlplZC1yWDhtSVB4R2R4QmV6VXd5OG1iQ3hoUWxOUWUxb0RvTUhYQVl2N2c2NGtXWVh6TVRZd1I1UXV3REVlSFpvUFBJN0ZtTUVOSXZkOXVKN1RkcTdmc3Z4NVdNNThaM3N2b29FX3ZVZjdzU1JZQWh1SFY1cWJ3emhpNEZtMDROcmNrX216TUJa0gHKAUFVX3lxTE9EcWZNVE1BZTJiUjBKNng1ZlU0eThyMXZKbUl0X1lyWFB5TTF5TTliTXlDVnFJdzlTaGQ3LTZMZGROSmVGWWdxRnJYTjJsSmdpRE1GcXU5cVhLT2FES0FzamZlRUJEMFVDVnJPWHZ4OUR2LUQ4eXFqdXVFRENobm55RXJMaENuOUhxUTJsNXFPNkpXbDFKTFM1VkVMN21sU1YxWkxnNEJNbE8wYnRmR0gwY2lSMlRlR0RUMjlhOURIV0doT1hVb2V0Z3c?oc=5)
+
+---
+
+### [Consolida Baja California años de trabajo en salud y logra certificación como entidad libre de paludismo - Uniradio Informa](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlpLRVNEOG8tY1J0SmxGUVNRSGNKX1g1eEdnYVQwX2xOZkJ5NFFRd1J1X0hnTTZHSmhFeVpKUzJrczZrSVNLUEhULU1hYWhiZ2ttSFR3MlA4UC1jS1pCTEZkbm5rMnVhNzVZWEowd0FvMlU2X0d4MGNlRTRfNkIwWGdhc0M1bUUyV1EyYVFRNVJjSVBzbFk0ZkRQMnRIM1Y1VUJRRWhnNXFvTWo0amJaeEU5Tk9nRFJWQW1uaGVXSC14am9KZHBOTXJRT1NFYS1vOHo2WEpBMUdNRFZWdUNN?oc=5)
+
+2026-12-05 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Uniradio Informa](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlpLRVNEOG8tY1J0SmxGUVNRSGNKX1g1eEdnYVQwX2xOZkJ5NFFRd1J1X0hnTTZHSmhFeVpKUzJrczZrSVNLUEhULU1hYWhiZ2ttSFR3MlA4UC1jS1pCTEZkbm5rMnVhNzVZWEowd0FvMlU2X0d4MGNlRTRfNkIwWGdhc0M1bUUyV1EyYVFRNVJjSVBzbFk0ZkRQMnRIM1Y1VUJRRWhnNXFvTWo0amJaeEU5Tk9nRFJWQW1uaGVXSC14am9KZHBOTXJRT1NFYS1vOHo2WEpBMUdNRFZWdUNN?oc=5)
 
 ---
 
@@ -132,6 +172,16 @@ Fuente: [Noticias - Énfasis](https://news.google.com/rss/articles/CBMitgFBVV95c
 <span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [Diario Vía Libre](https://news.google.com/rss/articles/CBMibEFVX3lxTE5xa1R0Sklkc0JlY0ctR0dlck93VVNpd1k4RWU3aE1UUlVFSlY2WWxZTUlIU3dfWFM0dHYyTmx4SFZjWHhySHlsTmJ6dmRxUjdsTUZTYmhGR05WVjYtZEpPckIxQnM4UjhQWjBiVw?oc=5)
+
+---
+
+### [Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo - Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Naftidrofuryl. 1 indicaciones predichas."
 permalink: /news/naftidrofuryl/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Naftidrofuryl
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Naftidrofuryl?">
-<strong>Naftidrofuryl</strong> tiene actualmente <strong>12 noticias</strong> y 1 indicaciones predichas.
+<strong>Naftidrofuryl</strong> tiene actualmente <strong>19 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,77 @@ Esta página combina las indicaciones predichas por IA para Naftidrofuryl con la
 <p><a href="{{ '/drugs/naftidrofuryl/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (19)
+
+### [Un retraso en detectar un ictus deja a un hombre dependiente y obliga a la sanidad valenciana a pagar 820.000 euros - El Debate](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNUtqeVEzSkFtNENiWmV1NkhJdVFxZ3ZYTm1oVjZhN2h2akV4a2hIUk1pRVo1TVgtd011VExqQmoxekt3V0VlcDVNeXBjS3l0QTZFUy1FQVZ5R1dzbG83QzFIeHQ1ek56cEVnSnBzekpFSEhUS1dKWENrSF9RRFgyeDdMNFVwdnp1c1hMMjN4NWVmaFQ1M3VkNElJX1h3OFdaTXBYcXUwOGJ2VjhkZWlUY18zaFkwSkNRNlF5X2xLMHJKWHNLUGxiWjBGNURpT3NKS1dob05KdEI4Z3hsMkZyeDg5OHQ5SkhKYnhQY2ZXdVB5eHZ3c0lGN9IB_gFBVV95cUxQN3F3S1dGMW5BaHNXQ24tYUdhT29SdlNINGk3RE5KSjhOd2tzN1dqTmFXVERma1hqNDZXNTVzdDBQMkR2ZkZySzJrcktPclZlQ3VhWU9VejRmNmdBVXdMNnFZaHlDVkpJTWhGMTI1Mk53X0FBZHA2TjBFc2dDQnRRblBvYWp4aWdkZl91VVIxSURFbm9GdFdhendxN25ZSEVsS3J5Z2hJX1lFTHl3SzBpRWpWejRJeXVFX3p3OEtHYXI0YUZuN18zcjFwTzAxTDdwdXM2MHpod3dkb1lVSjFaLURYaGRublVzVUVQR0FjVnlvVk92SDRTQjh5T3p2UQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [El Debate](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNUtqeVEzSkFtNENiWmV1NkhJdVFxZ3ZYTm1oVjZhN2h2akV4a2hIUk1pRVo1TVgtd011VExqQmoxekt3V0VlcDVNeXBjS3l0QTZFUy1FQVZ5R1dzbG83QzFIeHQ1ek56cEVnSnBzekpFSEhUS1dKWENrSF9RRFgyeDdMNFVwdnp1c1hMMjN4NWVmaFQ1M3VkNElJX1h3OFdaTXBYcXUwOGJ2VjhkZWlUY18zaFkwSkNRNlF5X2xLMHJKWHNLUGxiWjBGNURpT3NKS1dob05KdEI4Z3hsMkZyeDg5OHQ5SkhKYnhQY2ZXdVB5eHZ3c0lGN9IB_gFBVV95cUxQN3F3S1dGMW5BaHNXQ24tYUdhT29SdlNINGk3RE5KSjhOd2tzN1dqTmFXVERma1hqNDZXNTVzdDBQMkR2ZkZySzJrcktPclZlQ3VhWU9VejRmNmdBVXdMNnFZaHlDVkpJTWhGMTI1Mk53X0FBZHA2TjBFc2dDQnRRblBvYWp4aWdkZl91VVIxSURFbm9GdFdhendxN25ZSEVsS3J5Z2hJX1lFTHl3SzBpRWpWejRJeXVFX3p3OEtHYXI0YUZuN18zcjFwTzAxTDdwdXM2MHpod3dkb1lVSjFaLURYaGRublVzVUVQR0FjVnlvVk92SDRTQjh5T3p2UQ?oc=5)
+
+---
+
+### [Indemnizan a un paciente de Valencia con 820.000 euros por una "deficiente atención" tras sufrir un ictus con graves secuelas](https://news.google.com/rss/articles/CBMizAFBVV95cUxPS3gtd1hPeU54bmNkSWNBSkxmU3VRUEx1TWpKX3lkcklrUzFwdnlGV3NyOFlFRC1hOE1iUWxFZFh4ZWtuakgzWFpvMGZNZ0F3WHRGZUh5Qndlby1JcDhQbmNHMnduRFdBcVY4VzZIVE40cnpEZTVUYVZxenZMRHR4dmtiU3NRMlJEVlkzMTY3ZjBjeWNDa21OQUdEcHk4WGpacGFHdlI2ZnZrb2prN1ZwcWt4M19xQWxranVDZ0VLYWpYbEU3OTBlV0U1UlDSAdIBQVVfeXFMTVhCTGZyV2hKWlFOTjd6OWVYaEhmU1JaV3VIdmtpMS05R2FsRGRfS2JjcmJGVUxiaGFqc0hMcEdJa245NlBlSm44Sk5FNERpaVpJNlozOW9vZDhMZnhvSjM3SWZKaWZhalRORXVvTmtCT1FLOVI5eW9NbEtpWHR1bm9PSURpODdwMlZHTUlsSWNDYTZOQUJNeC1wRHhsQkpSNEZSYmZuN2YzZ2k2SnNUQzRPYzNUaGpZaVRKNXg4YlA2VV9UejF0bUhPX2RVeDdSNklB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [Levante-EMV](https://news.google.com/rss/articles/CBMizAFBVV95cUxPS3gtd1hPeU54bmNkSWNBSkxmU3VRUEx1TWpKX3lkcklrUzFwdnlGV3NyOFlFRC1hOE1iUWxFZFh4ZWtuakgzWFpvMGZNZ0F3WHRGZUh5Qndlby1JcDhQbmNHMnduRFdBcVY4VzZIVE40cnpEZTVUYVZxenZMRHR4dmtiU3NRMlJEVlkzMTY3ZjBjeWNDa21OQUdEcHk4WGpacGFHdlI2ZnZrb2prN1ZwcWt4M19xQWxranVDZ0VLYWpYbEU3OTBlV0U1UlDSAdIBQVVfeXFMTVhCTGZyV2hKWlFOTjd6OWVYaEhmU1JaV3VIdmtpMS05R2FsRGRfS2JjcmJGVUxiaGFqc0hMcEdJa245NlBlSm44Sk5FNERpaVpJNlozOW9vZDhMZnhvSjM3SWZKaWZhalRORXVvTmtCT1FLOVI5eW9NbEtpWHR1bm9PSURpODdwMlZHTUlsSWNDYTZOQUJNeC1wRHhsQkpSNEZSYmZuN2YzZ2k2SnNUQzRPYzNUaGpZaVRKNXg4YlA2VV9UejF0bUhPX2RVeDdSNklB?oc=5)
+
+---
+
+### [Un paciente con secuelas de un ictus recibirá 820.000 euros por la atención recibida - Actualidad Valencia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9FMXQta0I2M0hZaXhyLWQtZEFZRlB5VHVhYXdiMjdhNV9hTEpQdXBVUEJCbUhTbGlnYmItcmhjNy1wRllGR0VWQmJGTkhBNDVYZlBOUFU4bHhRU1lSZjF6QWcwZmo4NXFrMkxEWFN4TUJLMFo1VG4zcg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [Actualidad Valencia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9FMXQta0I2M0hZaXhyLWQtZEFZRlB5VHVhYXdiMjdhNV9hTEpQdXBVUEJCbUhTbGlnYmItcmhjNy1wRllGR0VWQmJGTkhBNDVYZlBOUFU4bHhRU1lSZjF6QWcwZmo4NXFrMkxEWFN4TUJLMFo1VG4zcg?oc=5)
+
+---
+
+### [Indemnizan con 820.000 euros a un paciente con graves secuelas por un ictus: no activaron el protocolo pese a los síntomas](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX0pwd28xaFk3ZC16SURtOGFQa2pEZjd0dHZsTlhEYnR5WHlEc2RMZWs1MVV3dDZnNU01YjBsZVBiOUVkVTlvMkk5MEZqMTBqak9DRlJWSGtIUW1EaVI2a3cyR2Jfd2NtSmZ0TGdEdnZoT051MkljM2FxOWVfVmI2NmRBV1BERmxxUnAxUHIwRnI2eTEtRjVxUzhEZmJGeENYRm9sRC1UM3czNGFHb1lrODVfeDFRc1JBUkdVM2IwU3dCYk5jV0ZoRjlzRklvWnBxUkJYdnJDblRMUE42SFhZNjQxeUpkZXFYNDlBaU5Pc21zZTJCTFHSAZACQVVfeXFMTUpyMXlrdjhOY085ZEtGRGJfYU85d0ktUHpDbFY0ajkzek11bHhkX2RLZXp3N3M0TEc1UDc0TEtuYUdwWllmcUdPVjZsaW9MQWlucTE5ZXNmOGQ0N0Rjb2I2WWhrOFZvZE5HTjQ3UzhTaGxfaXRfR0ZEZ2xPUHdWOXdEc3JKWDNjWXM5WG9wbTR1UFF6bXNtUmc5RG15SERDbFZjZjAzUW5UQjF0MUNLMWFsa0d1eUlMNnRlMlgxQWVFWERJekhRQXREMWdFZnlKUVJONzBCYmJnMjhLdXpWcHhyMGFQbXZZVVFYZWFldUR5UkpGYkRxQ3hCV01vaDNTN2F4MTdyQVFCLXlxR1JnQVY?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX0pwd28xaFk3ZC16SURtOGFQa2pEZjd0dHZsTlhEYnR5WHlEc2RMZWs1MVV3dDZnNU01YjBsZVBiOUVkVTlvMkk5MEZqMTBqak9DRlJWSGtIUW1EaVI2a3cyR2Jfd2NtSmZ0TGdEdnZoT051MkljM2FxOWVfVmI2NmRBV1BERmxxUnAxUHIwRnI2eTEtRjVxUzhEZmJGeENYRm9sRC1UM3czNGFHb1lrODVfeDFRc1JBUkdVM2IwU3dCYk5jV0ZoRjlzRklvWnBxUkJYdnJDblRMUE42SFhZNjQxeUpkZXFYNDlBaU5Pc21zZTJCTFHSAZACQVVfeXFMTUpyMXlrdjhOY085ZEtGRGJfYU85d0ktUHpDbFY0ajkzek11bHhkX2RLZXp3N3M0TEc1UDc0TEtuYUdwWllmcUdPVjZsaW9MQWlucTE5ZXNmOGQ0N0Rjb2I2WWhrOFZvZE5HTjQ3UzhTaGxfaXRfR0ZEZ2xPUHdWOXdEc3JKWDNjWXM5WG9wbTR1UFF6bXNtUmc5RG15SERDbFZjZjAzUW5UQjF0MUNLMWFsa0d1eUlMNnRlMlgxQWVFWERJekhRQXREMWdFZnlKUVJONzBCYmJnMjhLdXpWcHhyMGFQbXZZVVFYZWFldUR5UkpGYkRxQ3hCV01vaDNTN2F4MTdyQVFCLXlxR1JnQVY?oc=5)
+
+---
+
+### [Un paciente es indemnizado con 820.000 euros por una deficiente atención tras sufrir un ictus - La Razón](https://news.google.com/rss/articles/CBMi9gFBVV95cUxONE10RzgxaWVKSFhuSnR1b0pkME1JeTRwcXdjT3BkcDNtdHFCRDJsQ1JTUHpicm1pRUhoZmljX1kzRVpLTS1tTEhzaU8zWk5McS1GWWFLdjM3dEdrbXVjZ2NDNTFwMU1lYkpLYUpUMjZOaEVUUE5CYUtCYVlfYW5sMlB5Ym50Vy1VRElweUJncUFFUVprNkw4NTJnSVJocThEajRIaXlUTjZkN0NlandvakdQNkdOVjA5VkJTNHJSNWZoRno0SUtyeGFRWTZKMHNIRVU1OUpIVGYyWHRfUDU5Ty1mU2QwZ0tTSXl5eVRCV2FJMkEwRkHSAfYBQVVfeXFMTjRNdEc4MWllSkhYbkp0dW9KZDBNSXk0cHF3Y09wZHAzbXRxQkQybENSU1B6YnJtaUVIaGZpY19ZM0VaS00tbUxIc2lPM1pOTHEtRllhS3YzN3RHa211Y2djQzUxcDFNZWJKS2FKVDI2TmhFVFBOQmFLQmFZX2FubDJQeWJudFctVURJcHlCZ3FBRVFaazZMODUyZ0lSaHE4RGo0SGl5VE42ZDdDZWp3b2pHUDZHTlYwOVZCUzRyUjVmaEZ6NElLcnhhUVk2SjBzSEVVNTlKSFRmMlh0X1A1OU8tZlNkMGdLU0l5eXlUQldhSTJBMEZB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi9gFBVV95cUxONE10RzgxaWVKSFhuSnR1b0pkME1JeTRwcXdjT3BkcDNtdHFCRDJsQ1JTUHpicm1pRUhoZmljX1kzRVpLTS1tTEhzaU8zWk5McS1GWWFLdjM3dEdrbXVjZ2NDNTFwMU1lYkpLYUpUMjZOaEVUUE5CYUtCYVlfYW5sMlB5Ym50Vy1VRElweUJncUFFUVprNkw4NTJnSVJocThEajRIaXlUTjZkN0NlandvakdQNkdOVjA5VkJTNHJSNWZoRno0SUtyeGFRWTZKMHNIRVU1OUpIVGYyWHRfUDU5Ty1mU2QwZ0tTSXl5eVRCV2FJMkEwRkHSAfYBQVVfeXFMTjRNdEc4MWllSkhYbkp0dW9KZDBNSXk0cHF3Y09wZHAzbXRxQkQybENSU1B6YnJtaUVIaGZpY19ZM0VaS00tbUxIc2lPM1pOTHEtRllhS3YzN3RHa211Y2djQzUxcDFNZWJKS2FKVDI2TmhFVFBOQmFLQmFZX2FubDJQeWJudFctVURJcHlCZ3FBRVFaazZMODUyZ0lSaHE4RGo0SGl5VE42ZDdDZWp3b2pHUDZHTlYwOVZCUzRyUjVmaEZ6NElLcnhhUVk2SjBzSEVVNTlKSFRmMlh0X1A1OU8tZlNkMGdLU0l5eXlUQldhSTJBMEZB?oc=5)
+
+---
+
+### [Indemnizan con 820.000 euros a un paciente que quedó con graves secuelas al no detectarle un ictus - Las Provincias](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGZrQjZ1Tmt4QlZya0dYRWItQklaMXdTU3lUc2RpNjZ6TWt3MmdQT0hBdE8wdncwT2xHdWpURVhKZWluZHgwRFo0MDNFZFZieHZHTkVEOVlFTllWQ0t1TDJ0ODVzVGNWT2Z6cW4yMlozNEkyTnJKRGZGWTZGeHViMWlrTGVycVdTbjNMMUI3djhoYW80bVhaOTRyaHNmRjFiR0x5bm9wcGFSVl9mT1NHeF9MRnBBLUXSAbwBQVVfeXFMTlVidy03VjBva0V3S1F4MUQzZXpSS2VVc3RKRkhhWDZCd2VQU3JEYlJnVmZUOXNDX055RFdxQkpVcWhHalJ2X1lId0J6NVZRcWlsRVlBa0V0QzllZzJlSFhzTGR6WGdydHFWejAydEpXZXBQalZBLTJ2YS1WQUdralA3a01ydGtibjVWY1J2VmFnV25KTWNPZWFlRmlzUHdBbC15eUk1QVdLTjdJa1hXWmVHMHJ0WEpZTW4yeW8?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [Las Provincias](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGZrQjZ1Tmt4QlZya0dYRWItQklaMXdTU3lUc2RpNjZ6TWt3MmdQT0hBdE8wdncwT2xHdWpURVhKZWluZHgwRFo0MDNFZFZieHZHTkVEOVlFTllWQ0t1TDJ0ODVzVGNWT2Z6cW4yMlozNEkyTnJKRGZGWTZGeHViMWlrTGVycVdTbjNMMUI3djhoYW80bVhaOTRyaHNmRjFiR0x5bm9wcGFSVl9mT1NHeF9MRnBBLUXSAbwBQVVfeXFMTlVidy03VjBva0V3S1F4MUQzZXpSS2VVc3RKRkhhWDZCd2VQU3JEYlJnVmZUOXNDX055RFdxQkpVcWhHalJ2X1lId0J6NVZRcWlsRVlBa0V0QzllZzJlSFhzTGR6WGdydHFWejAydEpXZXBQalZBLTJ2YS1WQUdralA3a01ydGtibjVWY1J2VmFnV25KTWNPZWFlRmlzUHdBbC15eUk1QVdLTjdJa1hXWmVHMHJ0WEpZTW4yeW8?oc=5)
+
+---
+
+### [Una aseguradora indemniza con más de 800.000 euros a un paciente de Valencia por un ictus - El Periódico de Aquí](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVGNMY2VNOVlnUGtrZlp3anpOc2FjWTloTy0xOHpMaU13TF9CLU1GX2tXWXR1UmJYT2lKNE00Q0JIeXVfeTAxamNEeWVmODZ1OVBuNnVMT0MyUU1sTnYzUnNzM0hMVTFvREx3Y0JrSl9kWmJFcmJBbXZWOEwydEROQ1BFMVgwOS1NYjR5OXRDV0NrbTJMLWpMdGRWZ3RMdnhQQXJJSjl5MkY4TFE2WTN1cHg3TmJpb0oyOWp0cTNhVjdPWUdtNFZ5d2d1UVJONkhObTNUaW51SHZxOWxzaVZUOGU3S0oyUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [El Periódico de Aquí](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVGNMY2VNOVlnUGtrZlp3anpOc2FjWTloTy0xOHpMaU13TF9CLU1GX2tXWXR1UmJYT2lKNE00Q0JIeXVfeTAxamNEeWVmODZ1OVBuNnVMT0MyUU1sTnYzUnNzM0hMVTFvREx3Y0JrSl9kWmJFcmJBbXZWOEwydEROQ1BFMVgwOS1NYjR5OXRDV0NrbTJMLWpMdGRWZ3RMdnhQQXJJSjl5MkY4TFE2WTN1cHg3TmJpb0oyOWp0cTNhVjdPWUdtNFZ5d2d1UVJONkhObTNUaW51SHZxOWxzaVZUOGU3S0oyUQ?oc=5)
+
+---
 
 ### [Alex Oviedo muestra nuevos avances en su salud tras sufrir un derrame cerebral](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSm5vcG92dWoxeWRMU2R4Nk4zY2JDamI5RGJfRVljOVNyeVZnU2EzbUxMVENKNGZzVFM5c1N0Um9sZDJtbmxvZmNEWkJXUUF5dmZDMlp2bzhzYjZKTEJDQjhWWG5Vb0M5WnFyckdsajVVRnd5UGFHbnRMeDFleEg4Z0t3YnByUVExaXdfdVduNVIwbW93dXZnVlFn?oc=5)
 

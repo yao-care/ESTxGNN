@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamide. 10 indicaciones predichas."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamide?">
-<strong>Acetazolamide</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamide</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Acetazolamide con la
 <li>Miopatía distal tipo Tateyama (distal myopathy, Tateyama type)</li>
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 miocardiopatía</span></li>
-<li>intestinal obstruction</li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 obstrucción intestinal</span></li>
 <li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
 <li>unclassified intestinal pseudoobstruction</li>
 </ul></li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Acetazolamide con la
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Bolsonaro sale del hospital tras 16 días de internación por obstrucción intestinal y neumonía - La Nación](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG82VFFfSklkMkRVamRJVVVFOWtPZW1ObEFCSEpLSDZudGlvVHBnS3BhdG1hUHI2NWgtLXc3ZWxhbnpWSlNuWmwtMGNGelhySGUxSWV4eHZTcjhOQklWaml0SzVRM29tZEowNjU0ZEhSdlhMajlnWFdpNVptLWt4blQxOGNOV0RVUWJRQmRUOGVtYlNBM0hfTDh0aVhwMWxXZElEZ0p4WXg1VGxvaEVHdU9ick9ST3JublA2UVdDZklSRkRLUkpVTEZDckJTZWc0MXRXRzlR?oc=5)
+
+2026-12-06 <span class="news-indication-tag">obstrucción intestinal</span>
+
+<span class="news-basis">Relación: “obstrucción intestinal” → indicación predicha «intestinal obstruction» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG82VFFfSklkMkRVamRJVVVFOWtPZW1ObEFCSEpLSDZudGlvVHBnS3BhdG1hUHI2NWgtLXc3ZWxhbnpWSlNuWmwtMGNGelhySGUxSWV4eHZTcjhOQklWaml0SzVRM29tZEowNjU0ZEhSdlhMajlnWFdpNVptLWt4blQxOGNOV0RVUWJRQmRUOGVtYlNBM0hfTDh0aVhwMWxXZElEZ0p4WXg1VGxvaEVHdU9ick9ST3JublA2UVdDZklSRkRLUkpVTEZDckJTZWc0MXRXRzlR?oc=5)
+
+---
 
 ### [Nuevos Tratamientos para la Miocardiopatía Amiloide](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5)
 

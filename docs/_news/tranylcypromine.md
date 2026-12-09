@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tranylcypromine. 7 indicaciones predichas."
 permalink: /news/tranylcypromine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Tranylcypromine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tranylcypromine?">
-<strong>Tranylcypromine</strong> tiene actualmente <strong>1 noticias</strong> y 7 indicaciones predichas.
+<strong>Tranylcypromine</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Tranylcypromine con 
 <p><a href="{{ '/drugs/tranylcypromine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Neurosis nuestra de cada día / Cuando te quitan el nombre, ¿qué te queda? - El Sol de México](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGtTX0hEY1pKR21hR2dYMEhiVTlkYkdJRXhVakpKMWxiUHRSdE5ZRlktLUl4SW9HNzdKb2xqSHFGVmEwdlFKUTA4T2JNUTJFcWt5em9XR2NEQkVwYXZpLVJOak5ILUxYT05Rb0FTZmJRYWdYc3R3NkRqamhxcGVjSnRqWUtmbklaWkNjZk9fX2xZYlB3TTljRmpJZlpwdDNuY0tqT1ByU1lMaG5vYXNRSkhTS0dDbVJrTm9r?oc=5)
+
+2026-12-04 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «Trastorno neurótico (neurotic disorder)» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGtTX0hEY1pKR21hR2dYMEhiVTlkYkdJRXhVakpKMWxiUHRSdE5ZRlktLUl4SW9HNzdKb2xqSHFGVmEwdlFKUTA4T2JNUTJFcWt5em9XR2NEQkVwYXZpLVJOak5ILUxYT05Rb0FTZmJRYWdYc3R3NkRqamhxcGVjSnRqWUtmbklaWkNjZk9fX2xZYlB3TTljRmpJZlpwdDNuY0tqT1ByU1lMaG5vYXNRSkhTS0dDbVJrTm9r?oc=5)
+
+---
 
 ### [Ciclo Pilares de Los Andes: por qué Carlos Pagni habló de la agorafobia de los gobernadores al salir de sus provincias - Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
 

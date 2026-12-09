@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Urofollitropin. 9 indicaciones predichas."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Urofollitropin?">
-<strong>Urofollitropin</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Urofollitropin</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Urofollitropin con l
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
+
+---
 
 ### [Noticias: Estrategia para splash pots | Estrategia con Barry](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWRYdHlsRFlnZ0dPZ2R5dGZUTENVaFo5bFA2cVVqanpQUUJ1SG92ZXVKdmU0dW1UMkx1TWJVTE4tTUI3bXNtTXpRMzJXTk5TN3NWd3o2SXRXenNrMHc2SHY5WmJZbFRtZFNKSkRWOFRwN3NfbXpUVG12SDh2c3RPcnRzMjFiUXNqUTJpVzRyeE5ZUHg3U19oRUhrbw?oc=5)
 

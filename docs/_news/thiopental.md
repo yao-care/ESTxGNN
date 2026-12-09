@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thiopental. 8 indicaciones predichas."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thiopental?">
-<strong>Thiopental</strong> tiene actualmente <strong>2 noticias</strong> y 8 indicaciones predichas.
+<strong>Thiopental</strong> tiene actualmente <strong>3 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
+
+---
 
 ### [Toxicomanía realizó controles simultáneos en rutas y localidades - 7 en punto](https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdrS2IySHc1QWRkS043QllKeE4za0dhcGdpblpTZ3I0THprdVdpZWxJNFFXVlZUbFMyWUN2Vy0yamgyVS1yREhfOEpwWTJFd1dBZG10V3MxbTNGc1NnSnQ0YlhsbjFPZGk3TXZwXzdVQTJTZU9qNmp1VGN3T29HSFJTZndadW9rb3E5bXdjMVNGVHJkOWs0S1RrQ0NnVnRGOFZtUk1xcEtDd00ya0dsVkZtZXFUOTDSAbwBQVVfeXFMTm1rdFFaVG9zcE9PMDlaVVA2RjduSUYtTllTTmUzTTRwa2p5ZFJWaVFyWUdmT3RYb09JdUlQdnhKdHV0dFN4X0dLMWxDa0hRMW91bHJfdGhxVHhOQkpiSF9xLVVGYVlLandMS1JIUlNTUE1hWU9lVk5RY0QwRHBNQlNUMzZCTGtGdi1id1dINFBrNGsxLU1KaGJJWFQyXzZGTVB4V0x1WXpaMVFtU3ZYMXFmMy14QzRtWUJGVjI?oc=5)
 

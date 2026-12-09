@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre paludismo (malaria)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre paludismo (malaria). 12 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre paludismo (malaria). 17 noticias, 3 medicamentos relacionados."
 permalink: /news/malaria/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre paludismo (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre paludismo (malaria)?">
-<strong>paludismo (malaria)</strong> tiene actualmente <strong>12 noticias</strong> y 3 medicamentos relacionados.
+<strong>paludismo (malaria)</strong> tiene actualmente <strong>17 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ Esta página reúne las últimas noticias de salud sobre «paludismo» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (17)
+
+### [Trasladan en helicóptero a Cartagena a un viajero de 30 años enfermo de malaria - La Opinión de Murcia](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHcyS3ZFdUhnQS0zR1hhM1M5VVRTRVJLbzBnNXJodS1lV1Vkdm12U3FMdmpseGxsOEVfU1BnN001cm9XbDVhZUFXS09WWm83bzRyX08yWHlIb0Z1ckpHem5ZVTJ3bGNudXNlNzJKXzYyM0R1VmN3Uk52YWdpNGVDZWk0X0tCVFA1SzZNSElQNGNEeU1SMkR4TWM2a0hLMGFId09TTVYzWmtldzNLTFR5Q9IBtgFBVV95cUxNRFp3R2lCSFlCdU5tWW9lVEZIekdpQkxVTTV0UHpEczNPZ0djTF9NLTNuQ0U1Sl9LQ2VGX0NXZ3BRUXhlNWZYR1FIUEozdVVwbzJERU5DRUJ5TFRoSlU2UV9wMzczVEJmRWpQakQybHI4TzVBbjgyTEE3eTFvT3REVGIwOEV6OTl0c3lYYXpOWkxqbXE4NzVERkQyOElVZktXbkxjMVVTWjR4cUhjZ0kwMUtrclRldw?oc=5)
+
+2026-12-09
+
+Fuente: [La Opinión de Murcia](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHcyS3ZFdUhnQS0zR1hhM1M5VVRTRVJLbzBnNXJodS1lV1Vkdm12U3FMdmpseGxsOEVfU1BnN001cm9XbDVhZUFXS09WWm83bzRyX08yWHlIb0Z1ckpHem5ZVTJ3bGNudXNlNzJKXzYyM0R1VmN3Uk52YWdpNGVDZWk0X0tCVFA1SzZNSElQNGNEeU1SMkR4TWM2a0hLMGFId09TTVYzWmtldzNLTFR5Q9IBtgFBVV95cUxNRFp3R2lCSFlCdU5tWW9lVEZIekdpQkxVTTV0UHpEczNPZ0djTF9NLTNuQ0U1Sl9LQ2VGX0NXZ3BRUXhlNWZYR1FIUEozdVVwbzJERU5DRUJ5TFRoSlU2UV9wMzczVEJmRWpQakQybHI4TzVBbjgyTEE3eTFvT3REVGIwOEV6OTl0c3lYYXpOWkxqbXE4NzVERkQyOElVZktXbkxjMVVTWjR4cUhjZ0kwMUtrclRldw?oc=5)
+
+---
+
+### [Soconusco: el mosquito del paludismo ya resiste dos insecticidas comunes](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm9PTm81REFtSE02dlV0dHR1UWZBLWNRYy1QdVZlcXhuZ3Z1YnF5UkM0Q3M5OVZxbkRPZkh5N25yNEpER1ZWeVZYbUpaNzd6dTZrb3k5V1lhWjhEdWEtc2lFcFNBQ19uSnBLVlU2b2VqdUFrcFNoYmRmenNqeUtmc1dpWGdQdmVNemVlMFY4c0o3V01kMk42SnFQbWNNeDlLZmp2Qm9tQQ?oc=5)
+
+2026-12-08
+
+Fuente: [alertachiapas.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm9PTm81REFtSE02dlV0dHR1UWZBLWNRYy1QdVZlcXhuZ3Z1YnF5UkM0Q3M5OVZxbkRPZkh5N25yNEpER1ZWeVZYbUpaNzd6dTZrb3k5V1lhWjhEdWEtc2lFcFNBQ19uSnBLVlU2b2VqdUFrcFNoYmRmenNqeUtmc1dpWGdQdmVNemVlMFY4c0o3V01kMk42SnFQbWNNeDlLZmp2Qm9tQQ?oc=5)
+
+---
+
+### [Certifican a Jalisco como Estado Libre de Paludismo](https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3FXLWo3T0xlTUxrVVdzY2VaTG92U1Jxa3VkcllMaGpKNXZCZnJNMVBLcjBTRHRtS191QXFnLUVHaHl4LUpPcklBTFVsaUR6Z0dHLUlaV2dmMG9SbFZhNFFUU05lVzVrOXNrd2FaVGtMYzJEdG9MdGNXRlBHcUFhcWNsR3N3VEozTnljdjgxcmhnaEhCa1JPRUlxejIxTWZyX3JRVjZpaUJqVHdLSTFZ?oc=5)
+
+2026-12-08
+
+Fuente: [Notigram](https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3FXLWo3T0xlTUxrVVdzY2VaTG92U1Jxa3VkcllMaGpKNXZCZnJNMVBLcjBTRHRtS191QXFnLUVHaHl4LUpPcklBTFVsaUR6Z0dHLUlaV2dmMG9SbFZhNFFUU05lVzVrOXNrd2FaVGtMYzJEdG9MdGNXRlBHcUFhcWNsR3N3VEozTnljdjgxcmhnaEhCa1JPRUlxejIxTWZyX3JRVjZpaUJqVHdLSTFZ?oc=5)
+
+---
 
 ### [Obtiene Jalisco certificación como Estado Libre de Paludismo - Quadratin Jalisco](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWk5OGhXcmwtTmJVd0p4ZTJIN25SNk9feHBQLWkwWU1rNUVreTBMbGRNSmUzQkNHY0VXUDVVaU1hUkVKNUhLdG82LXdnTzhQU1FLOUp0XzF4eVkycTlOSF8xakh4a1A5SVVrbGxBUkVoMVFnV2lZbmtjdVc1aDlDbVlkVWFLVS1VZ1NMVFRFREowLUV4NHo0RWJJLTZFcW1qZkE?oc=5)
 
@@ -54,7 +78,7 @@ Fuente: [Reporte Indigo](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdn
 
 2026-12-06
 
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5) · [NW Noticias](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSXdDMHZhQk1DUHpzNVRqcDNGMnI0ODh0bmtpYjdES215SXZfVlEzWUN2ZFdXZi1uTHowTkVONEIxczNyY0pBQ2t4Ui1aMUo5VVRPdndxUUZkSTBxVEwtMFBUMlZZT3RLaHkySjZLNmF2Z0Q2ZzV4WWtOSUQ2cU94THlKNFlwaTZjQmlhVGd0Z1V5Mkk3ak1xOFh4X25TNC1PTkd0LWxydjViaThuZXBGVHZqRDFRNTFKZ3gyRFpJdm1nSFRyS1E?oc=5)
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5)
 
 ---
 
@@ -63,6 +87,14 @@ Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFl
 2026-12-06
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5)
+
+---
+
+### [Consolida Baja California años de trabajo en salud y logra certificación como entidad libre de paludismo - Uniradio Informa](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlpLRVNEOG8tY1J0SmxGUVNRSGNKX1g1eEdnYVQwX2xOZkJ5NFFRd1J1X0hnTTZHSmhFeVpKUzJrczZrSVNLUEhULU1hYWhiZ2ttSFR3MlA4UC1jS1pCTEZkbm5rMnVhNzVZWEowd0FvMlU2X0d4MGNlRTRfNkIwWGdhc0M1bUUyV1EyYVFRNVJjSVBzbFk0ZkRQMnRIM1Y1VUJRRWhnNXFvTWo0amJaeEU5Tk9nRFJWQW1uaGVXSC14am9KZHBOTXJRT1NFYS1vOHo2WEpBMUdNRFZWdUNN?oc=5)
+
+2026-12-05
+
+Fuente: [Uniradio Informa](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlpLRVNEOG8tY1J0SmxGUVNRSGNKX1g1eEdnYVQwX2xOZkJ5NFFRd1J1X0hnTTZHSmhFeVpKUzJrczZrSVNLUEhULU1hYWhiZ2ttSFR3MlA4UC1jS1pCTEZkbm5rMnVhNzVZWEowd0FvMlU2X0d4MGNlRTRfNkIwWGdhc0M1bUUyV1EyYVFRNVJjSVBzbFk0ZkRQMnRIM1Y1VUJRRWhnNXFvTWo0amJaeEU5Tk9nRFJWQW1uaGVXSC14am9KZHBOTXJRT1NFYS1vOHo2WEpBMUdNRFZWdUNN?oc=5)
 
 ---
 
@@ -103,6 +135,14 @@ Fuente: [Noticias - Énfasis](https://news.google.com/rss/articles/CBMitgFBVV95c
 2026-12-04
 
 Fuente: [Diario Vía Libre](https://news.google.com/rss/articles/CBMibEFVX3lxTE5xa1R0Sklkc0JlY0ctR0dlck93VVNpd1k4RWU3aE1UUlVFSlY2WWxZTUlIU3dfWFM0dHYyTmx4SFZjWHhySHlsTmJ6dmRxUjdsTUZTYmhGR05WVjYtZEpPckIxQnM4UjhQWjBiVw?oc=5)
+
+---
+
+### [Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo - Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
+
+2026-12-04
+
+Fuente: [Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
 
 ---
 
