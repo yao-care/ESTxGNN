@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 14 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 15 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>14 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>15 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [ANMAT prohibió un aerosol deportivo y un medicamento para la diabetes](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjVZZUVpLUF4RXl3c0NONjJwWjZxcU5IOHp5U3dzeEs1N2FMRDJsSnI3UGdKeU42bFdCdjQ4emFWZ3hDeUJxR19jUmMzcjNxVW9qZWdQYy1XS2pRVjctaS1wWnNmWWIzWHJmdU1wS3ZVSjZjSFU5cVFDV19mbXcyazJPMm5wTGIxcGlJQVVBb0NGM0lFWmJxY2xCSjRNQWFLUWxNQzdwd3hwblRRb3RDNE9md2hzZ1RsdVE?oc=5)
+
+2026-12-08
+
+Fuente: [Red43](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjVZZUVpLUF4RXl3c0NONjJwWjZxcU5IOHp5U3dzeEs1N2FMRDJsSnI3UGdKeU42bFdCdjQ4emFWZ3hDeUJxR19jUmMzcjNxVW9qZWdQYy1XS2pRVjctaS1wWnNmWWIzWHJmdU1wS3ZVSjZjSFU5cVFDV19mbXcyazJPMm5wTGIxcGlJQVVBb0NGM0lFWmJxY2xCSjRNQWFLUWxNQzdwd3hwblRRb3RDNE9md2hzZ1RsdVE?oc=5)
+
+---
 
 ### [Un medicamento para la diabetes podría prevenir ataques cardíacos y accidentes cerebrovasculares - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMWZsQkROUEMzdnRvX1ZhOGRfYXBmYnQ1WlVWWk9TSVRpdDAyZDZjeWRqWDNRd1RyYU9YNzIxMkpVOTJwNjhkSlRLTHY2TUM2RUVzMTl2ZjBRZ2RZTUdpNkI2aldSUm43VHJ2ZTl3VEZvZUg5MmMtZG1GYzZzZHgtaTlLcnFFajRNR1BtWm9JbGp2LWp0cndoSHotZ2ctMXRGb0pvY1R0aXJyLXplQ3JCay1OdVpOMHJqd0F3clFENnNXLTBCWnYtTFR4VTJ4d2p1c1JoZHlRTF9NSTDSAeABQVVfeXFMTTNZYUpkc1hsdmVFMUFyaUpxOFF5aHBLMVVaemhITXAyY0xVNVhpWHBTSW45dzVMTEJBME1ZbXpwN2tEcDBEN3FldFNBREdpczdaTVM4SU00bjFRTGRPeDZUTHVPUzR3MVhHUjNuQmVSQUI3M0hPMzN3Tml6R2ZNZ3JHb1lSa0ZqeWRld00tazd6SHN4QVhVZGxTMjI2ekZQX2FfYS1Lb19zZlYtV1N1aVJEampCak9FUWp1Z0FZaGVtUENmeDBUTU9rRm5jUFdDb0ZQcnRFLWJ0ajFEVW9BR24?oc=5)
 

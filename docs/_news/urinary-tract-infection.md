@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre infecciones urinarias (urinary tract infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre infecciones urinarias (urinary tract infection). 5 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre infecciones urinarias (urinary tract infection). 6 noticias, 4 medicamentos relacionados."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre infecciones urinarias (urinary tract infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre infecciones urinarias (urinary tract infection)?">
-<strong>infecciones urinarias (urinary tract infection)</strong> tiene actualmente <strong>5 noticias</strong> y 4 medicamentos relacionados.
+<strong>infecciones urinarias (urinary tract infection)</strong> tiene actualmente <strong>6 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «infecciones urinarias
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
 
 ### [Nueva opción antibiótica para infecciones urinarias complicadas: cefepima-zidebactam](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeUZJWFRfYkZnVzVVY1RaOFNWelBoUk5vQ2NPaUhxQ0tYVmJoaHhvblBZYXhBVm1zcjdVWnhnN1ppenhTODZlUjBucnE1TTdmRjZpTnFsUTlzbV9LUWJ4cHQ3M1JwMU82TnVhbkxFNWFGbHhtUllxVy1ZODFRa21CMWtSbzVDckV2VWtab0J6Q2taTVNQYVVlWGgxM3NtY2xJeFJuZDFQal81c3pvT3REZ1k5ZDRNUkFSNi1NdXNYNW5YYWliR3FrVzkzaG03cnJNd1o2eEtCTjFKbWVMdEJr?oc=5)
 
@@ -47,6 +47,14 @@ Fuente: [SAVALnet](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeUZJWFRf
 2026-12-04
 
 Fuente: [Tinta Pública Noticias](https://news.google.com/rss/articles/CBMi1wFBVV95cUxON2ZEa0M3c3d4a25wSFotWXA5aldRRlJvaFRadzF3OVpJNHF0Q3NsUFRTQ0JkUVR2MS0zQUxiVkJMV2pRQnFxT0QwOEdOYW5IR3I4NjFickRZaE84dC05OG1IZHhkblcwb1BNYzdaaXAteHlFNGx0eW8wZnV6VFg0YmNaZGNWQTh0Y2R2NURZelFzUTI2TGdSU1J1R1FIWmowQ3B0bW9VOHpfa1p1WXhOaUJlcExJX0ZMQ2RyQ1hqWXlJWDhuWUlHMlozelJYZWtNMUlqREdMTQ?oc=5)
+
+---
+
+### [Infecciones urinarias en el embarazo: los síntomas que jamás debes ignorar para proteger a tu bebé](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXphdGxMX1V3UDY0NHV2U0hhQTlaY3dHVjJ6czJQRW5taHZtS0tjWVd4X2N4dUhEV3dVU0ZJaWdYUWdJa1pSZ3RteDJEVmVkZmREUWdrZEFEZjZsM1RQR001OHBRNFFCZGVxYjJnbFBRNWpLYURobThmYnc4VDJPZFZ0QkFBWUFWMG5QVGZYV01SNDFSMGZJStIBmAFBVV95cUxNNWhxRG1ncXlXamc0N0lxLVpJRzJOTGRyNmtITHN3QVNVMHBNdHNaWUJ2N0lCcElCMVZXTkNhNllUM3ZoNExFYkFKMmo2US1WMWNIT3prelRmeHpRcDcwdl9VZXF2cVQtbDYxSjd2LXZ0SjVIVTlFUUg4c0NVNmRILWdPUnJLb1lsVUROd1BqSXpNQ3ZvVnRBZQ?oc=5)
+
+2026-12-03
+
+Fuente: [Telediario](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXphdGxMX1V3UDY0NHV2U0hhQTlaY3dHVjJ6czJQRW5taHZtS0tjWVd4X2N4dUhEV3dVU0ZJaWdYUWdJa1pSZ3RteDJEVmVkZmREUWdrZEFEZjZsM1RQR001OHBRNFFCZGVxYjJnbFBRNWpLYURobThmYnc4VDJPZFZ0QkFBWUFWMG5QVGZYV01SNDFSMGZJStIBmAFBVV95cUxNNWhxRG1ncXlXamc0N0lxLVpJRzJOTGRyNmtITHN3QVNVMHBNdHNaWUJ2N0lCcElCMVZXTkNhNllUM3ZoNExFYkFKMmo2US1WMWNIT3prelRmeHpRcDcwdl9VZXF2cVQtbDYxSjd2LXZ0SjVIVTlFUUg4c0NVNmRILWdPUnJLb1lsVUROd1BqSXpNQ3ZvVnRBZQ?oc=5)
 
 ---
 
