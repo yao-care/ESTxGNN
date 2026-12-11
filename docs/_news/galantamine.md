@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Galantamine. 9 indicaciones predichas."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Galantamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>3 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>4 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [El medicamento contra el alzheimer que no financia España pero sí Alemania - Las Provincias](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEZMa2psSnNrb1cxZUFZUEc0WGR2c2dZYmpac2REX3Zval9aZmQ0c2VOMmZQNU9Cd2pmb3REZXhwMlZHNGQtQmduc2FrZDNob3dXZThXd01sS1VfdTZnTnpEZE0zNHRFMTdkSkd6R2l3ZHppUUgwUE5ERk5WMkxkMkVZYzR2UXpaMllDNU1qUzg1WDJoYUhqWVJkWENRVGVSbFdxd0s5dTNiU1k5bExEX2J2cE9ZY3A5MFJlVDdB0gHDAUFVX3lxTE9PeHpHRm9zTTBSZXFMMnFCbW4waEZ3SjU0UTZXQS1DYWVHczdEUG5LTnItU0E0N1NjSjhqcUk5MGpIcUV3Y1FoLU90QzFnRVdHV3BUZElOWUVSTEo0MXhhUDZyYlJDcmc3QnJBa1dQU3hRTGREYWJsZDZvejJQQWF5VGdYWlVUWFVXZ0otcWFlRWhXelZiRVhzRVBMeFpMWFVTUlhwZ1FUdEtPUzZKWDc1ZzJmSk1Iaml5bjFWUWVLYlFucw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [Las Provincias](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEZMa2psSnNrb1cxZUFZUEc0WGR2c2dZYmpac2REX3Zval9aZmQ0c2VOMmZQNU9Cd2pmb3REZXhwMlZHNGQtQmduc2FrZDNob3dXZThXd01sS1VfdTZnTnpEZE0zNHRFMTdkSkd6R2l3ZHppUUgwUE5ERk5WMkxkMkVZYzR2UXpaMllDNU1qUzg1WDJoYUhqWVJkWENRVGVSbFdxd0s5dTNiU1k5bExEX2J2cE9ZY3A5MFJlVDdB0gHDAUFVX3lxTE9PeHpHRm9zTTBSZXFMMnFCbW4waEZ3SjU0UTZXQS1DYWVHczdEUG5LTnItU0E0N1NjSjhqcUk5MGpIcUV3Y1FoLU90QzFnRVdHV3BUZElOWUVSTEo0MXhhUDZyYlJDcmc3QnJBa1dQU3hRTGREYWJsZDZvejJQQWF5VGdYWlVUWFVXZ0otcWFlRWhXelZiRVhzRVBMeFpMWFVTUlhwZ1FUdEtPUzZKWDc1ZzJmSk1Iaml5bjFWUWVLYlFucw?oc=5)
+
+---
 
 ### [Los 4 medicamentos comunes que nuevos estudios asocian con la demencia](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFluSDlzZ0dDWmRWRGFtR1l4UFFQVzU0Uk82SGw1OTFmaTRUazIteFVFUnNQVDVJS2xFNmdBTlFSaElYWC02UWdFWXZnMTdxbVU5dHdZTW9qeDg3Sl9rZmN4cDRtUEdsa3RabVJiN0dkRFNpTnRESFJHbzFpNHcwTGxaNzVrYmVyTUxNRk1zSW1lMlN3aE5qUE01RHU5RUFEUkhFdXhKNkjSAa4BQVVfeXFMTkNWbGdVTFMwTFRwWWRzSVhwU0xzQ1ZsQUt6bVB3MDcxVGVsMFBsZzlTQ3UtS1BQSENBWTdNeW9nZzhqaC1XVmxDN0Z0NTJwU0ZfMWxIZ1JPVWwyc0EtaGw1ZXpSRVktTWZ6N3ZNa3JWSlFPLWZxS1FXLVlnX3d2NEItMnMxUFY5bHprZ1pWUXZleHM3UmpOSVBwb2ZPSE02LWxDaXVoeGFaZ3QzZ19B?oc=5)
 

@@ -276,6 +276,18 @@
       "count": 6
     }
   ],
+  "/drugs/biotin/": [
+    {
+      "url": "/news/biotin/",
+      "title": "Noticias sobre Biotin",
+      "count": 1
+    },
+    {
+      "url": "/news/dyspepsia/",
+      "title": "Noticias sobre dispepsia funcional (dyspepsia)",
+      "count": 1
+    }
+  ],
   "/drugs/biperiden/": [
     {
       "url": "/news/biperiden/",
@@ -319,12 +331,12 @@
     {
       "url": "/news/brodalumab/",
       "title": "Noticias sobre Brodalumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/eye-disease/",
-      "title": "Noticias sobre enfermedades oculares (eye disease)",
-      "count": 3
+      "title": "Noticias sobre Enfermedad ocular (eye disease)",
+      "count": 4
     }
   ],
   "/drugs/bromazepam/": [
@@ -343,12 +355,12 @@
     {
       "url": "/news/bromfenac/",
       "title": "Noticias sobre Bromfenac",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/eye-disease/",
-      "title": "Noticias sobre enfermedades oculares (eye disease)",
-      "count": 3
+      "title": "Noticias sobre Enfermedad ocular (eye disease)",
+      "count": 4
     }
   ],
   "/drugs/bromocriptine/": [
@@ -473,12 +485,12 @@
     {
       "url": "/news/capreomycin/",
       "title": "Noticias sobre Capreomycin",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/meningococcal-infection/",
-      "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
-      "count": 11
+      "title": "Noticias sobre meningococo (meningococcal infection)",
+      "count": 14
     }
   ],
   "/drugs/carbamazepine/": [
@@ -810,16 +822,16 @@
     {
       "url": "/news/desogestrel/",
       "title": "Noticias sobre Desogestrel",
-      "count": 3
-    },
-    {
-      "url": "/news/acne/",
-      "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
+      "count": 5
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
       "count": 2
     },
     {
@@ -895,12 +907,12 @@
     {
       "url": "/news/dienogest/",
       "title": "Noticias sobre Dienogest",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/amenorrhea/",
@@ -1182,12 +1194,12 @@
     {
       "url": "/news/ethambutol/",
       "title": "Noticias sobre Ethambutol",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/meningococcal-infection/",
-      "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
-      "count": 11
+      "title": "Noticias sobre meningococo (meningococcal infection)",
+      "count": 14
     }
   ],
   "/drugs/etonogestrel/": [
@@ -1290,12 +1302,12 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Noticias sobre Fludrocortisone",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/eye-disease/",
-      "title": "Noticias sobre enfermedades oculares (eye disease)",
-      "count": 3
+      "title": "Noticias sobre Enfermedad ocular (eye disease)",
+      "count": 4
     }
   ],
   "/drugs/fluocinonide/": [
@@ -1384,12 +1396,12 @@
     {
       "url": "/news/galantamine/",
       "title": "Noticias sobre Galantamine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "Noticias sobre demencia (alzheimer disease)",
-      "count": 3
+      "title": "Noticias sobre alzheimer (alzheimer disease)",
+      "count": 4
     }
   ],
   "/drugs/ganirelix/": [
@@ -2020,6 +2032,18 @@
       "count": 1
     }
   ],
+  "/drugs/metronidazole/": [
+    {
+      "url": "/news/metronidazole/",
+      "title": "Noticias sobre Metronidazole",
+      "count": 1
+    },
+    {
+      "url": "/news/myiasis/",
+      "title": "Noticias sobre miasis (myiasis)",
+      "count": 1
+    }
+  ],
   "/drugs/mianserin/": [
     {
       "url": "/news/mianserin/",
@@ -2363,6 +2387,11 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/metastatic-neoplasm/",
+      "title": "Noticias sobre metástasis (metastatic neoplasm)",
+      "count": 3
     }
   ],
   "/drugs/olanzapine/": [
@@ -3637,6 +3666,11 @@
     {
       "url": "/news/venetoclax/",
       "title": "Noticias sobre Venetoclax",
+      "count": 6
+    },
+    {
+      "url": "/news/metastatic-neoplasm/",
+      "title": "Noticias sobre metástasis (metastatic neoplasm)",
       "count": 3
     },
     {
@@ -3690,12 +3724,12 @@
     {
       "url": "/news/volanesorsen/",
       "title": "Noticias sobre Volanesorsen",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/meningococcal-infection/",
-      "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
-      "count": 11
+      "title": "Noticias sobre meningococo (meningococcal infection)",
+      "count": 14
     },
     {
       "url": "/news/sickle-cell-disease-and-related-diseases/",

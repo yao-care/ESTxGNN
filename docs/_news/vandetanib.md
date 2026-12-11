@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vandetanib. 10 indicaciones predichas."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Vandetanib
@@ -43,6 +43,106 @@ Esta página combina las indicaciones predichas por IA para Vandetanib con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Cultivar el tumor de cada paciente, un 'banco de pruebas' para combatir el cáncer cerebral - El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2dMQVJtcWlrN1RjNkI4UDVlNXJadUl6TlZUSUNlWk9hN3ZkN2VLWmFCTEo1MUc0SXM3YnotbFBRY0VVQ1FTTXdZSmFLdHd6RmFvbjlGcHUtR2lXMkRCN29YcjJaaVhvemJuZ0dtQVBCWkFOVmNfTjBjZ29teU1XOWNjQVFUOUNGMDZudFlPVEpNNUtJT2J1MndtV2Iwa01ldkRIc0FCbGxVWXNRLWRUWnYzVmVoOXl1Q01aWVRYWFpTbENTelUwSzhKNTZhZ9IB0wFBVV95cUxPNm5DU1ZhQ3JuZ1UzempHR2Y2WXVYRFpmVTlsa0hJMGI2N1RJT1huT2N5TkJDS1NDblpKN0xEZWJjSmYtTkFoQnpfTkpCS2dRUFd6WHZDa3NGNGJaRTlrVWd4cDJNSzF5a0NmWEpFdFFLZ1VPSW5BQWJuWnZFbUVtODl1a1NMTTZzRzhXQTNmM1NOLXFOVmhJc0w2eXJMWGtJUGhRUXhrZWg3dFRXWXFuZm8tdTJ5WjJDdmo4R2gtejNJZEh1LUNvYUJYNWhFRDloVzhV?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
+
+Fuente: [El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2dMQVJtcWlrN1RjNkI4UDVlNXJadUl6TlZUSUNlWk9hN3ZkN2VLWmFCTEo1MUc0SXM3YnotbFBRY0VVQ1FTTXdZSmFLdHd6RmFvbjlGcHUtR2lXMkRCN29YcjJaaVhvemJuZ0dtQVBCWkFOVmNfTjBjZ29teU1XOWNjQVFUOUNGMDZudFlPVEpNNUtJT2J1MndtV2Iwa01ldkRIc0FCbGxVWXNRLWRUWnYzVmVoOXl1Q01aWVRYWFpTbENTelUwSzhKNTZhZ9IB0wFBVV95cUxPNm5DU1ZhQ3JuZ1UzempHR2Y2WXVYRFpmVTlsa0hJMGI2N1RJT1huT2N5TkJDS1NDblpKN0xEZWJjSmYtTkFoQnpfTkpCS2dRUFd6WHZDa3NGNGJaRTlrVWd4cDJNSzF5a0NmWEpFdFFLZ1VPSW5BQWJuWnZFbUVtODl1a1NMTTZzRzhXQTNmM1NOLXFOVmhJc0w2eXJMWGtJUGhRUXhrZWg3dFRXWXFuZm8tdTJ5WjJDdmo4R2gtejNJZEh1LUNvYUJYNWhFRDloVzhV?oc=5)
+
+---
+
+### [Cultivar el tumor de cada paciente como 'banco de pruebas': investigadores europeos buscan los fármacos más eficaces contra el cáncer cerebral - El Periódico](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOF9uODBIRWxPdFJPVTRpVG41XzNSbC1yU1ZuQ2VBQVVZSWdvMS1xVnZzWWpiV1FTdE1sajc5bE9tNzlsUjdPZ3JjeHFDQVFyQklJYUZRcU12LWFZbjRwMFdsRHFBT2wzTWtobEhhbnFHT19NUDFuMFBON05CaEFyUGtXenRaLTVVUi0tT1VKcE90Uy1XUmNfQ1hESXFCR2ZpekZxT1VxV1pqV1FtMkFONzZDQnBjVnZFaTYyLXhJMUxnNDM0Q2hTaGtaNEZnb00ya3ZzT09JRHFOZWNj0gHcAUFVX3lxTE1iUjNMTVN0T0Z0UnV4eE9Kb2RZb1FSRnRSb1RzbmNScWJfWURTMUJjY1JhMnVRU2NnNENYZzljQkVBZFk3d08tZlZyVnFhUUZOdjFMR0pTRnp6QXZyNTBjWmRZNjFNVV9nQWZmT3ZReGJBX0NudHhYMmRwTXZIcnkxNVd0UnNxSndIUVBfREFvam1SakEzOGpDMDU1ZnktSlRVQlRyeXB3OGVQUmhiZnV4MXgweTgyUzEtYk5UOGJLY043aURKT1g3TEhGb0k3V1JQVDNTTWkyOGpRWkQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOF9uODBIRWxPdFJPVTRpVG41XzNSbC1yU1ZuQ2VBQVVZSWdvMS1xVnZzWWpiV1FTdE1sajc5bE9tNzlsUjdPZ3JjeHFDQVFyQklJYUZRcU12LWFZbjRwMFdsRHFBT2wzTWtobEhhbnFHT19NUDFuMFBON05CaEFyUGtXenRaLTVVUi0tT1VKcE90Uy1XUmNfQ1hESXFCR2ZpekZxT1VxV1pqV1FtMkFONzZDQnBjVnZFaTYyLXhJMUxnNDM0Q2hTaGtaNEZnb00ya3ZzT09JRHFOZWNj0gHcAUFVX3lxTE1iUjNMTVN0T0Z0UnV4eE9Kb2RZb1FSRnRSb1RzbmNScWJfWURTMUJjY1JhMnVRU2NnNENYZzljQkVBZFk3d08tZlZyVnFhUUZOdjFMR0pTRnp6QXZyNTBjWmRZNjFNVV9nQWZmT3ZReGJBX0NudHhYMmRwTXZIcnkxNVd0UnNxSndIUVBfREFvam1SakEzOGpDMDU1ZnktSlRVQlRyeXB3OGVQUmhiZnV4MXgweTgyUzEtYk5UOGJLY043aURKT1g3TEhGb0k3V1JQVDNTTWkyOGpRWkQ?oc=5)
+
+---
+
+### [El CNIO se suma a un consorcio que busca adaptar los tratamientos a cada tumor cerebral](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3dOR01lRTl2Yy1LOU1jUEx2Y3IyTUFiekN2N01XTk02bFhyREVNSUh4ekVadXRjd05ScDVmWml1bXA1QXRxbGFYekdsS0luS2stXzhSU1Z0WDBSeDN0ZTJja0F2SmdGUW9jXzlhVi1KMmtTYlNoaDdNdE9XVGlDWVFkVXBGcVk2bHV6a21kMmd0dk1JblBoUGhWcU5nblZoQ0JoNExYeUx2djRIaU93eHZwWmEwbkE4MWdKdm9abkxHUEHSAcMBQVVfeXFMTTN3TkdNZUU5dmMtSzlNY1BMdmNyMk1BYnpDdjdNV05NNmxYckRFTUlIeHpFWnV0Y3dOUnA1ZlppdW1wNUF0cWxhWHpHbEtJbktrLV84UlNWdFgwUngzdGUyY2tBdkpnRlFvY185YVYtSjJrU2JTaGg3TXRPV1RpQ1lRZFVwRnFZNmx1emttZDJndHZNSW5QaFBoVnFOZ25WaENCaDRMWHlMdnY0SGlPd3h2cFphMG5BODFnSnZvWm5MR1BB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3dOR01lRTl2Yy1LOU1jUEx2Y3IyTUFiekN2N01XTk02bFhyREVNSUh4ekVadXRjd05ScDVmWml1bXA1QXRxbGFYekdsS0luS2stXzhSU1Z0WDBSeDN0ZTJja0F2SmdGUW9jXzlhVi1KMmtTYlNoaDdNdE9XVGlDWVFkVXBGcVk2bHV6a21kMmd0dk1JblBoUGhWcU5nblZoQ0JoNExYeUx2djRIaU93eHZwWmEwbkE4MWdKdm9abkxHUEHSAcMBQVVfeXFMTTN3TkdNZUU5dmMtSzlNY1BMdmNyMk1BYnpDdjdNV05NNmxYckRFTUlIeHpFWnV0Y3dOUnA1ZlppdW1wNUF0cWxhWHpHbEtJbktrLV84UlNWdFgwUngzdGUyY2tBdkpnRlFvY185YVYtSjJrU2JTaGg3TXRPV1RpQ1lRZFVwRnFZNmx1emttZDJndHZNSW5QaFBoVnFOZ25WaENCaDRMWHlMdnY0SGlPd3h2cFphMG5BODFnSnZvWm5MR1BB?oc=5)
+
+---
+
+### [El CNIO participa en un consorcio internacional que busca personalizar el tratamiento del cáncer cerebral](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckc3d25SdUpKWFJlRXZ5enAwQ0k1cnd6bWswZWRBQ3ZhN3BMZ0JBaUEtOGttdVc4UGlTbDczSndsM1hxZFRfeV9TTk5qVVo4ajI0VDBESmNOQ0lOa0IyeXFNcy01VTJVNzdOaXJFemw5a3BtM3FPYmZzbW9GNFJGUG4za1ZQaXAxS1Axb0MxVWJNM3A2Q25EMXA4WnVFT3JqZEtHTEtFRU5FOS16M3l0WFRDYVJnaEhscjEyR0RBS0QtdW5yNzFYUjBFbWtfdkZSV2lwNDQzeUtNX2VndkY0TzNNMDRoYkZ5WFdOVmpPbWo?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckc3d25SdUpKWFJlRXZ5enAwQ0k1cnd6bWswZWRBQ3ZhN3BMZ0JBaUEtOGttdVc4UGlTbDczSndsM1hxZFRfeV9TTk5qVVo4ajI0VDBESmNOQ0lOa0IyeXFNcy01VTJVNzdOaXJFemw5a3BtM3FPYmZzbW9GNFJGUG4za1ZQaXAxS1Axb0MxVWJNM3A2Q25EMXA4WnVFT3JqZEtHTEtFRU5FOS16M3l0WFRDYVJnaEhscjEyR0RBS0QtdW5yNzFYUjBFbWtfdkZSV2lwNDQzeUtNX2VndkY0TzNNMDRoYkZ5WFdOVmpPbWo?oc=5)
+
+---
+
+### [Europa abre la puerta a dos terapias chinas que amenazan el dominio de las grandes 'farma' en oncología - El Economista](https://news.google.com/rss/articles/CBMihAJBVV95cUxOejl2OElEcWFHZTFhSzFEbnNwSndBUnA3b3c3bUpacmRCM0Vmd2dJa3VMRDQxMXViaDFxdXYyREVDNmtzVXByelJsUUxPU0RERkVnY1lJanJ3T0Zlc3NJdHhxUUxDdHVHS1FBU0d4b09icnZJXzhTY2QzcVozRUp3WFFROC1vMkxxb0dfblRfRFljeVpMLXpJUXNCaTQ5UmlFTk0yQmV4WHN0QnJCSUpqVGJYQ2oxNnVVRWMzYkc1UWt4NVpQbHFXRlFzdFhkVkxZRVk2Nk82cWFuVm92T1g2eDVyNXVaQmhkZjloakRnR29sX1IyaEEwcTFOZlZkNXQ1SFhyM9IB7wFBVV95cUxQVEtEZnZwRjIzdUE0LVk2RlpibFA3V3dORV9ZdmZFV083T2w5WEdoZGpmYmR1OGVYZUhzckgzczRqd3BLVEU1UjFPLTJtdl9BTzh1UnNyaklFWnc2Yl9uaVA2N3UzbU9Kb3BhcUp5LTNrWlhyOUVELWpHLVpldWFIZUVlUGVjOFliWjNjSzhTR3o2YmZLdUJGYjdkNXQ5WE10OGZVZWZFVXlTcWY5bE8wODZTLThfS0xxNDcwR3VnNnNPeWRpLWFFNC1QLUFuZTZHT1JRQ1hSaHpyRGYxM21kUTd5QXZwaVBLVWt1ME1RTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMihAJBVV95cUxOejl2OElEcWFHZTFhSzFEbnNwSndBUnA3b3c3bUpacmRCM0Vmd2dJa3VMRDQxMXViaDFxdXYyREVDNmtzVXByelJsUUxPU0RERkVnY1lJanJ3T0Zlc3NJdHhxUUxDdHVHS1FBU0d4b09icnZJXzhTY2QzcVozRUp3WFFROC1vMkxxb0dfblRfRFljeVpMLXpJUXNCaTQ5UmlFTk0yQmV4WHN0QnJCSUpqVGJYQ2oxNnVVRWMzYkc1UWt4NVpQbHFXRlFzdFhkVkxZRVk2Nk82cWFuVm92T1g2eDVyNXVaQmhkZjloakRnR29sX1IyaEEwcTFOZlZkNXQ1SFhyM9IB7wFBVV95cUxQVEtEZnZwRjIzdUE0LVk2RlpibFA3V3dORV9ZdmZFV083T2w5WEdoZGpmYmR1OGVYZUhzckgzczRqd3BLVEU1UjFPLTJtdl9BTzh1UnNyaklFWnc2Yl9uaVA2N3UzbU9Kb3BhcUp5LTNrWlhyOUVELWpHLVpldWFIZUVlUGVjOFliWjNjSzhTR3o2YmZLdUJGYjdkNXQ5WE10OGZVZWZFVXlTcWY5bE8wODZTLThfS0xxNDcwR3VnNnNPeWRpLWFFNC1QLUFuZTZHT1JRQ1hSaHpyRGYxM21kUTd5QXZwaVBLVWt1ME1RTQ?oc=5)
+
+---
+
+### [El drama de Antonio, vecino de Trigueros con diagnóstico tardío de cáncer en el SAS: Maíllo relata su caso en el Parlamento con él en la tribuna](https://news.google.com/rss/articles/CBMimwJBVV95cUxNdVI5V2pYZF93V3dyelBtR1FGdDc0VXRnQWlQV21OQnU1Y1ZBdW0tZUotbV9RM0VkMFlrTmhmRXpKblpsMVgyRklKcEhNUDN0aWo3Unl4Z1ZQRHI4VGJmQXM0LV9LMDl3d1Z6OHNZa3J1LXB6eXhxS1dGUDZCWE9jblF4dUlDalAybFVCZEFHV29zU2RCdUlqSWpIZGx5RTB0bTM4Qk5FX1lxS01FYjlfdjMwSE1kSTVTNk9ickxEX1JoWmZ4YUZ1YXBDeGxhRjlVWmhycHNKVVBhcmtaZkplQ1lyenFzUXVjZjVXZmJkU1NvVC1vYnAyeHR5elZYNHpoRzBhOU80cDkyUTE5RFhxZkFlM0Q4UVVueW9B?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
+
+Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMimwJBVV95cUxNdVI5V2pYZF93V3dyelBtR1FGdDc0VXRnQWlQV21OQnU1Y1ZBdW0tZUotbV9RM0VkMFlrTmhmRXpKblpsMVgyRklKcEhNUDN0aWo3Unl4Z1ZQRHI4VGJmQXM0LV9LMDl3d1Z6OHNZa3J1LXB6eXhxS1dGUDZCWE9jblF4dUlDalAybFVCZEFHV29zU2RCdUlqSWpIZGx5RTB0bTM4Qk5FX1lxS01FYjlfdjMwSE1kSTVTNk9ickxEX1JoWmZ4YUZ1YXBDeGxhRjlVWmhycHNKVVBhcmtaZkplQ1lyenFzUXVjZjVXZmJkU1NvVC1vYnAyeHR5elZYNHpoRzBhOU80cDkyUTE5RFhxZkFlM0Q4UVVueW9B?oc=5)
+
+---
+
+### [Beijing Sinotau International Pharmaceutical Technology anuncia la aprobación de cloruro de radio [223Ra] inyectable para el cáncer de próstata resistente a la castración con metástasis óseas sintomáticas - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2JnT25JREZheFNTMFUzZ0N4NnVWdXI3b25JY0QzRHRIUTFsUTY0MUp0MGZrcTdISEZaWTFhU3Z1alpzZDAyUmRCVzFIUzZSS2txMGl3UXRHOXd6djJwbUdBcVgzcElYTUpLa0d2LU9oaVVIMldLTUZpaWlPQXowN3ZMZmZxQXZqRDY5N3FtR3hQRFVTRTN1Yk9xWlNDV3lwd1AwUHNjeVJQZE1vRy1mN3E1ejlDUzBwWVhlZDlBc0pCZkpBZEQ3WkV0T2wzR3p2b1RXVHNQSENxbHNpWGFUaVdaczBSOWMxY1VV?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2JnT25JREZheFNTMFUzZ0N4NnVWdXI3b25JY0QzRHRIUTFsUTY0MUp0MGZrcTdISEZaWTFhU3Z1alpzZDAyUmRCVzFIUzZSS2txMGl3UXRHOXd6djJwbUdBcVgzcElYTUpLa0d2LU9oaVVIMldLTUZpaWlPQXowN3ZMZmZxQXZqRDY5N3FtR3hQRFVTRTN1Yk9xWlNDV3lwd1AwUHNjeVJQZE1vRy1mN3E1ejlDUzBwWVhlZDlBc0pCZkpBZEQ3WkV0T2wzR3p2b1RXVHNQSENxbHNpWGFUaVdaczBSOWMxY1VV?oc=5)
+
+---
+
+### [Moreno admite la "situación calamitosa" de Antonio, con cáncer diagnosticado tarde: "Le coincidieron dos días de huelga" - Ultima Hora](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQODNBNHFCdVdHREpvUlBpQzFKSXc3aWdTVzNoYUF6WUhaR01QVHJ6YmJ1YlJFenpYZWtyS3hmQmJFS3FNdldxdkJ6Skh0dmNqVWNQQVdZbmJSZDlIRml2c3RCTHg5OFRYVEhCeXFMQ2E1bm5fQVZPSEJEM3JwQ2dPMDIzQ3p2YV9nUkFKODdTd1M0UmJzWFJIYVV2V0ZZTTVWeVVJcUVlMjc5SWVTZlh2cTZtOGdDSmJTSU9QeGl4aV9LbGhxOWdLT1AybkNXR1h0RUlmTWNFQUQ5Y3k2bWJCd2RjNnQ4UkdwOVBGYTh4NkJuS2E2eDBxdHQ0Wmp2UQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQODNBNHFCdVdHREpvUlBpQzFKSXc3aWdTVzNoYUF6WUhaR01QVHJ6YmJ1YlJFenpYZWtyS3hmQmJFS3FNdldxdkJ6Skh0dmNqVWNQQVdZbmJSZDlIRml2c3RCTHg5OFRYVEhCeXFMQ2E1bm5fQVZPSEJEM3JwQ2dPMDIzQ3p2YV9nUkFKODdTd1M0UmJzWFJIYVV2V0ZZTTVWeVVJcUVlMjc5SWVTZlh2cTZtOGdDSmJTSU9QeGl4aV9LbGhxOWdLT1AybkNXR1h0RUlmTWNFQUQ5Y3k2bWJCd2RjNnQ4UkdwOVBGYTh4NkJuS2E2eDBxdHQ0Wmp2UQ?oc=5)
+
+---
+
+### [Señales que podrían advertir cáncer de piel infantil - - Perú Informa](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlE4OGlZQzE2WU9GbGpTYVpTLThMMjRJcTJrSGpRcFdocGowWTBrYU1HS3RTSzAwbS1iMHhWUk91Q3F1bDk4bkVWVjVVdTJzR0F6MjRGd29RNUJaM1dzcUZJR3NkTFZzX0NLYTNWdnpmUUVhQkt5QUVaU2xlb2NtUUt6WW5EeE11?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
+
+Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlE4OGlZQzE2WU9GbGpTYVpTLThMMjRJcTJrSGpRcFdocGowWTBrYU1HS3RTSzAwbS1iMHhWUk91Q3F1bDk4bkVWVjVVdTJzR0F6MjRGd29RNUJaM1dzcUZJR3NkTFZzX0NLYTNWdnpmUUVhQkt5QUVaU2xlb2NtUUt6WW5EeE11?oc=5)
+
+---
+
+### [Llegó a la final en Gran Hermano 2016, le diagnosticaron cáncer con metástasis, hoy está internado y pide ayuda desesperado: "Estoy pesando 48 kilos" - Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1ZjN2g3Y1cyR3lwVUxsSURmTV9CSGdqYTV4UFdVbGxpU2FrN3NsekRNUHpRMk05b2tFZk1NVTBJQVdKbWZveHZMN3htRzNoclBna3N4TldTbU5tdEJ6R1hTbWMxOTUteEVxal9GdnRCdmw4TWFwOTdkNHBrYXc2S2Zmc0lUTUFT?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
+
+Fuente: [Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1ZjN2g3Y1cyR3lwVUxsSURmTV9CSGdqYTV4UFdVbGxpU2FrN3NsekRNUHpRMk05b2tFZk1NVTBJQVdKbWZveHZMN3htRzNoclBna3N4TldTbU5tdEJ6R1hTbWMxOTUteEVxal9GdnRCdmw4TWFwOTdkNHBrYXc2S2Zmc0lUTUFT?oc=5)
+
+---
 
 ### [Joven de 22 años revela los primeros síntomas que presentó por un cáncer de intestino incurable: 'Nunca se es demasiado joven para esta enfermedad' - El Tiempo](https://news.google.com/rss/articles/CBMikAJBVV95cUxNOFBSWERPWGVTNzRLazExSTRMSmg4NXhTVHNtcTFNRTB6ZDlFdWZaMHdZUmQ3TVhjRlVhNXJiMGpFS0RtX0U1TjROZVJaT01Qbm91TW80VTBQWnVPLVVoSk15LWtpbm1WSXdZN0tQZWEzeXpZTWVQaVZ4LW1yLTNYYjB5RXVpZnh2eE83RWFrM1l4MmpPd1lackcxUFBVVElQSTJQVFl6clZLSnhyd0xLZXVNcmpBeGdiQ1R0YXdHU3NmT2xvaUlnX0tOQ0NESklOV3VydjhUTjV1M2lSaGthakFUejZGeVQ3SDJWMXEtRXZHajJtaFFGUF9yRUdnUGpOTklhXzJZOUZ1aFQ0X0pNRtIBlgJBVV95cUxOVF96U2g1Y0hTQ0pVdVREeHByeE1CNnR1WVE2RXpNWDB6VEdha3NhLTZhclIwN193NEI1d0ZzQ29DUDE2MGxsQWtPYjN0MzVLVlBtT1BiMGJEREZQSm9iSGFGa2lEcXpBSGpLOWtmZDRLclJlbWlLVjFaa2FhQ3N1MUxDbkRQUWNGTzE4RmVWQkFicHpFbV92Yi0td0NCNlRTTzJsdzZndXNVOUFWeTY0b3hvbG95eGxnend1a1phaDV2M1ZhbU4tVXVmTVJBUHNMTUtfNmF3eGV2b093ZEJGSjRWM1RnRm4xQmpGVFMyNjQ2RFRHNjgxOTlLcXd6ZmR4Rk9iTE9mS1ljelN4NFVsVGJwbGl5QQ?oc=5)
 
@@ -441,106 +541,6 @@ Fuente: [Yahoo](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWW1fVHJ6aVV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTBpQjBGbzQwTk1YZnVIRzNZeU1uMG10d0tWU3NDR3I5d0c1SmNwRFVSS1JiS2pDY2hnWlZqdTM1SmlLRFlSLWMzeTNKckJBcnFMbmxEd3cyZ3FUVXNPaGphUnRSckdBWVlRN2lhWVoxLTZTYk9SZUlGb01HdGJJQUQ4M2stWEhwSjNNR3VXV0hsQlliU1RqOGpCWWdGUXpQ?oc=5)
-
----
-
-### [Reincorporación laboral cáncer hematológico - Somos Pacientes](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdzNyWXZCRmRibjlUeVJwcjVMcnhaNWtTUnBJeVEwc1pqaGwzN3IyUXRHU1hnYnpFUW83YkN2X2xFOGlROXpLSFd3SlV1THR2R1VOakJIWnFNTTEtenVkaW9ZNzgtb2dFLWNLMkRMMU5FYl9OWU9ZazI2N0lhakJiVlRtQ3JVdlRRUDZPT2E1R0NyTF9BcFNQOXk2MEcwRkZwOTFjek96b25BWUx1MlYyV0c2YVAyRmc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
-
-Fuente: [Somos Pacientes](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdzNyWXZCRmRibjlUeVJwcjVMcnhaNWtTUnBJeVEwc1pqaGwzN3IyUXRHU1hnYnpFUW83YkN2X2xFOGlROXpLSFd3SlV1THR2R1VOakJIWnFNTTEtenVkaW9ZNzgtb2dFLWNLMkRMMU5FYl9OWU9ZazI2N0lhakJiVlRtQ3JVdlRRUDZPT2E1R0NyTF9BcFNQOXk2MEcwRkZwOTFjek96b25BWUx1MlYyV0c2YVAyRmc?oc=5)
-
----
-
-### [Un sencillo análisis de sangre contra el cáncer de ovario - La Razón](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0dxWUdCZFc1eUhMdUF5azBfLU9GZmQ2VWozUDUwa3pIYmxmdXlpSV80QmtMTFNqeUpObWZPMzJ5WUVNSmhsNHhLUmJSd21HZXBleUZEaUVEZUNqU0RBOUdmLWRodUFCSGRNSjM5LUJ3QWZ6SXZVNVVvMFFiaUhqU0ZXQTRLaDY1N3pRWVhQSmhvejRGendPVVJSVTN4TTZrUXdZRUVFbEFOOWNnSC1SdEZTb3UxVklqUjU1Rk1STnXSAcABQVVfeXFMTzNHcVlHQmRXNXlITHVBeWswXy1PRmZkNlVqM1A1MGt6SGJsZnV5aUlfNEJrTExTanlKTm1mTzMyeVlFTUpobDR4S1JiUndtR2VwZXlGRGlFRGVDalNEQTlHZi1kaHVBQkhkTUozOS1Cd0Fmekl2VTVVbzBRYmlIalNGV0E0S2g2NTd6UVlYUEpob3o0Rnp3T1VSUlUzeE02a1F3WUVFRWxBTjljZ0gtUnRGU291MVZJalI1NUZNUk51?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de ovario</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
-
-Fuente: [La Razón](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0dxWUdCZFc1eUhMdUF5azBfLU9GZmQ2VWozUDUwa3pIYmxmdXlpSV80QmtMTFNqeUpObWZPMzJ5WUVNSmhsNHhLUmJSd21HZXBleUZEaUVEZUNqU0RBOUdmLWRodUFCSGRNSjM5LUJ3QWZ6SXZVNVVvMFFiaUhqU0ZXQTRLaDY1N3pRWVhQSmhvejRGendPVVJSVTN4TTZrUXdZRUVFbEFOOWNnSC1SdEZTb3UxVklqUjU1Rk1STnXSAcABQVVfeXFMTzNHcVlHQmRXNXlITHVBeWswXy1PRmZkNlVqM1A1MGt6SGJsZnV5aUlfNEJrTExTanlKTm1mTzMyeVlFTUpobDR4S1JiUndtR2VwZXlGRGlFRGVDalNEQTlHZi1kaHVBQkhkTUozOS1Cd0Fmekl2VTVVbzBRYmlIalNGV0E0S2g2NTd6UVlYUEpob3o0Rnp3T1VSUlUzeE02a1F3WUVFRWxBTjljZ0gtUnRGU291MVZJalI1NUZNUk51?oc=5)
-
----
-
-### [Liga contra el Cáncer en Bogotá y Cancerológico de Nariño cerraron por deudas de EPS: pacientes sin quimios - Noticias RCN](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLS1yeWFuUVVhM0hjWDkzdnMwRmNSdURUaUxfUmg4NkFBeEpLbnkzY0s2VGNQb2F1UzRuVEl5aWNXa1lDQlNVX0FicHozNUtIWGxpQUozUXdYbGRNbG16ZGJieUdDTGp3dUU4LTBHZlk3VDN4S0JvX2lvVHRmU3RYeEpkRFJ0eFRyeFM0R2NKaXlkWGlpbFd2a05GRmNkWW5qZ2NMX2NqcXZXa0l6UUcwUVVWSVVWeldkajBzWG81dmRoT01qU3E5cVJLUHNfb194WWhTbW1zLTVtMC10RWx5emxjYXNZUdIB5gFBVV95cUxPcGdqem5OMWFXa1BsOHdjMVRrODY3ZkVtSkVUWTZoamZDZ2gzZGhneVZIR2VCX3d1REZPOVZKa3BiQ3dCV1pKTy1mTzlXNGRyRkJXZWtOTEk1blFUMUd4R0NNQjh3eWFXbUEzcHZodm12TXNBTThocWVOeDFjV3R3TjFBc2diRWY0UXhMeGJBcWZzamdhS1JqdnFXOFBIWTMyNGlYUWZfTmhuajhpNXNtUGV1NG5aTGc2dXM1VHFrblFTM2RGb1llQ1dGdk5JWmlhVDlhZzJHcE5CX3R3SmNfUFZxRnNLZw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
-
-Fuente: [Noticias RCN](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLS1yeWFuUVVhM0hjWDkzdnMwRmNSdURUaUxfUmg4NkFBeEpLbnkzY0s2VGNQb2F1UzRuVEl5aWNXa1lDQlNVX0FicHozNUtIWGxpQUozUXdYbGRNbG16ZGJieUdDTGp3dUU4LTBHZlk3VDN4S0JvX2lvVHRmU3RYeEpkRFJ0eFRyeFM0R2NKaXlkWGlpbFd2a05GRmNkWW5qZ2NMX2NqcXZXa0l6UUcwUVVWSVVWeldkajBzWG81dmRoT01qU3E5cVJLUHNfb194WWhTbW1zLTVtMC10RWx5emxjYXNZUdIB5gFBVV95cUxPcGdqem5OMWFXa1BsOHdjMVRrODY3ZkVtSkVUWTZoamZDZ2gzZGhneVZIR2VCX3d1REZPOVZKa3BiQ3dCV1pKTy1mTzlXNGRyRkJXZWtOTEk1blFUMUd4R0NNQjh3eWFXbUEzcHZodm12TXNBTThocWVOeDFjV3R3TjFBc2diRWY0UXhMeGJBcWZzamdhS1JqdnFXOFBIWTMyNGlYUWZfTmhuajhpNXNtUGV1NG5aTGc2dXM1VHFrblFTM2RGb1llQ1dGdk5JWmlhVDlhZzJHcE5CX3R3SmNfUFZxRnNLZw?oc=5)
-
----
-
-### [Aplicar IA al TAC de pulmón permite cribar cáncer de riñón sin inyectar contraste ni hacer más pruebas - Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxPMmFscjY4WEFGRzJWVURKV0VMX2tFdVpTc0FBTUphak5maHhlYjV2ZGZacFNxeGZ6Wno0LS1YZEhXX19zRm5UbF9SeHBqWlRYSGpOQ29vNDYtU2pKTkI0cDloTE1tdlNESzFCT2h0SHA2dS1BSnRlUk9mVEFpNlVJQ3dxMmR5V1lVeUlGWXdidi1sYTNtcEJIZGRCTHNsNUYtRTNwUmtIcTBIanBZbTRCLVJCMXJGREs4aFhlM2FwN1Azam81U3FkMGRMQXhvb1RPbVZIOHQtNnYyVFNDc2lXT2pfVTFyMng2bEMxLVNVeTdxdks0Nncwck83dVUwRndhSnRr0gGIAkFVX3lxTFBadU1XMW0yNGFrVUVaUVAxWFd4aVBqTVlqM3BEeVVHVzA1dTdtNllwU3BoeWpzLU9XNUhWaDQ2S2tIUTk0TzhTZDF5Z0QzakhaaTU3UkE1TDZvemIzR1Z4MTl6eHdPRDYtamdRNnI5VWZSTDQtdHhsb2ZwbU1CNUI2MW1BQTdscFY1UkxFYUFqQUJKSmEta01CTjBzRDU2S0VJOWU5dmM5a3VMajNlQ3R3cnlRcjZQdGctRkZKRTU3MTY2UUQtbDlaelRTWnBOdmQ1Rkc3SElWcFg0VVY2MHNoWUZSYVZXVXFPMXBGV0dWRG1WemNUSXlSX09fSFd0RnhVbFAwR2dsNQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de riñón</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3); “cáncer de riñón” → indicación predicha «renal carcinoma» (L5)</span>
-
-Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxPMmFscjY4WEFGRzJWVURKV0VMX2tFdVpTc0FBTUphak5maHhlYjV2ZGZacFNxeGZ6Wno0LS1YZEhXX19zRm5UbF9SeHBqWlRYSGpOQ29vNDYtU2pKTkI0cDloTE1tdlNESzFCT2h0SHA2dS1BSnRlUk9mVEFpNlVJQ3dxMmR5V1lVeUlGWXdidi1sYTNtcEJIZGRCTHNsNUYtRTNwUmtIcTBIanBZbTRCLVJCMXJGREs4aFhlM2FwN1Azam81U3FkMGRMQXhvb1RPbVZIOHQtNnYyVFNDc2lXT2pfVTFyMng2bEMxLVNVeTdxdks0Nncwck83dVUwRndhSnRr0gGIAkFVX3lxTFBadU1XMW0yNGFrVUVaUVAxWFd4aVBqTVlqM3BEeVVHVzA1dTdtNllwU3BoeWpzLU9XNUhWaDQ2S2tIUTk0TzhTZDF5Z0QzakhaaTU3UkE1TDZvemIzR1Z4MTl6eHdPRDYtamdRNnI5VWZSTDQtdHhsb2ZwbU1CNUI2MW1BQTdscFY1UkxFYUFqQUJKSmEta01CTjBzRDU2S0VJOWU5dmM5a3VMajNlQ3R3cnlRcjZQdGctRkZKRTU3MTY2UUQtbDlaelRTWnBOdmQ1Rkc3SElWcFg0VVY2MHNoWUZSYVZXVXFPMXBGV0dWRG1WemNUSXlSX09fSFd0RnhVbFAwR2dsNQ?oc=5)
-
----
-
-### [La cronificación del cáncer hematológico exige integrar los cuidados paliativos desde el diagnóstico](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
-
-Fuente: [iSanidad](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
-
----
-
-### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
-
-Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
-
----
-
-### [Un hombre de 34 años fue diagnosticado con cáncer colorrectal porque ignoró las señales de alerta.](https://news.google.com/rss/articles/CBMikgFBVV95cUxObHMtZTJkeVFZR1B2RlVnVFJVZnI1ajRZZ0pqOVZxTjFsZDd2N2FzalRvSkRVdzJnRDVBdzNyVkNyb054Yk0xRDVJRkZERkpwb3k5d0treUpUZTZtekFTMzJ3My1RMUFaMHRLeUdzRU1udDYxbnJqdkpGbjRxcVUyWU96aXFTQllvaERzbHRvSkVBUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxObHMtZTJkeVFZR1B2RlVnVFJVZnI1ajRZZ0pqOVZxTjFsZDd2N2FzalRvSkRVdzJnRDVBdzNyVkNyb054Yk0xRDVJRkZERkpwb3k5d0treUpUZTZtekFTMzJ3My1RMUFaMHRLeUdzRU1udDYxbnJqdkpGbjRxcVUyWU96aXFTQllvaERzbHRvSkVBUQ?oc=5)
-
----
-
-### [“Casi me morí”: Adriana Barrientos destapa doloroso episodio con Joche Bibbó mientras enfrentaba un cáncer - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXN0NDFYT0Zua0cyMTd5QXBXd3ZDUnZ5dkEtbHFQZHI0dmtfY04zaGJ6RGF3NFJ4Qy1OdlR6V004NG5kd3RKTjNheVBhWlJPQ0pEd2JMZG1aS3BzelFBeGs2OXFkc2FHYXhsZUhKeXRiNUtEV21maFJEQkxFNHhHTXZhOVNXVTM4b1lqQkd1emR0b25xY2I3V0E0RjBVWll2c09Wa1pXb2YxU0N4WVkya0YxUW4?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
-
-Fuente: [Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXN0NDFYT0Zua0cyMTd5QXBXd3ZDUnZ5dkEtbHFQZHI0dmtfY04zaGJ6RGF3NFJ4Qy1OdlR6V004NG5kd3RKTjNheVBhWlJPQ0pEd2JMZG1aS3BzelFBeGs2OXFkc2FHYXhsZUhKeXRiNUtEV21maFJEQkxFNHhHTXZhOVNXVTM4b1lqQkd1emR0b25xY2I3V0E0RjBVWll2c09Wa1pXb2YxU0N4WVkya0YxUW4?oc=5)
-
----
-
-### [cáncer de pulmón - El Independiente de Granada](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GWXBvZ1ZKOWRpVWZLS2NFWlFhTUdtVVp5TDByUUUzalJOWnRXSVNrY0EwOTRNS1RGV3BNczJfWTFUY0JLcGtyc0FVekJMRUJBT1VFY1pYN3J2S2U1VlZCclBkRjYyUWdrTWcteXQ0NA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
-
-Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GWXBvZ1ZKOWRpVWZLS2NFWlFhTUdtVVp5TDByUUUzalJOWnRXSVNrY0EwOTRNS1RGV3BNczJfWTFUY0JLcGtyc0FVekJMRUJBT1VFY1pYN3J2S2U1VlZCclBkRjYyUWdrTWcteXQ0NA?oc=5)
-
----
-
-### [Sanidad incorpora la atención psicológica al abordaje del cáncer, la diabetes y otras enfermedades crónicas - Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma de células renales (renal cell carcinoma (disease))» (L3)</span>
-
-Fuente: [Xàbia al Día](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJrUklQckxrVl8wRDBTeU5kYkQ4dE5nMEtkS0JPVjk2VzNtdk9uODhEY2JOdkU4RmNvY1BrdWt4UzVRWmRnMFlXd0J5Y1d3VnBIalhqSVNtYlV5Y0VpTWd6RHl0YXk0ZEZhWWtRYVNqZVZjVDNBSXNObDJrQm5kaWlEYXlDUUlOSWtqcDlacThSMEZPREN4VmFaUnVrYnlfVHc?oc=5)
 
 ---
 

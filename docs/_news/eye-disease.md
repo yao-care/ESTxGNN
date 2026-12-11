@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre enfermedades oculares (eye disease)"
+title: "Noticias sobre Enfermedad ocular (eye disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedades oculares (eye disease). 3 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre Enfermedad ocular (eye disease). 4 noticias, 3 medicamentos relacionados."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
-# Noticias sobre enfermedades oculares (eye disease)
+# Noticias sobre Enfermedad ocular (eye disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedades oculares (eye disease)?">
-<strong>enfermedades oculares (eye disease)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre Enfermedad ocular (eye disease)?">
+<strong>Enfermedad ocular (eye disease)</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «enfermedades oculares» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «Enfermedad ocular» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «enfermedades oculares
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Faes Farma abre la puerta al mercado británico para su terapia contra una enfermedad ocular ultrarrara - El Economista](https://news.google.com/rss/articles/CBMihgJBVV95cUxNSDF2N2FtNzd5NXAtX0hqQXVJb2dYaEt2MVVyX0gyMHA1S1NUc2tlTC1US0ZuRDJjbWF3eU85Y0hjdWhBLXRmQUl3dHlvMEtnQVYwMV9ISk9LMDFiN3EyNEFfZFNvZlhidUprcmlQWHlla0hxa0VoUTVESEtweGkxaDlMZlg2UFIzcjZGMmNkOGVZenYyTHp2MmxmZGxSeUtTVGUyRjJvVVlxbVc0b3BUNUNDZzlXcnNpbkpMZjhudkxnd0RlRzNHRUVUbXNGLUlyV1FYdzhwTUljcmJ5OUVRa2tkOF8wcndIN3o3WVRlbkFKbm1WM21HX2tUSzFWZFlxRWF3UHdR0gHwAUFVX3lxTE1qd0V2UWFzZ29uVGlfTm9WTmRpUDdZNVNTd1pqalZ4WUZQMWx1Vi1lN2EwSzl4b3VTd05xek1NZ09sOHV1VEFvSGZCTlNua2NKRkY0cVpNN1pHT1dZV0cyRG1tNEcwbTFWVlBaWFQ1OWtWU1JaV3djZnplaEpXNlNEQWcwTHJDaDJYRXExUjlLU2NIRmFJZm5jdkIxWU5qUUpZZHdMQ0steTRhUXFtQTRBMEdWcUdpTTlXRUQ0QUtNTWFaVF9DZzh3RGlEdDg5cHdRT0RSUUR4c1ZHZm5yTkNvTVowTUxWeTZDVFl4QUZJUg?oc=5)
+
+2026-12-10
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMihgJBVV95cUxNSDF2N2FtNzd5NXAtX0hqQXVJb2dYaEt2MVVyX0gyMHA1S1NUc2tlTC1US0ZuRDJjbWF3eU85Y0hjdWhBLXRmQUl3dHlvMEtnQVYwMV9ISk9LMDFiN3EyNEFfZFNvZlhidUprcmlQWHlla0hxa0VoUTVESEtweGkxaDlMZlg2UFIzcjZGMmNkOGVZenYyTHp2MmxmZGxSeUtTVGUyRjJvVVlxbVc0b3BUNUNDZzlXcnNpbkpMZjhudkxnd0RlRzNHRUVUbXNGLUlyV1FYdzhwTUljcmJ5OUVRa2tkOF8wcndIN3o3WVRlbkFKbm1WM21HX2tUSzFWZFlxRWF3UHdR0gHwAUFVX3lxTE1qd0V2UWFzZ29uVGlfTm9WTmRpUDdZNVNTd1pqalZ4WUZQMWx1Vi1lN2EwSzl4b3VTd05xek1NZ09sOHV1VEFvSGZCTlNua2NKRkY0cVpNN1pHT1dZV0cyRG1tNEcwbTFWVlBaWFQ1OWtWU1JaV3djZnplaEpXNlNEQWcwTHJDaDJYRXExUjlLU2NIRmFJZm5jdkIxWU5qUUpZZHdMQ0steTRhUXFtQTRBMEdWcUdpTTlXRUQ0QUtNTWFaVF9DZzh3RGlEdDg5cHdRT0RSUUR4c1ZHZm5yTkNvTVowTUxWeTZDVFl4QUZJUg?oc=5)
+
+---
 
 ### [Superar los retos en el diagnóstico de enfermedades oculares infantiles con tecnología moderna.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUk5LVjdFNmRlYkRuZmJGbkxGdU9PQW5kRUpXLVJmelZBRDc4OEt1V1UxM2VPNV9Vc3VQNDA5TkpzRDdDeFpCRGVGMjhGRDBKZlp5dGZfSTJWdG8teHJMMnVZbzA2ZkxaTWxWMzdqWHAyRjU2QjBHS2RCNWtmUkNLZm9WM01xZmtCTTBrMk01dUhxQQ?oc=5)
 

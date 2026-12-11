@@ -1,69 +1,759 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T23:32:07.607742+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-11T00:21:11.379361+00:00",
+  "count": 53,
   "queries": [
-    "hipertiroxinemia",
-    "hipofosfatemia ligada al cromosoma X",
-    "hipogonadismo hipogonadotrópico",
-    "hipokalemia",
-    "hipoplasia renal bilateral",
-    "hipopotasemia",
-    "hipotensión",
-    "hipouricemia renal",
-    "histiocitosis X",
-    "histiocitosis de células de Langerhans",
-    "ictericia obstructiva",
-    "ictiosis ligada al X",
-    "ictiosis ligada al cromosoma X",
-    "ictus",
-    "ictus de tronco",
-    "iminoglicinuria",
-    "impétigo",
-    "impétigo ampolloso",
-    "impétigo bulloso",
-    "incidentaloma suprarrenal",
-    "incompatibilidad Rh",
-    "incompatibilidad de grupo sanguíneo",
-    "incompatibilidad sanguínea",
-    "infarto de tronco cerebral",
-    "infecciones urinarias",
-    "infección por citomegalovirus",
-    "infección por virus de inmunodeficiencia simia",
-    "infección urinaria",
-    "infección vaginal por hongos",
-    "inmunodeficiencia felina",
-    "insuficiencia adrenal",
-    "insuficiencia cardiaca congestiva",
-    "insuficiencia cardíaca",
-    "insuficiencia cardíaca congestiva",
-    "insuficiencia ovárica prematura",
-    "insuficiencia ovárica primaria",
-    "insuficiencia pancreática exocrina",
-    "insuficiencia respiratoria",
-    "insuficiencia suprarrenal",
-    "intestino irritable",
-    "isquemia",
-    "isquemia miocárdica",
-    "jaqueca",
-    "laberintitis",
-    "lagoftalmos",
-    "lagoftalmía",
-    "laringofaringitis aguda",
-    "laringotraqueítis",
-    "lesiones precancerosas",
-    "lesiones precancerosas de cuello uterino",
-    "lesión hepática inducida por fármacos",
-    "lesión premaligna",
-    "leucemia de células peludas",
-    "leucemia linfocítica aguda",
-    "leucemia mieloide crónica",
-    "leucemia monocítica",
-    "leucodistrofia de células globoides",
-    "leucodistrofia metacromática",
-    "leucoedema",
-    "leucorrea"
+    "linfangiectasia",
+    "linfangioleiomiomatosis",
+    "linfangiomioma",
+    "linfogranuloma venéreo",
+    "linfohistiocitosis hemofagocítica",
+    "linfoma MALT",
+    "linfoma MALT tiroideo",
+    "linfoma cutáneo de células B",
+    "linfoma de amígdala",
+    "linfoma del manto",
+    "linfosarcoma",
+    "lipodistrofia localizada",
+    "lipoma de colon",
+    "liquen plano hipertrófico",
+    "liquen plano penfigoide",
+    "liquen plano pigmentoso",
+    "lisencefalia",
+    "litiasis renal",
+    "lupus eritematoso sistémico pediátrico",
+    "lupus infantil",
+    "luxación del globo ocular",
+    "malaria falciparum",
+    "malformación arteriovenosa pulmonar",
+    "malformación respiratoria",
+    "mama fibroquística",
+    "mastocitoma extracutáneo",
+    "mastocitosis sistémica agresiva",
+    "meningitis criptocócica",
+    "meningitis infecciosa",
+    "meningitis no infecciosa",
+    "meningococemia",
+    "meningococo",
+    "menopausia precoz",
+    "mesenquimoma",
+    "mesotelioma epitelioide",
+    "mesotelioma peritoneal",
+    "mesotelioma pleural bifásico",
+    "mesotelioma pleural epitelioide",
+    "mesotelioma sarcomatoide",
+    "metástasis",
+    "miasis",
+    "micosis fungoide",
+    "microdeleción 16p11.2",
+    "mielitis",
+    "mielodisplasia",
+    "migraña basilar",
+    "migraña con aura del tronco encefálico",
+    "miocardiopatía",
+    "miocardiopatía arritmogénica",
+    "miocardiopatía arritmogénica del ventrículo derecho",
+    "miocardiopatía chagásica",
+    "miocardiopatía cirrótica",
+    "miocardiopatía hipertrófica",
+    "miopatía central core",
+    "miopatía centronuclear",
+    "miopatía necrotizante inmunomediada",
+    "miositis",
+    "miositis eosinofílica",
+    "miositis granulomatosa",
+    "miositis por cuerpos de inclusión"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 7,
+  "news": [
+    {
+      "id": "1bb786813858",
+      "title": "El Hospital Universitari Sagrat Cor realiza su primera cirugía renal percutánea para el tratamiento de litiasis complejas con tecnología mínimamente invasiva - Quirónsalud",
+      "published": "2026-12-10T00:25:12+00:00",
+      "summary": "El Hospital Universitari Sagrat Cor realiza su primera cirugía renal percutánea para el tratamiento de litiasis complejas con tecnología mínimamente invasiva&nbsp;&nbsp;Quirónsalud",
+      "sources": [
+        {
+          "name": "Quirónsalud",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXU4ZTRuZlc5NTNpVTdJeXR1bUdDWHFNLW9vRDczZHp5X3dxMkJiZnFjaEt5ajhqR3gxc0t0NHJBZ0tuYWxRLUtheThsOXhtSFhqejc0ZkVpU29ZRHQybXY2TG5sMjN3YVY4T2h5bFRZLXh0a2dIY293M2Z6bmhXLV9pWFRUcF9YRFVSN1BJRUx6X3g0VFlGWW9NYjUtdmpwd2hjdjB4LXZhd08wMndXMnZUVjE?oc=5"
+        }
+      ],
+      "query": "litiasis renal"
+    },
+    {
+      "id": "15aac6b6d4de",
+      "title": "La costumbre que debemos evitar al comer langostinos, según los urólogos - Directo al Paladar",
+      "published": "2026-12-05T08:00:00+00:00",
+      "summary": "La costumbre que debemos evitar al comer langostinos, según los urólogos&nbsp;&nbsp;Directo al Paladar",
+      "sources": [
+        {
+          "name": "Directo al Paladar",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWGgxeVg2dGdXWlJ3OHVjTnlEOGNzbEVSZWtLbUsyY3h0LVc5SVBsRll2QVpBSVduS21VTVVxYmloYVlXXzNUXy0wVFU1NWZrU3R3QVlKVnB0S01IRjloWWE2UGQyR2t3anpLQ2NPSFV4RHU2ZFFSak5Vckl4SjVRREVvX0RwbFNtS1JuYTAtdkt0aTZDalJXcExkNUNsa3Bw0gGmAUFVX3lxTFBlTFVRbXBRWUpuVFJSTXVZa1M0bHNPWmNWRWotUnA1b0wySnQtdlVpYWhpWnYwaEVKTDlZZ0hwUTVEaHh6eWdGZVVFRk5PelJIRlc1OUVJRGIwMDlzMkFGQTRodUNzVjhZdU41cVljTTc0Nmh5YXdxcmhGaXlwR25Bb2kySmI5LS1WS0QyNkxjT044cnhOQ1ZCRXJDUnY5Wk1Mb2pkZ1E?oc=5"
+        }
+      ],
+      "query": "litiasis renal"
+    },
+    {
+      "id": "0f989fa3767d",
+      "title": "El meningococo que llevó a un niño a ser dragón - El Comercio",
+      "published": "2026-12-10T18:46:22+00:00",
+      "summary": "El meningococo que llevó a un niño a ser dragón&nbsp;&nbsp;El Comercio",
+      "sources": [
+        {
+          "name": "El Comercio",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONkwxNDBacS1VZFI0WjlMcjBzeGd3Mk10RkRydzk0TDBaZlpiZmd2RWNLWE1vakpqVVNKSU41TkMxQXctdVloWHpXaS1DS1QzRFBSQjNwY3pYUnBwTnVBUnJsU21qZUNBWUVfN1VCWXhva3UyX1dqbERqc3ZQdDVFUVpwYmlFUzItSW9kb3Vn0gGTAUFVX3lxTE5zXzdNZVJmR0hSTVF2YmUxT0NfYll0N3ZTUkNLQ3ZXQ2tranZ5bHZLMVplcEEyRHNPRHRseDM1cWJuSFlGSDN0RFlRSU4xT3Q4alc1UkJmdTVzcXRMVVoyS2toVXBha0tWcDRpOGhUQjVlcWtsaDd1Ty1reElQaEk0VTc4eUpiRVdRTGJha0N6THlFSQ?oc=5"
+        }
+      ],
+      "query": "meningococo"
+    },
+    {
+      "id": "e71ab4772061",
+      "title": "¿Se puede vivir sin bazo? Los riesgos y cuidados que implican perder este órgano - BioBioChile",
+      "published": "2026-12-10T16:07:04+00:00",
+      "summary": "¿Se puede vivir sin bazo? Los riesgos y cuidados que implican perder este órgano&nbsp;&nbsp;BioBioChile",
+      "sources": [
+        {
+          "name": "BioBioChile",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRnlGeHhocVlqSjlRV0swclZJT2RRUFJUQ3dMRlF4Qm1OQXJIaFFlaklVV1JRZU44MzUyR2tuVTZ5bEVCaU9CT1B5NnQxRW9WaWdzbFY5am1nWkk5VjdjbnZvZExlYTdNY3pLMW9FVk1YQW05dHNGaTcyUWVZWFJ6R083VHVLb2dVSVlSdXJaU2Z6X201dm82MWRldUJPTUdyX2ZXZWRnZ21tRmcxOVJPTDZETldJNVlNek5VeWRyYnZhb092SlYwS3hlZG83ZDBzeGZiZktKakFxa1FiTmdzNlFBUFhoUQ?oc=5"
+        }
+      ],
+      "query": "meningococo"
+    },
+    {
+      "id": "fafd1c917353",
+      "title": "Actualización de los protocolos de vacunación frente al VPH y el meningococo B - Onda Cero",
+      "published": "2026-12-10T13:32:30+00:00",
+      "summary": "Actualización de los protocolos de vacunación frente al VPH y el meningococo B&nbsp;&nbsp;Onda Cero",
+      "sources": [
+        {
+          "name": "Onda Cero",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUTExMDBqaDgtZTlIX0xfR0FfRTcxbkU5R01WUXhVY00tOWlRbjhjV3ZwWFZiRHNEZkw3d2dKTWE3RzFhcEVrOWFxMExzQnAyYm5XRFNaN2JVN2EzNWdOTjMzckVHUHphRWtUajJ1Y1I0cGVPZXNlZ0lvd3FBUUxzNDlLY1JTaVcyazRFZUpXaWFSQXFZTjZVSmNGUGlWZHJfMlE0MlBUd1BNLWNOdTZTQ0p6NmlndEVHQTBWZ3dDVW5IT3BBTG53LWNqUWJnUXhSWWEyNk9zTkY3b1JiaXN6M0FQUkFZM194X29FQ2dEb3ZUTkdTSTRXRkZ1X2l5SlM5Mm9GMnRSV1ZtdXFxYzMzNdIBkAJBVV95cUxQbk9ZYW1ENTRITjNlU1RFbW93Qk5ZM0gxU0hNTndyaVp5alJuZU40V2VGQTI0TUNXN0Jla29BbUc4TldFbWwxTkVKZVdIVmo4b0NISktoRFlidlNKNWRWOUdPcmlMUzEtQWgtN3R4NzVaQzFYMkFIUERXZTBJT3ozZk9EWW5ScWp4TXdwZEJiMVBOT3pqOFZiUUtRcWhuVWU0NGZUN1FOUzFHQW9zQXoxcDJIYk9GWG5pS1R2OC1FbEZxbzZtYzFVaWFzc3QwZmUwSGQ1ZWhwSmpRX2YzRVc2YldIVmE3dC10eGJOU1NCX1dUcUttTnRrVVFJbktlam9oU1MzMU0yOE90UFhRUjBPaw?oc=5"
+        }
+      ],
+      "query": "meningococo"
+    },
+    {
+      "id": "3f9acca90f69",
+      "title": "Salud recordó cuáles son las vacunas que deben recibir los chicos a los 11 años - BAE Negocios",
+      "published": "2026-12-09T18:36:00+00:00",
+      "summary": "Salud recordó cuáles son las vacunas que deben recibir los chicos a los 11 años&nbsp;&nbsp;BAE Negocios",
+      "sources": [
+        {
+          "name": "BAE Negocios",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaW1feG1hV0dyUGx3TzN6c1h2ZnRtQmRrcm1nS3B5WmowNXN1UWYyUXpjSnBZVEh2d3pKRXBmdXBpVmMwSE9INklDalJVNTNRQk9FbG5oZy04RE1hQm9DTFNWU1gyX18xLVNGdDM4QTBvTHpGTWJEUlVibnFFWW9vNzlqLWtxemVlUE1SQVpWekJPaHZKcHdwN0EwX2tEWWpUTXVxdGprTVlIZjI0WlRLWHk0VlJHdWtJcWlUdFJkVWZoQQ?oc=5"
+        }
+      ],
+      "query": "meningococo"
+    },
+    {
+      "id": "7b3845f9c569",
+      "title": "Mael y su dragón - RTVE.es",
+      "published": "2026-12-09T15:29:55+00:00",
+      "summary": "Mael y su dragón&nbsp;&nbsp;RTVE.es",
+      "sources": [
+        {
+          "name": "RTVE.es",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWXFUWXMxTzhyUXJwNHVlOXRkRlVaTHk4VktUVndTSGZqUGJaNWdLUkh3ZWpRb04xekhPZU81RFZBVlpGZXZIUm9mdXBic01aTUdobm5lUGZlUHNqT1dRMjRJbDFFWUNIb1JGZGF6WHBOTHREVU1KWjVKc3FaZEJaX0RjUmRfU1ljbmdxb0sxVllaTkNLcTd3TTY3dlpVUVB5aWJIMTBPbllHWmNnc0VnLWtEQ3NqXzdhQm54dkVR?oc=5"
+        }
+      ],
+      "query": "meningococo"
+    },
+    {
+      "id": "40f3d6e75f98",
+      "title": "Jornada de vacunación contra el meningococo: MSP anunció una fecha que incluye a todo el país - EL PAÍS Uruguay",
+      "published": "2026-12-08T09:44:00+00:00",
+      "summary": "Jornada de vacunación contra el meningococo: MSP anunció una fecha que incluye a todo el país&nbsp;&nbsp;EL PAÍS Uruguay",
+      "sources": [
+        {
+          "name": "EL PAÍS Uruguay",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3NkdElOX0NjTFdqaUlPUzQ3Z3ZMMDZSemxBdXNleGRYc1FwV2RfSGJGZVU0ZUVJejVKM1B0dU1SSDlGbkljV2JzMWZwc182Y3YyMTNueXZPXzJYLTNPUjh0T3BQYjhhNmN4aGZuclhxNWVxN2pkVzloVFpYVG83azVCdDFCRnJwXzliQ2ExcUh0aWk0eTFoMFBBakhSQ2FnQnR6MkxEdW1tekVEckc5UzJnc3JIbEZucnVLLUNtWDVIZFFDN2RHUkF0dExpX0ZKdll0YXl6Yw?oc=5"
+        }
+      ],
+      "query": "meningococo"
+    },
+    {
+      "id": "0810fd27c1a5",
+      "title": "Vacunación infantil: Unicef reveló que solo 6 de cada 10 chicos reciben las dosis previstas a los cinco años en Argentina - Radio Mitre",
+      "published": "2026-12-04T16:55:11+00:00",
+      "summary": "Vacunación infantil: Unicef reveló que solo 6 de cada 10 chicos reciben las dosis previstas a los cinco años en Argentina&nbsp;&nbsp;Radio Mitre",
+      "sources": [
+        {
+          "name": "Radio Mitre",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTllBSklZcXZuNUx0WjkxQ3Buem0tRGlhSmdJSVZnUjZCRExIeGtnR2lfNWFlcmtya2xZQ2N1eGJRNE0ycWVhRFU4c0lEM0xYbHhKb1ZZN2IyMTExeEM0dzNCQ2h6VldsbmtleUliaFZGaC1xZ3VETmFFdDR1N2oyVHJpWW5laDdUWlRUZUt3bWNkTEJOcGxhd0FlVTIxemdaN0hPZFpFUHE3WXVGakIwQlZ0RW9PenZaVkgxOXRQVVd4MlZ3YThiUm9VZHBLNnE5V0pjMlJuY3JsVk5mM2R0eTVsUTNna0MzNjRCUThCLWp3RUVYaEdz?oc=5"
+        }
+      ],
+      "query": "meningococo"
+    },
+    {
+      "id": "cd5c5d5ce076",
+      "title": "Un acto de cuidado - El Ancasti",
+      "published": "2026-12-04T03:56:34+00:00",
+      "summary": "Un acto de cuidado&nbsp;&nbsp;El Ancasti",
+      "sources": [
+        {
+          "name": "El Ancasti",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tQkdnS2xDUTRDUTgtUkV1U0NDRk1iYkRrejA5d08yTDFJRmo2Y1hyZENaZmtlUnBfc1k1N1pUZUZPaEZtNzZJaFdySlFpRG9JcTdaWnJrSGlYQ05ycU8zeGw0Qmx5SGhrTXcxatIBckFVX3lxTE92U1c0Rm52c0VtWUNpblhwNUdsZ3NLcFhfX2hOQWRUVUdRT0UtWk1kMEhIOFZTclVRVW9oOU9lblFBbXZHdDNZZ2QyVFhtV2Z1N0prWEJ6eFlBLXlHekw1eW9tSkF4UUdZXzFfR0w3cmhRdw?oc=5"
+        }
+      ],
+      "query": "meningococo"
+    },
+    {
+      "id": "6761c649614c",
+      "title": "Naomi Watts acompaña a otras mujeres durante la menopausia - El Heraldo de México",
+      "published": "2026-12-11T00:04:47+00:00",
+      "summary": "Naomi Watts acompaña a otras mujeres durante la menopausia&nbsp;&nbsp;El Heraldo de México",
+      "sources": [
+        {
+          "name": "El Heraldo de México",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS015TFJLRXVPeEROdkM3SVV3Yk9kX09TMlluMmtCWEFKeFVFS254ODIzSS13TWhhZGt1X05QS1RwRlZZclFPc293d0FjOU5HemRnVW9sbExVVVNVSUJqVkRVcjYwdi1rYzdPNE5VUDRSbmFMZkVfcE1WWTdibGFjUlBVV3RoLUt4MGJnSGVrdUVXUTc4VmZvazlZcUw5Rm5Wd1J2SkNYVm9ETGVSSGdfX1d1a3VCdXZVTDhwZzBSbjY4TWs?oc=5"
+        }
+      ],
+      "query": "menopausia precoz"
+    },
+    {
+      "id": "f968e8a004f8",
+      "title": "Embarazo, menopausia y disfunción eréctil avisan del infarto - MUNDIARIO",
+      "published": "2026-12-10T19:38:34+00:00",
+      "summary": "Embarazo, menopausia y disfunción eréctil avisan del infarto&nbsp;&nbsp;MUNDIARIO",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbGc4X2o2ZnY0SWpVVVhXV2ZRZ2ctWHBRWHlUZktsUkk2VE1iekdaaGNIWENuaU8yQmt1NVQyNjFwakRyUEVqRHN2TUxKeEx4czBDOVJMSmlvUXlKTGNSbW4ycFpPdThxTUIyMjVKOGZpMEFTWjhnaUhTeVV2RDVOa29FaW5IUHFSWGZuNi1JT3Y1c1I5RHBXQVg3bkgtV0I0V05EUXZRdE42bFFzYURDaXc3YWpZS0kyUWpEMnhQTURCdFNBdzMtanlKZ2RoUdIB0wFBVV95cUxQdWdBaUpiUS1fWkJQR00zM0lqMG03ZktFMXRCcXE3cHZ2aWNSWnNTRkFLaW1sT3QzdHlZNHpidGV0YnN2TkhmamUxVTBOYl90OWpuSU83MHJrWjNCM3pHNXItZm5xM2lMcjBwTUlFV1lLN01jUUc0N05xYW8wWEdzNkRIWXE0UkNTVUVoRkRBaDgyMHU0OVZ5V2lVR1ltSE11V1BZeTdOTUtxWTBOak1ObG9kQ3dCalJ6Vlg1ckluR1dyNlJQa0F0ZnUweDVxSjJzODFR?oc=5"
+        }
+      ],
+      "query": "menopausia precoz"
+    },
+    {
+      "id": "efbbe444ccfd",
+      "title": "La actriz que desafía los prejuicios de la edad hablando de menopausia, sexualidad y una vida que no tiene fecha de caducidad - Nueva Mujer",
+      "published": "2026-12-10T19:34:01+00:00",
+      "summary": "La actriz que desafía los prejuicios de la edad hablando de menopausia, sexualidad y una vida que no tiene fecha de caducidad&nbsp;&nbsp;Nueva Mujer",
+      "sources": [
+        {
+          "name": "Nueva Mujer",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRFU2anY5RTBxaV9VNnVWRDF5UjNIUEVwbERzRkpWSmdBUERtMW9MTHJJT3ZYOF9Lb1BpZDNEZENqamFpRV91RTFmZlJadWpCbkRBT3dYcDFISkdpaG1HalNKVEdZYm1IejdWV1p4Qmdvb0RGNDV4TmVrbzRhbUE4XzV0OTB2LWlkcW5JOEdLOGV6Z29faF82OGNORkFfMlhZSFJZUWJZV1A2ZUZaSGVHTVJpN2JxS1JBbWhISFhXaHZOemlWekFMVWR4Z0NMenFlSk50Yk1VUElWbktLM2owOHRHMEF5YTVadDNHYkw3NVVKa21EQ3RUZk05cTlzNm9mdGozcHM2NA?oc=5"
+        }
+      ],
+      "query": "menopausia precoz"
+    },
+    {
+      "id": "d140782f71ef",
+      "title": "Naomi Watts sufrió menopausia precoz y revela la dura advertencia que recibió sobre envejecer: “A los 40 te vuelves indeseable” - La Prensa Gráfica",
+      "published": "2026-12-10T15:00:00+00:00",
+      "summary": "Naomi Watts sufrió menopausia precoz y revela la dura advertencia que recibió sobre envejecer: “A los 40 te vuelves indeseable”&nbsp;&nbsp;La Prensa Gráfica",
+      "sources": [
+        {
+          "name": "La Prensa Gráfica",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUHZEMm4wcVUtd2xSeTdKbDgxSHpzS1BEZ044Ylp0bXp2V1BuZVJLM1Ezcnd4MUtQR25BYmVXR1FiNUFEWW9LdjVLNm1ucmhOSGlNSGxuV3JUSXQ2WHAzY1JZaWRHTjRudDI1REFTUmF6bG0teWxSYlZvRFIxUm9FTDNZSXA3M1N1YVV1M052Rm1CakV5eldrRmx2alg2WnNseExsV3RkSUNZQU9Zc0VHN1BCNy1FRVJwRmc2RzRsalpsTEZRVzdqNngwMHVReGRPeldSSXpsbmpRRTRvS0dOU05hdEJYX0lrdE81azBhQmJzajR6clE?oc=5"
+        }
+      ],
+      "query": "menopausia precoz"
+    },
+    {
+      "id": "eddc66ae2ff6",
+      "title": "“Yo también sufro”: Jennifer López revela lo que les dijo a sus hijos cuando ya no pudo ocultar su “dolor” tras separarse de Ben Affleck - La Prensa Gráfica",
+      "published": "2026-12-10T14:41:00+00:00",
+      "summary": "“Yo también sufro”: Jennifer López revela lo que les dijo a sus hijos cuando ya no pudo ocultar su “dolor” tras separarse de Ben Affleck&nbsp;&nbsp;La Prensa Gráfica",
+      "sources": [
+        {
+          "name": "La Prensa Gráfica",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNeXNTUG9qRXZuZndHVHFoQ25Td0FQbHVINkJYdjdMV2lZSG9jNms5MklmMHJkM21NbnBENXc1cms0bl90SC0zWm95R0w2Rmt4VVJGVXp6cmN0RFh5QkNJdXMxUXBfMk93NmxuTDNYMUtBbmhMbm9zVnpqODJ3VDl3ZXRYejB0MHdyN1hDWkVpcHlvbDhwUlFyTE1WRW5zYUwzZ19kTUlIRWNCQ2JIMWZ4bGZOY1JtajVzZFNHNWRXaUFadS13cV82Mm4zMXlDd05nU0M0dEFQQ0swWGNnUjQtOURteEszM0hRdUI3OS1mVmktdWJxc1I0LUFYYm1iLWMzeUpoX1dPaU0tZ3dIak5tREVXX3JFQWZSal9fYUt5MWc?oc=5"
+        }
+      ],
+      "query": "menopausia precoz"
+    },
+    {
+      "id": "0e1aad49f6c0",
+      "title": "Arrojan luz sobre problemas de salud metabólica en mujeres\ncon menopausia - IM Farmacias",
+      "published": "2026-12-10T10:30:00+00:00",
+      "summary": "Arrojan luz sobre problemas de salud metabólica en mujeres con menopausia&nbsp;&nbsp;IM Farmacias",
+      "sources": [
+        {
+          "name": "IM Farmacias",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdTh4cFhOUF9rbTlPMHQ4ck5nR2N0MXdnX2tiZ3hZNFg3WTM2T1NmWWxXb04zdHZ1SVBwdFZ5VkRZeEY5TnlPcXJpZC1TZTBtR2daaFZDOXNPQVY4Z1g3Q0JKajJRSVFwSjhuNUpOVXZ6X25XZXdWT2JxTkdOT0dHbWRWNjBBaGhfWkt5ZXhvdkY2Zy11MXFhLW9YR3RmMEl5aU9zbVFic0RFY2VWLVBoY3E1WdIBrgFBVV95cUxNdVZqUzVFYzBPcXFTQmpWSG5DXzQwX2ZucExuLXNfdlVyZ0llWjlFenRUQUpPdkhRaXZtMWJoRVRZUEVkLVY1VHRwb29Helo5VzNZTlIzZ2RIdEc3ZVpsWlEtQ0tSeGktdGlReXBQcFJONDJxYlVNM0VndWwwdXFfUktEZU95S0ZSZUJsT0p3NV9qWWRXeWUzazE2SVFWVTc0eEFOaFdWYU5PSVNkd0E?oc=5"
+        }
+      ],
+      "query": "menopausia precoz"
+    },
+    {
+      "id": "d4cfca280bfc",
+      "title": "Naomi Watts, a sus 58 años, desafía los prejuicios de Hollywood sobre el envejecimiento - El Diario de Sonora",
+      "published": "2026-12-09T18:19:11+00:00",
+      "summary": "Naomi Watts, a sus 58 años, desafía los prejuicios de Hollywood sobre el envejecimiento&nbsp;&nbsp;El Diario de Sonora",
+      "sources": [
+        {
+          "name": "El Diario de Sonora",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2d3ekVLc2wteG5qcEtKVE01dkNVRzZEYXF4bV9CcEpnTUNJX1JjY3FlWWlJbnBGMDl1QjdsbGpNX0UySkZOVVFYdXVxSUMwY0lLQWo4V1p1ZlpPUHk5MERxRTNTOTJyVEtDZEQzYU16dlBlV0VURjdKOHBtVmdrakZUZVZCblQ0TEN4NU5xbEJ6R3JvZXEzbnE4VkU2WGpET2VzVWkzN0tIdXJJdElWektHeUJPYW1yRDNvLWpsR0ZNWElEOVVJ?oc=5"
+        }
+      ],
+      "query": "menopausia precoz"
+    },
+    {
+      "id": "4cc3b33f45d3",
+      "title": "La actriz Naomi Watts recuerda la soledad que vivió tras recibir diagnóstico de Menopausia Precoz - Romántica",
+      "published": "2026-12-09T17:24:25+00:00",
+      "summary": "La actriz Naomi Watts recuerda la soledad que vivió tras recibir diagnóstico de Menopausia Precoz&nbsp;&nbsp;Romántica",
+      "sources": [
+        {
+          "name": "Romántica",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2ZrSXQ4Q3BsaFJydjBaT1ZCcmFpRUJEbVVLMmxXYmg3Z2VjdnNnWGl0dVk2RnBMSW1UbWJVRHg0QTBFS2prcFRDTG5IUk9ETE5zazB6UkVIcXVBVkV2UHNfbTlWZ2ZfakhWR1R1cTc4Zk4yNkZEX0lsV3hLUUxpazh4MmhlZ9IBjgFBVV95cUxPYzM4aWhHMklqaTBiM1JZd1VRV2stSUduc2preE9nRHVGTkpaMk1ZRjlrdlNMQ1prOXFNYnBadklhZ1VsVDgwRlFZekVZQnE0YldTZXFmQ1RHaTdSZWtJV2lEX3lmNDJxaDhiTDcyQVR1MEpFSU5SazdFWWJORGpqNG9RUlF5Q1RVMzhnMUtn?oc=5"
+        }
+      ],
+      "query": "menopausia precoz"
+    },
+    {
+      "id": "7d802ac80065",
+      "title": "Naomi Watts habla sin tabúes sobre la menopausia precoz y la sexualidad femenina: “Es el comienzo de algo más” - Infobae",
+      "published": "2026-12-09T16:19:00+00:00",
+      "summary": "Naomi Watts habla sin tabúes sobre la menopausia precoz y la sexualidad femenina: “Es el comienzo de algo más”&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR3lQNGxVOUhidktkc0VQMWpzYV94MERxZW0tMVNORVc2SmpqNGMtaHhZX2JxMkRnZ2NPa04tSVR4WVNsOHp5WlJ5X3ZhRzNObU8xNDBkTDR4b0F4TXpUa3djYzNUU0F3cGRGNEZ3aC1JMmRwQ054bW1tVE1kRHRIWG14M3RjRGdTbk5lVkZJU3kwSmdwV2VLdkEwUmVxYkp0TkVJUTFPaWthem5sOXFxNS1sczBWWjZyYTByeFNsTXlscGw3VVppZFVXOUlkMXBaMk9XdTZhR2ZLa2I2d3MzV09PV1N5Q3pQVHMyOU1yNG7SAYsCQVVfeXFMTjJxUGZrazN5VWZKZWVPa05jUUFXWnhWN19KaWZBMWlFRzNRWmotTzFvd0ctRk9nREU0VW5ucmZqY21IRVBxU0VpZ1pYbjhfSnJNRTJYVWt2RXJ2OXY3SHlLTlZyeWlGV3Nza0NGX2g1aGllWXBpN1REdDZBdVpIWGxZZ2tfMzA3cmZWQlk1c0pQVWVlQjhNMk9yUTNUYnRPSVd2encxeVlXemxNSkhKTFpXekw5MUNEVkNlaGdTVFpqTmh0R1hMWlU2N2ZKUXVtWklMVWJvUGhncDlXa0p4N21VM3NHQ2ZDeVY5cVBHMDJiN0pWNUkzTGxsVzQzOWpRa0dtTGVxUGJ3ZHNz?oc=5"
+        }
+      ],
+      "query": "menopausia precoz"
+    },
+    {
+      "id": "8ae881b9f507",
+      "title": "San Silvestre XZ 2026 en Tapia de Casariego - Que Femos",
+      "published": "2026-12-04T23:01:26+00:00",
+      "summary": "San Silvestre XZ 2026 en Tapia de Casariego&nbsp;&nbsp;Que Femos",
+      "sources": [
+        {
+          "name": "Que Femos",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRlY0X29QXzdFSFRvY0lYMUtlT2prUmJtZzdhVFVYbWlxNHpsUkdxRkYwT25KdFdmQTU0cGVtSXNCN21uNGxoYnpmNVdDUFNnUm5razRLdEZ1RkhON2JBaUJ1c3JLTVQ1aExTWUFPU0xwVHEycVYxZlhOVzV1TmVZaGViUHc?oc=5"
+        }
+      ],
+      "query": "mesotelioma peritoneal"
+    },
+    {
+      "id": "d990a7849928",
+      "title": "Cultivar el tumor de cada paciente, un 'banco de pruebas' para combatir el cáncer cerebral - El Nacional — La voz de todos",
+      "published": "2026-12-10T18:06:51+00:00",
+      "summary": "Cultivar el tumor de cada paciente, un 'banco de pruebas' para combatir el cáncer cerebral&nbsp;&nbsp;El Nacional — La voz de todos",
+      "sources": [
+        {
+          "name": "El Nacional — La voz de todos",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2dMQVJtcWlrN1RjNkI4UDVlNXJadUl6TlZUSUNlWk9hN3ZkN2VLWmFCTEo1MUc0SXM3YnotbFBRY0VVQ1FTTXdZSmFLdHd6RmFvbjlGcHUtR2lXMkRCN29YcjJaaVhvemJuZ0dtQVBCWkFOVmNfTjBjZ29teU1XOWNjQVFUOUNGMDZudFlPVEpNNUtJT2J1MndtV2Iwa01ldkRIc0FCbGxVWXNRLWRUWnYzVmVoOXl1Q01aWVRYWFpTbENTelUwSzhKNTZhZ9IB0wFBVV95cUxPNm5DU1ZhQ3JuZ1UzempHR2Y2WXVYRFpmVTlsa0hJMGI2N1RJT1huT2N5TkJDS1NDblpKN0xEZWJjSmYtTkFoQnpfTkpCS2dRUFd6WHZDa3NGNGJaRTlrVWd4cDJNSzF5a0NmWEpFdFFLZ1VPSW5BQWJuWnZFbUVtODl1a1NMTTZzRzhXQTNmM1NOLXFOVmhJc0w2eXJMWGtJUGhRUXhrZWg3dFRXWXFuZm8tdTJ5WjJDdmo4R2gtejNJZEh1LUNvYUJYNWhFRDloVzhV?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "20f71540f66e",
+      "title": "El CNIO participa en un consorcio europeo para personalizar el tratamiento de tumores cerebrales - Revista Pharma Market",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "El CNIO participa en un consorcio europeo para personalizar el tratamiento de tumores cerebrales&nbsp;&nbsp;Revista Pharma Market",
+      "sources": [
+        {
+          "name": "Revista Pharma Market",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcG93anhYZDJaZ2dBMURwMnlWZE5rMWNjYzdIaFMyTk5hdkFwMGRXRlRkNVhucDZ5TC1QLWMzMVFnX3hoN1RpU3IwTmIyUFJZWXlOcExGSmtycVJFR1drcEZ0U01pRGV2ZGdjN3FEUEtYREJQc2JtX1d3X1htcEprRnNIZWloYmhZU3EtWk52UFV5X081WklUZ2d3TklrZHV3c09xSkZxQnZ6c01nQWpXMzlqVVhpWk1BMEs4WA?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "d1fd40ae28b5",
+      "title": "Cultivar el tumor de cada paciente como 'banco de pruebas': investigadores europeos buscan los fármacos más eficaces contra el cáncer cerebral - El Periódico",
+      "published": "2026-12-10T16:16:42+00:00",
+      "summary": "Cultivar el tumor de cada paciente como 'banco de pruebas': investigadores europeos buscan los fármacos más eficaces contra el cáncer cerebral&nbsp;&nbsp;El Periódico",
+      "sources": [
+        {
+          "name": "El Periódico",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOF9uODBIRWxPdFJPVTRpVG41XzNSbC1yU1ZuQ2VBQVVZSWdvMS1xVnZzWWpiV1FTdE1sajc5bE9tNzlsUjdPZ3JjeHFDQVFyQklJYUZRcU12LWFZbjRwMFdsRHFBT2wzTWtobEhhbnFHT19NUDFuMFBON05CaEFyUGtXenRaLTVVUi0tT1VKcE90Uy1XUmNfQ1hESXFCR2ZpekZxT1VxV1pqV1FtMkFONzZDQnBjVnZFaTYyLXhJMUxnNDM0Q2hTaGtaNEZnb00ya3ZzT09JRHFOZWNj0gHcAUFVX3lxTE1iUjNMTVN0T0Z0UnV4eE9Kb2RZb1FSRnRSb1RzbmNScWJfWURTMUJjY1JhMnVRU2NnNENYZzljQkVBZFk3d08tZlZyVnFhUUZOdjFMR0pTRnp6QXZyNTBjWmRZNjFNVV9nQWZmT3ZReGJBX0NudHhYMmRwTXZIcnkxNVd0UnNxSndIUVBfREFvam1SakEzOGpDMDU1ZnktSlRVQlRyeXB3OGVQUmhiZnV4MXgweTgyUzEtYk5UOGJLY043aURKT1g3TEhGb0k3V1JQVDNTTWkyOGpRWkQ?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "b3a041864119",
+      "title": "Moreno achaca a la huelga médica el caso de Antonio Morano, que tardó siete meses en obtener cita preferente y derivó en metástasis: \"No podíamos hacer nada\" - Elplural.com",
+      "published": "2026-12-10T14:00:36+00:00",
+      "summary": "Moreno achaca a la huelga médica el caso de Antonio Morano, que tardó siete meses en obtener cita preferente y derivó en metástasis: \"No podíamos hacer nada\"&nbsp;&nbsp;Elplural.com",
+      "sources": [
+        {
+          "name": "Elplural.com",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPcHpIM0ktSXZGZXdYbU1qS3BFTmxxWjlMNW1tSjFXejV5dk5lNGJ6ZWFxRDBYb2VtRTlhVno0M29QUG5nbURkbHRFMkdiTF90bXlHZnpMZ1NNTUpnZThzNWgwaEhiWHJGSlE4YXdpZmJFd1U4UUIxME5JMVh6bGpETmgyczV1S2w1OU43RGlsc1E4U2dVVWRkUXhLRURDQVBiTEFqdGsxNWNZZkhlNXdRRzZpcG5LcllRanVOSWJ1YUdHVUhOVnR3X25LNU9QdGdBajZabklGQXFkaUpFVGRBWjZsRnBuUzVtbmxCRTN0eEFNMDRNWHBPeFRXNnF3a1hrSjZvVlFpQ1FlVEFydmhEWUl3Z1LSAZoCQVVfeXFMUEFDaGY2QlVVWVF5ZnlWRU0xUnV4VXBHcnhTVmNMZ3d4YkpHVXVDcXJ6Z0FlTnNnQzIzaG1RX0lwaEQzdkQ5ek5fQzJUUjVtV2JuU0VVLV9iQTluZU8tTTZnS3R6aVVHSDBoQUZrSl9IaXJGRUhaMG9hLWZ0elRzblRPb3FxcTJ6T1JDZHgwQXU0anBEaUxkZE04c3JIR2VYWG5sSHZJbGczNnVuTl9Oa181NmZ5a2RTOV91Y2hISjVxemltY25rRWpNNlE4REgyeGo5Q0JTREVKSVdjQzRMYndOU0ZvRjQ1OTF4cDZDSTZzMmpDQ0JoSmhNMnZpQ3cyZlpsS2ZBLUZCcm43bkJNalY5d0E3X1lEX3ln?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "c1c3696fcfa2",
+      "title": "El CNIO se suma a un consorcio que busca adaptar los tratamientos a cada tumor cerebral - Demócrata",
+      "published": "2026-12-10T13:28:48+00:00",
+      "summary": "El CNIO se suma a un consorcio que busca adaptar los tratamientos a cada tumor cerebral&nbsp;&nbsp;Demócrata",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3dOR01lRTl2Yy1LOU1jUEx2Y3IyTUFiekN2N01XTk02bFhyREVNSUh4ekVadXRjd05ScDVmWml1bXA1QXRxbGFYekdsS0luS2stXzhSU1Z0WDBSeDN0ZTJja0F2SmdGUW9jXzlhVi1KMmtTYlNoaDdNdE9XVGlDWVFkVXBGcVk2bHV6a21kMmd0dk1JblBoUGhWcU5nblZoQ0JoNExYeUx2djRIaU93eHZwWmEwbkE4MWdKdm9abkxHUEHSAcMBQVVfeXFMTTN3TkdNZUU5dmMtSzlNY1BMdmNyMk1BYnpDdjdNV05NNmxYckRFTUlIeHpFWnV0Y3dOUnA1ZlppdW1wNUF0cWxhWHpHbEtJbktrLV84UlNWdFgwUngzdGUyY2tBdkpnRlFvY185YVYtSjJrU2JTaGg3TXRPV1RpQ1lRZFVwRnFZNmx1emttZDJndHZNSW5QaFBoVnFOZ25WaENCaDRMWHlMdnY0SGlPd3h2cFphMG5BODFnSnZvWm5MR1BB?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "0c56059e9ceb",
+      "title": "El CNIO participa en un consorcio internacional que busca personalizar el tratamiento del cáncer cerebral - Infosalus",
+      "published": "2026-12-10T13:27:24+00:00",
+      "summary": "El CNIO participa en un consorcio internacional que busca personalizar el tratamiento del cáncer cerebral&nbsp;&nbsp;Infosalus",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckc3d25SdUpKWFJlRXZ5enAwQ0k1cnd6bWswZWRBQ3ZhN3BMZ0JBaUEtOGttdVc4UGlTbDczSndsM1hxZFRfeV9TTk5qVVo4ajI0VDBESmNOQ0lOa0IyeXFNcy01VTJVNzdOaXJFemw5a3BtM3FPYmZzbW9GNFJGUG4za1ZQaXAxS1Axb0MxVWJNM3A2Q25EMXA4WnVFT3JqZEtHTEtFRU5FOS16M3l0WFRDYVJnaEhscjEyR0RBS0QtdW5yNzFYUjBFbWtfdkZSV2lwNDQzeUtNX2VndkY0TzNNMDRoYkZ5WFdOVmpPbWo?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "d65b38b52b68",
+      "title": "El drama de Antonio, vecino de Trigueros con diagnóstico tardío de cáncer en el SAS: Maíllo relata su caso en el Parlamento con él en la tribuna - lavozdelsur.es",
+      "published": "2026-12-10T12:34:06+00:00",
+      "summary": "El drama de Antonio, vecino de Trigueros con diagnóstico tardío de cáncer en el SAS: Maíllo relata su caso en el Parlamento con él en la tribuna&nbsp;&nbsp;lavozdelsur.es",
+      "sources": [
+        {
+          "name": "lavozdelsur.es",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdVI5V2pYZF93V3dyelBtR1FGdDc0VXRnQWlQV21OQnU1Y1ZBdW0tZUotbV9RM0VkMFlrTmhmRXpKblpsMVgyRklKcEhNUDN0aWo3Unl4Z1ZQRHI4VGJmQXM0LV9LMDl3d1Z6OHNZa3J1LXB6eXhxS1dGUDZCWE9jblF4dUlDalAybFVCZEFHV29zU2RCdUlqSWpIZGx5RTB0bTM4Qk5FX1lxS01FYjlfdjMwSE1kSTVTNk9ickxEX1JoWmZ4YUZ1YXBDeGxhRjlVWmhycHNKVVBhcmtaZkplQ1lyenFzUXVjZjVXZmJkU1NvVC1vYnAyeHR5elZYNHpoRzBhOU80cDkyUTE5RFhxZkFlM0Q4UVVueW9B?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "98df57994483",
+      "title": "Beijing Sinotau International Pharmaceutical Technology anuncia la aprobación de cloruro de radio [223Ra] inyectable para el cáncer de próstata resistente a la castración con metástasis óseas sintomáticas - MarketScreener España",
+      "published": "2026-12-10T12:20:27+00:00",
+      "summary": "Beijing Sinotau International Pharmaceutical Technology anuncia la aprobación de cloruro de radio [223Ra] inyectable para el cáncer de próstata resistente a la castración con metástasis óseas sintomáticas&nbsp;&nbsp;MarketScreener España",
+      "sources": [
+        {
+          "name": "MarketScreener España",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2JnT25JREZheFNTMFUzZ0N4NnVWdXI3b25JY0QzRHRIUTFsUTY0MUp0MGZrcTdISEZaWTFhU3Z1alpzZDAyUmRCVzFIUzZSS2txMGl3UXRHOXd6djJwbUdBcVgzcElYTUpLa0d2LU9oaVVIMldLTUZpaWlPQXowN3ZMZmZxQXZqRDY5N3FtR3hQRFVTRTN1Yk9xWlNDV3lwd1AwUHNjeVJQZE1vRy1mN3E1ejlDUzBwWVhlZDlBc0pCZkpBZEQ3WkV0T2wzR3p2b1RXVHNQSENxbHNpWGFUaVdaczBSOWMxY1VV?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "d440e3dded3f",
+      "title": "Moreno admite la \"situación calamitosa\" de Antonio, con cáncer diagnosticado tarde: \"Le coincidieron dos días de huelga\" - Ultima Hora",
+      "published": "2026-12-10T11:55:33+00:00",
+      "summary": "Moreno admite la \"situación calamitosa\" de Antonio, con cáncer diagnosticado tarde: \"Le coincidieron dos días de huelga\"&nbsp;&nbsp;Ultima Hora",
+      "sources": [
+        {
+          "name": "Ultima Hora",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQODNBNHFCdVdHREpvUlBpQzFKSXc3aWdTVzNoYUF6WUhaR01QVHJ6YmJ1YlJFenpYZWtyS3hmQmJFS3FNdldxdkJ6Skh0dmNqVWNQQVdZbmJSZDlIRml2c3RCTHg5OFRYVEhCeXFMQ2E1bm5fQVZPSEJEM3JwQ2dPMDIzQ3p2YV9nUkFKODdTd1M0UmJzWFJIYVV2V0ZZTTVWeVVJcUVlMjc5SWVTZlh2cTZtOGdDSmJTSU9QeGl4aV9LbGhxOWdLT1AybkNXR1h0RUlmTWNFQUQ5Y3k2bWJCd2RjNnQ4UkdwOVBGYTh4NkJuS2E2eDBxdHQ0Wmp2UQ?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "d43287df1699",
+      "title": "Llegó a la final en Gran Hermano 2016, le diagnosticaron cáncer con metástasis, hoy está internado y pide ayuda desesperado: \"Estoy pesando 48 kilos\" - Diario El Norte - San Nicolás",
+      "published": "2026-12-09T18:06:34+00:00",
+      "summary": "Llegó a la final en Gran Hermano 2016, le diagnosticaron cáncer con metástasis, hoy está internado y pide ayuda desesperado: \"Estoy pesando 48 kilos\"&nbsp;&nbsp;Diario El Norte - San Nicolás",
+      "sources": [
+        {
+          "name": "Diario El Norte - San Nicolás",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1ZjN2g3Y1cyR3lwVUxsSURmTV9CSGdqYTV4UFdVbGxpU2FrN3NsekRNUHpRMk05b2tFZk1NVTBJQVdKbWZveHZMN3htRzNoclBna3N4TldTbU5tdEJ6R1hTbWMxOTUteEVxal9GdnRCdmw4TWFwOTdkNHBrYXc2S2Zmc0lUTUFT?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "4b6d4b5943f5",
+      "title": "Registran 140 perros con gusano barrenador en José María Morelos - Por Esto!",
+      "published": "2026-12-10T21:49:13+00:00",
+      "summary": "Registran 140 perros con gusano barrenador en José María Morelos&nbsp;&nbsp;Por Esto!",
+      "sources": [
+        {
+          "name": "Por Esto!",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVnJBT1FXSGZ6eFdXMERWa1FLbkVuTmRCQTdkcnFwSWJPZl9GSloxRmJ6amIyVTl0OEotLVRFSEdDaW16ek82aGVoYnBydGZLZ09OeS1ZaktZWk9iazFlTmZuN2lrYkd5dV84SmNjM0VNNVc5MnRSSDlHZ2kzX09DWXhfSEJPT0QydjNDY1ZqWGxvMEplNWhxY2JYRVB6S1JMYVlyRFRBWS03QdIBrwFBVV95cUxQV29HYndmMzVBVlVqVUFnYV9BU3lBcHlzREhvT0ZxZkRsaTRMVzg2ekhCV3AtSUVlODRLTk81dUlhMU5HRXpwR202OWJLc2lSc3lzdkJCM0FwVzNLZm05ajhtZGYtNUxHLW5CdFRRX2JsbDllYU56VTVBbXAzWWhnSGJqdGJyMVlnTV9RODhjT01jdE1PTkR5WktRTm95cmh4YjRuUFF5NWJ3dm9IM2FN?oc=5"
+        }
+      ],
+      "query": "miasis"
+    },
+    {
+      "id": "f2013fc64a25",
+      "title": "Hidalgo frena nuevos contagios de gusano barrenador en humanos; acumula 34 casos - La Jornada Hidalgo",
+      "published": "2026-12-10T21:21:08+00:00",
+      "summary": "Hidalgo frena nuevos contagios de gusano barrenador en humanos; acumula 34 casos&nbsp;&nbsp;La Jornada Hidalgo",
+      "sources": [
+        {
+          "name": "La Jornada Hidalgo",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0lUaXNaanNvRkhWSGVta3gyVEJvSkltS0RzZ1VpUFc1R1pjd2lrTXN0enZ4WG5OUl83Rlo3cVNKdElVbS1tTk9MVzJFbVh4T0tVdTRtYjZXbzIyd1haSnM3dVlDQ2NIQVZOWnU2cEl2a1FSSnppSnVVbU1xaThoZmUwMDdsTVViZkNwSDV3SkF0eE1RQVhTb3NzLVJOWmhMREZualliQ0N6eWYtSEE?oc=5"
+        }
+      ],
+      "query": "miasis"
+    },
+    {
+      "id": "c7c81224016c",
+      "title": "Yucatán suma dos nuevos casos de miasis por gusano barrenador y eleva a 58 las personas afectadas - Por Esto!",
+      "published": "2026-12-10T16:07:38+00:00",
+      "summary": "Yucatán suma dos nuevos casos de miasis por gusano barrenador y eleva a 58 las personas afectadas&nbsp;&nbsp;Por Esto!",
+      "sources": [
+        {
+          "name": "Por Esto!",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWEszZnJzTXMwUmZ1ZDN3M1ViMEZlN240bFpDLS13clBRMTh1NXlzcnlTVzlnSnhkVk1NVmxFcDRmX1cyVEkzcE5Kcnl3SklPa0dHbDVtUl9GZGg1ZVktMnRWc0ktbkY1QjVEeFdOYVhjUHd2S0ltOWNDZW5yV2VwbWdKcUtfUjZTZ1ZIZEJrWHlvdkNkZGxudkpXNnNZZnFQcEV1SjZ6a29EaGc1cHFFVUw5QkhrMm1OX25lU1Q3Q1BuWUdwYnfSAcsBQVVfeXFMTnZaYVpvOWJDTEYwSHhpM1VZc3lZd1FzM3hjZjUwU2RfWmlZV1M4LUV3MVhIb1hMX3NSYVRqS2JQTzlBR0FXNlNmbEZPQlNoa0s5Qldpanh4WmlsVkxyakpQelFhQjJUQ2lSMFRUN3l6aXFsNm9pUEJxblZzenE1Q1otclktNWp3ejY0R2QwcGVGQmhfUEMtYnhtXzRBRTNNR0pMN29TQmxaNmRyYXV4QUl2VDBtOGlIT3BZSmN5Mkl5eExNcTk0VDNRSUU?oc=5"
+        }
+      ],
+      "query": "miasis"
+    },
+    {
+      "id": "86ff283835ea",
+      "title": "Península de Yucatán, en el top por gusano barrenador en humanos y gatos - Diario de Yucatán",
+      "published": "2026-12-10T00:17:44+00:00",
+      "summary": "Península de Yucatán, en el top por gusano barrenador en humanos y gatos&nbsp;&nbsp;Diario de Yucatán",
+      "sources": [
+        {
+          "name": "Diario de Yucatán",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUE1BdnZ0ZE1rbWdFVTVxNy1fd3RTVS13NVNUeDhucnNPYXB0Zzd0aHZ5VjB2bTRxcnM1VjNhS2pmeDJIZGRCSkcwX1VWemFYTGZiVzk4dUZxOWI4R1BMa1pDR0YyZjNLRXpSZmFTYUZKeXEwNnNBMWdtd2ZzdF94REdYQkdoMm1uOEFCb3hnNXYzNEp4N3NHancydlVhcFMycmVweTVNeG9tbktuY2xjZFpwSlVWMmZHa0NZWk53?oc=5"
+        }
+      ],
+      "query": "miasis"
+    },
+    {
+      "id": "478a0d55914c",
+      "title": "Yucatán alcanza los 58 casos de gusano barrenador en humanos durante 2026 - Quadratín Michoacán",
+      "published": "2026-12-09T20:20:00+00:00",
+      "summary": "Yucatán alcanza los 58 casos de gusano barrenador en humanos durante 2026&nbsp;&nbsp;Quadratín Michoacán",
+      "sources": [
+        {
+          "name": "Quadratín Michoacán",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdE1YdW9MeDcyenA3cDBMbE4xX1Y2R3dZaDQwUnprSEJabWJOWFRRVEt4eF91Ql9fT2QyVUhnbkVnOU04Um9aMm1iSzlQbkhaQ0xaeXpyamNDRDllSXRkdk10WkowUkZvaGlFTGlpOXluVTRZalBOVDJmOFQ0eFVEWDlrUkRnREdCUHAwSDRyNWdkdzJyYjFMWkVMZTcwUjZFLW1jMTNvUVRhd1pobllNZ3JCMWtZUQ?oc=5"
+        }
+      ],
+      "query": "miasis"
+    },
+    {
+      "id": "dcb77dfca2cb",
+      "title": "Mantienen lucha contra gusano barrenador - emsavalles.com",
+      "published": "2026-12-08T17:26:45+00:00",
+      "summary": "Mantienen lucha contra gusano barrenador&nbsp;&nbsp;emsavalles.com",
+      "sources": [
+        {
+          "name": "emsavalles.com",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wblRSdDJKYnhYX1pPVW1RaFcwUkJ2MF9aSlN6aGNjcEx5dUdEZktfNDVyZnRiMXhRTVJDREJBUnBUeWVKN0oyWFdsWUU1YjRieXQzOG5fakxZLTdKYkJKNjM5R0NtOGJJS2pPTTl5cENnbzZFaGtKRlZEX18?oc=5"
+        }
+      ],
+      "query": "miasis"
+    },
+    {
+      "id": "672f23b7aab1",
+      "title": "Campeche acumula mil 334 casos de gusano barrenador; 30 permanecen activos - Por Esto!",
+      "published": "2026-12-08T15:56:14+00:00",
+      "summary": "Campeche acumula mil 334 casos de gusano barrenador; 30 permanecen activos&nbsp;&nbsp;Por Esto!",
+      "sources": [
+        {
+          "name": "Por Esto!",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYVpJTC0xMjVIMzBHZnNldWNBSk5mQjBqWTZ5dHR6ZklvSFc2XzI0TWliaEd1bGI0TkFQajRQVWoxVE83UXE3LVQ4NjFTN0JPYWtscW1JVnQyazJuSkhzNFNxLXFRUm1uOEdZbjZfNFBmSXlCUXNfNTJpWmVWeGtjU0hvV1cwQlZfTE55dERwbEs2MTdEWWhMTzhvcXZGR1pWalFlb1FaV2duUmdkUnFscdIBtgFBVV95cUxQS0ZDd0lma2J4bTV5MEkzMUIzY1FMc2xHVUhFdm1KZnd5cEFGVDlhTmZyb09RN3VXeW1BUzJ2LUlvTGpQQU5FZW9mV1NNdk9LcjdQN3pMejlRNjlMczFSa0g0MTI4dGxFaWJzYXpITmgxNl9DOHRQS3kzTWF2eUVtYnM5bUZZSWVmWUVHMEY2STZqdFZka0RoMU1qOENhOGlHbzVEN21uc3lSaWEzdHNFczZYcmdHQQ?oc=5"
+        }
+      ],
+      "query": "miasis"
+    },
+    {
+      "id": "349406db7c8f",
+      "title": "Top 7: Las enfermedades que asediaron a los mexicanos en 2026 - Excélsior",
+      "published": "2026-12-07T08:30:00+00:00",
+      "summary": "Top 7: Las enfermedades que asediaron a los mexicanos en 2026&nbsp;&nbsp;Excélsior",
+      "sources": [
+        {
+          "name": "Excélsior",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLWg1ck82bktqcHN4WXk1WEdxbUNPV0RneFpVWW5KZlJpdHFaMUtkczl2X0otQno2MnFxQkRWcVZETW5kcDU4dHRCYlFCNEx3Vkw1NmtKSUhFWlh1Z2RyN3ZxenNyRWhtWlgwaEhFYkpQU2ZyRHUyMmpLRkh1SjRpZjhHMnN1YXZzcmVmWWxR0gGTAUFVX3lxTE82d21NRjdIbFk0VDFqYUktT0pkZ3dBTmRnbF9xTUdjS194T1dxbUxUb2tWWlkyRzJuVjlhQ1A2Y3lzWkRUOXdBVFpMZEpKTC1rZ1NZdHlMbE80Nk1lb0NsOU4yRldGT1VEeVJRa3hhRVZhaW8xZl9rb3A0Qy1OQi1LZVVZcS04REU2VDBzdlFvYzNyVQ?oc=5"
+        }
+      ],
+      "query": "miasis"
+    },
+    {
+      "id": "136940dac41d",
+      "title": "Honduras inspecciona casi un millón de animales ante más de 8,500 casos de gusano barrenador - Infobae",
+      "published": "2026-12-06T18:07:00+00:00",
+      "summary": "Honduras inspecciona casi un millón de animales ante más de 8,500 casos de gusano barrenador&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZFpYdmlxZ1lPMG5mMk9XNm12cnZGT1lvYkt0SFRaOXpfcXNaRk44U0N0OVdMYTQzVDFaYktZQ2s3S1lTVEpfNFBLbWR6ZEdpY3RQUXg5NC1SRDVua0tEeGRDeWZ4YlhoaFRJNXplWVZjZEdpLXhBSlRfZ0U3S2VOSG5IOUdTSTdrZjh1Uy10Wm4wbDdKQTg3OHBXYkJHcHJRZG5EemZLY1dCc3dqNEJmbnk5SGIwcm56ZjlvZjBZUENWa01KVEh6NGZoMVDSAecBQVVfeXFMTXZDbVVta2J1OHJNeEhaa2dyeGRRclA3UklybzlseFRSd09jUGZKN1FLSEhEdVNoYVFWLW12dlZRbnZ1UTBLSE5xSWZ1ejlXZ3NfcDkyQWFVbGlRcjYzWk9NVDhPcFVJNHY0RUR2cTk4R1NoT2xtWDFxb1g4R3BRWUlhUmo1amhLSFdpcGxaTG1DNWF2Y0I2N3pwWmVNMTh5eEZGM0g2WTZrM0NuTmhkWkpXcFN2NGNQallOSmVFcDRtWXhIUnFrVDVkNVVGRGJYQzNhaUI4akF3OVhkMXVySFY3NnJ4cUpn?oc=5"
+        }
+      ],
+      "query": "miasis"
+    },
+    {
+      "id": "e8a7b9fe1e07",
+      "title": "Chiapas baja de 77 % a 11 % de los casos humanos de gusano barrenador - alertachiapas.com",
+      "published": "2026-12-04T19:48:10+00:00",
+      "summary": "Chiapas baja de 77 % a 11 % de los casos humanos de gusano barrenador&nbsp;&nbsp;alertachiapas.com",
+      "sources": [
+        {
+          "name": "alertachiapas.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ29LWE5wYW1ReG9yTF9iVl8xUEJubkZtYUpyaF81WDNaWFNzazA0UFEySGNsWjRoNjI0SW9KNklSY09CakpvQmJ6dDhRYkNXRTdkaW92aUpPZUVNUVgzZE84OFoxWnl1c29xYWZkZ3BBcElJVFlqUThPeU5oVkw5MWw1WWFLd0ZJOHZKTXB4Yk5VblJ4dWc?oc=5"
+        }
+      ],
+      "query": "miasis"
+    },
+    {
+      "id": "2415d7ab3921",
+      "title": "Señales que podrían advertir cáncer de piel infantil - - Perú Informa",
+      "published": "2026-12-10T01:56:25+00:00",
+      "summary": "Señales que podrían advertir cáncer de piel infantil -&nbsp;&nbsp;Perú Informa",
+      "sources": [
+        {
+          "name": "Perú Informa",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlE4OGlZQzE2WU9GbGpTYVpTLThMMjRJcTJrSGpRcFdocGowWTBrYU1HS3RTSzAwbS1iMHhWUk91Q3F1bDk4bkVWVjVVdTJzR0F6MjRGd29RNUJaM1dzcUZJR3NkTFZzX0NLYTNWdnpmUUVhQkt5QUVaU2xlb2NtUUt6WW5EeE11?oc=5"
+        }
+      ],
+      "query": "micosis fungoide"
+    },
+    {
+      "id": "1315f7e1437b",
+      "title": "Jurado otorga $21 millones a un hombre en California por discriminación laboral - CubitaNOW",
+      "published": "2026-12-07T18:45:13+00:00",
+      "summary": "Jurado otorga $21 millones a un hombre en California por discriminación laboral&nbsp;&nbsp;CubitaNOW",
+      "sources": [
+        {
+          "name": "CubitaNOW",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMzFaZHRUbWc3RUlEWmpuTThKTmlLdm5yNWNBb1lBZ3JSSFFxdEk3M2V6aTZNWHNkUm5mZDZEUjhpeHZyU0VRb1NXbG1qY25oSi1scGJ6RHZsSmxhd2toRUlLT2FGUmd5U2JrU0lGaERMbm4tcnJ4bFRSRGZ3aEVFWkk0VjNsLW1IeElDbWRpYmNvZGtQZ19STTdwdFMtVDkwd2lEUUtwME04Mk9U?oc=5"
+        }
+      ],
+      "query": "mielitis"
+    },
+    {
+      "id": "ee8f8bbfb096",
+      "title": "Muere el médico Lorenzo Jiménez a los 59 años, referente de la Cardiología Pediátrica: \"Gracias por tu cercanía\" - Redacción Médica",
+      "published": "2026-12-10T16:42:34+00:00",
+      "summary": "Muere el médico Lorenzo Jiménez a los 59 años, referente de la Cardiología Pediátrica: \"Gracias por tu cercanía\"&nbsp;&nbsp;Redacción Médica",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSUh4OGNvNXVqVkxQaml4VFM0TW5VaHJnQnBrNXVFM01ZaWtnQkR3c2ZYUmliVXg5NWk5WUVFSVN3Ym1rS1Q4RDJfNTBwT2pIR0VwYlBteVJfZ3pJSW9UQ1NBQ2xfT1pySE81V29Jc0IyOVg0cDFlb3plMGp2MGFhS19tX2VZa0tVUEJRU05tTjNZY3BfeF9pTUJQOHV2dUFrQlVYQ0xZRGM0WXBFRFZEY0VSTXJkSW1PX25jN0JXWVBrUW1seWFEVUMzZDBvOTc4aE1TdlUzQnRucjB2Wlh5T3dmVmFKWmNZOEc4b0J1bTFCZnZRZnpTX2VicWJUUdIBgwJBVV95cUxOSmFHT1hPRzFNMDltN2VkV0oyU2VhOGJ4Mm9mNkRZSEZuUUE3LTlkTTcxbVo5c01PMGk2OFNiZEpLR1BxNXJKbGlrWXdaZ3JEUmNKVV8yT01GY1pZU0RZdEk3c19Uem1WLUd0eXpUN21qd0dCYjdZRGZBTEVndVNUVktBU2pwRUNMS0k3S2ZJU2ZPSDhPZ0ttR3FBZUo4MjQ0cE9lRXVFbEtiYXRvUzA0WWxlMTdCcjNpYW5KTzVoMzRvYkplYUZFTk40NHBZam5zVTlCSUNwZkpzZlBDbTd1SWMwa0pYQnpZNnFrdVViM2RxMVQzQjBFcnN1SFNoZGxqa0lR?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "33e8c001d41c",
+      "title": "Resumen semanal: EDG-7500 se acerca a la fase 3 y el acuerdo sobre sevasemten amplía la liquidez disponible - TradingView",
+      "published": "2026-12-07T11:00:00+00:00",
+      "summary": "Resumen semanal: EDG-7500 se acerca a la fase 3 y el acuerdo sobre sevasemten amplía la liquidez disponible&nbsp;&nbsp;TradingView",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iVHBrSWVwRFc4ZnZlVi1OLTZZWWIwUUxoZ1pmXzZpdmlxQ0swb2s3TGlMZTVCZGpBQTdCamFRajFHcDJJbHpHUkY5X0k5bldDa0VyUE10SVN2LWJBcXplSEhmeTJYRVo0NGtBZQ?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "89a73d1692fa",
+      "title": "Resumen semanal: EDG-7500 se acerca a la fase 3 y el acuerdo sobre sevasemten amplía la liquidez disponible - TradingView",
+      "published": "2026-12-07T11:00:00+00:00",
+      "summary": "Resumen semanal: EDG-7500 se acerca a la fase 3 y el acuerdo sobre sevasemten amplía la liquidez disponible&nbsp;&nbsp;TradingView",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sbW0xWmx4em5uS3F6Tk91WjVvS0tWbUI2dVplUkFWLThzV1ZQWWpEVVJ4c1hjSE9oMzRZTXQyVjNhYWJvYWozS0N5dThxbEM2VExmQ0pvVzJNLVpNVmNYaG5adkpDNnZEZldnZw?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "8e5302125af9",
+      "title": "Resumen semanal: Crecen las ventas de MYQORZO y se planea ampliar sus indicaciones - TradingView",
+      "published": "2026-12-07T11:00:00+00:00",
+      "summary": "Resumen semanal: Crecen las ventas de MYQORZO y se planea ampliar sus indicaciones&nbsp;&nbsp;TradingView",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IZ3lkTWdfbEI0MkoxeGRjbmlkV1dZVGhCdWtIS3pVRzE0WEkzbGlGeWFLMFNDZW5OdE5kQnNSQ2Q0ZTFqMk4tRkpaZDVqNFpXVGdoMWhPN2lEV1prelIxdmxHNG1QUTVnbTlYSw?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "5c2c39957c25",
+      "title": "VIDEO | La exatleta Jenny Simpson no volverá a correr tras sufrir dos paros cardíacos - Agencia NOVA",
+      "published": "2026-12-09T20:50:58+00:00",
+      "summary": "VIDEO | La exatleta Jenny Simpson no volverá a correr tras sufrir dos paros cardíacos&nbsp;&nbsp;Agencia NOVA",
+      "sources": [
+        {
+          "name": "Agencia NOVA",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10dU9QVTVVZHkxeW5WWGxKV25pNlRBZWNUcWJXWmgtd1N2VFZJc3g4WkRCOW9uNHc0N2NvalpvZ09Gc0dreHQyTFJCOUM0eF9mclYya25hNFpuX1dKUllJOW9aUTJDOXUtRGUwTVVPemlkdzdhNHU4VW92MTZtZUE?oc=5"
+        }
+      ],
+      "query": "miocardiopatía arritmogénica"
+    },
+    {
+      "id": "5ac82266b2bb",
+      "title": "La exatleta olímpica Jenny Simpson no volverá a correr tras sufrir dos paros cardíacos: “Ese capítulo ha terminado” - Infobae",
+      "published": "2026-12-09T17:53:00+00:00",
+      "summary": "La exatleta olímpica Jenny Simpson no volverá a correr tras sufrir dos paros cardíacos: “Ese capítulo ha terminado”&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbFFQTUYyQmkwU2hLUExUd0gwU1R6Ym5kWTJpZVdOY1h3MXpwM3dLamViV3gwdlA4Z0FYMjY4TU9aeFptSGFWcXJhdWpvMTlDTUgydGx5Z2RCSFZDSEM0aVFmbjRhUFpxRWh4MXhoVTZzamJELTdURVY2cDVLdDhocWxaVjBTZmE4WDRmQmgyYjdSNktROVJXRFVaR280dEdlZXNwQTNGWUNMVG5aYTd0Vl82VzQ3N1VzcDVoWHJRWS1Sa1I2VnVUYlM3dl9oOGRxUVNtWFR6VVBYRk9mX2wtR1dFRHk2RlczQUZ5RkJR0gGIAkFVX3lxTE9ac3VUU1JjREd0bmo0ZEc1cGFyQ1pXTzFaMVlMR0tqSFZWb3A3SDR2OVZfY3BncE1iU1RXZmVJckptc3VUbnZkREhjLS1acGI0bGhhNHFMdWVHRndNU0RZY3F3enMwZlBWcDc1em45U044eU1BVmN6Nnh6bkJDbTFpTGFzTmJ4MENBN1BwUkFfcDRqWF9BSkNFQzVxNE5OR1VSb2wtbHVUb215WDZuTFN6ZXVUeXoxdFROSEhTZUdFSGQzZUdMWWh6MnRRYm0tYWpNWXZzQ0ZHNkRidVMxXzBZWWtKemRtQnVtOFc1WW92N1RtWm1tcXJZSzJJcVVyeG9mQ252TU4tdg?oc=5"
+        }
+      ],
+      "query": "miocardiopatía arritmogénica"
+    },
+    {
+      "id": "94d8b1886b63",
+      "title": "Se realizó el segundo implante de un cardio-desfibrilador subcutáneo en la provincia - Agencia de Noticias San Luis",
+      "published": "2026-12-09T17:00:00+00:00",
+      "summary": "Se realizó el segundo implante de un cardio-desfibrilador subcutáneo en la provincia&nbsp;&nbsp;Agencia de Noticias San Luis",
+      "sources": [
+        {
+          "name": "Agencia de Noticias San Luis",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTdvY28xcTNOUTJCWUFCYnVNNENMRDc4eWVHSU0zdEl2NVJhbWZrNFk5RlJ3eDBYUU5TUFNyaTlncXlBVW55bkdBRjdkSV9MNTRObVhObUhoV3VvZmlxN01UblZXTG9BSGlKaFdEQi1FVEV6M2RqOGJhNHpxRVdmckNycV9OLW95dkF5aFZUMlF0N3Voek5BdVBQSWhBUWxDN1RuWEktVGZpSkdPZjVDOEw2LXdaUzg1MnY0cVkxdS1GUU4yM1g3MXprWQ?oc=5"
+        }
+      ],
+      "query": "miocardiopatía hipertrófica"
+    },
+    {
+      "id": "866bae638af1",
+      "title": "Cytokinetics firma un acuerdo de comercialización con Medison Pharma para MYQORZO - Investing.com España",
+      "published": "2026-12-08T11:22:00+00:00",
+      "summary": "Cytokinetics firma un acuerdo de comercialización con Medison Pharma para MYQORZO&nbsp;&nbsp;Investing.com España",
+      "sources": [
+        {
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTC1jazJLX1BWdW5TZUtWby1WMUtfQlU1V3N5YzRESm9yaHdzdFllaUNwdzlkMmdoZmN4TEhBazdHOV9QSU5LREExTXc3OTlvdGxodUcweDJ5WlZra1l0TFhwRWV4SUg5dkcwbDEyNnM0NVN3TzVuTlY5VkxhX0NfQVJleWtMcW5EQkUxaVlQNEtYV0VWcjJVSDR5ZFcyZUdoRS1OcnpqN2Q5TlZZRnpCenM2RnRPMmtOSU5hSlgzZURMeEhndEEzb0VXR1JyZzFfc3c?oc=5"
+        }
+      ],
+      "query": "miocardiopatía hipertrófica"
+    },
+    {
+      "id": "cb658c305a50",
+      "title": "Cytokinetics en la Conferencia de Inversores Nasdaq de Londres: expansión global - Investing.com España",
+      "published": "2026-12-08T11:17:00+00:00",
+      "summary": "Cytokinetics en la Conferencia de Inversores Nasdaq de Londres: expansión global&nbsp;&nbsp;Investing.com España",
+      "sources": [
+        {
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2RnYUJoRmN0czlSRkdXeHpyTU1Yd1ZjNHBYWlB1ZHdKcHZPZ09hSkF3bDhsbllzLS00MmhHZTdRandNVjNZeVc4MWU4X2dCZHZyeWNRZzkwQWdrS09uelBCRnZkdEJxVlpQTU85ejZUdnd2VFoxODRYUVNxUzFnZVVJYTVOMWk1dlAtQzNFTzRDUXpjQlk3cE85WHRBUmRJM2I3QnNqRWlJdFc0QWdLSlEtMjB3ajIzZ0JhRlN4R09MWXlBc3pRY2RDZll1YzA?oc=5"
+        }
+      ],
+      "query": "miocardiopatía hipertrófica"
+    },
+    {
+      "id": "d91df4f5cb80",
+      "title": "Wedbush reitera su calificación Mejor Rendimiento en argenx con objetivo de 1.270 dólares - Investing.com España",
+      "published": "2026-12-09T16:54:00+00:00",
+      "summary": "Wedbush reitera su calificación Mejor Rendimiento en argenx con objetivo de 1.270 dólares&nbsp;&nbsp;Investing.com España",
+      "sources": [
+        {
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLTlBNDZvZDZxbkpBS3RQd2dGZER5RzZSNTREc3NDZ1oxM3J2X3FPd0pjNl81SldSWXU2QjFteE1ORnBIUnBxM2VVYkdWcktmaEtSajlkNEZudWsxQVVCczF5ZERrdWZPcFlJSE5jXzQ2M2FUNjRVOHVIOUp4WG5VTWhKTjdfMWxLVHpMMkpLdVhNY2RsWmxoMk5ja1YtZUJhbVlIR25HYWNOX0JyTGFyS2F5U3E2OFcyUXpiLTJtN3VwdWEtN2k5MHNDUUJqckNSU3JCQjVhbTRNNDRwUHIwZw?oc=5"
+        }
+      ],
+      "query": "miopatía necrotizante inmunomediada"
+    },
+    {
+      "id": "8748cae0dcfd",
+      "title": "El colapso semántico - Redacción Médica",
+      "published": "2026-12-10T04:05:00+00:00",
+      "summary": "El colapso semántico&nbsp;&nbsp;Redacción Médica",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGpCREk4RUxscVBxdlU1ejMydC1hRllrUzdydTBheXlHU2JSN0MzLU1OcWswZ01wMUVIX3hYcUMxTC1pNXpyX3JLdHlOZk1vZklRbXV5dGNrYmZEVFRjcGpPVHZpNTVYa0JfbVY2SFJwSlZOMklaTUJmNGZsYmJPY3I1Q1AzdEh0SzJ2eNIBkgFBVV95cUxOelFzMXVZcVF2TjZNZ2pfUjNJei1lQkg2QVRRS1ZqUUdjX2hYajZuWTI3Rkl2V0NkV2thdi1UU3dxQ20yalhKYlNRck9aZWM3aU1xZjM3SUlJQjFOZGFENmYzRmF4cU1DVkFNUDZVWTVvQ3R1WWFvYzFGckZlSHpyXzFPQ2xKUUZfV2xkSUM2a2NLZw?oc=5"
+        }
+      ],
+      "query": "miositis por cuerpos de inclusión"
+    }
+  ]
 }

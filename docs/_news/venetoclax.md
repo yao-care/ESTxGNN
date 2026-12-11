@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>3 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>6 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -31,14 +31,44 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
 <li>Sarcoma de Ewing (Ewing sarcoma)</li>
 <li>Linfoma folicular (follicular lymphoma)</li>
-<li>metastatic neoplasm</li>
+<li class="indication-matched">metastatic neoplasm<span class="indication-tag">📰 metástasis</span></li>
 <li>malignant spiradenoma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (6)
+
+### [Moreno achaca a la huelga médica el caso de Antonio Morano, que tardó siete meses en obtener cita preferente y derivó en metástasis: "No podíamos hacer nada"](https://news.google.com/rss/articles/CBMilAJBVV95cUxPcHpIM0ktSXZGZXdYbU1qS3BFTmxxWjlMNW1tSjFXejV5dk5lNGJ6ZWFxRDBYb2VtRTlhVno0M29QUG5nbURkbHRFMkdiTF90bXlHZnpMZ1NNTUpnZThzNWgwaEhiWHJGSlE4YXdpZmJFd1U4UUIxME5JMVh6bGpETmgyczV1S2w1OU43RGlsc1E4U2dVVWRkUXhLRURDQVBiTEFqdGsxNWNZZkhlNXdRRzZpcG5LcllRanVOSWJ1YUdHVUhOVnR3X25LNU9QdGdBajZabklGQXFkaUpFVGRBWjZsRnBuUzVtbmxCRTN0eEFNMDRNWHBPeFRXNnF3a1hrSjZvVlFpQ1FlVEFydmhEWUl3Z1LSAZoCQVVfeXFMUEFDaGY2QlVVWVF5ZnlWRU0xUnV4VXBHcnhTVmNMZ3d4YkpHVXVDcXJ6Z0FlTnNnQzIzaG1RX0lwaEQzdkQ5ek5fQzJUUjVtV2JuU0VVLV9iQTluZU8tTTZnS3R6aVVHSDBoQUZrSl9IaXJGRUhaMG9hLWZ0elRzblRPb3FxcTJ6T1JDZHgwQXU0anBEaUxkZE04c3JIR2VYWG5sSHZJbGczNnVuTl9Oa181NmZ5a2RTOV91Y2hISjVxemltY25rRWpNNlE4REgyeGo5Q0JTREVKSVdjQzRMYndOU0ZvRjQ1OTF4cDZDSTZzMmpDQ0JoSmhNMnZpQ3cyZlpsS2ZBLUZCcm43bkJNalY5d0E3X1lEX3ln?oc=5)
+
+2026-12-10 <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [Elplural.com](https://news.google.com/rss/articles/CBMilAJBVV95cUxPcHpIM0ktSXZGZXdYbU1qS3BFTmxxWjlMNW1tSjFXejV5dk5lNGJ6ZWFxRDBYb2VtRTlhVno0M29QUG5nbURkbHRFMkdiTF90bXlHZnpMZ1NNTUpnZThzNWgwaEhiWHJGSlE4YXdpZmJFd1U4UUIxME5JMVh6bGpETmgyczV1S2w1OU43RGlsc1E4U2dVVWRkUXhLRURDQVBiTEFqdGsxNWNZZkhlNXdRRzZpcG5LcllRanVOSWJ1YUdHVUhOVnR3X25LNU9QdGdBajZabklGQXFkaUpFVGRBWjZsRnBuUzVtbmxCRTN0eEFNMDRNWHBPeFRXNnF3a1hrSjZvVlFpQ1FlVEFydmhEWUl3Z1LSAZoCQVVfeXFMUEFDaGY2QlVVWVF5ZnlWRU0xUnV4VXBHcnhTVmNMZ3d4YkpHVXVDcXJ6Z0FlTnNnQzIzaG1RX0lwaEQzdkQ5ek5fQzJUUjVtV2JuU0VVLV9iQTluZU8tTTZnS3R6aVVHSDBoQUZrSl9IaXJGRUhaMG9hLWZ0elRzblRPb3FxcTJ6T1JDZHgwQXU0anBEaUxkZE04c3JIR2VYWG5sSHZJbGczNnVuTl9Oa181NmZ5a2RTOV91Y2hISjVxemltY25rRWpNNlE4REgyeGo5Q0JTREVKSVdjQzRMYndOU0ZvRjQ1OTF4cDZDSTZzMmpDQ0JoSmhNMnZpQ3cyZlpsS2ZBLUZCcm43bkJNalY5d0E3X1lEX3ln?oc=5)
+
+---
+
+### [Beijing Sinotau International Pharmaceutical Technology anuncia la aprobación de cloruro de radio [223Ra] inyectable para el cáncer de próstata resistente a la castración con metástasis óseas sintomáticas - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2JnT25JREZheFNTMFUzZ0N4NnVWdXI3b25JY0QzRHRIUTFsUTY0MUp0MGZrcTdISEZaWTFhU3Z1alpzZDAyUmRCVzFIUzZSS2txMGl3UXRHOXd6djJwbUdBcVgzcElYTUpLa0d2LU9oaVVIMldLTUZpaWlPQXowN3ZMZmZxQXZqRDY5N3FtR3hQRFVTRTN1Yk9xWlNDV3lwd1AwUHNjeVJQZE1vRy1mN3E1ejlDUzBwWVhlZDlBc0pCZkpBZEQ3WkV0T2wzR3p2b1RXVHNQSENxbHNpWGFUaVdaczBSOWMxY1VV?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2JnT25JREZheFNTMFUzZ0N4NnVWdXI3b25JY0QzRHRIUTFsUTY0MUp0MGZrcTdISEZaWTFhU3Z1alpzZDAyUmRCVzFIUzZSS2txMGl3UXRHOXd6djJwbUdBcVgzcElYTUpLa0d2LU9oaVVIMldLTUZpaWlPQXowN3ZMZmZxQXZqRDY5N3FtR3hQRFVTRTN1Yk9xWlNDV3lwd1AwUHNjeVJQZE1vRy1mN3E1ejlDUzBwWVhlZDlBc0pCZkpBZEQ3WkV0T2wzR3p2b1RXVHNQSENxbHNpWGFUaVdaczBSOWMxY1VV?oc=5)
+
+---
+
+### [Llegó a la final en Gran Hermano 2016, le diagnosticaron cáncer con metástasis, hoy está internado y pide ayuda desesperado: "Estoy pesando 48 kilos" - Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1ZjN2g3Y1cyR3lwVUxsSURmTV9CSGdqYTV4UFdVbGxpU2FrN3NsekRNUHpRMk05b2tFZk1NVTBJQVdKbWZveHZMN3htRzNoclBna3N4TldTbU5tdEJ6R1hTbWMxOTUteEVxal9GdnRCdmw4TWFwOTdkNHBrYXc2S2Zmc0lUTUFT?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1ZjN2g3Y1cyR3lwVUxsSURmTV9CSGdqYTV4UFdVbGxpU2FrN3NsekRNUHpRMk05b2tFZk1NVTBJQVdKbWZveHZMN3htRzNoclBna3N4TldTbU5tdEJ6R1hTbWMxOTUteEVxal9GdnRCdmw4TWFwOTdkNHBrYXc2S2Zmc0lUTUFT?oc=5)
+
+---
 
 ### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQm9ZcDdCejVwcHZvTG1fNllGOXBDLU0yZ2hIbXhVNzUxWlpSWDFlU2JTeU9WdXMwd2xfTmg2N2xTa0lVUUh0b2hxbFJPamMxNmhGeDV5Y1JQMnNOeU5WdlNuWEZTX05ka3pNSTVidWJlT0J6YnJtYXRJTjJYZ2tEYTMtTU14MmlZX1FyYmtaM3R5bkRDckd6X0Fzak9mMTlGSUg3YXVLZEtnR1B1SnBaUXJCRFFuUjdWMlZXTDZXekRybWp5Q0hKLTZmQnlPMHFycnfSAewBQVVfeXFMTkM0eUFfWV9OZmxrQmw5eW4zZjJ1TGFQS2lxcGt4RmY4dm41RGVVVzdZWEltN1hfRXRjZDRQSDJJSjVVQ3pJTzUtaG0zOEhnV2t3dnJfN3VKeUp4ckh5T0RnTlVpMnJJU18tMXVpSEx3WmxEZFBmNFVCM1kxOTRaVVd3VURfYXpjVmRjSFBySmpzeUZQU1lLVnFRbVducFZWUGxiNVVwOG9MRkNWTnFJMEduMjZVbF9lWmNROHJkOVdCQi1LUERIZEwxTzk2VDlCUUR0VDJWdW13b1VNbzlPdnhkS1F5cmhiN195aHA?oc=5)
 

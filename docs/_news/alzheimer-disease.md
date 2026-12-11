@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre demencia (alzheimer disease)"
+title: "Noticias sobre alzheimer (alzheimer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre demencia (alzheimer disease). 3 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre alzheimer (alzheimer disease). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
-# Noticias sobre demencia (alzheimer disease)
+# Noticias sobre alzheimer (alzheimer disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre demencia (alzheimer disease)?">
-<strong>demencia (alzheimer disease)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre alzheimer (alzheimer disease)?">
+<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «demencia» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «demencia» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [El medicamento contra el alzheimer que no financia España pero sí Alemania - Las Provincias](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEZMa2psSnNrb1cxZUFZUEc0WGR2c2dZYmpac2REX3Zval9aZmQ0c2VOMmZQNU9Cd2pmb3REZXhwMlZHNGQtQmduc2FrZDNob3dXZThXd01sS1VfdTZnTnpEZE0zNHRFMTdkSkd6R2l3ZHppUUgwUE5ERk5WMkxkMkVZYzR2UXpaMllDNU1qUzg1WDJoYUhqWVJkWENRVGVSbFdxd0s5dTNiU1k5bExEX2J2cE9ZY3A5MFJlVDdB0gHDAUFVX3lxTE9PeHpHRm9zTTBSZXFMMnFCbW4waEZ3SjU0UTZXQS1DYWVHczdEUG5LTnItU0E0N1NjSjhqcUk5MGpIcUV3Y1FoLU90QzFnRVdHV3BUZElOWUVSTEo0MXhhUDZyYlJDcmc3QnJBa1dQU3hRTGREYWJsZDZvejJQQWF5VGdYWlVUWFVXZ0otcWFlRWhXelZiRVhzRVBMeFpMWFVTUlhwZ1FUdEtPUzZKWDc1ZzJmSk1Iaml5bjFWUWVLYlFucw?oc=5)
+
+2026-12-10
+
+Fuente: [Las Provincias](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEZMa2psSnNrb1cxZUFZUEc0WGR2c2dZYmpac2REX3Zval9aZmQ0c2VOMmZQNU9Cd2pmb3REZXhwMlZHNGQtQmduc2FrZDNob3dXZThXd01sS1VfdTZnTnpEZE0zNHRFMTdkSkd6R2l3ZHppUUgwUE5ERk5WMkxkMkVZYzR2UXpaMllDNU1qUzg1WDJoYUhqWVJkWENRVGVSbFdxd0s5dTNiU1k5bExEX2J2cE9ZY3A5MFJlVDdB0gHDAUFVX3lxTE9PeHpHRm9zTTBSZXFMMnFCbW4waEZ3SjU0UTZXQS1DYWVHczdEUG5LTnItU0E0N1NjSjhqcUk5MGpIcUV3Y1FoLU90QzFnRVdHV3BUZElOWUVSTEo0MXhhUDZyYlJDcmc3QnJBa1dQU3hRTGREYWJsZDZvejJQQWF5VGdYWlVUWFVXZ0otcWFlRWhXelZiRVhzRVBMeFpMWFVTUlhwZ1FUdEtPUzZKWDc1ZzJmSk1Iaml5bjFWUWVLYlFucw?oc=5)
+
+---
 
 ### [Los 4 medicamentos comunes que nuevos estudios asocian con la demencia](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFluSDlzZ0dDWmRWRGFtR1l4UFFQVzU0Uk82SGw1OTFmaTRUazIteFVFUnNQVDVJS2xFNmdBTlFSaElYWC02UWdFWXZnMTdxbVU5dHdZTW9qeDg3Sl9rZmN4cDRtUEdsa3RabVJiN0dkRFNpTnRESFJHbzFpNHcwTGxaNzVrYmVyTUxNRk1zSW1lMlN3aE5qUE01RHU5RUFEUkhFdXhKNkjSAa4BQVVfeXFMTkNWbGdVTFMwTFRwWWRzSVhwU0xzQ1ZsQUt6bVB3MDcxVGVsMFBsZzlTQ3UtS1BQSENBWTdNeW9nZzhqaC1XVmxDN0Z0NTJwU0ZfMWxIZ1JPVWwyc0EtaGw1ZXpSRVktTWZ6N3ZNa3JWSlFPLWZxS1FXLVlnX3d2NEItMnMxUFY5bHprZ1pWUXZleHM3UmpOSVBwb2ZPSE02LWxDaXVoeGFaZ3QzZ19B?oc=5)
 

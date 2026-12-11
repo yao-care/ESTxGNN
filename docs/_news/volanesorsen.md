@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (19)
+
+### [El meningococo que llevó a un niño a ser dragón - El Comercio](https://news.google.com/rss/articles/CBMijgFBVV95cUxONkwxNDBacS1VZFI0WjlMcjBzeGd3Mk10RkRydzk0TDBaZlpiZmd2RWNLWE1vakpqVVNKSU41TkMxQXctdVloWHpXaS1DS1QzRFBSQjNwY3pYUnBwTnVBUnJsU21qZUNBWUVfN1VCWXhva3UyX1dqbERqc3ZQdDVFUVpwYmlFUzItSW9kb3Vn0gGTAUFVX3lxTE5zXzdNZVJmR0hSTVF2YmUxT0NfYll0N3ZTUkNLQ3ZXQ2tranZ5bHZLMVplcEEyRHNPRHRseDM1cWJuSFlGSDN0RFlRSU4xT3Q4alc1UkJmdTVzcXRMVVoyS2toVXBha0tWcDRpOGhUQjVlcWtsaDd1Ty1reElQaEk0VTc4eUpiRVdRTGJha0N6THlFSQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [El Comercio](https://news.google.com/rss/articles/CBMijgFBVV95cUxONkwxNDBacS1VZFI0WjlMcjBzeGd3Mk10RkRydzk0TDBaZlpiZmd2RWNLWE1vakpqVVNKSU41TkMxQXctdVloWHpXaS1DS1QzRFBSQjNwY3pYUnBwTnVBUnJsU21qZUNBWUVfN1VCWXhva3UyX1dqbERqc3ZQdDVFUVpwYmlFUzItSW9kb3Vn0gGTAUFVX3lxTE5zXzdNZVJmR0hSTVF2YmUxT0NfYll0N3ZTUkNLQ3ZXQ2tranZ5bHZLMVplcEEyRHNPRHRseDM1cWJuSFlGSDN0RFlRSU4xT3Q4alc1UkJmdTVzcXRMVVoyS2toVXBha0tWcDRpOGhUQjVlcWtsaDd1Ty1reElQaEk0VTc4eUpiRVdRTGJha0N6THlFSQ?oc=5)
+
+---
+
+### [Actualización de los protocolos de vacunación frente al VPH y el meningococo B - Onda Cero](https://news.google.com/rss/articles/CBMikAJBVV95cUxQUTExMDBqaDgtZTlIX0xfR0FfRTcxbkU5R01WUXhVY00tOWlRbjhjV3ZwWFZiRHNEZkw3d2dKTWE3RzFhcEVrOWFxMExzQnAyYm5XRFNaN2JVN2EzNWdOTjMzckVHUHphRWtUajJ1Y1I0cGVPZXNlZ0lvd3FBUUxzNDlLY1JTaVcyazRFZUpXaWFSQXFZTjZVSmNGUGlWZHJfMlE0MlBUd1BNLWNOdTZTQ0p6NmlndEVHQTBWZ3dDVW5IT3BBTG53LWNqUWJnUXhSWWEyNk9zTkY3b1JiaXN6M0FQUkFZM194X29FQ2dEb3ZUTkdTSTRXRkZ1X2l5SlM5Mm9GMnRSV1ZtdXFxYzMzNdIBkAJBVV95cUxQbk9ZYW1ENTRITjNlU1RFbW93Qk5ZM0gxU0hNTndyaVp5alJuZU40V2VGQTI0TUNXN0Jla29BbUc4TldFbWwxTkVKZVdIVmo4b0NISktoRFlidlNKNWRWOUdPcmlMUzEtQWgtN3R4NzVaQzFYMkFIUERXZTBJT3ozZk9EWW5ScWp4TXdwZEJiMVBOT3pqOFZiUUtRcWhuVWU0NGZUN1FOUzFHQW9zQXoxcDJIYk9GWG5pS1R2OC1FbEZxbzZtYzFVaWFzc3QwZmUwSGQ1ZWhwSmpRX2YzRVc2YldIVmE3dC10eGJOU1NCX1dUcUttTnRrVVFJbktlam9oU1MzMU0yOE90UFhRUjBPaw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMikAJBVV95cUxQUTExMDBqaDgtZTlIX0xfR0FfRTcxbkU5R01WUXhVY00tOWlRbjhjV3ZwWFZiRHNEZkw3d2dKTWE3RzFhcEVrOWFxMExzQnAyYm5XRFNaN2JVN2EzNWdOTjMzckVHUHphRWtUajJ1Y1I0cGVPZXNlZ0lvd3FBUUxzNDlLY1JTaVcyazRFZUpXaWFSQXFZTjZVSmNGUGlWZHJfMlE0MlBUd1BNLWNOdTZTQ0p6NmlndEVHQTBWZ3dDVW5IT3BBTG53LWNqUWJnUXhSWWEyNk9zTkY3b1JiaXN6M0FQUkFZM194X29FQ2dEb3ZUTkdTSTRXRkZ1X2l5SlM5Mm9GMnRSV1ZtdXFxYzMzNdIBkAJBVV95cUxQbk9ZYW1ENTRITjNlU1RFbW93Qk5ZM0gxU0hNTndyaVp5alJuZU40V2VGQTI0TUNXN0Jla29BbUc4TldFbWwxTkVKZVdIVmo4b0NISktoRFlidlNKNWRWOUdPcmlMUzEtQWgtN3R4NzVaQzFYMkFIUERXZTBJT3ozZk9EWW5ScWp4TXdwZEJiMVBOT3pqOFZiUUtRcWhuVWU0NGZUN1FOUzFHQW9zQXoxcDJIYk9GWG5pS1R2OC1FbEZxbzZtYzFVaWFzc3QwZmUwSGQ1ZWhwSmpRX2YzRVc2YldIVmE3dC10eGJOU1NCX1dUcUttTnRrVVFJbktlam9oU1MzMU0yOE90UFhRUjBPaw?oc=5)
+
+---
+
+### [Jornada de vacunación contra el meningococo: MSP anunció una fecha que incluye a todo el país - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3NkdElOX0NjTFdqaUlPUzQ3Z3ZMMDZSemxBdXNleGRYc1FwV2RfSGJGZVU0ZUVJejVKM1B0dU1SSDlGbkljV2JzMWZwc182Y3YyMTNueXZPXzJYLTNPUjh0T3BQYjhhNmN4aGZuclhxNWVxN2pkVzloVFpYVG83azVCdDFCRnJwXzliQ2ExcUh0aWk0eTFoMFBBakhSQ2FnQnR6MkxEdW1tekVEckc5UzJnc3JIbEZucnVLLUNtWDVIZFFDN2RHUkF0dExpX0ZKdll0YXl6Yw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3NkdElOX0NjTFdqaUlPUzQ3Z3ZMMDZSemxBdXNleGRYc1FwV2RfSGJGZVU0ZUVJejVKM1B0dU1SSDlGbkljV2JzMWZwc182Y3YyMTNueXZPXzJYLTNPUjh0T3BQYjhhNmN4aGZuclhxNWVxN2pkVzloVFpYVG83azVCdDFCRnJwXzliQ2ExcUh0aWk0eTFoMFBBakhSQ2FnQnR6MkxEdW1tekVEckc5UzJnc3JIbEZucnVLLUNtWDVIZFFDN2RHUkF0dExpX0ZKdll0YXl6Yw?oc=5)
+
+---
 
 ### [Novo Nordisk presentará estudios sobre anemia falciforme y hemofilia A en reunión de ASH - Diario de Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFlETHNIc1lzMVpYeGZteEY4eXRXYUVKR2xPYTF5ZWNMYlVPYjFMTEVUZTY5MkhnWEk3X1BVSlV5VGg3dDdfUEpQSEMxTERYU3FWNVNSZlZjWkVtb3JaM2F5VjhFcF9XcG5pRjBoSGR0bFU4RTZMczRVdXJpQlBpRHpYYVNqdEFFYnVjRzNESkJ2aGphZEVYa0hQRzFCRGl5UzdkcW9RZ1MxQ2RveTRyMUpwSEd1V2xPYVFZV29kaVVpQXNxLWRUa0hIbnBnZmlFcjlsQ25kaw?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre enfermedad meningocócica (meningococcal infection)"
+title: "Noticias sobre meningococo (meningococcal infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad meningocócica (meningococcal infection). 11 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre meningococo (meningococcal infection). 14 noticias, 3 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
-# Noticias sobre enfermedad meningocócica (meningococcal infection)
+# Noticias sobre meningococo (meningococcal infection)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad meningocócica (meningococcal infection)?">
-<strong>enfermedad meningocócica (meningococcal infection)</strong> tiene actualmente <strong>11 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre meningococo (meningococcal infection)?">
+<strong>meningococo (meningococcal infection)</strong> tiene actualmente <strong>14 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «enfermedad meningocócica» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «meningococo» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,31 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad meningocó
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (14)
+
+### [El meningococo que llevó a un niño a ser dragón - El Comercio](https://news.google.com/rss/articles/CBMijgFBVV95cUxONkwxNDBacS1VZFI0WjlMcjBzeGd3Mk10RkRydzk0TDBaZlpiZmd2RWNLWE1vakpqVVNKSU41TkMxQXctdVloWHpXaS1DS1QzRFBSQjNwY3pYUnBwTnVBUnJsU21qZUNBWUVfN1VCWXhva3UyX1dqbERqc3ZQdDVFUVpwYmlFUzItSW9kb3Vn0gGTAUFVX3lxTE5zXzdNZVJmR0hSTVF2YmUxT0NfYll0N3ZTUkNLQ3ZXQ2tranZ5bHZLMVplcEEyRHNPRHRseDM1cWJuSFlGSDN0RFlRSU4xT3Q4alc1UkJmdTVzcXRMVVoyS2toVXBha0tWcDRpOGhUQjVlcWtsaDd1Ty1reElQaEk0VTc4eUpiRVdRTGJha0N6THlFSQ?oc=5)
+
+2026-12-10
+
+Fuente: [El Comercio](https://news.google.com/rss/articles/CBMijgFBVV95cUxONkwxNDBacS1VZFI0WjlMcjBzeGd3Mk10RkRydzk0TDBaZlpiZmd2RWNLWE1vakpqVVNKSU41TkMxQXctdVloWHpXaS1DS1QzRFBSQjNwY3pYUnBwTnVBUnJsU21qZUNBWUVfN1VCWXhva3UyX1dqbERqc3ZQdDVFUVpwYmlFUzItSW9kb3Vn0gGTAUFVX3lxTE5zXzdNZVJmR0hSTVF2YmUxT0NfYll0N3ZTUkNLQ3ZXQ2tranZ5bHZLMVplcEEyRHNPRHRseDM1cWJuSFlGSDN0RFlRSU4xT3Q4alc1UkJmdTVzcXRMVVoyS2toVXBha0tWcDRpOGhUQjVlcWtsaDd1Ty1reElQaEk0VTc4eUpiRVdRTGJha0N6THlFSQ?oc=5)
+
+---
+
+### [Actualización de los protocolos de vacunación frente al VPH y el meningococo B - Onda Cero](https://news.google.com/rss/articles/CBMikAJBVV95cUxQUTExMDBqaDgtZTlIX0xfR0FfRTcxbkU5R01WUXhVY00tOWlRbjhjV3ZwWFZiRHNEZkw3d2dKTWE3RzFhcEVrOWFxMExzQnAyYm5XRFNaN2JVN2EzNWdOTjMzckVHUHphRWtUajJ1Y1I0cGVPZXNlZ0lvd3FBUUxzNDlLY1JTaVcyazRFZUpXaWFSQXFZTjZVSmNGUGlWZHJfMlE0MlBUd1BNLWNOdTZTQ0p6NmlndEVHQTBWZ3dDVW5IT3BBTG53LWNqUWJnUXhSWWEyNk9zTkY3b1JiaXN6M0FQUkFZM194X29FQ2dEb3ZUTkdTSTRXRkZ1X2l5SlM5Mm9GMnRSV1ZtdXFxYzMzNdIBkAJBVV95cUxQbk9ZYW1ENTRITjNlU1RFbW93Qk5ZM0gxU0hNTndyaVp5alJuZU40V2VGQTI0TUNXN0Jla29BbUc4TldFbWwxTkVKZVdIVmo4b0NISktoRFlidlNKNWRWOUdPcmlMUzEtQWgtN3R4NzVaQzFYMkFIUERXZTBJT3ozZk9EWW5ScWp4TXdwZEJiMVBOT3pqOFZiUUtRcWhuVWU0NGZUN1FOUzFHQW9zQXoxcDJIYk9GWG5pS1R2OC1FbEZxbzZtYzFVaWFzc3QwZmUwSGQ1ZWhwSmpRX2YzRVc2YldIVmE3dC10eGJOU1NCX1dUcUttTnRrVVFJbktlam9oU1MzMU0yOE90UFhRUjBPaw?oc=5)
+
+2026-12-10
+
+Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMikAJBVV95cUxQUTExMDBqaDgtZTlIX0xfR0FfRTcxbkU5R01WUXhVY00tOWlRbjhjV3ZwWFZiRHNEZkw3d2dKTWE3RzFhcEVrOWFxMExzQnAyYm5XRFNaN2JVN2EzNWdOTjMzckVHUHphRWtUajJ1Y1I0cGVPZXNlZ0lvd3FBUUxzNDlLY1JTaVcyazRFZUpXaWFSQXFZTjZVSmNGUGlWZHJfMlE0MlBUd1BNLWNOdTZTQ0p6NmlndEVHQTBWZ3dDVW5IT3BBTG53LWNqUWJnUXhSWWEyNk9zTkY3b1JiaXN6M0FQUkFZM194X29FQ2dEb3ZUTkdTSTRXRkZ1X2l5SlM5Mm9GMnRSV1ZtdXFxYzMzNdIBkAJBVV95cUxQbk9ZYW1ENTRITjNlU1RFbW93Qk5ZM0gxU0hNTndyaVp5alJuZU40V2VGQTI0TUNXN0Jla29BbUc4TldFbWwxTkVKZVdIVmo4b0NISktoRFlidlNKNWRWOUdPcmlMUzEtQWgtN3R4NzVaQzFYMkFIUERXZTBJT3ozZk9EWW5ScWp4TXdwZEJiMVBOT3pqOFZiUUtRcWhuVWU0NGZUN1FOUzFHQW9zQXoxcDJIYk9GWG5pS1R2OC1FbEZxbzZtYzFVaWFzc3QwZmUwSGQ1ZWhwSmpRX2YzRVc2YldIVmE3dC10eGJOU1NCX1dUcUttTnRrVVFJbktlam9oU1MzMU0yOE90UFhRUjBPaw?oc=5)
+
+---
+
+### [Jornada de vacunación contra el meningococo: MSP anunció una fecha que incluye a todo el país - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3NkdElOX0NjTFdqaUlPUzQ3Z3ZMMDZSemxBdXNleGRYc1FwV2RfSGJGZVU0ZUVJejVKM1B0dU1SSDlGbkljV2JzMWZwc182Y3YyMTNueXZPXzJYLTNPUjh0T3BQYjhhNmN4aGZuclhxNWVxN2pkVzloVFpYVG83azVCdDFCRnJwXzliQ2ExcUh0aWk0eTFoMFBBakhSQ2FnQnR6MkxEdW1tekVEckc5UzJnc3JIbEZucnVLLUNtWDVIZFFDN2RHUkF0dExpX0ZKdll0YXl6Yw?oc=5)
+
+2026-12-08
+
+Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3NkdElOX0NjTFdqaUlPUzQ3Z3ZMMDZSemxBdXNleGRYc1FwV2RfSGJGZVU0ZUVJejVKM1B0dU1SSDlGbkljV2JzMWZwc182Y3YyMTNueXZPXzJYLTNPUjh0T3BQYjhhNmN4aGZuclhxNWVxN2pkVzloVFpYVG83azVCdDFCRnJwXzliQ2ExcUh0aWk0eTFoMFBBakhSQ2FnQnR6MkxEdW1tekVEckc5UzJnc3JIbEZucnVLLUNtWDVIZFFDN2RHUkF0dExpX0ZKdll0YXl6Yw?oc=5)
+
+---
 
 ### [Cientos de personas tienen que tomar antibióticos profilácticos para prevenir la enfermedad meningocócica, lo que genera preocupación sobre el riesgo de infección.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
 
