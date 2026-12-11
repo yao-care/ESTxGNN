@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre elefantiasis (filariasis). 1 noticias, 1 medicamentos relacionados."
 permalink: /news/filariasis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre elefantiasis (filariasis)
@@ -32,9 +32,9 @@ Esta página reúne las últimas noticias de salud sobre «elefantiasis» y enum
 
 ## Noticias relacionadas (1)
 
-### [Joven con elefantiasis comenzó tratamiento en Medellín: familia sigue buscando recursos para viajar a México](https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5)
+### [Joven con elefantiasis recibe tratamiento en Medellín y busca viajar a México](https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5)
 
-2026-12-03
+2026-12-07
 
 Fuente: [Vanguardia](https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5)
 

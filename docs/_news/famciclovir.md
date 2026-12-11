@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Famciclovir. 9 indicaciones predichas."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Famciclovir?">
-<strong>Famciclovir</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Famciclovir</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Famciclovir con las 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (8)
+
+### [Una profesora de Maristas de Málaga logra recuperar su incapacidad permanente por covid persistente y fibromialgia - El Español](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDljX3hiTEU5ODRjc3E0eGlncElMTzFjZUk4WVBUcjFGR25BN3FXZWJFdTBMN2pvcVJZZEJUZTJXWmt3U2VpRFdDaEpOTUYtcHlvOTd0ckp5OWpfckl1TDFuY21TWmJXdFRhUWUweTBQQVVuY0pfMHhZcU1UR3M3TmVKeFEyWHFUMWkyNlloOUZQRXRzTXNkSmRJbnVKTTFtMmNPQkNkNnQ0cldSRlJJeWNndlVqd1lOamk1YTF2UnJfdmpEcWk0MUtSZ2pyWnc4OThzOEdHUElMcjg1U181SlAxcVIxRXM3dFlDa0M4N1hFd0JUSjk3ZUUxVm5sbFhkTkVRZGkyMNIBjAJBVV95cUxQejlhWnVTd25IX0xFSk1oX1ZOVmJrWXZCMTJqUVpIb3JUdldWTTNoU2UtaEtwejFfcnlQWU9IN2sxZ3Y3TE9mcHBHVFFYcGpEM19ROTBRTEpPbDc1M2hxaXB6clVFS204enBvWFlZdi0xd2lneGk3bDR1TFFOZ1ZSYk9oc01Lc21ianZnQmJqSjlTZi1oLXMzOVVYMHBIRHlEYk1fS2tTOWtvVVN0aWRZSG5GX1B6M3d5aEJZc2hGVFo1bE11QldIRWhybURnbFBwZVZsQ0JYbGdHcjhoQTFwTTcxZTJLbWxocWk5a01RN3NRdmxtZkx0Tk94aHQzU2hjbnFOYm9oc0ZzdW1X?oc=5)
+
+2026-12-09 <span class="news-indication-tag">covid persistente</span> <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “covid persistente” → indicación predicha «sequela of COVID-19» (L5)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDljX3hiTEU5ODRjc3E0eGlncElMTzFjZUk4WVBUcjFGR25BN3FXZWJFdTBMN2pvcVJZZEJUZTJXWmt3U2VpRFdDaEpOTUYtcHlvOTd0ckp5OWpfckl1TDFuY21TWmJXdFRhUWUweTBQQVVuY0pfMHhZcU1UR3M3TmVKeFEyWHFUMWkyNlloOUZQRXRzTXNkSmRJbnVKTTFtMmNPQkNkNnQ0cldSRlJJeWNndlVqd1lOamk1YTF2UnJfdmpEcWk0MUtSZ2pyWnc4OThzOEdHUElMcjg1U181SlAxcVIxRXM3dFlDa0M4N1hFd0JUSjk3ZUUxVm5sbFhkTkVRZGkyMNIBjAJBVV95cUxQejlhWnVTd25IX0xFSk1oX1ZOVmJrWXZCMTJqUVpIb3JUdldWTTNoU2UtaEtwejFfcnlQWU9IN2sxZ3Y3TE9mcHBHVFFYcGpEM19ROTBRTEpPbDc1M2hxaXB6clVFS204enBvWFlZdi0xd2lneGk3bDR1TFFOZ1ZSYk9oc01Lc21ianZnQmJqSjlTZi1oLXMzOVVYMHBIRHlEYk1fS2tTOWtvVVN0aWRZSG5GX1B6M3d5aEJZc2hGVFo1bE11QldIRWhybURnbFBwZVZsQ0JYbGdHcjhoQTFwTTcxZTJLbWxocWk5a01RN3NRdmxtZkx0Tk94aHQzU2hjbnFOYm9oc0ZzdW1X?oc=5)
+
+---
+
+### [Profesora del colegio maristas de málaga logra revocar una resolución que anulaba su incapacidad permanente por COVID persistente y fibromialgia - Law & Trends](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1h1ZG80VmwwM2Z0U3ZWeDFSNWtUdlRVMjJnMDFXVnJ3eXc3TmdaWVV4TzNlNnJuRWh1LXN4OXBHNHpUWDZFVlpoajYzVXJESGp1anZVMlk0UjB5WlR6UzlqSjBqS21SQTJEQm9uUGpnUzdEU3JOeWlZZnJwSy1YckZjTk5jWVdtVmpoUFVuaDdManRUeEZ6eGxoNTBMVTZTeVlBbjdNTlhqZE83UWd4dUVvdXh1NVhUaWxrQ2lHRDQ0aV8wR01WdnA1X2FENGVybEdKdWZOUGc2SWZ6bzV2bUJLR3B4NzZZZDA3OVo0MWZ6anktcmhVQ0VDcmdCemc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">covid persistente</span> <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “covid persistente” → indicación predicha «sequela of COVID-19» (L5)</span>
+
+Fuente: [Law & Trends](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1h1ZG80VmwwM2Z0U3ZWeDFSNWtUdlRVMjJnMDFXVnJ3eXc3TmdaWVV4TzNlNnJuRWh1LXN4OXBHNHpUWDZFVlpoajYzVXJESGp1anZVMlk0UjB5WlR6UzlqSjBqS21SQTJEQm9uUGpnUzdEU3JOeWlZZnJwSy1YckZjTk5jWVdtVmpoUFVuaDdManRUeEZ6eGxoNTBMVTZTeVlBbjdNTlhqZE83UWd4dUVvdXh1NVhUaWxrQ2lHRDQ0aV8wR01WdnA1X2FENGVybEdKdWZOUGc2SWZ6bzV2bUJLR3B4NzZZZDA3OVo0MWZ6anktcmhVQ0VDcmdCemc?oc=5)
+
+---
 
 ### [Varicela en adultos: No se confíe.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA0dmdCRlBZSENtU1RfQmpHZHkzVk5qS0tIZ1pZZFhOQ2NPblpSTjV3R1ptMHoxUnBiYVVGWW4xUnlTR1o2dHppN1lZc25kZ1oyNGNYeDZ2Yms4c3diWTdhRElhMHljTXRZRnZEN3ZLdU1JaXc?oc=5)
 

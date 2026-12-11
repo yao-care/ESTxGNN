@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbenoxolone. 7 indicaciones predichas."
 permalink: /news/carbenoxolone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Carbenoxolone
@@ -51,9 +51,9 @@ Fuente: [saluddigital.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxP
 
 ---
 
-### [Joven con elefantiasis comenzó tratamiento en Medellín: familia sigue buscando recursos para viajar a México](https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5)
+### [Joven con elefantiasis recibe tratamiento en Medellín y busca viajar a México](https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5)
 
-2026-12-03 <span class="news-indication-tag">elefantiasis</span>
+2026-12-07 <span class="news-indication-tag">elefantiasis</span>
 
 <span class="news-basis">Relación: “elefantiasis” → indicación predicha «filariasis» (L5)</span>
 

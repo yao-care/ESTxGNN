@@ -1,16 +1,110 @@
 ---
-layout: id_redirect
-permalink: /news/ramipril/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Ramipril"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Ramipril. 9 indicaciones predichas."
+permalink: /news/ramipril/
+last_modified_at: 2026-12-11
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ramipril/">
-<meta http-equiv="refresh" content="0; url=/drugs/ramipril/">
-<script>location="/drugs/ramipril/"</script>
-<a href="/drugs/ramipril/">/drugs/ramipril/</a>
-</html>
+
+# Noticias sobre Ramipril
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Ramipril?">
+<strong>Ramipril</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Ramipril con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (9)</strong>:<ul>
+<li>hipertensión pulmonar por enfermedad pulmonar y/o hipoxia (pulmonary hypertension owing to lung disease and/or hypoxia)</li>
+<li>pulmonary hypertension with unclear multifactorial mechanism</li>
+<li>hipertensión renal maligna (malignant hypertensive renal disease)</li>
+<li>Braddock syndrome</li>
+<li>Infarto del tronco encefálico (brain stem infarction)</li>
+<li>Angina de Prinzmetal (Prinzmetal angina)</li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 hemorragia cerebral</span></li>
+<li>ABri amyloidosis</li>
+<li>cerebral artery occlusion</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (2)
+
+### [Querida actriz mexicana sufrió una hemorragia cerebral que le quitó la vida a los 82 años; así la despidieron](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPV01ILUNHUDhlNkVncGtMbDNuNTB4VGY1YTNrbTVvcDZZa2p2RnhSM212cWU1ZjkxYlRwS184UTl0LUVqZjNDekZoY245N25BbW4ybktxc3c4RmdkZmxjOVF6RUNGZzM2a3lFWlR0VDdqcUJydDdfNEJueG5qNTQ5WXNQTEcwMlFuXy1XcU10RzM0ZmFQSFFJdGZnY3hsX2VBWVVWVTNYcDc2N3FKUTI0clNndS0tclVsQ1V3RnF4ekhneGhILVlYa2ROT3NnektJWVBSRXpidTloeTdUa3ZzZXUtR2d2ZUo2cWpJ0gH4AUFVX3lxTFBuX0EtNWJnM21oeDBrS2huTFJtTTZyUkNzVzVsV2NMWEVsdnBzQUo3S3hfTXBjU0s1Z1ZnS0JqaWFPYWhqWGdSNExxYUJMY0dvdW9hUHQ4aTV2RXRaRnd2dHhnSmF3SnZNYV9Ua3J2RV9hVnpGTGJxanNSamIxc05DSF81ZVZYWUJtQTgtRlNhLWtFcDBaYWxSS1ZlMERNSG12djJwMG1EVDFJUVpSaF9FOFlYU3NYN2M3UUxlbktIOUNES2ZZOE5BYjZfQWdPbC1ZRlk1NUdsQWkySEVpcGs4M042b0E2SFFnZmlwMkZJSTRoVDFhYnpI?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [TVNotas](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPV01ILUNHUDhlNkVncGtMbDNuNTB4VGY1YTNrbTVvcDZZa2p2RnhSM212cWU1ZjkxYlRwS184UTl0LUVqZjNDekZoY245N25BbW4ybktxc3c4RmdkZmxjOVF6RUNGZzM2a3lFWlR0VDdqcUJydDdfNEJueG5qNTQ5WXNQTEcwMlFuXy1XcU10RzM0ZmFQSFFJdGZnY3hsX2VBWVVWVTNYcDc2N3FKUTI0clNndS0tclVsQ1V3RnF4ekhneGhILVlYa2ROT3NnektJWVBSRXpidTloeTdUa3ZzZXUtR2d2ZUo2cWpJ0gH4AUFVX3lxTFBuX0EtNWJnM21oeDBrS2huTFJtTTZyUkNzVzVsV2NMWEVsdnBzQUo3S3hfTXBjU0s1Z1ZnS0JqaWFPYWhqWGdSNExxYUJMY0dvdW9hUHQ4aTV2RXRaRnd2dHhnSmF3SnZNYV9Ua3J2RV9hVnpGTGJxanNSamIxc05DSF81ZVZYWUJtQTgtRlNhLWtFcDBaYWxSS1ZlMERNSG12djJwMG1EVDFJUVpSaF9FOFlYU3NYN2M3UUxlbktIOUNES2ZZOE5BYjZfQWdPbC1ZRlk1NUdsQWkySEVpcGs4M042b0E2SFFnZmlwMkZJSTRoVDFhYnpI?oc=5)
+
+---
+
+### [A esta querida actriz la encontraron inconsciente en el baño de su casa, murió después de un mes por una hemorragia cerebral - El Heraldo de México](https://news.google.com/rss/articles/CBMimgJBVV95cUxPV3RhY0JBUGRUOXU5dUFFT1phYkRaTHF6ZGpiQjlwd0JJdWNicFk4UjJDaEpWa1RpU1VrRTdib3dFM2ljclA0bGp1X2VQeE82VWJOWm0zWmN3S1V1NFgyakFPeGZNWTRPM0U1T0h1TzlhVlpkcTE5aWR0S2FfVDBrQVlZcUNtT2ZtdWFYdGJHY3NDWlZ5TzlGS1BEbzZaNDVCa3k0R2pBZnF4RUNlanhVaElwN0kwX25RSVpGNGJUSDlNcnkyRXBoYS1BNlFYcXN3a25BX0xNbmRsaHgzQllrWVBZU3hyWERDcnpoajc0RFMwTFZiNThkUzNLcnlDUWg2Ty1fZGFHUFNzYzFlTFUzYkNFbElac3BXRWc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [El Heraldo de México](https://news.google.com/rss/articles/CBMimgJBVV95cUxPV3RhY0JBUGRUOXU5dUFFT1phYkRaTHF6ZGpiQjlwd0JJdWNicFk4UjJDaEpWa1RpU1VrRTdib3dFM2ljclA0bGp1X2VQeE82VWJOWm0zWmN3S1V1NFgyakFPeGZNWTRPM0U1T0h1TzlhVlpkcTE5aWR0S2FfVDBrQVlZcUNtT2ZtdWFYdGJHY3NDWlZ5TzlGS1BEbzZaNDVCa3k0R2pBZnF4RUNlanhVaElwN0kwX25RSVpGNGJUSDlNcnkyRXBoYS1BNlFYcXN3a25BX0xNbmRsaHgzQllrWVBZU3hyWERDcnpoajc0RFMwTFZiNThkUzNLcnlDUWg2Ty1fZGFHUFNzYzFlTFUzYkNFbElac3BXRWc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

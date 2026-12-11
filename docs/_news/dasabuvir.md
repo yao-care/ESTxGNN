@@ -1,16 +1,146 @@
 ---
-layout: id_redirect
-permalink: /news/dasabuvir/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Dasabuvir"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Dasabuvir. 5 indicaciones predichas."
+permalink: /news/dasabuvir/
+last_modified_at: 2026-12-11
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/dasabuvir/">
-<meta http-equiv="refresh" content="0; url=/drugs/dasabuvir/">
-<script>location="/drugs/dasabuvir/"</script>
-<a href="/drugs/dasabuvir/">/drugs/dasabuvir/</a>
-</html>
+
+# Noticias sobre Dasabuvir
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Dasabuvir?">
+<strong>Dasabuvir</strong> tiene actualmente <strong>6 noticias</strong> y 5 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Dasabuvir con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (5)</strong>:<ul>
+<li>Infección por virus de la hepatitis B (hepatitis B virus infection)</li>
+<li>hepatitis E virus infection</li>
+<li>hepatitis A virus infection</li>
+<li>hepatitis, viral, animal</li>
+<li>Omsk hemorrhagic fever</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/dasabuvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (6)
+
+### [Lluvias ad portas del verano: cómo prevenir virus respiratorios y hepatitis A - Portal Red Salud](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTl8tenk1Tm1Pbjd2MEtGenFPOFNEcnpmOHgwLU5KTmwyeTV1Z3B4NTN0N1pJT21VSk01NUZqZkFJcEZjZUs4SW5WVTBPNXdyUkczcDB2Q19VVloyYXhCU2NRenRJb0hOUDRuVzlXODNEcXlvOF9OQndhbmN4QVhnOVBfR09VVUdvY2tyTXNWWENMd20wX0NJUXhuVUpFNjY4eWtyMzdDRmlqNnBTc3Nma1M4NEY?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Relación: “hepatitis A” → indicación predicha «hepatitis A virus infection» (L5)</span>
+
+Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTl8tenk1Tm1Pbjd2MEtGenFPOFNEcnpmOHgwLU5KTmwyeTV1Z3B4NTN0N1pJT21VSk01NUZqZkFJcEZjZUs4SW5WVTBPNXdyUkczcDB2Q19VVloyYXhCU2NRenRJb0hOUDRuVzlXODNEcXlvOF9OQndhbmN4QVhnOVBfR09VVUdvY2tyTXNWWENMd20wX0NJUXhuVUpFNjY4eWtyMzdDRmlqNnBTc3Nma1M4NEY?oc=5)
+
+---
+
+### [Nueva York reportó 16% menos casos nuevos de hepatitis B crónica: es la primera caída en cinco años](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ3M5Y094aVZ0NXpSdFY5d3owNGpYODZRdl9na1E4a1ZiUUV5a1hoTk1aYXlNY3BUeklsWUtxcFhuX0t3TXF6ZzJ3WmQzUVI3ZUNsODNzU2NCeUF1Sk05Xy1MazNmNFNTQmlkeWVFdlFDZ19veDhfU0J0QW8wbG9MNjBJY1Rmd19fVUU4UUt3RlIwY2hEQmhicVZxc1Q2WjFPaHpJeG5LZlRQQkMteWluYTRfQWxHeE9lazlUM3ZMTFhSTTJlaGUyUU1wTU9tdmRpRnJkb2V5VHc4Zm50Wk5MWDNR0gH8AUFVX3lxTE9qaExrVDBzUkl6V1Z1ckhwWmx1cUxjcm11WUg3NURXeWZGSDlDOTRSbzdDYWRybmhqNV9nMi1BcDRmYkIyZklKbERySTVEbDdUODN5YW1SOXpwZE4wbW1MbzV5RzdPRWlTaUtrcURZdGY3dms3RG9MWlhIY0NxSThaSWowOUhpYmhjVGtyemgxUml2aTVDellibkNqektFakZMcFJvWG1VMmVBdzVuak1EMkFfNlNQRXdiZFdxZElmZXp3R0JFdGo4WHBOR19hSlQ0R3hfbTJNNkk5SnhVR2Rfd3RpdEw1VWxpdHlVVmxPMzdHSFZzbUpKRmFOUA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hepatitis B</span> <span class="news-indication-tag">hepatitis B crónica</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ3M5Y094aVZ0NXpSdFY5d3owNGpYODZRdl9na1E4a1ZiUUV5a1hoTk1aYXlNY3BUeklsWUtxcFhuX0t3TXF6ZzJ3WmQzUVI3ZUNsODNzU2NCeUF1Sk05Xy1MazNmNFNTQmlkeWVFdlFDZ19veDhfU0J0QW8wbG9MNjBJY1Rmd19fVUU4UUt3RlIwY2hEQmhicVZxc1Q2WjFPaHpJeG5LZlRQQkMteWluYTRfQWxHeE9lazlUM3ZMTFhSTTJlaGUyUU1wTU9tdmRpRnJkb2V5VHc4Zm50Wk5MWDNR0gH8AUFVX3lxTE9qaExrVDBzUkl6V1Z1ckhwWmx1cUxjcm11WUg3NURXeWZGSDlDOTRSbzdDYWRybmhqNV9nMi1BcDRmYkIyZklKbERySTVEbDdUODN5YW1SOXpwZE4wbW1MbzV5RzdPRWlTaUtrcURZdGY3dms3RG9MWlhIY0NxSThaSWowOUhpYmhjVGtyemgxUml2aTVDellibkNqektFakZMcFJvWG1VMmVBdzVuak1EMkFfNlNQRXdiZFdxZElmZXp3R0JFdGo4WHBOR19hSlQ0R3hfbTJNNkk5SnhVR2Rfd3RpdEw1VWxpdHlVVmxPMzdHSFZzbUpKRmFOUA?oc=5)
+
+---
+
+### [Nueva York registra una caída de nuevos casos de hepatitis B crónica por primera vez en 5 años - El Diario NY](https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0JEY2lZQUtLQVFmR2oxd1R0SllMNGxmQjdaQ3pqanFKLVItT25xSDhyUnU1a0syZmJEU2JGd0k5dTRFS3pCWC1yOUQxQjV4N2xJemlRcVVnTlZBd1lZOVBSQnI3S0lmOWtrQ19sanRZRW9UYzVpRnlTc0NpaXJOQ3REcFRtemxJQ3daaWRhS0kzRXQ3dVIwZzZaZklfZ2lQUHBBSTJTSEk1blVQNkZnMjNNWGNWa0dKRkwwT0pHSzFBbHJqUVBXTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hepatitis B</span> <span class="news-indication-tag">hepatitis B crónica</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L5)</span>
+
+Fuente: [El Diario NY](https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0JEY2lZQUtLQVFmR2oxd1R0SllMNGxmQjdaQ3pqanFKLVItT25xSDhyUnU1a0syZmJEU2JGd0k5dTRFS3pCWC1yOUQxQjV4N2xJemlRcVVnTlZBd1lZOVBSQnI3S0lmOWtrQ19sanRZRW9UYzVpRnlTc0NpaXJOQ3REcFRtemxJQ3daaWRhS0kzRXQ3dVIwZzZaZklfZ2lQUHBBSTJTSEk1blVQNkZnMjNNWGNWa0dKRkwwT0pHSzFBbHJqUVBXTQ?oc=5)
+
+---
+
+### [Loberia | 1. Lobería realizará testeos gratuitos de VIH, sífilis y hepatitis B - Región Mar del Plata](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDVBVzA2X3JWckFMdXJFN0FkN0dwbHRvY3Fibk5QN2EzZHlMTkZIVXpMUnU0cno3dTd1OFZ3bW44aTJ4UTM0cFFHMWY0cFFEUjZKbURpYmNZRTRocUdQYjhaU1pkYXJmYU5oTXdJYjlLSnBLVDFWRlVaRTlhZHU0dWNvUkYwTjBOcUkzT0szeVJpRUFIWU9BV0dCWUdEaExLcG9Hem1KQmgtX0V5ZVVESA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L5)</span>
+
+Fuente: [Región Mar del Plata](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDVBVzA2X3JWckFMdXJFN0FkN0dwbHRvY3Fibk5QN2EzZHlMTkZIVXpMUnU0cno3dTd1OFZ3bW44aTJ4UTM0cFFHMWY0cFFEUjZKbURpYmNZRTRocUdQYjhaU1pkYXJmYU5oTXdJYjlLSnBLVDFWRlVaRTlhZHU0dWNvUkYwTjBOcUkzT0szeVJpRUFIWU9BV0dCWUdEaExLcG9Hem1KQmgtX0V5ZVVESA?oc=5)
+
+---
+
+### [Quest Diagnostics (DGX) lanza una prueba complementaria para la hepatitis B autorizada por la FDA](https://news.google.com/rss/articles/CBMibkFVX3lxTE5NRjA0Q1NKNWZNQlRsTXBMaVp5RTMzY1lFV2cwc1FheE9LVk5YT2RHXzFGVm1RR29aa0h3cDcxWnlmeFN0b0JqNmo3a2I4OGFlVUd2VU8zMGo4Q1EzcDlURTNYbzVxb2Rnel9KSHhR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5NRjA0Q1NKNWZNQlRsTXBMaVp5RTMzY1lFV2cwc1FheE9LVk5YT2RHXzFGVm1RR29aa0h3cDcxWnlmeFN0b0JqNmo3a2I4OGFlVUd2VU8zMGo4Q1EzcDlURTNYbzVxb2Rnel9KSHhR?oc=5)
+
+---
+
+### [Tras interrumpir su medicación antiviral contra la hepatitis B hace más de 20 años y empezar a beber alcohol con regularidad, el hombre descubrió que tenía cáncer de hígado.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0lyTmZsZE5oQkpPWHV5eXFFaERCZGFrc1JGb3ZTS2pMbU1vRHpBT3dqYnpfYWRpeW1IYWgwNDdhX0pDSFYxUXk1ZE1TdFhkWTI2cHMweGJCWUdIYmQyVHUxeWU1UkhRcGd0Z2dJVUlBWlViQnl2bEFWVXRKNVdjVkpUNmtJR0xBTlJVU3VKZ3diNjQ3czMza1BUcE9CUU5hYkFKSXhjM014MnNOM0VhM0NWczczdmlPUzNwUWJLQTA3bkJPY2c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0lyTmZsZE5oQkpPWHV5eXFFaERCZGFrc1JGb3ZTS2pMbU1vRHpBT3dqYnpfYWRpeW1IYWgwNDdhX0pDSFYxUXk1ZE1TdFhkWTI2cHMweGJCWUdIYmQyVHUxeWU1UkhRcGd0Z2dJVUlBWlViQnl2bEFWVXRKNVdjVkpUNmtJR0xBTlJVU3VKZ3diNjQ3czMza1BUcE9CUU5hYkFKSXhjM014MnNOM0VhM0NWczczdmlPUzNwUWJLQTA3bkJPY2c?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

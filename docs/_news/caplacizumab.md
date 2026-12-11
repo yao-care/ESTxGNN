@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Caplacizumab. 9 indicaciones predichas."
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Caplacizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Caplacizumab?">
-<strong>Caplacizumab</strong> tiene actualmente <strong>3 noticias</strong> y 9 indicaciones predichas.
+<strong>Caplacizumab</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Caplacizumab con las
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (6)
+
+### [La hemofilia necesita atención oportuna, no espera](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXcxREc3ekNhLVMwNVBMSE5rNjhEemdGUkdsRTFYZy1BSlpiUWFfN0h1c2xHOVRORUU0Z1h3emRIR3lxYVZWQXV6dDRXTHVST1BIa2loQWFENjE5QU1feGJSb0VfUGYweHl5NmxSa3dUQjV5dUI0bTdTMm44UHVuc2NtQkdwZDMzdnduTnFLYVNBWmRMc0J4TTNycTh6cm9pM3VDSw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [ElHeraldo.hn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXcxREc3ekNhLVMwNVBMSE5rNjhEemdGUkdsRTFYZy1BSlpiUWFfN0h1c2xHOVRORUU0Z1h3emRIR3lxYVZWQXV6dDRXTHVST1BIa2loQWFENjE5QU1feGJSb0VfUGYweHl5NmxSa3dUQjV5dUI0bTdTMm44UHVuc2NtQkdwZDMzdnduTnFLYVNBWmRMc0J4TTNycTh6cm9pM3VDSw?oc=5)
+
+---
+
+### [Noticias de Hemofilia En Colombia Derecho A Una Infancia Saludable Y Activa - El Espectador](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjFHNGJfNWtEXzdTMDFScTgzdFF0LUNQSFk2eUh3cTFjbVItbTJRTjRGZU5mTHVQMFROazIzcXp3QzkzY2FoalRiaXF1WUJZVk1VZl80a0wwUzdHY1VvaW9ad2ZuY21JZlloSEJSY09DX0tNU1Q3aUFheXBxU1dpRnFhNmRKVkNsX3pEdGFRTUU0X0E0SnIzZHhGLWx4NGFk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [El Espectador](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjFHNGJfNWtEXzdTMDFScTgzdFF0LUNQSFk2eUh3cTFjbVItbTJRTjRGZU5mTHVQMFROazIzcXp3QzkzY2FoalRiaXF1WUJZVk1VZl80a0wwUzdHY1VvaW9ad2ZuY21JZlloSEJSY09DX0tNU1Q3aUFheXBxU1dpRnFhNmRKVkNsX3pEdGFRTUU0X0E0SnIzZHhGLWx4NGFk?oc=5)
+
+---
 
 ### [Salud anuncia incorporación de nuevos medicamentos para pacientes con hemofilia y enfermedades raras - Proceso Digital](https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXFRV0lrRVFMU25NRHQzNExCczJ3S0VLTlpXVXAxR2hjUUdJMUdDZnBzUkhPX2U3b3NwaWRLQ3dHRFdRMUdtQ2s3LTVTRnEwNHBxbkt6eENtVl9YVTgzRFhCMjgzQk5HRVlWOXhnZGFHZEh5WGh6cEpkUmEzMVN6Sks4Ui1Wa25GY1JrWUN2T1NIZGdPUGlGdjUtNTNKVTVwbzJxazA0bzJ0bUJSVmE0ZnpmVENqVzhuNnQtTQ?oc=5)
 
@@ -60,6 +80,16 @@ Fuente: [Proceso Digital](https://news.google.com/rss/articles/CBMivAFBVV95cUxNL
 <span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
 
 Fuente: [Proceso Digital](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOVlBdnNudzluM1hFbGFScGRMbVRTMnNHcnFhMlJBTUJ4bFY0LWlzXzRhMnY1WDJtR1dla0VPd3ctQWZfQlV2MmdUdkVsQzlQZDRIRTZZNHRFbTJLZ2JMaFoyRUZpc2RSRV9QaE84bndyT2pwcjdyWW1uZXNudjBxYldQODJIRnRtX254V2dIZUcyR0plTi1MbzRwbmRwaEZiTVFTalBMQTJOX0xQNHBpU3NnV1hKS2g5aWo4OVB3ZEhJYzhZUEgzWjhCLWdOYVZKVk1KZA?oc=5)
+
+---
+
+### [Hemofilia: señales tempranas, diagnóstico y tratamiento en niños - Metro Puerto Rico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbVBxSm1YOEdGUTloUk9wQUhOUjNnM2tyTG1ueUtZc1Bhb1ZYYVBaNVM1eHNKak9qeW5wSC0zcEU4S3p0UVZ5TkhOUUtGTHVwR3A5MFpSdHozN1lyOHo3TjNCMkJrVHFiVVczdUEwVld5VHd5Z3kzekpseTlVUl83OVJYM09IRnFJSkZmcHllckRKQkJCa2h1TTFNSFFidmZZQV96LXpVNXY0M21wRWg1RkRuMHhsTXprRjFidTFkRXA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [Metro Puerto Rico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbVBxSm1YOEdGUTloUk9wQUhOUjNnM2tyTG1ueUtZc1Bhb1ZYYVBaNVM1eHNKak9qeW5wSC0zcEU4S3p0UVZ5TkhOUUtGTHVwR3A5MFpSdHozN1lyOHo3TjNCMkJrVHFiVVczdUEwVld5VHd5Z3kzekpseTlVUl83OVJYM09IRnFJSkZmcHllckRKQkJCa2h1TTFNSFFidmZZQV96LXpVNXY0M21wRWg1RkRuMHhsTXprRjFidTFkRXA?oc=5)
 
 ---
 

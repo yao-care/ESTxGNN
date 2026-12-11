@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ictus (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ictus (stroke). 28 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre ictus (stroke). 29 noticias, 3 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre ictus (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
-<strong>ictus (stroke)</strong> tiene actualmente <strong>28 noticias</strong> y 3 medicamentos relacionados.
+<strong>ictus (stroke)</strong> tiene actualmente <strong>29 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (29)
 
 ### [Indemnizan con 820.000 euros a un paciente que quedó con graves secuelas al no detectarle un ictus - Las Provincias](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGZrQjZ1Tmt4QlZya0dYRWItQklaMXdTU3lUc2RpNjZ6TWt3MmdQT0hBdE8wdncwT2xHdWpURVhKZWluZHgwRFo0MDNFZFZieHZHTkVEOVlFTllWQ0t1TDJ0ODVzVGNWT2Z6cW4yMlozNEkyTnJKRGZGWTZGeHViMWlrTGVycVdTbjNMMUI3djhoYW80bVhaOTRyaHNmRjFiR0x5bm9wcGFSVl9mT1NHeF9MRnBBLUXSAbwBQVVfeXFMTlVidy03VjBva0V3S1F4MUQzZXpSS2VVc3RKRkhhWDZCd2VQU3JEYlJnVmZUOXNDX055RFdxQkpVcWhHalJ2X1lId0J6NVZRcWlsRVlBa0V0QzllZzJlSFhzTGR6WGdydHFWejAydEpXZXBQalZBLTJ2YS1WQUdralA3a01ydGtibjVWY1J2VmFnV25KTWNPZWFlRmlzUHdBbC15eUk1QVdLTjdJa1hXWmVHMHJ0WEpZTW4yeW8?oc=5)
 
@@ -111,6 +111,14 @@ Fuente: [Navarra.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdFZ1a
 2026-12-09
 
 Fuente: [Espinof](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaHkxNDJzLVJlTWw3NFFFUmJTS1ZkaVEwdndGV280dlBWYzNlU1IxeUV0Rkw2dTMtN2g4ak9CZnpkZ0NaZURIbHJZanJsYzc0bGdDREtycHQ3b0hndmoxdzhiVmxrWkp2ZFNrVXI2bkstT0tEamN4THVRWDRZaGFmeTBMRFlRbkxSUDJyZDA1UGRhdXRIVEpVVVI1ODFsUUJHcHJZaWVrcl9RU0ZEeTFHaW83czh6aG03S3ZIX1pvbUVqWGFrbjg0Q2YxOTlyMmE1WF9KcFJlbWRONVRRMjFMaDV4ZzQ3WndXNDNGV2ZhRGtMYzB0N1JZeHVMNNIBgAJBVV95cUxPa0h6MWQtS3lMYmY3enpLcGsyRVYtdUl2SElzTGtJX1NxT0ltVDlsNlYzUDFfQXlaMnZkeFM3alpPMUlDSGdwdFQ2UFZfUkFkS1dldFpBNGdUQTBaVVNDNnJTckM5N3VIQ1FZWFFjNXE4Wm5hXy1RaC1uMHJFSWg4RjUxaHVjaWc5d2xpeXRMelhPVFNBdzNyZlNqZDg3QkZNVU1HX3h5M2l2U1FSLTVwNF9uMnhZMVkxbGFlVjNHaWg2MFY0QjJJdGxKM1BlTkwzd0NNYWJVYmJycWQzU1dPZ21IVjJQMFhtcW91ODc2RUMyQ2g1b3hma1dCRmFibHZk?oc=5)
+
+---
+
+### [Sanidad de Valencia indemnizará con 820.000 euros a un paciente incapacitado por no activar el Código Ictus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeUtJX2lvdjRnS0MzT1ljb3V3aVNhOEpLRnRpbjJkLW1naTR2di00RGZfdWNsMGJFM0s1cG44LS1YdS1qU2k2NlBIRm5MWnhRQzJNR3JYNGVhT0NCWFcwTW5HR29lNHNzX29OSkExV0FwZmc2UnhNWVFSc1JMSWZOSkpTUVlkbkd0MHVnWURMTmVteE4ybGhZb01CeGs4UFQzdkFKZnZZQ0haR2lzTFl1UDZ2UW1sdzZ6a0xiemZpQnl1RDdHNktaaXFEdGZicXBC?oc=5)
+
+2026-12-09
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeUtJX2lvdjRnS0MzT1ljb3V3aVNhOEpLRnRpbjJkLW1naTR2di00RGZfdWNsMGJFM0s1cG44LS1YdS1qU2k2NlBIRm5MWnhRQzJNR3JYNGVhT0NCWFcwTW5HR29lNHNzX29OSkExV0FwZmc2UnhNWVFSc1JMSWZOSkpTUVlkbkd0MHVnWURMTmVteE4ybGhZb01CeGs4UFQzdkFKZnZZQ0haR2lzTFl1UDZ2UW1sdzZ6a0xiemZpQnl1RDdHNktaaXFEdGZicXBC?oc=5)
 
 ---
 

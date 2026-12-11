@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fluoxetine. 8 indicaciones predichas."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Fluoxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fluoxetine?">
-<strong>Fluoxetine</strong> tiene actualmente <strong>2 noticias</strong> y 8 indicaciones predichas.
+<strong>Fluoxetine</strong> tiene actualmente <strong>4 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Fluoxetine con las �
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
+
+### [Patricia Conde ha confesado la curiosa fobia que padece y cómo está relacionada con Valencia: «No lo pude soportar» - Cadena Dial](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWNqd3hkSDJvaUw5cGxRVVZEb0hxb3lnNnNEMjhZbGdNT3E1SUc5d01yOG9wMUNxSk5Yd21id1JPMmthcFVuNVA1OVE4Y1lVeThxM2FzUDNpay03SF9pb015T2ZKUnllM2U3eG9wYms3bmpIdW5aN0RjQ1oyNXk1VUdZbHRoZklsNU1DWXIzbWVnekxCZ3ozaXZUb3NXb1FGc0VwclU2a3JYcnVOY3N4cUVWUVp0dmZUUTlRYmtYQXFXd3N3bjhCNDlaZ3JRSl9aRnNUN0VodnIwdkdOaFJRX3dWOGdjc2dDVFhad9IB8gFBVV95cUxNUDYtOWpFSEZZVUxMTERkWXdJb3gteUZwbElBNURCVmVZWllwWWtrbXhYR2NnVU43QWsweXc5RDluQUp3anhwelZDNV9JMDJVNTYtSkJzLWJ2QzBxMjRqbVVGMnVWMGdnQUtnTjJVU2dOV2YxUE5WS3hhbThSYktZa09qcXdUdlU2NE5sSHd5LWRnRkp6VTVSUHlIUlhBOGl6UlVvajkwUFZ2SzNfdzhHZXN1bjlreC1ERXZ5WXRLZFEtNmUzUmRsMUZ0U1ZGME8tS3l1cUVPR2hlRTRybkNuR3FFMGhDZ2N6SlZYZTJqNHZNZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Cadena Dial](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWNqd3hkSDJvaUw5cGxRVVZEb0hxb3lnNnNEMjhZbGdNT3E1SUc5d01yOG9wMUNxSk5Yd21id1JPMmthcFVuNVA1OVE4Y1lVeThxM2FzUDNpay03SF9pb015T2ZKUnllM2U3eG9wYms3bmpIdW5aN0RjQ1oyNXk1VUdZbHRoZklsNU1DWXIzbWVnekxCZ3ozaXZUb3NXb1FGc0VwclU2a3JYcnVOY3N4cUVWUVp0dmZUUTlRYmtYQXFXd3N3bjhCNDlaZ3JRSl9aRnNUN0VodnIwdkdOaFJRX3dWOGdjc2dDVFhad9IB8gFBVV95cUxNUDYtOWpFSEZZVUxMTERkWXdJb3gteUZwbElBNURCVmVZWllwWWtrbXhYR2NnVU43QWsweXc5RDluQUp3anhwelZDNV9JMDJVNTYtSkJzLWJ2QzBxMjRqbVVGMnVWMGdnQUtnTjJVU2dOV2YxUE5WS3hhbThSYktZa09qcXdUdlU2NE5sSHd5LWRnRkp6VTVSUHlIUlhBOGl6UlVvajkwUFZ2SzNfdzhHZXN1bjlreC1ERXZ5WXRLZFEtNmUzUmRsMUZ0U1ZGME8tS3l1cUVPR2hlRTRybkNuR3FFMGhDZ2N6SlZYZTJqNHZNZw?oc=5)
+
+---
+
+### [La curiosa fobia de Patricia Conde y cómo la descubrió: "No lo pude soportar" - 20 Minutos](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFZoWnBvdXJFcXlqMEQ2dnVBMnBCZW15djJyZXdCRmF6NUZhamZjQkVBc3FIdmJ6U01DM3VFVHMzQm1Ec3RLVUlaa2hyaGRSaWdzUVg1XzBiSUdaZFFJQnRlX01LblJoc21GNEU2RkNidlAyV1NqUll0WWxLMXdDdF9LMmNlMjJ4YmtNVWdlWW56SmdDR1lWaE5XeUN3cFF0X1dHcnYxXzVvUTZhWVFJMg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFZoWnBvdXJFcXlqMEQ2dnVBMnBCZW15djJyZXdCRmF6NUZhamZjQkVBc3FIdmJ6U01DM3VFVHMzQm1Ec3RLVUlaa2hyaGRSaWdzUVg1XzBiSUdaZFFJQnRlX01LblJoc21GNEU2RkNidlAyV1NqUll0WWxLMXdDdF9LMmNlMjJ4YmtNVWdlWW56SmdDR1lWaE5XeUN3cFF0X1dHcnYxXzVvUTZhWVFJMg?oc=5)
+
+---
 
 ### [10 curiosidades de Javier Bardem: tiene una gran fobia, fue stripper por un día y le rompieron dos veces la nariz](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0xMSmtDa1pLYWpleXpBd0xfejh5Z1psdUZxenBUOXNsMFZjNEVsX291cVFfNjlwTXhlN1gyZV80VWw0WThMZGtnRDlyTjRGMXFrYkgyNnFGNUFsOElycjVKUzlKSmZya0g1a19Mem9PVkFmOVc3UjItTVQ5TmdwZDlvNl8tTEpMc2VMVnlRN1FHQkxnb2RpZ3pMZzFJX0ltZG11SjVENTJMTUkyMEJGZzFJV2o?oc=5)
 
