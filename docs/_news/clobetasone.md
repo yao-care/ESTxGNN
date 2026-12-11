@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasone. 10 indicaciones predichas."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Clobetasone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobetasone?">
-<strong>Clobetasone</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobetasone</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Clobetasone con las 
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido a la automedicación.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gota</span> <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “insuficiencia suprarrenal” → indicación predicha «adrenocortical insufficiency» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
+
+---
 
 ### [Video: Mitos médicos: insuficiencia suprarrenal-Manual MSD versión para público general - MSD Manuals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOblY1WVNENkZzekFCc0FaSGNwY2lNMU1FTlVOZnVTaHJ1emxsZUYxRkJhLXJxTXNUdDJmSkNUeXVyWmE2cERveldNNDc3anpLOUlBam9YenV1cHNJalQ5Q1h2N0JHUjBOTDVSVVRHcThKYmMybkhaOS1HOXBFUG9Dc3RvTTVjdzNhMWZiUFdZTDZNTnJpVkh6NXNaaGZPWGk5c1FybzYySF9fbEduT3VrWHRnN3ZINkE?oc=5)
 

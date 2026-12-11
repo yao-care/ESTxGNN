@@ -1,0 +1,69 @@
+---
+layout: default
+title: "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 2 noticias, 17 medicamentos relacionados."
+permalink: /news/pulmonary-hypertension/
+last_modified_at: 2026-12-11
+---
+
+# Noticias sobre Hipertensión pulmonar (pulmonary hypertension)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Hipertensión pulmonar (pulmonary hypertension)?">
+<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>2 noticias</strong> y 17 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «Hipertensión pulmonar» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/alpelisib/' | relative_url }}">Alpelisib</a></li>
+<li><a href="{{ '/drugs/aprepitant/' | relative_url }}">Aprepitant</a></li>
+<li><a href="{{ '/drugs/candesartan/' | relative_url }}">Candesartan</a></li>
+<li><a href="{{ '/drugs/dronabinol/' | relative_url }}">Dronabinol</a></li>
+<li><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Erdafitinib</a></li>
+<li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
+<li><a href="{{ '/drugs/manidipine/' | relative_url }}">Manidipine</a></li>
+<li><a href="{{ '/drugs/methylergometrine/' | relative_url }}">Methylergometrine</a></li>
+<li><a href="{{ '/drugs/nitrendipine/' | relative_url }}">Nitrendipine</a></li>
+<li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
+<li><a href="{{ '/drugs/parecoxib/' | relative_url }}">Parecoxib</a></li>
+<li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
+<li><a href="{{ '/drugs/roxithromycin/' | relative_url }}">Roxithromycin</a></li>
+<li><a href="{{ '/drugs/selpercatinib/' | relative_url }}">Selpercatinib</a></li>
+<li><a href="{{ '/drugs/siponimod/' | relative_url }}">Siponimod</a></li>
+<li><a href="{{ '/drugs/terlipressin/' | relative_url }}">Terlipressin</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (2)
+
+### [La Fundación contra la Hipertensión Pulmonar amplía la financiación de PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
+
+2026-12-11
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
+
+---
+
+### [CIBER refuerza la investigación en hipertensión pulmonar a través de los proyectos PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
+
+2026-12-11
+
+Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

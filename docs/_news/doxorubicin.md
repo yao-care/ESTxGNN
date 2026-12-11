@@ -42,6 +42,26 @@ Esta página combina las indicaciones predichas por IA para Doxorubicin con las 
 
 ## Noticias relacionadas (50)
 
+### [Detectan una señal inflamatoria que podría determinar qué lesiones precancerosas evolucionan a cáncer de pulmón - IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb202VnFMWDVKdXJoWHV3VHp1SFNqRC0xTWJMM2d5R1E0ZUxGME5sancxUGFzcGM3elJoS21GT0xweVFJU3ZpREJYTFB0ODhGOHY2NElmQldVMXJ2MjMzdlBUbFFIN2Q0TkpzQ1lTTXhvNlc4eFppdzJ4QUYxY2VZQ2JGTlVpUXZQMUlHa1VjcnBNMWVBNmVwbFRMd0dGYTN4RldrLTd6ejRjbVZMV0dLTDdPMnNoR0xN0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">lesiones precancerosas</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb202VnFMWDVKdXJoWHV3VHp1SFNqRC0xTWJMM2d5R1E0ZUxGME5sancxUGFzcGM3elJoS21GT0xweVFJU3ZpREJYTFB0ODhGOHY2NElmQldVMXJ2MjMzdlBUbFFIN2Q0TkpzQ1lTTXhvNlc4eFppdzJ4QUYxY2VZQ2JGTlVpUXZQMUlHa1VjcnBNMWVBNmVwbFRMd0dGYTN4RldrLTd6ejRjbVZMV0dLTDdPMnNoR0xN0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
+
+---
+
+### [Un acuerdo para combatir el cáncer cervicouterino en América Latina - EL PAÍS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdk50LTN6Z2VSbXpwRXlhcTR4aDZOWVEwWXd5d012TkY5MkQ2WEVpSkIwQW51NEh2WE9udjJtVlBVSy10Z0lUSkFwS0R3bnZkd091MnZsT0RuQlR1UlFxR2ZGMDJkbUhja0szZkUtN1E4M2Z5ZS00cU9oZnhNOFR3Vk4yWWtpZ2NrY1RDSlRoNFg2end0QUg5ektIa0pUbXZzX2hkXy1IcXhVQldXOS0xRG5RZGZ5dDVp0gHMAUFVX3lxTE1wMkZMN21TZjRtWTIzcTJIT3NsMDIzcmwtOHkxSW85WTlFVGJ0aDdrcU1HQU5rZ1J3U2twMUZKZTc3Y3JEck1jOWE5ekVYX241bjVoZmg0NWlORlNJZjk2ZWNJQ0ZTd0xpcnQ0Sy1WZkNuM0swQW5UZHN6ZXNJZk9MVWY4M1hNYUJGdkQ3MHBpbV9uWmpfdG0yN3hjNkpfVkpFMWNwSFVmc2FmZGVuZFo3U3lTNVFBUXFzRm96cFJDMkUzVmRNT3JDVU1iSw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdk50LTN6Z2VSbXpwRXlhcTR4aDZOWVEwWXd5d012TkY5MkQ2WEVpSkIwQW51NEh2WE9udjJtVlBVSy10Z0lUSkFwS0R3bnZkd091MnZsT0RuQlR1UlFxR2ZGMDJkbUhja0szZkUtN1E4M2Z5ZS00cU9oZnhNOFR3Vk4yWWtpZ2NrY1RDSlRoNFg2end0QUg5ektIa0pUbXZzX2hkXy1IcXhVQldXOS0xRG5RZGZ5dDVp0gHMAUFVX3lxTE1wMkZMN21TZjRtWTIzcTJIT3NsMDIzcmwtOHkxSW85WTlFVGJ0aDdrcU1HQU5rZ1J3U2twMUZKZTc3Y3JEck1jOWE5ekVYX241bjVoZmg0NWlORlNJZjk2ZWNJQ0ZTd0xpcnQ0Sy1WZkNuM0swQW5UZHN6ZXNJZk9MVWY4M1hNYUJGdkQ3MHBpbV9uWmpfdG0yN3hjNkpfVkpFMWNwSFVmc2FmZGVuZFo3U3lTNVFBUXFzRm96cFJDMkUzVmRNT3JDVU1iSw?oc=5)
+
+---
+
 ### [Cultivar el tumor de cada paciente, un 'banco de pruebas' para combatir el cáncer cerebral - El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2dMQVJtcWlrN1RjNkI4UDVlNXJadUl6TlZUSUNlWk9hN3ZkN2VLWmFCTEo1MUc0SXM3YnotbFBRY0VVQ1FTTXdZSmFLdHd6RmFvbjlGcHUtR2lXMkRCN29YcjJaaVhvemJuZ0dtQVBCWkFOVmNfTjBjZ29teU1XOWNjQVFUOUNGMDZudFlPVEpNNUtJT2J1MndtV2Iwa01ldkRIc0FCbGxVWXNRLWRUWnYzVmVoOXl1Q01aWVRYWFpTbENTelUwSzhKNTZhZ9IB0wFBVV95cUxPNm5DU1ZhQ3JuZ1UzempHR2Y2WXVYRFpmVTlsa0hJMGI2N1RJT1huT2N5TkJDS1NDblpKN0xEZWJjSmYtTkFoQnpfTkpCS2dRUFd6WHZDa3NGNGJaRTlrVWd4cDJNSzF5a0NmWEpFdFFLZ1VPSW5BQWJuWnZFbUVtODl1a1NMTTZzRzhXQTNmM1NOLXFOVmhJc0w2eXJMWGtJUGhRUXhrZWg3dFRXWXFuZm8tdTJ5WjJDdmo4R2gtejNJZEh1LUNvYUJYNWhFRDloVzhV?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cáncer</span>
@@ -59,6 +79,26 @@ Fuente: [El Nacional — La voz de todos](https://news.google.com/rss/articles/C
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
 
 Fuente: [El Periódico](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOF9uODBIRWxPdFJPVTRpVG41XzNSbC1yU1ZuQ2VBQVVZSWdvMS1xVnZzWWpiV1FTdE1sajc5bE9tNzlsUjdPZ3JjeHFDQVFyQklJYUZRcU12LWFZbjRwMFdsRHFBT2wzTWtobEhhbnFHT19NUDFuMFBON05CaEFyUGtXenRaLTVVUi0tT1VKcE90Uy1XUmNfQ1hESXFCR2ZpekZxT1VxV1pqV1FtMkFONzZDQnBjVnZFaTYyLXhJMUxnNDM0Q2hTaGtaNEZnb00ya3ZzT09JRHFOZWNj0gHcAUFVX3lxTE1iUjNMTVN0T0Z0UnV4eE9Kb2RZb1FSRnRSb1RzbmNScWJfWURTMUJjY1JhMnVRU2NnNENYZzljQkVBZFk3d08tZlZyVnFhUUZOdjFMR0pTRnp6QXZyNTBjWmRZNjFNVV9nQWZmT3ZReGJBX0NudHhYMmRwTXZIcnkxNVd0UnNxSndIUVBfREFvam1SakEzOGpDMDU1ZnktSlRVQlRyeXB3OGVQUmhiZnV4MXgweTgyUzEtYk5UOGJLY043aURKT1g3TEhGb0k3V1JQVDNTTWkyOGpRWkQ?oc=5)
+
+---
+
+### [Cáncer gástrico en Nariño: un enigma para la salud pública - Udenar Periódico](https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2ZWbFlCZ0ZLSk1ZTGRkU2tscWNXRzhnZVByWFBYdDR0cTJUUGNSZC1xVTZIUFdvc0FFclhHeFJNZF9TVldhdTlpelNKUGRZM0c4SURjdkNvcjlXaHNOc256bUFPcUlsQWZCWE9TQU04aVF0eGYtS0M3TGlnUE9LajVwSFJlYTVpb0NTTmxBYlN5WGh3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Udenar Periódico](https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2ZWbFlCZ0ZLSk1ZTGRkU2tscWNXRzhnZVByWFBYdDR0cTJUUGNSZC1xVTZIUFdvc0FFclhHeFJNZF9TVldhdTlpelNKUGRZM0c4SURjdkNvcjlXaHNOc256bUFPcUlsQWZCWE9TQU04aVF0eGYtS0M3TGlnUE9LajVwSFJlYTVpb0NTTmxBYlN5WGh3?oc=5)
+
+---
+
+### [Cáncer de cuello uterino: claves de prevención, mitos, y cuándo hacer los controles según una especialista](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTERFYnRYOVNhUDRGMEVCSkw4Yk1jN1hnT1cwclRsOTRnbjV3MnJ2a1J6XzQxVFJaVWRiQ3BaRmpPdVdhT3AwaXd5YkVGcXZxLXFVdUxYZEF1Tmh4M0VMRUJ6aEI1WmZYTkVGcTl3WGpKMXpaZjlaYkNod2FOcG5TX0ZhNUJuUXdmWm9kVFRjTmEtVk1xd2dqRXVQdnRpaDFubzBMMElqMnppdWN0UnRCRS15OEZUQ29NQXR6Wk1SN0hGX0VVaXhVT1hNTkFQaUJybkE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [DataChaco](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTERFYnRYOVNhUDRGMEVCSkw4Yk1jN1hnT1cwclRsOTRnbjV3MnJ2a1J6XzQxVFJaVWRiQ3BaRmpPdVdhT3AwaXd5YkVGcXZxLXFVdUxYZEF1Tmh4M0VMRUJ6aEI1WmZYTkVGcTl3WGpKMXpaZjlaYkNod2FOcG5TX0ZhNUJuUXdmWm9kVFRjTmEtVk1xd2dqRXVQdnRpaDFubzBMMElqMnppdWN0UnRCRS15OEZUQ29NQXR6Wk1SN0hGX0VVaXhVT1hNTkFQaUJybkE?oc=5)
 
 ---
 
@@ -352,6 +392,16 @@ Fuente: [CRprensa.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE41UEF6
 
 ---
 
+### [Cáncer de intestino en jóvenes: la alerta de una paciente de 22 años - Dosya Haber](https://news.google.com/rss/articles/CBMirwFBVV95cUxQVTA1TkFKelR5dnB3Ui1oMDliY29HNWZ1U1VlRWVPLWxkYkY3Qm84YU9XNGhJLXQ5VVBFSndzNllnTHRtMzRQUTVnTXUwTFdSQ1p1S2lmX3JUb2VaV1FBV05mdzRrYnhFQkQ3c3g0WHM1TFdLTExDMTR2ZmpLa3NPdk5udUhyck1wXzFUd3lJX1RDcjVOTlhZRG9tREpBX3JBVHhsODV3Sk1hZlBqdm1Z?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Dosya Haber](https://news.google.com/rss/articles/CBMirwFBVV95cUxQVTA1TkFKelR5dnB3Ui1oMDliY29HNWZ1U1VlRWVPLWxkYkY3Qm84YU9XNGhJLXQ5VVBFSndzNllnTHRtMzRQUTVnTXUwTFdSQ1p1S2lmX3JUb2VaV1FBV05mdzRrYnhFQkQ3c3g0WHM1TFdLTExDMTR2ZmpLa3NPdk5udUhyck1wXzFUd3lJX1RDcjVOTlhZRG9tREpBX3JBVHhsODV3Sk1hZlBqdm1Z?oc=5)
+
+---
+
 ### [Se compara la crioablación con la cirugía en el cáncer de mama en etapa temprana](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYkRhZmJSQ2wtMW9PMW5acHdhY2pXSzJOZk1kd2Fudm4xUExhbDYyVWhSWWU4VThCdXZtQ1JqZWZwN3lwWC03bnJaNkV1VF9URzJyR0ktZWZIdXZZc2FhNDVhRDA0RDZSWEV1cVh6eTBuOHo4SkRRbUJ5S2NxYnNuQlZGa1NxVklwOGZGMkxNLVY4R1BXNlZHMGloT1NsME1IUmNFZjRlUG1LTndDOFFQbXR3?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cáncer</span>
@@ -489,56 +539,6 @@ Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWndDdTR
 <span class="news-basis">Relación: “tumor” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
 
 Fuente: [N+](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTJTRUM2Nkl2XzBIRGlhQWZsQ0dIdGRjRGZHdDJ2M1ZZY0htWGVaelNKRktxVnZuNnJ0R2gzRzh5dXludzc0Q1RSU2c4OGVIOTRTYUhUb3FuT2VTZnJ4dXAteklOMnJUdWpuemhkZDVWel9TTW5DYTRMZzdYc0owOHlVblhpVlBsY2tmUjhveEdNaThnVk5yaGEwT0dIejJRV0dTbDFzM2ZiMlhwRXViZ0Ziclg?oc=5)
-
----
-
-### [Yoga oncológico: una herramienta para manejar la ansiedad en pacientes de cáncer - Telemundo Puerto Rico](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUFIbjhEUU5zdDlReVZBNHYyYXVUS0xYRUFWNl85NEh4SlB3emdpUWJGLXFyRDF5RkMtNWxqdHFLYlFWTy0yalJpVGxMWU02N0lubWdaMnEybkcxS0YyNm1WcnJXTVU2VFIwQ09uVXRKXzYzYnpFc193UmpPUUZTQ1lmcXZUaWk0Wk5SbkwyUlNoUVpxNUlrdkhkRG1qVFlsbWxhQVVwdHBJdEd1OFdUTVNZMWtTZEFwc1gteWdHdW5xc2ZIMURqdS1QdF8wUDVJdkg4ZVpFLTExdHR60gHkAUFVX3lxTE55alZXa2Uzby1qcGVJcnhBcUc0b3FhXzVMSEtPSjhLbXJuQ1VocmIwRWRtNzhyNXVzMTh2a1l2Tm9IZ3hYYW56czE4T0M3SS0zbFkzdUV1WlVSdzJjaVFpVDRMZDAxdkV4dnRWSF9aeTRBR3E0ZXVPdExlVHFaa2dFR2dwS0FnTE5vS0o0NHplSUR1Rmo3bm83T0dldHdoQzBYdUVFN2tRNnN5TklNOWZtNjRpUUJmdkNlTUJOOXNFcF9QbG1jcjRiQm1KMTJHa0tURnROMDVMSkhUQm5mS3VubFREWQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [Telemundo Puerto Rico](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUFIbjhEUU5zdDlReVZBNHYyYXVUS0xYRUFWNl85NEh4SlB3emdpUWJGLXFyRDF5RkMtNWxqdHFLYlFWTy0yalJpVGxMWU02N0lubWdaMnEybkcxS0YyNm1WcnJXTVU2VFIwQ09uVXRKXzYzYnpFc193UmpPUUZTQ1lmcXZUaWk0Wk5SbkwyUlNoUVpxNUlrdkhkRG1qVFlsbWxhQVVwdHBJdEd1OFdUTVNZMWtTZEFwc1gteWdHdW5xc2ZIMURqdS1QdF8wUDVJdkg4ZVpFLTExdHR60gHkAUFVX3lxTE55alZXa2Uzby1qcGVJcnhBcUc0b3FhXzVMSEtPSjhLbXJuQ1VocmIwRWRtNzhyNXVzMTh2a1l2Tm9IZ3hYYW56czE4T0M3SS0zbFkzdUV1WlVSdzJjaVFpVDRMZDAxdkV4dnRWSF9aeTRBR3E0ZXVPdExlVHFaa2dFR2dwS0FnTE5vS0o0NHplSUR1Rmo3bm83T0dldHdoQzBYdUVFN2tRNnN5TklNOWZtNjRpUUJmdkNlTUJOOXNFcF9QbG1jcjRiQm1KMTJHa0tURnROMDVMSkhUQm5mS3VubFREWQ?oc=5)
-
----
-
-### [Cinco semanas después de compartir su último mensaje vestida de ángel y tras meses documentando su quimioterapia, la creadora de contenido Dan Thy falleció a los 23 años por un cáncer en la sangre que no cedió al tratamiento - El Imparcial](https://news.google.com/rss/articles/CBMijANBVV95cUxQNXgyUmx4S3lpWjdGZmpLUTlLMXFLSTc0UU1pQ3p6UlROZEl1QXRWYkM4VWlCdGRCbEFjNEpmamoxWkotYWRkNWVuamJFcXpHb3l3YlJPXzBWMnlYWGtTa0NBOERmVkgwZUp6MGFveHR3X3lXUDRkaVE5RFJraEVYZ0dBa3B5VnRmelI2ZXl0TXZpRW9XYVpNUzZRM1JfTmlhQXZzV3VmaEs3SGxFNlVuVHRIVUVCOHpNekR0YnNzQkVDOXhZcno1Ulc0aVVyaTFQT0hKazNxQzVxVUVEWC0wZ0QtUmhIN0lyLXQ2alhhU3dfSjhBRjRHMkc3QTVqT2xEdzN2QUIzbVk2Z1lkMURwcEJ4N2RrSXI3dU9jNTYwWkdlekZ2VHJsbkdwZWdZZ2h0RmJWdVZKelR2dFVUZURHQ2dETkRZeHJvOUlKN1ZNdlM3eDFfejMxNXd1N1Z4dXR0WGJfWHVIVVJVOEEwclhfTmZQLWdPUGZiUGdiM2tXLWZTTTdDaTNKNnFaeWfSAacDQVVfeXFMT2lQR3YwdmhsOVZCOVo4eUdxZk5ZVW9veGFJY2NMVWdaRE1tNzZJUVlWaUJWR1JrNFo4OG1lOGFfbU5LYkFfUUUtSUFhMkt5ZnRlb1dtR0lnaUJHQjExeVRpcHlZbVc2cnhfQmw0Y1BpTVNRNzdqVkE4VEdWb01JMS03cVJ5U1Bhc3hsc0JObXBldWtJbFAwTWt3NXUwNkcyd19ScDBTV1RjelpyMC1WWXp0RGFaZFIxQ2gzbmZIbm5sMUdKRVl4TWNFd29NaEtBby1aU1JObC1NUzJWRGtiVTRNZDFyNUdFRV9nUWZ4SU1CY2FRSFF0eWZ6b1hELTRyc1o4SzRxTFBBTTRiOEM1cVhVZ1VDekE2dmhGSWhaMlpiQVcxdlloMG9pS0gxcmdtaDVVbGw0ZHlNNFhpamNMQzVPWW9hZXZtcVBENGtWZVNFQS0yRTV3ZThYUnVBclA0YUZnMTdoeWFKYnQyRTIwU3gyOWRtaVRkSl9PUUZIQ0s3SmJlLXc4T1U3OWc5YmpGUGVkbHN4eGhFUWJ5QVRzTE9wbTN3dTNz?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [El Imparcial](https://news.google.com/rss/articles/CBMijANBVV95cUxQNXgyUmx4S3lpWjdGZmpLUTlLMXFLSTc0UU1pQ3p6UlROZEl1QXRWYkM4VWlCdGRCbEFjNEpmamoxWkotYWRkNWVuamJFcXpHb3l3YlJPXzBWMnlYWGtTa0NBOERmVkgwZUp6MGFveHR3X3lXUDRkaVE5RFJraEVYZ0dBa3B5VnRmelI2ZXl0TXZpRW9XYVpNUzZRM1JfTmlhQXZzV3VmaEs3SGxFNlVuVHRIVUVCOHpNekR0YnNzQkVDOXhZcno1Ulc0aVVyaTFQT0hKazNxQzVxVUVEWC0wZ0QtUmhIN0lyLXQ2alhhU3dfSjhBRjRHMkc3QTVqT2xEdzN2QUIzbVk2Z1lkMURwcEJ4N2RrSXI3dU9jNTYwWkdlekZ2VHJsbkdwZWdZZ2h0RmJWdVZKelR2dFVUZURHQ2dETkRZeHJvOUlKN1ZNdlM3eDFfejMxNXd1N1Z4dXR0WGJfWHVIVVJVOEEwclhfTmZQLWdPUGZiUGdiM2tXLWZTTTdDaTNKNnFaeWfSAacDQVVfeXFMT2lQR3YwdmhsOVZCOVo4eUdxZk5ZVW9veGFJY2NMVWdaRE1tNzZJUVlWaUJWR1JrNFo4OG1lOGFfbU5LYkFfUUUtSUFhMkt5ZnRlb1dtR0lnaUJHQjExeVRpcHlZbVc2cnhfQmw0Y1BpTVNRNzdqVkE4VEdWb01JMS03cVJ5U1Bhc3hsc0JObXBldWtJbFAwTWt3NXUwNkcyd19ScDBTV1RjelpyMC1WWXp0RGFaZFIxQ2gzbmZIbm5sMUdKRVl4TWNFd29NaEtBby1aU1JObC1NUzJWRGtiVTRNZDFyNUdFRV9nUWZ4SU1CY2FRSFF0eWZ6b1hELTRyc1o4SzRxTFBBTTRiOEM1cVhVZ1VDekE2dmhGSWhaMlpiQVcxdlloMG9pS0gxcmdtaDVVbGw0ZHlNNFhpamNMQzVPWW9hZXZtcVBENGtWZVNFQS0yRTV3ZThYUnVBclA0YUZnMTdoeWFKYnQyRTIwU3gyOWRtaVRkSl9PUUZIQ0s3SmJlLXc4T1U3OWc5YmpGUGVkbHN4eGhFUWJ5QVRzTE9wbTN3dTNz?oc=5)
-
----
-
-### [Una IA consigue detectar todos los casos de cáncer de riñón en un estudio con casi 4.000 personas - La Razón](https://news.google.com/rss/articles/CBMihwJBVV95cUxNRkZaNVlYZTRWODhTQmREZ25tVDl5OEptZEJaLW9KSUhFZXJOUmNQOWx2eEE3Q2xCazBDVlZ3Ql9OUEszSDNXRy1YNVZwaFVvU2hDeHBSeGNEakZiNkJmeWtjaVJiUzRtWGJSX0ZiRGpLdmdEQktkcVg5di1tWHRMR21nY0dGc2hveHNja19OVWQtVXBiOXFXaTc2YXRkdk9DcHlwMzY3N1d6TEZUVjdQZjdHZm93T0cwT01NOVZKTnJ3eEtPWm0wQXV5VkR1a2FSZDBOT1FxVkRSb2hKaWxYZHpiU2g1MThKQVo0SVl6U1YycTFyMWdDN0FyLVV1MlZLbEl3Qm5CVQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de riñón</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [La Razón](https://news.google.com/rss/articles/CBMihwJBVV95cUxNRkZaNVlYZTRWODhTQmREZ25tVDl5OEptZEJaLW9KSUhFZXJOUmNQOWx2eEE3Q2xCazBDVlZ3Ql9OUEszSDNXRy1YNVZwaFVvU2hDeHBSeGNEakZiNkJmeWtjaVJiUzRtWGJSX0ZiRGpLdmdEQktkcVg5di1tWHRMR21nY0dGc2hveHNja19OVWQtVXBiOXFXaTc2YXRkdk9DcHlwMzY3N1d6TEZUVjdQZjdHZm93T0cwT01NOVZKTnJ3eEtPWm0wQXV5VkR1a2FSZDBOT1FxVkRSb2hKaWxYZHpiU2g1MThKQVo0SVl6U1YycTFyMWdDN0FyLVV1MlZLbEl3Qm5CVQ?oc=5)
-
----
-
-### ["Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad"](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53X1ZEQ0pmME4yTVdjRnlQeW9TZzk2RVRYM3N5cGdPdFVUTnl1WWtfblhFNUpZamxTXzBUb0ppQVNrRk9Cd2lPVVFlSDAyV29wallXUnZmT2Z1Vk9x0gFiQVVfeXFMUEhMb3g0S2Z6OXpycUhwS05pQjdnVmJoMHY2RWo1dGk5amxFc2VZMURjeWZxSk1HQ2NiWXFnOUFLWGM4YzV1WFdmeUtLLVBVZFNPNHdueVhLcTh5b2ItRTA2a1E?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [BBC](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53X1ZEQ0pmME4yTVdjRnlQeW9TZzk2RVRYM3N5cGdPdFVUTnl1WWtfblhFNUpZamxTXzBUb0ppQVNrRk9Cd2lPVVFlSDAyV29wallXUnZmT2Z1Vk9x0gFiQVVfeXFMUEhMb3g0S2Z6OXpycUhwS05pQjdnVmJoMHY2RWo1dGk5amxFc2VZMURjeWZxSk1HQ2NiWXFnOUFLWGM4YzV1WFdmeUtLLVBVZFNPNHdueVhLcTh5b2ItRTA2a1E?oc=5)
-
----
-
-### [Expertos de Roswell Park compartirán sus conocimientos sobre trasplantes y terapia celular, así como sobre posibles nuevos biomarcadores, en ASH 2026. - Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDk3b01UUzJDTk5ON3BwSVczeW04UXZuRmp1RHk4X3ZValhKaGw1N1N1WktCTnNYcTBOQTg3d3FLWUVXS0VoLVJLd2VYRkJyVGM0MjRvSnBCcmZfSE9abER6cDBqelR4ZE9DMWpaa3d3Z3FLOXhYR1RqNFFZVG1FRTBBRU5yUUtBZmVTYnF5ZFVuYlF2NkhidEItTTZZSGVWcjJ0aW43bmNyOFhXb0VYdHdRbkNZREhMdm5ibg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Relación: “cancer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDk3b01UUzJDTk5ON3BwSVczeW04UXZuRmp1RHk4X3ZValhKaGw1N1N1WktCTnNYcTBOQTg3d3FLWUVXS0VoLVJLd2VYRkJyVGM0MjRvSnBCcmZfSE9abER6cDBqelR4ZE9DMWpaa3d3Z3FLOXhYR1RqNFFZVG1FRTBBRU5yUUtBZmVTYnF5ZFVuYlF2NkhidEItTTZZSGVWcjJ0aW43bmNyOFhXb0VYdHdRbkNZREhMdm5ibg?oc=5)
 
 ---
 

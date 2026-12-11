@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dienogest?">
-<strong>Dienogest</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Dienogest</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Dienogest con las ú
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Preeclampsia, menopausia precoz o disfunción eréctil: las señales que pueden alertar de un riesgo cardiovascular](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5)
+
+2026-12-11 <span class="news-indication-tag">menopausia precoz</span>
+
+<span class="news-basis">Relación: “menopausia precoz” → indicación predicha «primary ovarian failure» (L5)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5)
+
+---
 
 ### [Naomi Watts sufrió menopausia precoz y revela la dura advertencia que recibió sobre envejecer: “A los 40 te vuelves indeseable” - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUHZEMm4wcVUtd2xSeTdKbDgxSHpzS1BEZ044Ylp0bXp2V1BuZVJLM1Ezcnd4MUtQR25BYmVXR1FiNUFEWW9LdjVLNm1ucmhOSGlNSGxuV3JUSXQ2WHAzY1JZaWRHTjRudDI1REFTUmF6bG0teWxSYlZvRFIxUm9FTDNZSXA3M1N1YVV1M052Rm1CakV5eldrRmx2alg2WnNseExsV3RkSUNZQU9Zc0VHN1BCNy1FRVJwRmc2RzRsalpsTEZRVzdqNngwMHVReGRPeldSSXpsbmpRRTRvS0dOU05hdEJYX0lrdE81azBhQmJzajR6clE?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre lesiones precancerosas (pre-malignant neoplasm). 2 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre lesiones precancerosas (pre-malignant neoplasm). 3 noticias, 5 medicamentos relacionados."
 permalink: /news/pre-malignant-neoplasm/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre lesiones precancerosas (pre-malignant neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre lesiones precancerosas (pre-malignant neoplasm)?">
-<strong>lesiones precancerosas (pre-malignant neoplasm)</strong> tiene actualmente <strong>2 noticias</strong> y 5 medicamentos relacionados.
+<strong>lesiones precancerosas (pre-malignant neoplasm)</strong> tiene actualmente <strong>3 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Esta página reúne las últimas noticias de salud sobre «lesiones precancerosa
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Detectan una señal inflamatoria que podría determinar qué lesiones precancerosas evolucionan a cáncer de pulmón - IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb202VnFMWDVKdXJoWHV3VHp1SFNqRC0xTWJMM2d5R1E0ZUxGME5sancxUGFzcGM3elJoS21GT0xweVFJU3ZpREJYTFB0ODhGOHY2NElmQldVMXJ2MjMzdlBUbFFIN2Q0TkpzQ1lTTXhvNlc4eFppdzJ4QUYxY2VZQ2JGTlVpUXZQMUlHa1VjcnBNMWVBNmVwbFRMd0dGYTN4RldrLTd6ejRjbVZMV0dLTDdPMnNoR0xN0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
+
+2026-12-11
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb202VnFMWDVKdXJoWHV3VHp1SFNqRC0xTWJMM2d5R1E0ZUxGME5sancxUGFzcGM3elJoS21GT0xweVFJU3ZpREJYTFB0ODhGOHY2NElmQldVMXJ2MjMzdlBUbFFIN2Q0TkpzQ1lTTXhvNlc4eFppdzJ4QUYxY2VZQ2JGTlVpUXZQMUlHa1VjcnBNMWVBNmVwbFRMd0dGYTN4RldrLTd6ejRjbVZMV0dLTDdPMnNoR0xN0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
+
+---
 
 ### [Cao Thien Trang: Diagnosticada con lesiones precancerosas, a sus 33 años disfruta de una vida plena junto a su marido.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPakNIbmJFRlNhMmFUeE84Zk9rRG92ZGxGQ1oyN2FSbzF0bmJNelhJZkxMZnBJT3JMTEhiOFNkVGcwRk4taUYzRGlLSTVSd1BEVk9CNVI2Z3VheDdkQ2I2MF9EeFN1bjhLdnU1STI2UHhNZ2lhazlfVWxvQ3JXcm5HeUYzWFk3T21EenF2U3VQQlprMVBpUzhLbUxxdzU?oc=5)
 

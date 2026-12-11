@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metamizole. 9 indicaciones predichas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Metamizole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metamizole?">
-<strong>Metamizole</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Metamizole</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Metamizole con las �
 <p><a href="{{ '/drugs/metamizole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido a la automedicación.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gota</span> <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
+
+---
 
 ### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
 

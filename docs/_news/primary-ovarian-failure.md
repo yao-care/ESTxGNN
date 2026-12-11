@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre menopausia precoz (primary ovarian failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre menopausia precoz (primary ovarian failure). 5 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre menopausia precoz (primary ovarian failure). 6 noticias, 2 medicamentos relacionados."
 permalink: /news/primary-ovarian-failure/
 last_modified_at: 2026-12-11
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre menopausia precoz (primary ovarian failure)?">
-<strong>menopausia precoz (primary ovarian failure)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
+<strong>menopausia precoz (primary ovarian failure)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «menopausia precoz» y
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Preeclampsia, menopausia precoz o disfunción eréctil: las señales que pueden alertar de un riesgo cardiovascular](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5)
+
+2026-12-11
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5)
+
+---
 
 ### [Naomi Watts sufrió menopausia precoz y revela la dura advertencia que recibió sobre envejecer: “A los 40 te vuelves indeseable” - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUHZEMm4wcVUtd2xSeTdKbDgxSHpzS1BEZ044Ylp0bXp2V1BuZVJLM1Ezcnd4MUtQR25BYmVXR1FiNUFEWW9LdjVLNm1ucmhOSGlNSGxuV3JUSXQ2WHAzY1JZaWRHTjRudDI1REFTUmF6bG0teWxSYlZvRFIxUm9FTDNZSXA3M1N1YVV1M052Rm1CakV5eldrRmx2alg2WnNseExsV3RkSUNZQU9Zc0VHN1BCNy1FRVJwRmc2RzRsalpsTEZRVzdqNngwMHVReGRPeldSSXpsbmpRRTRvS0dOU05hdEJYX0lrdE81azBhQmJzajR6clE?oc=5)
 

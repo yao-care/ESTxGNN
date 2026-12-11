@@ -110,16 +110,28 @@
       "count": 1
     }
   ],
+  "/drugs/alpelisib/": [
+    {
+      "url": "/news/alpelisib/",
+      "title": "Noticias sobre Alpelisib",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
+    }
+  ],
   "/drugs/amantadine/": [
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/ambrisentan/": [
@@ -146,6 +158,18 @@
       "count": 2
     }
   ],
+  "/drugs/amiodarone/": [
+    {
+      "url": "/news/amiodarone/",
+      "title": "Noticias sobre Amiodarone",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
+      "count": 1
+    }
+  ],
   "/drugs/amlodipine/": [
     {
       "url": "/news/amlodipine/",
@@ -162,12 +186,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Noticias sobre Amylmetacresol",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/apixaban/": [
@@ -198,6 +222,11 @@
     {
       "url": "/news/aprepitant/",
       "title": "Noticias sobre Aprepitant",
+      "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
@@ -220,6 +249,18 @@
     {
       "url": "/news/angioedema/",
       "title": "Noticias sobre angioedema",
+      "count": 1
+    }
+  ],
+  "/drugs/articaine/": [
+    {
+      "url": "/news/articaine/",
+      "title": "Noticias sobre Articaine",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
       "count": 1
     }
   ],
@@ -316,12 +357,12 @@
     {
       "url": "/news/biperiden/",
       "title": "Noticias sobre Biperiden",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -333,17 +374,22 @@
     {
       "url": "/news/bosentan/",
       "title": "Noticias sobre Bosentan",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "Noticias sobre hipertensión arterial pulmonar (pulmonary arterial hypertension)",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
+      "count": 1
     },
     {
       "url": "/news/hypertrichosis/",
@@ -475,17 +521,22 @@
     {
       "url": "/news/candesartan/",
       "title": "Noticias sobre Candesartan",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
       "count": 6
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
@@ -509,12 +560,17 @@
     {
       "url": "/news/capreomycin/",
       "title": "Noticias sobre Capreomycin",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Noticias sobre meningococo (meningococcal infection)",
       "count": 14
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
+      "count": 1
     }
   ],
   "/drugs/carbamazepine/": [
@@ -574,12 +630,12 @@
     {
       "url": "/news/cetuximab/",
       "title": "Noticias sobre Cetuximab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pre-malignant-neoplasm/",
       "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/cilastatin/": [
@@ -627,12 +683,12 @@
     {
       "url": "/news/clobetasone/",
       "title": "Noticias sobre Clobetasone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/adrenocortical-insufficiency/",
       "title": "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/nephrotic-syndrome/",
@@ -738,12 +794,12 @@
     {
       "url": "/news/cyclopentolate/",
       "title": "Noticias sobre Cyclopentolate",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/cyclosporine/": [
@@ -863,12 +919,12 @@
     {
       "url": "/news/desogestrel/",
       "title": "Noticias sobre Desogestrel",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/acne/",
@@ -948,12 +1004,12 @@
     {
       "url": "/news/dienogest/",
       "title": "Noticias sobre Dienogest",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/amenorrhea/",
@@ -1054,12 +1110,17 @@
     {
       "url": "/news/dronabinol/",
       "title": "Noticias sobre Dronabinol",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 11
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1076,12 +1137,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Noticias sobre Dronedarone",
-      "count": 29
+      "count": 35
     },
     {
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
-      "count": 29
+      "count": 35
     }
   ],
   "/drugs/droperidol/": [
@@ -1180,12 +1241,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/entecavir/": [
@@ -1233,7 +1294,12 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Noticias sobre Erdafitinib",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     },
     {
       "url": "/news/amenorrhea/",
@@ -1293,12 +1359,17 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Noticias sobre Etoricoxib",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 11
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1370,12 +1441,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Noticias sobre Flecainide",
-      "count": 29
+      "count": 35
     },
     {
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
-      "count": 29
+      "count": 35
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -1529,12 +1600,12 @@
     {
       "url": "/news/glucagon/",
       "title": "Noticias sobre Glucagon",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/glucarpidase/": [
@@ -1693,17 +1764,17 @@
     {
       "url": "/news/iloprost/",
       "title": "Noticias sobre Iloprost",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "Noticias sobre hipertensión arterial pulmonar (pulmonary arterial hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/imipenem/": [
@@ -1739,12 +1810,12 @@
     {
       "url": "/news/imiquimod/",
       "title": "Noticias sobre Imiquimod",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pre-malignant-neoplasm/",
       "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/inclisiran/": [
@@ -2079,7 +2150,12 @@
     {
       "url": "/news/manidipine/",
       "title": "Noticias sobre Manidipine",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2146,6 +2222,11 @@
     {
       "url": "/news/metamizole/",
       "title": "Noticias sobre Metamizole",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
       "count": 1
     },
     {
@@ -2177,6 +2258,11 @@
     {
       "url": "/news/methylergometrine/",
       "title": "Noticias sobre Methylergometrine",
+      "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
@@ -2286,12 +2372,12 @@
     {
       "url": "/news/minoxidil/",
       "title": "Noticias sobre Minoxidil",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "Noticias sobre hipertensión arterial pulmonar (pulmonary arterial hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/misoprostol/": [
@@ -2363,12 +2449,12 @@
     {
       "url": "/news/moxonidine/",
       "title": "Noticias sobre Moxonidine",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/alopecia/",
@@ -2409,12 +2495,12 @@
     {
       "url": "/news/naftidrofuryl/",
       "title": "Noticias sobre Naftidrofuryl",
-      "count": 29
+      "count": 35
     },
     {
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
-      "count": 29
+      "count": 35
     }
   ],
   "/drugs/naphazoline/": [
@@ -2467,24 +2553,29 @@
     {
       "url": "/news/niraparib/",
       "title": "Noticias sobre Niraparib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pre-malignant-neoplasm/",
       "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/nitrendipine/": [
     {
       "url": "/news/nitrendipine/",
       "title": "Noticias sobre Nitrendipine",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 13
+      "count": 17
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2568,12 +2659,17 @@
     {
       "url": "/news/olmesartan/",
       "title": "Noticias sobre Olmesartan",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
       "count": 6
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2691,7 +2787,12 @@
     {
       "url": "/news/parecoxib/",
       "title": "Noticias sobre Parecoxib",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2809,12 +2910,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Noticias sobre Pioglitazone",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Noticias sobre diabetes (diabetes mellitus)",
-      "count": 15
+      "count": 17
     }
   ],
   "/drugs/pitolisant/": [
@@ -2891,6 +2992,11 @@
     {
       "url": "/news/prasugrel/",
       "title": "Noticias sobre Prasugrel",
+      "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
@@ -3002,12 +3108,12 @@
     {
       "url": "/news/procyclidine/",
       "title": "Noticias sobre Procyclidine",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3043,12 +3149,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/reboxetine/": [
@@ -3176,6 +3282,18 @@
       "count": 5
     }
   ],
+  "/drugs/rivaroxaban/": [
+    {
+      "url": "/news/rivaroxaban/",
+      "title": "Noticias sobre Rivaroxaban",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
+      "count": 1
+    }
+  ],
   "/drugs/rivastigmine/": [
     {
       "url": "/news/rivastigmine/",
@@ -3238,6 +3356,11 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Noticias sobre Roxithromycin",
+      "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
@@ -3255,12 +3378,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/salbutamol/": [
@@ -3291,7 +3414,12 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Noticias sobre Selpercatinib",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3315,7 +3443,12 @@
     {
       "url": "/news/siponimod/",
       "title": "Noticias sobre Siponimod",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3402,12 +3535,12 @@
     {
       "url": "/news/sulthiame/",
       "title": "Noticias sobre Sulthiame",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/anaphylaxis/",
@@ -3460,12 +3593,12 @@
     {
       "url": "/news/tagraxofusp/",
       "title": "Noticias sobre Tagraxofusp",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pre-malignant-neoplasm/",
       "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/talc/": [
@@ -3525,12 +3658,12 @@
     {
       "url": "/news/temoporfin/",
       "title": "Noticias sobre Temoporfin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pre-malignant-neoplasm/",
       "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tenoxicam/": [
@@ -3595,24 +3728,29 @@
     {
       "url": "/news/terlipressin/",
       "title": "Noticias sobre Terlipressin",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 11
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
     }
   ],
   "/drugs/tetracaine/": [
     {
       "url": "/news/tetracaine/",
       "title": "Noticias sobre Tetracaine",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/tezacaftor/": [
@@ -3660,12 +3798,12 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Noticias sobre Ticagrelor",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/ischemic-disease/",
       "title": "Noticias sobre isquemia (ischemic disease)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tildrakizumab/": [
@@ -3725,12 +3863,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Noticias sobre Tolcapone",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/tolvaptan/": [
@@ -3749,12 +3887,12 @@
     {
       "url": "/news/trabectedin/",
       "title": "Noticias sobre Trabectedin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "Noticias sobre cáncer de ovario (ovarian cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tramazoline/": [
@@ -3807,29 +3945,29 @@
     {
       "url": "/news/treprostinil/",
       "title": "Noticias sobre Treprostinil",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "Noticias sobre hipertensión arterial pulmonar (pulmonary arterial hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tropicamide/": [
     {
       "url": "/news/tropicamide/",
       "title": "Noticias sobre Tropicamide",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/urofollitropin/": [

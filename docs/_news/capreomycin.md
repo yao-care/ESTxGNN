@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Capreomycin?">
-<strong>Capreomycin</strong> tiene actualmente <strong>14 noticias</strong> y 9 indicaciones predichas.
+<strong>Capreomycin</strong> tiene actualmente <strong>15 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Capreomycin con las 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido a la automedicación.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gota</span> <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
+
+---
 
 ### [El meningococo que llevó a un niño a ser dragón - El Comercio](https://news.google.com/rss/articles/CBMijgFBVV95cUxONkwxNDBacS1VZFI0WjlMcjBzeGd3Mk10RkRydzk0TDBaZlpiZmd2RWNLWE1vakpqVVNKSU41TkMxQXctdVloWHpXaS1DS1QzRFBSQjNwY3pYUnBwTnVBUnJsU21qZUNBWUVfN1VCWXhva3UyX1dqbERqc3ZQdDVFUVpwYmlFUzItSW9kb3Vn0gGTAUFVX3lxTE5zXzdNZVJmR0hSTVF2YmUxT0NfYll0N3ZTUkNLQ3ZXQ2tranZ5bHZLMVplcEEyRHNPRHRseDM1cWJuSFlGSDN0RFlRSU4xT3Q4alc1UkJmdTVzcXRMVVoyS2toVXBha0tWcDRpOGhUQjVlcWtsaDd1Ty1reElQaEk0VTc4eUpiRVdRTGJha0N6THlFSQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flecainide?">
-<strong>Flecainide</strong> tiene actualmente <strong>29 noticias</strong> y 9 indicaciones predichas.
+<strong>Flecainide</strong> tiene actualmente <strong>35 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ Esta página combina las indicaciones predichas por IA para Flecainide con las �
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (35)
+
+### [El plan consiste en apoyar a 150 hospitales de base para que estandaricen sus unidades de atención a pacientes con ictus.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTBpM3NQMld2WHdjcHBiSENJVjdMMnVLMHNiSnJwVXNaQ1FPMWFjNmNGdnVPUE84Z2xPMVUxZ2FUMFRsYm1GcGZNLVZ1encwakVoMlFCVjlnTXlybkhZckRQZUoxWm1fUExlSXM1cTFqMHloX0ptdzFteU90aWJ5T1Z3R3RHMEJlT3l2VTJZa2RJTHhfSEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTBpM3NQMld2WHdjcHBiSENJVjdMMnVLMHNiSnJwVXNaQ1FPMWFjNmNGdnVPUE84Z2xPMVUxZ2FUMFRsYm1GcGZNLVZ1encwakVoMlFCVjlnTXlybkhZckRQZUoxWm1fUExlSXM1cTFqMHloX0ptdzFteU90aWJ5T1Z3R3RHMEJlT3l2VTJZa2RJTHhfSEE?oc=5)
+
+---
+
+### [ChatGPT alerta de un posible ictus a un hombre mientras le ayuda a reparar su PC - Fanáticos del Hardware](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUN1d210blBPZDVpSWVsNFN0ZlQyV3pZSjV4TVcyY0ptWW4ySl9UNC1FR2xvZVdHYk9vM1J5aTFmbFllNmEyajBUTlJqSEdpWF93ZlVEMVBtTGFHS2h5bEF4NVRfYnBsTUtBMWhMSS1kcFJGVmlXNFdSTW16NXFCQ3diUnZfdE04Nl9xTGN5S1UyV0IyTXlGanAtaGRadm4tMkdGSmtueDdnRS1JUDJaZk9VRnU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Fanáticos del Hardware](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUN1d210blBPZDVpSWVsNFN0ZlQyV3pZSjV4TVcyY0ptWW4ySl9UNC1FR2xvZVdHYk9vM1J5aTFmbFllNmEyajBUTlJqSEdpWF93ZlVEMVBtTGFHS2h5bEF4NVRfYnBsTUtBMWhMSS1kcFJGVmlXNFdSTW16NXFCQ3diUnZfdE04Nl9xTGN5S1UyV0IyTXlGanAtaGRadm4tMkdGSmtueDdnRS1JUDJaZk9VRnU?oc=5)
+
+---
+
+### [EL ICTUS: UNA REALIDAD QUE NOS AFECTA A TODOS | Punto y Movimiento - Onda Capital](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxV1JGeGhiOTk3QjVPTm9fUXhDRUtjcml6Nm1JMFp3MGw4SzQzam1BTjdGUmJNR2RBT1JpWnZOWHZCYkNiNTdFZ0VlNEVlLVpi?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Onda Capital](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxV1JGeGhiOTk3QjVPTm9fUXhDRUtjcml6Nm1JMFp3MGw4SzQzam1BTjdGUmJNR2RBT1JpWnZOWHZCYkNiNTdFZ0VlNEVlLVpi?oc=5)
+
+---
+
+### [La hipertensión durante el embarazo duplica el riesgo de infarto e ictus en el futuro](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeTg3VVhhNXpUVTl2SkhYY09UeG9DMHU3d1J6UU85WTlsMGlienN0MGQ2RWZ4VmNlRko3c3IyYk5fVGd6UXREYV9GaDBqOENzNHFiYnlFVTJsTkNIbmtOV1BTMGo5eEpFN0x6MFdPa2tYUUl6cmJvTGVoTlFrajRWMVN6MG15UTVQRkFGS29nbWM3QmwtVTAydDA5ZkMwcTdsU0pLTG4xVTVNS05veWlrSm00NjV6VEhWVmFDTjA1WU5kdHJlQkxYQmNZdE12MW9mbDZPUHAwNDJqR1pfQmZCMzUyMWtiOUHSAecBQVVfeXFMTVhPVXlJNGdocnJlUUVZQk15Xzg3MzlZZlFaWUZrSy0xaVBTY2I3Yk5rVVhNVWZoc3JROXJPVVJod2ZBdFpCZ2ROdDNaNTBCbmVjdHZicUJmTk44MDZNM3FSdlBCV285amlUcnNXbWhGQjg2VnBTbDlqU1Z6TTlBbGwwdFRTVF9QVDUyQVUtLWZRdXlkMGFGRWdXZW14elU3Q3BUTGo5NWplY0hDbHRFajI0ckdldEFCbXd3OGk1NDNkSzluNldlSExJMTR6bmdaaFhqYk80N2xueG1ENWR6UVlzQy1RM1Rr?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Atresmedia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeTg3VVhhNXpUVTl2SkhYY09UeG9DMHU3d1J6UU85WTlsMGlienN0MGQ2RWZ4VmNlRko3c3IyYk5fVGd6UXREYV9GaDBqOENzNHFiYnlFVTJsTkNIbmtOV1BTMGo5eEpFN0x6MFdPa2tYUUl6cmJvTGVoTlFrajRWMVN6MG15UTVQRkFGS29nbWM3QmwtVTAydDA5ZkMwcTdsU0pLTG4xVTVNS05veWlrSm00NjV6VEhWVmFDTjA1WU5kdHJlQkxYQmNZdE12MW9mbDZPUHAwNDJqR1pfQmZCMzUyMWtiOUHSAecBQVVfeXFMTVhPVXlJNGdocnJlUUVZQk15Xzg3MzlZZlFaWUZrSy0xaVBTY2I3Yk5rVVhNVWZoc3JROXJPVVJod2ZBdFpCZ2ROdDNaNTBCbmVjdHZicUJmTk44MDZNM3FSdlBCV285amlUcnNXbWhGQjg2VnBTbDlqU1Z6TTlBbGwwdFRTVF9QVDUyQVUtLWZRdXlkMGFGRWdXZW14elU3Q3BUTGo5NWplY0hDbHRFajI0ckdldEFCbXd3OGk1NDNkSzluNldlSExJMTR6bmdaaFhqYk80N2xueG1ENWR6UVlzQy1RM1Rr?oc=5)
+
+---
+
+### [Pepe Mel despierta de la sedación y da un paso importante en su recuperación tras sufrir un ictus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdUozODlEVFQzNzNiajB6c1NaelZGT0ZrUUJGWUJXMkFjc1c3MkQwTjZNWXZCVmVQZkxxcFlITklja2Rxa1Roc2pVOFllcGYwSVlyaXMteHFpcXd1aGdiX2Y2alpNQ19ZZndHd3l3Rjl6LVY0ZmxHM3dEajkxUkdfX3h2dVRwcDFFSGJMNFdPTjVROE9wQlA3UndvNzd5ZXFyUHdZc1h4YkE0ZktUZzlESEVJLWlMMXRCeWtuSlhoM1ZBQk5uUF9TZjBTMkNLal8zMmlueA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdUozODlEVFQzNzNiajB6c1NaelZGT0ZrUUJGWUJXMkFjc1c3MkQwTjZNWXZCVmVQZkxxcFlITklja2Rxa1Roc2pVOFllcGYwSVlyaXMteHFpcXd1aGdiX2Y2alpNQ19ZZndHd3l3Rjl6LVY0ZmxHM3dEajkxUkdfX3h2dVRwcDFFSGJMNFdPTjVROE9wQlA3UndvNzd5ZXFyUHdZc1h4YkE0ZktUZzlESEVJLWlMMXRCeWtuSlhoM1ZBQk5uUF9TZjBTMkNLal8zMmlueA?oc=5)
+
+---
+
+### [ChatGPT detecta posibles señales de un ictus en un chat](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUjFrYko3MnlNLS1BV1ZfZmg1dTN6NnYyblQ3WXNldHh1aC1WY3Ziakl0VS1RRnVzemJVSDZUeWdRRzVacVE1akhxdjNoQ19rcDBsVlZJaHRWUTZEV29naWZLLUV4WTV0LTV5MTQ0OTRDd3Z5anJkX0ttalNhVWJ0c3FMM3VyLThrZWdDVHRFNUZ5Q0xvMF8zNHZVNUJHSjFiZTNZR2VDeHRUMTJXUHMtUzRmVzVsNTNsaVY4eXFB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUjFrYko3MnlNLS1BV1ZfZmg1dTN6NnYyblQ3WXNldHh1aC1WY3Ziakl0VS1RRnVzemJVSDZUeWdRRzVacVE1akhxdjNoQ19rcDBsVlZJaHRWUTZEV29naWZLLUV4WTV0LTV5MTQ0OTRDd3Z5anJkX0ttalNhVWJ0c3FMM3VyLThrZWdDVHRFNUZ5Q0xvMF8zNHZVNUJHSjFiZTNZR2VDeHRUMTJXUHMtUzRmVzVsNTNsaVY4eXFB?oc=5)
+
+---
 
 ### [Indemnizan con 820.000 euros a un paciente que quedó con graves secuelas al no detectarle un ictus - Las Provincias](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGZrQjZ1Tmt4QlZya0dYRWItQklaMXdTU3lUc2RpNjZ6TWt3MmdQT0hBdE8wdncwT2xHdWpURVhKZWluZHgwRFo0MDNFZFZieHZHTkVEOVlFTllWQ0t1TDJ0ODVzVGNWT2Z6cW4yMlozNEkyTnJKRGZGWTZGeHViMWlrTGVycVdTbjNMMUI3djhoYW80bVhaOTRyaHNmRjFiR0x5bm9wcGFSVl9mT1NHeF9MRnBBLUXSAbwBQVVfeXFMTlVidy03VjBva0V3S1F4MUQzZXpSS2VVc3RKRkhhWDZCd2VQU3JEYlJnVmZUOXNDX055RFdxQkpVcWhHalJ2X1lId0J6NVZRcWlsRVlBa0V0QzllZzJlSFhzTGR6WGdydHFWejAydEpXZXBQalZBLTJ2YS1WQUdralA3a01ydGtibjVWY1J2VmFnV25KTWNPZWFlRmlzUHdBbC15eUk1QVdLTjdJa1hXWmVHMHJ0WEpZTW4yeW8?oc=5)
 

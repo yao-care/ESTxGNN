@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pioglitazone. 9 indicaciones predichas."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>15 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>17 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (17)
+
+### [Diabetes y riesgo cardiovascular: 6 mensajes clave de la ADA 2026](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
+
+---
+
+### [Rosiglitazona: ¿por qué la ANMAT retiró del mercado este medicamento para la diabetes?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSnpRMjVkSmlRTXRadUVDTnB0ZUNEci13X0tZblJDWkVJMGtnUlRsTWRRRHFKbVRsX2twZXltcmV0eWZ2dk0xcWtwOEVrc183WTY0bUUxOEZROWhiRWktYmRMNTF6LU96NXZNWkV4ZURobVIxRzgzZHMtQUtLck1DVnU0YUVVUEdpTkxjMTRNeHN1a3FPVU1BZHhFX3lNM0pJRFVOaks2YVJMeVU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSnpRMjVkSmlRTXRadUVDTnB0ZUNEci13X0tZblJDWkVJMGtnUlRsTWRRRHFKbVRsX2twZXltcmV0eWZ2dk0xcWtwOEVrc183WTY0bUUxOEZROWhiRWktYmRMNTF6LU96NXZNWkV4ZURobVIxRzgzZHMtQUtLck1DVnU0YUVVUEdpTkxjMTRNeHN1a3FPVU1BZHhFX3lNM0pJRFVOaks2YVJMeVU?oc=5)
+
+---
 
 ### [ANMAT prohibió un aerosol deportivo y un medicamento para la diabetes](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjVZZUVpLUF4RXl3c0NONjJwWjZxcU5IOHp5U3dzeEs1N2FMRDJsSnI3UGdKeU42bFdCdjQ4emFWZ3hDeUJxR19jUmMzcjNxVW9qZWdQYy1XS2pRVjctaS1wWnNmWWIzWHJmdU1wS3ZVSjZjSFU5cVFDV19mbXcyazJPMm5wTGIxcGlJQVVBb0NGM0lFWmJxY2xCSjRNQWFLUWxNQzdwd3hwblRRb3RDNE9md2hzZ1RsdVE?oc=5)
 
