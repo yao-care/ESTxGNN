@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amikacin. 10 indicaciones predichas."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amikacin?">
-<strong>Amikacin</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Amikacin</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Amikacin con las úl
 <li>fiebre paratifoidea (paratyphoid fever)</li>
 <li>Esclerodermia difusa (diffuse scleroderma)</li>
 <li>Queratoconjuntivitis epitelial punctata (punctate epithelial keratoconjunctivitis)</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 fiebre tifoidea</span></li>
 <li>Epiglotitis (epiglottitis)</li>
 <li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonelosis</span></li>
 <li>Analbuminemia congénita (congenital analbuminemia)</li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Amikacin con las úl
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Aumento de casos de fiebre tifoidea en Filipinas - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">fiebre tifoidea</span>
+
+<span class="news-basis">Relación: “fiebre tifoidea” → indicación predicha «typhoid fever» (L5)</span>
+
+Fuente: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5)
+
+---
 
 ### [Salta notificó 36 casos de salmonelosis y 32 corresponden al departamento Capital - El Vocero - El Vocero](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5)
 

@@ -150,12 +150,17 @@
     {
       "url": "/news/amikacin/",
       "title": "Noticias sobre Amikacin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonelosis (salmonellosis)",
       "count": 2
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "Noticias sobre fiebre tifoidea (typhoid fever)",
+      "count": 1
     }
   ],
   "/drugs/amiodarone/": [
@@ -210,12 +215,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Noticias sobre Apomorphine",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/aprepitant/": [
@@ -437,12 +442,12 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Noticias sobre Bromocriptine",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/brotizolam/": [
@@ -1781,7 +1786,7 @@
     {
       "url": "/news/imipenem/",
       "title": "Noticias sobre Imipenem",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sinusitis/",
@@ -1792,6 +1797,11 @@
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonelosis (salmonellosis)",
       "count": 2
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "Noticias sobre fiebre tifoidea (typhoid fever)",
+      "count": 1
     }
   ],
   "/drugs/imipramine/": [
@@ -2975,7 +2985,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Noticias sobre Pramipexole",
-      "count": 18
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2985,7 +2995,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/prasugrel/": [
@@ -3274,12 +3284,12 @@
     {
       "url": "/news/risperidone/",
       "title": "Noticias sobre Risperidone",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -3310,7 +3320,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Noticias sobre Ropinirole",
-      "count": 18
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3320,14 +3330,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Noticias sobre Rotigotine",
-      "count": 18
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3337,7 +3347,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/roxadustat/": [
@@ -3402,12 +3412,12 @@
     {
       "url": "/news/selegiline/",
       "title": "Noticias sobre Selegiline",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/selpercatinib/": [
@@ -4008,12 +4018,17 @@
     {
       "url": "/news/vancomycin/",
       "title": "Noticias sobre Vancomycin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonelosis (salmonellosis)",
       "count": 2
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "Noticias sobre fiebre tifoidea (typhoid fever)",
+      "count": 1
     }
   ],
   "/drugs/vandetanib/": [

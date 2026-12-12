@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre esquizofrenia (schizophrenia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre esquizofrenia (schizophrenia). 5 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre esquizofrenia (schizophrenia). 11 noticias, 7 medicamentos relacionados."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre esquizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>5 noticias</strong> y 7 medicamentos relacionados.
+<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>11 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,55 @@ Esta página reúne las últimas noticias de salud sobre «esquizofrenia» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (11)
+
+### [Paquet de troubles llega a Quebec con el retrato de un adolescente y la esquizofrenia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhKbWZheHVWZ1hLVUdKdlJGd1ZjVS0ya0t6anBCQVVESDZ5SGZWS24tc25qTDQ1VUhyRVVMOWNRcG9qTUVZSGFOX0lhSXNWajAzUUNoVDduYTRFLUVtd0ZXdGtpTjY3MjhZQ3h3cHJvU202djM2NGozS3psbDVQTXpkOVBfRU5QbGdCMzRqV3RULUF2cnJaTWJORWNyaVgyaHQ0ZGVOZlZHR085cHc?oc=5)
+
+2026-12-12
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhKbWZheHVWZ1hLVUdKdlJGd1ZjVS0ya0t6anBCQVVESDZ5SGZWS24tc25qTDQ1VUhyRVVMOWNRcG9qTUVZSGFOX0lhSXNWajAzUUNoVDduYTRFLUVtd0ZXdGtpTjY3MjhZQ3h3cHJvU202djM2NGozS3psbDVQTXpkOVBfRU5QbGdCMzRqV3RULUF2cnJaTWJORWNyaVgyaHQ0ZGVOZlZHR085cHc?oc=5)
+
+---
+
+### [Llevaba más de un año sin saber dónde estaba su hermano con esquizofrenia y un giro inesperado del destino los reunió - El Comercio Perú](https://news.google.com/rss/articles/CBMikAJBVV95cUxOS21hNEprZUhEeDZMWEZfNzdrWkl2U3hETHVWYUdCd1VNMXpKQ3dMY2RjLURRRmdKTi1QMHZqYzFneU5QcTZUd2ZWbGYwQWJDQ1VrdXE3UnJ6eVFEU3E4WHdodWcxYVdLdENQQVRpdE83d1BDYXg0aXRKS3cxYi1MM2dwZUJiXzVxVjJhVGlLMDNvWjhDSkdyU3MtQmF4eDY0V2ctdjdWTGQ3QnNEVVZxU1hQX3M2VTZOdGZteWl6SjlCUGcxQTYzUnVOOTJwaXRLd2tDWFk3SGlTUFdhSERPVGtPU3dqQTAwR19XTV90NHNiQlNiQVRzN001RmNCN3p4YVc1UngyX0JGd0RGaUF3Tg?oc=5)
+
+2026-12-11
+
+Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMikAJBVV95cUxOS21hNEprZUhEeDZMWEZfNzdrWkl2U3hETHVWYUdCd1VNMXpKQ3dMY2RjLURRRmdKTi1QMHZqYzFneU5QcTZUd2ZWbGYwQWJDQ1VrdXE3UnJ6eVFEU3E4WHdodWcxYVdLdENQQVRpdE83d1BDYXg0aXRKS3cxYi1MM2dwZUJiXzVxVjJhVGlLMDNvWjhDSkdyU3MtQmF4eDY0V2ctdjdWTGQ3QnNEVVZxU1hQX3M2VTZOdGZteWl6SjlCUGcxQTYzUnVOOTJwaXRLd2tDWFk3SGlTUFdhSERPVGtPU3dqQTAwR19XTV90NHNiQlNiQVRzN001RmNCN3p4YVc1UngyX0JGd0RGaUF3Tg?oc=5)
+
+---
+
+### [Descubren gen neandertal que protege contra la esquizofrenia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFZCV2szeTFPRGxYa3QxNFVZWVd6SXZxZWd0OVVaNldSN1hDblpaeHVEYW1xRXpsNmNrSzdNZlE4cUJXdmU2a1lJOFZUa0JnZXlKOWVNMzRVTkFsSVNGYjlPV3ZrODhNSk1BTXpBZHQxWnFYRTI4ajNNT0ZyekRGT3VqSTVZcTBtenNUTl9US0s4NU9HUW9lUWJUaUF3cXhKaHVtUzRTazZHcHVrZ2c?oc=5)
+
+2026-12-11
+
+Fuente: [www.adn40.mx](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFZCV2szeTFPRGxYa3QxNFVZWVd6SXZxZWd0OVVaNldSN1hDblpaeHVEYW1xRXpsNmNrSzdNZlE4cUJXdmU2a1lJOFZUa0JnZXlKOWVNMzRVTkFsSVNGYjlPV3ZrODhNSk1BTXpBZHQxWnFYRTI4ajNNT0ZyekRGT3VqSTVZcTBtenNUTl9US0s4NU9HUW9lUWJUaUF3cXhKaHVtUzRTazZHcHVrZ2c?oc=5)
+
+---
+
+### [Hombre sordo y diagnosticado con esquizofrenia asesinó a puñaladas a su pareja, también sorda, en Miranda - El Aragueño](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGxZMlJTZVlMTXItaVZoa3hnRmd5eW41NDZ3SG54cjRCRWpvV2hCSjBFUEI5SUZ1TkQxUFF0Rm5kcWEtVm5qZTMyVTRHY3pkREFLMVRMejZPVGtuWmJnOGh3U1VJdkxtcUFydHpQUlctaW00WUpJSFNJNUVCSlRlSElxbHl6aFVvWDJSY3RDczNld0V5VHVReWVNbzFzOW9BQ1lZUXczdVVlRUJpcXpjZjgxczRYdVBaVWhZY0hEOFFIMEhKQlBpSTFB?oc=5)
+
+2026-12-11
+
+Fuente: [El Aragueño](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGxZMlJTZVlMTXItaVZoa3hnRmd5eW41NDZ3SG54cjRCRWpvV2hCSjBFUEI5SUZ1TkQxUFF0Rm5kcWEtVm5qZTMyVTRHY3pkREFLMVRMejZPVGtuWmJnOGh3U1VJdkxtcUFydHpQUlctaW00WUpJSFNJNUVCSlRlSElxbHl6aFVvWDJSY3RDczNld0V5VHVReWVNbzFzOW9BQ1lZUXczdVVlRUJpcXpjZjgxczRYdVBaVWhZY0hEOFFIMEhKQlBpSTFB?oc=5)
+
+---
+
+### [Herencia neandertal: un gen que reduciría un 10 % el riesgo de sufrir esquizofrenia - Andalucía Información](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQnFHMmZjeHlNTVdtNTdNNV9MZEg5cHhtOFB6Nzl5WnlsMkwtRlNKaUFJNFg1ZEdvLUJmcWU2RV9UajVqeFhJU3RhanBiZDJPZVZKT01KMVNYaUdTZUJacl9NYjloN1EyV2FydFdLLXNBTmRvbmZjakY4dXBseE5BT3E1MVFZLXc1UlJLa0N5X3M1NTljUHUwbDVSNE5XMFJRQS1NS1FzT1UtZDk5aEtNR3NxUk9ud3pnUTVoUEhmTzJWOE51UVZ6WHlTcG9GUURncjBXVTRRYlbSAd4BQVVfeXFMTU5XMEZfTWVlUWxfNmhCQnJ3cWRSV0RxeEpxTDNOaFdVMEFHS1paRXBwNFFwN2ZwT05tT3NiX1Z2SkdkQWxFaE8wVEtCVFl6UXJMSDNmR1QyRmxPeFV4TXp1Mm9Oc2ZnQWlMdzczaE9UdV9LYTEzV2pGQXNpdUgzaWFteUh1MlcwaEtaOW81RUFPb0t0OWYzdVJMWWRXbktnV2NGWDFUaFNQLUJqTElpX3kxZUVPSHNJR0daQ0RaMDRqSm1uSmJfYlBKbXZ0bTgtUkk4T2FlelN6VUFXLWF3?oc=5)
+
+2026-12-11
+
+Fuente: [Andalucía Información](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQnFHMmZjeHlNTVdtNTdNNV9MZEg5cHhtOFB6Nzl5WnlsMkwtRlNKaUFJNFg1ZEdvLUJmcWU2RV9UajVqeFhJU3RhanBiZDJPZVZKT01KMVNYaUdTZUJacl9NYjloN1EyV2FydFdLLXNBTmRvbmZjakY4dXBseE5BT3E1MVFZLXc1UlJLa0N5X3M1NTljUHUwbDVSNE5XMFJRQS1NS1FzT1UtZDk5aEtNR3NxUk9ud3pnUTVoUEhmTzJWOE51UVZ6WHlTcG9GUURncjBXVTRRYlbSAd4BQVVfeXFMTU5XMEZfTWVlUWxfNmhCQnJ3cWRSV0RxeEpxTDNOaFdVMEFHS1paRXBwNFFwN2ZwT05tT3NiX1Z2SkdkQWxFaE8wVEtCVFl6UXJMSDNmR1QyRmxPeFV4TXp1Mm9Oc2ZnQWlMdzczaE9UdV9LYTEzV2pGQXNpdUgzaWFteUh1MlcwaEtaOW81RUFPb0t0OWYzdVJMWWRXbktnV2NGWDFUaFNQLUJqTElpX3kxZUVPSHNJR0daQ0RaMDRqSm1uSmJfYlBKbXZ0bTgtUkk4T2FlelN6VUFXLWF3?oc=5)
+
+---
+
+### [Genes y entorno en la esquizofrenia - Noticias de la Ciencia y la Tecnología](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHR3VGxXaGxUYVpsM3dvWi13enVZbkduaGU2OWZfRlpvVVdlTzRqc2NzbUg2dXN2X3owWUpnLXdUTy1lUEdYa2hMMWFvUURDb3pvYWJDSEFUNzJPUXVNOXV0dERGLTdJQkk1dGNLTVhVTUVMX1o5c29zRENlSHBpUExVWQ?oc=5)
+
+2026-12-11
+
+Fuente: [Noticias de la Ciencia y la Tecnología](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHR3VGxXaGxUYVpsM3dvWi13enVZbkduaGU2OWZfRlpvVVdlTzRqc2NzbUg2dXN2X3owWUpnLXdUTy1lUEdYa2hMMWFvUURDb3pvYWJDSEFUNzJPUXVNOXV0dERGLTdJQkk1dGNLTVhVTUVMX1o5c29zRENlSHBpUExVWQ?oc=5)
+
+---
 
 ### [Un estudio con escáneres cerebrales de 3.311 personas halla un patrón común en el TDAH, el autismo, el trastorno bipolar, la depresión mayor y la esquizofrenia - La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
 

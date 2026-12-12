@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rotigotine. 10 indicaciones predichas."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rotigotine?">
-<strong>Rotigotine</strong> tiene actualmente <strong>18 noticias</strong> y 10 indicaciones predichas.
+<strong>Rotigotine</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ Esta página combina las indicaciones predichas por IA para Rotigotine con las �
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (24)
+
+### [Paquet de troubles llega a Quebec con el retrato de un adolescente y la esquizofrenia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhKbWZheHVWZ1hLVUdKdlJGd1ZjVS0ya0t6anBCQVVESDZ5SGZWS24tc25qTDQ1VUhyRVVMOWNRcG9qTUVZSGFOX0lhSXNWajAzUUNoVDduYTRFLUVtd0ZXdGtpTjY3MjhZQ3h3cHJvU202djM2NGozS3psbDVQTXpkOVBfRU5QbGdCMzRqV3RULUF2cnJaTWJORWNyaVgyaHQ0ZGVOZlZHR085cHc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhKbWZheHVWZ1hLVUdKdlJGd1ZjVS0ya0t6anBCQVVESDZ5SGZWS24tc25qTDQ1VUhyRVVMOWNRcG9qTUVZSGFOX0lhSXNWajAzUUNoVDduYTRFLUVtd0ZXdGtpTjY3MjhZQ3h3cHJvU202djM2NGozS3psbDVQTXpkOVBfRU5QbGdCMzRqV3RULUF2cnJaTWJORWNyaVgyaHQ0ZGVOZlZHR085cHc?oc=5)
+
+---
+
+### [Llevaba más de un año sin saber dónde estaba su hermano con esquizofrenia y un giro inesperado del destino los reunió - El Comercio Perú](https://news.google.com/rss/articles/CBMikAJBVV95cUxOS21hNEprZUhEeDZMWEZfNzdrWkl2U3hETHVWYUdCd1VNMXpKQ3dMY2RjLURRRmdKTi1QMHZqYzFneU5QcTZUd2ZWbGYwQWJDQ1VrdXE3UnJ6eVFEU3E4WHdodWcxYVdLdENQQVRpdE83d1BDYXg0aXRKS3cxYi1MM2dwZUJiXzVxVjJhVGlLMDNvWjhDSkdyU3MtQmF4eDY0V2ctdjdWTGQ3QnNEVVZxU1hQX3M2VTZOdGZteWl6SjlCUGcxQTYzUnVOOTJwaXRLd2tDWFk3SGlTUFdhSERPVGtPU3dqQTAwR19XTV90NHNiQlNiQVRzN001RmNCN3p4YVc1UngyX0JGd0RGaUF3Tg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMikAJBVV95cUxOS21hNEprZUhEeDZMWEZfNzdrWkl2U3hETHVWYUdCd1VNMXpKQ3dMY2RjLURRRmdKTi1QMHZqYzFneU5QcTZUd2ZWbGYwQWJDQ1VrdXE3UnJ6eVFEU3E4WHdodWcxYVdLdENQQVRpdE83d1BDYXg0aXRKS3cxYi1MM2dwZUJiXzVxVjJhVGlLMDNvWjhDSkdyU3MtQmF4eDY0V2ctdjdWTGQ3QnNEVVZxU1hQX3M2VTZOdGZteWl6SjlCUGcxQTYzUnVOOTJwaXRLd2tDWFk3SGlTUFdhSERPVGtPU3dqQTAwR19XTV90NHNiQlNiQVRzN001RmNCN3p4YVc1UngyX0JGd0RGaUF3Tg?oc=5)
+
+---
+
+### [Descubren gen neandertal que protege contra la esquizofrenia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFZCV2szeTFPRGxYa3QxNFVZWVd6SXZxZWd0OVVaNldSN1hDblpaeHVEYW1xRXpsNmNrSzdNZlE4cUJXdmU2a1lJOFZUa0JnZXlKOWVNMzRVTkFsSVNGYjlPV3ZrODhNSk1BTXpBZHQxWnFYRTI4ajNNT0ZyekRGT3VqSTVZcTBtenNUTl9US0s4NU9HUW9lUWJUaUF3cXhKaHVtUzRTazZHcHVrZ2c?oc=5)
+
+2026-12-11 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [www.adn40.mx](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFZCV2szeTFPRGxYa3QxNFVZWVd6SXZxZWd0OVVaNldSN1hDblpaeHVEYW1xRXpsNmNrSzdNZlE4cUJXdmU2a1lJOFZUa0JnZXlKOWVNMzRVTkFsSVNGYjlPV3ZrODhNSk1BTXpBZHQxWnFYRTI4ajNNT0ZyekRGT3VqSTVZcTBtenNUTl9US0s4NU9HUW9lUWJUaUF3cXhKaHVtUzRTazZHcHVrZ2c?oc=5)
+
+---
+
+### [Hombre sordo y diagnosticado con esquizofrenia asesinó a puñaladas a su pareja, también sorda, en Miranda - El Aragueño](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGxZMlJTZVlMTXItaVZoa3hnRmd5eW41NDZ3SG54cjRCRWpvV2hCSjBFUEI5SUZ1TkQxUFF0Rm5kcWEtVm5qZTMyVTRHY3pkREFLMVRMejZPVGtuWmJnOGh3U1VJdkxtcUFydHpQUlctaW00WUpJSFNJNUVCSlRlSElxbHl6aFVvWDJSY3RDczNld0V5VHVReWVNbzFzOW9BQ1lZUXczdVVlRUJpcXpjZjgxczRYdVBaVWhZY0hEOFFIMEhKQlBpSTFB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Aragueño](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGxZMlJTZVlMTXItaVZoa3hnRmd5eW41NDZ3SG54cjRCRWpvV2hCSjBFUEI5SUZ1TkQxUFF0Rm5kcWEtVm5qZTMyVTRHY3pkREFLMVRMejZPVGtuWmJnOGh3U1VJdkxtcUFydHpQUlctaW00WUpJSFNJNUVCSlRlSElxbHl6aFVvWDJSY3RDczNld0V5VHVReWVNbzFzOW9BQ1lZUXczdVVlRUJpcXpjZjgxczRYdVBaVWhZY0hEOFFIMEhKQlBpSTFB?oc=5)
+
+---
+
+### [Herencia neandertal: un gen que reduciría un 10 % el riesgo de sufrir esquizofrenia - Andalucía Información](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQnFHMmZjeHlNTVdtNTdNNV9MZEg5cHhtOFB6Nzl5WnlsMkwtRlNKaUFJNFg1ZEdvLUJmcWU2RV9UajVqeFhJU3RhanBiZDJPZVZKT01KMVNYaUdTZUJacl9NYjloN1EyV2FydFdLLXNBTmRvbmZjakY4dXBseE5BT3E1MVFZLXc1UlJLa0N5X3M1NTljUHUwbDVSNE5XMFJRQS1NS1FzT1UtZDk5aEtNR3NxUk9ud3pnUTVoUEhmTzJWOE51UVZ6WHlTcG9GUURncjBXVTRRYlbSAd4BQVVfeXFMTU5XMEZfTWVlUWxfNmhCQnJ3cWRSV0RxeEpxTDNOaFdVMEFHS1paRXBwNFFwN2ZwT05tT3NiX1Z2SkdkQWxFaE8wVEtCVFl6UXJMSDNmR1QyRmxPeFV4TXp1Mm9Oc2ZnQWlMdzczaE9UdV9LYTEzV2pGQXNpdUgzaWFteUh1MlcwaEtaOW81RUFPb0t0OWYzdVJMWWRXbktnV2NGWDFUaFNQLUJqTElpX3kxZUVPSHNJR0daQ0RaMDRqSm1uSmJfYlBKbXZ0bTgtUkk4T2FlelN6VUFXLWF3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Andalucía Información](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQnFHMmZjeHlNTVdtNTdNNV9MZEg5cHhtOFB6Nzl5WnlsMkwtRlNKaUFJNFg1ZEdvLUJmcWU2RV9UajVqeFhJU3RhanBiZDJPZVZKT01KMVNYaUdTZUJacl9NYjloN1EyV2FydFdLLXNBTmRvbmZjakY4dXBseE5BT3E1MVFZLXc1UlJLa0N5X3M1NTljUHUwbDVSNE5XMFJRQS1NS1FzT1UtZDk5aEtNR3NxUk9ud3pnUTVoUEhmTzJWOE51UVZ6WHlTcG9GUURncjBXVTRRYlbSAd4BQVVfeXFMTU5XMEZfTWVlUWxfNmhCQnJ3cWRSV0RxeEpxTDNOaFdVMEFHS1paRXBwNFFwN2ZwT05tT3NiX1Z2SkdkQWxFaE8wVEtCVFl6UXJMSDNmR1QyRmxPeFV4TXp1Mm9Oc2ZnQWlMdzczaE9UdV9LYTEzV2pGQXNpdUgzaWFteUh1MlcwaEtaOW81RUFPb0t0OWYzdVJMWWRXbktnV2NGWDFUaFNQLUJqTElpX3kxZUVPSHNJR0daQ0RaMDRqSm1uSmJfYlBKbXZ0bTgtUkk4T2FlelN6VUFXLWF3?oc=5)
+
+---
+
+### [Genes y entorno en la esquizofrenia - Noticias de la Ciencia y la Tecnología](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHR3VGxXaGxUYVpsM3dvWi13enVZbkduaGU2OWZfRlpvVVdlTzRqc2NzbUg2dXN2X3owWUpnLXdUTy1lUEdYa2hMMWFvUURDb3pvYWJDSEFUNzJPUXVNOXV0dERGLTdJQkk1dGNLTVhVTUVMX1o5c29zRENlSHBpUExVWQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Noticias de la Ciencia y la Tecnología](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHR3VGxXaGxUYVpsM3dvWi13enVZbkduaGU2OWZfRlpvVVdlTzRqc2NzbUg2dXN2X3owWUpnLXdUTy1lUEdYa2hMMWFvUURDb3pvYWJDSEFUNzJPUXVNOXV0dERGLTdJQkk1dGNLTVhVTUVMX1o5c29zRENlSHBpUExVWQ?oc=5)
+
+---
 
 ### [El consumo de medicamentos para el TDAH en España se dispara tras la pandemia: cerca de duplicarse en sólo cinco años - El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFHSAfsBQVVfeXFMTjBSMk1uMlZfRmNEMjVVOHdFWGZvNnpEeE1mVGtvVUJHSU1FRTZYeFJZX0NYMERleHZQQnBNeFpmNFNacmdtb0M3UWdQZkpJRURpcm50OFR4TTh6M1BPamRiM2k0dGh5cEYzd0tqVDh6LTQ5U1BfN3ZVVGRhZ2hmeUZ6TzhiU0twLXQ0NEtCb3BGaV94Ym5KaDIxWFZ2ZmotNjBDU29fNmZmVkhhUFRhOHNSUXc3Q3RNZWNsOG9udTBXcmxWSkxNZGVvRVNxQ2pCR2oxWUozTWpFM3NjQVFBUXJPYUUxb0xkbUlOTXByc0JfUkxCcURJWHN1cXM?oc=5)
 
