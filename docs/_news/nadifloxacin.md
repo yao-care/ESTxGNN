@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nadifloxacin. 1 indicaciones predichas."
 permalink: /news/nadifloxacin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Nadifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nadifloxacin?">
-<strong>Nadifloxacin</strong> tiene actualmente <strong>19 noticias</strong> y 1 indicaciones predichas.
+<strong>Nadifloxacin</strong> tiene actualmente <strong>20 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Nadifloxacin con las
 <p><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (20)
+
+### [Eucerin® promueve una atención al acné que va más allá del cuidado de la piel - IM Farmacias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnZCRUZXX1RnaTNlMi10U1haR28xVUV6M21mZXRZUjVDWlljWkY4eGRPX2JYemVGR3ZYZl8zeUFJc00yVkhtZGRVYzc3Nk5OQkFDTkVjdzlid3Vpc3dNZ3FwajF1RWFUNm95RWdMWDFtMzNMa1VRRHkwRUZpbDc2ek9KVU56VTk3VVd5a2ZvbFBvazk0VklVNjhNN0wwNWRVUFRqTFhONWk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación original</span>
+
+Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnZCRUZXX1RnaTNlMi10U1haR28xVUV6M21mZXRZUjVDWlljWkY4eGRPX2JYemVGR3ZYZl8zeUFJc00yVkhtZGRVYzc3Nk5OQkFDTkVjdzlid3Vpc3dNZ3FwajF1RWFUNm95RWdMWDFtMzNMa1VRRHkwRUZpbDc2ek9KVU56VTk3VVd5a2ZvbFBvazk0VklVNjhNN0wwNWRVUFRqTFhONWk?oc=5)
+
+---
 
 ### [Trasladan en helicóptero a Cartagena a un viajero de 30 años enfermo de malaria - La Opinión de Murcia](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHcyS3ZFdUhnQS0zR1hhM1M5VVRTRVJLbzBnNXJodS1lV1Vkdm12U3FMdmpseGxsOEVfU1BnN001cm9XbDVhZUFXS09WWm83bzRyX08yWHlIb0Z1ckpHem5ZVTJ3bGNudXNlNzJKXzYyM0R1VmN3Uk52YWdpNGVDZWk0X0tCVFA1SzZNSElQNGNEeU1SMkR4TWM2a0hLMGFId09TTVYzWmtldzNLTFR5Q9IBtgFBVV95cUxNRFp3R2lCSFlCdU5tWW9lVEZIekdpQkxVTTV0UHpEczNPZ0djTF9NLTNuQ0U1Sl9LQ2VGX0NXZ3BRUXhlNWZYR1FIUEozdVVwbzJERU5DRUJ5TFRoSlU2UV9wMzczVEJmRWpQakQybHI4TzVBbjgyTEE3eTFvT3REVGIwOEV6OTl0c3lYYXpOWkxqbXE4NzVERkQyOElVZktXbkxjMVVTWjR4cUhjZ0kwMUtrclRldw?oc=5)
 

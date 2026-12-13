@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>10 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>14 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (14)
 
 ### [Diabetes y depresión: el cansancio de cuidarse cada día, cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
 
@@ -49,6 +49,36 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <span class="news-basis">Relación: “depresión” → indicación original</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
+
+---
+
+### [Isapre negó licencia a mujer con depresión posparto por estimar innecesario el reposo: deberán pagarle el beneficio - El Desconcierto](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdVVwemdyR2w5R2xXTVlhWWQ1UkptZEt5UWlCV0pMZHNNeld1aU9mVTFBanZHa2FURjZDdDFmeG5qWEg3UF9PRk1UZE1nMWN4aFlkMjdkZzFJMjBNVjAxRWZSOWhrbWJpQ1NZOVV3SGVZVEpWMWFZalozUXBYZXRkQmpwYUtINzVmQ2RnQl9INklaUzlXVUU3ZDFFeDhzaDF4ZDkxejFzU2xBMEtQQlo1elZnaEdxVWFaNDdzTzZtcVFqUGRMN1k5QUpndXJpM2hOWnRCdi1ybms1NTFDQVMtUDA5Y18?oc=5)
+
+2026-12-12 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [El Desconcierto](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdVVwemdyR2w5R2xXTVlhWWQ1UkptZEt5UWlCV0pMZHNNeld1aU9mVTFBanZHa2FURjZDdDFmeG5qWEg3UF9PRk1UZE1nMWN4aFlkMjdkZzFJMjBNVjAxRWZSOWhrbWJpQ1NZOVV3SGVZVEpWMWFZalozUXBYZXRkQmpwYUtINzVmQ2RnQl9INklaUzlXVUU3ZDFFeDhzaDF4ZDkxejFzU2xBMEtQQlo1elZnaEdxVWFaNDdzTzZtcVFqUGRMN1k5QUpndXJpM2hOWnRCdi1ybms1NTFDQVMtUDA5Y18?oc=5)
+
+---
+
+### [Salud mental: ansiedad, insomnio y depresión ya copan las consultas de Primaria y afectan a un tercio de la población](https://news.google.com/rss/articles/CBMie0FVX3lxTE1JZE91VzM1YTFlTXAtdzVMejFBX2NRZEVQZGcyY0R5OVB2Wl9oSWdyd0tiOWNVVTN0RlQwVFhIVUZTUEl4bmc3cG9HQ2dBcmxnRl94cDNqVGt5UXJPTnNuZUlRX08xcnFONjNmZ2wxNUlWdE43VVQwQmNaMA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [Qué.es](https://news.google.com/rss/articles/CBMie0FVX3lxTE1JZE91VzM1YTFlTXAtdzVMejFBX2NRZEVQZGcyY0R5OVB2Wl9oSWdyd0tiOWNVVTN0RlQwVFhIVUZTUEl4bmc3cG9HQ2dBcmxnRl94cDNqVGt5UXJPTnNuZUlRX08xcnFONjNmZ2wxNUlWdE43VVQwQmNaMA?oc=5)
+
+---
+
+### [Casi 1 de cada 5 adultos estadounidenses dice sufrir depresión: ¿sabe cómo reconocerla?](https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2VEZVhlZThBMUhucllMWTcyNHlNVEtGbE1KM2FldHVpUkZfbjRlVEpqeHB1WFNEZnFIQjNBbmpyX1ppSmhudHdHc1o5Q3Y2dlNlLVZBN1FfRlh6OURrNWI0VU5DRGhPRlVGd29YcGVFanI2Y0hwSzc1em11UEJrX0FNRS1tRlc1bE9QVVgzZWFiLXpIaUJzUG93MVlTRTZVTHdqd1cxS2Q4VFAyWnVzNXh2UWJBUW1FOXhtUEd4M1FoMGdH0gHfAUFVX3lxTE1qZUJOei1sUTJkU0dZMXdGZlNzS0pTNVBFWkhIRERRaGc1RnRSb1F0X21hVVJ5aHZFVjJBVDJaQmsybmRaZHhtdVFKM2pyN1lhUVZBaEN4Qm1yTW9PT1pna2l4Z0Y2NXYzTTNvSUlMYXpKeWlGUFJFb1RjNVNmcmQtRmFyZERQUU1GbWlMamRtcnZUdEtKTFVTM05xazcwRGFKenp3dlF4QnRDUHBDRmxtUXdPSUc3WUpha0ktUE85UkhkUlhGX0FmOEE1RkQ4d184MVR0TV9CZmRwdGpNdzQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2VEZVhlZThBMUhucllMWTcyNHlNVEtGbE1KM2FldHVpUkZfbjRlVEpqeHB1WFNEZnFIQjNBbmpyX1ppSmhudHdHc1o5Q3Y2dlNlLVZBN1FfRlh6OURrNWI0VU5DRGhPRlVGd29YcGVFanI2Y0hwSzc1em11UEJrX0FNRS1tRlc1bE9QVVgzZWFiLXpIaUJzUG93MVlTRTZVTHdqd1cxS2Q4VFAyWnVzNXh2UWJBUW1FOXhtUEd4M1FoMGdH0gHfAUFVX3lxTE1qZUJOei1sUTJkU0dZMXdGZlNzS0pTNVBFWkhIRERRaGc1RnRSb1F0X21hVVJ5aHZFVjJBVDJaQmsybmRaZHhtdVFKM2pyN1lhUVZBaEN4Qm1yTW9PT1pna2l4Z0Y2NXYzTTNvSUlMYXpKeWlGUFJFb1RjNVNmcmQtRmFyZERQUU1GbWlMamRtcnZUdEtKTFVTM05xazcwRGFKenp3dlF4QnRDUHBDRmxtUXdPSUc3WUpha0ktUE85UkhkUlhGX0FmOEE1RkQ4d184MVR0TV9CZmRwdGpNdzQ?oc=5)
 
 ---
 
@@ -69,6 +99,16 @@ Fuente: [Andalucía Información](https://news.google.com/rss/articles/CBMi4AFBV
 <span class="news-basis">Relación: “depresión” → indicación original</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbjdpdnBFSjdKQ21aaWhnRzNkeTlXak5sVXA2VmYtN0FWaEpCeFFsYW5uWm9QcUhKaWtTSXh1YThwbFQ5QS1LZ3M2WDNCVnJpOUVDZlN1c0F1aDd5OHVfcUtCdHhTSF9Tb0I5WFBzQUtjS0QwVkFEbG1XN0ttcVhqZlBSSWNHV1k1U0RveXJNMUt1MUl0UG9rZ243N2xDdzJnTGFzUHkzeTk0NnVXSTgyMWJXNi1sb0xrOWRUWE9vVG11cGdoRkIxbl9BUGFMODFqdzRwNFlBTFBTdnZ6OVlNT1hjZ3VlVHRpSzFzRVFtVG_SAYsCQVVfeXFMTnpzb0FEUDhDeno0QjJsNEwtczcxTWlNVkdwOXFBeE84Z3BhX0ZDUFFWb09veHpKWU85VEtjOEV2MW8xZ0R3Qk9CTlJjbHZOUlRYLWdFdnhmM2pHWkxHamNBMElhdnNzUzZ1VDNPZXdzZzZqWURoN2dFS2J1aVBlQUk0SWtPRTV5Z3d2Si1feEtwUjN5YWU1UUVOT0MwRVhqbFRuNDdqWFEwNnE0RzItVmgzZmw1Z0VXU2FfZUZxTkhlUkU0WmUxYzVkdTdFbG91UHVqRy1yZVpVckZxS2NtV1JRQ1V5Q1E0aTJPYms4a3JlNUZoMTJOdGViOEVVbXY5U3Y1Z2xZNE1fZXhv?oc=5)
+
+---
+
+### [La depresión también puede ser una enfermedad laboral: el precedente que fija la Corte Suprema - La FM](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmRmRjhsbkNpRHRnZFpUQUtfSm5Mc0t4OXNmS2JxcXZtckFzbE12c2FTLVo3bFpZeEtSZ3JhNDRRRHZFVWNKR2pYRmt2NUpkakRxYnFzM3hWWnVvZTdrSHFHay10cGpjWldrRy1oUVY3YVpxZENGVDRfcFVXR3FtWjZmSkNlZUlKc2NYaElOTE5fZWliVVRGLUI4NE5ZTURJM1hPOE9SS0l2eG5GUnlEMG9yd9IBswFBVV95cUxPLUZpN1pwRjRxaHpnMVh6OC1oMmx3cEdjbzVLYmpsaG16SF9iVlNXTDYyMkh3WC1tSksyem4yaFh5NjNsS3NPWFpvNXQxUHJUN2VkUXJjVVk5TWo3cVo4dXRyUUY0ZjQ0TjJjSmNsNC1ld00zeTFUOFhJaEo1S0ZmUGZ1ZEtpeGUwekQyLWRqUGFCWU9pcFpaRFd5QlUyUkNvczNUWVBkSDkwSzY0ZG1FLTluOA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [La FM](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmRmRjhsbkNpRHRnZFpUQUtfSm5Mc0t4OXNmS2JxcXZtckFzbE12c2FTLVo3bFpZeEtSZ3JhNDRRRHZFVWNKR2pYRmt2NUpkakRxYnFzM3hWWnVvZTdrSHFHay10cGpjWldrRy1oUVY3YVpxZENGVDRfcFVXR3FtWjZmSkNlZUlKc2NYaElOTE5fZWliVVRGLUI4NE5ZTURJM1hPOE9SS0l2eG5GUnlEMG9yd9IBswFBVV95cUxPLUZpN1pwRjRxaHpnMVh6OC1oMmx3cEdjbzVLYmpsaG16SF9iVlNXTDYyMkh3WC1tSksyem4yaFh5NjNsS3NPWFpvNXQxUHJUN2VkUXJjVVk5TWo3cVo4dXRyUUY0ZjQ0TjJjSmNsNC1ld00zeTFUOFhJaEo1S0ZmUGZ1ZEtpeGUwekQyLWRqUGFCWU9pcFpaRFd5QlUyUkNvczNUWVBkSDkwSzY0ZG1FLTluOA?oc=5)
 
 ---
 

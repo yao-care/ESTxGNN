@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Droperidol. 10 indicaciones predichas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Droperidol?">
-<strong>Droperidol</strong> tiene actualmente <strong>26 noticias</strong> y 10 indicaciones predichas.
+<strong>Droperidol</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Droperidol con las �
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (27)
 
 ### [Selección Colombia femenina sufrió duro golpe y Fifa reveló dolor de cabeza que le viene en Mundial](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaTBQOGt0UHYzQjRmWGhiY3ZWelJqb0I0Q2xHSUZjUUhyd3psWENnQ1JxWk80cldDOVBIcUFUbEZDREhUdHhYRzlsVmNNZEg3MXk0U01FbWtvNkVxazdrY01uWWxkUnVDTFlxMlpxY1ZoOEd5WDY0cW1aN1RQUXlVdnp6Qng1YTZqRk53Wll3YVVkWkxjV0tSdGhUOVBycVQ0NDNFSDR0dWd6bVY4VjFKLVBpQTFlcThYcEU00gHAAUFVX3lxTE1meFN6ci13cE5zS1U2QVNmdzN4M2F1RE5sX3Nod1NzaHp5elcyM0tiTkNGY2tjLXg5dkpaOE54TDRKbkFPUVo4Q0JoM2JOaTdOOHp6UFNOQjVnMEZGZERDVGJTOVRxN2x6ako0ZGZIZi1QYXdVYmFtbVBrRUVWYmVPMWFBUnZ2ZHpHbDZ3eFRDdXRRbmdhVnFnOGw2SzRIZF9EWUdJRGwyWEZEaE12UTMtY1lpVjkzZWYyX0tCTnlpdA?oc=5)
 
@@ -81,6 +81,16 @@ Fuente: [Diario Uno Santa Fe](https://news.google.com/rss/articles/CBMixAFBVV95c
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUdRSjlWLUkzTk4yaEZLZ0VXb1BPeWdybVd4alNndDVBVkhyVnpoeTB4N1dlS29lZWk4cVpOS1BmRzhhZ2p3VktUejBzSUJXX2xwTU5kSWduM2tZWWJXTmVZSmxTYmxxLUxnOEtDSy04LXhLemZMTmo5bV80d3VYWHdNejFOcWdyck9XX2FINzBzLWNEMnNDNE8wakUxSTRyblRhTWtpa0lwUGNyR1hsa2JqTVhaMjRmemYtbDlsTGNabHpnUnhNOEpZZUFyRDFENmF0YXNzRdIB-wFBVV95cUxQbHdjT0VBclVOaVdfLVkyQzFfRDhHdy1iQkhMS2VramhRdlJJa1NOTW43YmZPWVF0UGF3VGthMkVpTWhIc05ILWQ5c0VfdDlXNEJjRlFGN25HTW9TYVg3SVBnRnhnalZoak9ieDIteEtST1B0ejd6bm5lWWxQT3FzTGJfYWJicUNZMEFXeW83NTBuanZ5Vl9YUVN5elVILXl1UzdzSGJkQW5xeENCa0JIY0hBNmhIamdOWWpCRXFKdjdIaFItc1p5UGJtYnpITzdHRkYzTjV2NWVpc2NGa0xyVXdMV0VhaUVDdmVBeVEtMDBYNFhBMjBrbXBKOA?oc=5)
+
+---
+
+### [José pasó más de 30 años sin saber que tenía síndrome de Tourette: "Fue un policía quien reconoció mis síntomas"](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
 
 ---
 

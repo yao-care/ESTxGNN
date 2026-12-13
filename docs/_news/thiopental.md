@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thiopental. 8 indicaciones predichas."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thiopental?">
-<strong>Thiopental</strong> tiene actualmente <strong>3 noticias</strong> y 8 indicaciones predichas.
+<strong>Thiopental</strong> tiene actualmente <strong>7 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (7)
+
+### ['El Día del Retorno': acompañamiento a quienes se recuperan de la adicción a las drogas.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQazZkcUpIclNPUW52aEJuQUg4MjJ0ZWZ3VWFKcVUySk8wMVJqdWJ6NnpXRnNMNlQtYjBfM0l5RG9PQVlJdkoydkplNV82Qk5IS3RIQjZocVJ4VTQxTHpTSnpPLUtXOXh5UGt6Z1JnWmNWNzJVRHl3Z2t6WE5uMGFZd0N2VGlSQmM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">adicción a las drogas</span>
+
+<span class="news-basis">Relación: “adicción a las drogas” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQazZkcUpIclNPUW52aEJuQUg4MjJ0ZWZ3VWFKcVUySk8wMVJqdWJ6NnpXRnNMNlQtYjBfM0l5RG9PQVlJdkoydkplNV82Qk5IS3RIQjZocVJ4VTQxTHpTSnpPLUtXOXh5UGt6Z1JnWmNWNzJVRHl3Z2t6WE5uMGFZd0N2VGlSQmM?oc=5)
+
+---
+
+### [Denise Richards confesó haber sido "mula" de Charlie Sheen durante su adicción a las drogas - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXR4XzZXVGFSV0ZUMG9KeTl4Z3pqb0tGUkEtazh0VV8yQ184bDhDQXc5UFMzazJzcUNKbFhRQW03OFhza2VyTjg2dEdreUs2OVE3WlpsbHpkY3lqaFJ1SGNKb3pwcERNeFQ1cGozX3RrZzhIYmtERnc2RTlXcVNWVnJYU09uQzZ5WFl5QW0tb2p4Yko3aHFiV3pYSXdlRGZKLVA0Uk1qdzczTHg5THhkSEo1X1plaDJTU2ZJRVRZZ0VvQjBTVlhVTnBVaTZaQnJVM3c0bVNSTWrSAd4BQVVfeXFMTklRNjlxSUpLR0N6c1ZYa3VYMHoyN01hdm8yX1pyZTJFZFBiTHozeml4NDdZMXFMTDJIZGZkZW5BOUoyRlcwOWE0eHR1LTVhQ2dVM1ViWjltTkFOM2R2V0lVUmtIRUdTZE1NZUtwZ2hfZmczYmdpbGlNRjFSUkRSSDhJdG16OEw2U1dEM2ZCbF95RVk2c3JLdFZuOUk4R0tQelkxcFNqanB2SDlOZ3RLSVl3SmVWbW1KbHA4cTFKbWNiZEhFRENweURkYmJsbFFtMHg4LUVfT1lmaS16eFZ3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">adicción a las drogas</span>
+
+<span class="news-basis">Relación: “adicción a las drogas” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXR4XzZXVGFSV0ZUMG9KeTl4Z3pqb0tGUkEtazh0VV8yQ184bDhDQXc5UFMzazJzcUNKbFhRQW03OFhza2VyTjg2dEdreUs2OVE3WlpsbHpkY3lqaFJ1SGNKb3pwcERNeFQ1cGozX3RrZzhIYmtERnc2RTlXcVNWVnJYU09uQzZ5WFl5QW0tb2p4Yko3aHFiV3pYSXdlRGZKLVA0Uk1qdzczTHg5THhkSEo1X1plaDJTU2ZJRVRZZ0VvQjBTVlhVTnBVaTZaQnJVM3c0bVNSTWrSAd4BQVVfeXFMTklRNjlxSUpLR0N6c1ZYa3VYMHoyN01hdm8yX1pyZTJFZFBiTHozeml4NDdZMXFMTDJIZGZkZW5BOUoyRlcwOWE0eHR1LTVhQ2dVM1ViWjltTkFOM2R2V0lVUmtIRUdTZE1NZUtwZ2hfZmczYmdpbGlNRjFSUkRSSDhJdG16OEw2U1dEM2ZCbF95RVk2c3JLdFZuOUk4R0tQelkxcFNqanB2SDlOZ3RLSVl3SmVWbW1KbHA4cTFKbWNiZEhFRENweURkYmJsbFFtMHg4LUVfT1lmaS16eFZ3?oc=5)
+
+---
+
+### [Denise Richards revela cómo ayudaba a Charlie Sheen durante su adicción a las drogas: “Yo era la mula”](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFJNeWNFWVphRmc4UEJVZjdvcklKdGs4ZFRjZ1JZRndzY3RwU3pjcXNQX3RVdnpTaE5TSENCS2t0WE5OTGM3R2xDcjN1ZmdtOTNReHhMX1drR3pndnBCWl9wUzcteEl5M3RZSGlTSDgxRFA2Rnl4al9la24xVEpRb2tLYTZHeFhBMzBpeWFnUGl4aTFjbGZwRGw3cDZKa3hVMDZPVmZjV1pVeWtVQWlhajNaeXRvQ2R0ZTFTQy1rbHlXUTNBRHAxZkpEMjRqVGdtdU1FSWRQbWFIc2oxRHp1MkhzZmRxQdIBgAJBVV95cUxOU3BmQTBCVUVaQTA4ZjdIclJtUHpqZEduX0t3Y1E1dzMwb3NyM2dlRmdmdktZZWQ5bWZyVkluWlRUWm9VYTRIaUhUUFl5RnFTNmYxeFpNclF1QjhZdWRBWFd3UFJvcDhUNWlrMnRMX0FKbWh6bHVHeHVxT2tteG9FOWdYQk1YLWFYb21hMkNaZWpoNTZ0aTktTHlXQWZpNXJfWFI5ZjZpemk5ZHM1b3Y2azI5d0tzbndGMXROcXNkaG5IS1cyRXVOU0FHbVFTdkVYYi1TUnItdFhuZ3ZqWGFDRVdOZlhvM3Uta2tOYUktbVlrZkpCYjhlWTlGSGRLVlVH?oc=5)
+
+2026-12-10 <span class="news-indication-tag">adicción a las drogas</span>
+
+<span class="news-basis">Relación: “adicción a las drogas” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFJNeWNFWVphRmc4UEJVZjdvcklKdGs4ZFRjZ1JZRndzY3RwU3pjcXNQX3RVdnpTaE5TSENCS2t0WE5OTGM3R2xDcjN1ZmdtOTNReHhMX1drR3pndnBCWl9wUzcteEl5M3RZSGlTSDgxRFA2Rnl4al9la24xVEpRb2tLYTZHeFhBMzBpeWFnUGl4aTFjbGZwRGw3cDZKa3hVMDZPVmZjV1pVeWtVQWlhajNaeXRvQ2R0ZTFTQy1rbHlXUTNBRHAxZkpEMjRqVGdtdU1FSWRQbWFIc2oxRHp1MkhzZmRxQdIBgAJBVV95cUxOU3BmQTBCVUVaQTA4ZjdIclJtUHpqZEduX0t3Y1E1dzMwb3NyM2dlRmdmdktZZWQ5bWZyVkluWlRUWm9VYTRIaUhUUFl5RnFTNmYxeFpNclF1QjhZdWRBWFd3UFJvcDhUNWlrMnRMX0FKbWh6bHVHeHVxT2tteG9FOWdYQk1YLWFYb21hMkNaZWpoNTZ0aTktTHlXQWZpNXJfWFI5ZjZpemk5ZHM1b3Y2azI5d0tzbndGMXROcXNkaG5IS1cyRXVOU0FHbVFTdkVYYi1TUnItdFhuZ3ZqWGFDRVdOZlhvM3Uta2tOYUktbVlrZkpCYjhlWTlGSGRLVlVH?oc=5)
+
+---
 
 ### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
 
@@ -49,6 +79,16 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
+
+---
+
+### [José pasó más de 30 años sin saber que tenía síndrome de Tourette: "Fue un policía quien reconoció mis síntomas"](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
 
 ---
 

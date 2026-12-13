@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre toxicomanía (substance abuse/dependence)"
+title: "Noticias sobre adicción a las drogas (substance abuse/dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre toxicomanía (substance abuse/dependence). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre adicción a las drogas (substance abuse/dependence). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 ---
 
-# Noticias sobre toxicomanía (substance abuse/dependence)
+# Noticias sobre adicción a las drogas (substance abuse/dependence)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre toxicomanía (substance abuse/dependence)?">
-<strong>toxicomanía (substance abuse/dependence)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre adicción a las drogas (substance abuse/dependence)?">
+<strong>adicción a las drogas (substance abuse/dependence)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «toxicomanía» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «adicción a las drogas» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «toxicomanía» y enum
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (5)
+
+### ['El Día del Retorno': acompañamiento a quienes se recuperan de la adicción a las drogas.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQazZkcUpIclNPUW52aEJuQUg4MjJ0ZWZ3VWFKcVUySk8wMVJqdWJ6NnpXRnNMNlQtYjBfM0l5RG9PQVlJdkoydkplNV82Qk5IS3RIQjZocVJ4VTQxTHpTSnpPLUtXOXh5UGt6Z1JnWmNWNzJVRHl3Z2t6WE5uMGFZd0N2VGlSQmM?oc=5)
+
+2026-12-11
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQazZkcUpIclNPUW52aEJuQUg4MjJ0ZWZ3VWFKcVUySk8wMVJqdWJ6NnpXRnNMNlQtYjBfM0l5RG9PQVlJdkoydkplNV82Qk5IS3RIQjZocVJ4VTQxTHpTSnpPLUtXOXh5UGt6Z1JnWmNWNzJVRHl3Z2t6WE5uMGFZd0N2VGlSQmM?oc=5)
+
+---
+
+### [Denise Richards confesó haber sido "mula" de Charlie Sheen durante su adicción a las drogas - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXR4XzZXVGFSV0ZUMG9KeTl4Z3pqb0tGUkEtazh0VV8yQ184bDhDQXc5UFMzazJzcUNKbFhRQW03OFhza2VyTjg2dEdreUs2OVE3WlpsbHpkY3lqaFJ1SGNKb3pwcERNeFQ1cGozX3RrZzhIYmtERnc2RTlXcVNWVnJYU09uQzZ5WFl5QW0tb2p4Yko3aHFiV3pYSXdlRGZKLVA0Uk1qdzczTHg5THhkSEo1X1plaDJTU2ZJRVRZZ0VvQjBTVlhVTnBVaTZaQnJVM3c0bVNSTWrSAd4BQVVfeXFMTklRNjlxSUpLR0N6c1ZYa3VYMHoyN01hdm8yX1pyZTJFZFBiTHozeml4NDdZMXFMTDJIZGZkZW5BOUoyRlcwOWE0eHR1LTVhQ2dVM1ViWjltTkFOM2R2V0lVUmtIRUdTZE1NZUtwZ2hfZmczYmdpbGlNRjFSUkRSSDhJdG16OEw2U1dEM2ZCbF95RVk2c3JLdFZuOUk4R0tQelkxcFNqanB2SDlOZ3RLSVl3SmVWbW1KbHA4cTFKbWNiZEhFRENweURkYmJsbFFtMHg4LUVfT1lmaS16eFZ3?oc=5)
+
+2026-12-10
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXR4XzZXVGFSV0ZUMG9KeTl4Z3pqb0tGUkEtazh0VV8yQ184bDhDQXc5UFMzazJzcUNKbFhRQW03OFhza2VyTjg2dEdreUs2OVE3WlpsbHpkY3lqaFJ1SGNKb3pwcERNeFQ1cGozX3RrZzhIYmtERnc2RTlXcVNWVnJYU09uQzZ5WFl5QW0tb2p4Yko3aHFiV3pYSXdlRGZKLVA0Uk1qdzczTHg5THhkSEo1X1plaDJTU2ZJRVRZZ0VvQjBTVlhVTnBVaTZaQnJVM3c0bVNSTWrSAd4BQVVfeXFMTklRNjlxSUpLR0N6c1ZYa3VYMHoyN01hdm8yX1pyZTJFZFBiTHozeml4NDdZMXFMTDJIZGZkZW5BOUoyRlcwOWE0eHR1LTVhQ2dVM1ViWjltTkFOM2R2V0lVUmtIRUdTZE1NZUtwZ2hfZmczYmdpbGlNRjFSUkRSSDhJdG16OEw2U1dEM2ZCbF95RVk2c3JLdFZuOUk4R0tQelkxcFNqanB2SDlOZ3RLSVl3SmVWbW1KbHA4cTFKbWNiZEhFRENweURkYmJsbFFtMHg4LUVfT1lmaS16eFZ3?oc=5)
+
+---
+
+### [Denise Richards revela cómo ayudaba a Charlie Sheen durante su adicción a las drogas: “Yo era la mula”](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFJNeWNFWVphRmc4UEJVZjdvcklKdGs4ZFRjZ1JZRndzY3RwU3pjcXNQX3RVdnpTaE5TSENCS2t0WE5OTGM3R2xDcjN1ZmdtOTNReHhMX1drR3pndnBCWl9wUzcteEl5M3RZSGlTSDgxRFA2Rnl4al9la24xVEpRb2tLYTZHeFhBMzBpeWFnUGl4aTFjbGZwRGw3cDZKa3hVMDZPVmZjV1pVeWtVQWlhajNaeXRvQ2R0ZTFTQy1rbHlXUTNBRHAxZkpEMjRqVGdtdU1FSWRQbWFIc2oxRHp1MkhzZmRxQdIBgAJBVV95cUxOU3BmQTBCVUVaQTA4ZjdIclJtUHpqZEduX0t3Y1E1dzMwb3NyM2dlRmdmdktZZWQ5bWZyVkluWlRUWm9VYTRIaUhUUFl5RnFTNmYxeFpNclF1QjhZdWRBWFd3UFJvcDhUNWlrMnRMX0FKbWh6bHVHeHVxT2tteG9FOWdYQk1YLWFYb21hMkNaZWpoNTZ0aTktTHlXQWZpNXJfWFI5ZjZpemk5ZHM1b3Y2azI5d0tzbndGMXROcXNkaG5IS1cyRXVOU0FHbVFTdkVYYi1TUnItdFhuZ3ZqWGFDRVdOZlhvM3Uta2tOYUktbVlrZkpCYjhlWTlGSGRLVlVH?oc=5)
+
+2026-12-10
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFJNeWNFWVphRmc4UEJVZjdvcklKdGs4ZFRjZ1JZRndzY3RwU3pjcXNQX3RVdnpTaE5TSENCS2t0WE5OTGM3R2xDcjN1ZmdtOTNReHhMX1drR3pndnBCWl9wUzcteEl5M3RZSGlTSDgxRFA2Rnl4al9la24xVEpRb2tLYTZHeFhBMzBpeWFnUGl4aTFjbGZwRGw3cDZKa3hVMDZPVmZjV1pVeWtVQWlhajNaeXRvQ2R0ZTFTQy1rbHlXUTNBRHAxZkpEMjRqVGdtdU1FSWRQbWFIc2oxRHp1MkhzZmRxQdIBgAJBVV95cUxOU3BmQTBCVUVaQTA4ZjdIclJtUHpqZEduX0t3Y1E1dzMwb3NyM2dlRmdmdktZZWQ5bWZyVkluWlRUWm9VYTRIaUhUUFl5RnFTNmYxeFpNclF1QjhZdWRBWFd3UFJvcDhUNWlrMnRMX0FKbWh6bHVHeHVxT2tteG9FOWdYQk1YLWFYb21hMkNaZWpoNTZ0aTktTHlXQWZpNXJfWFI5ZjZpemk5ZHM1b3Y2azI5d0tzbndGMXROcXNkaG5IS1cyRXVOU0FHbVFTdkVYYi1TUnItdFhuZ3ZqWGFDRVdOZlhvM3Uta2tOYUktbVlrZkpCYjhlWTlGSGRLVlVH?oc=5)
+
+---
 
 ### [Toxicomanía realizó controles simultáneos en rutas y localidades - 7 en punto](https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdrS2IySHc1QWRkS043QllKeE4za0dhcGdpblpTZ3I0THprdVdpZWxJNFFXVlZUbFMyWUN2Vy0yamgyVS1yREhfOEpwWTJFd1dBZG10V3MxbTNGc1NnSnQ0YlhsbjFPZGk3TXZwXzdVQTJTZU9qNmp1VGN3T29HSFJTZndadW9rb3E5bXdjMVNGVHJkOWs0S1RrQ0NnVnRGOFZtUk1xcEtDd00ya0dsVkZtZXFUOTDSAbwBQVVfeXFMTm1rdFFaVG9zcE9PMDlaVVA2RjduSUYtTllTTmUzTTRwa2p5ZFJWaVFyWUdmT3RYb09JdUlQdnhKdHV0dFN4X0dLMWxDa0hRMW91bHJfdGhxVHhOQkpiSF9xLVVGYVlLandMS1JIUlNTUE1hWU9lVk5RY0QwRHBNQlNUMzZCTGtGdi1id1dINFBrNGsxLU1KaGJJWFQyXzZGTVB4V0x1WXpaMVFtU3ZYMXFmMy14QzRtWUJGVjI?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Morphine?">
-<strong>Morphine</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Morphine</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Morphine con las úl
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
 
 ### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMNIBpwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMA?oc=5)
 
@@ -71,6 +71,16 @@ Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95c
 <span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
 
 Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORWl2SU1vQjRQbkd4QnRYejRBN1ZyVUJhcTBLTXZSRDIxUFcyRkNNblVaY09ram9EQklodW9YaFdObllMTVpUSDBwZXFEVTZtSWkyNnR6enpNSU5WemZ6MlVGRkJNYWg1Q0xuZTlOUC1lM09fTzRaWTJha0RZOG9iVEtQY3JOaW1ZYWRrVWRzeGZvT0dIU1ZBdnIydVItN2htbkVvOEEyQnRuRU1VM01oRDVPNmRQMVljaGRZX0FDdEZ5TTdJQmNFNzJqclNRY2JnSkwtUk4xWjY3QzE4MnhONGEtc21iTWpzbWdDaUpxeVp3QdIB9wFBVV95cUxQaWZZMUxIaENEM3pIS0JqMFRFV3N4R29WUlRTbkg1RGhidlY0RmtpUVlrb0NiTVM5VkJ3dVdfRHE1dmNjVUpMNEQ5a2Y5MlN6QmhpcHlsaDYzdVBuMjBCemx0Z1ZfQXpwWUdXN041T2Y3d05EUmZ1VlphYThBVjRsSFozWFRtN2J1VlQ2WXhPNmhmWFdTVTdGeDZMWUhvVmpOYVc2RDNRRVA1QldmZ3E2c1lGR0RNRkJnZERrcHp2R3FSUDJlZV9yZXFWODlhdXdqTVU5UWN2V3pfMWhJMXhONW9IbDNQTzVIVlktWUZRbHBpZXpCTXJ3?oc=5)
+
+---
+
+### [José pasó más de 30 años sin saber que tenía síndrome de Tourette: "Fue un policía quien reconoció mis síntomas"](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
 
 ---
 

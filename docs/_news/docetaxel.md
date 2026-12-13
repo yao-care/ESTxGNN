@@ -41,6 +41,16 @@ Esta página combina las indicaciones predichas por IA para Docetaxel con las ú
 
 ## Noticias relacionadas (50)
 
+### [Dra. Calvo: «Tenemos nuevos fármacos contra el cáncer gástrico que hace años eran impensables»](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHVZakx4UkFuUTlYYnNzY1JrLXZ5clBUV3phSGR6Q0ZqVXZIOGNYbGVVOTNQYklRWDZzNFNpWHFKN2tkdVdmY01aNmFUWkxmY2RfQy1Jb25zYXlYX2I0Q3p6c3pabmFvU291Z3Z3aWhCTngyXzFsaTFlVTlETnhyV2V3Y0swXzhXSDZ4NTB0WVNKSnY2TlJOUmZORHppMGRSR3k3TXU4Sl9Vd3M2SXJxZ2xJakNYTFNOUE1QcEJwYmxOMEZFU0cxQ2FSQUl1RkVTejltTnBR0gHbAUFVX3lxTE9ucXBtZlNlN0t0cHBDbmpTVUNqNHhoNi1HbDR3WDZxcF9OTVNiZXdfMmsyWVFpSTlDS1d0NnJWOW5rNTdpRFZaaVlHa19kWFRoSXVhSlE3T0lzdkxNdGpSOXlWVmk2OVotb0hyMndONVpRMjJFdmJmdk5FRmlmQkdjV29xWnhYR19IdUZDTkx5NGRCRlRNcWlLOGRBd3RsTmtyNWtBci1vdm80T1FXd0UzNGY0ZzRnYjJsdTczVWFzMkpRbWhPdUE4bzY2TnNUSnZOSjI2aUtMQnBtZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHVZakx4UkFuUTlYYnNzY1JrLXZ5clBUV3phSGR6Q0ZqVXZIOGNYbGVVOTNQYklRWDZzNFNpWHFKN2tkdVdmY01aNmFUWkxmY2RfQy1Jb25zYXlYX2I0Q3p6c3pabmFvU291Z3Z3aWhCTngyXzFsaTFlVTlETnhyV2V3Y0swXzhXSDZ4NTB0WVNKSnY2TlJOUmZORHppMGRSR3k3TXU4Sl9Vd3M2SXJxZ2xJakNYTFNOUE1QcEJwYmxOMEZFU0cxQ2FSQUl1RkVTejltTnBR0gHbAUFVX3lxTE9ucXBtZlNlN0t0cHBDbmpTVUNqNHhoNi1HbDR3WDZxcF9OTVNiZXdfMmsyWVFpSTlDS1d0NnJWOW5rNTdpRFZaaVlHa19kWFRoSXVhSlE3T0lzdkxNdGpSOXlWVmk2OVotb0hyMndONVpRMjJFdmJmdk5FRmlmQkdjV29xWnhYR19IdUZDTkx5NGRCRlRNcWlLOGRBd3RsTmtyNWtBci1vdm80T1FXd0UzNGY0ZzRnYjJsdTczVWFzMkpRbWhPdUE4bzY2TnNUSnZOSjI2aUtMQnBtZw?oc=5)
+
+---
+
 ### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NwbW15bjVPdjk4Z2k1MDFtc1lxU0MxWHpjZzNFUW1CbDhfUHB5ZDF4N3NzY0V5aGZNNWw1VHV3RXhHbkhDNWxvaTkwNDdmRURDSHJacmZlTUt4RWthWDg3MXNKcFNxM3lmb1pVdnliRWpnd21qX2RoaXB2NmY3b3ZlOEhXSnlmTU1LOV9LRWRvVDF2Q2VNWHlpdkhUMVlSNEQtRUx4b0tsd9IBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cáncer</span>
@@ -58,6 +68,16 @@ Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0
 <span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb202VnFMWDVKdXJoWHV3VHp1SFNqRC0xTWJMM2d5R1E0ZUxGME5sancxUGFzcGM3elJoS21GT0xweVFJU3ZpREJYTFB0ODhGOHY2NElmQldVMXJ2MjMzdlBUbFFIN2Q0TkpzQ1lTTXhvNlc4eFppdzJ4QUYxY2VZQ2JGTlVpUXZQMUlHa1VjcnBNMWVBNmVwbFRMd0dGYTN4RldrLTd6ejRjbVZMV0dLTDdPMnNoR0xN0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
+
+---
+
+### [Un anticuerpo hexamérico potencia la inmunidad antitumoral en un modelo de cáncer de colon - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTzZIRTBpNGZYMUFHLTRFWUZSZUpPUjlGNDRkb0QyeGxzcUpmUkRyZ3VzMWhuUnZVeW53YmJhUUlHQXRRU1Z3RUdOVkJJbzE4MkQ4eWQ5VF8tNHN0ZTlNZ1MwYmVnN1AyU3FSaHBLeDdJQWhzelA5T1FaQnBEUnV4U3pzUDlCTE5SU2pVT3NXVXhVSnJRZUZtZS1GTmZNVkIzNHh3YW9BVnZjR0JhZWRBUlV6RHVycFYxSnhVemNSMzUtQdIBvAFBVV95cUxOUzN4N0MyQXhCNW5aWWY5bV9CcTFYOWE2dXFiVmZFUTVZV1Y5MkpUT0VoWWRuNk1KLTRfVllYdHIzOV9CTGxRMUtkeE16aFZNLS1tbW5EWHFZTll0eGc0Q0dwMVVoV1EwaDJnWXJiQ2txdzJOOUhqTDhOQms5OVR6WVJSVXdLUmswazlmQS1Rejg0NkYxdTUyQ3k3YUNmMXBLY25NRUhUTm1VQllZenZHRVVOOFBCVXAzOWhsTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTzZIRTBpNGZYMUFHLTRFWUZSZUpPUjlGNDRkb0QyeGxzcUpmUkRyZ3VzMWhuUnZVeW53YmJhUUlHQXRRU1Z3RUdOVkJJbzE4MkQ4eWQ5VF8tNHN0ZTlNZ1MwYmVnN1AyU3FSaHBLeDdJQWhzelA5T1FaQnBEUnV4U3pzUDlCTE5SU2pVT3NXVXhVSnJRZUZtZS1GTmZNVkIzNHh3YW9BVnZjR0JhZWRBUlV6RHVycFYxSnhVemNSMzUtQdIBvAFBVV95cUxOUzN4N0MyQXhCNW5aWWY5bV9CcTFYOWE2dXFiVmZFUTVZV1Y5MkpUT0VoWWRuNk1KLTRfVllYdHIzOV9CTGxRMUtkeE16aFZNLS1tbW5EWHFZTll0eGc0Q0dwMVVoV1EwaDJnWXJiQ2txdzJOOUhqTDhOQms5OVR6WVJSVXdLUmswazlmQS1Rejg0NkYxdTUyQ3k3YUNmMXBLY25NRUhUTm1VQllZenZHRVVOOFBCVXAzOWhsTQ?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQ
 <span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [Debate](https://news.google.com/rss/articles/CBMizgFBVV95cUxNaWFpc1FSUHFRVTE1YVB5Nl82Yk0yMEtOWVBEQ2lPa2ZDREFnVWkwVkFMRXh1dUhobjBxbTNzdmlEdFNfN1NKeVprSWI5Z0ZoeGdaTzJDUUJUdHVIT0RlVXFkX29FWjhoWHJheng1NW5iRnVkNTQzT281WnVWZDdJQWJnUFZITnNBMWUxU1U0QnE0ampXaktIckkzd0Zhd1VONjV3RnEzX1gyMVNZSW04SzUxdHp5azRuNy12TzFydjZLM01fcTZrTnhCSkh6Zw?oc=5)
-
----
-
-### [Entrega Brasil 300 kilos de medicamentos e insumos para pacientes con cáncer a Cuba en visita oficial](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMkdSdmRlOXBDZzVFVDM1MndEVk8wVENUTTRhRHlIdXVFckFzYTN2TDR1Uk1pMVJVV0tZREdXeHhraHFzd1AtZnF5bmJtdFp5VUFOZlBJVGkyMkpxd3RxUE9nYjdfOFA5R0hRN0hnbUxzV1NfWFRibXZPaVMwSzFSN1NYb0JFTW5aMHZvUUh6b1ZsYmYwV3ZqSmxkVDYxNXdkMXZjaE1LQjR3WFlkbzR6bUxiTk95NElUSjJacHhKRF84ZmlZV0tQWjZvekZOV0VUYUxkQ2I1SVk3M2s?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [XEVT](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMkdSdmRlOXBDZzVFVDM1MndEVk8wVENUTTRhRHlIdXVFckFzYTN2TDR1Uk1pMVJVV0tZREdXeHhraHFzd1AtZnF5bmJtdFp5VUFOZlBJVGkyMkpxd3RxUE9nYjdfOFA5R0hRN0hnbUxzV1NfWFRibXZPaVMwSzFSN1NYb0JFTW5aMHZvUUh6b1ZsYmYwV3ZqSmxkVDYxNXdkMXZjaE1LQjR3WFlkbzR6bUxiTk95NElUSjJacHhKRF84ZmlZV0tQWjZvekZOV0VUYUxkQ2I1SVk3M2s?oc=5)
-
----
-
-### [Científicos logran modificar genéticamente el tabaco para que genere un medicamento clave contra el cáncer - ADN Radio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWndDdTRBYjZtNDN3OFNNbHdjZ1FrVVFuSlYyejc1MW5ieGxsQnRBSFBXa204V05xNFdUdS1jRGVmZEZxY3VLaEdMbDZxQnQtWXRzVk1tOVlpMl9tclZGMnZ2MnFSXzI1eVpOZGI5Q1prWEJObzQwUk9mclBjLTFFOWw4ODM1dW9FRndXUUlHR0lsRXkzS1VvcEJNUEppOXFwamtCS0FjY19sSExDRFdhWVR1LVc4YndvQ09nQWVlRllqZm93Y09WNDBBTDJmWXNXNjBVV3lnU2h4dw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWndDdTRBYjZtNDN3OFNNbHdjZ1FrVVFuSlYyejc1MW5ieGxsQnRBSFBXa204V05xNFdUdS1jRGVmZEZxY3VLaEdMbDZxQnQtWXRzVk1tOVlpMl9tclZGMnZ2MnFSXzI1eVpOZGI5Q1prWEJObzQwUk9mclBjLTFFOWw4ODM1dW9FRndXUUlHR0lsRXkzS1VvcEJNUEppOXFwamtCS0FjY19sSExDRFdhWVR1LVc4YndvQ09nQWVlRllqZm93Y09WNDBBTDJmWXNXNjBVV3lnU2h4dw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ketoconazole. 1 indicaciones predichas."
 permalink: /news/ketoconazole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Ketoconazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ketoconazole?">
-<strong>Ketoconazole</strong> tiene actualmente <strong>2 noticias</strong> y 1 indicaciones predichas.
+<strong>Ketoconazole</strong> tiene actualmente <strong>3 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Ketoconazole con las
 <p><a href="{{ '/drugs/ketoconazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Eucerin® promueve una atención al acné que va más allá del cuidado de la piel - IM Farmacias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnZCRUZXX1RnaTNlMi10U1haR28xVUV6M21mZXRZUjVDWlljWkY4eGRPX2JYemVGR3ZYZl8zeUFJc00yVkhtZGRVYzc3Nk5OQkFDTkVjdzlid3Vpc3dNZ3FwajF1RWFUNm95RWdMWDFtMzNMa1VRRHkwRUZpbDc2ek9KVU56VTk3VVd5a2ZvbFBvazk0VklVNjhNN0wwNWRVUFRqTFhONWk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación predicha «Acné (acne (disease))» (L4)</span>
+
+Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnZCRUZXX1RnaTNlMi10U1haR28xVUV6M21mZXRZUjVDWlljWkY4eGRPX2JYemVGR3ZYZl8zeUFJc00yVkhtZGRVYzc3Nk5OQkFDTkVjdzlid3Vpc3dNZ3FwajF1RWFUNm95RWdMWDFtMzNMa1VRRHkwRUZpbDc2ek9KVU56VTk3VVd5a2ZvbFBvazk0VklVNjhNN0wwNWRVUFRqTFhONWk?oc=5)
+
+---
 
 ### [¿Por qué vuelven a salir granos a los 50? El acné de la menopausia y el error que puede empeorarlo](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUdxM1hQMGZBTTVFSDd2Rlo5U1VqRFNRdHB2N1ZRb1BORWlHYmhvbjdZczAxWFd6bEZjWlplZC1yWDhtSVB4R2R4QmV6VXd5OG1iQ3hoUWxOUWUxb0RvTUhYQVl2N2c2NGtXWVh6TVRZd1I1UXV3REVlSFpvUFBJN0ZtTUVOSXZkOXVKN1RkcTdmc3Z4NVdNNThaM3N2b29FX3ZVZjdzU1JZQWh1SFY1cWJ3emhpNEZtMDROcmNrX216TUJa0gHKAUFVX3lxTE9EcWZNVE1BZTJiUjBKNng1ZlU0eThyMXZKbUl0X1lyWFB5TTF5TTliTXlDVnFJdzlTaGQ3LTZMZGROSmVGWWdxRnJYTjJsSmdpRE1GcXU5cVhLT2FES0FzamZlRUJEMFVDVnJPWHZ4OUR2LUQ4eXFqdXVFRENobm55RXJMaENuOUhxUTJsNXFPNkpXbDFKTFM1VkVMN21sU1YxWkxnNEJNbE8wYnRmR0gwY2lSMlRlR0RUMjlhOURIV0doT1hVb2V0Z3c?oc=5)
 

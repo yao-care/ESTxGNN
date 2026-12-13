@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fosaprepitant. 10 indicaciones predichas."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Fosaprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Fosaprepitant</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
 
 ### [Un gran operativo para fortalecer la prevención de la Hidatidosis se desarrolló en Futaleufú - Diario El Huemul](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3RQdkwwbHlhVU4zbGtlSXJVNEk0S0RtMmpTWUhIUHU4Ql9idUl2MDJ1a0xDRE9GVXo4R0l2ZlV6VWhOdGpfT19YVGg2c0xoUkcwaFNKNTZ6c09Zb2IwdUVPWlZ2eXZSNUtuZnY2TGZOTlVRVTZQckRIZ3I3cmFrelZyVUh1VWdfZnY3cE1MNDVhRVFld1ZndlcwbWNjNHA2eFpsNzhVNjJEeks3VzVKZFVJSnRWNmJDaFNROGg2c05KZw?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <span class="news-basis">Relación: “hidatidosis” → indicación predicha «echinococcus granulosus infectious disease» (L5)</span>
 
 Fuente: [Diario El Huemul](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3RQdkwwbHlhVU4zbGtlSXJVNEk0S0RtMmpTWUhIUHU4Ql9idUl2MDJ1a0xDRE9GVXo4R0l2ZlV6VWhOdGpfT19YVGg2c0xoUkcwaFNKNTZ6c09Zb2IwdUVPWlZ2eXZSNUtuZnY2TGZOTlVRVTZQckRIZ3I3cmFrelZyVUh1VWdfZnY3cE1MNDVhRVFld1ZndlcwbWNjNHA2eFpsNzhVNjJEeks3VzVKZFVJSnRWNmJDaFNROGg2c05KZw?oc=5)
+
+---
+
+### [Veracruzana hospitalizada por absceso cerebral en República Dominicana no logró sobrevivir](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQzNicTJ1SnJvX19UYXMzOFRUSVc5di1fX0FKRkxSNnZ6NmZJU2pGYnhnMEpXZXk2b0cwazBua3dZcnNlRnhaQy1lZ1RuYWNLSEZlbml1cFpRenMyMU81MGRoUjVsWVRGR25hYmFIc1R4clNVajhMQ0tFdXdmbnFHN2RVVzFCdy1VX2JnSmcyMkU0dlczbEdWVEJWaXhfTFFYQjN1OTVNYzNwcENwVElJNUxYSTlNMkhzd0E3RFlkaURVb1MwSkV2dzRNRDZwcUN0LWZHbkwtLVRXVjd5MmxB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">absceso cerebral</span>
+
+<span class="news-basis">Relación: “absceso cerebral” → indicación predicha «intracranial abscess» (L5)</span>
+
+Fuente: [https://urbisveracruz.com.mx/](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQzNicTJ1SnJvX19UYXMzOFRUSVc5di1fX0FKRkxSNnZ6NmZJU2pGYnhnMEpXZXk2b0cwazBua3dZcnNlRnhaQy1lZ1RuYWNLSEZlbml1cFpRenMyMU81MGRoUjVsWVRGR25hYmFIc1R4clNVajhMQ0tFdXdmbnFHN2RVVzFCdy1VX2JnSmcyMkU0dlczbEdWVEJWaXhfTFFYQjN1OTVNYzNwcENwVElJNUxYSTlNMkhzd0E3RFlkaURVb1MwSkV2dzRNRDZwcUN0LWZHbkwtLVRXVjd5MmxB?oc=5)
 
 ---
 

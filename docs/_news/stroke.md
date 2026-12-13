@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ictus (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ictus (stroke). 35 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre ictus (stroke). 37 noticias, 3 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre ictus (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
-<strong>ictus (stroke)</strong> tiene actualmente <strong>35 noticias</strong> y 3 medicamentos relacionados.
+<strong>ictus (stroke)</strong> tiene actualmente <strong>37 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (37)
+
+### [Al Leong ha muerto a los 74 años / El actor de «Die Hard» sufrió complicaciones tras un ictus](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNl9JckU0VG1iYUZyNUZMSHl0LWtZZEtvUDlaM2NBMVFiM3JvWGtmSjNVbGw0aGJ0R3JoOXhFY1V4bWk1Nl9sME9hSlVMU1p4UUFQRFdPWE11NmlQS3Vrc0tVdEJVMmxyanZOZjN3RXFNakFuNWJKSXNGckxfQ0F1MmowaUdLcVV0UlFDUW1oVF9Dd244UWRoQQ?oc=5)
+
+2026-12-13
+
+Fuente: [Informat.ro](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNl9JckU0VG1iYUZyNUZMSHl0LWtZZEtvUDlaM2NBMVFiM3JvWGtmSjNVbGw0aGJ0R3JoOXhFY1V4bWk1Nl9sME9hSlVMU1p4UUFQRFdPWE11NmlQS3Vrc0tVdEJVMmxyanZOZjN3RXFNakFuNWJKSXNGckxfQ0F1MmowaUdLcVV0UlFDUW1oVF9Dd244UWRoQQ?oc=5)
+
+---
+
+### [Actualización de noticias médicas del 13 de diciembre: Reduciendo la brecha en el tratamiento del accidente cerebrovascular y fortaleciendo la prevención temprana.](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXVad1lqbEYzNzU2XzdIcmhaTGpXaWFXZUFGOEgyN3RuNHN6QXM4Yi10MUFudUFtdEVOQk9sTTJPRXFNbVMxdXdJWXV1aFpaV2F0SWllcTJWLUpuTGRibEtYVEhzVGZERjUzQ2tOSjlVNHZLcUVSMjlWaDVDM3M4YzFuNGU3WWE1T1JocWJNcFlKYXZWU2d0SWU2TURLYXpqcUtWWmk0QmZlSGk5WUxJSzl6aw?oc=5)
+
+2026-12-13
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXVad1lqbEYzNzU2XzdIcmhaTGpXaWFXZUFGOEgyN3RuNHN6QXM4Yi10MUFudUFtdEVOQk9sTTJPRXFNbVMxdXdJWXV1aFpaV2F0SWllcTJWLUpuTGRibEtYVEhzVGZERjUzQ2tOSjlVNHZLcUVSMjlWaDVDM3M4YzFuNGU3WWE1T1JocWJNcFlKYXZWU2d0SWU2TURLYXpqcUtWWmk0QmZlSGk5WUxJSzl6aw?oc=5)
+
+---
 
 ### [El plan consiste en apoyar a 150 hospitales de base para que estandaricen sus unidades de atención a pacientes con ictus.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTBpM3NQMld2WHdjcHBiSENJVjdMMnVLMHNiSnJwVXNaQ1FPMWFjNmNGdnVPUE84Z2xPMVUxZ2FUMFRsYm1GcGZNLVZ1encwakVoMlFCVjlnTXlybkhZckRQZUoxWm1fUExlSXM1cTFqMHloX0ptdzFteU90aWJ5T1Z3R3RHMEJlT3l2VTJZa2RJTHhfSEE?oc=5)
 
