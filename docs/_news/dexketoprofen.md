@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexketoprofen?">
-<strong>Dexketoprofen</strong> tiene actualmente <strong>29 noticias</strong> y 10 indicaciones predichas.
+<strong>Dexketoprofen</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (30)
 
 ### [La Universidad de Jaén celebra su Concierto de Navidad a beneficio de la asociación de fibromialgia AFIXA](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWExMenhteXZPMEVYRU55NEI1cWQ1dXIydWgwaHplUVl2V1pDOExnUXhNdldKNWJZZTRSSUREQUJkM2JQTWMyXzZjRHlIYldnRy1sRHpMdGY1cDh1TGx2TDd2alNkd20tUjlVekZaZGc0ZWlxQkFmS1B0MHpZSllxQmdtT0V2MjRpc05OODI3WkptMW0zbEVmLWVXUUx1TTkwYjI2aEIyc2FBZFJpRjhtMkVaSjRGb3RGTXV4QkZvM2NoYlVMaXJiRw?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWExMenhteXZPMEVYRU55NEI1cWQ1dXIydWgwaHplUVl2V1pDOExnUXhNdldKNWJZZTRSSUREQUJkM2JQTWMyXzZjRHlIYldnRy1sRHpMdGY1cDh1TGx2TDd2alNkd20tUjlVekZaZGc0ZWlxQkFmS1B0MHpZSllxQmdtT0V2MjRpc05OODI3WkptMW0zbEVmLWVXUUx1TTkwYjI2aEIyc2FBZFJpRjhtMkVaSjRGb3RGTXV4QkZvM2NoYlVMaXJiRw?oc=5)
+
+---
+
+### [Dolor de cabeza: las señales de alarma que nunca debes ignorar - Diario Correo](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjlUaG1UZU9BOFdMOTR5OHp2NUIwTTFlOUxqb213a3RkSmZ0S1JXNnd2Q25vMEFsUE44VWc2eUpqRTROYllmWmFiS1AtVGkyZS1aN0JrelZWSW5wZmc1cElKcDFCYmlhT2wwVWlTdWhpQkF4MUVDVlRWa2ozTTJYbWtXQW1NWGlIM1BLYkVKbFVUN0VjNmNnWTlxVko2SmU2eHfSAbYBQVVfeXFMT3p6aTg5dTJsbE1RSVZNYWRzLWM2T3pqMzVpNUUyUzQ5enV3bkJoNE1xWTFGNTBUZFRicVM4S2NJNlVmc1JCUmVnSThLTEFFdjlBN0Y3V3J6bmRBVHR4Mk5PbWU3bDFCV295UENqQ2RTVTVVbDhJTk9QSGxyTS1acmFieVd4d2gxVTEyQ19Ed1BuMHBLSkNUWlRvM1ZrX2x5VzBpZjNMdGx1MW9mQVVLTVFyVF9xa2c?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Diario Correo](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjlUaG1UZU9BOFdMOTR5OHp2NUIwTTFlOUxqb213a3RkSmZ0S1JXNnd2Q25vMEFsUE44VWc2eUpqRTROYllmWmFiS1AtVGkyZS1aN0JrelZWSW5wZmc1cElKcDFCYmlhT2wwVWlTdWhpQkF4MUVDVlRWa2ozTTJYbWtXQW1NWGlIM1BLYkVKbFVUN0VjNmNnWTlxVko2SmU2eHfSAbYBQVVfeXFMT3p6aTg5dTJsbE1RSVZNYWRzLWM2T3pqMzVpNUUyUzQ5enV3bkJoNE1xWTFGNTBUZFRicVM4S2NJNlVmc1JCUmVnSThLTEFFdjlBN0Y3V3J6bmRBVHR4Mk5PbWU3bDFCV295UENqQ2RTVTVVbDhJTk9QSGxyTS1acmFieVd4d2gxVTEyQ19Ed1BuMHBLSkNUWlRvM1ZrX2x5VzBpZjNMdGx1MW9mQVVLTVFyVF9xa2c?oc=5)
 
 ---
 

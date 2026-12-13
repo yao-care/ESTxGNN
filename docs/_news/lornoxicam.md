@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lornoxicam. 8 indicaciones predichas."
 permalink: /news/lornoxicam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Lornoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lornoxicam?">
-<strong>Lornoxicam</strong> tiene actualmente <strong>12 noticias</strong> y 8 indicaciones predichas.
+<strong>Lornoxicam</strong> tiene actualmente <strong>13 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Lornoxicam con las �
 <p><a href="{{ '/drugs/lornoxicam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [Dolor de cabeza: las señales de alarma que nunca debes ignorar - Diario Correo](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjlUaG1UZU9BOFdMOTR5OHp2NUIwTTFlOUxqb213a3RkSmZ0S1JXNnd2Q25vMEFsUE44VWc2eUpqRTROYllmWmFiS1AtVGkyZS1aN0JrelZWSW5wZmc1cElKcDFCYmlhT2wwVWlTdWhpQkF4MUVDVlRWa2ozTTJYbWtXQW1NWGlIM1BLYkVKbFVUN0VjNmNnWTlxVko2SmU2eHfSAbYBQVVfeXFMT3p6aTg5dTJsbE1RSVZNYWRzLWM2T3pqMzVpNUUyUzQ5enV3bkJoNE1xWTFGNTBUZFRicVM4S2NJNlVmc1JCUmVnSThLTEFFdjlBN0Y3V3J6bmRBVHR4Mk5PbWU3bDFCV295UENqQ2RTVTVVbDhJTk9QSGxyTS1acmFieVd4d2gxVTEyQ19Ed1BuMHBLSkNUWlRvM1ZrX2x5VzBpZjNMdGx1MW9mQVVLTVFyVF9xa2c?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Diario Correo](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjlUaG1UZU9BOFdMOTR5OHp2NUIwTTFlOUxqb213a3RkSmZ0S1JXNnd2Q25vMEFsUE44VWc2eUpqRTROYllmWmFiS1AtVGkyZS1aN0JrelZWSW5wZmc1cElKcDFCYmlhT2wwVWlTdWhpQkF4MUVDVlRWa2ozTTJYbWtXQW1NWGlIM1BLYkVKbFVUN0VjNmNnWTlxVko2SmU2eHfSAbYBQVVfeXFMT3p6aTg5dTJsbE1RSVZNYWRzLWM2T3pqMzVpNUUyUzQ5enV3bkJoNE1xWTFGNTBUZFRicVM4S2NJNlVmc1JCUmVnSThLTEFFdjlBN0Y3V3J6bmRBVHR4Mk5PbWU3bDFCV295UENqQ2RTVTVVbDhJTk9QSGxyTS1acmFieVd4d2gxVTEyQ19Ed1BuMHBLSkNUWlRvM1ZrX2x5VzBpZjNMdGx1MW9mQVVLTVFyVF9xa2c?oc=5)
+
+---
 
 ### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
 

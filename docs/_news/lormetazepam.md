@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lormetazepam?">
-<strong>Lormetazepam</strong> tiene actualmente <strong>38 noticias</strong> y 8 indicaciones predichas.
+<strong>Lormetazepam</strong> tiene actualmente <strong>44 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ Esta página combina las indicaciones predichas por IA para Lormetazepam con las
 <p><a href="{{ '/drugs/lormetazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (38)
+## Noticias relacionadas (44)
+
+### [Quince minutos de mindfulness: la app con 'sello médico' que reduce un 30% la ansiedad entre los MIR - Redacción Médica](https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0xKNmxtX1gzTGFYd3NuLVlZVDI4cEI0cUtlRVlfZDVGbUNDOXZRb1JwRENoY2lJQ0UwNnJIbmhuX1BoMlVsUmI5WWdCY1NRb3htUlpMTTg1am91MWhoZmFEMjUxcmNKajlVMlRmX19oalZROGtBVktmUnREMllOY1FORmV0WUZyOGFEanFQQzJ5SGFXY0xsZndETHlVUnlWZmhuOUFBam5XMlZ2YmM5VEVpYzZRTmNlVTIwXy0yVHM1bXZpRkxTMF9LNDhncGdNMHF1SGpJSC1fS0gzRDBWU1dVZkZkV2xudk10cVNhaXktWWpGenFfQ3k2MkFsZWkzUlHSAYcCQVVfeXFMTjFVMExPdTc4bE9rQzZidXdSVzlLNkdOWDlqemVRUFBia1A4LWhSbGxUSTJ5NnVHenhDc2FLSzBia0gyS0xucVZPcU93S3RsNFREOERMYU9sRGxjTVBFTVlpRHVjMHY1MWM0WUhJdUFadWJvWG00WEhLajAxVHhPUWZfMzBOcDl1UGdWS29xS0NrdUxQXzd2TUpNUVZGaENyXzNoOTN2R0N0U2tDSGl3bnVsNHg2aUpPeFYyUkhHNlNodVhfazA3Yks4WjdGOFpnc3JaVVh4dFA0SWt1TjM4b3BxLTdVaWR0RlQ5VjdIUm9OWnJlVkFIZ1prV3NoVGVjalIyQV9NSVE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0xKNmxtX1gzTGFYd3NuLVlZVDI4cEI0cUtlRVlfZDVGbUNDOXZRb1JwRENoY2lJQ0UwNnJIbmhuX1BoMlVsUmI5WWdCY1NRb3htUlpMTTg1am91MWhoZmFEMjUxcmNKajlVMlRmX19oalZROGtBVktmUnREMllOY1FORmV0WUZyOGFEanFQQzJ5SGFXY0xsZndETHlVUnlWZmhuOUFBam5XMlZ2YmM5VEVpYzZRTmNlVTIwXy0yVHM1bXZpRkxTMF9LNDhncGdNMHF1SGpJSC1fS0gzRDBWU1dVZkZkV2xudk10cVNhaXktWWpGenFfQ3k2MkFsZWkzUlHSAYcCQVVfeXFMTjFVMExPdTc4bE9rQzZidXdSVzlLNkdOWDlqemVRUFBia1A4LWhSbGxUSTJ5NnVHenhDc2FLSzBia0gyS0xucVZPcU93S3RsNFREOERMYU9sRGxjTVBFTVlpRHVjMHY1MWM0WUhJdUFadWJvWG00WEhLajAxVHhPUWZfMzBOcDl1UGdWS29xS0NrdUxQXzd2TUpNUVZGaENyXzNoOTN2R0N0U2tDSGl3bnVsNHg2aUpPeFYyUkhHNlNodVhfazA3Yks4WjdGOFpnc3JaVVh4dFA0SWt1TjM4b3BxLTdVaWR0RlQ5VjdIUm9OWnJlVkFIZ1prV3NoVGVjalIyQV9NSVE?oc=5)
+
+---
+
+### [Investigación revela la relación del acoso escolar con la ansiedad y la depresión - El Diario de Madryn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3JzaElLblhsWU5lMFNXakZzTENSUUQzNURmY0hqbFpyOHNzaXUtNHcwRVFXSTdYRkV2T05DYTlVNHBVcGYzTFl6LUxQZUIxTTZtczJoTE1qU19sVFJGUE9XSTRWQU5lbjhhZ09COWJOSWNGSFZsMDdZd19QT0ZYcmlqa0hvaVIzSEpHT01xajVvRHJGMFdEU3N3dktmbjdaQmFqb1VUamVzc0hLalBkRW5JMHNqMHF5cFE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El Diario de Madryn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3JzaElLblhsWU5lMFNXakZzTENSUUQzNURmY0hqbFpyOHNzaXUtNHcwRVFXSTdYRkV2T05DYTlVNHBVcGYzTFl6LUxQZUIxTTZtczJoTE1qU19sVFJGUE9XSTRWQU5lbjhhZ09COWJOSWNGSFZsMDdZd19QT0ZYcmlqa0hvaVIzSEpHT01xajVvRHJGMFdEU3N3dktmbjdaQmFqb1VUamVzc0hLalBkRW5JMHNqMHF5cFE?oc=5)
+
+---
+
+### [Alumnos de Salesianos ganan el Premio Techlab al Proyecto Más Innovador con «Kalma T», una app contra la ansiedad juvenil - Rota al dia](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQlNTTjR6c29yNkdBa2VaZU9wTHNXYXlzajhwV1gzbEIxOEdkRjN4cmw3eTY2M0NrVHNxZnUxS2hUOXJBcGI1M1ozUmIxLVpEX0xCUzVjWXBSbjhzcXU1OUtDUnNSb0lsdEpST2VsRGtRaUJHRS1SbUFTWHhab0xhcDVzR09NOW85c296bEVjVU5KQXRZRGZSSHJNcEV3N3F4NmZFOENtazNMRGM5TUJiN2QtWTQtMHd1Q1Qwd1pmOGhNMk1fVGtSNEJ5Q2hMcC1wWlB5aXR5NHc1clpZZml5QWhnaEs?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Rota al dia](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQlNTTjR6c29yNkdBa2VaZU9wTHNXYXlzajhwV1gzbEIxOEdkRjN4cmw3eTY2M0NrVHNxZnUxS2hUOXJBcGI1M1ozUmIxLVpEX0xCUzVjWXBSbjhzcXU1OUtDUnNSb0lsdEpST2VsRGtRaUJHRS1SbUFTWHhab0xhcDVzR09NOW85c296bEVjVU5KQXRZRGZSSHJNcEV3N3F4NmZFOENtazNMRGM5TUJiN2QtWTQtMHd1Q1Qwd1pmOGhNMk1fVGtSNEJ5Q2hMcC1wWlB5aXR5NHc1clpZZml5QWhnaEs?oc=5)
+
+---
+
+### [Javier Aguirre comprueba el estado de ansiedad del Atlético de Simeone, con las bajas de Julián Alvarez y Baena - El Periódico de España](https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2dWV0Y3Rm5McXUySkJXQzRRZ09IaWdCVm9jaWlfWExXNzQwNmxfWWZmM1pjUzFCXzhFaHBWUm41SnYxVVhZTDdYVm9NU1J4M1hkVERrRGV0WkJiUV9CYkJJMmQzSW5sd2NHNEdJZGhRaXFHVTEwUVJ1eXByeXZacDN4S0dfX0RHSlFBVDBFNzhLbzNY0gGUAUFVX3lxTE1Nc0Q1dWtJZzVhWDBEUzBnckZSMXAtMXc3N01UZWYxSUJlb3R0UC1Dbi1sYWlIYlpHZ2dUWG1RalQwaXpSSXFLUkJrTWdHVEpwNXl1VzFqVk0tRlRER0pvaDF6X2F5ZElTQzJfV2Rzb1FqSWhnYTNBVDR6aDlWeUhiRkdjWlpXY3N0OXAtRTNRdzg0RG8?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El Periódico de España](https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2dWV0Y3Rm5McXUySkJXQzRRZ09IaWdCVm9jaWlfWExXNzQwNmxfWWZmM1pjUzFCXzhFaHBWUm41SnYxVVhZTDdYVm9NU1J4M1hkVERrRGV0WkJiUV9CYkJJMmQzSW5sd2NHNEdJZGhRaXFHVTEwUVJ1eXByeXZacDN4S0dfX0RHSlFBVDBFNzhLbzNY0gGUAUFVX3lxTE1Nc0Q1dWtJZzVhWDBEUzBnckZSMXAtMXc3N01UZWYxSUJlb3R0UC1Dbi1sYWlIYlpHZ2dUWG1RalQwaXpSSXFLUkJrTWdHVEpwNXl1VzFqVk0tRlRER0pvaDF6X2F5ZElTQzJfV2Rzb1FqSWhnYTNBVDR6aDlWeUhiRkdjWlpXY3N0OXAtRTNRdzg0RG8?oc=5)
+
+---
+
+### [Los jóvenes toleran cada vez peor la incertidumbre: un factor clave en el aumento de la ansiedad](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMzA1aVVBa3lCQWlPOTRQT0NfdGpjajIyb3pUQ21wWWxpb1J0aHBJYXE2WHpqZnBaalNqQVNid3dIU0UzZFdQZFEzdzBuMG9mUlpNWHhZTmg3ckJqMEYxRjB2eXNCSldzRTM1V19EeUZ0ZF82NVVkc1hUN1FOWEVINFRjTzEwTlVhMDdTUW9yZEM2MmpucGRzanNvQm5Jd1JnMnlRV05JbE82VnRXaDJsV0xISTF4TFhTcS1OYVNBT0dMMTMyaFM5VnctcHJLYXM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMzA1aVVBa3lCQWlPOTRQT0NfdGpjajIyb3pUQ21wWWxpb1J0aHBJYXE2WHpqZnBaalNqQVNid3dIU0UzZFdQZFEzdzBuMG9mUlpNWHhZTmg3ckJqMEYxRjB2eXNCSldzRTM1V19EeUZ0ZF82NVVkc1hUN1FOWEVINFRjTzEwTlVhMDdTUW9yZEM2MmpucGRzanNvQm5Jd1JnMnlRV05JbE82VnRXaDJsV0xISTF4TFhTcS1OYVNBT0dMMTMyaFM5VnctcHJLYXM?oc=5)
+
+---
+
+### [José María Rueda, adiestrador canino: "Los perros en una casa grande se sienten inseguros y sufren ansiedad" - El Español](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLURJVHowVFNOaUg5dFJCU2RSMmJsaGh3R0hMYnpHMzAwRlZVYjlvbDJ4ZTNXbzRCU3c4SU54Vy1fMlhPMExwTW5kVTZvMk1OYk1sVk9jc09rU2dyWTVDeHVHOFl6NTJBN2N1THY5bmhfTGRXaHhEQWdOdHNJS29kYXN0SHBUeE14d2VEbFdGQVM4c205YUxkTm96VVFIMGtsc0VVaGFMTFpsMHkxZ1JibzN6Tnl1OHE5Nkp6aEFrZWhHY0pBVGg0NmR1dzk4WHRUSTQ0U2JVQ2pZQnNFalh0ZmdiS1VGNDVkS0tz0gHwAUFVX3lxTFA0bDNDdFFhbUJIMUtHenR2ZndPRkdPMUR0elhSNDV2UVR4ci1jbjdzU1VSbm9ZbGhZQWJwZXl6Ny1uVnRud2hFbGViWmw5M1NlT3NWVl9FMlhfc2ltcTRLcnJDVzQ3eks2NW9kMXU0MzVaUTZxZnZKZ3JzZmU1RUZWVWNtMTg0RVFucks0RnIxNXRkckozQWRvd2cxc1ZHYW0zb2xtUU5zRDFjWTE1YUZIM3BSYkpyblJ0MXFfc09rd19FQUdQWktXVjhYOVlWbnM4UlZDMDV1MjctaEFEdXRPUHFNaXE0ekpudGFZSEdkQw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLURJVHowVFNOaUg5dFJCU2RSMmJsaGh3R0hMYnpHMzAwRlZVYjlvbDJ4ZTNXbzRCU3c4SU54Vy1fMlhPMExwTW5kVTZvMk1OYk1sVk9jc09rU2dyWTVDeHVHOFl6NTJBN2N1THY5bmhfTGRXaHhEQWdOdHNJS29kYXN0SHBUeE14d2VEbFdGQVM4c205YUxkTm96VVFIMGtsc0VVaGFMTFpsMHkxZ1JibzN6Tnl1OHE5Nkp6aEFrZWhHY0pBVGg0NmR1dzk4WHRUSTQ0U2JVQ2pZQnNFalh0ZmdiS1VGNDVkS0tz0gHwAUFVX3lxTFA0bDNDdFFhbUJIMUtHenR2ZndPRkdPMUR0elhSNDV2UVR4ci1jbjdzU1VSbm9ZbGhZQWJwZXl6Ny1uVnRud2hFbGViWmw5M1NlT3NWVl9FMlhfc2ltcTRLcnJDVzQ3eks2NW9kMXU0MzVaUTZxZnZKZ3JzZmU1RUZWVWNtMTg0RVFucks0RnIxNXRkckozQWRvd2cxc1ZHYW0zb2xtUU5zRDFjWTE1YUZIM3BSYkpyblJ0MXFfc09rd19FQUdQWktXVjhYOVlWbnM4UlZDMDV1MjctaEFEdXRPUHFNaXE0ekpudGFZSEdkQw?oc=5)
+
+---
 
 ### [Hong Na-nyu sufre ansiedad social y problemas de salud por el efecto rebote](https://news.google.com/rss/articles/CBMickFVX3lxTE9QaGZrYTV0TGg4anpxZXZPci1xZ0Y0Y3ZMVHFWa0ROSXctVnhGSE1QVkxDYS11b251S0Z0NXRJeDZDcjhUOVpleUZ4SklqRXFQdFdnNWROYUdoUGhXVHNydHFDcjlPUFNDa2FEb3lRSkFiZw?oc=5)
 

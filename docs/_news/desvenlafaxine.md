@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>14 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>16 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (16)
+
+### [Investigación revela la relación del acoso escolar con la ansiedad y la depresión - El Diario de Madryn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3JzaElLblhsWU5lMFNXakZzTENSUUQzNURmY0hqbFpyOHNzaXUtNHcwRVFXSTdYRkV2T05DYTlVNHBVcGYzTFl6LUxQZUIxTTZtczJoTE1qU19sVFJGUE9XSTRWQU5lbjhhZ09COWJOSWNGSFZsMDdZd19QT0ZYcmlqa0hvaVIzSEpHT01xajVvRHJGMFdEU3N3dktmbjdaQmFqb1VUamVzc0hLalBkRW5JMHNqMHF5cFE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [El Diario de Madryn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3JzaElLblhsWU5lMFNXakZzTENSUUQzNURmY0hqbFpyOHNzaXUtNHcwRVFXSTdYRkV2T05DYTlVNHBVcGYzTFl6LUxQZUIxTTZtczJoTE1qU19sVFJGUE9XSTRWQU5lbjhhZ09COWJOSWNGSFZsMDdZd19QT0ZYcmlqa0hvaVIzSEpHT01xajVvRHJGMFdEU3N3dktmbjdaQmFqb1VUamVzc0hLalBkRW5JMHNqMHF5cFE?oc=5)
+
+---
+
+### [El ruido de tu colonia te quita el sueño: en el Estado de México ya se asocia con más depresión](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Rb1ZDRVNiQmhDaW9ScW9sbGtJTnJHbmNqb2xESFZDZ1E0VDV6YnJkd0tMbm8zM01ZMC0w?oc=5)
+
+2026-12-13 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Rb1ZDRVNiQmhDaW9ScW9sbGtJTnJHbmNqb2xESFZDZ1E0VDV6YnJkd0tMbm8zM01ZMC0w?oc=5)
+
+---
 
 ### [Diabetes y depresión: el cansancio de cuidarse cada día, cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
 

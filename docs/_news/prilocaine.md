@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prilocaine. 10 indicaciones predichas."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prilocaine?">
-<strong>Prilocaine</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Prilocaine</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Prilocaine con las �
 <li class="indication-matched">neuralgia<span class="indication-tag">📰 neuralgia</span></li>
 <li>migraña con aura del tronco encefálico (migraine with brainstem aura)</li>
 <li>Eccema atópico (atopic eczema)</li>
-<li>allergic asthma</li>
+<li class="indication-matched">allergic asthma<span class="indication-tag">📰 asma alérgica</span></li>
 <li>rhinitis</li>
 <li>Conjuntivitis rosácea (rosacea conjunctivitis)</li>
 </ul></li>
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Prilocaine con las �
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (6)
+
+### [El CIBIR estudia el papel de los telómeros en el asma alérgica grave](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSE14U2liQUR2YVMwdUpQcnM5YnIwMnhuVlAwTklTLV92Rk9IM2tjRE9XcEZhRVR3V0ppbWowYkVNNWowc1J5VzZzcDZYdXdyQTJ5UkNlWGtaVW9PbmotTzVHeGE3UWQ3ZHZmQmJMSzJJZmU2Ty1sU0xiM05Qa2o0dFdMcDhzcEUzVURtWHlIR1ItVWViMkdzVG5GOHg2ZXNuaVMtcmRad3NudjA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">asma</span> <span class="news-indication-tag">asma alérgica</span>
+
+<span class="news-basis">Relación: “asma alérgica” → indicación predicha «allergic asthma» (L5)</span>
+
+Fuente: [NueveCuatroUno](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSE14U2liQUR2YVMwdUpQcnM5YnIwMnhuVlAwTklTLV92Rk9IM2tjRE9XcEZhRVR3V0ppbWowYkVNNWowc1J5VzZzcDZYdXdyQTJ5UkNlWGtaVW9PbmotTzVHeGE3UWQ3ZHZmQmJMSzJJZmU2Ty1sU0xiM05Qa2o0dFdMcDhzcEUzVURtWHlIR1ItVWViMkdzVG5GOHg2ZXNuaVMtcmRad3NudjA?oc=5)
+
+---
+
+### [El CIBIR busca nuevas vías para combatir el asma alérgica grave - La Rioja](https://news.google.com/rss/articles/CBMingFBVV95cUxQQWEyOE9FSTl6QmI0VlBPWDBEX1prTTRVcG1XTk9URlc1eEVlTzd6dFIxY1JCV2pqOEZITEFCUjFjM25FYjR1TlYxd3VnYXZPWkd2VEJaU0Q0RktYSEl1cEdIeXZ0eHByWjNPVGF3dXgwcVhBejBGQy1QVERiZEhucFFPdDhLY3hNSnVOZUlxUkYzZlFZTzFzZE9fTVMtUdIBowFBVV95cUxQYjdqVkV6VWJpTXZib2REeE52VnJweXhYUGhmMXVRdGVneDlDQXJ6MnlsLWRhSUs3QU9MUTFydW9oQ2M4VEZwTWNzT2t4YjJuS2xPb1lhNHVYMUx2QUdyNkR1N1BYQlh3MEQ3Rm02RlNfQTU0bXYtUzBkdlIzLVJpVGZxbm5JRGVmZDdkYlg3R3RtQ0cxX1FXbTQ1OHpIekZPWXdZ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">asma</span> <span class="news-indication-tag">asma alérgica</span>
+
+<span class="news-basis">Relación: “asma alérgica” → indicación predicha «allergic asthma» (L5)</span>
+
+Fuente: [La Rioja](https://news.google.com/rss/articles/CBMingFBVV95cUxQQWEyOE9FSTl6QmI0VlBPWDBEX1prTTRVcG1XTk9URlc1eEVlTzd6dFIxY1JCV2pqOEZITEFCUjFjM25FYjR1TlYxd3VnYXZPWkd2VEJaU0Q0RktYSEl1cEdIeXZ0eHByWjNPVGF3dXgwcVhBejBGQy1QVERiZEhucFFPdDhLY3hNSnVOZUlxUkYzZlFZTzFzZE9fTVMtUdIBowFBVV95cUxQYjdqVkV6VWJpTXZib2REeE52VnJweXhYUGhmMXVRdGVneDlDQXJ6MnlsLWRhSUs3QU9MUTFydW9oQ2M4VEZwTWNzT2t4YjJuS2xPb1lhNHVYMUx2QUdyNkR1N1BYQlh3MEQ3Rm02RlNfQTU0bXYtUzBkdlIzLVJpVGZxbm5JRGVmZDdkYlg3R3RtQ0cxX1FXbTQ1OHpIekZPWXdZ?oc=5)
+
+---
+
+### [El CIBIR investiga nuevas vías de tratamiento contra el asma alérgica grave](https://news.google.com/rss/articles/CBMirAFBVV95cUxPNERmbmh6TjdNTW44UEoyUWpIeEZESlpQaDBFeWU1MEExcGpPdU9yNzhqSk02RkJ0aklhZmNOVmpJLURMSi1sa3VPZzAzLUlXcEF1dlJnbmh4eF94ZWV5ekdkbHZHTEZpSm9kMzhYYU1MRkU2T2plZmxwR2w1RTBpMVFjeF93Wk45cm5DT0dfbDZ0dl9MVjFWWUJ1dUJqV1JET1ZYcDNHS3JfS3VB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">asma</span> <span class="news-indication-tag">asma alérgica</span>
+
+<span class="news-basis">Relación: “asma alérgica” → indicación predicha «allergic asthma» (L5)</span>
+
+Fuente: [ActualidadRiojaBaja](https://news.google.com/rss/articles/CBMirAFBVV95cUxPNERmbmh6TjdNTW44UEoyUWpIeEZESlpQaDBFeWU1MEExcGpPdU9yNzhqSk02RkJ0aklhZmNOVmpJLURMSi1sa3VPZzAzLUlXcEF1dlJnbmh4eF94ZWV5ekdkbHZHTEZpSm9kMzhYYU1MRkU2T2plZmxwR2w1RTBpMVFjeF93Wk45cm5DT0dfbDZ0dl9MVjFWWUJ1dUJqV1JET1ZYcDNHS3JfS3VB?oc=5)
+
+---
+
+### [El Cibir investiga el papel de los telómeros en el asma alérgica grave y explora una terapia intranasal - La Rioja](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDYyamVnYUFEcDQzMHYzUlBPbWl4Z3hRVmtqTHhWVDA0UkFPcHRiNWY1TkZYTWZGcUZLVVlXZ0FVRUQ1bzZrOVZILTFDNUc3YzZEMG10NGFQQWxjS2hzTjBXSWRMY3BLVlRqLUhSZVRCbnItbjctQk5Eckhqb3Y4WU03WjM1bDNfYnA1S2hLRTc4TzU4OTVhWWVOSW9yYUlMNHF0ZUJNS2VKY2vSAbABQVVfeXFMUEpwWVQ0VkVLWmJIaUpXWk1VQ210M01aV3VHUHM1czRWY2F5S1B5XzNUcnFvZWVtVGQxeWpzejNEM2JNQ1p0N2R3WF9weXlJSWV3VFRnZkhENTVaSDlfeTR6aHZaUzluWXpCRFNHNVNqS3lNaXBac0t0aXhvOWF4S2pxRTNsRGdXeG9SNzY0NG1OelNQeFpqVk54NDRyVDN5Q1d6eVEwN0Z0YVlxd1ZZTEc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">asma</span> <span class="news-indication-tag">asma alérgica</span>
+
+<span class="news-basis">Relación: “asma alérgica” → indicación predicha «allergic asthma» (L5)</span>
+
+Fuente: [La Rioja](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDYyamVnYUFEcDQzMHYzUlBPbWl4Z3hRVmtqTHhWVDA0UkFPcHRiNWY1TkZYTWZGcUZLVVlXZ0FVRUQ1bzZrOVZILTFDNUc3YzZEMG10NGFQQWxjS2hzTjBXSWRMY3BLVlRqLUhSZVRCbnItbjctQk5Eckhqb3Y4WU03WjM1bDNfYnA1S2hLRTc4TzU4OTVhWWVOSW9yYUlMNHF0ZUJNS2VKY2vSAbABQVVfeXFMUEpwWVQ0VkVLWmJIaUpXWk1VQ210M01aV3VHUHM1czRWY2F5S1B5XzNUcnFvZWVtVGQxeWpzejNEM2JNQ1p0N2R3WF9weXlJSWV3VFRnZkhENTVaSDlfeTR6aHZaUzluWXpCRFNHNVNqS3lNaXBac0t0aXhvOWF4S2pxRTNsRGdXeG9SNzY0NG1OelNQeFpqVk54NDRyVDN5Q1d6eVEwN0Z0YVlxd1ZZTEc?oc=5)
+
+---
 
 ### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
 

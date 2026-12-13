@@ -211,6 +211,16 @@ Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlE
 
 ---
 
+### [«El sacrificio de la calvicie por el arte»: Lee Jung-hoo, ex actor infantil, fallece tras luchar contra el cáncer de estómago… Hoy (día 10) se cumplen 10 años de su muerte](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rX1VMNWdhRkxGYk1zSFBDWkdkZHoyY2l2cFVIUjB1dTZIS1U2YUpDcmppaTJDYWd6aDJzTmZjdS02cnZLMzUtREV0ZHE4UW54cmoyVzhWbFBPdDZpOS1yUTBYMG1sR0JEeFQ2Nk1FdU4tcEVaYjRr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L2)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rX1VMNWdhRkxGYk1zSFBDWkdkZHoyY2l2cFVIUjB1dTZIS1U2YUpDcmppaTJDYWd6aDJzTmZjdS02cnZLMzUtREV0ZHE4UW54cmoyVzhWbFBPdDZpOS1yUTBYMG1sR0JEeFQ2Nk1FdU4tcEVaYjRr?oc=5)
+
+---
+
 ### [Llegó a la final en Gran Hermano 2016, le diagnosticaron cáncer con metástasis, hoy está internado y pide ayuda desesperado: "Estoy pesando 48 kilos" - Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1ZjN2g3Y1cyR3lwVUxsSURmTV9CSGdqYTV4UFdVbGxpU2FrN3NsekRNUHpRMk05b2tFZk1NVTBJQVdKbWZveHZMN3htRzNoclBna3N4TldTbU5tdEJ6R1hTbWMxOTUteEVxal9GdnRCdmw4TWFwOTdkNHBrYXc2S2Zmc0lUTUFT?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
@@ -528,16 +538,6 @@ Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQ
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L2)</span>
 
 Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYWZ4M1pxMnVtQkZwVV80SUcyU3pXcGRobHhGWElEcV80ZThURjJ5Y2ZvOHJvTVlvYlRndEhxZXlDcm43Q252SXo0RnN6UTZHdDNkZ1ozb1hyVWROTTFNU3pmdkJjSnFvLUE4Y0d6Y3JtQ25fWWJhSExoOTR1cHJsYmtPTVpLV203ZHVuU1VuWVJCTFIxU19aNHlSR21RY2JLcENCRmR2VnY2YW1fYUhRWHNoekYyTDZvcjNGbzc2YzdHdW1LWXRBWjlzY3VGNkg0dDVmc3BqYzBoMXJaMlFUQ0RVSTlGVjZuaHlQY0tLYTFNTnNSVlgwZ2lGVGY?oc=5)
-
----
-
-### ["Nunca se es demasiado joven": Sophie, de 21 años, narra su historia de cáncer terminal](https://news.google.com/rss/articles/CBMizgFBVV95cUxNaWFpc1FSUHFRVTE1YVB5Nl82Yk0yMEtOWVBEQ2lPa2ZDREFnVWkwVkFMRXh1dUhobjBxbTNzdmlEdFNfN1NKeVprSWI5Z0ZoeGdaTzJDUUJUdHVIT0RlVXFkX29FWjhoWHJheng1NW5iRnVkNTQzT281WnVWZDdJQWJnUFZITnNBMWUxU1U0QnE0ampXaktIckkzd0Zhd1VONjV3RnEzX1gyMVNZSW04SzUxdHp5azRuNy12TzFydjZLM01fcTZrTnhCSkh6Zw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L2)</span>
-
-Fuente: [Debate](https://news.google.com/rss/articles/CBMizgFBVV95cUxNaWFpc1FSUHFRVTE1YVB5Nl82Yk0yMEtOWVBEQ2lPa2ZDREFnVWkwVkFMRXh1dUhobjBxbTNzdmlEdFNfN1NKeVprSWI5Z0ZoeGdaTzJDUUJUdHVIT0RlVXFkX29FWjhoWHJheng1NW5iRnVkNTQzT281WnVWZDdJQWJnUFZITnNBMWUxU1U0QnE0ampXaktIckkzd0Zhd1VONjV3RnEzX1gyMVNZSW04SzUxdHp5azRuNy12TzFydjZLM01fcTZrTnhCSkh6Zw?oc=5)
 
 ---
 

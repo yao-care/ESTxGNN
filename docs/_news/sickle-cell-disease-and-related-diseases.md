@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre anemia falciforme (sickle cell disease and related diseases)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre anemia falciforme (sickle cell disease and related diseases). 5 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre anemia falciforme (sickle cell disease and related diseases). 8 noticias, 1 medicamentos relacionados."
 permalink: /news/sickle-cell-disease-and-related-diseases/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre anemia falciforme (sickle cell disease and related diseases)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre anemia falciforme (sickle cell disease and related diseases)?">
-<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
+<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «anemia falciforme» y
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (8)
+
+### [Terapia de Beam Therapeutics para anemia falciforme sin crisis graves - Investing.com España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0Q0Zk9ZbmdUWFYxbURmS0hiZkh4ck5qcVI1Uzd6dE5keUxXeXNFekRQZ1FiS2xsUmwySFAxb2JxcUwzS21NMFdWVXFGS2xmSlBfRTgxLUxtNmVZVzRMSVdNVkxfeE5CdHpnWk5wNGQxeFBFYzhjd2ZRQkRBNU1jN1BKWDREM0E2Vmd6ejF1eElaeER2V2J5UFR6VjFPVVh3Tm9KbThLQk9GeGNmQjFVVXdza205QjNUQ0luanFTSXR1MTg?oc=5)
+
+2026-12-12
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0Q0Zk9ZbmdUWFYxbURmS0hiZkh4ck5qcVI1Uzd6dE5keUxXeXNFekRQZ1FiS2xsUmwySFAxb2JxcUwzS21NMFdWVXFGS2xmSlBfRTgxLUxtNmVZVzRMSVdNVkxfeE5CdHpnWk5wNGQxeFBFYzhjd2ZRQkRBNU1jN1BKWDREM0E2Vmd6ejF1eElaeER2V2J5UFR6VjFPVVh3Tm9KbThLQk9GeGNmQjFVVXdza205QjNUQ0luanFTSXR1MTg?oc=5)
+
+---
+
+### [La terapia contra la anemia falciforme de Beam Therapeutics alivia los síntomas en un estudio en fase inicial](https://news.google.com/rss/articles/CBMid0FVX3lxTFBHQnJhSElJU1JaeW05RzNmN24zbFQ1VUdpNGdvbEtkR05lVXI3UFlXRWxFZ3hkXzB4eWZVbHRPR2tTVjBDRlZtV2h4RlA4T05WSjFsay1yMkNISE8wdjlpMHVBUENHT01xLVBIdWlMYkxBdTVQcEJF?oc=5)
+
+2026-12-12
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBHQnJhSElJU1JaeW05RzNmN24zbFQ1VUdpNGdvbEtkR05lVXI3UFlXRWxFZ3hkXzB4eWZVbHRPR2tTVjBDRlZtV2h4RlA4T05WSjFsay1yMkNISE8wdjlpMHVBUENHT01xLVBIdWlMYkxBdTVQcEJF?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zSUYxZkZiMGFXYkwtQ2JRcnRpMGNPMzNocVUteXJaNGplZU9mcGVFaEhBWWFkZ3Y4M1QzOFVvX05Zc1hWanE5UzVlZ0xKYk5qdGFfNXVrcldrWE5YTUlldXZSWXRRX1NVTjd3NW9VQmIzTm52d3pTeA?oc=5)
+
+---
+
+### [Avance médico contra la anemia falciforme mediante nuevo tratamiento oral - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0xyd3JlZUNPYVJGbHZ0bzBkdWdUWFZZUTNtLTNaUmpkeXpBT29qOC1oemhIMU4xT3Q3a1QwWDFubzBONURMdUtDdDRtekQ4dXMxTVhYakNRZVF1azRxZjJ0dHNWYVZMQjRUMldOZWZ2LTFIVEs4TktqSFRGMEt6YVE1RXFlQVN4Yy1ybHdlLU5PdXBoaFhEbXVIQVAzOHZ2SmJEM0tCbUk2azU3S2RtZQ?oc=5)
+
+2026-12-08
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0xyd3JlZUNPYVJGbHZ0bzBkdWdUWFZZUTNtLTNaUmpkeXpBT29qOC1oemhIMU4xT3Q3a1QwWDFubzBONURMdUtDdDRtekQ4dXMxTVhYakNRZVF1azRxZjJ0dHNWYVZMQjRUMldOZWZ2LTFIVEs4TktqSFRGMEt6YVE1RXFlQVN4Yy1ybHdlLU5PdXBoaFhEbXVIQVAzOHZ2SmJEM0tCbUk2azU3S2RtZQ?oc=5)
+
+---
 
 ### [Novo Nordisk presentará estudios sobre anemia falciforme y hemofilia A en reunión de ASH - Diario de Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFlETHNIc1lzMVpYeGZteEY4eXRXYUVKR2xPYTF5ZWNMYlVPYjFMTEVUZTY5MkhnWEk3X1BVSlV5VGg3dDdfUEpQSEMxTERYU3FWNVNSZlZjWkVtb3JaM2F5VjhFcF9XcG5pRjBoSGR0bFU4RTZMczRVdXJpQlBpRHpYYVNqdEFFYnVjRzNESkJ2aGphZEVYa0hQRzFCRGl5UzdkcW9RZ1MxQ2RveTRyMUpwSEd1V2xPYVFZV29kaVVpQXNxLWRUa0hIbnBnZmlFcjlsQ25kaw?oc=5)
 

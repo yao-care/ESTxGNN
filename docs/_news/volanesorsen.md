@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (28)
+
+### [Terapia de Beam Therapeutics para anemia falciforme sin crisis graves - Investing.com España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0Q0Zk9ZbmdUWFYxbURmS0hiZkh4ck5qcVI1Uzd6dE5keUxXeXNFekRQZ1FiS2xsUmwySFAxb2JxcUwzS21NMFdWVXFGS2xmSlBfRTgxLUxtNmVZVzRMSVdNVkxfeE5CdHpnWk5wNGQxeFBFYzhjd2ZRQkRBNU1jN1BKWDREM0E2Vmd6ejF1eElaeER2V2J5UFR6VjFPVVh3Tm9KbThLQk9GeGNmQjFVVXdza205QjNUQ0luanFTSXR1MTg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0Q0Zk9ZbmdUWFYxbURmS0hiZkh4ck5qcVI1Uzd6dE5keUxXeXNFekRQZ1FiS2xsUmwySFAxb2JxcUwzS21NMFdWVXFGS2xmSlBfRTgxLUxtNmVZVzRMSVdNVkxfeE5CdHpnWk5wNGQxeFBFYzhjd2ZRQkRBNU1jN1BKWDREM0E2Vmd6ejF1eElaeER2V2J5UFR6VjFPVVh3Tm9KbThLQk9GeGNmQjFVVXdza205QjNUQ0luanFTSXR1MTg?oc=5)
+
+---
+
+### [La terapia contra la anemia falciforme de Beam Therapeutics alivia los síntomas en un estudio en fase inicial](https://news.google.com/rss/articles/CBMid0FVX3lxTFBHQnJhSElJU1JaeW05RzNmN24zbFQ1VUdpNGdvbEtkR05lVXI3UFlXRWxFZ3hkXzB4eWZVbHRPR2tTVjBDRlZtV2h4RlA4T05WSjFsay1yMkNISE8wdjlpMHVBUENHT01xLVBIdWlMYkxBdTVQcEJF?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBHQnJhSElJU1JaeW05RzNmN24zbFQ1VUdpNGdvbEtkR05lVXI3UFlXRWxFZ3hkXzB4eWZVbHRPR2tTVjBDRlZtV2h4RlA4T05WSjFsay1yMkNISE8wdjlpMHVBUENHT01xLVBIdWlMYkxBdTVQcEJF?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zSUYxZkZiMGFXYkwtQ2JRcnRpMGNPMzNocVUteXJaNGplZU9mcGVFaEhBWWFkZ3Y4M1QzOFVvX05Zc1hWanE5UzVlZ0xKYk5qdGFfNXVrcldrWE5YTUlldXZSWXRRX1NVTjd3NW9VQmIzTm52d3pTeA?oc=5)
+
+---
 
 ### [La provincia de Lam Dong está implementando urgentemente medidas para prevenir y controlar la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHVybGNHSkFBZTNuMnE5Q2U1ZUNza0U3YlY2UEtpYkN4eGxfYldFbGZRaHBVRFFULUtTUkZxZEp3OWRnYmljTVZLd2s3OGY5RnVkT1A2cUYybjhzVjhwRTVLdXd2eXY3WFFtNUZuM0V3cDdRSUh0eHVCbDRzeW4zRGtYVU9nNEtMV1VJXzJkWVNwVU51MmlxWThPbw?oc=5)
 
@@ -121,6 +141,16 @@ Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMikAJBVV95cUxQUTExMDB
 <span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeEc3VW5GNUpmQzd2S0RNUzROeElCWURuMVlCTng3MVlZM3ZuM0lrbHJRYWVqd0x4WjFiS19hZVVWNGJ5cDRDRFNlbXljN2VMVW4zelRWUGFORUg1bTA3ZWlZcXRLeEVUVlFFNGxqSXlHYl96RVcya3VxS2RVMDZaWkFoNlhkQlVjMTFFMDJqd1RHRDBjZVhrWnhWX1lMTWF2TERrWWpHT0c4aWVQMm1J?oc=5)
+
+---
+
+### [Avance médico contra la anemia falciforme mediante nuevo tratamiento oral - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0xyd3JlZUNPYVJGbHZ0bzBkdWdUWFZZUTNtLTNaUmpkeXpBT29qOC1oemhIMU4xT3Q3a1QwWDFubzBONURMdUtDdDRtekQ4dXMxTVhYakNRZVF1azRxZjJ0dHNWYVZMQjRUMldOZWZ2LTFIVEs4TktqSFRGMEt6YVE1RXFlQVN4Yy1ybHdlLU5PdXBoaFhEbXVIQVAzOHZ2SmJEM0tCbUk2azU3S2RtZQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0xyd3JlZUNPYVJGbHZ0bzBkdWdUWFZZUTNtLTNaUmpkeXpBT29qOC1oemhIMU4xT3Q3a1QwWDFubzBONURMdUtDdDRtekQ4dXMxTVhYakNRZVF1azRxZjJ0dHNWYVZMQjRUMldOZWZ2LTFIVEs4TktqSFRGMEt6YVE1RXFlQVN4Yy1ybHdlLU5PdXBoaFhEbXVIQVAzOHZ2SmJEM0tCbUk2azU3S2RtZQ?oc=5)
 
 ---
 
