@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pioglitazone. 9 indicaciones predichas."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>17 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (22)
+
+### [Diabetes y depresión: el cansancio de cuidarse cada día, cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
+
+---
+
+### [Cómo ayudar a una persona con diabetes: guía para la familia y qué hacer si le baja el azúcar](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjRwVUZ3dXVreVJXcGpPWnFzQnZlaUVkbGtBUGhTZGNqY04zeTRycVd5c3A2SzRfUi0zb3VDbmVOd3pheGJiNkk2V29vNXRwZHVwUVcxeUk2bTh0aW1YVjZKTHFJVVFpUmRsU0RoS3BHdGRPbldBcXJSVElNWkw4dUxOWnFleDJLRGd1Z0NnWU5BNGNyNzdjNjNR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjRwVUZ3dXVreVJXcGpPWnFzQnZlaUVkbGtBUGhTZGNqY04zeTRycVd5c3A2SzRfUi0zb3VDbmVOd3pheGJiNkk2V29vNXRwZHVwUVcxeUk2bTh0aW1YVjZKTHFJVVFpUmRsU0RoS3BHdGRPbldBcXJSVElNWkw4dUxOWnFleDJLRGd1Z0NnWU5BNGNyNzdjNjNR?oc=5)
+
+---
+
+### [Trabajar con diabetes: turnos, comidas y qué contar en el trabajo](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RzTUV2eENCNC1Dck53b01VTTlhOVBWWW5LZFRhNXJaNEhvVE9hb2hNOHpFbDZGRl9iOHRuVE5LbWdUUklsMFd2c2VtM3djR0t0YjJJdmllN2hBaWhaUEZZU0F6TkliVEtjOVVlQVhiN3R1T045a2d4TDNsQ240TVBEcw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RzTUV2eENCNC1Dck53b01VTTlhOVBWWW5LZFRhNXJaNEhvVE9hb2hNOHpFbDZGRl9iOHRuVE5LbWdUUklsMFd2c2VtM3djR0t0YjJJdmllN2hBaWhaUEZZU0F6TkliVEtjOVVlQVhiN3R1T045a2d4TDNsQ240TVBEcw?oc=5)
+
+---
+
+### [Embarazo con diabetes: planificarlo, las cifras y las revisiones](https://news.google.com/rss/articles/CBMifEFVX3lxTE9US2xISlJfQWRuektNaFRxRzA5NHlwQXp4RWdtRVh5d2FkTGFocDlMM2dQcU9NR1Z5RktmaFh4RU40WFlWSzFua25DTm1XYkxIQVBDWWl0clZNdmZLcDBjT0pxQWhIZ2pwclA5T3RlbEpPZktyRUVsWDQyOU0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMifEFVX3lxTE9US2xISlJfQWRuektNaFRxRzA5NHlwQXp4RWdtRVh5d2FkTGFocDlMM2dQcU9NR1Z5RktmaFh4RU40WFlWSzFua25DTm1XYkxIQVBDWWl0clZNdmZLcDBjT0pxQWhIZ2pwclA5T3RlbEpPZktyRUVsWDQyOU0?oc=5)
+
+---
+
+### [Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5)
+
+---
 
 ### [Diabetes y riesgo cardiovascular: 6 mensajes clave de la ADA 2026](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
 

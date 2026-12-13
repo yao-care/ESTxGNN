@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tenoxicam. 8 indicaciones predichas."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tenoxicam?">
-<strong>Tenoxicam</strong> tiene actualmente <strong>17 noticias</strong> y 8 indicaciones predichas.
+<strong>Tenoxicam</strong> tiene actualmente <strong>18 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Tenoxicam con las ú
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (18)
+
+### [Greter Pérez Orta, dermatóloga: “Detectar la alopecia en sus primeras fases es clave para poner un tratamiento precoz y evitar la progresión”](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5)
+
+2026-12-12 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5)
+
+---
 
 ### [Selección Colombia femenina sufrió duro golpe y Fifa reveló dolor de cabeza que le viene en Mundial](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaTBQOGt0UHYzQjRmWGhiY3ZWelJqb0I0Q2xHSUZjUUhyd3psWENnQ1JxWk80cldDOVBIcUFUbEZDREhUdHhYRzlsVmNNZEg3MXk0U01FbWtvNkVxazdrY01uWWxkUnVDTFlxMlpxY1ZoOEd5WDY0cW1aN1RQUXlVdnp6Qng1YTZqRk53Wll3YVVkWkxjV0tSdGhUOVBycVQ0NDNFSDR0dWd6bVY4VjFKLVBpQTFlcThYcEU00gHAAUFVX3lxTE1meFN6ci13cE5zS1U2QVNmdzN4M2F1RE5sX3Nod1NzaHp5elcyM0tiTkNGY2tjLXg5dkpaOE54TDRKbkFPUVo4Q0JoM2JOaTdOOHp6UFNOQjVnMEZGZERDVGJTOVRxN2x6ako0ZGZIZi1QYXdVYmFtbVBrRUVWYmVPMWFBUnZ2ZHpHbDZ3eFRDdXRRbmdhVnFnOGw2SzRIZF9EWUdJRGwyWEZEaE12UTMtY1lpVjkzZWYyX0tCTnlpdA?oc=5)
 

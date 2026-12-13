@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Milrinone. 9 indicaciones predichas."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Milrinone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Milrinone?">
-<strong>Milrinone</strong> tiene actualmente <strong>18 noticias</strong> y 9 indicaciones predichas.
+<strong>Milrinone</strong> tiene actualmente <strong>19 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Milrinone con las ú
 <p><a href="{{ '/drugs/milrinone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
+
+### [Greter Pérez Orta, dermatóloga: “Detectar la alopecia en sus primeras fases es clave para poner un tratamiento precoz y evitar la progresión”](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5)
+
+2026-12-12 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5)
+
+---
 
 ### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
 

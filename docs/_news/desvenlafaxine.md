@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Desvenlafaxine. 8 indicaciones predichas."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Desvenlafaxine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>9 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>10 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Diabetes y depresión: el cansancio de cuidarse cada día, cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
+
+---
 
 ### [Un estudio asocia síntomas premenstruales graves a un riesgo hasta 14 veces mayor de depresión - Andalucía Información](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOemdidkJCbXpwWVg3b29BV1U2SVBFSk5SLTZIMEdyQS1CZVhjWHRWRjBITzlLYlhjeWkyUUMzQkNCWXlpUVZ5MVNHa0EwTFhOTFBmemhmeTl2eXBxM1BKdzNvTVpRUmtpcG4ySEl0YXd3cG9Kc0VvZXRwbUxvSFY0blRDM2N5UnVJSk5WeGVGZmNsYzhLRXBqOGNxQ0VhYXhwMVI5dUxvY2JNNWhkb2VjSkR2SmQyTTE1d1liVVdpbTBSbFhzeFdyRGh1QWdsM3Y2SXVwV3VmYThSUWVIa1dYdQ?oc=5)
 

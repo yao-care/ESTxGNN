@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lomustine. 3 indicaciones predichas."
 permalink: /news/lomustine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Lomustine
@@ -36,6 +36,16 @@ Esta página combina las indicaciones predichas por IA para Lomustine con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NwbW15bjVPdjk4Z2k1MDFtc1lxU0MxWHpjZzNFUW1CbDhfUHB5ZDF4N3NzY0V5aGZNNWw1VHV3RXhHbkhDNWxvaTkwNDdmRURDSHJacmZlTUt4RWthWDg3MXNKcFNxM3lmb1pVdnliRWpnd21qX2RoaXB2NmY3b3ZlOEhXSnlmTU1LOV9LRWRvVDF2Q2VNWHlpdkhUMVlSNEQtRUx4b0tsd9IBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfosarcoma (lymphosarcoma)» (L4)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NwbW15bjVPdjk4Z2k1MDFtc1lxU0MxWHpjZzNFUW1CbDhfUHB5ZDF4N3NzY0V5aGZNNWw1VHV3RXhHbkhDNWxvaTkwNDdmRURDSHJacmZlTUt4RWthWDg3MXNKcFNxM3lmb1pVdnliRWpnd21qX2RoaXB2NmY3b3ZlOEhXSnlmTU1LOV9LRWRvVDF2Q2VNWHlpdkhUMVlSNEQtRUx4b0tsd9IBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
+
+---
 
 ### [Detectan una señal inflamatoria que podría determinar qué lesiones precancerosas evolucionan a cáncer de pulmón - IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb202VnFMWDVKdXJoWHV3VHp1SFNqRC0xTWJMM2d5R1E0ZUxGME5sancxUGFzcGM3elJoS21GT0xweVFJU3ZpREJYTFB0ODhGOHY2NElmQldVMXJ2MjMzdlBUbFFIN2Q0TkpzQ1lTTXhvNlc4eFppdzJ4QUYxY2VZQ2JGTlVpUXZQMUlHa1VjcnBNMWVBNmVwbFRMd0dGYTN4RldrLTd6ejRjbVZMV0dLTDdPMnNoR0xN0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
 
@@ -524,16 +534,6 @@ Fuente: [XEVT](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMkdSdmRlOXBD
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfosarcoma (lymphosarcoma)» (L4)</span>
 
 Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWndDdTRBYjZtNDN3OFNNbHdjZ1FrVVFuSlYyejc1MW5ieGxsQnRBSFBXa204V05xNFdUdS1jRGVmZEZxY3VLaEdMbDZxQnQtWXRzVk1tOVlpMl9tclZGMnZ2MnFSXzI1eVpOZGI5Q1prWEJObzQwUk9mclBjLTFFOWw4ODM1dW9FRndXUUlHR0lsRXkzS1VvcEJNUEppOXFwamtCS0FjY19sSExDRFdhWVR1LVc4YndvQ09nQWVlRllqZm93Y09WNDBBTDJmWXNXNjBVV3lnU2h4dw?oc=5)
-
----
-
-### [Mujer Pide Apoyo para Operarse por Tumor en la Cabeza en Veracruz](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTJTRUM2Nkl2XzBIRGlhQWZsQ0dIdGRjRGZHdDJ2M1ZZY0htWGVaelNKRktxVnZuNnJ0R2gzRzh5dXludzc0Q1RSU2c4OGVIOTRTYUhUb3FuT2VTZnJ4dXAteklOMnJUdWpuemhkZDVWel9TTW5DYTRMZzdYc0owOHlVblhpVlBsY2tmUjhveEdNaThnVk5yaGEwT0dIejJRV0dTbDFzM2ZiMlhwRXViZ0Ziclg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Linfosarcoma (lymphosarcoma)» (L4)</span>
-
-Fuente: [N+](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTJTRUM2Nkl2XzBIRGlhQWZsQ0dIdGRjRGZHdDJ2M1ZZY0htWGVaelNKRktxVnZuNnJ0R2gzRzh5dXludzc0Q1RSU2c4OGVIOTRTYUhUb3FuT2VTZnJ4dXAteklOMnJUdWpuemhkZDVWel9TTW5DYTRMZzdYc0owOHlVblhpVlBsY2tmUjhveEdNaThnVk5yaGEwT0dIejJRV0dTbDFzM2ZiMlhwRXViZ0Ziclg?oc=5)
 
 ---
 

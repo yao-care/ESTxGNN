@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbenoxolone. 7 indicaciones predichas."
 permalink: /news/carbenoxolone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Carbenoxolone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carbenoxolone?">
-<strong>Carbenoxolone</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
+<strong>Carbenoxolone</strong> tiene actualmente <strong>3 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Carbenoxolone con la
 <p><a href="{{ '/drugs/carbenoxolone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Adolescente de 17 años enfrenta elefantiasis tras picadura de mosquito hace siete años, espera cirugía](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYUhheVBFY1RDNjctMnFBbVZKcDdWWkZUeW9fUXVzaTB2Y2dobGNnTzJScTNzQUxBZHFIRXR5X3ExWkg2T2tabWNPTmhTVl9TNTdTcnlNeDBuN0ZxR2NzSTF6ZkVJNHNCUHVYOVA4S0RCVHh3eHVJTFdXY3JJLUt1TU9aamN5dWN0dHJuNDVEV2tlWjFSckVqSFFKc2lrMkF3cEJrc0ZEM0Y5UXNIMlpBcG9UR2hkckdXaEMyR3ZiVjNDT21ZWnUxckdUa0E3Qy1JMXZNdGdVbUxBTk1lM3NWRGRzcFpMdGtCZF9IdmlqTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">elefantiasis</span>
+
+<span class="news-basis">Relación: “elefantiasis” → indicación predicha «filariasis» (L5)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYUhheVBFY1RDNjctMnFBbVZKcDdWWkZUeW9fUXVzaTB2Y2dobGNnTzJScTNzQUxBZHFIRXR5X3ExWkg2T2tabWNPTmhTVl9TNTdTcnlNeDBuN0ZxR2NzSTF6ZkVJNHNCUHVYOVA4S0RCVHh3eHVJTFdXY3JJLUt1TU9aamN5dWN0dHJuNDVEV2tlWjFSckVqSFFKc2lrMkF3cEJrc0ZEM0Y5UXNIMlpBcG9UR2hkckdXaEMyR3ZiVjNDT21ZWnUxckdUa0E3Qy1JMXZNdGdVbUxBTk1lM3NWRGRzcFpMdGtCZF9IdmlqTQ?oc=5)
+
+---
 
 ### [Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
 

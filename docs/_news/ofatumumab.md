@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ofatumumab. 4 indicaciones predichas."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Ofatumumab
@@ -37,6 +37,16 @@ Esta página combina las indicaciones predichas por IA para Ofatumumab con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NwbW15bjVPdjk4Z2k1MDFtc1lxU0MxWHpjZzNFUW1CbDhfUHB5ZDF4N3NzY0V5aGZNNWw1VHV3RXhHbkhDNWxvaTkwNDdmRURDSHJacmZlTUt4RWthWDg3MXNKcFNxM3lmb1pVdnliRWpnd21qX2RoaXB2NmY3b3ZlOEhXSnlmTU1LOV9LRWRvVDF2Q2VNWHlpdkhUMVlSNEQtRUx4b0tsd9IBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L2)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NwbW15bjVPdjk4Z2k1MDFtc1lxU0MxWHpjZzNFUW1CbDhfUHB5ZDF4N3NzY0V5aGZNNWw1VHV3RXhHbkhDNWxvaTkwNDdmRURDSHJacmZlTUt4RWthWDg3MXNKcFNxM3lmb1pVdnliRWpnd21qX2RoaXB2NmY3b3ZlOEhXSnlmTU1LOV9LRWRvVDF2Q2VNWHlpdkhUMVlSNEQtRUx4b0tsd9IBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
+
+---
 
 ### [Detectan una señal inflamatoria que podría determinar qué lesiones precancerosas evolucionan a cáncer de pulmón - IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb202VnFMWDVKdXJoWHV3VHp1SFNqRC0xTWJMM2d5R1E0ZUxGME5sancxUGFzcGM3elJoS21GT0xweVFJU3ZpREJYTFB0ODhGOHY2NElmQldVMXJ2MjMzdlBUbFFIN2Q0TkpzQ1lTTXhvNlc4eFppdzJ4QUYxY2VZQ2JGTlVpUXZQMUlHa1VjcnBNMWVBNmVwbFRMd0dGYTN4RldrLTd6ejRjbVZMV0dLTDdPMnNoR0xN0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
 
@@ -525,16 +535,6 @@ Fuente: [Debate](https://news.google.com/rss/articles/CBMizgFBVV95cUxNaWFpc1FSUH
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L2)</span>
 
 Fuente: [XEVT](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMkdSdmRlOXBDZzVFVDM1MndEVk8wVENUTTRhRHlIdXVFckFzYTN2TDR1Uk1pMVJVV0tZREdXeHhraHFzd1AtZnF5bmJtdFp5VUFOZlBJVGkyMkpxd3RxUE9nYjdfOFA5R0hRN0hnbUxzV1NfWFRibXZPaVMwSzFSN1NYb0JFTW5aMHZvUUh6b1ZsYmYwV3ZqSmxkVDYxNXdkMXZjaE1LQjR3WFlkbzR6bUxiTk95NElUSjJacHhKRF84ZmlZV0tQWjZvekZOV0VUYUxkQ2I1SVk3M2s?oc=5)
-
----
-
-### [Científicos logran modificar genéticamente el tabaco para que genere un medicamento clave contra el cáncer - ADN Radio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWndDdTRBYjZtNDN3OFNNbHdjZ1FrVVFuSlYyejc1MW5ieGxsQnRBSFBXa204V05xNFdUdS1jRGVmZEZxY3VLaEdMbDZxQnQtWXRzVk1tOVlpMl9tclZGMnZ2MnFSXzI1eVpOZGI5Q1prWEJObzQwUk9mclBjLTFFOWw4ODM1dW9FRndXUUlHR0lsRXkzS1VvcEJNUEppOXFwamtCS0FjY19sSExDRFdhWVR1LVc4YndvQ09nQWVlRllqZm93Y09WNDBBTDJmWXNXNjBVV3lnU2h4dw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L2)</span>
-
-Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWndDdTRBYjZtNDN3OFNNbHdjZ1FrVVFuSlYyejc1MW5ieGxsQnRBSFBXa204V05xNFdUdS1jRGVmZEZxY3VLaEdMbDZxQnQtWXRzVk1tOVlpMl9tclZGMnZ2MnFSXzI1eVpOZGI5Q1prWEJObzQwUk9mclBjLTFFOWw4ODM1dW9FRndXUUlHR0lsRXkzS1VvcEJNUEppOXFwamtCS0FjY19sSExDRFdhWVR1LVc4YndvQ09nQWVlRllqZm93Y09WNDBBTDJmWXNXNjBVV3lnU2h4dw?oc=5)
 
 ---
 

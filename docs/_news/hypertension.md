@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 17 noticias, 6 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 18 noticias, 6 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre hipertensión (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>17 noticias</strong> y 6 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>18 noticias</strong> y 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (18)
 
 ### [La hipertensión durante el embarazo duplica el riesgo de infarto e ictus en el futuro](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeTg3VVhhNXpUVTl2SkhYY09UeG9DMHU3d1J6UU85WTlsMGlienN0MGQ2RWZ4VmNlRko3c3IyYk5fVGd6UXREYV9GaDBqOENzNHFiYnlFVTJsTkNIbmtOV1BTMGo5eEpFN0x6MFdPa2tYUUl6cmJvTGVoTlFrajRWMVN6MG15UTVQRkFGS29nbWM3QmwtVTAydDA5ZkMwcTdsU0pLTG4xVTVNS05veWlrSm00NjV6VEhWVmFDTjA1WU5kdHJlQkxYQmNZdE12MW9mbDZPUHAwNDJqR1pfQmZCMzUyMWtiOUHSAecBQVVfeXFMTVhPVXlJNGdocnJlUUVZQk15Xzg3MzlZZlFaWUZrSy0xaVBTY2I3Yk5rVVhNVWZoc3JROXJPVVJod2ZBdFpCZ2ROdDNaNTBCbmVjdHZicUJmTk44MDZNM3FSdlBCV285amlUcnNXbWhGQjg2VnBTbDlqU1Z6TTlBbGwwdFRTVF9QVDUyQVUtLWZRdXlkMGFGRWdXZW14elU3Q3BUTGo5NWplY0hDbHRFajI0ckdldEFCbXd3OGk1NDNkSzluNldlSExJMTR6bmdaaFhqYk80N2xueG1ENWR6UVlzQy1RM1Rr?oc=5)
 
@@ -58,6 +58,14 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbV
 2026-12-11
 
 Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
+
+---
+
+### [Señalan la deficiencia de potasio como un factor determinante de la hipertensión - IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU04Nk9wTHl4SzFGMGxBT0VMOXlDOVVEMkVZZGI1UzcxbE82aW1jRS1fNmYwOU1SX2hfS2N0eU1hbzFJeXFkd0dXa18zQ1A3TmZ0Tm1qZFRkeExwMUZQeHFZUXY5anlMcWZ3eVQyc1F4LW9sdi1vOGVSX1lMcHp5SVRWQ0QyWFZyLThQZW5MSEpSYjFIYzdpNU1Xb1RlZmlOVE92UjVsamtveE4xU1JEeXRDNG9oZ9IBsAFBVV95cUxQbkJPdHBRZV82UFdPenRPbkVjWWV5Um9JTzhOZTd2cVIxR3VMVXd6U3NkenBLeXJra1JtZWtTd0docXd0Q3BILWVmekhRZXlMWF96X1BiZ1RRclFXd2VvU05TR2VOcjM2WG5kYWZkLTlKQjFWYlRCR3hHbGM0b1hNM2JwYkpRTjlsajhCQ1hDMlZPQkZZWV9TY3ZndXVNNDIxaWJCM2c5WGZNYkg2X0ZQag?oc=5)
+
+2026-12-11
+
+Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU04Nk9wTHl4SzFGMGxBT0VMOXlDOVVEMkVZZGI1UzcxbE82aW1jRS1fNmYwOU1SX2hfS2N0eU1hbzFJeXFkd0dXa18zQ1A3TmZ0Tm1qZFRkeExwMUZQeHFZUXY5anlMcWZ3eVQyc1F4LW9sdi1vOGVSX1lMcHp5SVRWQ0QyWFZyLThQZW5MSEpSYjFIYzdpNU1Xb1RlZmlOVE92UjVsamtveE4xU1JEeXRDNG9oZ9IBsAFBVV95cUxQbkJPdHBRZV82UFdPenRPbkVjWWV5Um9JTzhOZTd2cVIxR3VMVXd6U3NkenBLeXJra1JtZWtTd0docXd0Q3BILWVmekhRZXlMWF96X1BiZ1RRclFXd2VvU05TR2VOcjM2WG5kYWZkLTlKQjFWYlRCR3hHbGM0b1hNM2JwYkpRTjlsajhCQ1hDMlZPQkZZWV9TY3ZndXVNNDIxaWJCM2c5WGZNYkg2X0ZQag?oc=5)
 
 ---
 

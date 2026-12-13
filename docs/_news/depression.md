@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre depresión (depression)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre depresión (depression). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre depresión (depression). 9 noticias, 1 medicamentos relacionados."
 permalink: /news/depression/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre depresión (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre depresión (depression)?">
-<strong>depresión (depression)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>depresión (depression)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «depresión» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Diabetes y depresión: el cansancio de cuidarse cada día, cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
+
+2026-12-12
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
+
+---
 
 ### [Un estudio asocia síntomas premenstruales graves a un riesgo hasta 14 veces mayor de depresión - Andalucía Información](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOemdidkJCbXpwWVg3b29BV1U2SVBFSk5SLTZIMEdyQS1CZVhjWHRWRjBITzlLYlhjeWkyUUMzQkNCWXlpUVZ5MVNHa0EwTFhOTFBmemhmeTl2eXBxM1BKdzNvTVpRUmtpcG4ySEl0YXd3cG9Kc0VvZXRwbUxvSFY0blRDM2N5UnVJSk5WeGVGZmNsYzhLRXBqOGNxQ0VhYXhwMVI5dUxvY2JNNWhkb2VjSkR2SmQyTTE1d1liVVdpbTBSbFhzeFdyRGh1QWdsM3Y2SXVwV3VmYThSUWVIa1dYdQ?oc=5)
 

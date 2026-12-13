@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre endocarditis. 1 noticias, 1 medicamentos relacionados."
 permalink: /news/endocarditis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre endocarditis
@@ -34,7 +34,7 @@ Esta página reúne las últimas noticias de salud sobre «endocarditis» y enum
 
 ### [Endocarditis: la infección que puede dañar el corazón - El Caribe](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVNtY1ZvRmZNekZmYzFCQzJnWTRPR1laNE0xUE9nem1XbUFQak5zS09nQnZqQmFpcVRrUzluZWlac1NVd1ltckwwNVQ3LW5sRTFVeExfeGswVktkSDlrLWdwb2tFbUFqRkdWWnZyS25Sam05S2tLYi1jVWM2MnZ1MzFNdkczcDVnc24zMDI5aHBhOGRxZ3N5VVZwTG4?oc=5)
 
-2026-11-30
+2026-12-06
 
 Fuente: [El Caribe](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVNtY1ZvRmZNekZmYzFCQzJnWTRPR1laNE0xUE9nem1XbUFQak5zS09nQnZqQmFpcVRrUzluZWlac1NVd1ltckwwNVQ3LW5sRTFVeExfeGswVktkSDlrLWdwb2tFbUFqRkdWWnZyS25Sam05S2tLYi1jVWM2MnZ1MzFNdkczcDVnc24zMDI5aHBhOGRxZ3N5VVZwTG4?oc=5)
 

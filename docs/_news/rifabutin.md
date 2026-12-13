@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rifabutin. 10 indicaciones predichas."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Rifabutin
@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Rifabutin con las ú
 
 ## Noticias relacionadas (2)
 
+### [Endocarditis: la infección que puede dañar el corazón - El Caribe](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVNtY1ZvRmZNekZmYzFCQzJnWTRPR1laNE0xUE9nem1XbUFQak5zS09nQnZqQmFpcVRrUzluZWlac1NVd1ltckwwNVQ3LW5sRTFVeExfeGswVktkSDlrLWdwb2tFbUFqRkdWWnZyS25Sam05S2tLYi1jVWM2MnZ1MzFNdkczcDVnc24zMDI5aHBhOGRxZ3N5VVZwTG4?oc=5)
+
+2026-12-06 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Relación: “endocarditis” → indicación predicha «endocarditis» (L5)</span>
+
+Fuente: [El Caribe](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVNtY1ZvRmZNekZmYzFCQzJnWTRPR1laNE0xUE9nem1XbUFQak5zS09nQnZqQmFpcVRrUzluZWlac1NVd1ltckwwNVQ3LW5sRTFVeExfeGswVktkSDlrLWdwb2tFbUFqRkdWWnZyS25Sam05S2tLYi1jVWM2MnZ1MzFNdkczcDVnc24zMDI5aHBhOGRxZ3N5VVZwTG4?oc=5)
+
+---
+
 ### [No hay que confiarse con respecto a la lepra, aunque el número de casos nuevos haya disminuido drásticamente.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHJYc3ZOUFZtNGY1NWczZkFmcnQ2cEdvbDQyTC1tSXVSUERBSW55MnpWWDZSNDBwd1pma1hhN1ZSZklqelgtOU1DZkVrTklTVzFJLVR5QzQxT2hkM1psaUFCclVEZENGMEJMTnhGZWhKVW1EakxLQzZKd25RQkdaV3VuRXI0bzQ1OGc?oc=5)
 
 2026-12-04 <span class="news-indication-tag">Lepra</span>
@@ -51,16 +61,6 @@ Esta página combina las indicaciones predichas por IA para Rifabutin con las ú
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHJYc3ZOUFZtNGY1NWczZkFmcnQ2cEdvbDQyTC1tSXVSUERBSW55MnpWWDZSNDBwd1pma1hhN1ZSZklqelgtOU1DZkVrTklTVzFJLVR5QzQxT2hkM1psaUFCclVEZENGMEJMTnhGZWhKVW1EakxLQzZKd25RQkdaV3VuRXI0bzQ1OGc?oc=5)
-
----
-
-### [Endocarditis: la infección que puede dañar el corazón - El Caribe](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVNtY1ZvRmZNekZmYzFCQzJnWTRPR1laNE0xUE9nem1XbUFQak5zS09nQnZqQmFpcVRrUzluZWlac1NVd1ltckwwNVQ3LW5sRTFVeExfeGswVktkSDlrLWdwb2tFbUFqRkdWWnZyS25Sam05S2tLYi1jVWM2MnZ1MzFNdkczcDVnc24zMDI5aHBhOGRxZ3N5VVZwTG4?oc=5)
-
-2026-11-30 <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Relación: “endocarditis” → indicación predicha «endocarditis» (L5)</span>
-
-Fuente: [El Caribe](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVNtY1ZvRmZNekZmYzFCQzJnWTRPR1laNE0xUE9nem1XbUFQak5zS09nQnZqQmFpcVRrUzluZWlac1NVd1ltckwwNVQ3LW5sRTFVeExfeGswVktkSDlrLWdwb2tFbUFqRkdWWnZyS25Sam05S2tLYi1jVWM2MnZ1MzFNdkczcDVnc24zMDI5aHBhOGRxZ3N5VVZwTG4?oc=5)
 
 ---
 

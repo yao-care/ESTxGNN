@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ansiedad (anxiety)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ansiedad (anxiety). 26 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre ansiedad (anxiety). 27 noticias, 4 medicamentos relacionados."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre ansiedad (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ansiedad (anxiety)?">
-<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>26 noticias</strong> y 4 medicamentos relacionados.
+<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>27 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «ansiedad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (27)
+
+### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMNIBpwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMA?oc=5)
+
+2026-12-11
+
+Fuente: [Deia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMNIBpwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMA?oc=5)
+
+---
 
 ### [4 actividades sencillas para ayudarte a reducir el estrés y la ansiedad.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNazdEZGk5WUNrR1ZKa3ZIb256T3BoVFdxNGI0NzRZT2VaWHB2U0xJUzFYSFhJbVl1Z0luRGtjbEp3NEFqRXJreDFIbWRkNGxxaGRPUzg1SktveWhZUjI4NVJDM3Ffb1ZDYXF3YmRGNnM3NkJ6cEc5SDNrcU9EZlNtSFFXMA?oc=5)
 

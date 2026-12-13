@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Brotizolam. 5 indicaciones predichas."
 permalink: /news/brotizolam/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Brotizolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Brotizolam?">
-<strong>Brotizolam</strong> tiene actualmente <strong>26 noticias</strong> y 5 indicaciones predichas.
+<strong>Brotizolam</strong> tiene actualmente <strong>27 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Brotizolam con las �
 <p><a href="{{ '/drugs/brotizolam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (27)
+
+### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMNIBpwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Síndrome de piernas inquietas</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Deia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMNIBpwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMA?oc=5)
+
+---
 
 ### [4 actividades sencillas para ayudarte a reducir el estrés y la ansiedad.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNazdEZGk5WUNrR1ZKa3ZIb256T3BoVFdxNGI0NzRZT2VaWHB2U0xJUzFYSFhJbVl1Z0luRGtjbEp3NEFqRXJreDFIbWRkNGxxaGRPUzg1SktveWhZUjI4NVJDM3Ffb1ZDYXF3YmRGNnM3NkJ6cEc5SDNrcU9EZlNtSFFXMA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Capreomycin. 9 indicaciones predichas."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Capreomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Capreomycin?">
-<strong>Capreomycin</strong> tiene actualmente <strong>15 noticias</strong> y 9 indicaciones predichas.
+<strong>Capreomycin</strong> tiene actualmente <strong>21 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Capreomycin con las 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (21)
+
+### [La provincia de Lam Dong está implementando urgentemente medidas para prevenir y controlar la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHVybGNHSkFBZTNuMnE5Q2U1ZUNza0U3YlY2UEtpYkN4eGxfYldFbGZRaHBVRFFULUtTUkZxZEp3OWRnYmljTVZLd2s3OGY5RnVkT1A2cUYybjhzVjhwRTVLdXd2eXY3WFFtNUZuM0V3cDdRSUh0eHVCbDRzeW4zRGtYVU9nNEtMV1VJXzJkWVNwVU51MmlxWThPbw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHVybGNHSkFBZTNuMnE5Q2U1ZUNza0U3YlY2UEtpYkN4eGxfYldFbGZRaHBVRFFULUtTUkZxZEp3OWRnYmljTVZLd2s3OGY5RnVkT1A2cUYybjhzVjhwRTVLdXd2eXY3WFFtNUZuM0V3cDdRSUh0eHVCbDRzeW4zRGtYVU9nNEtMV1VJXzJkWVNwVU51MmlxWThPbw?oc=5)
+
+---
 
 ### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido a la automedicación.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
 
@@ -50,6 +60,46 @@ Esta página combina las indicaciones predichas por IA para Capreomycin con las 
 <span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
+
+---
+
+### [Lam Dong: Las personas que tuvieron contacto cercano con un caso de enfermedad meningocócica gozan de buena salud.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTBJckZBTWtmcUJsQi11cVhWM3FDTEN0UkRXZ01YVF9jNVFZaFktTnJCU2xfOEtUOWdvSTUtX0JxV3ZoRTlZMk1fZUVkdW1zc25sMk5NSHRzRDlzbkxWRmIyMk04VEw4MG42UWpadkxBM3BRUkYwZFhPV1F5dnFUeGFfT2QxeUNKR0VqMER6N01adnJJdHVJT1R0Z0FiOW9qYUdSWjAwdktfRU1ZdlE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTBJckZBTWtmcUJsQi11cVhWM3FDTEN0UkRXZ01YVF9jNVFZaFktTnJCU2xfOEtUOWdvSTUtX0JxV3ZoRTlZMk1fZUVkdW1zc25sMk5NSHRzRDlzbkxWRmIyMk04VEw4MG42UWpadkxBM3BRUkYwZFhPV1F5dnFUeGFfT2QxeUNKR0VqMER6N01adnJJdHVJT1R0Z0FiOW9qYUdSWjAwdktfRU1ZdlE?oc=5)
+
+---
+
+### [La provincia de Lam Dong ha controlado por completo el brote de la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1rV3BrYktsYXpobnVqWF9tZmJTamhwalRHNmRjYlhRaWNTVF9rU3Iza2xUVGhQb2dFVVEtaFlUZmhsZ0lQczIyNTY3cGtXRWU0N1JHNm9pT0EtaXFxM2JjUXlRd3VpWE45RE92dmpyU1RYYmhzaEV6UTBDRThXQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1rV3BrYktsYXpobnVqWF9tZmJTamhwalRHNmRjYlhRaWNTVF9rU3Iza2xUVGhQb2dFVVEtaFlUZmhsZ0lQczIyNTY3cGtXRWU0N1JHNm9pT0EtaXFxM2JjUXlRd3VpWE45RE92dmpyU1RYYmhzaEV6UTBDRThXQQ?oc=5)
+
+---
+
+### [Sanidad compra 42.000 vacunas contra el meningococo B para incorporar a los niños de 12 años al calendario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXViRUNuT3h4cUNSckVoaGV3THczWVRCZUh6VzRGZUZBTTdfdnZqTkVYSGZ6RHF2LTlhU1lhZV9oQUFTazBVVlVZenNLVVFoSDZLcjJYSWNqWVRjT0VlTmM0R2ZVVUdpb0o3UElBM0lGQnU4dWpES2dPVlRVek9GZzltdDBfbk5xLWtTYV9RaVRpSlY1OElJby03YXJQaUU5RVpHeWRIT0NScGFnRU1B0gG0AUFVX3lxTE1TcWZjQmR3YTdyU19fQmFHOENyMUhVbkJXMUZqOGMyQjdZb1NpSzhmWU15ZmhtbENEV3NEdUZjempLU245empxM3ZpSE80dlZNeWF4Y2hOQjJ2aFRCX1kwaTZzYjhLTFRTSF9oanpYZ3huczBzc0RpRHR2OHNZMjI5aWs4MkE3NzZLb0tvZTlxR1MyaGtwVnBlU1hsX1p6Q08xYTVYNlY4aFJ5cnRYZ3BqcEdMbg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [todoalicante.es](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXViRUNuT3h4cUNSckVoaGV3THczWVRCZUh6VzRGZUZBTTdfdnZqTkVYSGZ6RHF2LTlhU1lhZV9oQUFTazBVVlVZenNLVVFoSDZLcjJYSWNqWVRjT0VlTmM0R2ZVVUdpb0o3UElBM0lGQnU4dWpES2dPVlRVek9GZzltdDBfbk5xLWtTYV9RaVRpSlY1OElJby03YXJQaUU5RVpHeWRIT0NScGFnRU1B0gG0AUFVX3lxTE1TcWZjQmR3YTdyU19fQmFHOENyMUhVbkJXMUZqOGMyQjdZb1NpSzhmWU15ZmhtbENEV3NEdUZjempLU245empxM3ZpSE80dlZNeWF4Y2hOQjJ2aFRCX1kwaTZzYjhLTFRTSF9oanpYZ3huczBzc0RpRHR2OHNZMjI5aWs4MkE3NzZLb0tvZTlxR1MyaGtwVnBlU1hsX1p6Q08xYTVYNlY4aFJ5cnRYZ3BqcEdMbg?oc=5)
+
+---
+
+### [La Comunitat Valenciana amplía la vacunación contra el meningococo B a los 12 años con 42.000 nuevas dosis y una inversión de 2,5 millones - València Extra](https://news.google.com/rss/articles/CBMiogJBVV95cUxQY1BkcnVqazlOTzB4S3g2cFFSMFZka19Mbmg5eV9iRVZ3RndydEVuWkJPeE1XQklLLVd3UHVPMERZM3QzZXFuemo3NVBLN3hxNVZ5UngwNHJTblpBMU9vRUU1bEpid09SVG9fZVFwMEZZSnNDSi1PSzlrLU0wenk4ZDR6NGQ4VXdzRjJmZy0xbGZqWVRmZkZmdDQ5Z2hzam9yOW12TzEwa2tqNUlFSW5Sd0ZjeXk3azM1LWNlSjlVQmxSMUs2UHIxZEZHYkp5cUlBUDZRZ1p0c2ljTnp6bU1IQWlMbFdxOWRCY0R5NWVfRkNZWmtTaFlSdHhyWTVBSGRRM2J0bjRXV1h2SHdQS2dVazdRcU9JdVZMMWVTQW5ydXRQZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [València Extra](https://news.google.com/rss/articles/CBMiogJBVV95cUxQY1BkcnVqazlOTzB4S3g2cFFSMFZka19Mbmg5eV9iRVZ3RndydEVuWkJPeE1XQklLLVd3UHVPMERZM3QzZXFuemo3NVBLN3hxNVZ5UngwNHJTblpBMU9vRUU1bEpid09SVG9fZVFwMEZZSnNDSi1PSzlrLU0wenk4ZDR6NGQ4VXdzRjJmZy0xbGZqWVRmZkZmdDQ5Z2hzam9yOW12TzEwa2tqNUlFSW5Sd0ZjeXk3azM1LWNlSjlVQmxSMUs2UHIxZEZHYkp5cUlBUDZRZ1p0c2ljTnp6bU1IQWlMbFdxOWRCY0R5NWVfRkNZWmtTaFlSdHhyWTVBSGRRM2J0bjRXV1h2SHdQS2dVazdRcU9JdVZMMWVTQW5ydXRQZw?oc=5)
 
 ---
 
@@ -70,6 +120,16 @@ Fuente: [El Comercio](https://news.google.com/rss/articles/CBMijgFBVV95cUxONkwxN
 <span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMikAJBVV95cUxQUTExMDBqaDgtZTlIX0xfR0FfRTcxbkU5R01WUXhVY00tOWlRbjhjV3ZwWFZiRHNEZkw3d2dKTWE3RzFhcEVrOWFxMExzQnAyYm5XRFNaN2JVN2EzNWdOTjMzckVHUHphRWtUajJ1Y1I0cGVPZXNlZ0lvd3FBUUxzNDlLY1JTaVcyazRFZUpXaWFSQXFZTjZVSmNGUGlWZHJfMlE0MlBUd1BNLWNOdTZTQ0p6NmlndEVHQTBWZ3dDVW5IT3BBTG53LWNqUWJnUXhSWWEyNk9zTkY3b1JiaXN6M0FQUkFZM194X29FQ2dEb3ZUTkdTSTRXRkZ1X2l5SlM5Mm9GMnRSV1ZtdXFxYzMzNdIBkAJBVV95cUxQbk9ZYW1ENTRITjNlU1RFbW93Qk5ZM0gxU0hNTndyaVp5alJuZU40V2VGQTI0TUNXN0Jla29BbUc4TldFbWwxTkVKZVdIVmo4b0NISktoRFlidlNKNWRWOUdPcmlMUzEtQWgtN3R4NzVaQzFYMkFIUERXZTBJT3ozZk9EWW5ScWp4TXdwZEJiMVBOT3pqOFZiUUtRcWhuVWU0NGZUN1FOUzFHQW9zQXoxcDJIYk9GWG5pS1R2OC1FbEZxbzZtYzFVaWFzc3QwZmUwSGQ1ZWhwSmpRX2YzRVc2YldIVmE3dC10eGJOU1NCX1dUcUttTnRrVVFJbktlam9oU1MzMU0yOE90UFhRUjBPaw?oc=5)
+
+---
+
+### [Con más de 300 personas que necesitan antibióticos profilácticos para prevenir la enfermedad meningocócica, ¿qué recomiendan los expertos?](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeEc3VW5GNUpmQzd2S0RNUzROeElCWURuMVlCTng3MVlZM3ZuM0lrbHJRYWVqd0x4WjFiS19hZVVWNGJ5cDRDRFNlbXljN2VMVW4zelRWUGFORUg1bTA3ZWlZcXRLeEVUVlFFNGxqSXlHYl96RVcya3VxS2RVMDZaWkFoNlhkQlVjMTFFMDJqd1RHRDBjZVhrWnhWX1lMTWF2TERrWWpHT0c4aWVQMm1J?oc=5)
+
+2026-12-09 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeEc3VW5GNUpmQzd2S0RNUzROeElCWURuMVlCTng3MVlZM3ZuM0lrbHJRYWVqd0x4WjFiS19hZVVWNGJ5cDRDRFNlbXljN2VMVW4zelRWUGFORUg1bTA3ZWlZcXRLeEVUVlFFNGxqSXlHYl96RVcya3VxS2RVMDZaWkFoNlhkQlVjMTFFMDJqd1RHRDBjZVhrWnhWX1lMTWF2TERrWWpHT0c4aWVQMm1J?oc=5)
 
 ---
 
