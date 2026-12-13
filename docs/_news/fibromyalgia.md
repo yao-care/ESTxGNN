@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fibromialgia (fibromyalgia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fibromialgia (fibromyalgia). 16 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre fibromialgia (fibromyalgia). 17 noticias, 3 medicamentos relacionados."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre fibromialgia (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> tiene actualmente <strong>16 noticias</strong> y 3 medicamentos relacionados.
+<strong>fibromialgia (fibromyalgia)</strong> tiene actualmente <strong>17 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «fibromialgia» y enum
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
 
 ### [La Universidad de Jaén celebra su Concierto de Navidad a beneficio de la asociación de fibromialgia AFIXA](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWExMenhteXZPMEVYRU55NEI1cWQ1dXIydWgwaHplUVl2V1pDOExnUXhNdldKNWJZZTRSSUREQUJkM2JQTWMyXzZjRHlIYldnRy1sRHpMdGY1cDh1TGx2TDd2alNkd20tUjlVekZaZGc0ZWlxQkFmS1B0MHpZSllxQmdtT0V2MjRpc05OODI3WkptMW0zbEVmLWVXUUx1TTkwYjI2aEIyc2FBZFJpRjhtMkVaSjRGb3RGTXV4QkZvM2NoYlVMaXJiRw?oc=5)
 
@@ -71,6 +71,14 @@ Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMingJBVV95cUxPdU
 2026-12-09
 
 Fuente: [Líder Actual](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQODV1MWNUMXBUVTZyU0lIQWJ5SktKTVRLQjJGb3RaNXFXY0hUbEt0blhrR3dTU2s5OTZWNlFkY2JhUTQtZFhBU0ZLZGNITTdDblRPaEJ1RFRDX1NxSURYc0NuX0w5eDRXUDlDYzV4UWtlSEtnalgwWnBrajRGN0tVcV9pN0dZc2ZOTHM3cWZJdGRldUpOZHBDbDZQRldQUXhEUzBNYmQ4bU45YV9KMmZaZGN4MV9ESkVnVlE2RTdmcEJvUjltbTEzenZ3T3FWbHN6dEo0TWtqWFlZUjVHZHFkMzJ6MGNJMTBxZ016UTE4N2JXUFdsQ3VGQUln?oc=5)
+
+---
+
+### [Una dependienta pierde su empleo y solicita la pensión por incapacidad permanente total por la fibromialgia que sufría pero la Justicia se la deniega - Noticias Trabajo](https://news.google.com/rss/articles/CBMipwJBVV95cUxPR2Y5MWFXOU9kUEFXZ19hTDhyYWZRanJ4OU43ZzY2R3RmWTlCVnQ1YzJjTmY2NmZ5RE8zODR1VWZlWkJoeFhSbjdwNHVIYjhEc3VjVjhpOEZFbFV2bWVLcDBVc2dIZENGcmNPNGhXWERaR0hWR2lyZFZmMEVTcERzV0JUM3pUMklsejVYcEZJcEZ2ZnQ0Y2lzaTg0Z1l4dTJ5SmFqdzdJV295NTNvVzZ5X1BJekUyZnJFY3VPZTN1VUZUUVE5YjFQNjRNTzNGWUdVbzh6MUZ1TUpGSmE3a2NuYV8ycFZvb1hwemhEZjRoNHhKQVhZOVlQQTJWdFlYVXhoRGtpcTZZT1p5ZjUtSy1nWTFyblNrMlliTlp6ZVdQd2hSek9OQy1v0gGsAkFVX3lxTE9rZDFrTDM0RGpkQ1hHSjB1NVB4WGN0Z1h4dEZ5enc4Z2dmTGZXZURrWHZLY1NmRWozeTB1ZnZyVEw5bk5OZjdkX0ZBcWNINy1PZm9uQXBjSV9CWXB3SEMzYjZCa3pUdGYxV3hvRU9QZ1E1M3NXekRSYkREUzdFYkZJd1daUVdnWDROcUxBd3FKelVyTC1DUlo2dGk3WTAtaHV6QlNzSUFxMC1wY2lQTi10SWhqYWY3TzUxLWhyVDgxUElqaGhwN0ttaEdXYi1BVE9ycnhnUWhPdHY2MUxxOHk2OVg0eXd6SG5yX2J3R1dQdG9kT1RpeGhmV0VyODFjQlRYYnJPNGs4QkVRUUs2QVFfSVppMGJWSFotOF9rbVJzalpKU1RPRVRlV3VteA?oc=5)
+
+2026-12-09
+
+Fuente: [Noticias Trabajo](https://news.google.com/rss/articles/CBMipwJBVV95cUxPR2Y5MWFXOU9kUEFXZ19hTDhyYWZRanJ4OU43ZzY2R3RmWTlCVnQ1YzJjTmY2NmZ5RE8zODR1VWZlWkJoeFhSbjdwNHVIYjhEc3VjVjhpOEZFbFV2bWVLcDBVc2dIZENGcmNPNGhXWERaR0hWR2lyZFZmMEVTcERzV0JUM3pUMklsejVYcEZJcEZ2ZnQ0Y2lzaTg0Z1l4dTJ5SmFqdzdJV295NTNvVzZ5X1BJekUyZnJFY3VPZTN1VUZUUVE5YjFQNjRNTzNGWUdVbzh6MUZ1TUpGSmE3a2NuYV8ycFZvb1hwemhEZjRoNHhKQVhZOVlQQTJWdFlYVXhoRGtpcTZZT1p5ZjUtSy1nWTFyblNrMlliTlp6ZVdQd2hSek9OQy1v0gGsAkFVX3lxTE9rZDFrTDM0RGpkQ1hHSjB1NVB4WGN0Z1h4dEZ5enc4Z2dmTGZXZURrWHZLY1NmRWozeTB1ZnZyVEw5bk5OZjdkX0ZBcWNINy1PZm9uQXBjSV9CWXB3SEMzYjZCa3pUdGYxV3hvRU9QZ1E1M3NXekRSYkREUzdFYkZJd1daUVdnWDROcUxBd3FKelVyTC1DUlo2dGk3WTAtaHV6QlNzSUFxMC1wY2lQTi10SWhqYWY3TzUxLWhyVDgxUElqaGhwN0ttaEdXYi1BVE9ycnhnUWhPdHY2MUxxOHk2OVg0eXd6SG5yX2J3R1dQdG9kT1RpeGhmV0VyODFjQlRYYnJPNGs4QkVRUUs2QVFfSVppMGJWSFotOF9rbVJzalpKU1RPRVRlV3VteA?oc=5)
 
 ---
 

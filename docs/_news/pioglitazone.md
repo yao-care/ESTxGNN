@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>23 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (23)
 
 ### [Diabetes y depresión: el cansancio de cuidarse cada día, cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
 
@@ -60,6 +60,16 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2
 <span class="news-basis">Relación: “diabetes” → indicación original</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjRwVUZ3dXVreVJXcGpPWnFzQnZlaUVkbGtBUGhTZGNqY04zeTRycVd5c3A2SzRfUi0zb3VDbmVOd3pheGJiNkk2V29vNXRwZHVwUVcxeUk2bTh0aW1YVjZKTHFJVVFpUmRsU0RoS3BHdGRPbldBcXJSVElNWkw4dUxOWnFleDJLRGd1Z0NnWU5BNGNyNzdjNjNR?oc=5)
+
+---
+
+### [Dengue en Perú: ¿las personas con diabetes e hipertensión podrían sufrir complicaciones? - Exitosa Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Exitosa Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5)
 
 ---
 

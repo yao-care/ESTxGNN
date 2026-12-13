@@ -1,7 +1,1052 @@
 {
-  "generated": "2026-12-13T00:35:05.991512+00:00",
-  "count": 498,
+  "generated": "2026-12-13T01:20:54.245263+00:00",
+  "count": 504,
   "news": [
+    {
+      "id": "214e7ad4be55",
+      "title": "\"Nunca vas a ganar\" Las duras palabras que le provocaron fobia social... Kim Jin-a, quien también se cuestionaba a sí misma, logra una victoria aplastante tras \"1636 días de paciencia\"",
+      "published": "2026-12-12T21:05:57+00:00",
+      "sources": [
+        {
+          "name": "스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TazZlcC15dEIzRzZ1RDlleVlTc1E2NHkwWHBwcVJwRlJqb3Z4UzNic1NjaEZWQllzSzM4WUk1b3ZDeElkZ0s5c3dOYUdVREVBNENZZnlrUE1oZUwwTUdCMkpDZGtGU3l1blhnLWdiSzVBSjVtaUpVVHln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c47d56ed8e26",
+      "title": "Diabetes y depresión: el cansancio de cuidarse cada día, cómo reconocerlos y qué ayuda",
+      "published": "2026-12-12T20:35:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "38aa14755c7e",
+      "title": "Cómo ayudar a una persona con diabetes: guía para la familia y qué hacer si le baja el azúcar",
+      "published": "2026-12-12T20:31:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjRwVUZ3dXVreVJXcGpPWnFzQnZlaUVkbGtBUGhTZGNqY04zeTRycVd5c3A2SzRfUi0zb3VDbmVOd3pheGJiNkk2V29vNXRwZHVwUVcxeUk2bTh0aW1YVjZKTHFJVVFpUmRsU0RoS3BHdGRPbldBcXJSVElNWkw4dUxOWnFleDJLRGd1Z0NnWU5BNGNyNzdjNjNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "dbcfd6b0cdee",
+      "title": "Dengue en Perú: ¿las personas con diabetes e hipertensión podrían sufrir complicaciones? - Exitosa Noticias",
+      "published": "2026-12-12T18:02:00+00:00",
+      "sources": [
+        {
+          "name": "Exitosa Noticias",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1c247829a143",
+      "title": "Trabajar con diabetes: turnos, comidas y qué contar en el trabajo",
+      "published": "2026-12-12T14:56:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RzTUV2eENCNC1Dck53b01VTTlhOVBWWW5LZFRhNXJaNEhvVE9hb2hNOHpFbDZGRl9iOHRuVE5LbWdUUklsMFd2c2VtM3djR0t0YjJJdmllN2hBaWhaUEZZU0F6TkliVEtjOVVlQVhiN3R1T045a2d4TDNsQ240TVBEcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a24f111402c8",
+      "title": "Embarazo con diabetes: planificarlo, las cifras y las revisiones",
+      "published": "2026-12-12T14:55:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9US2xISlJfQWRuektNaFRxRzA5NHlwQXp4RWdtRVh5d2FkTGFocDlMM2dQcU9NR1Z5RktmaFh4RU40WFlWSzFua25DTm1XYkxIQVBDWWl0clZNdmZLcDBjT0pxQWhIZ2pwclA5T3RlbEpPZktyRUVsWDQyOU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3b73f0fbb363",
+      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
+      "published": "2026-12-12T14:51:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f4154c7b84d7",
+      "title": "Paquet de troubles llega a Quebec con el retrato de un adolescente y la esquizofrenia",
+      "published": "2026-12-12T07:06:11+00:00",
+      "sources": [
+        {
+          "name": "Foro3D",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhKbWZheHVWZ1hLVUdKdlJGd1ZjVS0ya0t6anBCQVVESDZ5SGZWS24tc25qTDQ1VUhyRVVMOWNRcG9qTUVZSGFOX0lhSXNWajAzUUNoVDduYTRFLUVtd0ZXdGtpTjY3MjhZQ3h3cHJvU202djM2NGozS3psbDVQTXpkOVBfRU5QbGdCMzRqV3RULUF2cnJaTWJORWNyaVgyaHQ0ZGVOZlZHR085cHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7fc5e0e6074",
+      "title": "Llevaba más de un año sin saber dónde estaba su hermano con esquizofrenia y un giro inesperado del destino los reunió - El Comercio Perú",
+      "published": "2026-12-11T20:18:04+00:00",
+      "sources": [
+        {
+          "name": "El Comercio Perú",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOS21hNEprZUhEeDZMWEZfNzdrWkl2U3hETHVWYUdCd1VNMXpKQ3dMY2RjLURRRmdKTi1QMHZqYzFneU5QcTZUd2ZWbGYwQWJDQ1VrdXE3UnJ6eVFEU3E4WHdodWcxYVdLdENQQVRpdE83d1BDYXg0aXRKS3cxYi1MM2dwZUJiXzVxVjJhVGlLMDNvWjhDSkdyU3MtQmF4eDY0V2ctdjdWTGQ3QnNEVVZxU1hQX3M2VTZOdGZteWl6SjlCUGcxQTYzUnVOOTJwaXRLd2tDWFk3SGlTUFdhSERPVGtPU3dqQTAwR19XTV90NHNiQlNiQVRzN001RmNCN3p4YVc1UngyX0JGd0RGaUF3Tg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bbb700214cdc",
+      "title": "La SEO pide revisiones oftalmológicas para detectar enfermedades oculares sin síntomas",
+      "published": "2026-12-11T16:06:26+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXFNZXd4SjdCdEpwZlRweFpTaDBHdzJhLXNoajRJZllkR1Vua1hLVkVPSzJYLUFWT1ppdExJWDlxX29HbjhQeVQ1cHdqbFRfdDlfMTlyVG9ZRkQzQUluLXYwN3E5d0dTQ1JGaGQ5MDJYUlRKZnpYSjhpeWpTTzRXd3pvN1NaRUp6dm94MUVEZkhxejRnNWpoWDVINGZkS0I4aGFRT0pJbmtPcjI0alVEcm1TNjRGa0pyNVFBTNIBwgFBVV95cUxPMlNWaVRlVklNRy1jUDNBVktsbVB2Z1lnN05Pb3NaYWpGLVJUYl9kUENWZkdweDZkRE5ZLTJOLVl0SWRZN0dtX1QxVXJwM0tVR0tWQjZuT0NBN3BscjBrLXJ2ZTlBZ0dwWDRfZE91R2s3UExjbmNMYW5BaXRfNzZEWHRveldwVVplSmI0X3hmTWEzQ3lGbm1fallrTklfeGZDdEliaHRNRlZ0Tm1ZZ0ltSGZ0Qzd0ei1LTU84azB0OUpHZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "enfermedades oculares",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5b21e34c1c9",
+      "title": "Oftalmólogos destacan la importancia de las revisiones para detectar posibles enfermedades oculares",
+      "published": "2026-12-11T16:05:11+00:00",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY19EamZIcmFiSGFtWFpUdGFPb3BLYjNWcjBzN3RVbE1fQUtDWVg4N3R3NVI4aDE5bEtSOXMtT3E5YjM1dmd0aEZsU1VKQ0phT1JBOUV4SkpyNVpZMmtTazlSOWVidVhxc19lUEUzZTk0M2xvSXZScXB5SmVYOTl1c19Ib3gwVkVJaGh2ZmZueVRaVGFNNTA5RnQ3X3FIUjJJWXhCNWJsUTh1RU5tLVlFZjRhWWRTUGc5VVp1Nzh1cWZLZ0o1X1ZZY0t0TVNKbXpxOU1IZnVCQ2V6dDM3YWt4ZGwzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "enfermedades oculares",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "018b9b0dea95",
+      "title": "Descubren gen neandertal que protege contra la esquizofrenia",
+      "published": "2026-12-11T15:36:13+00:00",
+      "sources": [
+        {
+          "name": "www.adn40.mx",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFZCV2szeTFPRGxYa3QxNFVZWVd6SXZxZWd0OVVaNldSN1hDblpaeHVEYW1xRXpsNmNrSzdNZlE4cUJXdmU2a1lJOFZUa0JnZXlKOWVNMzRVTkFsSVNGYjlPV3ZrODhNSk1BTXpBZHQxWnFYRTI4ajNNT0ZyekRGT3VqSTVZcTBtenNUTl9US0s4NU9HUW9lUWJUaUF3cXhKaHVtUzRTazZHcHVrZ2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19ee0df390e7",
+      "title": "La Universidad de Jaén celebra su Concierto de Navidad a beneficio de la asociación de fibromialgia AFIXA",
+      "published": "2026-12-11T09:55:00+00:00",
+      "sources": [
+        {
+          "name": "Novaciencia",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWExMenhteXZPMEVYRU55NEI1cWQ1dXIydWgwaHplUVl2V1pDOExnUXhNdldKNWJZZTRSSUREQUJkM2JQTWMyXzZjRHlIYldnRy1sRHpMdGY1cDh1TGx2TDd2alNkd20tUjlVekZaZGc0ZWlxQkFmS1B0MHpZSllxQmdtT0V2MjRpc05OODI3WkptMW0zbEVmLWVXUUx1TTkwYjI2aEIyc2FBZFJpRjhtMkVaSjRGb3RGTXV4QkZvM2NoYlVMaXJiRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70ca60d4bf36",
+      "title": "Ocugen en el día de oftalmología de Barclays: apuesta por grandes enfermedades oculares - Investing.com España",
+      "published": "2026-12-10T13:41:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN2tRLV9fT0V1MTVQSEk0NV9OUWtyRkVzdm1uTTFBMm1TUHQzcjhkSVVadXVncXVwZG5KV0lKM2J0aTRtVWNJcGNlSWNYMUFkeEtoSXZMTXRZTzgxMFp1SS1qVy1HYmhKX0NDRnVyZ2tSMklfV1B5c0wyRkZkMFd5RzFtaUEyVzVZQkYwd2E0WFMwM003SFNxTGVNbS0yZVRrYV9RaVhaTGJBMDItZEM0LTU2UUd2ZmtQNkNZSUdJZUFOYkxveDA1MjNWcEZRYXpCMFRmaXpOeVc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "enfermedades oculares",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f3f8722d727",
+      "title": "Patricia Conde ha confesado la curiosa fobia que padece y cómo está relacionada con Valencia: «No lo pude soportar» - Cadena Dial",
+      "published": "2026-12-10T09:43:09+00:00",
+      "sources": [
+        {
+          "name": "Cadena Dial",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWNqd3hkSDJvaUw5cGxRVVZEb0hxb3lnNnNEMjhZbGdNT3E1SUc5d01yOG9wMUNxSk5Yd21id1JPMmthcFVuNVA1OVE4Y1lVeThxM2FzUDNpay03SF9pb015T2ZKUnllM2U3eG9wYms3bmpIdW5aN0RjQ1oyNXk1VUdZbHRoZklsNU1DWXIzbWVnekxCZ3ozaXZUb3NXb1FGc0VwclU2a3JYcnVOY3N4cUVWUVp0dmZUUTlRYmtYQXFXd3N3bjhCNDlaZ3JRSl9aRnNUN0VodnIwdkdOaFJRX3dWOGdjc2dDVFhad9IB8gFBVV95cUxNUDYtOWpFSEZZVUxMTERkWXdJb3gteUZwbElBNURCVmVZWllwWWtrbXhYR2NnVU43QWsweXc5RDluQUp3anhwelZDNV9JMDJVNTYtSkJzLWJ2QzBxMjRqbVVGMnVWMGdnQUtnTjJVU2dOV2YxUE5WS3hhbThSYktZa09qcXdUdlU2NE5sSHd5LWRnRkp6VTVSUHlIUlhBOGl6UlVvajkwUFZ2SzNfdzhHZXN1bjlreC1ERXZ5WXRLZFEtNmUzUmRsMUZ0U1ZGME8tS3l1cUVPR2hlRTRybkNuR3FFMGhDZ2N6SlZYZTJqNHZNZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d8e30d7af98",
+      "title": "Fibromialgia: qué es, cuáles son sus síntomas y por qué afecta más a las mujeres - La Nación",
+      "published": "2026-12-09T21:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Nación",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY29GSThmNnRUX0pObDJGcUJKdC00UmREWjhpTVFaVHR5MG54UzNyQUtiUDl1RlZaMW9YVWNMbzZpX2t0bURYaklqY3hSWjZlYW5vUTM4TWFNWWRHOG5zS20xalljRVFobkVmQm41bm0wd1pDeHk5S0FfZnJmN1RBdXJRRTNhT3NqbEhtMEhkb3h4bGxXcWdLYUlLUUdXcXRwb2J3V2cyOUtGajVYNzdSajhxWWRtekNiMVFoaGZPUktleTFKWXFJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "358efaa888c8",
+      "title": "Una profesora de Maristas de Málaga logra recuperar su incapacidad permanente por covid persistente y fibromialgia - El Español",
+      "published": "2026-12-09T17:41:19+00:00",
+      "sources": [
+        {
+          "name": "El Español",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDljX3hiTEU5ODRjc3E0eGlncElMTzFjZUk4WVBUcjFGR25BN3FXZWJFdTBMN2pvcVJZZEJUZTJXWmt3U2VpRFdDaEpOTUYtcHlvOTd0ckp5OWpfckl1TDFuY21TWmJXdFRhUWUweTBQQVVuY0pfMHhZcU1UR3M3TmVKeFEyWHFUMWkyNlloOUZQRXRzTXNkSmRJbnVKTTFtMmNPQkNkNnQ0cldSRlJJeWNndlVqd1lOamk1YTF2UnJfdmpEcWk0MUtSZ2pyWnc4OThzOEdHUElMcjg1U181SlAxcVIxRXM3dFlDa0M4N1hFd0JUSjk3ZUUxVm5sbFhkTkVRZGkyMNIBjAJBVV95cUxQejlhWnVTd25IX0xFSk1oX1ZOVmJrWXZCMTJqUVpIb3JUdldWTTNoU2UtaEtwejFfcnlQWU9IN2sxZ3Y3TE9mcHBHVFFYcGpEM19ROTBRTEpPbDc1M2hxaXB6clVFS204enBvWFlZdi0xd2lneGk3bDR1TFFOZ1ZSYk9oc01Lc21ianZnQmJqSjlTZi1oLXMzOVVYMHBIRHlEYk1fS2tTOWtvVVN0aWRZSG5GX1B6M3d5aEJZc2hGVFo1bE11QldIRWhybURnbFBwZVZsQ0JYbGdHcjhoQTFwTTcxZTJLbWxocWk5a01RN3NRdmxtZkx0Tk94aHQzU2hjbnFOYm9oc0ZzdW1X?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "covid persistente",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9afa1da2e6e0",
+      "title": "Investigan presunto caso de tricomoniasis en niña de 10 años en Monclova",
+      "published": "2026-12-09T17:02:02+00:00",
+      "sources": [
+        {
+          "name": "vanguardia.com.mx",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY3NTS09XOG9ZR0J3LWk1TGhYLU15YWhrdWZlUTVnV2d2TkFuY2liclFZZWRraC12clQ3aVdKU3U0UlByUUJCN3hzaHdqSkRYQ1lBVEpZZi1DT2JzYjE1T3ZUM3pRQ0N4cHBLWERpN2ZKYmF4WDlPTjZoVzRaMi1NSFJ4YS1TbXowaEZpY1VHOW41a0tpbjJiS21MVlg4NW5VTm0wd3NnTnJlQWZtTUIycTBzWEItMnBrMDFSTEd6dHVRNGtnRlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trichomonal vulvovaginitis",
+          "keyword": "tricomoniasis",
+          "related_drugs": [
+            {
+              "slug": "fenticonazole",
+              "name": "Fenticonazole",
+              "url": "/drugs/fenticonazole/"
+            },
+            {
+              "slug": "idoxuridine",
+              "name": "Idoxuridine",
+              "url": "/drugs/idoxuridine/"
+            },
+            {
+              "slug": "sulfanilamide",
+              "name": "Sulfanilamide",
+              "url": "/drugs/sulfanilamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab40a9b1ad8e",
+      "title": "Los primeros síntomas del cáncer de cuello uterino a los que debes prestar atención y por los cuales deberías ir urgente al médico - La Gaceta",
+      "published": "2026-12-09T14:50:36+00:00",
+      "sources": [
+        {
+          "name": "La Gaceta",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM1NQQnFQajdiSlRtbm0wVTJ6eE83ZzhiTl9kaTFOY1FmOUJtMXUwdmJuUzlrcUxVaWNlajNyaXRubEJmMVNsRmVtT2pDN0E5X0dOQXUybnZjRGlHZ3kxRzhfSWV0Vm1qbW5ZeVRaYVFSLURJN0cwdmx5bEw5bXdTeHhYMXJ6LW1oeUh1UkVsNkluOExsNnJhT0J5Z3c5ZERhVHRWV0VmV0FPQnN0WHE2NTR6NUY3NktVSFhXbl9yYmp6QUFveF9hMFc4RUkxdVZsbUpEbE9xb1JqYTFab1RuaWdFd1B4OUlJenfSAe8BQVVfeXFMTjRWTzZGMXN3QU9IazNXeUJDRXdrYm5pVHZRYmtsQ0pBODF1c0tOMlVhVGNuQTV0U1RudW84WFlGUVpTQkpVSDllMG42bGU0cVNfd29wb01oVWJyeFJTcUZGajRPTjJmaEtSZFNoMFhXdjFfU09YZDJMQ0RqLWNmTDl4NjhtZzBMS0NpTnRXVGIxOXAwbDFZMlA1S01EaVFLZGlWTXlrZjM1QnNmWGJDbE5vTG5SU05xclJTY1lLMXJNZTBDbDlYcG5LdUJldUhRWWx4TmwwMVNRaGlOQklzRlNwYjJjRUpjLWNpVzU3UDA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1981cbf19bb5",
+      "title": "Mercadona despide por \"bajo rendimiento\" a una cajera andaluza con fibromialgia a los 28 días de volver al trabajo: 24.700 euros de indemnización",
+      "published": "2026-12-09T13:15:24+00:00",
+      "sources": [
+        {
+          "name": "lavozdelsur.es",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdUI1Uzl1QjFBQ2xWc2FnNUlraGlua0xlMDJtdElMb3JlVVpxUzl1U3FfMDdNck9nQ0YzQ0RLZm9yc2F0WHJ6QWNwVHpxN3UxbmN6akRKZXZUWTRrRXR4ZVlXeGpHbDdXOGN6QkJ2NzFwaWZwUklSRGFVUHB4Y1paT21uUnZQdEtLTDhTNlI1bEJHOHk2Q2JKSzhkc0FNcnBkYjd6OEpxeVk0LU9rZUtjaWhUTWRhZFhxNG81SlFtR0FURURoOWk3THpPM2pXYzZtTng3UVVNSnRzd194Z0k1dlVMZDFoQm8xNlBfOXJmcTVGZGZyMlE4NTBiWDNZalFrWXg2d3RKU0lxTGRfV182WEZhVlBDT0lHXy1qNzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d4c541d897b",
+      "title": "Xavi Abat, abogado: \"Si tienes fibromialgia, ya puedes obtener la pensión de incapacidad. El Tribunal entiende que es incompatible con trabajar\" - Líder Actual",
+      "published": "2026-12-09T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Líder Actual",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQODV1MWNUMXBUVTZyU0lIQWJ5SktKTVRLQjJGb3RaNXFXY0hUbEt0blhrR3dTU2s5OTZWNlFkY2JhUTQtZFhBU0ZLZGNITTdDblRPaEJ1RFRDX1NxSURYc0NuX0w5eDRXUDlDYzV4UWtlSEtnalgwWnBrajRGN0tVcV9pN0dZc2ZOTHM3cWZJdGRldUpOZHBDbDZQRldQUXhEUzBNYmQ4bU45YV9KMmZaZGN4MV9ESkVnVlE2RTdmcEJvUjltbTEzenZ3T3FWbHN6dEo0TWtqWFlZUjVHZHFkMzJ6MGNJMTBxZ016UTE4N2JXUFdsQ3VGQUln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88b9aee52711",
+      "title": "Una dependienta pierde su empleo y solicita la pensión por incapacidad permanente total por la fibromialgia que sufría pero la Justicia se la deniega - Noticias Trabajo",
+      "published": "2026-12-09T10:02:42+00:00",
+      "sources": [
+        {
+          "name": "Noticias Trabajo",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPR2Y5MWFXOU9kUEFXZ19hTDhyYWZRanJ4OU43ZzY2R3RmWTlCVnQ1YzJjTmY2NmZ5RE8zODR1VWZlWkJoeFhSbjdwNHVIYjhEc3VjVjhpOEZFbFV2bWVLcDBVc2dIZENGcmNPNGhXWERaR0hWR2lyZFZmMEVTcERzV0JUM3pUMklsejVYcEZJcEZ2ZnQ0Y2lzaTg0Z1l4dTJ5SmFqdzdJV295NTNvVzZ5X1BJekUyZnJFY3VPZTN1VUZUUVE5YjFQNjRNTzNGWUdVbzh6MUZ1TUpGSmE3a2NuYV8ycFZvb1hwemhEZjRoNHhKQVhZOVlQQTJWdFlYVXhoRGtpcTZZT1p5ZjUtSy1nWTFyblNrMlliTlp6ZVdQd2hSek9OQy1v0gGsAkFVX3lxTE9rZDFrTDM0RGpkQ1hHSjB1NVB4WGN0Z1h4dEZ5enc4Z2dmTGZXZURrWHZLY1NmRWozeTB1ZnZyVEw5bk5OZjdkX0ZBcWNINy1PZm9uQXBjSV9CWXB3SEMzYjZCa3pUdGYxV3hvRU9QZ1E1M3NXekRSYkREUzdFYkZJd1daUVdnWDROcUxBd3FKelVyTC1DUlo2dGk3WTAtaHV6QlNzSUFxMC1wY2lQTi10SWhqYWY3TzUxLWhyVDgxUElqaGhwN0ttaEdXYi1BVE9ycnhnUWhPdHY2MUxxOHk2OVg0eXd6SG5yX2J3R1dQdG9kT1RpeGhmV0VyODFjQlRYYnJPNGs4QkVRUUs2QVFfSVppMGJWSFotOF9rbVJzalpKU1RPRVRlV3VteA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5947bd60966",
+      "title": "Profesora del colegio maristas de málaga logra revocar una resolución que anulaba su incapacidad permanente por COVID persistente y fibromialgia - Law & Trends",
+      "published": "2026-12-09T09:59:00+00:00",
+      "sources": [
+        {
+          "name": "Law & Trends",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1h1ZG80VmwwM2Z0U3ZWeDFSNWtUdlRVMjJnMDFXVnJ3eXc3TmdaWVV4TzNlNnJuRWh1LXN4OXBHNHpUWDZFVlpoajYzVXJESGp1anZVMlk0UjB5WlR6UzlqSjBqS21SQTJEQm9uUGpnUzdEU3JOeWlZZnJwSy1YckZjTk5jWVdtVmpoUFVuaDdManRUeEZ6eGxoNTBMVTZTeVlBbjdNTlhqZE83UWd4dUVvdXh1NVhUaWxrQ2lHRDQ0aV8wR01WdnA1X2FENGVybEdKdWZOUGc2SWZ6bzV2bUJLR3B4NzZZZDA3OVo0MWZ6anktcmhVQ0VDcmdCemc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "covid persistente",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f07d2b8fb2e9",
+      "title": "¿Qué es la tricomoniasis, la enfermedad sexual detectada en una niña de 10 años en Monclova?",
+      "published": "2026-12-08T20:33:00+00:00",
+      "sources": [
+        {
+          "name": "PostaMx",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOWJnc2pDb2p0aTdSSWRLQ1lvT1ZUSWRIdkF2RjJfT3AwcHRGQTY0RGx5RHV2Zl84bkI2MGJ4TDhqdXdlc2xwbnhhVUZmZGJMejVqejZaaFNzelNQN0JiSmtxbl9qM2Q1N3VRbDlhVXFzYlVwanJLd3RFa3lvMXlOdVRkbVZuYjlGa0lWQk5WN0MtME9aUHdRSlNVaTBwYXNjSFpLQWhQZGpyUTMta25FMXBPYm45ZFFXLWNRUno2cUstQjFzcnI2ekRQd19SZ9IB0wFBVV95cUxQWFh5UzA4bXlWU09RUWw3N1lxQWxOVmJmSzY5TFA3Mk9ERzJWMFVLMGVFY1BlM3NoaUVVSWpUZHVlXzBLVjFibjZzNFNmV3lpZ09WbXR0UC1pbWNXWUxPaFFhdC14QWNwVmhKbUJXanZ2TTBBYUJaMVkyUUNqMURBODlOTkVRWGthSV9GRms2TlVQUFNiS05uYzA2NGY3Q00wZ216Q0Raa01odW1QM0VWT2RIaGYwY0xicnFESVNEc1d0bWlLU1JWTHpVVmNvSmQtTkpJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trichomonal vulvovaginitis",
+          "keyword": "tricomoniasis",
+          "related_drugs": [
+            {
+              "slug": "fenticonazole",
+              "name": "Fenticonazole",
+              "url": "/drugs/fenticonazole/"
+            },
+            {
+              "slug": "idoxuridine",
+              "name": "Idoxuridine",
+              "url": "/drugs/idoxuridine/"
+            },
+            {
+              "slug": "sulfanilamide",
+              "name": "Sulfanilamide",
+              "url": "/drugs/sulfanilamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0de4130f2f7b",
+      "title": "Revocan una resolución que anulaba una incapacidad permanente por covid y fibromialgia - Málaga Hoy",
+      "published": "2026-12-08T11:40:15+00:00",
+      "sources": [
+        {
+          "name": "Málaga Hoy",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVdPTWtfOEVYNG5SNlRMaVVGSk0xM0ladC1rbUFXVWo5ZEozRURFRWZ2SXMtaHU4OUV6TFV6VXVNMEpXVnhVb3hZTUh6VVN6ZW5BVWlTcWhKQ3hGU1pac1ZoYkR2SUxUa1ZYZ0t3VkhDQ1ZWZlp4NFM4QXh3Y1RhM1ZuWUxlV3ZFeUF4aDY5bnNhTWFxalFOazU0amJ3T3Ro0gGmAUFVX3lxTE5Zd2tzMzk2dHlOd183bkdZdjltaXpTV2NPZDBUNlY5UUtNUmZjY3Fwc2xzNmZuUjFYRm5CMkd2UjVCSVVMNF9FaWxuQklkWUJIUHJNQkVCZWw5N1F4dXpkbl94T05PSXdQeXd3Q3dmZG5Bc3NkSnFxWnpDcTl6MTl4TWVRbGdwbWFGQ0xvdFhJZUFPcXlzS2JleFBtc1JheFA3akw1dHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a47c90eaebd",
+      "title": "Joven con elefantiasis recibe tratamiento en Medellín y busca viajar a México",
+      "published": "2026-12-07T02:12:00+00:00",
+      "sources": [
+        {
+          "name": "Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "filariasis",
+          "keyword": "elefantiasis",
+          "related_drugs": [
+            {
+              "slug": "carbenoxolone",
+              "name": "Carbenoxolone",
+              "url": "/drugs/carbenoxolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dba03d7ba21",
+      "title": "Aumento de casos de fiebre tifoidea en Filipinas - Atlas Global de Riesgo",
+      "published": "2026-12-06T20:44:35+00:00",
+      "sources": [
+        {
+          "name": "Atlas Global de Riesgo",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "fiebre tifoidea",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "383aa0775c7b",
       "title": "México busca ampliar la detección temprana del cáncer de pulmón",
@@ -159,107 +1204,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "c47d56ed8e26",
-      "title": "Diabetes y depresión: el cansancio de cuidarse cada día, cómo reconocerlos y qué ayuda",
-      "published": "2026-12-12T20:35:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depresión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "38aa14755c7e",
-      "title": "Cómo ayudar a una persona con diabetes: guía para la familia y qué hacer si le baja el azúcar",
-      "published": "2026-12-12T20:31:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjRwVUZ3dXVreVJXcGpPWnFzQnZlaUVkbGtBUGhTZGNqY04zeTRycVd5c3A2SzRfUi0zb3VDbmVOd3pheGJiNkk2V29vNXRwZHVwUVcxeUk2bTh0aW1YVjZKTHFJVVFpUmRsU0RoS3BHdGRPbldBcXJSVElNWkw4dUxOWnFleDJLRGd1Z0NnWU5BNGNyNzdjNjNR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1c247829a143",
-      "title": "Trabajar con diabetes: turnos, comidas y qué contar en el trabajo",
-      "published": "2026-12-12T14:56:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RzTUV2eENCNC1Dck53b01VTTlhOVBWWW5LZFRhNXJaNEhvVE9hb2hNOHpFbDZGRl9iOHRuVE5LbWdUUklsMFd2c2VtM3djR0t0YjJJdmllN2hBaWhaUEZZU0F6TkliVEtjOVVlQVhiN3R1T045a2d4TDNsQ240TVBEcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "a24f111402c8",
-      "title": "Embarazo con diabetes: planificarlo, las cifras y las revisiones",
-      "published": "2026-12-12T14:55:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9US2xISlJfQWRuektNaFRxRzA5NHlwQXp4RWdtRVh5d2FkTGFocDlMM2dQcU9NR1Z5RktmaFh4RU40WFlWSzFua25DTm1XYkxIQVBDWWl0clZNdmZLcDBjT0pxQWhIZ2pwclA5T3RlbEpPZktyRUVsWDQyOU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3b73f0fbb363",
-      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
-      "published": "2026-12-12T14:51:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -878,31 +1822,6 @@
       ]
     },
     {
-      "id": "7a47c90eaebd",
-      "title": "Joven con elefantiasis recibe tratamiento en Medellín y busca viajar a México",
-      "published": "2026-12-07T02:12:00+00:00",
-      "sources": [
-        {
-          "name": "Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk1IQi0zZlZSR1ltMjNlUzd2VjNSVnc0R21RTGtSZFBtQkZldkVSUWpUZUEyVV9iM01WWXpPU2p3WEdWX0NSUWRwZFlybXlQc2pNX0REX1Rva1pSWG5PUElaZEJqcDZBa1R1VHExdzlfWFhER012ZkFzVmFnMTVJamdic2FvM0pLVUVaRXozYnlHOGFEbXBfLTRmWjNmNFNqNGhtWkdlN05aek9Lb1lCRndTRGdSTjRGbE1vYTlRM3UtVnhna0FpV0kxUmpyMDA2YXFrR3ZXNFVsODNZYXU4aEhfelJCb2tKcXRxeUtiYnR4cFpGUGxEM1Fhb282cjdQRmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "filariasis",
-          "keyword": "elefantiasis",
-          "related_drugs": [
-            {
-              "slug": "carbenoxolone",
-              "name": "Carbenoxolone",
-              "url": "/drugs/carbenoxolone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a9006d38c156",
       "title": "Endocarditis: la infección que puede dañar el corazón - El Caribe",
       "published": "2026-12-06T19:00:00+00:00",
@@ -922,156 +1841,6 @@
               "slug": "rifabutin",
               "name": "Rifabutin",
               "url": "/drugs/rifabutin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f4154c7b84d7",
-      "title": "Paquet de troubles llega a Quebec con el retrato de un adolescente y la esquizofrenia",
-      "published": "2026-12-12T07:06:27+00:00",
-      "sources": [
-        {
-          "name": "Foro3D",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhKbWZheHVWZ1hLVUdKdlJGd1ZjVS0ya0t6anBCQVVESDZ5SGZWS24tc25qTDQ1VUhyRVVMOWNRcG9qTUVZSGFOX0lhSXNWajAzUUNoVDduYTRFLUVtd0ZXdGtpTjY3MjhZQ3h3cHJvU202djM2NGozS3psbDVQTXpkOVBfRU5QbGdCMzRqV3RULUF2cnJaTWJORWNyaVgyaHQ0ZGVOZlZHR085cHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "esquizofrenia",
-          "related_drugs": [
-            {
-              "slug": "apomorphine",
-              "name": "Apomorphine",
-              "url": "/drugs/apomorphine/"
-            },
-            {
-              "slug": "bromocriptine",
-              "name": "Bromocriptine",
-              "url": "/drugs/bromocriptine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "selegiline",
-              "name": "Selegiline",
-              "url": "/drugs/selegiline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d7fc5e0e6074",
-      "title": "Llevaba más de un año sin saber dónde estaba su hermano con esquizofrenia y un giro inesperado del destino los reunió - El Comercio Perú",
-      "published": "2026-12-11T20:18:04+00:00",
-      "sources": [
-        {
-          "name": "El Comercio Perú",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOS21hNEprZUhEeDZMWEZfNzdrWkl2U3hETHVWYUdCd1VNMXpKQ3dMY2RjLURRRmdKTi1QMHZqYzFneU5QcTZUd2ZWbGYwQWJDQ1VrdXE3UnJ6eVFEU3E4WHdodWcxYVdLdENQQVRpdE83d1BDYXg0aXRKS3cxYi1MM2dwZUJiXzVxVjJhVGlLMDNvWjhDSkdyU3MtQmF4eDY0V2ctdjdWTGQ3QnNEVVZxU1hQX3M2VTZOdGZteWl6SjlCUGcxQTYzUnVOOTJwaXRLd2tDWFk3SGlTUFdhSERPVGtPU3dqQTAwR19XTV90NHNiQlNiQVRzN001RmNCN3p4YVc1UngyX0JGd0RGaUF3Tg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "esquizofrenia",
-          "related_drugs": [
-            {
-              "slug": "apomorphine",
-              "name": "Apomorphine",
-              "url": "/drugs/apomorphine/"
-            },
-            {
-              "slug": "bromocriptine",
-              "name": "Bromocriptine",
-              "url": "/drugs/bromocriptine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "selegiline",
-              "name": "Selegiline",
-              "url": "/drugs/selegiline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "018b9b0dea95",
-      "title": "Descubren gen neandertal que protege contra la esquizofrenia",
-      "published": "2026-12-11T15:36:13+00:00",
-      "sources": [
-        {
-          "name": "www.adn40.mx",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFZCV2szeTFPRGxYa3QxNFVZWVd6SXZxZWd0OVVaNldSN1hDblpaeHVEYW1xRXpsNmNrSzdNZlE4cUJXdmU2a1lJOFZUa0JnZXlKOWVNMzRVTkFsSVNGYjlPV3ZrODhNSk1BTXpBZHQxWnFYRTI4ajNNT0ZyekRGT3VqSTVZcTBtenNUTl9US0s4NU9HUW9lUWJUaUF3cXhKaHVtUzRTazZHcHVrZ2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "esquizofrenia",
-          "related_drugs": [
-            {
-              "slug": "apomorphine",
-              "name": "Apomorphine",
-              "url": "/drugs/apomorphine/"
-            },
-            {
-              "slug": "bromocriptine",
-              "name": "Bromocriptine",
-              "url": "/drugs/bromocriptine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "selegiline",
-              "name": "Selegiline",
-              "url": "/drugs/selegiline/"
             }
           ]
         }
@@ -1122,41 +1891,6 @@
               "slug": "selegiline",
               "name": "Selegiline",
               "url": "/drugs/selegiline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "19ee0df390e7",
-      "title": "La Universidad de Jaén celebra su Concierto de Navidad a beneficio de la asociación de fibromialgia AFIXA",
-      "published": "2026-12-11T09:55:00+00:00",
-      "sources": [
-        {
-          "name": "Novaciencia",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWExMenhteXZPMEVYRU55NEI1cWQ1dXIydWgwaHplUVl2V1pDOExnUXhNdldKNWJZZTRSSUREQUJkM2JQTWMyXzZjRHlIYldnRy1sRHpMdGY1cDh1TGx2TDd2alNkd20tUjlVekZaZGc0ZWlxQkFmS1B0MHpZSllxQmdtT0V2MjRpc05OODI3WkptMW0zbEVmLWVXUUx1TTkwYjI2aEIyc2FBZFJpRjhtMkVaSjRGb3RGTXV4QkZvM2NoYlVMaXJiRw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
             }
           ]
         }
@@ -1348,36 +2082,6 @@
       ]
     },
     {
-      "id": "3f3f8722d727",
-      "title": "Patricia Conde ha confesado la curiosa fobia que padece y cómo está relacionada con Valencia: «No lo pude soportar» - Cadena Dial",
-      "published": "2026-12-10T09:43:09+00:00",
-      "sources": [
-        {
-          "name": "Cadena Dial",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWNqd3hkSDJvaUw5cGxRVVZEb0hxb3lnNnNEMjhZbGdNT3E1SUc5d01yOG9wMUNxSk5Yd21id1JPMmthcFVuNVA1OVE4Y1lVeThxM2FzUDNpay03SF9pb015T2ZKUnllM2U3eG9wYms3bmpIdW5aN0RjQ1oyNXk1VUdZbHRoZklsNU1DWXIzbWVnekxCZ3ozaXZUb3NXb1FGc0VwclU2a3JYcnVOY3N4cUVWUVp0dmZUUTlRYmtYQXFXd3N3bjhCNDlaZ3JRSl9aRnNUN0VodnIwdkdOaFJRX3dWOGdjc2dDVFhad9IB8gFBVV95cUxNUDYtOWpFSEZZVUxMTERkWXdJb3gteUZwbElBNURCVmVZWllwWWtrbXhYR2NnVU43QWsweXc5RDluQUp3anhwelZDNV9JMDJVNTYtSkJzLWJ2QzBxMjRqbVVGMnVWMGdnQUtnTjJVU2dOV2YxUE5WS3hhbThSYktZa09qcXdUdlU2NE5sSHd5LWRnRkp6VTVSUHlIUlhBOGl6UlVvajkwUFZ2SzNfdzhHZXN1bjlreC1ERXZ5WXRLZFEtNmUzUmRsMUZ0U1ZGME8tS3l1cUVPR2hlRTRybkNuR3FFMGhDZ2N6SlZYZTJqNHZNZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "fobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5913c1dd1acc",
       "title": "Noticias de Hemofilia En Colombia Derecho A Una Infancia Saludable Y Activa - El Espectador",
       "published": "2026-12-10T07:38:19+00:00",
@@ -1473,41 +2177,6 @@
       ]
     },
     {
-      "id": "8d8e30d7af98",
-      "title": "Fibromialgia: qué es, cuáles son sus síntomas y por qué afecta más a las mujeres - La Nación",
-      "published": "2026-12-09T21:00:00+00:00",
-      "sources": [
-        {
-          "name": "La Nación",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY29GSThmNnRUX0pObDJGcUJKdC00UmREWjhpTVFaVHR5MG54UzNyQUtiUDl1RlZaMW9YVWNMbzZpX2t0bURYaklqY3hSWjZlYW5vUTM4TWFNWWRHOG5zS20xalljRVFobkVmQm41bm0wd1pDeHk5S0FfZnJmN1RBdXJRRTNhT3NqbEhtMEhkb3h4bGxXcWdLYUlLUUdXcXRwb2J3V2cyOUtGajVYNzdSajhxWWRtekNiMVFoaGZPUktleTFKWXFJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "788635392bd6",
       "title": "Querida actriz mexicana sufrió una hemorragia cerebral que le quitó la vida a los 82 años; así la despidieron",
       "published": "2026-12-09T18:30:32+00:00",
@@ -1537,93 +2206,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "358efaa888c8",
-      "title": "Una profesora de Maristas de Málaga logra recuperar su incapacidad permanente por covid persistente y fibromialgia - El Español",
-      "published": "2026-12-09T17:41:19+00:00",
-      "sources": [
-        {
-          "name": "El Español",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDljX3hiTEU5ODRjc3E0eGlncElMTzFjZUk4WVBUcjFGR25BN3FXZWJFdTBMN2pvcVJZZEJUZTJXWmt3U2VpRFdDaEpOTUYtcHlvOTd0ckp5OWpfckl1TDFuY21TWmJXdFRhUWUweTBQQVVuY0pfMHhZcU1UR3M3TmVKeFEyWHFUMWkyNlloOUZQRXRzTXNkSmRJbnVKTTFtMmNPQkNkNnQ0cldSRlJJeWNndlVqd1lOamk1YTF2UnJfdmpEcWk0MUtSZ2pyWnc4OThzOEdHUElMcjg1U181SlAxcVIxRXM3dFlDa0M4N1hFd0JUSjk3ZUUxVm5sbFhkTkVRZGkyMNIBjAJBVV95cUxQejlhWnVTd25IX0xFSk1oX1ZOVmJrWXZCMTJqUVpIb3JUdldWTTNoU2UtaEtwejFfcnlQWU9IN2sxZ3Y3TE9mcHBHVFFYcGpEM19ROTBRTEpPbDc1M2hxaXB6clVFS204enBvWFlZdi0xd2lneGk3bDR1TFFOZ1ZSYk9oc01Lc21ianZnQmJqSjlTZi1oLXMzOVVYMHBIRHlEYk1fS2tTOWtvVVN0aWRZSG5GX1B6M3d5aEJZc2hGVFo1bE11QldIRWhybURnbFBwZVZsQ0JYbGdHcjhoQTFwTTcxZTJLbWxocWk5a01RN3NRdmxtZkx0Tk94aHQzU2hjbnFOYm9oc0ZzdW1X?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "covid persistente",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9afa1da2e6e0",
-      "title": "Investigan presunto caso de tricomoniasis en niña de 10 años en Monclova",
-      "published": "2026-12-09T17:02:02+00:00",
-      "sources": [
-        {
-          "name": "vanguardia.com.mx",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY3NTS09XOG9ZR0J3LWk1TGhYLU15YWhrdWZlUTVnV2d2TkFuY2liclFZZWRraC12clQ3aVdKU3U0UlByUUJCN3hzaHdqSkRYQ1lBVEpZZi1DT2JzYjE1T3ZUM3pRQ0N4cHBLWERpN2ZKYmF4WDlPTjZoVzRaMi1NSFJ4YS1TbXowaEZpY1VHOW41a0tpbjJiS21MVlg4NW5VTm0wd3NnTnJlQWZtTUIycTBzWEItMnBrMDFSTEd6dHVRNGtnRlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trichomonal vulvovaginitis",
-          "keyword": "tricomoniasis",
-          "related_drugs": [
-            {
-              "slug": "fenticonazole",
-              "name": "Fenticonazole",
-              "url": "/drugs/fenticonazole/"
-            },
-            {
-              "slug": "idoxuridine",
-              "name": "Idoxuridine",
-              "url": "/drugs/idoxuridine/"
-            },
-            {
-              "slug": "sulfanilamide",
-              "name": "Sulfanilamide",
-              "url": "/drugs/sulfanilamide/"
             }
           ]
         }
@@ -1665,166 +2247,6 @@
       ]
     },
     {
-      "id": "ab40a9b1ad8e",
-      "title": "Los primeros síntomas del cáncer de cuello uterino a los que debes prestar atención y por los cuales deberías ir urgente al médico - La Gaceta",
-      "published": "2026-12-09T14:50:36+00:00",
-      "sources": [
-        {
-          "name": "La Gaceta",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM1NQQnFQajdiSlRtbm0wVTJ6eE83ZzhiTl9kaTFOY1FmOUJtMXUwdmJuUzlrcUxVaWNlajNyaXRubEJmMVNsRmVtT2pDN0E5X0dOQXUybnZjRGlHZ3kxRzhfSWV0Vm1qbW5ZeVRaYVFSLURJN0cwdmx5bEw5bXdTeHhYMXJ6LW1oeUh1UkVsNkluOExsNnJhT0J5Z3c5ZERhVHRWV0VmV0FPQnN0WHE2NTR6NUY3NktVSFhXbl9yYmp6QUFveF9hMFc4RUkxdVZsbUpEbE9xb1JqYTFab1RuaWdFd1B4OUlJenfSAe8BQVVfeXFMTjRWTzZGMXN3QU9IazNXeUJDRXdrYm5pVHZRYmtsQ0pBODF1c0tOMlVhVGNuQTV0U1RudW84WFlGUVpTQkpVSDllMG42bGU0cVNfd29wb01oVWJyeFJTcUZGajRPTjJmaEtSZFNoMFhXdjFfU09YZDJMQ0RqLWNmTDl4NjhtZzBMS0NpTnRXVGIxOXAwbDFZMlA1S01EaVFLZGlWTXlrZjM1QnNmWGJDbE5vTG5SU05xclJTY1lLMXJNZTBDbDlYcG5LdUJldUhRWWx4TmwwMVNRaGlOQklzRlNwYjJjRUpjLWNpVzU3UDA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d1e3383b906d",
       "title": "Sanidad de Valencia indemnizará con 820.000 euros a un paciente incapacitado por no activar el Código Ictus",
       "published": "2026-12-09T14:12:53+00:00",
@@ -1860,76 +2282,6 @@
       ]
     },
     {
-      "id": "1981cbf19bb5",
-      "title": "Mercadona despide por \"bajo rendimiento\" a una cajera andaluza con fibromialgia a los 28 días de volver al trabajo: 24.700 euros de indemnización",
-      "published": "2026-12-09T13:15:24+00:00",
-      "sources": [
-        {
-          "name": "lavozdelsur.es",
-          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdUI1Uzl1QjFBQ2xWc2FnNUlraGlua0xlMDJtdElMb3JlVVpxUzl1U3FfMDdNck9nQ0YzQ0RLZm9yc2F0WHJ6QWNwVHpxN3UxbmN6akRKZXZUWTRrRXR4ZVlXeGpHbDdXOGN6QkJ2NzFwaWZwUklSRGFVUHB4Y1paT21uUnZQdEtLTDhTNlI1bEJHOHk2Q2JKSzhkc0FNcnBkYjd6OEpxeVk0LU9rZUtjaWhUTWRhZFhxNG81SlFtR0FURURoOWk3THpPM2pXYzZtTng3UVVNSnRzd194Z0k1dlVMZDFoQm8xNlBfOXJmcTVGZGZyMlE4NTBiWDNZalFrWXg2d3RKU0lxTGRfV182WEZhVlBDT0lHXy1qNzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7d4c541d897b",
-      "title": "Xavi Abat, abogado: \"Si tienes fibromialgia, ya puedes obtener la pensión de incapacidad. El Tribunal entiende que es incompatible con trabajar\" - Líder Actual",
-      "published": "2026-12-09T13:00:00+00:00",
-      "sources": [
-        {
-          "name": "Líder Actual",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQODV1MWNUMXBUVTZyU0lIQWJ5SktKTVRLQjJGb3RaNXFXY0hUbEt0blhrR3dTU2s5OTZWNlFkY2JhUTQtZFhBU0ZLZGNITTdDblRPaEJ1RFRDX1NxSURYc0NuX0w5eDRXUDlDYzV4UWtlSEtnalgwWnBrajRGN0tVcV9pN0dZc2ZOTHM3cWZJdGRldUpOZHBDbDZQRldQUXhEUzBNYmQ4bU45YV9KMmZaZGN4MV9ESkVnVlE2RTdmcEJvUjltbTEzenZ3T3FWbHN6dEo0TWtqWFlZUjVHZHFkMzJ6MGNJMTBxZ016UTE4N2JXUFdsQ3VGQUln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2afb31d67aa7",
       "title": "Una dependienta pierde su empleo y solicita la pensión por incapacidad permanente total por la fibromialgia que sufría pero la Justicia se la deniega - Noticias Trabajo",
       "published": "2026-12-09T10:02:42+00:00",
@@ -1937,128 +2289,6 @@
         {
           "name": "Noticias Trabajo",
           "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPa2Qxa0wzNERqZENYR0owdTVQeFhjdGdYeHRGeXp3OGdnZkxmV2VEa1h2S2NTZkVqM3kwdWZ2clRMOW5OTmY3ZF9GQXFjSDctT2ZvbkFwY0lfQllwd0hDM2I2Qmt6VHRmMVd4b0VPUGdRNTNzV3pEUmJERFM3RWJGSXdXWlFXZ1g0TnFMQXdxSnpVckwtQ1JaNnRpN1kwLWh1ekJTc0lBcTAtcGNpUE4tdEloamFmN081MS1oclQ4MVBJamhocDdLbWhHV2ItQVRPcnJ4Z1FoT3R2NjFMcTh5NjlYNHl3ekhucl9id0dXUHRvZE9UaXhoZldFcjgxY0JUWGJyTzRrOEJFUVFLNkFRX0laaTBiVkhaLThfa21Sc2paSlNUT0VUZVd1bXjSAawCQVVfeXFMT2tkMWtMMzREamRDWEdKMHU1UHhYY3RnWHh0Rnl6dzhnZ2ZMZldlRGtYdktjU2ZFajN5MHVmdnJUTDluTk5mN2RfRkFxY0g3LU9mb25BcGNJX0JZcHdIQzNiNkJrelR0ZjFXeG9FT1BnUTUzc1d6RFJiRERTN0ViRkl3V1pRV2dYNE5xTEF3cUp6VXJMLUNSWjZ0aTdZMC1odXpCU3NJQXEwLXBjaVBOLXRJaGphZjdPNTEtaHJUODFQSWpoaHA3S21oR1diLUFUT3JyeGdRaE90djYxTHE4eTY5WDR5d3pIbnJfYndHV1B0b2RPVGl4aGZXRXI4MWNCVFhick80azhCRVFRSzZBUV9JWmkwYlZIWi04X2ttUnNqWkpTVE9FVGVXdW14?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a5947bd60966",
-      "title": "Profesora del colegio maristas de málaga logra revocar una resolución que anulaba su incapacidad permanente por COVID persistente y fibromialgia - Law & Trends",
-      "published": "2026-12-09T09:59:00+00:00",
-      "sources": [
-        {
-          "name": "Law & Trends",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1h1ZG80VmwwM2Z0U3ZWeDFSNWtUdlRVMjJnMDFXVnJ3eXc3TmdaWVV4TzNlNnJuRWh1LXN4OXBHNHpUWDZFVlpoajYzVXJESGp1anZVMlk0UjB5WlR6UzlqSjBqS21SQTJEQm9uUGpnUzdEU3JOeWlZZnJwSy1YckZjTk5jWVdtVmpoUFVuaDdManRUeEZ6eGxoNTBMVTZTeVlBbjdNTlhqZE83UWd4dUVvdXh1NVhUaWxrQ2lHRDQ0aV8wR01WdnA1X2FENGVybEdKdWZOUGc2SWZ6bzV2bUJLR3B4NzZZZDA3OVo0MWZ6anktcmhVQ0VDcmdCemc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "covid persistente",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f07d2b8fb2e9",
-      "title": "¿Qué es la tricomoniasis, la enfermedad sexual detectada en una niña de 10 años en Monclova?",
-      "published": "2026-12-08T20:33:00+00:00",
-      "sources": [
-        {
-          "name": "PostaMx",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOWJnc2pDb2p0aTdSSWRLQ1lvT1ZUSWRIdkF2RjJfT3AwcHRGQTY0RGx5RHV2Zl84bkI2MGJ4TDhqdXdlc2xwbnhhVUZmZGJMejVqejZaaFNzelNQN0JiSmtxbl9qM2Q1N3VRbDlhVXFzYlVwanJLd3RFa3lvMXlOdVRkbVZuYjlGa0lWQk5WN0MtME9aUHdRSlNVaTBwYXNjSFpLQWhQZGpyUTMta25FMXBPYm45ZFFXLWNRUno2cUstQjFzcnI2ekRQd19SZ9IB0wFBVV95cUxQWFh5UzA4bXlWU09RUWw3N1lxQWxOVmJmSzY5TFA3Mk9ERzJWMFVLMGVFY1BlM3NoaUVVSWpUZHVlXzBLVjFibjZzNFNmV3lpZ09WbXR0UC1pbWNXWUxPaFFhdC14QWNwVmhKbUJXanZ2TTBBYUJaMVkyUUNqMURBODlOTkVRWGthSV9GRms2TlVQUFNiS05uYzA2NGY3Q00wZ216Q0Raa01odW1QM0VWT2RIaGYwY0xicnFESVNEc1d0bWlLU1JWTHpVVmNvSmQtTkpJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trichomonal vulvovaginitis",
-          "keyword": "tricomoniasis",
-          "related_drugs": [
-            {
-              "slug": "fenticonazole",
-              "name": "Fenticonazole",
-              "url": "/drugs/fenticonazole/"
-            },
-            {
-              "slug": "idoxuridine",
-              "name": "Idoxuridine",
-              "url": "/drugs/idoxuridine/"
-            },
-            {
-              "slug": "sulfanilamide",
-              "name": "Sulfanilamide",
-              "url": "/drugs/sulfanilamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0de4130f2f7b",
-      "title": "Revocan una resolución que anulaba una incapacidad permanente por covid y fibromialgia - Málaga Hoy",
-      "published": "2026-12-08T11:40:15+00:00",
-      "sources": [
-        {
-          "name": "Málaga Hoy",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVdPTWtfOEVYNG5SNlRMaVVGSk0xM0ladC1rbUFXVWo5ZEozRURFRWZ2SXMtaHU4OUV6TFV6VXVNMEpXVnhVb3hZTUh6VVN6ZW5BVWlTcWhKQ3hGU1pac1ZoYkR2SUxUa1ZYZ0t3VkhDQ1ZWZlp4NFM4QXh3Y1RhM1ZuWUxlV3ZFeUF4aDY5bnNhTWFxalFOazU0amJ3T3Ro0gGmAUFVX3lxTE5Zd2tzMzk2dHlOd183bkdZdjltaXpTV2NPZDBUNlY5UUtNUmZjY3Fwc2xzNmZuUjFYRm5CMkd2UjVCSVVMNF9FaWxuQklkWUJIUHJNQkVCZWw5N1F4dXpkbl94T05PSXdQeXd3Q3dmZG5Bc3NkSnFxWnpDcTl6MTl4TWVRbGdwbWFGQ0xvdFhJZUFPcXlzS2JleFBtc1JheFA3akw1dHc?oc=5"
         }
       ],
       "keywords": [
@@ -2153,41 +2383,6 @@
               "slug": "volanesorsen",
               "name": "Volanesorsen",
               "url": "/drugs/volanesorsen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5dba03d7ba21",
-      "title": "Aumento de casos de fiebre tifoidea en Filipinas - Atlas Global de Riesgo",
-      "published": "2026-12-06T20:44:35+00:00",
-      "sources": [
-        {
-          "name": "Atlas Global de Riesgo",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "typhoid fever",
-          "keyword": "fiebre tifoidea",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
             }
           ]
         }

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 22 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 23 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>22 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>23 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (23)
 
 ### [Diabetes y depresión: el cansancio de cuidarse cada día, cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
 
@@ -45,6 +45,14 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2
 2026-12-12
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjRwVUZ3dXVreVJXcGpPWnFzQnZlaUVkbGtBUGhTZGNqY04zeTRycVd5c3A2SzRfUi0zb3VDbmVOd3pheGJiNkk2V29vNXRwZHVwUVcxeUk2bTh0aW1YVjZKTHFJVVFpUmRsU0RoS3BHdGRPbldBcXJSVElNWkw4dUxOWnFleDJLRGd1Z0NnWU5BNGNyNzdjNjNR?oc=5)
+
+---
+
+### [Dengue en Perú: ¿las personas con diabetes e hipertensión podrían sufrir complicaciones? - Exitosa Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5)
+
+2026-12-12
+
+Fuente: [Exitosa Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5)
 
 ---
 

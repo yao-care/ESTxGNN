@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 18 noticias, 6 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 19 noticias, 6 medicamentos relacionados."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>18 noticias</strong> y 6 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>19 noticias</strong> y 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
+
+### [Dengue en Perú: ¿las personas con diabetes e hipertensión podrían sufrir complicaciones? - Exitosa Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5)
+
+2026-12-12
+
+Fuente: [Exitosa Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5)
+
+---
 
 ### [La hipertensión durante el embarazo duplica el riesgo de infarto e ictus en el futuro](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeTg3VVhhNXpUVTl2SkhYY09UeG9DMHU3d1J6UU85WTlsMGlienN0MGQ2RWZ4VmNlRko3c3IyYk5fVGd6UXREYV9GaDBqOENzNHFiYnlFVTJsTkNIbmtOV1BTMGo5eEpFN0x6MFdPa2tYUUl6cmJvTGVoTlFrajRWMVN6MG15UTVQRkFGS29nbWM3QmwtVTAydDA5ZkMwcTdsU0pLTG4xVTVNS05veWlrSm00NjV6VEhWVmFDTjA1WU5kdHJlQkxYQmNZdE12MW9mbDZPUHAwNDJqR1pfQmZCMzUyMWtiOUHSAecBQVVfeXFMTVhPVXlJNGdocnJlUUVZQk15Xzg3MzlZZlFaWUZrSy0xaVBTY2I3Yk5rVVhNVWZoc3JROXJPVVJod2ZBdFpCZ2ROdDNaNTBCbmVjdHZicUJmTk44MDZNM3FSdlBCV285amlUcnNXbWhGQjg2VnBTbDlqU1Z6TTlBbGwwdFRTVF9QVDUyQVUtLWZRdXlkMGFGRWdXZW14elU3Q3BUTGo5NWplY0hDbHRFajI0ckdldEFCbXd3OGk1NDNkSzluNldlSExJMTR6bmdaaFhqYk80N2xueG1ENWR6UVlzQy1RM1Rr?oc=5)
 

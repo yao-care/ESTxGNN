@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fobia (phobic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fobia (phobic disorder). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre fobia (phobic disorder). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre fobia (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fobia (phobic disorder)?">
-<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «fobia» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### ["Nunca vas a ganar" Las duras palabras que le provocaron fobia social... Kim Jin-a, quien también se cuestionaba a sí misma, logra una victoria aplastante tras "1636 días de paciencia"](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TazZlcC15dEIzRzZ1RDlleVlTc1E2NHkwWHBwcVJwRlJqb3Z4UzNic1NjaEZWQllzSzM4WUk1b3ZDeElkZ0s5c3dOYUdVREVBNENZZnlrUE1oZUwwTUdCMkpDZGtGU3l1blhnLWdiSzVBSjVtaUpVVHln?oc=5)
+
+2026-12-12
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TazZlcC15dEIzRzZ1RDlleVlTc1E2NHkwWHBwcVJwRlJqb3Z4UzNic1NjaEZWQllzSzM4WUk1b3ZDeElkZ0s5c3dOYUdVREVBNENZZnlrUE1oZUwwTUdCMkpDZGtGU3l1blhnLWdiSzVBSjVtaUpVVHln?oc=5)
+
+---
 
 ### [Patricia Conde ha confesado la curiosa fobia que padece y cómo está relacionada con Valencia: «No lo pude soportar» - Cadena Dial](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWNqd3hkSDJvaUw5cGxRVVZEb0hxb3lnNnNEMjhZbGdNT3E1SUc5d01yOG9wMUNxSk5Yd21id1JPMmthcFVuNVA1OVE4Y1lVeThxM2FzUDNpay03SF9pb015T2ZKUnllM2U3eG9wYms3bmpIdW5aN0RjQ1oyNXk1VUdZbHRoZklsNU1DWXIzbWVnekxCZ3ozaXZUb3NXb1FGc0VwclU2a3JYcnVOY3N4cUVWUVp0dmZUUTlRYmtYQXFXd3N3bjhCNDlaZ3JRSl9aRnNUN0VodnIwdkdOaFJRX3dWOGdjc2dDVFhad9IB8gFBVV95cUxNUDYtOWpFSEZZVUxMTERkWXdJb3gteUZwbElBNURCVmVZWllwWWtrbXhYR2NnVU43QWsweXc5RDluQUp3anhwelZDNV9JMDJVNTYtSkJzLWJ2QzBxMjRqbVVGMnVWMGdnQUtnTjJVU2dOV2YxUE5WS3hhbThSYktZa09qcXdUdlU2NE5sSHd5LWRnRkp6VTVSUHlIUlhBOGl6UlVvajkwUFZ2SzNfdzhHZXN1bjlreC1ERXZ5WXRLZFEtNmUzUmRsMUZ0U1ZGME8tS3l1cUVPR2hlRTRybkNuR3FFMGhDZ2N6SlZYZTJqNHZNZw?oc=5)
 

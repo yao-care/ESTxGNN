@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bromfenac. 10 indicaciones predichas."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Bromfenac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bromfenac?">
-<strong>Bromfenac</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Bromfenac</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Bromfenac con las ú
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (7)
+
+### [La SEO pide revisiones oftalmológicas para detectar enfermedades oculares sin síntomas](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXFNZXd4SjdCdEpwZlRweFpTaDBHdzJhLXNoajRJZllkR1Vua1hLVkVPSzJYLUFWT1ppdExJWDlxX29HbjhQeVQ1cHdqbFRfdDlfMTlyVG9ZRkQzQUluLXYwN3E5d0dTQ1JGaGQ5MDJYUlRKZnpYSjhpeWpTTzRXd3pvN1NaRUp6dm94MUVEZkhxejRnNWpoWDVINGZkS0I4aGFRT0pJbmtPcjI0alVEcm1TNjRGa0pyNVFBTNIBwgFBVV95cUxPMlNWaVRlVklNRy1jUDNBVktsbVB2Z1lnN05Pb3NaYWpGLVJUYl9kUENWZkdweDZkRE5ZLTJOLVl0SWRZN0dtX1QxVXJwM0tVR0tWQjZuT0NBN3BscjBrLXJ2ZTlBZ0dwWDRfZE91R2s3UExjbmNMYW5BaXRfNzZEWHRveldwVVplSmI0X3hmTWEzQ3lGbm1fallrTklfeGZDdEliaHRNRlZ0Tm1ZZ0ltSGZ0Qzd0ei1LTU84azB0OUpHZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">enfermedades oculares</span>
+
+<span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (categoría amplia) (eye disease)» (L1)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXFNZXd4SjdCdEpwZlRweFpTaDBHdzJhLXNoajRJZllkR1Vua1hLVkVPSzJYLUFWT1ppdExJWDlxX29HbjhQeVQ1cHdqbFRfdDlfMTlyVG9ZRkQzQUluLXYwN3E5d0dTQ1JGaGQ5MDJYUlRKZnpYSjhpeWpTTzRXd3pvN1NaRUp6dm94MUVEZkhxejRnNWpoWDVINGZkS0I4aGFRT0pJbmtPcjI0alVEcm1TNjRGa0pyNVFBTNIBwgFBVV95cUxPMlNWaVRlVklNRy1jUDNBVktsbVB2Z1lnN05Pb3NaYWpGLVJUYl9kUENWZkdweDZkRE5ZLTJOLVl0SWRZN0dtX1QxVXJwM0tVR0tWQjZuT0NBN3BscjBrLXJ2ZTlBZ0dwWDRfZE91R2s3UExjbmNMYW5BaXRfNzZEWHRveldwVVplSmI0X3hmTWEzQ3lGbm1fallrTklfeGZDdEliaHRNRlZ0Tm1ZZ0ltSGZ0Qzd0ei1LTU84azB0OUpHZw?oc=5)
+
+---
+
+### [Oftalmólogos destacan la importancia de las revisiones para detectar posibles enfermedades oculares](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY19EamZIcmFiSGFtWFpUdGFPb3BLYjNWcjBzN3RVbE1fQUtDWVg4N3R3NVI4aDE5bEtSOXMtT3E5YjM1dmd0aEZsU1VKQ0phT1JBOUV4SkpyNVpZMmtTazlSOWVidVhxc19lUEUzZTk0M2xvSXZScXB5SmVYOTl1c19Ib3gwVkVJaGh2ZmZueVRaVGFNNTA5RnQ3X3FIUjJJWXhCNWJsUTh1RU5tLVlFZjRhWWRTUGc5VVp1Nzh1cWZLZ0o1X1ZZY0t0TVNKbXpxOU1IZnVCQ2V6dDM3YWt4ZGwzQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">enfermedades oculares</span>
+
+<span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (categoría amplia) (eye disease)» (L1)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY19EamZIcmFiSGFtWFpUdGFPb3BLYjNWcjBzN3RVbE1fQUtDWVg4N3R3NVI4aDE5bEtSOXMtT3E5YjM1dmd0aEZsU1VKQ0phT1JBOUV4SkpyNVpZMmtTazlSOWVidVhxc19lUEUzZTk0M2xvSXZScXB5SmVYOTl1c19Ib3gwVkVJaGh2ZmZueVRaVGFNNTA5RnQ3X3FIUjJJWXhCNWJsUTh1RU5tLVlFZjRhWWRTUGc5VVp1Nzh1cWZLZ0o1X1ZZY0t0TVNKbXpxOU1IZnVCQ2V6dDM3YWt4ZGwzQQ?oc=5)
+
+---
 
 ### [Faes Farma abre la puerta al mercado británico para su terapia contra una enfermedad ocular ultrarrara - El Economista](https://news.google.com/rss/articles/CBMihgJBVV95cUxNSDF2N2FtNzd5NXAtX0hqQXVJb2dYaEt2MVVyX0gyMHA1S1NUc2tlTC1US0ZuRDJjbWF3eU85Y0hjdWhBLXRmQUl3dHlvMEtnQVYwMV9ISk9LMDFiN3EyNEFfZFNvZlhidUprcmlQWHlla0hxa0VoUTVESEtweGkxaDlMZlg2UFIzcjZGMmNkOGVZenYyTHp2MmxmZGxSeUtTVGUyRjJvVVlxbVc0b3BUNUNDZzlXcnNpbkpMZjhudkxnd0RlRzNHRUVUbXNGLUlyV1FYdzhwTUljcmJ5OUVRa2tkOF8wcndIN3o3WVRlbkFKbm1WM21HX2tUSzFWZFlxRWF3UHdR0gHwAUFVX3lxTE1qd0V2UWFzZ29uVGlfTm9WTmRpUDdZNVNTd1pqalZ4WUZQMWx1Vi1lN2EwSzl4b3VTd05xek1NZ09sOHV1VEFvSGZCTlNua2NKRkY0cVpNN1pHT1dZV0cyRG1tNEcwbTFWVlBaWFQ1OWtWU1JaV3djZnplaEpXNlNEQWcwTHJDaDJYRXExUjlLU2NIRmFJZm5jdkIxWU5qUUpZZHdMQ0steTRhUXFtQTRBMEdWcUdpTTlXRUQ0QUtNTWFaVF9DZzh3RGlEdDg5cHdRT0RSUUR4c1ZHZm5yTkNvTVowTUxWeTZDVFl4QUZJUg?oc=5)
 
@@ -51,6 +71,16 @@ Esta página combina las indicaciones predichas por IA para Bromfenac con las ú
 <span class="news-basis">Relación: “Enfermedad ocular” → indicación predicha «Enfermedad ocular (categoría amplia) (eye disease)» (L1)</span>
 
 Fuente: [El Economista](https://news.google.com/rss/articles/CBMihgJBVV95cUxNSDF2N2FtNzd5NXAtX0hqQXVJb2dYaEt2MVVyX0gyMHA1S1NUc2tlTC1US0ZuRDJjbWF3eU85Y0hjdWhBLXRmQUl3dHlvMEtnQVYwMV9ISk9LMDFiN3EyNEFfZFNvZlhidUprcmlQWHlla0hxa0VoUTVESEtweGkxaDlMZlg2UFIzcjZGMmNkOGVZenYyTHp2MmxmZGxSeUtTVGUyRjJvVVlxbVc0b3BUNUNDZzlXcnNpbkpMZjhudkxnd0RlRzNHRUVUbXNGLUlyV1FYdzhwTUljcmJ5OUVRa2tkOF8wcndIN3o3WVRlbkFKbm1WM21HX2tUSzFWZFlxRWF3UHdR0gHwAUFVX3lxTE1qd0V2UWFzZ29uVGlfTm9WTmRpUDdZNVNTd1pqalZ4WUZQMWx1Vi1lN2EwSzl4b3VTd05xek1NZ09sOHV1VEFvSGZCTlNua2NKRkY0cVpNN1pHT1dZV0cyRG1tNEcwbTFWVlBaWFQ1OWtWU1JaV3djZnplaEpXNlNEQWcwTHJDaDJYRXExUjlLU2NIRmFJZm5jdkIxWU5qUUpZZHdMQ0steTRhUXFtQTRBMEdWcUdpTTlXRUQ0QUtNTWFaVF9DZzh3RGlEdDg5cHdRT0RSUUR4c1ZHZm5yTkNvTVowTUxWeTZDVFl4QUZJUg?oc=5)
+
+---
+
+### [Ocugen en el día de oftalmología de Barclays: apuesta por grandes enfermedades oculares - Investing.com España](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN2tRLV9fT0V1MTVQSEk0NV9OUWtyRkVzdm1uTTFBMm1TUHQzcjhkSVVadXVncXVwZG5KV0lKM2J0aTRtVWNJcGNlSWNYMUFkeEtoSXZMTXRZTzgxMFp1SS1qVy1HYmhKX0NDRnVyZ2tSMklfV1B5c0wyRkZkMFd5RzFtaUEyVzVZQkYwd2E0WFMwM003SFNxTGVNbS0yZVRrYV9RaVhaTGJBMDItZEM0LTU2UUd2ZmtQNkNZSUdJZUFOYkxveDA1MjNWcEZRYXpCMFRmaXpOeVc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">enfermedades oculares</span>
+
+<span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (categoría amplia) (eye disease)» (L1)</span>
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN2tRLV9fT0V1MTVQSEk0NV9OUWtyRkVzdm1uTTFBMm1TUHQzcjhkSVVadXVncXVwZG5KV0lKM2J0aTRtVWNJcGNlSWNYMUFkeEtoSXZMTXRZTzgxMFp1SS1qVy1HYmhKX0NDRnVyZ2tSMklfV1B5c0wyRkZkMFd5RzFtaUEyVzVZQkYwd2E0WFMwM003SFNxTGVNbS0yZVRrYV9RaVhaTGJBMDItZEM0LTU2UUd2ZmtQNkNZSUdJZUFOYkxveDA1MjNWcEZRYXpCMFRmaXpOeVc?oc=5)
 
 ---
 
