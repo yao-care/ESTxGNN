@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Siponimod?">
-<strong>Siponimod</strong> tiene actualmente <strong>10 noticias</strong> y 7 indicaciones predichas.
+<strong>Siponimod</strong> tiene actualmente <strong>11 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Siponimod con las ú
 <p><a href="{{ '/drugs/siponimod/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
 
 ### [La SEFH presenta la adaptación del Modelo CMO a la atención del paciente con migraña para transformar el seguimiento farmacoterapéutico en la práctica asistencial](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5)
 
@@ -48,6 +48,16 @@ Esta página combina las indicaciones predichas por IA para Siponimod con las ú
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5)
+
+---
+
+### [La SEFH presenta la adaptación del Modelo CMO a la atención del paciente con migraña para transformar el seguimiento farmacoterapéutico en la práctica asistencial](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRThVcl9ZWllrZmxwOFRqVFVMc0tfRFMzaWh3RWlrTXdYdHlOS0hiV0dyQmxJQ0c1RVBHbnp3ZmtmVkVWTWhDTG1hVHRybVJNdDI3NnY4dXVvMkUzV3lyUkFCTVlTVC1CdDU0MnAxRkh3Mjh3ZWc3U1VXOVpPaklxdVNnNFRWYW5wZGFRWW4wOWVIQ3lCVFdIUmUwZnFEM0JQSC1TOTFRSHNqbHV3NTdPeWpwU1QxcUpJTU14cnBDU3YwbDZvYUNuSXRScUFDZk9Qa1RGNWdsZ29qSG1JdWFBLWhFczMyeW9IS1pDRll2ZkkyOTZuTHdJeGsxYmdiY29hdk84ekJMUE5rU3Vwd2txV2ZzSGpaallHd2xRazNBcF9qVVQ0RE9VUFFWaG9pdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [PMFarma](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRThVcl9ZWllrZmxwOFRqVFVMc0tfRFMzaWh3RWlrTXdYdHlOS0hiV0dyQmxJQ0c1RVBHbnp3ZmtmVkVWTWhDTG1hVHRybVJNdDI3NnY4dXVvMkUzV3lyUkFCTVlTVC1CdDU0MnAxRkh3Mjh3ZWc3U1VXOVpPaklxdVNnNFRWYW5wZGFRWW4wOWVIQ3lCVFdIUmUwZnFEM0JQSC1TOTFRSHNqbHV3NTdPeWpwU1QxcUpJTU14cnBDU3YwbDZvYUNuSXRScUFDZk9Qa1RGNWdsZ29qSG1JdWFBLWhFczMyeW9IS1pDRll2ZkkyOTZuTHdJeGsxYmdiY29hdk84ekJMUE5rU3Vwd2txV2ZzSGpaallHd2xRazNBcF9qVVQ0RE9VUFFWaG9pdw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Procyclidine?">
-<strong>Procyclidine</strong> tiene actualmente <strong>43 noticias</strong> y 10 indicaciones predichas.
+<strong>Procyclidine</strong> tiene actualmente <strong>45 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Procyclidine con las
 <p><a href="{{ '/drugs/procyclidine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (43)
+## Noticias relacionadas (45)
+
+### [Marie-Chantal y Pablo de Grecia, dos turistas en Sevilla: su plan informal durante su última visita a España](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVHFDM1VFRFpaYS05UnBPbzQyU2NxY1FfVno4MFhPQlYwRzNQWG9hYW1MYXpubmtMY0lSVUowRHd1d256V3pVekwzbEdqSDctNFp3M2gwZUYyZzFKY0Foc1hjMkZNUm5ybnFhTDM5bmtJbWxuWDVMRlRWZkRpQjY3TmpvU2FjZzBLQVJSUFdBZ3Z1clJvTnp2SjRQRXo?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [HOLA](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVHFDM1VFRFpaYS05UnBPbzQyU2NxY1FfVno4MFhPQlYwRzNQWG9hYW1MYXpubmtMY0lSVUowRHd1d256V3pVekwzbEdqSDctNFp3M2gwZUYyZzFKY0Foc1hjMkZNUm5ybnFhTDM5bmtJbWxuWDVMRlRWZkRpQjY3TmpvU2FjZzBLQVJSUFdBZ3Z1clJvTnp2SjRQRXo?oc=5)
+
+---
 
 ### [Plan Ruanda, versión europea - Faro de Vigo](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXgwRjNYMksycFFUTGxLWXJTdFpEYXFXcDVOQTUwLUd3SHpNSmNDZUIyZk1ieHdiVE80dGJJa3hyb1ZCYm9KRnU5SVZ2SEsyVFpfdDJhM243Rl9FbUtNcHhJbmlYZFpzNkVmSDRHY3gwd2xUcndWVGdBX0Vxd1B5VUQ1V3puelRsTTBvb2l3eEjSAZYBQVVfeXFMTkh0RmdnVVVsWk4zNjRpc055MVUzRmpuNC1EcGNtV2o2eE15dFNCMlFtYmhsUGZ3WENycEZXRk1PYXZic09NS084Y3hzWDE3TTA1XzAzU1lNMFNtYjJjQ3BHWHN6Z0hJZmd1YjZqVTlfMVpsS2JqZlE1WnVOZWlONEVJcEpUSUoweWdxY1NEWDFMYi03cTJ3?oc=5)
 
@@ -61,6 +71,16 @@ Fuente: [Faro de Vigo](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXgw
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [La Opinión de Murcia](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcVluNUFVOHBPWGpySC1iWENsUnNmSGo5V1pkWktwbTlRNnVVMENkQ1ptZVdmUTlBc2V6UEpfdEZ3b1g2VG1YRmhBdzhGR1FXSVVmSkFMTmlCRGk4OGJpTmE5bndqZmhzNDFBc2htWUpKcTRzcnBCVDNncHJZd2NyRTdQaU54OUnSAYwBQVVfeXFMTjhNaGV1OGVPYW9xWGlRTVpGN2dGZmFMN3VYZzRuSVpEZUl4aFdTNFZfVTVMX1NMUEdJVER4dTE5R0U4bnlha3FoZVRQUzY5QjZIQjJMLXdkQlZNVFlJZExiQWd6OXBiUmpjTERRdXFOaUVldkJ3c2FNRENfV2tKUy1rZDdvVFliZUVxVEU?oc=5)
+
+---
+
+### [El Plan Parcial Sur-2 de Lucena prevé materializar en meses los trabajos para la recepción de los terrenos - Diario Córdoba](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdDRFLVJ6NHVRZE80WHFPUzhXSzI5RW80cFRER0RlUWdZcHA3WklNakltVWMyOFNIUV9IeXRzR29FTU85a0xldmxxSFphTzdINGV0WmktZVZ6ZVMzLXRBYi1QUVlJVzJ4LU5hVWQ0YVZwNkpCRFRWTkdjenFCbmdwQ2Y1NHVqNHUwWkVOZTRraV9qbFHSAZgBQVVfeXFMTkdzZERTNWZjTERvWHF6QlZibXNhTmRzUFFWeUJ6cnQxWmxRYWV5Z3dWMmNHRjlraXlXQVdkRVBXWnNILTJ4SmljZUE2Zm45clBZaHlLemlBbzFvV0RUR3drd0VNTFlBb3RUQUxXUEI3NXM3Z0ZGSHVTS3ItZWhVNXpHcE1WZEhhck9nbHByd3VHVlNnYUJJdkk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Diario Córdoba](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdDRFLVJ6NHVRZE80WHFPUzhXSzI5RW80cFRER0RlUWdZcHA3WklNakltVWMyOFNIUV9IeXRzR29FTU85a0xldmxxSFphTzdINGV0WmktZVZ6ZVMzLXRBYi1QUVlJVzJ4LU5hVWQ0YVZwNkpCRFRWTkdjenFCbmdwQ2Y1NHVqNHUwWkVOZTRraV9qbFHSAZgBQVVfeXFMTkdzZERTNWZjTERvWHF6QlZibXNhTmRzUFFWeUJ6cnQxWmxRYWV5Z3dWMmNHRjlraXlXQVdkRVBXWnNILTJ4SmljZUE2Zm45clBZaHlLemlBbzFvV0RUR3drd0VNTFlBb3RUQUxXUEI3NXM3Z0ZGSHVTS3ItZWhVNXpHcE1WZEhhck9nbHByd3VHVlNnYUJJdkk?oc=5)
 
 ---
 
