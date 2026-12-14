@@ -5,10 +5,10 @@ parent: Solo predicción del modelo (L5)
 nav_order: 438
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-15
 monitor_inn: "Ivermectin"
 predicted_indications: ["vulvovaginal candidiasis", "esophageal candidiasis", "anogenital human papillomavirus infection", "vulvovaginitis", "neonatal candidiasis", "candida glabrata", "congenital candidiasis", "postmenopausal atrophic vaginitis", "candidiasis, invasive"]
-description: "Ivermectin: nueva indicación predicha, Candidiasis vulvovaginal (vulvovaginal candidiasis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 7; autorizadas no comercializadas: 2)"
+description: "Ivermectin: nueva indicación predicha, Candidiasis vulvovaginal (vulvovaginal candidiasis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 6; autorizadas no comercializadas: 3)"
 ---
 
 # Ivermectin
@@ -50,8 +50,8 @@ pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden
 | Nueva Indicación Predicha | Candidiasis vulvovaginal (vulvovaginal candidiasis) |
 | Puntaje de Predicción TxGNN | 0.9995 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 7 de 10; autorizadas no comercializadas: 2; revocadas o suspendidas: 1) |
-| Número de Autorizaciones | 10 (comercializadas: 7) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 6 de 10; autorizadas no comercializadas: 3; revocadas o suspendidas: 1) |
+| Número de Autorizaciones | 10 (comercializadas: 6) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -82,10 +82,10 @@ Cabe mencionar que, entre las demás predicciones, solo aparecen dos casos clín
 | 79911 | SOOLANTRA 10 MG/G CREMA | CREMA | Laboratorios Galderma S.A. | Comercializada |
 | 86297 | IVERCARE 3 MG COMPRIMIDOS EFG | COMPRIMIDO | Industrial Farmaceutica Cantabria S.A. | Comercializada |
 | 88545 | IVERMECTINA TEVA 3 MG COMPRIMIDOS EFG | COMPRIMIDO | Teva B.V. | Comercializada |
-| 90070 | IVERTILENE 3 MG COMPRIMIDOS EFG | COMPRIMIDO | Glenmark Arzneimittel Gmbh | Comercializada |
 | 90863 | IVERMECTINA STADA 3 MG COMPRIMIDOS EFG | COMPRIMIDO | Laboratorio Stada S.L. | Comercializada |
 | 91147 | DEMODECTIN 10 MG/G CREMA | CREMA | Industrial Farmaceutica Cantabria S.A. | Comercializada |
 | 85956 | ZULIMA 3 MG COMPRIMIDOS EFG | COMPRIMIDO | Exeltis Healthcare S.L. | Autorizada, no comercializada |
+| 90070 | IVERTILENE 3 MG COMPRIMIDOS EFG | COMPRIMIDO | Glenmark Arzneimittel Gmbh | Autorizada, no comercializada |
 | 91188 | IVERMECTINA ARISTO 6 MG COMPRIMIDOS | COMPRIMIDO | Aristo Pharma Gmbh | Autorizada, no comercializada |
 | 91187 | IVERMECTINA ARISTO 3 MG COMPRIMIDOS EFG | COMPRIMIDO | Aristo Pharma Gmbh | Revocada |
 

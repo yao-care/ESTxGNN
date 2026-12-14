@@ -1276,7 +1276,7 @@
     "u": "/drugs/procaine/",
     "l": "L4",
     "i": "methemoglobinemia",
-    "lt": 3,
+    "lt": 4,
     "lv": 2,
     "r": 2,
     "rs": "«comercializado (y asociación con penicilina)» → consta en CIMA",
@@ -1428,7 +1428,7 @@
     "l": "L5",
     "i": "Zinc plasmático elevado",
     "lt": 239,
-    "lv": 143,
+    "lv": 138,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
@@ -2307,7 +2307,7 @@
     "u": "/drugs/posaconazole/",
     "l": "L5",
     "i": "Neumocistosis",
-    "lt": 18,
+    "lt": 19,
     "lv": 13,
     "r": 1,
     "rs": "Eliminado: \"Hay 18 autorizaciones vigentes en total (todas de medicamento con un solo principio activo…",
@@ -2454,17 +2454,6 @@
     "lv": 12,
     "r": 2,
     "rs": "«Entre las demás» → «Entre las autorizaciones»",
-    "x": 0
-   },
-   {
-    "t": "Esomeprazole",
-    "u": "/drugs/esomeprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 0,
-    "lv": 12,
-    "r": 1,
-    "rs": "Eliminado: \"Hay 20 autorizaciones vigentes, todas de medicamentos con esomeprazol como único principio activo\"",
     "x": 0
    },
    {
@@ -2685,6 +2674,17 @@
     "lv": 11,
     "r": 2,
     "rs": "Número de autorizaciones eliminado (ya no coincidía)",
+    "x": 0
+   },
+   {
+    "t": "Esomeprazole",
+    "u": "/drugs/esomeprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 0,
+    "lv": 11,
+    "r": 1,
+    "rs": "Eliminado: \"Hay 20 autorizaciones vigentes, todas de medicamentos con esomeprazol como único principio activo\"",
     "x": 0
    },
    {
@@ -3645,17 +3645,6 @@
     "x": 0
    },
    {
-    "t": "Ivermectin",
-    "u": "/drugs/ivermectin/",
-    "l": "L5",
-    "i": "Candidiasis vulvovaginal",
-    "lt": 10,
-    "lv": 7,
-    "r": 2,
-    "rs": "«Hay una sexta autorización…, para un total de 6» → «Entre las autorizaciones figura»",
-    "x": 0
-   },
-   {
     "t": "Miglustat",
     "u": "/drugs/miglustat/",
     "l": "L5",
@@ -3909,6 +3898,17 @@
     "x": 0
    },
    {
+    "t": "Ivermectin",
+    "u": "/drugs/ivermectin/",
+    "l": "L5",
+    "i": "Candidiasis vulvovaginal",
+    "lt": 10,
+    "lv": 6,
+    "r": 2,
+    "rs": "«Hay una sexta autorización…, para un total de 6» → «Entre las autorizaciones figura»",
+    "x": 0
+   },
+   {
     "t": "Lanreotide",
     "u": "/drugs/lanreotide/",
     "l": "L5",
@@ -4027,17 +4027,6 @@
     "lv": 6,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": 0
-   },
-   {
-    "t": "Sorafenib",
-    "u": "/drugs/sorafenib/",
-    "l": "L5",
-    "i": "liposarcoma",
-    "lt": 12,
-    "lv": 6,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -4401,6 +4390,17 @@
     "lv": 5,
     "r": 3,
     "rs": "«8 vigentes; ninguna cancelada» → sin cifra ni estado",
+    "x": 0
+   },
+   {
+    "t": "Sorafenib",
+    "u": "/drugs/sorafenib/",
+    "l": "L5",
+    "i": "liposarcoma",
+    "lt": 12,
+    "lv": 5,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -5218,6 +5218,17 @@
     "x": 0
    },
    {
+    "t": "Carbetocin",
+    "u": "/drugs/carbetocin/",
+    "l": "L5",
+    "i": "Síndrome similar a la isotretinoína",
+    "lt": 4,
+    "lv": 3,
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+    "x": 0
+   },
+   {
     "t": "Cefoxitin",
     "u": "/drugs/cefoxitin/",
     "l": "L5",
@@ -5941,17 +5952,6 @@
     "lv": 2,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": 0
-   },
-   {
-    "t": "Carbetocin",
-    "u": "/drugs/carbetocin/",
-    "l": "L5",
-    "i": "Síndrome similar a la isotretinoína",
-    "lt": 4,
-    "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
