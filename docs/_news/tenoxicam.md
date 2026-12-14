@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tenoxicam. 8 indicaciones predichas."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tenoxicam?">
-<strong>Tenoxicam</strong> tiene actualmente <strong>31 noticias</strong> y 8 indicaciones predichas.
+<strong>Tenoxicam</strong> tiene actualmente <strong>33 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Tenoxicam con las ú
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (33)
 
 ### [Esta empresa de 5.000 millones de dólares quiere revolucionar el negocio contra la calvicie - Forbes España](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVA5d080dGRVSmhsZWlxeUtqRnhwcWhELXA1V0U0cUFhLUlVZ1BSajdzSlFMbTQ4MUxyRk9HNXhsYU1BQnFFdGxOeWtTanlfYURmV3VSMTRxdkRiY1laRi1EUTdlazJZWklfeU5GdDZuNGtBd1NuUUJlTFdiWXRzeU4wd3RMNE1lTmgyQTNR?oc=5)
 
@@ -62,6 +62,16 @@ Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB
 
 ---
 
+### [“La migraña no se ve, pero discapacita”: las señales de alerta detrás de un dolor de cabeza que obliga a frenar - Portuguesa Reporta](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRXprOUhLaXBtbUJYYVVuMkJ0RzVhT1haRUF3YjNOV1ZRNzliUV9qLXFZUEY4eXBxSjFKZ1F0M3ZFQ210c0xaelltamF2b2xTZ3hORUpoakhReE1FUjJjS0VTczNVVTgyQVhaSWZXWTBUSE1NVk1RaDE4eHdpQ3pTVEZuQVc3bXlhRFdReWFzNjJYc0syZDB6VzkwWk43clF6d1lydzZhMWRKeDIzSkV5NVFQcG5WSy1OZ1RfTEUtZ3JMNzVpS3VlSzJPRk90eC1hdmVta2s3d0RIRTJf?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Portuguesa Reporta](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRXprOUhLaXBtbUJYYVVuMkJ0RzVhT1haRUF3YjNOV1ZRNzliUV9qLXFZUEY4eXBxSjFKZ1F0M3ZFQ210c0xaelltamF2b2xTZ3hORUpoakhReE1FUjJjS0VTczNVVTgyQVhaSWZXWTBUSE1NVk1RaDE4eHdpQ3pTVEZuQVc3bXlhRFdReWFzNjJYc0syZDB6VzkwWk43clF6d1lydzZhMWRKeDIzSkV5NVFQcG5WSy1OZ1RfTEUtZ3JMNzVpS3VlSzJPRk90eC1hdmVta2s3d0RIRTJf?oc=5)
+
+---
+
 ### [Esta empresa de 5,000 mdd quiere que su píldora contra la calvicie sea el 'Ozempic del cabello' - Forbes México](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHNFZlFkNG5VZWFuZGFnc3ktQ1JfdmxKOUxkSEJGQzZlajVHcm84UlBEQ3VCajhWc21WY2E2TjdCaGhoOEw4TmxtN3Bpc3YxbzRxTlBTRGZtZ19WVWhsdG91UnRjLS15YW1KT2hhQVVlQUM2Nm96NmdKOTVwS0ZyaWpOWVRYQVF3VnJrekt3X0tTZ0VOVWlWNkFPWUFMeVFfYzRodFFDZWd6VGlZQ0U4cUpLc1BTZw?oc=5)
 
 2026-12-11 <span class="news-indication-tag">calvicie</span>
@@ -69,6 +79,16 @@ Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Forbes México](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHNFZlFkNG5VZWFuZGFnc3ktQ1JfdmxKOUxkSEJGQzZlajVHcm84UlBEQ3VCajhWc21WY2E2TjdCaGhoOEw4TmxtN3Bpc3YxbzRxTlBTRGZtZ19WVWhsdG91UnRjLS15YW1KT2hhQVVlQUM2Nm96NmdKOTVwS0ZyaWpOWVRYQVF3VnJrekt3X0tTZ0VOVWlWNkFPWUFMeVFfYzRodFFDZWd6VGlZQ0U4cUpLc1BTZw?oc=5)
+
+---
+
+### [Mujer fue al médico por dolor de cabeza, le dijeron que era perimenopausia y le recetaron algo para la migraña: ahora no sabe cuánto le queda de vida](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [www.diarioadn.co](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
 
 ---
 

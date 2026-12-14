@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nadifloxacin. 1 indicaciones predichas."
 permalink: /news/nadifloxacin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Nadifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nadifloxacin?">
-<strong>Nadifloxacin</strong> tiene actualmente <strong>20 noticias</strong> y 1 indicaciones predichas.
+<strong>Nadifloxacin</strong> tiene actualmente <strong>21 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Nadifloxacin con las
 <p><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (21)
+
+### [La OMS advirtió que la lucha contra la malaria se estanca: 287 millones de casos en el mundo, aunque Colombia y Brasil reducen sus contagios - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPblE4NmVhSHBheTlzR0F2dkVJaUt1U2MxTHJGWGstcEtZcVpYUHI2b05DN2NXSlJyb0RPRHA4VDBZLVprVWpjZHNCZVhXY1dhcXZza1A5a2hxRHRqVXdyeG5XZVlZWl9oUDBNd284czZ0RXFMeTJFQ3V1VFNaM2RvRGpYWWJYUW1ZX3F2VDgxdXp3dmdud3d3QTZoUExNWmVENW9YdTZZWHRMVHpfZnhseQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPblE4NmVhSHBheTlzR0F2dkVJaUt1U2MxTHJGWGstcEtZcVpYUHI2b05DN2NXSlJyb0RPRHA4VDBZLVprVWpjZHNCZVhXY1dhcXZza1A5a2hxRHRqVXdyeG5XZVlZWl9oUDBNd284czZ0RXFMeTJFQ3V1VFNaM2RvRGpYWWJYUW1ZX3F2VDgxdXp3dmdud3d3QTZoUExNWmVENW9YdTZZWHRMVHpfZnhseQ?oc=5)
+
+---
 
 ### [Eucerin® promueve una atención al acné que va más allá del cuidado de la piel - IM Farmacias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnZCRUZXX1RnaTNlMi10U1haR28xVUV6M21mZXRZUjVDWlljWkY4eGRPX2JYemVGR3ZYZl8zeUFJc00yVkhtZGRVYzc3Nk5OQkFDTkVjdzlid3Vpc3dNZ3FwajF1RWFUNm95RWdMWDFtMzNMa1VRRHkwRUZpbDc2ek9KVU56VTk3VVd5a2ZvbFBvazk0VklVNjhNN0wwNWRVUFRqTFhONWk?oc=5)
 

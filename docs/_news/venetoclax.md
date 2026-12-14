@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>6 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>8 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (8)
+
+### [La innovación terapéutica avanza en cáncer de mama precoz y leucemia mieloide crónica, pero persisten retos asistenciales](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
+
+---
 
 ### [Moreno achaca a la huelga médica el caso de Antonio Morano, que tardó siete meses en obtener cita preferente y derivó en metástasis: "No podíamos hacer nada"](https://news.google.com/rss/articles/CBMilAJBVV95cUxPcHpIM0ktSXZGZXdYbU1qS3BFTmxxWjlMNW1tSjFXejV5dk5lNGJ6ZWFxRDBYb2VtRTlhVno0M29QUG5nbURkbHRFMkdiTF90bXlHZnpMZ1NNTUpnZThzNWgwaEhiWHJGSlE4YXdpZmJFd1U4UUIxME5JMVh6bGpETmgyczV1S2w1OU43RGlsc1E4U2dVVWRkUXhLRURDQVBiTEFqdGsxNWNZZkhlNXdRRzZpcG5LcllRanVOSWJ1YUdHVUhOVnR3X25LNU9QdGdBajZabklGQXFkaUpFVGRBWjZsRnBuUzVtbmxCRTN0eEFNMDRNWHBPeFRXNnF3a1hrSjZvVlFpQ1FlVEFydmhEWUl3Z1LSAZoCQVVfeXFMUEFDaGY2QlVVWVF5ZnlWRU0xUnV4VXBHcnhTVmNMZ3d4YkpHVXVDcXJ6Z0FlTnNnQzIzaG1RX0lwaEQzdkQ5ek5fQzJUUjVtV2JuU0VVLV9iQTluZU8tTTZnS3R6aVVHSDBoQUZrSl9IaXJGRUhaMG9hLWZ0elRzblRPb3FxcTJ6T1JDZHgwQXU0anBEaUxkZE04c3JIR2VYWG5sSHZJbGczNnVuTl9Oa181NmZ5a2RTOV91Y2hISjVxemltY25rRWpNNlE4REgyeGo5Q0JTREVKSVdjQzRMYndOU0ZvRjQ1OTF4cDZDSTZzMmpDQ0JoSmhNMnZpQ3cyZlpsS2ZBLUZCcm43bkJNalY5d0E3X1lEX3ln?oc=5)
 
@@ -67,6 +77,16 @@ Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV
 <span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
 
 Fuente: [Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1ZjN2g3Y1cyR3lwVUxsSURmTV9CSGdqYTV4UFdVbGxpU2FrN3NsekRNUHpRMk05b2tFZk1NVTBJQVdKbWZveHZMN3htRzNoclBna3N4TldTbU5tdEJ6R1hTbWMxOTUteEVxal9GdnRCdmw4TWFwOTdkNHBrYXc2S2Zmc0lUTUFT?oc=5)
+
+---
+
+### [Linfoma de Hodgkin: células CAR T con un GPS celular](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUjltYUNGN280bG94RGZqWHU5V2NLb3lTcXBjMDJMUm04U3M2WVk5Z1hjTHk4dTZuaHB0OE9NTThjVFVGZHJzSFBFbllEb3pnUWEwOU5vWXVBS010MGZDZTQ1VTVhTHRJRjctTzZQMktLTjZDaVcyRGcxbVNFaFRUMjhLSnJxdDNpX3EtUzVpSUE2ZlRScUVKWFFhdU5wNnhmelBzTmVON0ludG5GR0ZkdmwtejA0U0JReXMw0gHAAUFVX3lxTE9SLXc4ZlNCUlBvN1ZvUGllU25wVHN2REFXQUxhYlpzX19GTjhXOW1WQk1ZZlc0UTBkQWJTUWl3cmdLaXdIZ3VHN1l1X0Y2Wlp4UHdReHBjNXNRaFhIcjBPZXQxb0l4MXY1NmpJdzRJT1RnekNsY2ltcXFXXzFoR1pEUUVJbTB3c1hQckw4ZFlmX05TdkwyN1ptLThoOEN6aTN5azVJS21IaVNfVE44RVRLLWUyRkprSlZSLURkVGRneQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Linfoma de Hodgkin</span>
+
+<span class="news-basis">Relación: “Linfoma de Hodgkin” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L5)</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUjltYUNGN280bG94RGZqWHU5V2NLb3lTcXBjMDJMUm04U3M2WVk5Z1hjTHk4dTZuaHB0OE9NTThjVFVGZHJzSFBFbllEb3pnUWEwOU5vWXVBS010MGZDZTQ1VTVhTHRJRjctTzZQMktLTjZDaVcyRGcxbVNFaFRUMjhLSnJxdDNpX3EtUzVpSUE2ZlRScUVKWFFhdU5wNnhmelBzTmVON0ludG5GR0ZkdmwtejA0U0JReXMw0gHAAUFVX3lxTE9SLXc4ZlNCUlBvN1ZvUGllU25wVHN2REFXQUxhYlpzX19GTjhXOW1WQk1ZZlc0UTBkQWJTUWl3cmdLaXdIZ3VHN1l1X0Y2Wlp4UHdReHBjNXNRaFhIcjBPZXQxb0l4MXY1NmpJdzRJT1RnekNsY2ltcXFXXzFoR1pEUUVJbTB3c1hQckw4ZFlmX05TdkwyN1ptLThoOEN6aTN5azVJS21IaVNfVE44RVRLLWUyRkprSlZSLURkVGRneQ?oc=5)
 
 ---
 

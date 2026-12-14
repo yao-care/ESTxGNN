@@ -1,0 +1,63 @@
+---
+layout: default
+title: "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre Linfoma de células del manto (mantle cell lymphoma). 3 noticias, 3 medicamentos relacionados."
+permalink: /news/mantle-cell-lymphoma/
+last_modified_at: 2026-12-14
+---
+
+# Noticias sobre Linfoma de células del manto (mantle cell lymphoma)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Linfoma de células del manto (mantle cell lymphoma)?">
+<strong>Linfoma de células del manto (mantle cell lymphoma)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «Linfoma de células del manto» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bendamustine</a></li>
+<li><a href="{{ '/drugs/idelalisib/' | relative_url }}">Idelalisib</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (3)
+
+### [Avance en el tratamiento del linfoma de células del manto sin quimioterapia para adultos mayores - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzNicy1tRG42NVY5REx6LWwxTGhYcVN4LUZWZ2otalRyNGxrcmswdjB0R0dMX3J2dU94MlpDdXZxMmFLN1N4dXEwUjFOR1FxZ1NPZmkzNXUyVHhwaDE1RnREd0lSaXFHcFdQdG43N2RGZkhtb0ZXVHQ4ZzgyV1NMajJqa2c1OVV3ekFzRUNDZHFLdzJDN2NCazdkb3JLdEdlMnVYUUIwTjVQMFkzclQ4aA?oc=5)
+
+2026-12-13
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzNicy1tRG42NVY5REx6LWwxTGhYcVN4LUZWZ2otalRyNGxrcmswdjB0R0dMX3J2dU94MlpDdXZxMmFLN1N4dXEwUjFOR1FxZ1NPZmkzNXUyVHhwaDE1RnREd0lSaXFHcFdQdG43N2RGZkhtb0ZXVHQ4ZzgyV1NMajJqa2c1OVV3ekFzRUNDZHFLdzJDN2NCazdkb3JLdEdlMnVYUUIwTjVQMFkzclQ4aA?oc=5)
+
+---
+
+### [BeOne: los resultados del estudio de fase 3 MANGROVE sobre BRUKINSA muestran una supervivencia libre de progresión sin precedentes en pacientes con linfoma de células del manto sin tratamiento previo - Yahoo Finanzas](https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1lwbFdEQ2dWaWFRUkQ3d294eGw2aTNIZzNULVY4NkdhcEd6eGhoa0poaktlSmJiX1Nrd1dYOERySUlPMVJiQjFoYnEtMWo1TDU2c0doNnpBc3VjVTcxaFFyLXJZSkl6QU9oMnlTYVJlQlJYQjFSV2pGRzFfcWN5YTlXaVd2N3ZmdG9PY3JYV192dw?oc=5)
+
+2026-12-13
+
+Fuente: [Yahoo Finanzas](https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1lwbFdEQ2dWaWFRUkQ3d294eGw2aTNIZzNULVY4NkdhcEd6eGhoa0poaktlSmJiX1Nrd1dYOERySUlPMVJiQjFoYnEtMWo1TDU2c0doNnpBc3VjVTcxaFFyLXJZSkl6QU9oMnlTYVJlQlJYQjFSV2pGRzFfcWN5YTlXaVd2N3ZmdG9PY3JYV192dw?oc=5)
+
+---
+
+### [BeOne Medicines Ltd. redujo un 43% el riesgo de progresión en un ensayo de fase 3 sobre linfoma de células del manto](https://news.google.com/rss/articles/CBMibEFVX3lxTFBBUWhPUUNzUkN1M0tFQWZWaGlORUtiNjVDZllYNGNldEJ1X2FsZWhWSTJjY3hPUG1tWXIyTHVKTFY1RHhnVjg3dklFU1l2UU1JdVlhMkgzM2lyWXRJZTRSSlVCTk96RV9aYUYyTQ?oc=5)
+
+2026-12-12
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFBBUWhPUUNzUkN1M0tFQWZWaGlORUtiNjVDZllYNGNldEJ1X2FsZWhWSTJjY3hPUG1tWXIyTHVKTFY1RHhnVjg3dklFU1l2UU1JdVlhMkgzM2lyWXRJZTRSSlVCTk96RV9aYUYyTQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

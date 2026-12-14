@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pioglitazone. 9 indicaciones predichas."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>23 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>29 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (29)
+
+### [Alliana propone aplicar IVA del 5% a medicamentos contra la diabetes y la obesidad – Agenda Paraguay](https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tXzZDNUNQcTdTd0loRjFyRUZKbGtiMzlFZXl6OUltdzRPWHJJdk5renV3d1gyRzZmcXBN?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tXzZDNUNQcTdTd0loRjFyRUZKbGtiMzlFZXl6OUltdzRPWHJJdk5renV3d1gyRzZmcXBN?oc=5)
+
+---
+
+### [FDA APRUEBA ORFORGLIPRON ORAL PARA LA DIABETES TIPO 2 - Sociedad Chilena de Obesidad](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekl5dGNOaXFKZ2gwYlhhMlVRZzYybHhOOTVTS1ExTXRveGRqcmkwSzR4N0t0eF9JWEY0R2Zyckp0YmQ2M1FpQjBEeTdtUDVFbElGeThxdW9TQWhXWGthX2JMMGRfQkcxQUZzcVJ4WTN2MGtNQmxRU0Y3UFBJYWlDQ1JBdmNabVlr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Sociedad Chilena de Obesidad](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekl5dGNOaXFKZ2gwYlhhMlVRZzYybHhOOTVTS1ExTXRveGRqcmkwSzR4N0t0eF9JWEY0R2Zyckp0YmQ2M1FpQjBEeTdtUDVFbElGeThxdW9TQWhXWGthX2JMMGRfQkcxQUZzcVJ4WTN2MGtNQmxRU0Y3UFBJYWlDQ1JBdmNabVlr?oc=5)
+
+---
 
 ### [Diabetes y depresión: el cansancio de cuidarse cada día, cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
 
@@ -70,6 +90,26 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjRwVU
 <span class="news-basis">Relación: “diabetes” → indicación original</span>
 
 Fuente: [Exitosa Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5)
+
+---
+
+### [Retinar y el Hospital Julieta Lanteri ganaron un premio nacional por una investigación sobre salud visual y diabetes](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTmx5OHcyVUp3VnRMVUNpbVlPc09yWlllMDBXcHF0UVU2a2R3YzdpLVd4UW1Rak5rVzdlSGlvNVl1TnJheW8wR0JLdTRzVjR2M0dsREhjNEVmWnlMR1U4eVVjZDhnMU13ZW9xd3VWM21MZUl5alFaVkUzVWNWQ1RlWXl6QjBFUmsxVTR3amNoLWZadExzS0w2UWJMR2lYOWxlYXN4QTRGeUtxeE4zQ0ZhUTlaR01faHV4ZVFCc2N3cjRvVGlPRkhvOEY0TFFZdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [ABCHoy](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTmx5OHcyVUp3VnRMVUNpbVlPc09yWlllMDBXcHF0UVU2a2R3YzdpLVd4UW1Rak5rVzdlSGlvNVl1TnJheW8wR0JLdTRzVjR2M0dsREhjNEVmWnlMR1U4eVVjZDhnMU13ZW9xd3VWM21MZUl5alFaVkUzVWNWQ1RlWXl6QjBFUmsxVTR3amNoLWZadExzS0w2UWJMR2lYOWxlYXN4QTRGeUtxeE4zQ0ZhUTlaR01faHV4ZVFCc2N3cjRvVGlPRkhvOEY0TFFZdw?oc=5)
+
+---
+
+### [El Hospital Lanteri recibió un premio por una investigación sobre diabetes - LU22 Radio Tandil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTJvaE42WC1GTFQzZmFWNmtoeHBtQ2c3SDdZTWVyOFpsLWVLMURPRVg3TXNpd1pLNEJQd1pKMWZSSTI2ZGFtcGpBaHUzR0hfTklLNG94OWppTnBTTVlxb2Z2YXVQQXNhd09YQ3hJYTZNbDZnVlNtcUJwUFJvdFpfNFFtQldSTVE3MGZ4Y0pWdlBkZ05HWUctZ01zNVFWRHUxLURPb0tfejBFaF95Y1E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [LU22 Radio Tandil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTJvaE42WC1GTFQzZmFWNmtoeHBtQ2c3SDdZTWVyOFpsLWVLMURPRVg3TXNpd1pLNEJQd1pKMWZSSTI2ZGFtcGpBaHUzR0hfTklLNG94OWppTnBTTVlxb2Z2YXVQQXNhd09YQ3hJYTZNbDZnVlNtcUJwUFJvdFpfNFFtQldSTVE3MGZ4Y0pWdlBkZ05HWUctZ01zNVFWRHUxLURPb0tfejBFaF95Y1E?oc=5)
 
 ---
 
@@ -103,6 +143,16 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bV
 
 ---
 
+### [La FDA aprueba Foundayo (orforglipron) de Lilly, una pastilla GLP-1 de una vez al día, para adultos con diabetes tipo 2 - Hispanic PR Wire](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSHkxLURibHo4N29fSjdkTkRNOG1LUllqV1RGZXdJNk9uclYwYUFZYURJcnd0dGhrcXlhRW5ZemQ0NHJ0ZWxwX2w5M1NQWmVNRjBXaG9xQzZlWG5rMm9rcWI1SHRtS3RudU5DTzNxdWg0bXVReklqTzNZTk1LdGxxWkEwbmg5OUdMX3BnMzA2bUdyOGNPN1VVd2g0aEdBZWtHUWFlY0F6TnhvYXp5N1hsbllJa01yR09GenhQWmZacG9od0Q3bkI4RWpyeVRjeHoweG1KMHpTdHAzRUU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Hispanic PR Wire](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSHkxLURibHo4N29fSjdkTkRNOG1LUllqV1RGZXdJNk9uclYwYUFZYURJcnd0dGhrcXlhRW5ZemQ0NHJ0ZWxwX2w5M1NQWmVNRjBXaG9xQzZlWG5rMm9rcWI1SHRtS3RudU5DTzNxdWg0bXVReklqTzNZTk1LdGxxWkEwbmg5OUdMX3BnMzA2bUdyOGNPN1VVd2g0aEdBZWtHUWFlY0F6TnhvYXp5N1hsbllJa01yR09GenhQWmZacG9od0Q3bkI4RWpyeVRjeHoweG1KMHpTdHAzRUU?oc=5)
+
+---
+
 ### [Diabetes y riesgo cardiovascular: 6 mensajes clave de la ADA 2026](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">diabetes</span>
@@ -130,6 +180,16 @@ Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSnpRMjVkS
 <span class="news-basis">Relación: “diabetes” → indicación original</span>
 
 Fuente: [Red43](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjVZZUVpLUF4RXl3c0NONjJwWjZxcU5IOHp5U3dzeEs1N2FMRDJsSnI3UGdKeU42bFdCdjQ4emFWZ3hDeUJxR19jUmMzcjNxVW9qZWdQYy1XS2pRVjctaS1wWnNmWWIzWHJmdU1wS3ZVSjZjSFU5cVFDV19mbXcyazJPMm5wTGIxcGlJQVVBb0NGM0lFWmJxY2xCSjRNQWFLUWxNQzdwd3hwblRRb3RDNE9md2hzZ1RsdVE?oc=5)
+
+---
+
+### [Diabetes y salud visual: advierten sobre el riesgo en aumento de retinopatía diabética - Diario El Sureño](https://news.google.com/rss/articles/CBMi4gFBVV95cUxObGRwOVc2VWhKcTlvYW1UUGVjSkpRRi0tZ3JneXhEMTFrOVk4cWIzN1NRWG9KdU5EVFZZdWtfWHpkV1pUbVFxSmF6N085cFRSWm1TdTRiVFNFVkNzaWptb2hILVh4NnZuVzhGYS1WY3U2czE0SzhfQmZzb1YwTDZxM1lSLU1NcVpZN1h2X3pzMVVoZ2ZYSEhhVlJqdGRManpYRUs5SGN6ZmFWOVhrOC1BU0lGZUtLSXlhWWU1QlhRV0xuOXhBRkJKU0JEbE12RllkTG5YTlFnVHBma05DMjN6RFN3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Retinopatía diabética</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Diario El Sureño](https://news.google.com/rss/articles/CBMi4gFBVV95cUxObGRwOVc2VWhKcTlvYW1UUGVjSkpRRi0tZ3JneXhEMTFrOVk4cWIzN1NRWG9KdU5EVFZZdWtfWHpkV1pUbVFxSmF6N085cFRSWm1TdTRiVFNFVkNzaWptb2hILVh4NnZuVzhGYS1WY3U2czE0SzhfQmZzb1YwTDZxM1lSLU1NcVpZN1h2X3pzMVVoZ2ZYSEhhVlJqdGRManpYRUs5SGN6ZmFWOVhrOC1BU0lGZUtLSXlhWWU1QlhRV0xuOXhBRkJKU0JEbE12RllkTG5YTlFnVHBma05DMjN6RFN3?oc=5)
 
 ---
 

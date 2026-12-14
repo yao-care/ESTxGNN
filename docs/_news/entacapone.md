@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Entacapone. 10 indicaciones predichas."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Entacapone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Entacapone?">
-<strong>Entacapone</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
+<strong>Entacapone</strong> tiene actualmente <strong>29 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,107 @@ Esta página combina las indicaciones predichas por IA para Entacapone con las �
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (29)
+
+### [Plan Ruanda, versión europea - Faro de Vigo](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXgwRjNYMksycFFUTGxLWXJTdFpEYXFXcDVOQTUwLUd3SHpNSmNDZUIyZk1ieHdiVE80dGJJa3hyb1ZCYm9KRnU5SVZ2SEsyVFpfdDJhM243Rl9FbUtNcHhJbmlYZFpzNkVmSDRHY3gwd2xUcndWVGdBX0Vxd1B5VUQ1V3puelRsTTBvb2l3eEjSAZYBQVVfeXFMTkh0RmdnVVVsWk4zNjRpc055MVUzRmpuNC1EcGNtV2o2eE15dFNCMlFtYmhsUGZ3WENycEZXRk1PYXZic09NS084Y3hzWDE3TTA1XzAzU1lNMFNtYjJjQ3BHWHN6Z0hJZmd1YjZqVTlfMVpsS2JqZlE1WnVOZWlONEVJcEpUSUoweWdxY1NEWDFMYi03cTJ3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Faro de Vigo](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXgwRjNYMksycFFUTGxLWXJTdFpEYXFXcDVOQTUwLUd3SHpNSmNDZUIyZk1ieHdiVE80dGJJa3hyb1ZCYm9KRnU5SVZ2SEsyVFpfdDJhM243Rl9FbUtNcHhJbmlYZFpzNkVmSDRHY3gwd2xUcndWVGdBX0Vxd1B5VUQ1V3puelRsTTBvb2l3eEjSAZYBQVVfeXFMTkh0RmdnVVVsWk4zNjRpc055MVUzRmpuNC1EcGNtV2o2eE15dFNCMlFtYmhsUGZ3WENycEZXRk1PYXZic09NS084Y3hzWDE3TTA1XzAzU1lNMFNtYjJjQ3BHWHN6Z0hJZmd1YjZqVTlfMVpsS2JqZlE1WnVOZWlONEVJcEpUSUoweWdxY1NEWDFMYi03cTJ3?oc=5)
+
+---
+
+### [Toda la verdad sobre el plan de nitratos - La Opinión de Murcia](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcVluNUFVOHBPWGpySC1iWENsUnNmSGo5V1pkWktwbTlRNnVVMENkQ1ptZVdmUTlBc2V6UEpfdEZ3b1g2VG1YRmhBdzhGR1FXSVVmSkFMTmlCRGk4OGJpTmE5bndqZmhzNDFBc2htWUpKcTRzcnBCVDNncHJZd2NyRTdQaU54OUnSAYwBQVVfeXFMTjhNaGV1OGVPYW9xWGlRTVpGN2dGZmFMN3VYZzRuSVpEZUl4aFdTNFZfVTVMX1NMUEdJVER4dTE5R0U4bnlha3FoZVRQUzY5QjZIQjJMLXdkQlZNVFlJZExiQWd6OXBiUmpjTERRdXFOaUVldkJ3c2FNRENfV2tKUy1rZDdvVFliZUVxVEU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [La Opinión de Murcia](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcVluNUFVOHBPWGpySC1iWENsUnNmSGo5V1pkWktwbTlRNnVVMENkQ1ptZVdmUTlBc2V6UEpfdEZ3b1g2VG1YRmhBdzhGR1FXSVVmSkFMTmlCRGk4OGJpTmE5bndqZmhzNDFBc2htWUpKcTRzcnBCVDNncHJZd2NyRTdQaU54OUnSAYwBQVVfeXFMTjhNaGV1OGVPYW9xWGlRTVpGN2dGZmFMN3VYZzRuSVpEZUl4aFdTNFZfVTVMX1NMUEdJVER4dTE5R0U4bnlha3FoZVRQUzY5QjZIQjJMLXdkQlZNVFlJZExiQWd6OXBiUmpjTERRdXFOaUVldkJ3c2FNRENfV2tKUy1rZDdvVFliZUVxVEU?oc=5)
+
+---
+
+### [Cáceres aprueba su plan contra incendios forestales: el reto de proteger las viviendas junto al monte - El Periódico Extremadura](https://news.google.com/rss/articles/CBMivAFBVV95cUxNalpnYldBVmxTbE1VMkdjVzhEUTZLUUNFMXRPRDhhYkRvNmZPOVpEeHFNSTdJZXNBTzZ4ek9mcUlneHNCaE9OSjJERmduTjVzQ3VOejZYaVowcnpsSUYtNTVfSWFObktrWkZuMWxpSHA0TGRwTncyWkV1TDA1S3BpQTJTZk9HaFZDVkVZVVN2azlVT1NQbUZxUmtwWDZ2NGt2RmtLTHhUYm10TzY2ckJGNlJ3YnJLb3l2ZW5sRA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [El Periódico Extremadura](https://news.google.com/rss/articles/CBMivAFBVV95cUxNalpnYldBVmxTbE1VMkdjVzhEUTZLUUNFMXRPRDhhYkRvNmZPOVpEeHFNSTdJZXNBTzZ4ek9mcUlneHNCaE9OSjJERmduTjVzQ3VOejZYaVowcnpsSUYtNTVfSWFObktrWkZuMWxpSHA0TGRwTncyWkV1TDA1S3BpQTJTZk9HaFZDVkVZVVN2azlVT1NQbUZxUmtwWDZ2NGt2RmtLTHhUYm10TzY2ckJGNlJ3YnJLb3l2ZW5sRA?oc=5)
+
+---
+
+### [Un plan para 574 viviendas a las puertas del Pirineo aragonés avanza tras dos décadas de olvido - Heraldo de Aragón](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdkJlQmNMcmZYNGY2cGpmblpPMU5fNVo1blh6MGdGelhoRUplb1dvbFkxb0JUZ0tYZXFHUktpdU5nc1lXY2p5TG5JOWNRblR3cHdXc0ZOaVdKOW1CSDV1aDRnVm5wQ2l1RkdFOVVWYlhpbUQyUXQteGMtTHdTTGh2ZTg0cV8tdjIzTENxSWFMbU13VlpZRGpBWnVxdVJhVHpWUHVIRlZTWmRWWEJFaTk2dDJuS0lMN3hsZkJ4bFl1d0hMcEt2M1hURDBjM21DY040YldJTDFpTXhXSk5SQzllZVJOR29YUldiSXdFaQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Heraldo de Aragón](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdkJlQmNMcmZYNGY2cGpmblpPMU5fNVo1blh6MGdGelhoRUplb1dvbFkxb0JUZ0tYZXFHUktpdU5nc1lXY2p5TG5JOWNRblR3cHdXc0ZOaVdKOW1CSDV1aDRnVm5wQ2l1RkdFOVVWYlhpbUQyUXQteGMtTHdTTGh2ZTg0cV8tdjIzTENxSWFMbU13VlpZRGpBWnVxdVJhVHpWUHVIRlZTWmRWWEJFaTk2dDJuS0lMN3hsZkJ4bFl1d0hMcEt2M1hURDBjM21DY040YldJTDFpTXhXSk5SQzllZVJOR29YUldiSXdFaQ?oc=5)
+
+---
+
+### [II Papanoelada Motera de Sobrada | Tomiño - VIGO PLAN](https://news.google.com/rss/articles/CBMieEFVX3lxTFBpQ0JTVld0ZTRNNGNJd3NLXzNvYnZXSFg2WW5DaHhXdEVQS09QQ1d2aEhXWHJoZVdIdW5odEVEQmlhd2ZJTWF2b19lWHVOTmJkMTZWS2NOWGM3TFVBTENrbmE5ZW9zNGRKMzliVEpucEp3aVBoNnVnLQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [VIGO PLAN](https://news.google.com/rss/articles/CBMieEFVX3lxTFBpQ0JTVld0ZTRNNGNJd3NLXzNvYnZXSFg2WW5DaHhXdEVQS09QQ1d2aEhXWHJoZVdIdW5odEVEQmlhd2ZJTWF2b19lWHVOTmJkMTZWS2NOWGM3TFVBTENrbmE5ZW9zNGRKMzliVEpucEp3aVBoNnVnLQ?oc=5)
+
+---
+
+### [«Van a imputar al partido»: las cloacas querían un plan de lavado de cara del PSOE ante el temor de que fuera encausado - El Correo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTc5TkRzRF9uZ1J2THZ0YkI0aXN2X1NWYUxUbERraDZTaEJTX3o4ekxpNm9aTDVnTjNXbk1PN3I5TmVJSml3QUxzMDFhQlQwVnlIVFVIZ25scXMwd1dmek1fZHJyR0VxX0JBdEJfSG9MWXlydVluSVdWa2V1X01tN05PbjdiTFpVUWE3NFZwQzhhc082ejFvc2pHc2Z1UWNxOHllVTU4aWI2QdIBrwFBVV95cUxQc3lxb3VNMzVoRTdXMGk4elk2VGprRVA4RVI2TktLbGwzU1c3WHM0WkdmdVdYczFkWW5NbnRfQnNJaWtnVWxzcnlYN2JkV3NsbW9xZjAzVHZiYi1Ca0hHLWVNS2tuWWZMSkhGVzF4UmFxem9FYjM0dXBMUVVybGxUWElZbURkOWlMSVpraUlCUlVfUmo0RlBWQ0hlSkRqRUxDdWozZG1KcV8wWWlkckNZ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [El Correo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTc5TkRzRF9uZ1J2THZ0YkI0aXN2X1NWYUxUbERraDZTaEJTX3o4ekxpNm9aTDVnTjNXbk1PN3I5TmVJSml3QUxzMDFhQlQwVnlIVFVIZ25scXMwd1dmek1fZHJyR0VxX0JBdEJfSG9MWXlydVluSVdWa2V1X01tN05PbjdiTFpVUWE3NFZwQzhhc082ejFvc2pHc2Z1UWNxOHllVTU4aWI2QdIBrwFBVV95cUxQc3lxb3VNMzVoRTdXMGk4elk2VGprRVA4RVI2TktLbGwzU1c3WHM0WkdmdVdYczFkWW5NbnRfQnNJaWtnVWxzcnlYN2JkV3NsbW9xZjAzVHZiYi1Ca0hHLWVNS2tuWWZMSkhGVzF4UmFxem9FYjM0dXBMUVVybGxUWElZbURkOWlMSVpraUlCUlVfUmo0RlBWQ0hlSkRqRUxDdWozZG1KcV8wWWlkckNZ?oc=5)
+
+---
+
+### [ENTRENAMIENTOS | Plan semanal (14-20 diciembre) - Unionistas CF](https://news.google.com/rss/articles/CBMieEFVX3lxTE9tVXFzVVhDVDFDNkt6MkxjUFFQOWo4bzE5VTY5VkcwYkkybzNZNnFxaTY2aVk5ZFloQmlzT0Z0b1NQaTliT3ZoSS1BM2xqclJmMFVuSzVab1hKMWVsTUxaM3JKNmx5dFR4eTZEdk5zdlFIVG00MC1mVA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Unionistas CF](https://news.google.com/rss/articles/CBMieEFVX3lxTE9tVXFzVVhDVDFDNkt6MkxjUFFQOWo4bzE5VTY5VkcwYkkybzNZNnFxaTY2aVk5ZFloQmlzT0Z0b1NQaTliT3ZoSS1BM2xqclJmMFVuSzVab1hKMWVsTUxaM3JKNmx5dFR4eTZEdk5zdlFIVG00MC1mVA?oc=5)
+
+---
+
+### [Aguirre estabiliza su plan en el Valencia CF - Plaza Deportiva](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1h3X01uUi16cDAtbzJZTkxzQXkxYmxKTl9BUVd4b0lQYklFNVllQ21SQ0VZZkdLX1FFb21jYkZQc1poZWFjYlZVN1VfSklBN3RsMVZxZlFialgtWnBaOFFqYlEzYW9lWHdmZVVmOHRkLWdVV0JKS2d5UkdkM1hiN0UxMkJIbDYzcHFQS2ZNUVJDamxiQkphYkR1S04wLXFOM0VSV2J2dWlScWVINjk5SA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Plaza Deportiva](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1h3X01uUi16cDAtbzJZTkxzQXkxYmxKTl9BUVd4b0lQYklFNVllQ21SQ0VZZkdLX1FFb21jYkZQc1poZWFjYlZVN1VfSklBN3RsMVZxZlFialgtWnBaOFFqYlEzYW9lWHdmZVVmOHRkLWdVV0JKS2d5UkdkM1hiN0UxMkJIbDYzcHFQS2ZNUVJDamxiQkphYkR1S04wLXFOM0VSV2J2dWlScWVINjk5SA?oc=5)
+
+---
+
+### [El plan del Vasco se lo creyeron - Diario AS](https://news.google.com/rss/articles/CBMidEFVX3lxTFBqMVhaUVZ3UHFfRXU2R2wtNkZLMXBibGV5dFRob2NpN2tQOGhxV0J5UDEydFhBU3VmQVhKU0pkR3Y0LVFOOWJhV0JvMW4wVnZOZlRzY20yLVByRmhJcU9FSmhTSW1KMk52d3lZWk4wbEJKTE5L0gGIAUFVX3lxTE9WTkVLY0VwNU1HTWFLRkdNTU9OcHViMWt4V0RGMjVjOHdnUmZFaFN6Z0hEbFBOd0RCQWRfZGp4WHZPYXo1U3BuVW8yUzNkVUpxRjlMc1Q3WnV4cC1aZDFmQmNvZWllaW9qR3B1ZVN6eGdUclhaVXUzSFpUSzhLWGc3U3dXbFQydkE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Diario AS](https://news.google.com/rss/articles/CBMidEFVX3lxTFBqMVhaUVZ3UHFfRXU2R2wtNkZLMXBibGV5dFRob2NpN2tQOGhxV0J5UDEydFhBU3VmQVhKU0pkR3Y0LVFOOWJhV0JvMW4wVnZOZlRzY20yLVByRmhJcU9FSmhTSW1KMk52d3lZWk4wbEJKTE5L0gGIAUFVX3lxTE9WTkVLY0VwNU1HTWFLRkdNTU9OcHViMWt4V0RGMjVjOHdnUmZFaFN6Z0hEbFBOd0RCQWRfZGp4WHZPYXo1U3BuVW8yUzNkVUpxRjlMc1Q3WnV4cC1aZDFmQmNvZWllaW9qR3B1ZVN6eGdUclhaVXUzSFpUSzhLWGc3U3dXbFQydkE?oc=5)
+
+---
+
+### [El plan de Netanyahu para tumbar al Gobierno de Eisenkot: deslegitimarlo y esperar a que se rompa por dentro - EL PAÍS](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY2QyMjM3RVRCZDNxN1Bubll4SXBmbFZNUm5GOTd3RXFrYndxTWRUeHJOaVNfRl9rdTJtY0lSb3F3RW8tZG56Qy1QWGk3TUV0UlR6TkE4UTctWktjblhfOVB4S2JzMTFPQ21HTzVPcU9qX2NaRnlUTlFXRGVUQURhdkVGZFJ4NDBOUDNwZUlMMTNhcmFkRlMycWRNMnFmeENqWjVsWUVHQXRkR0Nndk1UNW4xM0JJUF9OcFkwcFFrZzNfRmFUZVlCanRHcEI3aWJoZnBIbHpZZmlMd2pWbm5zb1VtYw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY2QyMjM3RVRCZDNxN1Bubll4SXBmbFZNUm5GOTd3RXFrYndxTWRUeHJOaVNfRl9rdTJtY0lSb3F3RW8tZG56Qy1QWGk3TUV0UlR6TkE4UTctWktjblhfOVB4S2JzMTFPQ21HTzVPcU9qX2NaRnlUTlFXRGVUQURhdkVGZFJ4NDBOUDNwZUlMMTNhcmFkRlMycWRNMnFmeENqWjVsWUVHQXRkR0Nndk1UNW4xM0JJUF9OcFkwcFFrZzNfRmFUZVlCanRHcEI3aWJoZnBIbHpZZmlMd2pWbm5zb1VtYw?oc=5)
+
+---
 
 ### [El plan consiste en apoyar a 150 hospitales de base para que estandaricen sus unidades de atención a pacientes con ictus.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTBpM3NQMld2WHdjcHBiSENJVjdMMnVLMHNiSnJwVXNaQ1FPMWFjNmNGdnVPUE84Z2xPMVUxZ2FUMFRsYm1GcGZNLVZ1encwakVoMlFCVjlnTXlybkhZckRQZUoxWm1fUExlSXM1cTFqMHloX0ptdzFteU90aWJ5T1Z3R3RHMEJlT3l2VTJZa2RJTHhfSEE?oc=5)
 
