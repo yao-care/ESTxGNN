@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Capreomycin?">
-<strong>Capreomycin</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
+<strong>Capreomycin</strong> tiene actualmente <strong>27 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Capreomycin con las 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (27)
+
+### [Tome medidas proactivas para prevenir y proteger a los niños de la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEVvN0x0ellqV0I1U1FnNEZtNU10MkJRQ3BwVHJ2UkVlZVlWUTlnVW5RbjZDeWRYYXpydllpd1hfZE5kbVY3bE5yYkJ4LWtNQ3dHQ01iVmRpVnVTRmJpSy15N2t6dTRhOEhNWEFHUGIyTmRGV0pGRG5fUFQ3RWQzc1NGekhGYkxYakN5dHBabWtyVWFsMFc3eDFWalZoY1U?oc=5)
+
+2026-12-15 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEVvN0x0ellqV0I1U1FnNEZtNU10MkJRQ3BwVHJ2UkVlZVlWUTlnVW5RbjZDeWRYYXpydllpd1hfZE5kbVY3bE5yYkJ4LWtNQ3dHQ01iVmRpVnVTRmJpSy15N2t6dTRhOEhNWEFHUGIyTmRGV0pGRG5fUFQ3RWQzc1NGekhGYkxYakN5dHBabWtyVWFsMFc3eDFWalZoY1U?oc=5)
+
+---
+
+### [¿Por qué advierten los expertos que "incluso un solo caso de enfermedad meningocócica es demasiado"?](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTVyZEdaMEhoSjc1bVF5TjNsbzd2OEVRZkh1MnlmY0dmRkpZdmFnaFFtWUdOQklkMXFwYkRYTHJoX1JSS0UyQ2dEVjMxUTJMWW11dTBzUWxWdVRSV2d1ZzVVOGF5TGtLbzRRNXl4TFVBTDN2aVZLUDVOVTQzSzNYMnNLR0c5YkZCSTNpQXIxVnkxVkQtNHEwUnJB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTVyZEdaMEhoSjc1bVF5TjNsbzd2OEVRZkh1MnlmY0dmRkpZdmFnaFFtWUdOQklkMXFwYkRYTHJoX1JSS0UyQ2dEVjMxUTJMWW11dTBzUWxWdVRSV2d1ZzVVOGF5TGtLbzRRNXl4TFVBTDN2aVZLUDVOVTQzSzNYMnNLR0c5YkZCSTNpQXIxVnkxVkQtNHEwUnJB?oc=5)
+
+---
+
+### [Enfermedad meningocócica: No subestime el riesgo de contraer esta enfermedad a cualquier edad.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTB2WHFZU3UzLV9oWHU3aG5rSGZoc3JRUWx6a1IwQWI4eE5SaFNybHNMcE5YbHBIT3dCS2ZPY000dGZwdzNaaVJmbDZaTDVNTTdoRmNOU0N4ME1yUDh4bU83MEt0c0MzbGxVNE50a2F4VXpWeTVhQ1pQaEZDbXd3cjV5T1lwbDI4M243S1RpeWVnbUk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTB2WHFZU3UzLV9oWHU3aG5rSGZoc3JRUWx6a1IwQWI4eE5SaFNybHNMcE5YbHBIT3dCS2ZPY000dGZwdzNaaVJmbDZaTDVNTTdoRmNOU0N4ME1yUDh4bU83MEt0c0MzbGxVNE50a2F4VXpWeTVhQ1pQaEZDbXd3cjV5T1lwbDI4M243S1RpeWVnbUk?oc=5)
+
+---
 
 ### [EMA recomienda Yorlivi para colangitis esclerosante primaria de gran conducto](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
 
@@ -50,6 +80,16 @@ Esta página combina las indicaciones predichas por IA para Capreomycin con las 
 <span class="news-basis">Relación: “Colangitis esclerosante” → indicación predicha «Colangitis esclerosante (sclerosing cholangitis)» (L5)</span>
 
 Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+---
+
+### [La prevención proactiva de la enfermedad meningocócica ayuda a prevenir su propagación en la comunidad.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWVGNFA2MG9WQmdWam5yYlZVUk5nUjNBb1VYSXUzWkd2c1FTT21ZOU96OV9kQmRnM1hZNkFMZUhXNWlHbXcyWjVIM2dEWktpUVpuZ3BqcVVjWVkxSmdpRWRZOVd0c0Uyei1EczlkSHprZTBOZnR5QTd1NEFVZm9xLXFDc3hXeG45X2VmdGotSWZ6aUxmemlqZ3d6cXM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWVGNFA2MG9WQmdWam5yYlZVUk5nUjNBb1VYSXUzWkd2c1FTT21ZOU96OV9kQmRnM1hZNkFMZUhXNWlHbXcyWjVIM2dEWktpUVpuZ3BqcVVjWVkxSmdpRWRZOVd0c0Uyei1EczlkSHprZTBOZnR5QTd1NEFVZm9xLXFDc3hXeG45X2VmdGotSWZ6aUxmemlqZ3d6cXM?oc=5)
 
 ---
 
@@ -90,6 +130,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTBJck
 <span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1rV3BrYktsYXpobnVqWF9tZmJTamhwalRHNmRjYlhRaWNTVF9rU3Iza2xUVGhQb2dFVVEtaFlUZmhsZ0lQczIyNTY3cGtXRWU0N1JHNm9pT0EtaXFxM2JjUXlRd3VpWE45RE92dmpyU1RYYmhzaEV6UTBDRThXQQ?oc=5)
+
+---
+
+### [Sanidad compra 42.000 vacunas contra el meningococo B para incorporar a los niños de 12 años al calendario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXViRUNuT3h4cUNSckVoaGV3THczWVRCZUh6VzRGZUZBTTdfdnZqTkVYSGZ6RHF2LTlhU1lhZV9oQUFTazBVVlVZenNLVVFoSDZLcjJYSWNqWVRjT0VlTmM0R2ZVVUdpb0o3UElBM0lGQnU4dWpES2dPVlRVek9GZzltdDBfbk5xLWtTYV9RaVRpSlY1OElJby03YXJQaUU5RVpHeWRIT0NScGFnRU1B?oc=5)
+
+2026-12-11 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [todoalicante.es](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXViRUNuT3h4cUNSckVoaGV3THczWVRCZUh6VzRGZUZBTTdfdnZqTkVYSGZ6RHF2LTlhU1lhZV9oQUFTazBVVlVZenNLVVFoSDZLcjJYSWNqWVRjT0VlTmM0R2ZVVUdpb0o3UElBM0lGQnU4dWpES2dPVlRVek9GZzltdDBfbk5xLWtTYV9RaVRpSlY1OElJby03YXJQaUU5RVpHeWRIT0NScGFnRU1B?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fosaprepitant. 10 indicaciones predichas."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Fosaprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
+<strong>Fosaprepitant</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Dignidad sin fronteras: Interculturalidad y derechos humanos frente a la eliminación de la lepra en las Américas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDFHbnVQNUltcFUySlEtXzRFaXlTdjRLNF9PMXRIeGJtVElFWnppUFVhMkZSaFJ3OGxaWGNib3NRMFBSVnJvMUcxb0dHaTR5TXV4bDdrb25tbXlmbzVoemZYU25kalJIekdIaWhDQ0gzazZpVVFtWnluTVhqNXB3VzJjYThqVVNBMnlJM0JuRlUwZ3JpOFJlQlo4dnpBV2tlZEg3bk5mS29oRVZBRmtxUVA1OFIwdVdBX3QyZktvbmw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDFHbnVQNUltcFUySlEtXzRFaXlTdjRLNF9PMXRIeGJtVElFWnppUFVhMkZSaFJ3OGxaWGNib3NRMFBSVnJvMUcxb0dHaTR5TXV4bDdrb25tbXlmbzVoemZYU25kalJIekdIaWhDQ0gzazZpVVFtWnluTVhqNXB3VzJjYThqVVNBMnlJM0JuRlUwZ3JpOFJlQlo4dnpBV2tlZEg3bk5mS29oRVZBRmtxUVA1OFIwdVdBX3QyZktvbmw?oc=5)
+
+---
 
 ### [Un gran operativo para fortalecer la prevención de la Hidatidosis se desarrolló en Futaleufú - Diario El Huemul](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3RQdkwwbHlhVU4zbGtlSXJVNEk0S0RtMmpTWUhIUHU4Ql9idUl2MDJ1a0xDRE9GVXo4R0l2ZlV6VWhOdGpfT19YVGg2c0xoUkcwaFNKNTZ6c09Zb2IwdUVPWlZ2eXZSNUtuZnY2TGZOTlVRVTZQckRIZ3I3cmFrelZyVUh1VWdfZnY3cE1MNDVhRVFld1ZndlcwbWNjNHA2eFpsNzhVNjJEeks3VzVKZFVJSnRWNmJDaFNROGg2c05KZw?oc=5)
 

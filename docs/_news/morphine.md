@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Morphine. 10 indicaciones predichas."
 permalink: /news/morphine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Morphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Morphine?">
-<strong>Morphine</strong> tiene actualmente <strong>13 noticias</strong> y 10 indicaciones predichas.
+<strong>Morphine</strong> tiene actualmente <strong>14 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Morphine con las úl
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
 
 ### [La SEFH presenta la adaptación del Modelo CMO a la atención del paciente con migraña para transformar el seguimiento farmacoterapéutico en la práctica asistencial](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5)
 
@@ -101,6 +101,16 @@ Fuente: [Portuguesa Reporta](https://news.google.com/rss/articles/CBMi3AFBVV95cU
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Perfil](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYTlvd3F4TWVEX1hLanNoVWxMU1VzaEQ4NDdtM2RDMkw1WUxmRUlpUDFSRlV0ZnpyR2JmLUVaT0NtWFQ4cVhKcXJNaGJ4OHdOZ29tSW93dlpmWjJPWTVaTVUta0lMVHJkZ2c4cWZTcWJaSjZuNEoySGJsVjNHRFE1cnBfQjFLNElGN2F4UWUtQ2xfWW9wWE5ZMGNTak5xdXhrLUhhc3FCMDhVZWtGSVZuX0psblFkY25KUnZzdmE4eVhNNkxkM2hTMVB1OHI1TEhCRlpTZmkzc2JnNzVtbjYwZw?oc=5)
+
+---
+
+### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Síndrome de piernas inquietas</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
 
 ---
 

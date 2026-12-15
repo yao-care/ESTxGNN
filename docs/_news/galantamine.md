@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [Los 9 estudios científicos que marcaron 2026: de un análisis de sangre para anticipar el Alzheimer a nuevas opciones para tratar la depresión](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdFRIcXN0NG1YQXN1ZXBaWWFNa3huTkdHblRmdEFod1Q1aVAxYnpock9BcHdqLVZhVktwSE5YVE9vMVNVYnNNUHhLRmozT0RzSUlEc193Ulo5N2V6VGtkZGFobjI1SXpPR1hlTlNNU0JBWTdnUGxlQmlLdjVHRzhyTDVnZFo0TzdnYWpCekRzOE5POFA4azdWY3hETV80TjZlMlA4OFFwVHNzaDRLOGJFanYxbHVaNGtNNkcxUk9XT1ZtLXlwc3ZIcEYwZzZzeWVfNFFsWmR5QTR5ZGFCVDdZUzBtNHJYU2ZyVm0wVXBfVjdBc2ZaVlRWSmZEY19hajY3eVBPenZRS003SVBvdU15TFNfeml1YmFrMVHSAbQCQVVfeXFMTmQ4MEY5UUFQdjRwUVpnR1BzRDhMV3IxLVFVUTF3ZG01dWRWd2FONF85U3RDZWQxdDZCWURsY2kzdjg5WHdFRWdsUXBMMlA3dXBNYWRKWjdqOHY3Y1JtOUJCendYTEVRNWtyRjBJMXFTX1VmSHhSbUpIQ3NIc2RGZmpoWkpwU002NTBRdkZqQkRoOEo1TmhieV90czdWbVRWRkJFdURSYmJOcGV4T3hMVEJ2TkVLWkJucmhrSTBqUHNCb0tpWUY0T0l1WkFyS1VDTXRsZXplQ1ZjeFJyWmpoc013RmdnREtIZHprZGs3aDR6N045MUtzNXRiV1gybjhrMGRHSERVdFZidVJRS0FvQmN5TURMdzdEVndZTjRIVGMwNVV6TEdYQlA3SmY1dVpDMWFOdDE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdFRIcXN0NG1YQXN1ZXBaWWFNa3huTkdHblRmdEFod1Q1aVAxYnpock9BcHdqLVZhVktwSE5YVE9vMVNVYnNNUHhLRmozT0RzSUlEc193Ulo5N2V6VGtkZGFobjI1SXpPR1hlTlNNU0JBWTdnUGxlQmlLdjVHRzhyTDVnZFo0TzdnYWpCekRzOE5POFA4azdWY3hETV80TjZlMlA4OFFwVHNzaDRLOGJFanYxbHVaNGtNNkcxUk9XT1ZtLXlwc3ZIcEYwZzZzeWVfNFFsWmR5QTR5ZGFCVDdZUzBtNHJYU2ZyVm0wVXBfVjdBc2ZaVlRWSmZEY19hajY3eVBPenZRS003SVBvdU15TFNfeml1YmFrMVHSAbQCQVVfeXFMTmQ4MEY5UUFQdjRwUVpnR1BzRDhMV3IxLVFVUTF3ZG01dWRWd2FONF85U3RDZWQxdDZCWURsY2kzdjg5WHdFRWdsUXBMMlA3dXBNYWRKWjdqOHY3Y1JtOUJCendYTEVRNWtyRjBJMXFTX1VmSHhSbUpIQ3NIc2RGZmpoWkpwU002NTBRdkZqQkRoOEo1TmhieV90czdWbVRWRkJFdURSYmJOcGV4T3hMVEJ2TkVLWkJucmhrSTBqUHNCb0tpWUY0T0l1WkFyS1VDTXRsZXplQ1ZjeFJyWmpoc013RmdnREtIZHprZGs3aDR6N045MUtzNXRiV1gybjhrMGRHSERVdFZidVJRS0FvQmN5TURMdzdEVndZTjRIVGMwNVV6TEdYQlA3SmY1dVpDMWFOdDE?oc=5)
+
+---
 
 ### [Alzheimer, demencia y el misterio de la lucidez antes de la muerte - Noticias SIN](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2hCLXJ2WEdJZFEtS3Yyblp6X3RkMnltTmVINklJZlk1c1BXWEdSdDRBT3BWQktXSUloNWlmU1cwZjNSRkRrMDhxNEplWllwRFc5WXJlVkVXRy1tcjg4ekxPVEJwRUVGbXVWZkJMMm9YaEQ1bDJ2VkQxSUNZM1dXV2pmODE0OHZ6UVg2QUZYY1ZqSkExZXJiUm53Q0J4UXJOX0xzYUxtQzNCTk3SAbMBQVVfeXFMT01aQzZ1QzBHdFVTZ0QyWkNNUjhTcDNqUGw4eXhYeUk2eUNsZHdDQXV1ZEcyU3pkN1RxYzBVMV9xQXc4b21nUDFRQU9VenBSMFF0LWNaSDVtSml6aGJ3enRvQmtLcXRXN2xnYmQyVmZMMmcxaGpxZ0cwR3N4T1lNNVpmTXQxdUo0OVJOdW9wN2ZTY0h5VFBYWHJ0aTdtdElWRHd5c1R1bGI2QVUtb195X1RfRU0?oc=5)
 

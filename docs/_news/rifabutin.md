@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rifabutin?">
-<strong>Rifabutin</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
+<strong>Rifabutin</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Rifabutin con las ú
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Dignidad sin fronteras: Interculturalidad y derechos humanos frente a la eliminación de la lepra en las Américas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDFHbnVQNUltcFUySlEtXzRFaXlTdjRLNF9PMXRIeGJtVElFWnppUFVhMkZSaFJ3OGxaWGNib3NRMFBSVnJvMUcxb0dHaTR5TXV4bDdrb25tbXlmbzVoemZYU25kalJIekdIaWhDQ0gzazZpVVFtWnluTVhqNXB3VzJjYThqVVNBMnlJM0JuRlUwZ3JpOFJlQlo4dnpBV2tlZEg3bk5mS29oRVZBRmtxUVA1OFIwdVdBX3QyZktvbmw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDFHbnVQNUltcFUySlEtXzRFaXlTdjRLNF9PMXRIeGJtVElFWnppUFVhMkZSaFJ3OGxaWGNib3NRMFBSVnJvMUcxb0dHaTR5TXV4bDdrb25tbXlmbzVoemZYU25kalJIekdIaWhDQ0gzazZpVVFtWnluTVhqNXB3VzJjYThqVVNBMnlJM0JuRlUwZ3JpOFJlQlo4dnpBV2tlZEg3bk5mS29oRVZBRmtxUVA1OFIwdVdBX3QyZktvbmw?oc=5)
+
+---
 
 ### [EMA recomienda Yorlivi para colangitis esclerosante primaria de gran conducto](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
 

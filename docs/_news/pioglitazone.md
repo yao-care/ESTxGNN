@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>30 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>32 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (32)
+
+### [La FDA aprueba Foundayo contra la diabetes tipo 2: una 2ª opción oral de GLP-1](https://news.google.com/rss/articles/CBMiugFBVV95cUxPam5VUXo4Z2JjeENKb240eHFFcFNGSXFZc0o5aGtsWFFEN20yNmZudlE1bkxLNzBvTW9jbEhWTGFnTVpVUnRISWhHN2xvampPMHFQZkZSeXR3eWhoZ1hUaEhJVUdjWkpObE44ZHRWdFEzLWpFd1dweUFMcjNjTWRjd09pTEtGcGt6Vkp5ZHVLUGNlQ0hWNmpwMnBja01aTXROZnk4ZVkydlY2aVlNRUo0WnNtM1BsaGxUZ1HSAdQBQVVfeXFMUFFUVWlJeFZ3bTA5aTZadUtUNGF1RDdKODRKVnpMbjdORWowcU9pOE9HZ1FZTUFfRDgzS0pyMnR4S3BGelk5ZkI0YVZmSWtSaHZOcFBySHZ3RTJCVGtHQXlfdDY4OXVaQ1dSVEpldHl6TjF2MzNDZWVTNnMxSV9sajFJZ29hclRXOFpOZEEzNXk1R0VLRUV6Q0tWMW02NVpjTjRHdHU5cTRwWk8xdDFuR2FxYzA1dkYydUw4VUcxenR3OE5tNlRkQTNOeGs1UmdHaDhBWUY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiugFBVV95cUxPam5VUXo4Z2JjeENKb240eHFFcFNGSXFZc0o5aGtsWFFEN20yNmZudlE1bkxLNzBvTW9jbEhWTGFnTVpVUnRISWhHN2xvampPMHFQZkZSeXR3eWhoZ1hUaEhJVUdjWkpObE44ZHRWdFEzLWpFd1dweUFMcjNjTWRjd09pTEtGcGt6Vkp5ZHVLUGNlQ0hWNmpwMnBja01aTXROZnk4ZVkydlY2aVlNRUo0WnNtM1BsaGxUZ1HSAdQBQVVfeXFMUFFUVWlJeFZ3bTA5aTZadUtUNGF1RDdKODRKVnpMbjdORWowcU9pOE9HZ1FZTUFfRDgzS0pyMnR4S3BGelk5ZkI0YVZmSWtSaHZOcFBySHZ3RTJCVGtHQXlfdDY4OXVaQ1dSVEpldHl6TjF2MzNDZWVTNnMxSV9sajFJZ29hclRXOFpOZEEzNXk1R0VLRUV6Q0tWMW02NVpjTjRHdHU5cTRwWk8xdDFuR2FxYzA1dkYydUw4VUcxenR3OE5tNlRkQTNOeGs1UmdHaDhBWUY?oc=5)
+
+---
+
+### [OMS precalifica la semaglutida inyectable de Novo Nordisk para la diabetes tipo 2](https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1l4emlTVHktTU8zc2dqaGZVQUFPdzUweVN4dFBzQTVjNHBsSWlZdHFmSFk0YkVIT3pydW5qWWJDRlNXUXBaYWxBcWFmRjRTYVJvN3d4dEFUblhVSS16SlhuTjFnM1R5VGhoNFVaVXRGSVJObGpxYmVXQUNmZVFOcWY2UHA1Z1dKWEFXQXY0Qmg3VHNFQmh4bWNEYXk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1l4emlTVHktTU8zc2dqaGZVQUFPdzUweVN4dFBzQTVjNHBsSWlZdHFmSFk0YkVIT3pydW5qWWJDRlNXUXBaYWxBcWFmRjRTYVJvN3d4dEFUblhVSS16SlhuTjFnM1R5VGhoNFVaVXRGSVJObGpxYmVXQUNmZVFOcWY2UHA1Z1dKWEFXQXY0Qmg3VHNFQmh4bWNEYXk?oc=5)
+
+---
 
 ### [Un medicamento común para la diabetes reduce la inflamación cardíaca en solo dos semanas - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUtVdWRLRHY1Wng4VFNlX2hWZ0tSNlBYcHNTT0VpcE9IRWpSeUJpdmhSeEY2RlRiZ1E4U0FqSXNmT1k0a1hndUNUNFBsTjRXSUZVdHJGbHRmRTZobTJTZ3NrbnpOYXhPcGpYak1ZeW8xQ2RkS0lQbEhiWVFqR2FVMExiSUNIVFNWdmRjemFRMGt0b191R0JsRG95SUJZMnZxbzlzM2lWbmpXb1g0NG96aC04ZjhVQmZZLVVOY21FVGFiRklVZ2wyZC1sMWt1VzNF0gHWAUFVX3lxTE8yTzN0Q1NZV09ia3I1V2JQMTFqR21SRVV1QzNmc2E4WXFjbGdjYldsUC0zX3VaUDljTVVUUmVWLThUSGgzY0xIeVctNkhNbmtPV00wR2xSNDRYWUNXZXZCbG9zZFN2VTdwSXNvdkpCSmJGdU1rR290SnRkMlI5aWZiQUJkaDl0MHBZbXlGTnpIa0trNDRwMmhfQmVDVEZPaXdQZ1ZJdTdyU3d2dGU5a3hjYmJBYTFPWkRnTU9JZ2cxbUI5R1BLT1ZrdXVwZ09BSkd2X3EwVXc?oc=5)
 

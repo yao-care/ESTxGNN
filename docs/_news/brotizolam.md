@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Brotizolam?">
-<strong>Brotizolam</strong> tiene actualmente <strong>45 noticias</strong> y 5 indicaciones predichas.
+<strong>Brotizolam</strong> tiene actualmente <strong>46 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Brotizolam con las �
 <p><a href="{{ '/drugs/brotizolam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (46)
 
 ### [Quince minutos de mindfulness: la app con 'sello médico' que reduce un 30% la ansiedad entre los MIR - Redacción Médica](https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0xKNmxtX1gzTGFYd3NuLVlZVDI4cEI0cUtlRVlfZDVGbUNDOXZRb1JwRENoY2lJQ0UwNnJIbmhuX1BoMlVsUmI5WWdCY1NRb3htUlpMTTg1am91MWhoZmFEMjUxcmNKajlVMlRmX19oalZROGtBVktmUnREMllOY1FORmV0WUZyOGFEanFQQzJ5SGFXY0xsZndETHlVUnlWZmhuOUFBam5XMlZ2YmM5VEVpYzZRTmNlVTIwXy0yVHM1bXZpRkxTMF9LNDhncGdNMHF1SGpJSC1fS0gzRDBWU1dVZkZkV2xudk10cVNhaXktWWpGenFfQ3k2MkFsZWkzUlHSAYcCQVVfeXFMTjFVMExPdTc4bE9rQzZidXdSVzlLNkdOWDlqemVRUFBia1A4LWhSbGxUSTJ5NnVHenhDc2FLSzBia0gyS0xucVZPcU93S3RsNFREOERMYU9sRGxjTVBFTVlpRHVjMHY1MWM0WUhJdUFadWJvWG00WEhLajAxVHhPUWZfMzBOcDl1UGdWS29xS0NrdUxQXzd2TUpNUVZGaENyXzNoOTN2R0N0U2tDSGl3bnVsNHg2aUpPeFYyUkhHNlNodVhfazA3Yks4WjdGOFpnc3JaVVh4dFA0SWt1TjM4b3BxLTdVaWR0RlQ5VjdIUm9OWnJlVkFIZ1prV3NoVGVjalIyQV9NSVE?oc=5)
 
@@ -136,6 +136,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMiogJBVV95cUxQemRFSE1hd
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [El Diario Vasco](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRS14cTNVSFgzaktLRXE2Z2NzaHI5cmExUHU1RzlUSFhzdVhzQzFSTUc1Y01FMVVRUFUtc1c4OWhZWDIzZ0tHUmRpVWZVS01UNGZVanlQbzgzaXdQaGtMX2pVa1U5cVM4RVpYclNGeFZsLTVuSncxMURpUkxRa1FPcWpsc01QX3d5VWVkd3NPeGpYZTVTOTluYUp3eHYwMTNVUy12NXNSc9IBrAFBVV95cUxNNTB5aGtBYVY4LUhHZDlLVkZHRE9tNkhRcUlQSW16UUxPaFNLalRIMUdQaXV3MTFqQTU2YmF4bFZTbWo3ZXI1N2ZYTGpNX0w0cENqWmpJVVQ2a0FXV19mLURtUHZEODBRLU80RDJrOTRZME1BYmM4Tjd5V19zdnUwWFBIclptTF9ielhZUzY4dkZVUkV0REVVb3Jib2doMWxBQkFiYXhVTlJSUmpq?oc=5)
+
+---
+
+### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Síndrome de piernas inquietas</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
 
 ---
 

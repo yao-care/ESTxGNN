@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamide?">
-<strong>Acetazolamide</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamide</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Acetazolamide con la
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Nueva técnica de imagen para predecir arritmias en la miocardiopatía dilatada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1VDN0gxSlNsU2Q4c3NzVDNGOWZuNFFFSjlHTWdpTDR5M01VQ3hXUmtBUHlTcUxwUEJQX0lLMnVmbldzQXJQcDNRRFN6NW9jSnlKY19vdWVtYldrNHRZUEZsVDBHa19XZEVpbWJoR0tWc3prejEyZmZZZTItR2hJYTA0bngzY2w4TVpYVmZmVnI3VHZEQnRJTXhRaElqdGNLY2FCUklPRDlZLVVyWllRSmxfUTdlV3Fqa0hXQnA4NXZMRlhmY3VwTXdnNi1uZ1BP?oc=5)
+
+2026-12-14 <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1VDN0gxSlNsU2Q4c3NzVDNGOWZuNFFFSjlHTWdpTDR5M01VQ3hXUmtBUHlTcUxwUEJQX0lLMnVmbldzQXJQcDNRRFN6NW9jSnlKY19vdWVtYldrNHRZUEZsVDBHa19XZEVpbWJoR0tWc3prejEyZmZZZTItR2hJYTA0bngzY2w4TVpYVmZmVnI3VHZEQnRJTXhRaElqdGNLY2FCUklPRDlZLVVyWllRSmxfUTdlV3Fqa0hXQnA4NXZMRlhmY3VwTXdnNi1uZ1BP?oc=5)
+
+---
 
 ### [Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5)
 

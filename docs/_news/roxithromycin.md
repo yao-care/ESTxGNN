@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Roxithromycin. 8 indicaciones predichas."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Roxithromycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Roxithromycin?">
-<strong>Roxithromycin</strong> tiene actualmente <strong>4 noticias</strong> y 8 indicaciones predichas.
+<strong>Roxithromycin</strong> tiene actualmente <strong>5 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Roxithromycin con la
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Dignidad sin fronteras: Interculturalidad y derechos humanos frente a la eliminación de la lepra en las Américas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDFHbnVQNUltcFUySlEtXzRFaXlTdjRLNF9PMXRIeGJtVElFWnppUFVhMkZSaFJ3OGxaWGNib3NRMFBSVnJvMUcxb0dHaTR5TXV4bDdrb25tbXlmbzVoemZYU25kalJIekdIaWhDQ0gzazZpVVFtWnluTVhqNXB3VzJjYThqVVNBMnlJM0JuRlUwZ3JpOFJlQlo4dnpBV2tlZEg3bk5mS29oRVZBRmtxUVA1OFIwdVdBX3QyZktvbmw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDFHbnVQNUltcFUySlEtXzRFaXlTdjRLNF9PMXRIeGJtVElFWnppUFVhMkZSaFJ3OGxaWGNib3NRMFBSVnJvMUcxb0dHaTR5TXV4bDdrb25tbXlmbzVoemZYU25kalJIekdIaWhDQ0gzazZpVVFtWnluTVhqNXB3VzJjYThqVVNBMnlJM0JuRlUwZ3JpOFJlQlo4dnpBV2tlZEg3bk5mS29oRVZBRmtxUVA1OFIwdVdBX3QyZktvbmw?oc=5)
+
+---
 
 ### [La Fundación contra la Hipertensión Pulmonar amplía la financiación de PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
 

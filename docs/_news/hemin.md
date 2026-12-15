@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Hemin. 10 indicaciones predichas."
 permalink: /news/hemin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Hemin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hemin?">
-<strong>Hemin</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Hemin</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Hemin con las últim
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Incyte presenta en la ASH nuevos datos sobre INCA033989 en trombocitemia esencial y mielofibrosis y sobre latarcibart en la enfermedad de von Willebrand - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN2FDN3VWUUxLQkRZNG9sc2ZVVHJTdFc3OFByajVpM255U1hIUU00M1JEV0xYcE9jU2p3TWVfc2J2endzWkxmRzAzcmthQ1JaVVBKajcyVk5ySW1PZWJUZkRPWUJWYVlwSlJFYzhjT1VieGJBRExjZ3NTTDdHbFFYcjBueWNXZ09VY2NIM2l2aEtuS0FMbHJDWWN4QktYTUJDdnk1U1lBYVZPV29PcXZyYTkxMV8xT3RKbi1JLS1tbkZDaTQ5LTliOGdkanh5Y0xETVlqYzlMTU00ZlhiN2xleXRPVHJDZTV0NHRZ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">enfermedad de von Willebrand</span>
+
+<span class="news-basis">Relación: “enfermedad de von Willebrand” → indicación predicha «hereditary von Willebrand disease» (L5)</span>
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN2FDN3VWUUxLQkRZNG9sc2ZVVHJTdFc3OFByajVpM255U1hIUU00M1JEV0xYcE9jU2p3TWVfc2J2endzWkxmRzAzcmthQ1JaVVBKajcyVk5ySW1PZWJUZkRPWUJWYVlwSlJFYzhjT1VieGJBRExjZ3NTTDdHbFFYcjBueWNXZ09VY2NIM2l2aEtuS0FMbHJDWWN4QktYTUJDdnk1U1lBYVZPV29PcXZyYTkxMV8xT3RKbi1JLS1tbkZDaTQ5LTliOGdkanh5Y0xETVlqYzlMTU00ZlhiN2xleXRPVHJDZTV0NHRZ?oc=5)
+
+---
 
 ### [La hemofilia necesita atención oportuna, no espera](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXcxREc3ekNhLVMwNVBMSE5rNjhEemdGUkdsRTFYZy1BSlpiUWFfN0h1c2xHOVRORUU0Z1h3emRIR3lxYVZWQXV6dDRXTHVST1BIa2loQWFENjE5QU1feGJSb0VfUGYweHl5NmxSa3dUQjV5dUI0bTdTMm44UHVuc2NtQkdwZDMzdnduTnFLYVNBWmRMc0J4TTNycTh6cm9pM3VDSw?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre asma (asthma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre asma (asthma). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre asma (asthma). 9 noticias, 1 medicamentos relacionados."
 permalink: /news/asthma/
 last_modified_at: 2026-12-15
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre asma (asthma)?">
-<strong>asma (asthma)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>asma (asthma)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «asma» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Retiran medicamento para el asma por riesgo de convulsiones](https://news.google.com/rss/articles/CBMipwFBVV95cUxOaXRxSEcyb25VQzUtX3YyTlpCSkZlQkFGRy1PTXplM2lPME1jR29GYURRVTR6Y2JMQ2FZSDlsRjYtaTZtZnRwWlFINEwtbzRoWkFfQjI4QzFUcFBUbXNSX1lKZ2R0b0pWeXdmMEFNXzA2SXFkd215R3ppTllsRlNUMHdJa2hyVjIzM3FrMDhQNEo1cl91SDRLVVltNEtWRFVLNjF5S1lHVdIBrAFBVV95cUxQU05zNkFqclFUS1V1LUtJUWhWOHFxWTFuU0ZSZTZqTWVGbTdBVUs2Yi16RTdrb21nQUpsODA5cDI3RXVpR3c2cV8wWlFCWm9yeEN2S0lUTVRkRF9jMzFYdEVObnNBOGpINEhqQndENm55NXJRTjNBRXpxNHFMamdlekE2dGFORmFCRTRyTlJPTm9tN1VyMzZBQlVmeDVVNmJONEpSaUNtaFdsNWtW?oc=5)
+
+2026-12-14
+
+Fuente: [Expreso](https://news.google.com/rss/articles/CBMipwFBVV95cUxOaXRxSEcyb25VQzUtX3YyTlpCSkZlQkFGRy1PTXplM2lPME1jR29GYURRVTR6Y2JMQ2FZSDlsRjYtaTZtZnRwWlFINEwtbzRoWkFfQjI4QzFUcFBUbXNSX1lKZ2R0b0pWeXdmMEFNXzA2SXFkd215R3ppTllsRlNUMHdJa2hyVjIzM3FrMDhQNEo1cl91SDRLVVltNEtWRFVLNjF5S1lHVdIBrAFBVV95cUxQU05zNkFqclFUS1V1LUtJUWhWOHFxWTFuU0ZSZTZqTWVGbTdBVUs2Yi16RTdrb21nQUpsODA5cDI3RXVpR3c2cV8wWlFCWm9yeEN2S0lUTVRkRF9jMzFYdEVObnNBOGpINEhqQndENm55NXJRTjNBRXpxNHFMamdlekE2dGFORmFCRTRyTlJPTm9tN1VyMzZBQlVmeDVVNmJONEpSaUNtaFdsNWtW?oc=5)
+
+---
 
 ### [El control del asma grave debe
 ir más allá de la eficacia clínica - IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT3dTU3RWdTVaQWF3aEFja2lwaFU4NmNseHQwVFM2XzBSRWVhNlFSbEJjRUkwZG82VGJKeU9kdjFscmJwcDVzZV9nN0pPQmZlenlqVUFtMDNBUU9jYktuU0FRSlVqSFhRd1hHNERqdWRySm5kQ044aEVOOXJIZzllUXpLWXJGSWRyNl9hMVg0UnQ3eUlWamJEUjBNVzN6M2k5eWF6Vm4wNG1JeExlbXNLMXdHRS1lczlhU2Zr0gG2AUFVX3lxTE1yN1Y2TllFXy1pcU5DbWpsclRCMUowU3B5dmZscnI5QW4xbkpwXzBSdThnUXBvWlVZclRVU05ndlhlX3c3ek00dkhfdUNPR1FHSlRRY0hwWmlFbXNPZThMY3k1Z0hZUHFCalhEWWZENWh1aXlCeHVhUTF3S0RpOUJIN3R0TEM2Y0x2dzBuYzhKd0l4cmNjOVQ2TXNkOWdRQmpKbHhwVzFxdFFZVDl6NVNSdVhzZHdn?oc=5)

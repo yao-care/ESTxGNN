@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease). 11 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease). 12 noticias, 2 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)?">
-<strong>enfermedad pulmonar obstructiva crónica (obstructive lung disease)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
+<strong>enfermedad pulmonar obstructiva crónica (obstructive lung disease)</strong> tiene actualmente <strong>12 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad pulmonar o
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [Promover políticas para el manejo de la enfermedad pulmonar obstructiva crónica (EPOC) y ampliar el tratamiento temprano para reducir la carga de 2,6 billones de VND.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMHZqdXpuUDFnOGpOMW05amdqS3h5OXZmYTVCb0twNHdzNkxrSnBaeGZuZ1lYRXdzc1ZTQklZaDUxb0kySGlTWHVEZngwN3M3YnZFeExTT3ZrQXpFc3ZQVGJVc1FlX0hvckJYWEdlVWFWbUxUX28xVXdWaTZxTzlhdmcwb2F6NnNKUWozNWFNTHFwdWw5b3k4Q1FUQzk0UnpHTDVya0JzbzFTM1pRSVhmRUYxeE14eFR1VUJseWZQc0FURjB6ODZuOHh5RzhoUjNiV0pzdEl3?oc=5)
+
+2026-12-14
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMHZqdXpuUDFnOGpOMW05amdqS3h5OXZmYTVCb0twNHdzNkxrSnBaeGZuZ1lYRXdzc1ZTQklZaDUxb0kySGlTWHVEZngwN3M3YnZFeExTT3ZrQXpFc3ZQVGJVc1FlX0hvckJYWEdlVWFWbUxUX28xVXdWaTZxTzlhdmcwb2F6NnNKUWozNWFNTHFwdWw5b3k4Q1FUQzk0UnpHTDVya0JzbzFTM1pRSVhmRUYxeE14eFR1VUJseWZQc0FURjB6ODZuOHh5RzhoUjNiV0pzdEl3?oc=5)
+
+---
 
 ### [Desentrañando las complejidades del diagnóstico y tratamiento de la enfermedad pulmonar obstructiva crónica.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmx2Mm0zcTdUS3NSMlBITF9kZXcwdW90SGJqdzhrOXdDUGU5UHNwb3J0eFVZUnN5aFp2VjJFdnFsOHNvUVpTTXpNamNuX05SalZTVnNtczlhYVAxdjhUYVd5MFMzejhtaFlFMl85UHpEakxjMTcydlpZRUF4aXJoZTdKZWI0WTg3cC01TW0yTGROVVptYmc?oc=5)
 

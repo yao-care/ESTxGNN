@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad meningocócica (meningococcal infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad meningocócica (meningococcal infection). 20 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad meningocócica (meningococcal infection). 25 noticias, 3 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre enfermedad meningocócica (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad meningocócica (meningococcal infection)?">
-<strong>enfermedad meningocócica (meningococcal infection)</strong> tiene actualmente <strong>20 noticias</strong> y 3 medicamentos relacionados.
+<strong>enfermedad meningocócica (meningococcal infection)</strong> tiene actualmente <strong>25 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,39 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad meningocó
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (25)
+
+### [Tome medidas proactivas para prevenir y proteger a los niños de la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEVvN0x0ellqV0I1U1FnNEZtNU10MkJRQ3BwVHJ2UkVlZVlWUTlnVW5RbjZDeWRYYXpydllpd1hfZE5kbVY3bE5yYkJ4LWtNQ3dHQ01iVmRpVnVTRmJpSy15N2t6dTRhOEhNWEFHUGIyTmRGV0pGRG5fUFQ3RWQzc1NGekhGYkxYakN5dHBabWtyVWFsMFc3eDFWalZoY1U?oc=5)
+
+2026-12-15
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEVvN0x0ellqV0I1U1FnNEZtNU10MkJRQ3BwVHJ2UkVlZVlWUTlnVW5RbjZDeWRYYXpydllpd1hfZE5kbVY3bE5yYkJ4LWtNQ3dHQ01iVmRpVnVTRmJpSy15N2t6dTRhOEhNWEFHUGIyTmRGV0pGRG5fUFQ3RWQzc1NGekhGYkxYakN5dHBabWtyVWFsMFc3eDFWalZoY1U?oc=5)
+
+---
+
+### [¿Por qué advierten los expertos que "incluso un solo caso de enfermedad meningocócica es demasiado"?](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTVyZEdaMEhoSjc1bVF5TjNsbzd2OEVRZkh1MnlmY0dmRkpZdmFnaFFtWUdOQklkMXFwYkRYTHJoX1JSS0UyQ2dEVjMxUTJMWW11dTBzUWxWdVRSV2d1ZzVVOGF5TGtLbzRRNXl4TFVBTDN2aVZLUDVOVTQzSzNYMnNLR0c5YkZCSTNpQXIxVnkxVkQtNHEwUnJB?oc=5)
+
+2026-12-15
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTVyZEdaMEhoSjc1bVF5TjNsbzd2OEVRZkh1MnlmY0dmRkpZdmFnaFFtWUdOQklkMXFwYkRYTHJoX1JSS0UyQ2dEVjMxUTJMWW11dTBzUWxWdVRSV2d1ZzVVOGF5TGtLbzRRNXl4TFVBTDN2aVZLUDVOVTQzSzNYMnNLR0c5YkZCSTNpQXIxVnkxVkQtNHEwUnJB?oc=5)
+
+---
+
+### [Enfermedad meningocócica: No subestime el riesgo de contraer esta enfermedad a cualquier edad.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTB2WHFZU3UzLV9oWHU3aG5rSGZoc3JRUWx6a1IwQWI4eE5SaFNybHNMcE5YbHBIT3dCS2ZPY000dGZwdzNaaVJmbDZaTDVNTTdoRmNOU0N4ME1yUDh4bU83MEt0c0MzbGxVNE50a2F4VXpWeTVhQ1pQaEZDbXd3cjV5T1lwbDI4M243S1RpeWVnbUk?oc=5)
+
+2026-12-15
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTB2WHFZU3UzLV9oWHU3aG5rSGZoc3JRUWx6a1IwQWI4eE5SaFNybHNMcE5YbHBIT3dCS2ZPY000dGZwdzNaaVJmbDZaTDVNTTdoRmNOU0N4ME1yUDh4bU83MEt0c0MzbGxVNE50a2F4VXpWeTVhQ1pQaEZDbXd3cjV5T1lwbDI4M243S1RpeWVnbUk?oc=5)
+
+---
+
+### [La prevención proactiva de la enfermedad meningocócica ayuda a prevenir su propagación en la comunidad.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWVGNFA2MG9WQmdWam5yYlZVUk5nUjNBb1VYSXUzWkd2c1FTT21ZOU96OV9kQmRnM1hZNkFMZUhXNWlHbXcyWjVIM2dEWktpUVpuZ3BqcVVjWVkxSmdpRWRZOVd0c0Uyei1EczlkSHprZTBOZnR5QTd1NEFVZm9xLXFDc3hXeG45X2VmdGotSWZ6aUxmemlqZ3d6cXM?oc=5)
+
+2026-12-13
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWVGNFA2MG9WQmdWam5yYlZVUk5nUjNBb1VYSXUzWkd2c1FTT21ZOU96OV9kQmRnM1hZNkFMZUhXNWlHbXcyWjVIM2dEWktpUVpuZ3BqcVVjWVkxSmdpRWRZOVd0c0Uyei1EczlkSHprZTBOZnR5QTd1NEFVZm9xLXFDc3hXeG45X2VmdGotSWZ6aUxmemlqZ3d6cXM?oc=5)
+
+---
 
 ### [La provincia de Lam Dong está implementando urgentemente medidas para prevenir y controlar la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHVybGNHSkFBZTNuMnE5Q2U1ZUNza0U3YlY2UEtpYkN4eGxfYldFbGZRaHBVRFFULUtTUkZxZEp3OWRnYmljTVZLd2s3OGY5RnVkT1A2cUYybjhzVjhwRTVLdXd2eXY3WFFtNUZuM0V3cDdRSUh0eHVCbDRzeW4zRGtYVU9nNEtMV1VJXzJkWVNwVU51MmlxWThPbw?oc=5)
 
@@ -55,6 +87,14 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTBJck
 2026-12-11
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1rV3BrYktsYXpobnVqWF9tZmJTamhwalRHNmRjYlhRaWNTVF9rU3Iza2xUVGhQb2dFVVEtaFlUZmhsZ0lQczIyNTY3cGtXRWU0N1JHNm9pT0EtaXFxM2JjUXlRd3VpWE45RE92dmpyU1RYYmhzaEV6UTBDRThXQQ?oc=5)
+
+---
+
+### [Sanidad compra 42.000 vacunas contra el meningococo B para incorporar a los niños de 12 años al calendario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXViRUNuT3h4cUNSckVoaGV3THczWVRCZUh6VzRGZUZBTTdfdnZqTkVYSGZ6RHF2LTlhU1lhZV9oQUFTazBVVlVZenNLVVFoSDZLcjJYSWNqWVRjT0VlTmM0R2ZVVUdpb0o3UElBM0lGQnU4dWpES2dPVlRVek9GZzltdDBfbk5xLWtTYV9RaVRpSlY1OElJby03YXJQaUU5RVpHeWRIT0NScGFnRU1B?oc=5)
+
+2026-12-11
+
+Fuente: [todoalicante.es](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXViRUNuT3h4cUNSckVoaGV3THczWVRCZUh6VzRGZUZBTTdfdnZqTkVYSGZ6RHF2LTlhU1lhZV9oQUFTazBVVlVZenNLVVFoSDZLcjJYSWNqWVRjT0VlTmM0R2ZVVUdpb0o3UElBM0lGQnU4dWpES2dPVlRVek9GZzltdDBfbk5xLWtTYV9RaVRpSlY1OElJby03YXJQaUU5RVpHeWRIT0NScGFnRU1B?oc=5)
 
 ---
 
