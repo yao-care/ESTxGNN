@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Capreomycin. 9 indicaciones predichas."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Capreomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Capreomycin?">
-<strong>Capreomycin</strong> tiene actualmente <strong>21 noticias</strong> y 9 indicaciones predichas.
+<strong>Capreomycin</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Capreomycin con las 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (22)
+
+### [EMA recomienda Yorlivi para colangitis esclerosante primaria de gran conducto](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Colangitis esclerosante</span>
+
+<span class="news-basis">Relación: “Colangitis esclerosante” → indicación predicha «Colangitis esclerosante (sclerosing cholangitis)» (L5)</span>
+
+Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+---
 
 ### [La provincia de Lam Dong está implementando urgentemente medidas para prevenir y controlar la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHVybGNHSkFBZTNuMnE5Q2U1ZUNza0U3YlY2UEtpYkN4eGxfYldFbGZRaHBVRFFULUtTUkZxZEp3OWRnYmljTVZLd2s3OGY5RnVkT1A2cUYybjhzVjhwRTVLdXd2eXY3WFFtNUZuM0V3cDdRSUh0eHVCbDRzeW4zRGtYVU9nNEtMV1VJXzJkWVNwVU51MmlxWThPbw?oc=5)
 

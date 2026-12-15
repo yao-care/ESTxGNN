@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Framycetin. 7 indicaciones predichas."
 permalink: /news/framycetin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Framycetin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Framycetin?">
-<strong>Framycetin</strong> tiene actualmente <strong>6 noticias</strong> y 7 indicaciones predichas.
+<strong>Framycetin</strong> tiene actualmente <strong>7 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Framycetin con las �
 <p><a href="{{ '/drugs/framycetin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [EMA recomienda Yorlivi para colangitis esclerosante primaria de gran conducto](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Colangitis esclerosante</span>
+
+<span class="news-basis">Relación: “Colangitis esclerosante” → indicación predicha «Colangitis esclerosante (sclerosing cholangitis)» (L5)</span>
+
+Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+---
 
 ### [Nueva opción antibiótica para infecciones urinarias complicadas: cefepima-zidebactam](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeUZJWFRfYkZnVzVVY1RaOFNWelBoUk5vQ2NPaUhxQ0tYVmJoaHhvblBZYXhBVm1zcjdVWnhnN1ppenhTODZlUjBucnE1TTdmRjZpTnFsUTlzbV9LUWJ4cHQ3M1JwMU82TnVhbkxFNWFGbHhtUllxVy1ZODFRa21CMWtSbzVDckV2VWtab0J6Q2taTVNQYVVlWGgxM3NtY2xJeFJuZDFQal81c3pvT3REZ1k5ZDRNUkFSNi1NdXNYNW5YYWliR3FrVzkzaG03cnJNd1o2eEtCTjFKbWVMdEJr?oc=5)
 

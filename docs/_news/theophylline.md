@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Theophylline. 6 indicaciones predichas."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Theophylline?">
-<strong>Theophylline</strong> tiene actualmente <strong>7 noticias</strong> y 6 indicaciones predichas.
+<strong>Theophylline</strong> tiene actualmente <strong>8 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,18 @@ Esta página combina las indicaciones predichas por IA para Theophylline con las
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [El control del asma grave debe
+ir más allá de la eficacia clínica - IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT3dTU3RWdTVaQWF3aEFja2lwaFU4NmNseHQwVFM2XzBSRWVhNlFSbEJjRUkwZG82VGJKeU9kdjFscmJwcDVzZV9nN0pPQmZlenlqVUFtMDNBUU9jYktuU0FRSlVqSFhRd1hHNERqdWRySm5kQ044aEVOOXJIZzllUXpLWXJGSWRyNl9hMVg0UnQ3eUlWamJEUjBNVzN6M2k5eWF6Vm4wNG1JeExlbXNLMXdHRS1lczlhU2Zr0gG2AUFVX3lxTE1yN1Y2TllFXy1pcU5DbWpsclRCMUowU3B5dmZscnI5QW4xbkpwXzBSdThnUXBvWlVZclRVU05ndlhlX3c3ek00dkhfdUNPR1FHSlRRY0hwWmlFbXNPZThMY3k1Z0hZUHFCalhEWWZENWh1aXlCeHVhUTF3S0RpOUJIN3R0TEM2Y0x2dzBuYzhKd0l4cmNjOVQ2TXNkOWdRQmpKbHhwVzFxdFFZVDl6NVNSdVhzZHdn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Relación: “asma” → indicación original</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT3dTU3RWdTVaQWF3aEFja2lwaFU4NmNseHQwVFM2XzBSRWVhNlFSbEJjRUkwZG82VGJKeU9kdjFscmJwcDVzZV9nN0pPQmZlenlqVUFtMDNBUU9jYktuU0FRSlVqSFhRd1hHNERqdWRySm5kQ044aEVOOXJIZzllUXpLWXJGSWRyNl9hMVg0UnQ3eUlWamJEUjBNVzN6M2k5eWF6Vm4wNG1JeExlbXNLMXdHRS1lczlhU2Zr0gG2AUFVX3lxTE1yN1Y2TllFXy1pcU5DbWpsclRCMUowU3B5dmZscnI5QW4xbkpwXzBSdThnUXBvWlVZclRVU05ndlhlX3c3ek00dkhfdUNPR1FHSlRRY0hwWmlFbXNPZThMY3k1Z0hZUHFCalhEWWZENWh1aXlCeHVhUTF3S0RpOUJIN3R0TEM2Y0x2dzBuYzhKd0l4cmNjOVQ2TXNkOWdRQmpKbHhwVzFxdFFZVDl6NVNSdVhzZHdn?oc=5)
+
+---
 
 ### [La Seguridad Social niega la incapacidad permanente a una peluquera con asma que tiene prohibidos los tintes y las lacas, tras salirle normal una prueba respiratoria, y la justicia acaba reconociéndosela cinco años después - Noticias Trabajo](https://news.google.com/rss/articles/CBMihgNBVV95cUxOOUEtdi12S21vSVBPNm1XNGtxdnRpeEM3aDNaTzVDTC1ZQW9qSG5sTENnT0ZBYm9jZ18wWWFudlNlZklWMXdPbnJ5cHRpQm5SNW1vT1J2TVhLbm16cklVNmV0WDNlRkxsclRpT21CeEhMbnlSNUhyVTJfVzdDM1d5ZzE1eklscmZrcU10T29haXl3Z0RKckdPamNOVU1MX2dzeGF4MkE0WGV0YmN2WXVFNzJmRXZhX2VsQktVOGJkYy1OTXpVRFAxNDlVRzhEN25DMVpNU01Rd0k4eE1GQkdMaUlSY0hNNmI0d2tUQmkxb1VabkRpaThaR3RybVFBUXRzYW91emlEcU5VaTNsZWFLSjZKQnRPSHU3YWJ5OXFHbXRJbGp2dzVhRjVLVC1DSVF6YnRjR01XUnhnZVNKTmhsNkp2TW9fdTVGVkQ4b29PTU1xTnNfNGdyV3gxdEtDaVJuaFB5Q2xrTnNBbHdlNWJpT0dlZXFrSTFYSlZDTFI5ampBN0l2cmfSAYsDQVVfeXFMTklKQ25XdnpSbmE4Z2ZjSm9SZXQ3b1JyTHZXeG1wRjNrRTdqRzlmYXBqbVZ1c2I0YnVDSFZNZ3I2QnBvTmNRZzZLcWJVVGNqaU1qd3h4SWRlM1JRaDUtVVI2M2RPcFpCeWNDUUJ2R1lXd29kME1ZV1hSeGVmQUViUnRwQzYyVTdpRkVDcTROU1lsZUxWR3BIQ0xOdW81eVZ1ejhkRlZhcVd5M1hMNlI4dkJ3S214UUtHdTJxUktTTDBRTTlMcGpidlVLMXlrOVo2ZE9LTGZRWGM4eGZFZmtCLUhvWFdRR0hmWG5TR25YeGdyRXhOLVcxSHZPOEZIakNsVHBZTnEwMGlyclJwemR6SXlaNlpIVXpCRlpWdUxMT05iMW8yWm94X2J6UjJfWGh6RmNKeF93QWpEUl9jRjZsM0hXMk1LVXNKUGhkeHVoeFh6UGVoQWY5eWo1YXRDZjFEU3VrM21lNXI2Qno1VTB1czV1TG1pQnR4SVY1OF9XNzJIWFpkajQ1eFMwMVE?oc=5)
 

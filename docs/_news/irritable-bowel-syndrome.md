@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre colon irritable (irritable bowel syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 4 noticias, 6 medicamentos relacionados."
+description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 6 noticias, 6 medicamentos relacionados."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre colon irritable (irritable bowel syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre colon irritable (irritable bowel syndrome)?">
-<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>4 noticias</strong> y 6 medicamentos relacionados.
+<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>6 noticias</strong> y 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Esta página reúne las últimas noticias de salud sobre «colon irritable» y e
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [Dieta baja en FODMAP: el error de convertir en permanente una solución temporal para el colon irritable](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlp4RWJRMkVRUFZ2bE9VZHNoclZBTTg5UzFmMUNGdnhISkl3aDBJWlJDTkNOZVdPX3FIR3ZDbUtDNUNDY0t3VC1qek5XYVo2SUFqanJGa3RfYnZvWk1pNWUxdTZUcHBldHpGdGdPQkRIM0xSZ3NUZnZVQmlnTXZ1YnBHeEZHa2J2dGk5bXdxUkpCTEZNZU5DeEJWc2FoTUI5Skdya0gtWUxZR2FYMThSNVltVk3SAboBQVVfeXFMTWRBcXJndktaN3VaanhsQUxqNFlib25TOEZhV1gwX1lFU0hYUTczekQ1U2hIUFhGb1B5OU5FR3MyOU1wRDlweWNuN0ZhalpFWjltbW92R1Z6X042LTJYc2Jqb3VVTnRzS2xCbUplMks1a19pVHZpNExqa0Y4Nnk4TEdBWlE5b1NIOTJZS2NPUTc2MDdZQm5fNDF6WklDYkJQY1diRXZWejVnenRFWVFtQXJmYXhkdk5tMkJR?oc=5)
+
+2026-12-13
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlp4RWJRMkVRUFZ2bE9VZHNoclZBTTg5UzFmMUNGdnhISkl3aDBJWlJDTkNOZVdPX3FIR3ZDbUtDNUNDY0t3VC1qek5XYVo2SUFqanJGa3RfYnZvWk1pNWUxdTZUcHBldHpGdGdPQkRIM0xSZ3NUZnZVQmlnTXZ1YnBHeEZHa2J2dGk5bXdxUkpCTEZNZU5DeEJWc2FoTUI5Skdya0gtWUxZR2FYMThSNVltVk3SAboBQVVfeXFMTWRBcXJndktaN3VaanhsQUxqNFlib25TOEZhV1gwX1lFU0hYUTczekQ1U2hIUFhGb1B5OU5FR3MyOU1wRDlweWNuN0ZhalpFWjltbW92R1Z6X042LTJYc2Jqb3VVTnRzS2xCbUplMks1a19pVHZpNExqa0Y4Nnk4TEdBWlE5b1NIOTJZS2NPUTc2MDdZQm5fNDF6WklDYkJQY1diRXZWejVnenRFWVFtQXJmYXhkdk5tMkJR?oc=5)
+
+---
 
 ### [Fani García, bioquímica, sobre el colon irritable y la microbiota: 'A veces es más importante el cómo comemos que el qué comemos para sentirnos bien' - El Tiempo](https://news.google.com/rss/articles/CBMimwJBVV95cUxPMGRaSnZfS05jZGgzU0IyUWx5LUNBNTZLRGFPWVhQb0cydWhYVDczYkpSZUtHeEpKeVg5N3pMYzVCbVVsQldFZVIyR183bEhXZEtudVRHQi1tMDVRQ2pIYU5YVENZTTFoM0R1SWpCb2dWRFd3LVBLOWc5QmFZZldYMVJGYmY4M0ZvNTVrdzhzVUhaM0J2SUVxbHl2MTNLeS0zYnJnSFFFd0RuUEpRZ1RrcUt3Q0pyakRnbWR0UzhRRlZfLVZTMlRURkVLZGhLUFpuMWNvZHltWm1zVnVleWt1LWxrall0VmhyeEdwck5sRHZqdU5wRGxILU11UGpxWkhzdF9oU1pueWsxUnBON21qZDFuYnRkdG9XaWdZ0gGgAkFVX3lxTE9EME5sa1I4VmQtalhYSnF2dHV2bi1VSVRRb3FhdlM5dG1kallqQm42a1BNeC1xakF4MmtUNnFpQkd4dzFqeWtrQ294YWlFRFgxQnIxazV0RFZDeHFsSm9BNFFyS3BEOFV0OGc4eE12UXQ4QklseHluWnZFM0FzRVctRlJxTUJudHhpUGo0RXpKVmIwRTBFbHNTNmlxSGhXRFljaC1TbW9lQXZDNTl0RHN4MTJwcExEc2RwcFFZVlJqUlY3dXRNYS1ObWJnZzJuZHJULVBLckM4c0VrWkh5d19iNHlwN1NaZmJnMk5obW1qcXZHWktTVDdPbVJPWUhkQnBkbG1kNFVYVmI2ZG94ZWFsaGpMbXFlWVlwT1g2MlhyOQ?oc=5)
 
@@ -58,6 +66,14 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUE5MT
 2026-12-09
 
 Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakpyT0l2eWNuV3VFek5OSU5DU3N2b1JrQXUxeWgxUWhWaXVQa2RRNFFEb3F5V2pfdjhfcmFfNWFUOGljTlFzQWlCOGszU2sxNng3TlBWSnY4Nnl0YlBJS2doVkFac0M1S2wyWEg0MnZtT01qNHE3RG1hTVU1NDdxaWVkWnlwdEN6Z3lNYlIzVG4ySW5zX25kLXVBVGUzY241QWlFR0VpVVNUd19JOHkxajZrbHJObHpJcTlVRFUwTHpHbzg?oc=5)
+
+---
+
+### [Rafa Guerrero, psicólogo: "Una psoriasis, un herpes, un colon irritable o incluso las taquicardias pueden ser señales de que tu cuerpo se queja" - Mundo Deportivo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTWtMZ2M5aTZMWVVkb1hSQ0x4MjZpY2F6R1YwUWdqNG5HYjFCdFRXWGZONFR0cDFhVXlxZkdqUnhMamxBOXc5MFRrVjB3NTB6OVI4eGJScHlLVFgzQmJWcGtmaEQ0OXZTY2hJZWNxLVRJWUNPdnFVZUJBOHFHMk9BMFdqOGVXdV80Zy1BbmxqbFpxRDA3OVZNcmgtRVR6bGhZY0NYTFI2X2gyUngteVdlTDhIQmNTRnBBbEdtd0pveUwxR2tyOXFzUEo5MUVzdE80RDVPNVFLWG5iTEFIb3pwaG9BVm1GdDYwZHFnUUh5Q1JlUk5KcGFr0gGEAkFVX3lxTE9nc2tLbTBsNG5xN1JOOGdKbUxrQlRZZk8zNFpGM3hQSk45NkxUMkc3MVJKYlZIR3pHU3JXRnQ5UWNfcUIzMWxBSnlZYzVJRVhGX1FSUWJLeTZBb2pPa0FKMWtMd2ZzYTg1blpYS2d0OV81Qy1acDRxMFFmSUpTZVRkZ3M0TS1XcW4zNjZYTjczQkFpMy1ZdXBWLTB5X2ZZTkVsa0JzWkw4Y3pYMGItQWFMTkZ2bmc1UDhhRGlnd0FlSDBZc0R1R0R0RXR3MXpQOXV2UlRjUXBqZkQ5ZWVYbXdjR0VpRjR4OEt2dEVCeFRra0FGY21GdExzcXFGSVFSUncwWW5O?oc=5)
+
+2026-12-09
+
+Fuente: [Mundo Deportivo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTWtMZ2M5aTZMWVVkb1hSQ0x4MjZpY2F6R1YwUWdqNG5HYjFCdFRXWGZONFR0cDFhVXlxZkdqUnhMamxBOXc5MFRrVjB3NTB6OVI4eGJScHlLVFgzQmJWcGtmaEQ0OXZTY2hJZWNxLVRJWUNPdnFVZUJBOHFHMk9BMFdqOGVXdV80Zy1BbmxqbFpxRDA3OVZNcmgtRVR6bGhZY0NYTFI2X2gyUngteVdlTDhIQmNTRnBBbEdtd0pveUwxR2tyOXFzUEo5MUVzdE80RDVPNVFLWG5iTEFIb3pwaG9BVm1GdDYwZHFnUUh5Q1JlUk5KcGFr0gGEAkFVX3lxTE9nc2tLbTBsNG5xN1JOOGdKbUxrQlRZZk8zNFpGM3hQSk45NkxUMkc3MVJKYlZIR3pHU3JXRnQ5UWNfcUIzMWxBSnlZYzVJRVhGX1FSUWJLeTZBb2pPa0FKMWtMd2ZzYTg1blpYS2d0OV81Qy1acDRxMFFmSUpTZVRkZ3M0TS1XcW4zNjZYTjczQkFpMy1ZdXBWLTB5X2ZZTkVsa0JzWkw4Y3pYMGItQWFMTkZ2bmc1UDhhRGlnd0FlSDBZc0R1R0R0RXR3MXpQOXV2UlRjUXBqZkQ5ZWVYbXdjR0VpRjR4OEt2dEVCeFRra0FGY21GdExzcXFGSVFSUncwWW5O?oc=5)
 
 ---
 

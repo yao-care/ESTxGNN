@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamide. 10 indicaciones predichas."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamide?">
-<strong>Acetazolamide</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamide</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Esta página combina las indicaciones predichas por IA para Acetazolamide con la
 <li><strong>Nivel de evidencia</strong>: L5</li>
 <li><strong>Indicaciones predichas (10)</strong>:<ul>
 <li>Hipertermia maligna inducida por el ejercicio (exercise-induced malignant hyperthermia)</li>
-<li>hypertrophic cardiomyopathy</li>
+<li class="indication-matched">hypertrophic cardiomyopathy<span class="indication-tag">📰 miocardiopatía hipertrófica</span></li>
 <li>congenital myopathy with excess of thin filaments</li>
 <li>hypertrophic cardiomyopathy due to intensive athletic training</li>
 <li>Miopatía distal tipo Tateyama (distal myopathy, Tateyama type)</li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Acetazolamide con la
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5)
+
+---
 
 ### [Bolsonaro sale del hospital tras 16 días de internación por obstrucción intestinal y neumonía - La Nación](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG82VFFfSklkMkRVamRJVVVFOWtPZW1ObEFCSEpLSDZudGlvVHBnS3BhdG1hUHI2NWgtLXc3ZWxhbnpWSlNuWmwtMGNGelhySGUxSWV4eHZTcjhOQklWaml0SzVRM29tZEowNjU0ZEhSdlhMajlnWFdpNVptLWt4blQxOGNOV0RVUWJRQmRUOGVtYlNBM0hfTDh0aVhwMWxXZElEZ0p4WXg1VGxvaEVHdU9ick9ST3JublA2UVdDZklSRkRLUkpVTEZDckJTZWc0MXRXRzlR?oc=5)
 

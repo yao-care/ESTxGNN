@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rifabutin. 10 indicaciones predichas."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rifabutin?">
-<strong>Rifabutin</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Rifabutin</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Rifabutin con las ú
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [EMA recomienda Yorlivi para colangitis esclerosante primaria de gran conducto](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Colangitis esclerosante</span>
+
+<span class="news-basis">Relación: “Colangitis esclerosante” → indicación predicha «Colangitis esclerosante (sclerosing cholangitis)» (L5)</span>
+
+Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+---
 
 ### [Endocarditis: la infección que puede dañar el corazón - El Caribe](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVNtY1ZvRmZNekZmYzFCQzJnWTRPR1laNE0xUE9nem1XbUFQak5zS09nQnZqQmFpcVRrUzluZWlac1NVd1ltckwwNVQ3LW5sRTFVeExfeGswVktkSDlrLWdwb2tFbUFqRkdWWnZyS25Sam05S2tLYi1jVWM2MnZ1MzFNdkczcDVnc24zMDI5aHBhOGRxZ3N5VVZwTG4?oc=5)
 

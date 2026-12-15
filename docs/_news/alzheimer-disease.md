@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre alzheimer (alzheimer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre alzheimer (alzheimer disease). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre alzheimer (alzheimer disease). 7 noticias, 1 medicamentos relacionados."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre alzheimer (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre alzheimer (alzheimer disease)?">
-<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (7)
+
+### [Alzheimer, demencia y el misterio de la lucidez antes de la muerte - Noticias SIN](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2hCLXJ2WEdJZFEtS3Yyblp6X3RkMnltTmVINklJZlk1c1BXWEdSdDRBT3BWQktXSUloNWlmU1cwZjNSRkRrMDhxNEplWllwRFc5WXJlVkVXRy1tcjg4ekxPVEJwRUVGbXVWZkJMMm9YaEQ1bDJ2VkQxSUNZM1dXV2pmODE0OHZ6UVg2QUZYY1ZqSkExZXJiUm53Q0J4UXJOX0xzYUxtQzNCTk3SAbMBQVVfeXFMT01aQzZ1QzBHdFVTZ0QyWkNNUjhTcDNqUGw4eXhYeUk2eUNsZHdDQXV1ZEcyU3pkN1RxYzBVMV9xQXc4b21nUDFRQU9VenBSMFF0LWNaSDVtSml6aGJ3enRvQmtLcXRXN2xnYmQyVmZMMmcxaGpxZ0cwR3N4T1lNNVpmTXQxdUo0OVJOdW9wN2ZTY0h5VFBYWHJ0aTdtdElWRHd5c1R1bGI2QVUtb195X1RfRU0?oc=5)
+
+2026-12-14
+
+Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2hCLXJ2WEdJZFEtS3Yyblp6X3RkMnltTmVINklJZlk1c1BXWEdSdDRBT3BWQktXSUloNWlmU1cwZjNSRkRrMDhxNEplWllwRFc5WXJlVkVXRy1tcjg4ekxPVEJwRUVGbXVWZkJMMm9YaEQ1bDJ2VkQxSUNZM1dXV2pmODE0OHZ6UVg2QUZYY1ZqSkExZXJiUm53Q0J4UXJOX0xzYUxtQzNCTk3SAbMBQVVfeXFMT01aQzZ1QzBHdFVTZ0QyWkNNUjhTcDNqUGw4eXhYeUk2eUNsZHdDQXV1ZEcyU3pkN1RxYzBVMV9xQXc4b21nUDFRQU9VenBSMFF0LWNaSDVtSml6aGJ3enRvQmtLcXRXN2xnYmQyVmZMMmcxaGpxZ0cwR3N4T1lNNVpmTXQxdUo0OVJOdW9wN2ZTY0h5VFBYWHJ0aTdtdElWRHd5c1R1bGI2QVUtb195X1RfRU0?oc=5)
+
+---
+
+### [Resumen semanal: CervoMed informa resultados positivos de RESTORE y planea un ensayo para la demencia](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UT2N4dkpsclAyc1JieERmSFh2V2tZZUlYX0prcUdZX0gwMFNvYlZXd0RrbVBORHRqczBuX2R0YmpPd3hTekZrVUUyTHoxYVg4RUhnNHA0ek9uZnFaeHRQNWlIZ3pBTmZZYkpRbHlB?oc=5)
+
+2026-12-14
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UT2N4dkpsclAyc1JieERmSFh2V2tZZUlYX0prcUdZX0gwMFNvYlZXd0RrbVBORHRqczBuX2R0YmpPd3hTekZrVUUyTHoxYVg4RUhnNHA0ek9uZnFaeHRQNWlIZ3pBTmZZYkpRbHlB?oc=5)
+
+---
 
 ### [El medicamento contra el alzheimer que no financia España pero sí Alemania - Las Provincias](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEZMa2psSnNrb1cxZUFZUEc0WGR2c2dZYmpac2REX3Zval9aZmQ0c2VOMmZQNU9Cd2pmb3REZXhwMlZHNGQtQmduc2FrZDNob3dXZThXd01sS1VfdTZnTnpEZE0zNHRFMTdkSkd6R2l3ZHppUUgwUE5ERk5WMkxkMkVZYzR2UXpaMllDNU1qUzg1WDJoYUhqWVJkWENRVGVSbFdxd0s5dTNiU1k5bExEX2J2cE9ZY3A5MFJlVDdB0gHDAUFVX3lxTE9PeHpHRm9zTTBSZXFMMnFCbW4waEZ3SjU0UTZXQS1DYWVHczdEUG5LTnItU0E0N1NjSjhqcUk5MGpIcUV3Y1FoLU90QzFnRVdHV3BUZElOWUVSTEo0MXhhUDZyYlJDcmc3QnJBa1dQU3hRTGREYWJsZDZvejJQQWF5VGdYWlVUWFVXZ0otcWFlRWhXelZiRVhzRVBMeFpMWFVTUlhwZ1FUdEtPUzZKWDc1ZzJmSk1Iaml5bjFWUWVLYlFucw?oc=5)
 
 2026-12-10
 
 Fuente: [Las Provincias](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEZMa2psSnNrb1cxZUFZUEc0WGR2c2dZYmpac2REX3Zval9aZmQ0c2VOMmZQNU9Cd2pmb3REZXhwMlZHNGQtQmduc2FrZDNob3dXZThXd01sS1VfdTZnTnpEZE0zNHRFMTdkSkd6R2l3ZHppUUgwUE5ERk5WMkxkMkVZYzR2UXpaMllDNU1qUzg1WDJoYUhqWVJkWENRVGVSbFdxd0s5dTNiU1k5bExEX2J2cE9ZY3A5MFJlVDdB0gHDAUFVX3lxTE9PeHpHRm9zTTBSZXFMMnFCbW4waEZ3SjU0UTZXQS1DYWVHczdEUG5LTnItU0E0N1NjSjhqcUk5MGpIcUV3Y1FoLU90QzFnRVdHV3BUZElOWUVSTEo0MXhhUDZyYlJDcmc3QnJBa1dQU3hRTGREYWJsZDZvejJQQWF5VGdYWlVUWFVXZ0otcWFlRWhXelZiRVhzRVBMeFpMWFVTUlhwZ1FUdEtPUzZKWDc1ZzJmSk1Iaml5bjFWUWVLYlFucw?oc=5)
+
+---
+
+### [CervoMed presenta resultados positivos de un ensayo sobre el ictus y planea un estudio sobre la demencia con cuerpos de Lewy para 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
+
+2026-12-10
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
 
 ---
 

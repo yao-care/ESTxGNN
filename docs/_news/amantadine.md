@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amantadine. 4 indicaciones predichas."
 permalink: /news/amantadine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Amantadine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amantadine?">
-<strong>Amantadine</strong> tiene actualmente <strong>31 noticias</strong> y 4 indicaciones predichas.
+<strong>Amantadine</strong> tiene actualmente <strong>32 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina las indicaciones predichas por IA para Amantadine con las �
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (32)
 
 ### [Marie-Chantal y Pablo de Grecia, dos turistas en Sevilla: su plan informal durante su última visita a España](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVHFDM1VFRFpaYS05UnBPbzQyU2NxY1FfVno4MFhPQlYwRzNQWG9hYW1MYXpubmtMY0lSVUowRHd1d256V3pVekwzbEdqSDctNFp3M2gwZUYyZzFKY0Foc1hjMkZNUm5ybnFhTDM5bmtJbWxuWDVMRlRWZkRpQjY3TmpvU2FjZzBLQVJSUFdBZ3Z1clJvTnp2SjRQRXo?oc=5)
 
@@ -205,6 +205,16 @@ Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [gamavisión](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHJRc2Zjcm01MHdoUDU4bWRxZjJkYlVoSkhFZlI0Y20zcE9WZXMtVG1iYnhyR1BLUUsybmx0QXNnbjNtZng2SFBCY0xXeFlfUFVETjJubUgwdklhNDNDS2ZiQjg3QURzc195MXA3RGt1UUVITUVRc1dCODFnWTdMLWhUaDhtRk4wYUhaZU5zSDItZy04RC1mRWhkVkV3LWI0WGlTdmdnU0U3RUlqNnFVb3E1TFFLRVpwR2oxZ3h0Snl3X21tMnhF?oc=5)
+
+---
+
+### [Piden Plan de Choque para Armenia ante proliferación de habitantes de calle, consumo de drogas y delincuencia común - El Quindiano](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdUpSV0FBWnRLQzlZaUNFN3VJM0YtbnNBLUFrYkI0VGdxTVdQenlJb2I5YkExSktxdlFRMjJOZFVxUWI0LWlUcU1KYWFEWDBHYm1yWlJZNWRRMEt4anlGdlpqZlFVby1UU01UZ2N2VFlyem9XRW00aDhZUEpPNzFiMDNzdURod09VX2Y3cWRCdnR0ZEJWV1NsbDl5d2ROUXFtWHBDYmNHdlRoMk91Z1BrdU9WODZDR0ZaZFBWWUJRODg3N2pmY21jb0pyRjQyR1VnUmVZdnBMZEppM0JFUkd5MjFHWXg2VHpsQmc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [El Quindiano](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdUpSV0FBWnRLQzlZaUNFN3VJM0YtbnNBLUFrYkI0VGdxTVdQenlJb2I5YkExSktxdlFRMjJOZFVxUWI0LWlUcU1KYWFEWDBHYm1yWlJZNWRRMEt4anlGdlpqZlFVby1UU01UZ2N2VFlyem9XRW00aDhZUEpPNzFiMDNzdURod09VX2Y3cWRCdnR0ZEJWV1NsbDl5d2ROUXFtWHBDYmNHdlRoMk91Z1BrdU9WODZDR0ZaZFBWWUJRODg3N2pmY21jb0pyRjQyR1VnUmVZdnBMZEppM0JFUkd5MjFHWXg2VHpsQmc?oc=5)
 
 ---
 

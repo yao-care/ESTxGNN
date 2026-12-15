@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>8 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>10 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (10)
+
+### ['Antonio, con cáncer de próstata y metástasis, esperó diez meses y Moreno Bonilla sigue presumiendo: ¿De qué?' - El Independiente de Granada](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVFN5SWN6UkoyZGdLaVl4S2puZ2lWSG9Ya3Z3WG55M2VxaGJFYnJDOGVvS2RoZDAwNVRjTWxVUmRnWENkdV9pc080RFdfZUp6SDBJVy1HM25sa2R0a3YzNUdjZ0tzLWxXRnNDZ010N0xGS2JWeDEydk1wQ2xEbjBqelA2QkE5c19xMWJYc00wNlpQLUZOdkwwZDR3aTI0REpFYllUc0RrOHB6bHg3MUlaN3BJd2JXQl9GcDFMR2NhYmxJVUtEcU4xNmpEeGFSUURVMFFSUg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVFN5SWN6UkoyZGdLaVl4S2puZ2lWSG9Ya3Z3WG55M2VxaGJFYnJDOGVvS2RoZDAwNVRjTWxVUmRnWENkdV9pc080RFdfZUp6SDBJVy1HM25sa2R0a3YzNUdjZ0tzLWxXRnNDZ010N0xGS2JWeDEydk1wQ2xEbjBqelA2QkE5c19xMWJYc00wNlpQLUZOdkwwZDR3aTI0REpFYllUc0RrOHB6bHg3MUlaN3BJd2JXQl9GcDFMR2NhYmxJVUtEcU4xNmpEeGFSUURVMFFSUg?oc=5)
+
+---
 
 ### [La innovación terapéutica avanza en cáncer de mama precoz y leucemia mieloide crónica, pero persisten retos asistenciales](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
 
@@ -47,6 +57,17 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
+
+---
+
+### [Un biomarcador del cáncer de páncreas podría estar implicado en la expansión de la
+metástasis - IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1BITFF0dHlnRFVzSjVSTG04ZFZTS1NkWWtia3lJUU04MmpZbDFQWGxuUnJPNi14eUctWWdmelc2OEkzbjBMNU1pZEI0dnZ6R3pWemVqSklrYXZybXlzbF9qX3YxX0h6MTdWeWRISjZzS0NiM28tZFNpMUVpM0JwMURyM1VyVWxGTXdYMnA0eWNRUVZiMlotTlFKeGtCZFktalhaUWlWRFhzakwyWnFCQ3Q1M2ZQMENHSnfSAbQBQVVfeXFMT1RuUXg1MThhbm91bTY2dEY1b0E3dnJYVks2N2tOeXVZNTlqT24tekdybWMtdTBqLWc5MmhnTDl3QXpVY3U3T0xyWE4zTGlUMGV4Q09kTUxOaVRHUERQRWR6S0UzcnlyamEzaVp3NTdwb0p2NF9ISGQ1Zm1lS1NfZE5hUG5MNWpZbmRnd3lia2E1WVFqN3dxdjRqdncwd3gzMmdCZFNDVUZRanpNYWc0RlI1cDZq?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1BITFF0dHlnRFVzSjVSTG04ZFZTS1NkWWtia3lJUU04MmpZbDFQWGxuUnJPNi14eUctWWdmelc2OEkzbjBMNU1pZEI0dnZ6R3pWemVqSklrYXZybXlzbF9qX3YxX0h6MTdWeWRISjZzS0NiM28tZFNpMUVpM0JwMURyM1VyVWxGTXdYMnA0eWNRUVZiMlotTlFKeGtCZFktalhaUWlWRFhzakwyWnFCQ3Q1M2ZQMENHSnfSAbQBQVVfeXFMT1RuUXg1MThhbm91bTY2dEY1b0E3dnJYVks2N2tOeXVZNTlqT24tekdybWMtdTBqLWc5MmhnTDl3QXpVY3U3T0xyWE4zTGlUMGV4Q09kTUxOaVRHUERQRWR6S0UzcnlyamEzaVp3NTdwb0p2NF9ISGQ1Zm1lS1NfZE5hUG5MNWpZbmRnd3lia2E1WVFqN3dxdjRqdncwd3gzMmdCZFNDVUZRanpNYWc0RlI1cDZq?oc=5)
 
 ---
 

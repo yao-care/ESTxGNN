@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperiden. 10 indicaciones predichas."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Biperiden
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Biperiden?">
-<strong>Biperiden</strong> tiene actualmente <strong>45 noticias</strong> y 10 indicaciones predichas.
+<strong>Biperiden</strong> tiene actualmente <strong>47 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (47)
 
 ### [Marie-Chantal y Pablo de Grecia, dos turistas en Sevilla: su plan informal durante su última visita a España](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVHFDM1VFRFpaYS05UnBPbzQyU2NxY1FfVno4MFhPQlYwRzNQWG9hYW1MYXpubmtMY0lSVUowRHd1d256V3pVekwzbEdqSDctNFp3M2gwZUYyZzFKY0Foc1hjMkZNUm5ybnFhTDM5bmtJbWxuWDVMRlRWZkRpQjY3TmpvU2FjZzBLQVJSUFdBZ3Z1clJvTnp2SjRQRXo?oc=5)
 
@@ -184,6 +184,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQk13QXAyW
 
 ---
 
+### [CervoMed presenta resultados positivos de un ensayo sobre el ictus y planea un estudio sobre la demencia con cuerpos de Lewy para 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">demencia</span> <span class="news-indication-tag">demencia con cuerpos de Lewy</span>
+
+<span class="news-basis">Relación: “demencia con cuerpos de Lewy” → indicación predicha «Lewy body dementia» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
+
+---
+
 ### [El nuevo plan de estudios de Farmacia incorpora contenidos en genética, inmunología y farmacoeconomía](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFk1QzFHTmd2Zkdic29ZYV9nNWpsNWc5Ym1pSVAtOGtCNGdoMHNZQVBORVVHMkV5T0todUNoSHZ0SGwwMjFucTN3VmF3bnRHbFVqY2lHN0J2M3YxQkpZcGNNaHZ3Sk8tZTl0OEt1WlBtc3A3YU4yY1UzTXJVVEJObDlrZ0hZcWJhVGcyanhYY1JIMFBuaHVXUGVlZExWVDVRTkNUTWVUZ2ZNUXV4eF84TzlJWmZ5dw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">PLAN</span>
@@ -211,6 +221,16 @@ Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [gamavisión](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHJRc2Zjcm01MHdoUDU4bWRxZjJkYlVoSkhFZlI0Y20zcE9WZXMtVG1iYnhyR1BLUUsybmx0QXNnbjNtZng2SFBCY0xXeFlfUFVETjJubUgwdklhNDNDS2ZiQjg3QURzc195MXA3RGt1UUVITUVRc1dCODFnWTdMLWhUaDhtRk4wYUhaZU5zSDItZy04RC1mRWhkVkV3LWI0WGlTdmdnU0U3RUlqNnFVb3E1TFFLRVpwR2oxZ3h0Snl3X21tMnhF?oc=5)
+
+---
+
+### [Piden Plan de Choque para Armenia ante proliferación de habitantes de calle, consumo de drogas y delincuencia común - El Quindiano](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdUpSV0FBWnRLQzlZaUNFN3VJM0YtbnNBLUFrYkI0VGdxTVdQenlJb2I5YkExSktxdlFRMjJOZFVxUWI0LWlUcU1KYWFEWDBHYm1yWlJZNWRRMEt4anlGdlpqZlFVby1UU01UZ2N2VFlyem9XRW00aDhZUEpPNzFiMDNzdURod09VX2Y3cWRCdnR0ZEJWV1NsbDl5d2ROUXFtWHBDYmNHdlRoMk91Z1BrdU9WODZDR0ZaZFBWWUJRODg3N2pmY21jb0pyRjQyR1VnUmVZdnBMZEppM0JFUkd5MjFHWXg2VHpsQmc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [El Quindiano](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdUpSV0FBWnRLQzlZaUNFN3VJM0YtbnNBLUFrYkI0VGdxTVdQenlJb2I5YkExSktxdlFRMjJOZFVxUWI0LWlUcU1KYWFEWDBHYm1yWlJZNWRRMEt4anlGdlpqZlFVby1UU01UZ2N2VFlyem9XRW00aDhZUEpPNzFiMDNzdURod09VX2Y3cWRCdnR0ZEJWV1NsbDl5d2ROUXFtWHBDYmNHdlRoMk91Z1BrdU9WODZDR0ZaZFBWWUJRODg3N2pmY21jb0pyRjQyR1VnUmVZdnBMZEppM0JFUkd5MjFHWXg2VHpsQmc?oc=5)
 
 ---
 

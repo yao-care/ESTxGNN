@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre covid persistente (sequela of covid-19)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre covid persistente (sequela of covid-19). 2 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre covid persistente (sequela of covid-19). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre covid persistente (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre covid persistente (sequela of covid-19)?">
-<strong>covid persistente (sequela of covid-19)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
+<strong>covid persistente (sequela of covid-19)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Esta página reúne las últimas noticias de salud sobre «covid persistente» y
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (5)
+
+### [Resumen semanal: Riesgos para la patente y el precio de Wegovy y ensayo de los NIH sobre la COVID persistente](https://news.google.com/rss/articles/CBMibEFVX3lxTFB2M3RZVzU1X2JXWURRYnFPTEtoOFFPcjBnVHdBM0FPR3lVQ29ZQm9jYmMwcGg1Y21GWng3QjJaN3JGTUVwWk1oa2dQY3c0dHR6Wm9ZR2wtVExhZlNxUlBVaTZSSFl3ZzA3MEhJSg?oc=5)
+
+2026-12-14
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFB2M3RZVzU1X2JXWURRYnFPTEtoOFFPcjBnVHdBM0FPR3lVQ29ZQm9jYmMwcGg1Y21GWng3QjJaN3JGTUVwWk1oa2dQY3c0dHR6Wm9ZR2wtVExhZlNxUlBVaTZSSFl3ZzA3MEhJSg?oc=5)
+
+---
+
+### [El misterio de la covid persistente empieza a desvelarse - The New York Times](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOUc5NlN3T24tQUlSeDFXdl8wUVdldjBZU195X1ZVZ3I2U2V1VHFkUzFYaFg1b0hSY3Ixa0pmSnppVHZDaDhCU2hEdkhleVh3QlNiemxLX2hid1N1Rl9lU1lhZ1ZCVHVqUjFqMGtUZzRzNVRwYXJzQ3FVa0hqOHdPZWVFajBRUQ?oc=5)
+
+2026-12-12
+
+Fuente: [The New York Times](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOUc5NlN3T24tQUlSeDFXdl8wUVdldjBZU195X1ZVZ3I2U2V1VHFkUzFYaFg1b0hSY3Ixa0pmSnppVHZDaDhCU2hEdkhleVh3QlNiemxLX2hid1N1Rl9lU1lhZ1ZCVHVqUjFqMGtUZzRzNVRwYXJzQ3FVa0hqOHdPZWVFajBRUQ?oc=5)
+
+---
+
+### [Una profesora de Maristas de Málaga logra recuperar su incapacidad permanente por covid persistente y fibromialgia - El Español](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDljX3hiTEU5ODRjc3E0eGlncElMTzFjZUk4WVBUcjFGR25BN3FXZWJFdTBMN2pvcVJZZEJUZTJXWmt3U2VpRFdDaEpOTUYtcHlvOTd0ckp5OWpfckl1TDFuY21TWmJXdFRhUWUweTBQQVVuY0pfMHhZcU1UR3M3TmVKeFEyWHFUMWkyNlloOUZQRXRzTXNkSmRJbnVKTTFtMmNPQkNkNnQ0cldSRlJJeWNndlVqd1lOamk1YTF2UnJfdmpEcWk0MUtSZ2pyWnc4OThzOEdHUElMcjg1U181SlAxcVIxRXM3dFlDa0M4N1hFd0JUSjk3ZUUxVm5sbFhkTkVRZGkyMA?oc=5)
+
+2026-12-09
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDljX3hiTEU5ODRjc3E0eGlncElMTzFjZUk4WVBUcjFGR25BN3FXZWJFdTBMN2pvcVJZZEJUZTJXWmt3U2VpRFdDaEpOTUYtcHlvOTd0ckp5OWpfckl1TDFuY21TWmJXdFRhUWUweTBQQVVuY0pfMHhZcU1UR3M3TmVKeFEyWHFUMWkyNlloOUZQRXRzTXNkSmRJbnVKTTFtMmNPQkNkNnQ0cldSRlJJeWNndlVqd1lOamk1YTF2UnJfdmpEcWk0MUtSZ2pyWnc4OThzOEdHUElMcjg1U181SlAxcVIxRXM3dFlDa0M4N1hFd0JUSjk3ZUUxVm5sbFhkTkVRZGkyMA?oc=5)
+
+---
 
 ### [Una profesora de Maristas de Málaga logra recuperar su incapacidad permanente por covid persistente y fibromialgia - El Español](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDljX3hiTEU5ODRjc3E0eGlncElMTzFjZUk4WVBUcjFGR25BN3FXZWJFdTBMN2pvcVJZZEJUZTJXWmt3U2VpRFdDaEpOTUYtcHlvOTd0ckp5OWpfckl1TDFuY21TWmJXdFRhUWUweTBQQVVuY0pfMHhZcU1UR3M3TmVKeFEyWHFUMWkyNlloOUZQRXRzTXNkSmRJbnVKTTFtMmNPQkNkNnQ0cldSRlJJeWNndlVqd1lOamk1YTF2UnJfdmpEcWk0MUtSZ2pyWnc4OThzOEdHUElMcjg1U181SlAxcVIxRXM3dFlDa0M4N1hFd0JUSjk3ZUUxVm5sbFhkTkVRZGkyMNIBjAJBVV95cUxQejlhWnVTd25IX0xFSk1oX1ZOVmJrWXZCMTJqUVpIb3JUdldWTTNoU2UtaEtwejFfcnlQWU9IN2sxZ3Y3TE9mcHBHVFFYcGpEM19ROTBRTEpPbDc1M2hxaXB6clVFS204enBvWFlZdi0xd2lneGk3bDR1TFFOZ1ZSYk9oc01Lc21ianZnQmJqSjlTZi1oLXMzOVVYMHBIRHlEYk1fS2tTOWtvVVN0aWRZSG5GX1B6M3d5aEJZc2hGVFo1bE11QldIRWhybURnbFBwZVZsQ0JYbGdHcjhoQTFwTTcxZTJLbWxocWk5a01RN3NRdmxtZkx0Tk94aHQzU2hjbnFOYm9oc0ZzdW1X?oc=5)
 

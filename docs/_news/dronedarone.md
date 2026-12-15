@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronedarone. 9 indicaciones predichas."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronedarone?">
-<strong>Dronedarone</strong> tiene actualmente <strong>37 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronedarone</strong> tiene actualmente <strong>40 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (37)
+## Noticias relacionadas (40)
+
+### [Los nuevos medicamentos genéricos para prevenir el ictus pueden ahorrar 200 millones anuales al sistema sanitario - El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUxpSUN5U2poeHUxQUdoRTdwRWpyaUQ5NHVZSC0wZ2FzQnltUFpHMVZnTHNLN2R0WThtRThFY0dRT3ZoRDhDdm9tUDF3V0FiRkF3RnozRHBNeGdnUnFicXBLMWpNd3dHMnVoMTZMcGxBRkpTd3FsRklxQlRYemNXQ0x3TThtUGpIZldZNkg1MnRpVWY0bEp1N1pxVU9BcXVkUl9qdUtaeEtkQ01nTU9pUHEtVUdiaHloTkI5TG4xcFMzNUNl0gHEAUFVX3lxTE9MYzhQZWRYOTd3bFQ5TjFlZEtBdlp0RjBraVViS0doZlhYdnNkN2lUTXhlSDBidlZGbnMtUk42c3R0UklrOXgxTW9FME9uY1JfU2FqRXl2ZzFFbWhJVHFHTnVlamxXdjN6cmh1Sk85eEhnWThldGRFLUQtUFktSV84Wi1ieHU0T3hlbDlXMkMzUEJuUnZtZm95WklPN3RPRWVYdWgtd3JEMHB2NmJ4cXFCZWttamFZT2I3d2E5T09MRER3dGE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L4)</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUxpSUN5U2poeHUxQUdoRTdwRWpyaUQ5NHVZSC0wZ2FzQnltUFpHMVZnTHNLN2R0WThtRThFY0dRT3ZoRDhDdm9tUDF3V0FiRkF3RnozRHBNeGdnUnFicXBLMWpNd3dHMnVoMTZMcGxBRkpTd3FsRklxQlRYemNXQ0x3TThtUGpIZldZNkg1MnRpVWY0bEp1N1pxVU9BcXVkUl9qdUtaeEtkQ01nTU9pUHEtVUdiaHloTkI5TG4xcFMzNUNl0gHEAUFVX3lxTE9MYzhQZWRYOTd3bFQ5TjFlZEtBdlp0RjBraVViS0doZlhYdnNkN2lUTXhlSDBidlZGbnMtUk42c3R0UklrOXgxTW9FME9uY1JfU2FqRXl2ZzFFbWhJVHFHTnVlamxXdjN6cmh1Sk85eEhnWThldGRFLUQtUFktSV84Wi1ieHU0T3hlbDlXMkMzUEJuUnZtZm95WklPN3RPRWVYdWgtd3JEMHB2NmJ4cXFCZWttamFZT2I3d2E5T09MRER3dGE?oc=5)
+
+---
 
 ### [Al Leong ha muerto a los 74 años / El actor de «Die Hard» sufrió complicaciones tras un ictus](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNl9JckU0VG1iYUZyNUZMSHl0LWtZZEtvUDlaM2NBMVFiM3JvWGtmSjNVbGw0aGJ0R3JoOXhFY1V4bWk1Nl9sME9hSlVMU1p4UUFQRFdPWE11NmlQS3Vrc0tVdEJVMmxyanZOZjN3RXFNakFuNWJKSXNGckxfQ0F1MmowaUdLcVV0UlFDUW1oVF9Dd244UWRoQQ?oc=5)
 
@@ -120,6 +130,26 @@ Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdU
 <span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L4)</span>
 
 Fuente: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUjFrYko3MnlNLS1BV1ZfZmg1dTN6NnYyblQ3WXNldHh1aC1WY3Ziakl0VS1RRnVzemJVSDZUeWdRRzVacVE1akhxdjNoQ19rcDBsVlZJaHRWUTZEV29naWZLLUV4WTV0LTV5MTQ0OTRDd3Z5anJkX0ttalNhVWJ0c3FMM3VyLThrZWdDVHRFNUZ5Q0xvMF8zNHZVNUJHSjFiZTNZR2VDeHRUMTJXUHMtUzRmVzVsNTNsaVY4eXFB?oc=5)
+
+---
+
+### [CervoMed presenta resultados positivos de un ensayo sobre el ictus y planea un estudio sobre la demencia con cuerpos de Lewy para 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">demencia</span> <span class="news-indication-tag">demencia con cuerpos de Lewy</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L4)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
+
+---
+
+### [CervoMed anuncia resultados positivos de ensayo de recuperación tras ictus - Investing.com España](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaktiOWR2akNIM0Exd0ZVU1htM0U2VEZ3VnZueVYtLUYtdUlKb21kODBjQUlsM0RMQy1CR2FCQ3FYRG1IWEZUT191T1FMZ1dZLU96LVc4QjcwSklUeU52UkhwYU4yU2loNGtoMFp2VnR0d290RURURzFjeXhrN09EaU8xOG5JczJKb3hfM1ZlWl9OTE4xaDRjcFRBV0hWSDVzWjJPUHI3cDJjYTJxWXN0S1NORVJiLVBickI1d3Q5LVBtYUo3MWhyRHpR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L4)</span>
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaktiOWR2akNIM0Exd0ZVU1htM0U2VEZ3VnZueVYtLUYtdUlKb21kODBjQUlsM0RMQy1CR2FCQ3FYRG1IWEZUT191T1FMZ1dZLU96LVc4QjcwSklUeU52UkhwYU4yU2loNGtoMFp2VnR0d290RURURzFjeXhrN09EaU8xOG5JczJKb3hfM1ZlWl9OTE4xaDRjcFRBV0hWSDVzWjJPUHI3cDJjYTJxWXN0S1NORVJiLVBickI1d3Q5LVBtYUo3MWhyRHpR?oc=5)
 
 ---
 

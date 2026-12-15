@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de riñón (renal carcinoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de riñón (renal carcinoma). 3 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de riñón (renal carcinoma). 6 noticias, 2 medicamentos relacionados."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre cáncer de riñón (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de riñón (renal carcinoma)?">
-<strong>cáncer de riñón (renal carcinoma)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
+<strong>cáncer de riñón (renal carcinoma)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de riñón» 
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (6)
+
+### [Una herramienta de IA detecta todos los casos confirmados de cáncer de riñón en un ensayo clínico real de detección en Reino Unido - Gaceta Médica](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdEtoYjJtMHNMX2hKWnlOV2NvdFBKV0plSlVobHY0aFdpN3BlYmpfVmlLZGtIMFRoNnJYLWZzM0UteVNBUUZXVGt6ZktlQWJIeGl1ZklITE42cnFTZmVWZFlpbDhINnJsRElsbFdhQ3dxcGlyblBfbU83a3pndXk1VFI2VjNYS1ZFcG4tclF4TGQ5UXBKSlBmLVYwOEtUYVlSNV9qQ3I3dmc0YmhKb19OSHVnT2pjY183RXFiVjVRV21tcW1nYnc?oc=5)
+
+2026-12-14
+
+Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdEtoYjJtMHNMX2hKWnlOV2NvdFBKV0plSlVobHY0aFdpN3BlYmpfVmlLZGtIMFRoNnJYLWZzM0UteVNBUUZXVGt6ZktlQWJIeGl1ZklITE42cnFTZmVWZFlpbDhINnJsRElsbFdhQ3dxcGlyblBfbU83a3pndXk1VFI2VjNYS1ZFcG4tclF4TGQ5UXBKSlBmLVYwOEtUYVlSNV9qQ3I3dmc0YmhKb19OSHVnT2pjY183RXFiVjVRV21tcW1nYnc?oc=5)
+
+---
+
+### [Investigación: Una nueva herramienta de IA ayuda a detectar el cáncer de riñón mediante tomografías computarizadas.](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1JxS21oVE9ZcXRydHdZVWJacXVkRU5jRXNTOTZ1UDdDNVhRdS1QN0pKOGZlekRpa1FETnFwU0JyX002RFNVcEZTeGtxb2Z5V2gxSTBvcTZkUC15TGZWS0FjS0h5elVhTENMRU1ZS3c5Slc2aFlHTEt1eW1rZ2hYbTdoQnZRMEw2WVowNzBFMnpwaEpfc2VRMlUtVHJ0dw?oc=5)
+
+2026-12-14
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1JxS21oVE9ZcXRydHdZVWJacXVkRU5jRXNTOTZ1UDdDNVhRdS1QN0pKOGZlekRpa1FETnFwU0JyX002RFNVcEZTeGtxb2Z5V2gxSTBvcTZkUC15TGZWS0FjS0h5elVhTENMRU1ZS3c5Slc2aFlHTEt1eW1rZ2hYbTdoQnZRMEw2WVowNzBFMnpwaEpfc2VRMlUtVHJ0dw?oc=5)
+
+---
+
+### [IA detecta 13 casos de cáncer de riñón en 4000 participantes asintomáticos](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFphQzhjNVFBWkQ3NWRkU19aenhxbUhiWlNFYjktc19FNGthbmJIT0hPcUdfSDJKNlRKWUJ1c0Q0MFpUTVdTdjdaVG9BX0U3WjYzb2dJTTByU1Npa2ZvZ2hMVDF6Vy15cGZwU2FKVktkWlBQaVRCY0pURVdMXzlvbU4tNHZ4OUlyajlQN3dpRVJYX0RPUlByeGVUb2tPVDBJVjNkMXQ4bjFPdTBiY3c?oc=5)
+
+2026-12-09
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFphQzhjNVFBWkQ3NWRkU19aenhxbUhiWlNFYjktc19FNGthbmJIT0hPcUdfSDJKNlRKWUJ1c0Q0MFpUTVdTdjdaVG9BX0U3WjYzb2dJTTByU1Npa2ZvZ2hMVDF6Vy15cGZwU2FKVktkWlBQaVRCY0pURVdMXzlvbU4tNHZ4OUlyajlQN3dpRVJYX0RPUlByeGVUb2tPVDBJVjNkMXQ4bjFPdTBiY3c?oc=5)
+
+---
 
 ### [Una IA consigue detectar todos los casos de cáncer de riñón en un estudio con casi 4.000 personas - La Razón](https://news.google.com/rss/articles/CBMihwJBVV95cUxNRkZaNVlYZTRWODhTQmREZ25tVDl5OEptZEJaLW9KSUhFZXJOUmNQOWx2eEE3Q2xCazBDVlZ3Ql9OUEszSDNXRy1YNVZwaFVvU2hDeHBSeGNEakZiNkJmeWtjaVJiUzRtWGJSX0ZiRGpLdmdEQktkcVg5di1tWHRMR21nY0dGc2hveHNja19OVWQtVXBiOXFXaTc2YXRkdk9DcHlwMzY3N1d6TEZUVjdQZjdHZm93T0cwT01NOVZKTnJ3eEtPWm0wQXV5VkR1a2FSZDBOT1FxVkRSb2hKaWxYZHpiU2g1MThKQVo0SVl6U1YycTFyMWdDN0FyLVV1MlZLbEl3Qm5CVQ?oc=5)
 

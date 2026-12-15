@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Brotizolam. 5 indicaciones predichas."
 permalink: /news/brotizolam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Brotizolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Brotizolam?">
-<strong>Brotizolam</strong> tiene actualmente <strong>44 noticias</strong> y 5 indicaciones predichas.
+<strong>Brotizolam</strong> tiene actualmente <strong>45 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Brotizolam con las �
 <p><a href="{{ '/drugs/brotizolam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (44)
+## Noticias relacionadas (45)
 
 ### [Quince minutos de mindfulness: la app con 'sello médico' que reduce un 30% la ansiedad entre los MIR - Redacción Médica](https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0xKNmxtX1gzTGFYd3NuLVlZVDI4cEI0cUtlRVlfZDVGbUNDOXZRb1JwRENoY2lJQ0UwNnJIbmhuX1BoMlVsUmI5WWdCY1NRb3htUlpMTTg1am91MWhoZmFEMjUxcmNKajlVMlRmX19oalZROGtBVktmUnREMllOY1FORmV0WUZyOGFEanFQQzJ5SGFXY0xsZndETHlVUnlWZmhuOUFBam5XMlZ2YmM5VEVpYzZRTmNlVTIwXy0yVHM1bXZpRkxTMF9LNDhncGdNMHF1SGpJSC1fS0gzRDBWU1dVZkZkV2xudk10cVNhaXktWWpGenFfQ3k2MkFsZWkzUlHSAYcCQVVfeXFMTjFVMExPdTc4bE9rQzZidXdSVzlLNkdOWDlqemVRUFBia1A4LWhSbGxUSTJ5NnVHenhDc2FLSzBia0gyS0xucVZPcU93S3RsNFREOERMYU9sRGxjTVBFTVlpRHVjMHY1MWM0WUhJdUFadWJvWG00WEhLajAxVHhPUWZfMzBOcDl1UGdWS29xS0NrdUxQXzd2TUpNUVZGaENyXzNoOTN2R0N0U2tDSGl3bnVsNHg2aUpPeFYyUkhHNlNodVhfazA3Yks4WjdGOFpnc3JaVVh4dFA0SWt1TjM4b3BxLTdVaWR0RlQ5VjdIUm9OWnJlVkFIZ1prV3NoVGVjalIyQV9NSVE?oc=5)
 
@@ -146,6 +146,16 @@ Fuente: [El Diario Vasco](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Deia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMNIBpwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMA?oc=5)
+
+---
+
+### [JAVIER VÁSQUEZ Y SU “DELIRIUM TREMENS”](https://news.google.com/rss/articles/CBMie0FVX3lxTE8zeVNoMWF2cExXZGMyTUdISWxmRHhLV1UxeV8xdHljQnV1bzFaRWFYR3RXbENqWWVYRFg1c0g1TUswMFRaLV9URXB0enhhQ2NBN0Iwd01kdlpmamZ1RFpxTWlRandreF9nd2hxUnBsanBYeVZ6VlJwblhYUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">delirium tremens</span>
+
+<span class="news-basis">Relación: “delirium tremens” → indicación predicha «delirio por abstinencia de alcohol (alcohol withdrawal delirium)» (L5)</span>
+
+Fuente: [ProyContra](https://news.google.com/rss/articles/CBMie0FVX3lxTE8zeVNoMWF2cExXZGMyTUdISWxmRHhLV1UxeV8xdHljQnV1bzFaRWFYR3RXbENqWWVYRFg1c0g1TUswMFRaLV9URXB0enhhQ2NBN0Iwd01kdlpmamZ1RFpxTWlRandreF9nd2hxUnBsanBYeVZ6VlJwblhYUQ?oc=5)
 
 ---
 

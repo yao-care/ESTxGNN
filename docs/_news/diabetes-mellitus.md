@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 29 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 30 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>29 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>30 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (30)
+
+### [Un medicamento común para la diabetes reduce la inflamación cardíaca en solo dos semanas - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUtVdWRLRHY1Wng4VFNlX2hWZ0tSNlBYcHNTT0VpcE9IRWpSeUJpdmhSeEY2RlRiZ1E4U0FqSXNmT1k0a1hndUNUNFBsTjRXSUZVdHJGbHRmRTZobTJTZ3NrbnpOYXhPcGpYak1ZeW8xQ2RkS0lQbEhiWVFqR2FVMExiSUNIVFNWdmRjemFRMGt0b191R0JsRG95SUJZMnZxbzlzM2lWbmpXb1g0NG96aC04ZjhVQmZZLVVOY21FVGFiRklVZ2wyZC1sMWt1VzNF0gHWAUFVX3lxTE8yTzN0Q1NZV09ia3I1V2JQMTFqR21SRVV1QzNmc2E4WXFjbGdjYldsUC0zX3VaUDljTVVUUmVWLThUSGgzY0xIeVctNkhNbmtPV00wR2xSNDRYWUNXZXZCbG9zZFN2VTdwSXNvdkpCSmJGdU1rR290SnRkMlI5aWZiQUJkaDl0MHBZbXlGTnpIa0trNDRwMmhfQmVDVEZPaXdQZ1ZJdTdyU3d2dGU5a3hjYmJBYTFPWkRnTU9JZ2cxbUI5R1BLT1ZrdXVwZ09BSkd2X3EwVXc?oc=5)
+
+2026-12-14
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUtVdWRLRHY1Wng4VFNlX2hWZ0tSNlBYcHNTT0VpcE9IRWpSeUJpdmhSeEY2RlRiZ1E4U0FqSXNmT1k0a1hndUNUNFBsTjRXSUZVdHJGbHRmRTZobTJTZ3NrbnpOYXhPcGpYak1ZeW8xQ2RkS0lQbEhiWVFqR2FVMExiSUNIVFNWdmRjemFRMGt0b191R0JsRG95SUJZMnZxbzlzM2lWbmpXb1g0NG96aC04ZjhVQmZZLVVOY21FVGFiRklVZ2wyZC1sMWt1VzNF0gHWAUFVX3lxTE8yTzN0Q1NZV09ia3I1V2JQMTFqR21SRVV1QzNmc2E4WXFjbGdjYldsUC0zX3VaUDljTVVUUmVWLThUSGgzY0xIeVctNkhNbmtPV00wR2xSNDRYWUNXZXZCbG9zZFN2VTdwSXNvdkpCSmJGdU1rR290SnRkMlI5aWZiQUJkaDl0MHBZbXlGTnpIa0trNDRwMmhfQmVDVEZPaXdQZ1ZJdTdyU3d2dGU5a3hjYmJBYTFPWkRnTU9JZ2cxbUI5R1BLT1ZrdXVwZ09BSkd2X3EwVXc?oc=5)
+
+---
 
 ### [Alliana propone aplicar IVA del 5% a medicamentos contra la diabetes y la obesidad – Agenda Paraguay](https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tXzZDNUNQcTdTd0loRjFyRUZKbGtiMzlFZXl6OUltdzRPWHJJdk5renV3d1gyRzZmcXBN?oc=5)
 

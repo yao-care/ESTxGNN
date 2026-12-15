@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Desvenlafaxine. 8 indicaciones predichas."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Desvenlafaxine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>16 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>17 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
 
 ### [Investigación revela la relación del acoso escolar con la ansiedad y la depresión - El Diario de Madryn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3JzaElLblhsWU5lMFNXakZzTENSUUQzNURmY0hqbFpyOHNzaXUtNHcwRVFXSTdYRkV2T05DYTlVNHBVcGYzTFl6LUxQZUIxTTZtczJoTE1qU19sVFJGUE9XSTRWQU5lbjhhZ09COWJOSWNGSFZsMDdZd19QT0ZYcmlqa0hvaVIzSEpHT01xajVvRHJGMFdEU3N3dktmbjdaQmFqb1VUamVzc0hLalBkRW5JMHNqMHF5cFE?oc=5)
 
@@ -69,6 +69,16 @@ Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Rb1ZDRVN
 <span class="news-basis">Relación: “depresión” → indicación original</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
+
+---
+
+### [¿Es normal sentirse solo en las fiestas? 5 señales para identificar la depresión estacional - El Informador](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTU03YURVVTJQVlRCVko5VjBRWjZPaWdnQ3Y3cXJTZ0VGZHBSdnJlV0hiV0RRUzdNLVNWbmZOMi1XUW50SFFEVnNKUV9xNWdIQmFDWXRTcV85ek00cUthUXNjSDF5OV9ESUVUZmxQR2pzdF94Y2FIWldVc0FZMzRlTzVXOEhfT2VvT0xiUE1wZU5aQWFlV09ydlhvUjZzRXQzRmNqalFFbEtkY3Qxd0VnVm5Ga25uclNZYnk1aHlnYWRiM3J0VlFQajVPRkdWR3RNNzBpdVI2VkHSAd4BQVVfeXFMT3RkZzgwY2VQaEg2TDdOYk1QZURORG1KZGEwaklKSmwtTjRha3Rpb25naU80emJBY1NBN2MyTmRQekg2QWEwZnc5c0hkcGdVUTFfdlV4UlRpUGhVUEplRE5MSTZlVVctRmM0d0xNaURzR0JYc1BKTzNIdWVKZE1wX2ZEU0tMVk5tb0JTbnJ1SnBzUDljSVZQV2NpSU9OUmVncnpzN1lZR3JPX3d5VHV4UW4weHBvdF9TS1lNTWlEMl9fdHRheEhTY0ttRlpaa0pkYVB4ekdXZGZudlFEcGh3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [El Informador](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTU03YURVVTJQVlRCVko5VjBRWjZPaWdnQ3Y3cXJTZ0VGZHBSdnJlV0hiV0RRUzdNLVNWbmZOMi1XUW50SFFEVnNKUV9xNWdIQmFDWXRTcV85ek00cUthUXNjSDF5OV9ESUVUZmxQR2pzdF94Y2FIWldVc0FZMzRlTzVXOEhfT2VvT0xiUE1wZU5aQWFlV09ydlhvUjZzRXQzRmNqalFFbEtkY3Qxd0VnVm5Ga25uclNZYnk1aHlnYWRiM3J0VlFQajVPRkdWR3RNNzBpdVI2VkHSAd4BQVVfeXFMT3RkZzgwY2VQaEg2TDdOYk1QZURORG1KZGEwaklKSmwtTjRha3Rpb25naU80emJBY1NBN2MyTmRQekg2QWEwZnc5c0hkcGdVUTFfdlV4UlRpUGhVUEplRE5MSTZlVVctRmM0d0xNaURzR0JYc1BKTzNIdWVKZE1wX2ZEU0tMVk5tb0JTbnJ1SnBzUDljSVZQV2NpSU9OUmVncnpzN1lZR3JPX3d5VHV4UW4weHBvdF9TS1lNTWlEMl9fdHRheEhTY0ttRlpaa0pkYVB4ekdXZGZudlFEcGh3?oc=5)
 
 ---
 
