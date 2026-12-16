@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobazam. 10 indicaciones predichas."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobazam?">
-<strong>Clobazam</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobazam</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Clobazam con las úl
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [La Facultad de Medicina presenta el proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas - Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5) · [Universidad de Granada](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUdrdlFMLVVtWWY0SXBFcFk2YlpKMGIyRzF4YmJ3SE9tQzhsM0lBWkFibG92Q29udlotMG9wMEVvdTRNdVY0SHZjZjFUSERCZHNsUVhYS0ZhbWhtQWx1VENWVFFQZVJXbFZneXozMjM4MS1QcW5ETVBWQ0FuOFhQZndiVDFfRGk2cmJB?oc=5)
+
+---
+
+### [La UGR presenta el proyecto REGISPI para mejorar la investigación y la atención del síndrome de piernas inquietas - Granada es Noticia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlNQam5vd3AzOVhVQ1Rkb2FuaUZzQnNsNDNBUmYxQ0oyeU9aMGpxUkc5a01xVzN5SDFYQmVscENpeXQ0OF96ZElBRUpUbnd4eXpCZTFzSGRfdF92MlZaczdnekJDelgweU9oRUF2R3RNNTNqZ0pSSTNuNF9iejZvZVkxakpwQlk2ZERSMXNWclptU0xKRDVUWTNNd0R2RGZRRmdOc0VVeU5ZLWZSdkRFb2w1MU4wU1pMeFpMd3g2Y0ZMZFoxU01VVk15V0hUcEdUa3RZczN6bHpnTG5ydmN6NlJBX2JGX2xGanhOa2wyUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Granada es Noticia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlNQam5vd3AzOVhVQ1Rkb2FuaUZzQnNsNDNBUmYxQ0oyeU9aMGpxUkc5a01xVzN5SDFYQmVscENpeXQ0OF96ZElBRUpUbnd4eXpCZTFzSGRfdF92MlZaczdnekJDelgweU9oRUF2R3RNNTNqZ0pSSTNuNF9iejZvZVkxakpwQlk2ZERSMXNWclptU0xKRDVUWTNNd0R2RGZRRmdOc0VVeU5ZLWZSdkRFb2w1MU4wU1pMeFpMd3g2Y0ZMZFoxU01VVk15V0hUcEdUa3RZczN6bHpnTG5ydmN6NlJBX2JGX2xGanhOa2wyUQ?oc=5)
+
+---
 
 ### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ansiedad (anxiety)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ansiedad (anxiety). 45 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre ansiedad (anxiety). 46 noticias, 4 medicamentos relacionados."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre ansiedad (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ansiedad (anxiety)?">
-<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>45 noticias</strong> y 4 medicamentos relacionados.
+<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>46 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «ansiedad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (46)
+
+### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
+
+2026-12-15
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
+
+---
 
 ### [Quince minutos de mindfulness: la app con 'sello médico' que reduce un 30% la ansiedad entre los MIR - Redacción Médica](https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0xKNmxtX1gzTGFYd3NuLVlZVDI4cEI0cUtlRVlfZDVGbUNDOXZRb1JwRENoY2lJQ0UwNnJIbmhuX1BoMlVsUmI5WWdCY1NRb3htUlpMTTg1am91MWhoZmFEMjUxcmNKajlVMlRmX19oalZROGtBVktmUnREMllOY1FORmV0WUZyOGFEanFQQzJ5SGFXY0xsZndETHlVUnlWZmhuOUFBam5XMlZ2YmM5VEVpYzZRTmNlVTIwXy0yVHM1bXZpRkxTMF9LNDhncGdNMHF1SGpJSC1fS0gzRDBWU1dVZkZkV2xudk10cVNhaXktWWpGenFfQ3k2MkFsZWkzUlHSAYcCQVVfeXFMTjFVMExPdTc4bE9rQzZidXdSVzlLNkdOWDlqemVRUFBia1A4LWhSbGxUSTJ5NnVHenhDc2FLSzBia0gyS0xucVZPcU93S3RsNFREOERMYU9sRGxjTVBFTVlpRHVjMHY1MWM0WUhJdUFadWJvWG00WEhLajAxVHhPUWZfMzBOcDl1UGdWS29xS0NrdUxQXzd2TUpNUVZGaENyXzNoOTN2R0N0U2tDSGl3bnVsNHg2aUpPeFYyUkhHNlNodVhfazA3Yks4WjdGOFpnc3JaVVh4dFA0SWt1TjM4b3BxLTdVaWR0RlQ5VjdIUm9OWnJlVkFIZ1prV3NoVGVjalIyQV9NSVE?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 32 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 33 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>32 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>33 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (33)
 
 ### [La FDA aprueba Foundayo contra la diabetes tipo 2: una 2ª opción oral de GLP-1](https://news.google.com/rss/articles/CBMiugFBVV95cUxPam5VUXo4Z2JjeENKb240eHFFcFNGSXFZc0o5aGtsWFFEN20yNmZudlE1bkxLNzBvTW9jbEhWTGFnTVpVUnRISWhHN2xvampPMHFQZkZSeXR3eWhoZ1hUaEhJVUdjWkpObE44ZHRWdFEzLWpFd1dweUFMcjNjTWRjd09pTEtGcGt6Vkp5ZHVLUGNlQ0hWNmpwMnBja01aTXROZnk4ZVkydlY2aVlNRUo0WnNtM1BsaGxUZ1HSAdQBQVVfeXFMUFFUVWlJeFZ3bTA5aTZadUtUNGF1RDdKODRKVnpMbjdORWowcU9pOE9HZ1FZTUFfRDgzS0pyMnR4S3BGelk5ZkI0YVZmSWtSaHZOcFBySHZ3RTJCVGtHQXlfdDY4OXVaQ1dSVEpldHl6TjF2MzNDZWVTNnMxSV9sajFJZ29hclRXOFpOZEEzNXk1R0VLRUV6Q0tWMW02NVpjTjRHdHU5cTRwWk8xdDFuR2FxYzA1dkYydUw4VUcxenR3OE5tNlRkQTNOeGs1UmdHaDhBWUY?oc=5)
 
@@ -61,6 +61,14 @@ Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0AFBVV95cU
 2026-12-13
 
 Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tXzZDNUNQcTdTd0loRjFyRUZKbGtiMzlFZXl6OUltdzRPWHJJdk5renV3d1gyRzZmcXBN?oc=5)
+
+---
+
+### [Conocer y controlar la diabetes es la mejor forma de prevenir sus complicaciones - Periódico Digital Centroamericano y del Caribe](https://news.google.com/rss/articles/CBMizAFBVV95cUxPd0w0VFhVRjl2Q1NfdzZJS0JCWFhkZWc3aklvSFd1eTBPaVRMckl4UDIybllSUUxUVzFRVGJMemRVeWFyMXUwZnVIajNqVWlyekhkbncyRlR4T2NFcE0xalB3aWhfV3Q4X3VXcmZMNTNrWHQzbUtLM2dtY202NFVMbzJ0MEkyX09NMVh5QkJSY1hVSnltRzJmSHZ3d2lhQXRLakdEdVRQdWZKTDVhT1hmU3ozNG9pWVNoaFlWYzlibWFkNElxNEhZRi1jdHo?oc=5)
+
+2026-12-13
+
+Fuente: [Periódico Digital Centroamericano y del Caribe](https://news.google.com/rss/articles/CBMizAFBVV95cUxPd0w0VFhVRjl2Q1NfdzZJS0JCWFhkZWc3aklvSFd1eTBPaVRMckl4UDIybllSUUxUVzFRVGJMemRVeWFyMXUwZnVIajNqVWlyekhkbncyRlR4T2NFcE0xalB3aWhfV3Q4X3VXcmZMNTNrWHQzbUtLM2dtY202NFVMbzJ0MEkyX09NMVh5QkJSY1hVSnltRzJmSHZ3d2lhQXRLakdEdVRQdWZKTDVhT1hmU3ozNG9pWVNoaFlWYzlibWFkNElxNEhZRi1jdHo?oc=5)
 
 ---
 

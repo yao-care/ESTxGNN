@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre TRAPS (autosomal dominant familial periodic fever)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre TRAPS (autosomal dominant familial periodic fever). 1 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre TRAPS (autosomal dominant familial periodic fever). 2 noticias, 1 medicamentos relacionados."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre TRAPS (autosomal dominant familial periodic fever)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «TRAPS» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [India mobilises air force, rescue teams after mine blast traps 40 workers](https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnlZMTZ5aV9VMlVKb0RqM0haekNmVjRWVmpCWmw1ai1hUUJfbmxCMVVjanA1YTlTRGs5WThpSEJJUFRxRDF0OVVkazdQSjVRbGdHdHRJeXU0OWVtVE5TSWcwNEk4TzlVUm94RkJmNUNMQUNfRHRPMjdDdTR0U2ZQcjRpeHByUENhMmhhcnEyWko2MVJzcGo0ZWFOY1RhQ0NCLXV3YWpraWw0TGVURkZhU19Ec3NXNVhCaVpTaHM0UVVlaFFFWFY3bFowRXBzYmNpVXRJNE9rSHg?oc=5)
+
+2026-12-14
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnlZMTZ5aV9VMlVKb0RqM0haekNmVjRWVmpCWmw1ai1hUUJfbmxCMVVjanA1YTlTRGs5WThpSEJJUFRxRDF0OVVkazdQSjVRbGdHdHRJeXU0OWVtVE5TSWcwNEk4TzlVUm94RkJmNUNMQUNfRHRPMjdDdTR0U2ZQcjRpeHByUENhMmhhcnEyWko2MVJzcGo0ZWFOY1RhQ0NCLXV3YWpraWw0TGVURkZhU19Ec3NXNVhCaVpTaHM0UVVlaFFFWFY3bFowRXBzYmNpVXRJNE9rSHg?oc=5)
+
+---
 
 ### [Tráilers de la película Saw VII 3D (2010) - Saw 3D: The Traps Come Alive | Kinoafisha](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GcmplNzFmcGRWNFMxMVppa3B1V0t0MVJLZ1ZkbG1PSkNOSy1iVFYwSWh3MFgyVE1IdUhXM3ZuZXBFbmRPMF9VNzdfb3BNS2VfejBLUkR4aWFpUmpzWUJfT1pn?oc=5)
 

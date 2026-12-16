@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Raltitrexed. 10 indicaciones predichas."
 permalink: /news/raltitrexed/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Raltitrexed
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Raltitrexed?">
-<strong>Raltitrexed</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Raltitrexed</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Raltitrexed con las 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Rigel Pharmaceuticals elige una dosis de 500 mg de R289 dos veces al día y planea ensayos para 2027 en pacientes con síndrome mielodisplásico de menor riesgo](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mVGgtWXQ0QzBTVjRXZ05NT283Q2hBY01Ma3NhY0duUzdFdHl2MWYtZWZ3blFraS1Sem5SU2FzZ3EtcjJnN0pXaHB1WWFKNmhpTXFrbVRXUlBNeXg3U25HcG5rblhZQklURUhWTlh3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Síndrome mielodisplásico</span>
+
+<span class="news-basis">Relación: “Síndrome mielodisplásico” → indicación predicha «Síndrome mielodisplásico (myelodysplastic syndrome)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mVGgtWXQ0QzBTVjRXZ05NT283Q2hBY01Ma3NhY0duUzdFdHl2MWYtZWZ3blFraS1Sem5SU2FzZ3EtcjJnN0pXaHB1WWFKNmhpTXFrbVRXUlBNeXg3U25HcG5rblhZQklURUhWTlh3?oc=5)
+
+---
 
 ### [EMA recomienda Yorlivi para colangitis esclerosante primaria de gran conducto](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
 

@@ -196,12 +196,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Noticias sobre Amylmetacresol",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/apixaban/": [
@@ -283,12 +283,12 @@
     {
       "url": "/news/atomoxetine/",
       "title": "Noticias sobre Atomoxetine",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -414,7 +414,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -501,12 +501,12 @@
     {
       "url": "/news/brotizolam/",
       "title": "Noticias sobre Brotizolam",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
@@ -518,12 +518,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Noticias sobre Bupropion",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     }
   ],
   "/drugs/buserelin/": [
@@ -535,6 +535,18 @@
     {
       "url": "/news/hypertrichosis/",
       "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/busulfan/": [
+    {
+      "url": "/news/busulfan/",
+      "title": "Noticias sobre Busulfan",
+      "count": 1
+    },
+    {
+      "url": "/news/myelodysplastic-syndrome/",
+      "title": "Noticias sobre Síndrome mielodisplásico (myelodysplastic syndrome)",
       "count": 1
     }
   ],
@@ -687,12 +699,12 @@
     {
       "url": "/news/catumaxomab/",
       "title": "Noticias sobre Catumaxomab",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/cetrorelix/": [
@@ -747,7 +759,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Noticias sobre Cilastatin",
-      "count": 5
+      "count": 7
+    },
+    {
+      "url": "/news/staphylococcus-aureus-infection/",
+      "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
+      "count": 3
     },
     {
       "url": "/news/sinusitis/",
@@ -758,23 +775,18 @@
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonelosis (salmonellosis)",
       "count": 2
-    },
-    {
-      "url": "/news/staphylococcus-aureus-infection/",
-      "title": "Noticias sobre SARM (staphylococcus aureus infection)",
-      "count": 1
     }
   ],
   "/drugs/clobazam/": [
     {
       "url": "/news/clobazam/",
       "title": "Noticias sobre Clobazam",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/clobetasol/": [
@@ -839,17 +851,17 @@
     {
       "url": "/news/clomipramine/",
       "title": "Noticias sobre Clomipramine",
-      "count": 17
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
-      "count": 2
+      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
+      "count": 3
     },
     {
       "url": "/news/agoraphobia/",
@@ -861,12 +873,12 @@
     {
       "url": "/news/clonazepam/",
       "title": "Noticias sobre Clonazepam",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/clonidine/": [
@@ -909,12 +921,12 @@
     {
       "url": "/news/cyclopentolate/",
       "title": "Noticias sobre Cyclopentolate",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/cyclosporine/": [
@@ -1027,12 +1039,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Noticias sobre Denosumab",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/desogestrel/": [
@@ -1129,12 +1141,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Noticias sobre Diazepam",
-      "count": 14
+      "count": 21
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     }
   ],
   "/drugs/diclofenac/": [
@@ -1194,12 +1206,12 @@
     {
       "url": "/news/disopyramide/",
       "title": "Noticias sobre Disopyramide",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1303,16 +1315,16 @@
     {
       "url": "/news/droperidol/",
       "title": "Noticias sobre Droperidol",
-      "count": 30
-    },
-    {
-      "url": "/news/headache-disorder/",
-      "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 14
+      "count": 36
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 20
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 14
     },
     {
@@ -1677,12 +1689,12 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Noticias sobre Fluvoxamine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
-      "count": 2
+      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
+      "count": 3
     },
     {
       "url": "/news/agoraphobia/",
@@ -1805,24 +1817,24 @@
     {
       "url": "/news/glucagon/",
       "title": "Noticias sobre Glucagon",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/glucarpidase/": [
     {
       "url": "/news/glucarpidase/",
       "title": "Noticias sobre Glucarpidase",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/golimumab/": [
@@ -1892,12 +1904,12 @@
     {
       "url": "/news/guanfacine/",
       "title": "Noticias sobre Guanfacine",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1909,12 +1921,12 @@
     {
       "url": "/news/guselkumab/",
       "title": "Noticias sobre Guselkumab",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/hemin/": [
@@ -2045,12 +2057,12 @@
     {
       "url": "/news/imipramine/",
       "title": "Noticias sobre Imipramine",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     }
   ],
   "/drugs/imiquimod/": [
@@ -2132,12 +2144,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 45
+      "count": 46
     }
   ],
   "/drugs/ioversol/": [
@@ -2368,12 +2380,12 @@
     {
       "url": "/news/lipegfilgrastim/",
       "title": "Noticias sobre Lipegfilgrastim",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/lomustine/": [
@@ -2392,17 +2404,17 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Noticias sobre Lormetazepam",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
-      "count": 2
+      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
+      "count": 3
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
@@ -2658,12 +2670,12 @@
     {
       "url": "/news/midodrine/",
       "title": "Noticias sobre Midodrine",
-      "count": 17
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/hypotensive-disorder/",
@@ -2745,7 +2757,7 @@
     {
       "url": "/news/morphine/",
       "title": "Noticias sobre Morphine",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2755,7 +2767,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2941,12 +2953,12 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Noticias sobre Nortriptyline",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     }
   ],
   "/drugs/obinutuzumab/": [
@@ -3047,24 +3059,24 @@
     {
       "url": "/news/oxcarbazepine/",
       "title": "Noticias sobre Oxcarbazepine",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/oxybutynin/": [
     {
       "url": "/news/oxybutynin/",
       "title": "Noticias sobre Oxybutynin",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/oxymetazoline/": [
@@ -3170,24 +3182,24 @@
     {
       "url": "/news/pegfilgrastim/",
       "title": "Noticias sobre Pegfilgrastim",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/pegvaliase/": [
     {
       "url": "/news/pegvaliase/",
       "title": "Noticias sobre Pegvaliase",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/pemigatinib/": [
@@ -3264,12 +3276,12 @@
     {
       "url": "/news/pimozide/",
       "title": "Noticias sobre Pimozide",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/agoraphobia/",
@@ -3293,12 +3305,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Noticias sobre Pioglitazone",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Noticias sobre diabetes (diabetes mellitus)",
-      "count": 32
+      "count": 33
     }
   ],
   "/drugs/piperacillin/": [
@@ -3329,12 +3341,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Noticias sobre Pitolisant",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     }
   ],
   "/drugs/plerixafor/": [
@@ -3382,12 +3394,12 @@
     {
       "url": "/news/pramipexole/",
       "title": "Noticias sobre Pramipexole",
-      "count": 24
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/schizophrenia/",
@@ -3535,7 +3547,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     }
   ],
   "/drugs/propofol/": [
@@ -3559,6 +3571,11 @@
     {
       "url": "/news/raltitrexed/",
       "title": "Noticias sobre Raltitrexed",
+      "count": 2
+    },
+    {
+      "url": "/news/myelodysplastic-syndrome/",
+      "title": "Noticias sobre Síndrome mielodisplásico (myelodysplastic syndrome)",
       "count": 1
     },
     {
@@ -3761,12 +3778,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Noticias sobre Ropinirole",
-      "count": 24
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/schizophrenia/",
@@ -3778,12 +3795,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Noticias sobre Rotigotine",
-      "count": 24
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/schizophrenia/",
@@ -3894,12 +3911,12 @@
     {
       "url": "/news/siltuximab/",
       "title": "Noticias sobre Siltuximab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/autosomal-dominant-familial-periodic-fever/",
       "title": "Noticias sobre TRAPS (autosomal dominant familial periodic fever)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/siponimod/": [
@@ -3945,12 +3962,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Noticias sobre Solriamfetol",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -3962,12 +3979,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Noticias sobre Sotatercept",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/her2-positive-breast-carcinoma/",
@@ -4003,12 +4020,12 @@
     {
       "url": "/news/sulthiame/",
       "title": "Noticias sobre Sulthiame",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/anaphylaxis/",
@@ -4225,12 +4242,12 @@
     {
       "url": "/news/tetracaine/",
       "title": "Noticias sobre Tetracaine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/tezacaftor/": [
@@ -4307,12 +4324,12 @@
     {
       "url": "/news/tildrakizumab/",
       "title": "Noticias sobre Tildrakizumab",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre Retinopatía diabética (diabetic retinopathy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/tinidazole/": [
@@ -4488,12 +4505,12 @@
     {
       "url": "/news/tropicamide/",
       "title": "Noticias sobre Tropicamide",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/upadacitinib/": [
@@ -4507,7 +4524,7 @@
     {
       "url": "/news/urofollitropin/",
       "title": "Noticias sobre Urofollitropin",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4515,14 +4532,14 @@
       "count": 9
     },
     {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
+      "count": 6
+    },
+    {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
       "count": 5
-    },
-    {
-      "url": "/news/restless-legs-syndrome/",
-      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 4
     }
   ],
   "/drugs/ustekinumab/": [

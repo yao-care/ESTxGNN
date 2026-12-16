@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Siltuximab. 8 indicaciones predichas."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Siltuximab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Siltuximab?">
-<strong>Siltuximab</strong> tiene actualmente <strong>1 noticias</strong> y 8 indicaciones predichas.
+<strong>Siltuximab</strong> tiene actualmente <strong>2 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Siltuximab con las �
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [India mobilises air force, rescue teams after mine blast traps 40 workers](https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnlZMTZ5aV9VMlVKb0RqM0haekNmVjRWVmpCWmw1ai1hUUJfbmxCMVVjanA1YTlTRGs5WThpSEJJUFRxRDF0OVVkazdQSjVRbGdHdHRJeXU0OWVtVE5TSWcwNEk4TzlVUm94RkJmNUNMQUNfRHRPMjdDdTR0U2ZQcjRpeHByUENhMmhhcnEyWko2MVJzcGo0ZWFOY1RhQ0NCLXV3YWpraWw0TGVURkZhU19Ec3NXNVhCaVpTaHM0UVVlaFFFWFY3bFowRXBzYmNpVXRJNE9rSHg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Relación: “TRAPS” → indicación predicha «autosomal dominant familial periodic fever» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnlZMTZ5aV9VMlVKb0RqM0haekNmVjRWVmpCWmw1ai1hUUJfbmxCMVVjanA1YTlTRGs5WThpSEJJUFRxRDF0OVVkazdQSjVRbGdHdHRJeXU0OWVtVE5TSWcwNEk4TzlVUm94RkJmNUNMQUNfRHRPMjdDdTR0U2ZQcjRpeHByUENhMmhhcnEyWko2MVJzcGo0ZWFOY1RhQ0NCLXV3YWpraWw0TGVURkZhU19Ec3NXNVhCaVpTaHM0UVVlaFFFWFY3bFowRXBzYmNpVXRJNE9rSHg?oc=5)
+
+---
 
 ### [Tráilers de la película Saw VII 3D (2010) - Saw 3D: The Traps Come Alive | Kinoafisha](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GcmplNzFmcGRWNFMxMVppa3B1V0t0MVJLZ1ZkbG1PSkNOSy1iVFYwSWh3MFgyVE1IdUhXM3ZuZXBFbmRPMF9VNzdfb3BNS2VfejBLUkR4aWFpUmpzWUJfT1pn?oc=5)
 
