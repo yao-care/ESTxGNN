@@ -1,8 +1,18 @@
 {
-  "fetched_at": "2026-12-16T09:52:59.662833+00:00",
+  "fetched_at": "2026-12-16T19:57:39.962297+00:00",
   "source": "Google News Health RSS",
-  "count": 100,
+  "count": 92,
   "articles": [
+    {
+      "id": "6dfa0f20662c",
+      "title": "La española María Jesús Lamas, elegida para dirigir la Agencia Europea del Medicamento - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcDE2S0kwbTFZTjN4cXRjNVNHTEVJQk5PUVNNMnB3VlJZUXN1eWhRUElCUUk1TDlueG1BRWxsbVB5c1hPeDF1M3FkbU14QndrMUdxaVRndUV0N2lDc2xJbldualZpYXM2S0dqZDE1dnlreExvWTQtS2ZpZkg4X0s1aE9vYXRoc2s4UnJzRktkeVc5Q0M3R3BkbkhKdTJqY3RnZFFvc3NxcFc5QVRXVmYwWWhBVWR5SmRZaUhiLVlVQjcyakl6YU1KMnVWY0pNNWo5YTdhZnRDQk9RNmktQnfSAfIBQVVfeXFMTmlONUZnSEliVnFGNTRROGVKV09FSzF0ZmNiNFZwTHVndzBFOWkzZnFwbF85LXo5NzRicnpsQ2Q0VFJVLTRvX3pDVjdGdWgwMGcxNlBWdkJFRm9wVHFTeC1mclhlYS15X3F2OVpIYkN3VGVLTXFZek9uU3hIdUNVZU5PeGR3YzYwOHdfbWxqY05oNms1dzhGc1lUbmVsamJFRkVSRkdVRUVnMjV0Vk5WSkxUM2FGZ1JNeGZZR1o4SXJIdzR0cnU1TVdSME1EcFVFa3c0OFNMaDc0SDVJdHh1dGpmWXo0NTZfWGt2dmxCWEVhWUE?oc=5",
+      "published": "2026-12-16T12:19:43+00:00",
+      "source": {
+        "name": "EL PAÍS",
+        "url": "https://elpais.com"
+      }
+    },
     {
       "id": "6726c666bee9",
       "title": "Estos son los diez medicamentos que más consumen los españoles - La Voz de Galicia",
@@ -14,93 +24,73 @@
       }
     },
     {
-      "id": "08f47abc2c3c",
-      "title": "China, la gran farmacia del planeta: uno de cada tres nuevos medicamentos que llegan al mercado son de origen chino - El Mundo",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UeTUzd2pOSEp3ZGJodEIzcy10R1AyLUVpQ1dHeWFseXdvaURkem9jZ3NZTk9OeWhHVlZGN2VVSzVJSFYydUs3SUR6WTdBbk5nSHRUaE1YeHJYd1huUmVOQzYzLTI1N1N2REl6WWVpengwY3Roa0tvONIBeEFVX3lxTFBPNzBJTTU4S29kZVlKV09Jb2FpT25zZGFBWGE0M0JUSU5McU9zbUdqQkFXM3lBWTVRRGdmaEVGVF9wVFpkWExkYVBPTXNkVG9kSEV4QVRibWdZQXlDc2NFY1kxVGl4YXlxZzJyblJFM3FxWXRUYzhWYg?oc=5",
-      "published": "2026-12-14T21:24:39+00:00",
+      "id": "9f52f19a10a3",
+      "title": "¿Cuánto tengo que pagar por mis medicamentos? - Comunidad de Madrid |",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQOUY0bHk1eks3V19NSGd2NDdLZzk2eER6RU9nV1ZwWEtpNG1aNEduX1lOa3daby0yRVFhMWZDUkNKUFFKUTQzbkpkTVF2V0lZcjc4bktiZnJhdmxSNjlpNnJrcmtYd3RINmFqZHJmQ09YNmN1UC0xOHpB?oc=5",
+      "published": "2026-12-14T14:37:35+00:00",
       "source": {
-        "name": "El Mundo",
-        "url": "https://www.elmundo.es"
+        "name": "Comunidad de Madrid |",
+        "url": "https://www.comunidad.madrid"
       }
     },
     {
-      "id": "63bc9f75c44b",
-      "title": "Ozempic y otros medicamentos similares que llegan a niños y adolescentes - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa3o5SHhtWHpKaW9hU3YtcVdFQmZjMkpoVGJTVUxnNUdrdGtxNVJ1T0tNM3JPQktULXVMdHNBZjFNNmVCRm14ZVhPc0hveDRnY1Y1V0VuZVh1Q21rb2VHNjlzempVZXBsWHpkUGpJNndKcmZXNzBUekFwYTdlLXRrNGF6Y0E0eFdWekozdDJtVDNiNHllV3ZXLVJteTJWNXQ1djBWaDQ3X3NRVmt3TGtKcTYtek4zbUJjRXNXZnU2c1BRYTjSAdcBQVVfeXFMUHR3TTBzRmhWYUNFUnctRFo5a1FsZXZUMEROOTRQa2VSdnJXQWY5ZzdIS1R4YndsR0VaV3VzeTZneExPdFR4dTZxaHJmQ0ZERlVJQ3lGLVVyQThLVV9SblhfVUxPbl92YjVIQll5ZmxnajVWTHVrUkp6bFV5aUdyenJkNVJUUjltcDFON0dDS0NKS0JIbkZxWEdoT1RXYzkxZFQ2RENsRUg2SUtuZXZXck1KTEFUeWpRRHVPZTJoYjBGZktUU1BOajA1aFZyeXlFNS1oOFc5bms?oc=5",
-      "published": "2026-12-14T04:30:00+00:00",
-      "source": {
-        "name": "EL PAÍS",
-        "url": "https://elpais.com"
-      }
-    },
-    {
-      "id": "42f172d77b37",
-      "title": "10 respuestas sobre las inyecciones para adelgazar: qué dice la ciencia sobre sus beneficios y el riesgo del uso sin control médico - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZFB2YkZuX04zbnhxOGwtOURLUkpMSmNzSkxpQlByYzQxZnh6anVSU29jNDd1T0NjczNkOHppYnpadzlSMVF2c3QtQVB5ZWQ0X2xmNlFheWwzY29VMG02bGpHVDZUeGt0T2FDdEptWmtEVTJfaGszNmdCVHBlTnVDeWZDTzBabEt0SXVmOTRRb1U1dWRKRzRiWEhoYURncWxsSkV0UUNtbTY2UGRkSExhai1PNUM4OXk1ekJnM1dWSWFfTzBtTzlDc0J2ZXp0bk9FOEgtYkVKREZuTjNjdHExWjFrcV9zbTAwVTN2Mkpyd1RCWG1xNm5LaEdaeG53TVhxZU4waFZuNld1MFFW0gGnAkFVX3lxTE5xOGVKeHRYcDhEdkVOQV9PVmY1S1ZHVS1ydmZ4aDRWUlIxQUdRYV8tM2ZHNVdVR1NsMXIxd0F4cW9DTjdtdG1tRkl6NGloVWlEakRYRWQ3Ri03VC1NUkxCOGRzRkQ3UHdiRkJpbVdKcXBSMXlnelNVSUFJVjFHSVkwZlRYU21iVnYwelhQSjJTNzA0WTd3WmFDQW5ycnExOG9WUTZvUTB5dktSRFJjaHZUZFdYSDQtRVctQ2xsSWFWMjJOX0FrWUNEWEh5bjFWbUYzQ203djJkREh4ak85OTFyaExTYnM5Qk9IT3JUenpidVdnTmZjRnd4Uk51T243NmRDNUJoZ0o1dUsxYTNvLXE0TUdtUXZDbHZDN3R2UFpvazZjVU5lekU?oc=5",
-      "published": "2026-12-15T16:06:58+00:00",
-      "source": {
-        "name": "Infobae",
-        "url": "https://www.infobae.com"
-      }
-    },
-    {
-      "id": "51a9119adee1",
-      "title": "Sanidad recorta 79 días el acceso a medicamentos innovadores - Diario Médico",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2FMNmVyRnVHUUVnY3ozNFhKaTRzeEwzWEcxZGxRd2Z2VTkzZkJVbXJIYXljX0JRZGNERlM5MVZST2E1b1YzTGRpVkZ6VHg0MGJuQkpjNWtXOFRPNXE3T3c2SC1lMDBJN1FuUjlUX3gxZThlR0tfOVp5cGF4eDQ1RU9sa0xfUXR0WUl6WElYMGZoX0FlaWdfZ3BuRjlEZmZHbGdHSWVKWDFIOW8?oc=5",
-      "published": "2026-12-14T10:56:05+00:00",
-      "source": {
-        "name": "Diario Médico",
-        "url": "https://www.diariomedico.com"
-      }
-    },
-    {
-      "id": "dfa5ff592c43",
-      "title": "El precio de los medicamentos modera su subida al 1,9% en noviembre mientras la inflación escala al 4,1% - Redacción Médica",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWFUyajBqSXdOZU53aE9xbUhtdmZYMW4xczl0R1JBNkFQWGJ3WXQyUWxSenNiZENMS3hkaDRTYnkyREtKM0pINkR4QzlBMFUwLTFEMWhZSGRmYkgyaklHaW1xVkVQVk5XRDVudzNoZkxtVmhkbHpHb1QyeC15dXBsaVdudW1GNnBjQkM5RXdVM1ZMeUN2NmZLYlN3Z1N2Szh1UWdBOWRKMG50alVhS2MzZk4tV2hxdmdNbHR2cFMyblRfRUdGNC1JNWZkR2x2bnJZcUcwS0F5cXdyUldsX2ZQSUlnaFN5dmN2RDhkYXZxMXVlV0FFVTJnTXN4NNIBgAJBVV95cUxQY0hLR2FCRkVyeldQR0QxZzBrZ0VhWHY5S1Z1U0g5SnZjMlpQVDZyRnpVZ1k4M1FweXlXOHdFMjFveVpUeTM5Q0YzSXlVVTBzT2lGZzNNMm9wZlRNOTBiNThhQXg0VGxlNE9CVEkzZHoyUVcybkJpQkdGLUdhWmdTR2cyLWNnWG9nVTlfZFZpQXJKekpJX1h3TVpmb096WUQyS0FvMHpMdGk0RjdwZnNJTTNkTUJhT2x2eU9EVWpHcngwSUQxQTY4VHhLbmRIOXk3eEJZSU9VWkI5OTdpX3cyYURWWkhmSjVub25lM0Z6cnZsM0VuOHdZUDVrbFB3TjVv?oc=5",
-      "published": "2026-12-15T08:56:37+00:00",
+      "id": "344defaa08f5",
+      "title": "Farmacia Hospitalaria y Sanidad abordan los retos de la evaluación y el acceso a medicamentos innovadores - Redacción Médica",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTDBrX1JES2tnOW5SUnRKMjhna0lPMG1tNTU3U0t6RkRNaEMtRWw1TDdsV0xTWm1zenI2VFlMRTNtWW0zUWQ0UHYwTVd5NnlVMWYtWkM1bXR4cmQwWURUMndqT0tMMHZ5bXEtMm1nQ091WDYtcFQyZzJud1VucmJMTWdOLVFjUGI1d2w1UTZqdVZIdHUyeDNvWjdMMU1xS09XMGRzdm1BRjRkVU5DUGNoU2xvNWRxVUQ1WHhQNXJZb0ZpdVdqbVpid3lVRDhVTE5JWnZqZ1RxaDJkMVBnd09ITnZ3X3l3TEp6N1lIOFZHalJDdXBYSzMxLVA0ajRQdEdaS2JaVXhsMHFVdDVNcUtNLVZyNlhnVHI2d25J0gGgAkFVX3lxTFA4NEFLUGswRjlvVDJrSkl3VUlCYkp0bEhoTW1LSm85VnNrNmJweXV1bHR3cGxBa2xndFlaVFdEeUVYbW5EOTIyYWp0SnRnQ0EyVXZqY0pZdkRfT1BCel8xZktXNUozRElkTVlBbWFyQ0FwQlVuVGpnaGpKMG5yLWNwZmF3TnZyNURQOVRtQXRpUXFHbUI0Q3pLdHU0V0thS29lekhwSkpPbHVfdkFjbjRGZlZoVVZib2pKVTlOYzlpd3Y0RU1jLXdyVmc2WnQyRXBvemtnTy1JN1YxY2tBLUducFR2M0dQU2tDRXA3ZVhOR3RkUVh0ejNCNXhlc0o5NWlJelRQbkZ4Njd0bkNTc0JFdTdFQmttLWpjSzhHSXJNeQ?oc=5",
+      "published": "2026-12-16T12:35:41+00:00",
       "source": {
         "name": "Redacción Médica",
         "url": "https://www.redaccionmedica.com"
       }
     },
     {
-      "id": "b10534267665",
-      "title": "Sanidad confirma problemas de suministro de diazepam y otros seis medicamentos en España: esta es la lista - El Digital de Albacete",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR1VPRERUbldkLUVmV0kwdEZId3R1RlZ2NFhtMTJJd3hoYmZuTVQwQ0x2dDVBeGQ5R0FpR3daMDFEdU02UzNnWlRVdzZCYkV6ZWhPb0RhcFMzQWRZam9JNmo1X0RXZUUtR0k0SmJ6LXN6MzB6UTZfUWNNeTBGS214ODBYTXpUZkVlbC1rdE5Hel9OWXdLcW9qazFidnpGejBlNGMwV1ZtV0RpM1ZvUmhXVXlLNkVkakp1UXhtVjZYM0tTa09sSXZ0WVVocWEwQk5YdjBVRWFTbnVBb3dHdVlTM0NWODhkU2tG?oc=5",
-      "published": "2026-12-15T22:15:33+00:00",
+      "id": "51db74913b8b",
+      "title": "La española María Jesús Lamas Díaz es nominada como nueva directora ejecutiva de la Agencia Europea de Medicamentos (EMA) - La Web de la Salud",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQmNZSmRhRTlTVGZ0UjVrSGEwNTNIWjFNQmtRVi1QQmtZc0ItcklidXlyQWUzMVY2VzFmcTEyVF9SZG9oaXk1SmdaNkJQU1pSNmFNbWx3a1BQRTFuMllNMk5VTHhtYnc2ZV9FclhEZXgzRGw3Slc4TmR2TXgybllCMXg5bFlWa0JWOWdjNk9WYjJzX0Q1T3JWLWxZM0tDU2ZWdlVfSHB6UGRKTDI1b0xCaFN6Ql9YT1dMR1lNN0dEUHJrbFFSZ3d5cldoT29SY2lPeW14aS02MEtHbmhfYkVHQw?oc=5",
+      "published": "2026-12-16T16:55:36+00:00",
       "source": {
-        "name": "El Digital de Albacete",
-        "url": "https://www.eldigitaldealbacete.com"
+        "name": "La Web de la Salud",
+        "url": "https://lawebdelasalud.com"
       }
     },
     {
-      "id": "1067ba70f77e",
-      "title": "Los medicamentos innovadores esperan una media de 465 días para obtener financiación pública en España - El Confidencial",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEhsaXJkUTFDNnpWc1BNOGpWeFEydHIwMWFVRzEwbHM2ajRYQ3ZfN0hHdi1yRmRSNG1IREhDQkZmbm1kX0FhZS1uU3RqOHJPZFJwcjNBZTdsYjFYbkMwVlVoTVNoVWZIV3Y5THJYNEk5Qk5fLWJ3ZlNUWDV4WGhyU2diRl9JNmhNcnNIdnlEYnZlQ0xIM2kxaEVZQ3hZTVpkWjhuMGt3WFlkZEY3cUVDRXRLZWFhdw?oc=5",
-      "published": "2026-12-14T12:13:00+00:00",
+      "id": "3f25159a9adc",
+      "title": "Sanidad y representantes políticos celebran la nominación de María Jesús Lamas para dirigir la EMA - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWUhrWVpsZ29XMFJ6c0pjS01fZlFYbmplYi1GZV9XYU91aVJKbkt0T3NMaUQ1RDlxR1dQQTRad3BYOU4yNUVPLTR2RENMNG5uQzhsRDdTZzNDdTBnOUNfQ3lzTUl1a0xvQnhKTHF6MzRCeDdlbWFSVEVCT2ZSUnBzTnp4c2pmdw?oc=5",
+      "published": "2026-12-16T16:16:31+00:00",
       "source": {
-        "name": "El Confidencial",
-        "url": "https://www.elconfidencial.com"
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
       }
     },
     {
-      "id": "41fe7912a9b8",
-      "title": "Sanidad constata una reducción progresiva de los plazos de financiación de medicamentos innovadores - IM Médico",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN3RIbm5OX0FuSTh3RDdQNWJ3Yk52RmtseXExSUEtNnNzdjFMWmhBU0tQS1BwMlhPTmRVamphUFJycUpFYlRGZjVfMzl3LWlENE15Q0VyV3VhbzdoSmNyUDZyRUhzczg5VGJsdXcxcW96WlRQdG9jY1ZaQnJBSzFLRmd5MGRFcGl4OWJrV3RGQ0tEb0xySUxES2pGZHVWY0V2ZnBhd3pwaXdVcUt5WDhRRF9PT2lsODlhWDN5TXFNZ2xZUdIBvAFBVV95cUxPMUlOUmhQOHBIdno5MUhCX2tUWEgtbmJYak5CV3hTQlNJbjRZb09fQ25odEJyZW5JYXlMc2ltOXR4dkVZMlhsOXBhRVBqcjhEdEdtbVdBYzMzdWllaThOY24tc2l6eTlDNzV2Z2Q2RXYxUU1yTlg2NkpKbFQzdnhZX2tZZVIxczJLUTJvVkptOFNuRGxaNG5fb21qYUJGMzdYRURmOGF3cjZKTXhkYXVJaHNVdV9FQ0FlRUpBYQ?oc=5",
-      "published": "2026-12-14T10:32:00+00:00",
+      "id": "a211e5bafe81",
+      "title": "Radev: solo la Caja Nacional de Salud licitará la compra de medicamentos - БНР Новини",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWG5CeW5GbWlBRWhXYkc5RmtmMXI2TjgtX0t4YjV4WWlfbnpoaTctZGJZcnl3ZzFjYXFXV0laRkhxU1F0bEdVeFJXVzUtQVhlNk1ZTWVFaUN5akM1LXc1MjhOdjJOUlJnSEVYcDg2ZWFpRmlIc2tBc2pxY3d3ejVnbXRjdzV0NW00VWtOM2R5VzhTdGh0aUJKNWxBdnA2b0VyOGZWZk4xNHk?oc=5",
+      "published": "2026-12-16T13:04:43+00:00",
       "source": {
-        "name": "IM Médico",
-        "url": "https://www.immedicohospitalario.es"
+        "name": "БНР Новини",
+        "url": "https://bnrnews.bg"
       }
     },
     {
-      "id": "2b15dcdabc48",
-      "title": "Tiempo financiación medicamentos en España - Forbes España",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzYwLUFHQXRJSmhQcnI5OU0wX19mRG4yWHQ1bkJHeUh6dXpWQ1RTekpUQms4Y2VYT21BaE1kUzB2NXVOZWM1bUd2MzZvVjJsSXVhRXQzeFJmajRCMVpkOXYwNjVNM0N5YkdLNmt0eWhuMDM0M3pPbGhXSnd0NTZGLUdFdFRCV0haaS1Ja0Z3?oc=5",
-      "published": "2026-12-14T14:24:34+00:00",
+      "id": "bdf35543e00d",
+      "title": "Todo lo que debes saber de la elección de María Jesús Lamas para encabezar la EMA - Gaceta Médica",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcHpaWTRSbGhqem5hMHJZSVU1NU80TjU3ZVJrRlZOYk5FZkM0el9aTWJ0TjUySVNsWHB4amdSb0k3LXBBRkFFX3duTmkzaGM4Q1lPc0tPajlqMXZwcVk0ZUYxbnp4OGw1SVFRVDRJYTVsUDdsb1hpTGRNLTFlMm11MA?oc=5",
+      "published": "2026-12-16T16:50:33+00:00",
       "source": {
-        "name": "Forbes España",
-        "url": "https://forbes.es"
+        "name": "Gaceta Médica",
+        "url": "https://gacetamedica.com"
+      }
+    },
+    {
+      "id": "639a5a3b455d",
+      "title": "María Jesús Lamas será la próxima directora de la Agencia Europea de Medicamentos - Diariofarma",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaGpWSkliTzJVUTByQ1hoMklqd1NhS01uS2Z1VjRaRGpWcEhpQTduZXhmTnpUWWRWMldVb190Ung1VWU5N1N4Wmg0Qmktc0dxTTBkdVAybnZrZkcyVGpWRXJkWWxlNUFTN3Y4SUVJQUphLURkU0lpdF9mZGV2WUhyVVY1UWJlTW5PeW4wTmZEa01IdFg4UUR1eTN5TjFEcTBHbVFDem1jd0p6T28xRE45VEhtMDVpWUI3dmF5WExuZ1k?oc=5",
+      "published": "2026-12-16T18:04:46+00:00",
+      "source": {
+        "name": "Diariofarma",
+        "url": "https://diariofarma.com"
       }
     },
     {
@@ -114,23 +104,33 @@
       }
     },
     {
-      "id": "3b414c30a411",
-      "title": "La española María Jesús Lamas se juega este miércoles ser elegida como directora de la Agencia Europea del Medicamento - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd2kwcS1qc2xsUEw3Z0RGT09FMGVtblA1ZHdqZWsxM0xwNFNCNlpVMnNjeEIwVnJ5VUE2SVhhVEVCU3d0WnhlT3BDejI4Wk5kSzkzVGE0TmxiWEFCOVFkQ1MtN19NY3JDV0pNRHdpeWd0RTloem9IVmlNTDdiZGR2WkhRdVNWNmFkUkJ0X3FqaGNiWXFEQUdQMVcxaWh5djkwYjVVdmNNdG9MMllxOGxqY3JxZEpRYkEzaFJjOXNwN0RFN25sUFc1TEh6ZFZRa2FqWm4wZE1CODNNaHhiT1FJajNONU9FU3lyb3hWTUk5NktjSFJh0gGIAkFVX3lxTFBSWmJmVm9CdFRxcEhPRmttT0tvQnNFTEhoblcxOFlfNzltY3BtTnNiS2dLSWptWXVzUy1OMF9jODZ1S2FHM3hzbG9TT2ZvOGdSemtoczlTUDlFdmRKVS1kWkhMazc4anAxSWp6LTI2dUd3QUU4UFgtU2FSTG1CMVQxV0RGcFk3UG9rMVF0VzdFTFJjN3JrOEhZSkdrczJRUDl6dEhEOEttSnNzN21xMHJfMXY0RlNHbVNTcGNSYVk4dHp6SnBUY25NVEV1NGl6cEtVUXE5SUQyZ3dfMTJhVjZTVWxFVHpFUGdlVzlIS2tzdkoxV2E4Ql93MWgzWlBkZ1RMSTh5UVpYVg?oc=5",
-      "published": "2026-12-16T04:30:01+00:00",
+      "id": "5d010eff84d3",
+      "title": "María Jesús Lamas dirigirá la Agencia Europea de Medicamentos: asumirá la dirección en mayo - El HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTENyWHA3NW9SMFZWbFJIUDliVTFNTTctclAyWFZhaGZJeFg5LVhKVzhMelJnYzRCUW04V1FTYnYzM19uanhrRWlJLXg2RE1ObG9uQWdHYWlsS1RjRXRLajFkcGJGUEYtSlYtMTNfSmVSRHdrNGJLZVdkNXN3Q05Mc2lKNDctODMwTHBnSHhXaVd3UVBmaXFNMDdtV0hmOWV3UnBTN2NxQzVqQmU5UVBiZGRGb2lzajkxVFJaVktGTWRwSTRFY0puNXkyRU3SAeABQVVfeXFMT056TzJkRjZKbGppTEdsNmdYb3E5Q3llVjBFTll1VXF4RG5DWDNrUTNKNGd4emRPUEc4c0ZrejhCZUFxZUNCOGtYcmNNOEJHLV9rTVZnRW5OdkFobVUwdFJiTnFGRFNvYUNuTlVwR19qNTBldHZtOUhnZWlyZDgwRXlRYkpVVTNRdDdic3FfV1dnTFFtZkhQRUtRdTV0QlZhdnpsajRHVkZjUnZtc1FBQWtLNXZEZWNUVXRhZWxRQmF3cFA5VF85QUVwYUdma0NHWVZfUm1PeGFHQWxWVC1kdmM?oc=5",
+      "published": "2026-12-16T13:30:21+00:00",
       "source": {
-        "name": "EL PAÍS",
-        "url": "https://elpais.com"
+        "name": "El HuffPost",
+        "url": "https://www.huffingtonpost.es"
       }
     },
     {
-      "id": "0872996b3c4f",
-      "title": "El CACOF reivindica el papel de la farmacia comunitaria en la prevención del tabaquismo - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1JZZjF3eF9WYkpSZzlUcm1pQmNjT1JSS3NFMlo3UVRPaEpXRVROR2pydWJOYVc1aUlQWG9ORnVtWkhvdjdDamZQQ1FpR19JZEZZUGJnRHFWV0lIZjFkdkZybk5Ib2FYV1RZbnlUaE5sOG9HdHVtcEk0eC1aa3c5cG1FV0RMUFAtZkN5Rg?oc=5",
-      "published": "2026-12-15T15:22:37+00:00",
+      "id": "2618a6c76eca",
+      "title": "María Jesús Lamas, elegida como directora ejecutiva de la Agencia Europea de Medicamentos (EMA) - Animal’s Health",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNTB3ellfSUlJa2FYanZIWWtIM1doN3pGVG5hQm0xZzhLbVVVYzFCMFFhLVBHOEZnQnJ0MHNyeDhZWVptTGxJVjdLV0NFeUY0SHJKR2VaRVJna1c5SGNxTE1pd01CanNRVnZfaHRuMlFWcE13NUpuLWxxZEdhcmJkY01qSDQ3N1VtOC10WnA1SFZVZEY2MUJ2dFNldlhrdjNYTU54UGZOcGxKOGFvSTVRQ2tRQ1o5ejVtTHB6c2RTaEs4ZlVLRWI5LUNFN1VUcThW0gHWAUFVX3lxTFBMcGpqZjRTLTM5Q3ZCWVc1bG9iRHpfcldnNXRBWTdsZ1BBSDhYQVpzNGxCV2tDcWJOemJDeVlabGN5VG9IWVlVWml4Z21pZm9nX3FYcHhzVmNZZDk3clk5MExKY3FVUlVaRTNaMl95VVBTU1ZUNWJIVjdkR3dvLXZiR29JODVqX0JvdjVlNUlHa2VNeE84dmRKckhsbnMtQ29aNUowOUw5eFJFU1kxWUxjbExhT3dEVGZWdXVPZFVNUmItS1FSRnNFWnlPTE1jLVJqaVZtdlE?oc=5",
+      "published": "2026-12-16T12:16:00+00:00",
       "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
+        "name": "Animal’s Health",
+        "url": "https://www.animalshealth.es"
+      }
+    },
+    {
+      "id": "8e90a2669701",
+      "title": "Sun Pharma completa la adquisición de Organon para ampliar su capacidad de innovación y desarrollo de medicamentos - iSanidad",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb2VlS1JkQW1HS1B3VHZIZFRXLUdza09wZEc4NDAzSjhoRTZBUjZXYTVVb21CVlBma1VwSlh4d0plMU5JWGlhZ2RoXzE1V2VZdTRQbjJTUXV3VElmRHV0U1FVSWxpZmNHWlFCbk9FUV9rNEE1MVlCRTR5M28wM0NMYzhySmd1d3FZaWdGRC1DMXQ2VEVEcnc0NFFtQUJ3Mkx1S1Vvb2FHRmo1SUp3VE1MLWJZZXZ2d0VYVThXb3lR?oc=5",
+      "published": "2026-12-16T17:27:42+00:00",
+      "source": {
+        "name": "iSanidad",
+        "url": "https://isanidad.com"
       }
     },
     {
@@ -144,53 +144,73 @@
       }
     },
     {
-      "id": "6162a88c48c5",
-      "title": "El máster en Fabricación de Medicamentos de Terapias Avanzadas forma a casi 300 alumnos - Junta de Andalucía",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcU11a09aLWZ4a0NxYmpGLUNITGJTSTlRdENwbVlrbEJIU1JkbEM4Z1NJbWJ1SU4zbEtPWllhYmMwdzVYSFRuYmcwLXVUNFpZUnlhUUJMVGJyUHp0Z01hTjdmUllNd3UwVi1PSHRhakd4RXZlMlRXSWUzUHJQTEVPczd6THNWaUp1THFOWkJvYjFkSXRQRDFtZFVkNlRqVjJKUHh3S1ZHYm5zaHNrMS1ucDNKOEZteTlCOFpWTXRNQlE4MFBYR2FZNks3ZEItTGhZWTZBZTlqVXA0cVBtcW8taThFUHUzWkJtTGQwVnJQVmk?oc=5",
-      "published": "2026-12-14T08:08:16+00:00",
+      "id": "63bc9f75c44b",
+      "title": "Ozempic y otros medicamentos similares que llegan a niños y adolescentes - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa3o5SHhtWHpKaW9hU3YtcVdFQmZjMkpoVGJTVUxnNUdrdGtxNVJ1T0tNM3JPQktULXVMdHNBZjFNNmVCRm14ZVhPc0hveDRnY1Y1V0VuZVh1Q21rb2VHNjlzempVZXBsWHpkUGpJNndKcmZXNzBUekFwYTdlLXRrNGF6Y0E0eFdWekozdDJtVDNiNHllV3ZXLVJteTJWNXQ1djBWaDQ3X3NRVmt3TGtKcTYtek4zbUJjRXNXZnU2c1BRYTjSAdcBQVVfeXFMUHR3TTBzRmhWYUNFUnctRFo5a1FsZXZUMEROOTRQa2VSdnJXQWY5ZzdIS1R4YndsR0VaV3VzeTZneExPdFR4dTZxaHJmQ0ZERlVJQ3lGLVVyQThLVV9SblhfVUxPbl92YjVIQll5ZmxnajVWTHVrUkp6bFV5aUdyenJkNVJUUjltcDFON0dDS0NKS0JIbkZxWEdoT1RXYzkxZFQ2RENsRUg2SUtuZXZXck1KTEFUeWpRRHVPZTJoYjBGZktUU1BOajA1aFZyeXlFNS1oOFc5bms?oc=5",
+      "published": "2026-12-14T04:30:00+00:00",
       "source": {
-        "name": "Junta de Andalucía",
-        "url": "https://www.sspa.juntadeandalucia.es"
+        "name": "EL PAÍS",
+        "url": "https://elpais.com"
       }
     },
     {
-      "id": "9d529514a65d",
-      "title": "Sanidad acelera la llegada de los medicamentos innovadores: 79 días menos que hace tres años - El Debate",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY1o5WnZwbURYV3J3VThSYW1ZLTlwbHk5V0xUNHRCQk9UWDFsZG5JQ3FEdWNUMHhzaXUxX3NETG9YNUIzcnBSaWI2amtsTHdiUklYeEx2SExGVUhNUUphLXoxaEQ1WUdrdEVjM2xjSWdQSl9FaXBxQWxINjc4czJhNGpadzNHN3Y1SUtCT1RqZHNldXUxUV90NXQ0RnQ0b1h3VzFnTDFZdUhkeXY1enVwbkNiOUxZbHBQREFlUGd3RFRUZGZUWE1na1lFc03SAdIBQVVfeXFMTlFpUGlEX2NKUFAyN3FFMlFRbm5xZWZKdzFxa3lhOGs0bTNueUJLVVY4dTJYaXJWZkNfSGw2R2J2TjFZYmhYTVlqcHY5RHFlRFNwZ1hzWkVQdy1rS3haZW5wWndpWU5ZcmdFWVZ3SjBqektHcXFXT3ZhQU02UHBxQ3BQVmRFRDRlcjUxM2xkUXRjeEZoZWhnVlNiYkpSU0pKMmJxb2xHbEdZR3QwbEN6eEtaTFFBT3Y0NERRYVJqZkhfTFRNU1JtcEdFRU9LLWxYSl9R?oc=5",
-      "published": "2026-12-14T15:35:31+00:00",
+      "id": "2ff19247b381",
+      "title": "La CE aprueba Foundayo (Lilly), el primer oral GLP-1 no peptídico para el control del peso y la diabetes tipo 2 en adultos - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDFZcHdwc1oxeHVvZ05Qd0FJc0ZyMDhENUpJMnlaVTc4Y1R2djdoVk5ralpfU2VRazRwU05sY2E3WXhtb1l1SzR6MmFvY0FXSEI4U2hGWVZhb0U4dFNnRDNVclhRaUp0OWhtMER1eTJfYndhV0J3bG9YT19YbTUzSFpia1A2elhNalZqR1FfWjk0MFNCbkF3UmsyX3YyTWtpbU9aY0QxUUNSZzRTM0FidkF1WTgzWUhtaHc?oc=5",
+      "published": "2026-12-16T17:21:24+00:00",
       "source": {
-        "name": "El Debate",
-        "url": "https://www.eldebate.com"
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
       }
     },
     {
-      "id": "dfce8194d7e2",
-      "title": "Riesgos de tomar suplementos sin consultar con el médico - Mujer y MADRE hoy",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0lZR2lwX0RCTjRGcmRFRnNJeC1JOU9pa2lndzhLbWFxSW1CcE9LZkNwdkxFN291bzZib2J0T2FlMlp0M1lEODFYUFZiOXJ5dU9iRkVRYnZ2R2FrY2FUdmxVblVLdzVucVoxNTZVNnhWU1lIbTBMaTNaUHNmVjRrNW9GQldwa0RvY1VrMXlwV2Judw?oc=5",
-      "published": "2026-12-16T09:22:30+00:00",
+      "id": "b4bbddf95a1a",
+      "title": "Siete cosas que debes saber de María Jesús Lamas, la española que dirigirá la Agencia Europea del Medicamento - Redacción Médica",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONjNVd29ZVEFTUXJWeXI0eUEtVlk2aEFpSzBHSDE4d085QS1EV3BVclBzY2RTYzg2QVJ4X0dyUkcwT1BjWkNuRVMxNnk4Sjl1Rk8zeGxaZG9xTmtuMldVcFpfR3pSRXZvemRmbWQySS1qQnEzR3FEaFNmenVuMEIzdEF0dkpzMW80ZUNLT21wc1R1ZG9yMmgybWxFZDhuUVRTRVM3d1FfYlMyajlHcHQ5SHRBeHZiSWRSM2Rpel93dzdUSFpEejR5MXVPRDBtdV9PR0dnUW5aM1hQb3AtbzFzdkhUdHhXWV84Y0VRNlRvVUdQMlV2dFo0aE54WmJBLUgwTGhuNmdCaVFXX3BQTC1xQ3NR0gGXAkFVX3lxTFB3MnFKWUJOWWs2Tmhsc3hhTjVkbFBwckhrb3NRM3pJbFBsa2RScm9JcXEtSjdWY2U1c3N0WmtJRnROQ0ViZGtab2ZyOUlWVlF0YWxsVmVSa3Rza1N5UWMzMERwcnBYREZYMzdkQkVFV3FoYUtMdDUxYlJSaklCNktqWnd4ZG8wRTdldWl1MVB4c1UzX0YxNmZXNC10T1ppWmtZNlRlTGtkNVR4UngwdXgyY2VicXlPc3lPeWFhSmQzWnlpaUxxa1RMN2U3MjR1aVVmZ0doS19GeVlqQmdDSWkyakwzY3djN2VhYndOSnhRMTRPMzRxaHZyZjBfTGJzczVBcS15RS1tTGhMU3NSNW00NTdidDVOcw?oc=5",
+      "published": "2026-12-16T13:06:30+00:00",
       "source": {
-        "name": "Mujer y MADRE hoy",
-        "url": "https://www.mujerymadrehoy.com"
+        "name": "Redacción Médica",
+        "url": "https://www.redaccionmedica.com"
       }
     },
     {
-      "id": "9b8c629a875e",
-      "title": "España reduce en 79 días la financiación de medicamentos innovadores - Estrella Digital",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNelhwQTZNRmVNbEtRaDdOdTBTa3lBTnN4eUs0a2FYQkFpdWRadUlobk1fVE9aSExDamNrOG9fb1JoWFh1cUlsSGE5MVc1Z2VYSDNKTnBIeFY3MVF1SFdGelc2aGJMb2pEOGVRWVpVT3VqU3dFQmk5aEFpZTVEZl9uRVBjTTZycDNHMUdWRjdKYS05ZERPNjZ1dlJzWndqYjJGbHlpdU8zM21UX3pqYXJ0VFJXeTJBR2E2OEVvYVdZbC1NNF84VmlKNHBTUERSQkMtcVM40gHYAUFVX3lxTE5PNXczbFNKY1pqamRmeXpXMzQ3SlFRT2h4ejZTZ2FNWXYwMUQxUXF2YXlPV3Z4Ni16SFdnZmtjc1JfdXZuVjNGenhBZkxjZjlqc2pRUjk2blVUV3piaUxqT0VFcDhFTXBXb19VVFJ3UEllMzZ5d2g2aWR0Y0hxa0FWelVKd2ozLXJpcG5BUU1PVkgxTzFOQ2RpUm9zNS1TcVZhS2FVcGIwbmhTTnh5TWh3UEIwb3BQUWZMWlhVVDIwOHBqUmh0Q0o3UEVBNldRbVpxb1NtYVVrZA?oc=5",
-      "published": "2026-12-16T07:30:00+00:00",
+      "id": "bdae9376cd26",
+      "title": "Nominan a la española María Lamas para ser directora de la Agencia Europea de Medicamentos - EFE - Agencia de noticias",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTFI4SVl0MjlTalN0TTRYY2VNT0RHUy1la2FVZ1hXTV9oSW1QUlQxSi1qMlBpNl92T0xRQjJqMHZ0am90NWZDcnJFUjR4dlVKMjQ1b3c2NWJtdVhwTG85cjQ5ekVla0RvcFZLNmdWeUs2bElvMUtQNEN2Qm9XR1JXWlRBcGVqOXBFbnJlVVBjT3k1YWIzS2xHazI4Vkp1UQ?oc=5",
+      "published": "2026-12-16T17:34:47+00:00",
       "source": {
-        "name": "Estrella Digital",
-        "url": "https://www.estrelladigital.es"
+        "name": "EFE - Agencia de noticias",
+        "url": "https://efe.com"
       }
     },
     {
-      "id": "4ecb9b445e74",
-      "title": "La Efpia rechaza el enfoque de Europa sobre PFAS y alerta de riesgos a fármacos esenciales - Diariofarma",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQmRRcUdMZktIaDZoWk5yd1JMUmpwUndFYnQ0SVEzN2J3bHpQT05IVF9uaV9UTW9iOUZ4a2xuMGRVWm9EaXNpNExCQUlIMWc0UDdpbklMUGx3cldLbjB0SW92dXpsdmxnV1Jvck90V3c4UDFvM25odkIzNDVuam5pMEVXb0VKcDM0VGgwNUNHWFlSSG1VdnA0cE5abFBscWwyX2UyMGhDZzlmWmQ5ZjJ1YUI1TFRTRVNJbjBhQmVFanlHbE0?oc=5",
-      "published": "2026-12-15T16:21:05+00:00",
+      "id": "d2ae86254764",
+      "title": "Orgullo en la Farmacia española por la nominación de María Jesús Lamas para dirigir la EMA - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbVpFcFVMNk9SSWo0eWV2dDNmVFh2TDFNYXFoNHJFUFBOekV5Qmg4SWQxb21WZzhsRjZzZUs2RUV4OXkzUG51ZXJaRFZXRFBCaVZtakNyQmJPX3BaTjJGYlFiOFF3UlJ0UmNlWWJETng2eEpZUTNNZU1HbFkzVjY3RUZSSVc1YU0wb1JVclZR?oc=5",
+      "published": "2026-12-16T16:03:44+00:00",
       "source": {
-        "name": "Diariofarma",
-        "url": "https://diariofarma.com"
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
+      "id": "3816cd40574a",
+      "title": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento - Antena 3 Noticias",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON0Q2blQ1WmVhTkxsVGY4aS1oTFFLd3JDTk80cE5CLVdFUXoxQ3h5VUF5ZFZnc1piZGJyQ3BpY2w5cXJkU01CcFpYRkxNXzZMc2Y0Ymw5amdPT3hPSTJNNTV5dDdTWXZ6UmhJZHFGak1DQXI4OVh3WWk2aVh3WEdfdnRxbmpxcjgtVTlKMGdSYS1wWmJsa3dncjhzWE1feWl4dDd4anp2WjRGREt0UFZXWDBNYVlzZTNTeVFfSjc2a2pKTEpMalVrTWY4NVJkeUF2OFdhb25ua9IB1wFBVV95cUxNYURYM2V6bmM0bFhuS0k4cE5RRGgtaVFJNkwtVFBzZFU0VGFBRkd3RzBaSkJHbGFfR3k4SGY1OTg0QTR0SHRid05BcExlVk9WT3pQQUFFeXgzZC1GQXl2bW13ajVDdF9sZDYtRXFWVEJNU3NuQjl0ZkQ1OExLb2pRdTdTbUk4Nm5kS2VjNjJyZGY2ZFBlcWJsOUF3RFh6R0J3bFFEQWVMbkotMmdmcGRFSWRtM3lINjU5Y0pXUmpwMV8xWmJ5VE9BVUY0dmR6SDBKaHFUSjRESQ?oc=5",
+      "published": "2026-12-16T16:06:30+00:00",
+      "source": {
+        "name": "Antena 3 Noticias",
+        "url": "https://www.antena3.com"
+      }
+    },
+    {
+      "id": "2c48969143da",
+      "title": "Yermo, sobre la elección de Lamas al frente de la EMA: «Ha sido clave para el liderazgo de España en ensayos clínicos - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTGlLM3U5VEhIRXJlZlNoZDJQSmhlYW5nSG8zWnlmclNLSlRwZFZOV2kyTDJZS1R1NXJRNG5oMTNTdXNLU19XY1Y4c19KcXlNRFJ3dVB4N3E0MFhNc0N3a29FTjhybjFKblkzaWU1a0gxSmg1SnBqZ3NmOGZqSVg0OXQ5dmxPMjNZeUJwX3Q2VnFhaEdQWEtHeHgzTUdKZjNwRW44?oc=5",
+      "published": "2026-12-16T15:34:09+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
       }
     },
     {
@@ -204,16 +224,6 @@
       }
     },
     {
-      "id": "e9e84dbc5356",
-      "title": "Sanidad sitúa en 465 días el tiempo de acceso a medicamentos innovadores en España, un 14,5% menos que en el primer informe - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZFlIVHRNMHdIdUNQQ3NWVF9ReHVBVkQ5R3lvc3drVHNoTFRYQVJnWHBJdU1vVHNpdVk0b3RjYWNOY044eE9WWS1QZUtudVNyNTF4UkxnQWZHQjlpSmJoaDlZVi1wdk9RcERLWXJ5WGloV3ZOSGxtNVRYZlNEbnhpS2RuU2k4REhPUXlYUWhxcW5BYzZIbGx6bVh0ZFRKaGc?oc=5",
-      "published": "2026-12-14T10:49:25+00:00",
-      "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
-      }
-    },
-    {
       "id": "01d19edfe745",
       "title": "Raquel Martínez: «La farmacia comunitaria refuerza su papel asistencial, preventivo y de salud pública - El Globalfarma",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTU1Gczkza1FTY1NCZS1WelNWaWFVSjdUMnpIY3ZSM3J6T19xOVdfS3NxQlN4djFYMG5LTWtMa21vRUttMC1qLXNhOXo0QWNDa2tFNUhsdXRBZjF4T3JlR3B2X2ROc2RySmJfV0pUMk1IZTZ0X1dQSzQzZXk2N2dXSlR4bGIwTmw1dWx3MHhZeFRQbDg4UklFOTdwV2FxM2pUWF9WSmU3bFc3SmhrSm1oM1F2R2lkQQ?oc=5",
@@ -224,6 +234,36 @@
       }
     },
     {
+      "id": "e9e84dbc5356",
+      "title": "Sanidad sitúa en 465 días el tiempo de acceso a medicamentos innovadores en España, un 14,5% menos que en el primer informe - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZFlIVHRNMHdIdUNQQ3NWVF9ReHVBVkQ5R3lvc3drVHNoTFRYQVJnWHBJdU1vVHNpdVk0b3RjYWNOY044eE9WWS1QZUtudVNyNTF4UkxnQWZHQjlpSmJoaDlZVi1wdk9RcERLWXJ5WGloV3ZOSGxtNVRYZlNEbnhpS2RuU2k4REhPUXlYUWhxcW5BYzZIbGx6bVh0ZFRKaGc?oc=5",
+      "published": "2026-12-14T10:49:25+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
+      "id": "ce0006624017",
+      "title": "La Agencia Europea de Medicamentos elige a la española María Jesús Lamas como directora ejecutiva - elDiario.es",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTXBLS1JWZE5YaVR1T2YwQjZMVS01OTZUNmFYcEQ4aFEwU1pYMTlReUxVSTBBSEk3OS1VQ2ROUVNJcFI5VWJ1Ql8tVWFac3AwS2hLMTE4SGNxVjF1dUdhNS1SQ2QydkVhTUlZWGl4UER3XzZmaXd6YjQtNjF5ZjZwVmxIUkY2YVpVdnhhUWhpUDYyLTFUWXFDdGtJUE5oUGNYeldfQ3VodUpNWlBEeVZDaXJsdXhOQm4zakNMdFNLa3A0NGV5OTQ0MmJ30gHPAUFVX3lxTE9pUWY0VEVJYU12dnR4TndhcHZDekEtUEFhbV92cUV4S3ZVOG5rdzcyN0p2UjVGeU9rWjNJa3pZbEZNZVc2U2pxMTN1QnJ3Y1oxNi1JcXNFM2JQcTZJQTdjZVFBNUh4QThRY1BMMEU2RURkRUhZaVJLT1RNV2hDSzk3S0NCMmhNMUdVWUktVFluM0E1ZkpHcm11WWtSU0ZtX24yYUNFS0NoeFI3WGFBN2Y4LW5ydDhqaURmd3N4bXJBM0Q4ZE9tUFNzWUVoLUZTdw?oc=5",
+      "published": "2026-12-16T12:37:09+00:00",
+      "source": {
+        "name": "elDiario.es",
+        "url": "https://www.eldiario.es"
+      }
+    },
+    {
+      "id": "3b414c30a411",
+      "title": "La española María Jesús Lamas se juega este miércoles ser elegida como directora de la Agencia Europea del Medicamento - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd2kwcS1qc2xsUEw3Z0RGT09FMGVtblA1ZHdqZWsxM0xwNFNCNlpVMnNjeEIwVnJ5VUE2SVhhVEVCU3d0WnhlT3BDejI4Wk5kSzkzVGE0TmxiWEFCOVFkQ1MtN19NY3JDV0pNRHdpeWd0RTloem9IVmlNTDdiZGR2WkhRdVNWNmFkUkJ0X3FqaGNiWXFEQUdQMVcxaWh5djkwYjVVdmNNdG9MMllxOGxqY3JxZEpRYkEzaFJjOXNwN0RFN25sUFc1TEh6ZFZRa2FqWm4wZE1CODNNaHhiT1FJajNONU9FU3lyb3hWTUk5NktjSFJh0gGIAkFVX3lxTFBSWmJmVm9CdFRxcEhPRmttT0tvQnNFTEhoblcxOFlfNzltY3BtTnNiS2dLSWptWXVzUy1OMF9jODZ1S2FHM3hzbG9TT2ZvOGdSemtoczlTUDlFdmRKVS1kWkhMazc4anAxSWp6LTI2dUd3QUU4UFgtU2FSTG1CMVQxV0RGcFk3UG9rMVF0VzdFTFJjN3JrOEhZSkdrczJRUDl6dEhEOEttSnNzN21xMHJfMXY0RlNHbVNTcGNSYVk4dHp6SnBUY25NVEV1NGl6cEtVUXE5SUQyZ3dfMTJhVjZTVWxFVHpFUGdlVzlIS2tzdkoxV2E4Ql93MWgzWlBkZ1RMSTh5UVpYVg?oc=5",
+      "published": "2026-12-16T04:30:01+00:00",
+      "source": {
+        "name": "EL PAÍS",
+        "url": "https://elpais.com"
+      }
+    },
+    {
       "id": "3b73f0fbb363",
       "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién - CardioTeca",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5",
@@ -231,6 +271,156 @@
       "source": {
         "name": "CardioTeca",
         "url": "https://www.cardioteca.com"
+      }
+    },
+    {
+      "id": "e595e63f26e8",
+      "title": "Sanidad anuncia 6 meses de desabastecimiento para uno de los tratamientos más usados en hipertensión - Redacción Médica",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2hSbHlIVmJkQ0p6TTJ5T2djMk5Eck5pQnQ4Uks2bkIwVzltaVJTU0V4Y1Z2bVBtTmRsWlFSV1pYLTk3MDBCWDFVV2MtNW0xN0RiNjI4MHkxWmtUTkVkb1EtT1ZrRzhlTXA2TkR1VS1iQ1kxY0ZCRTRzN1Bzald5Mm9fS2daeDc0bFpIc2JTOG56NVVWbTRyYjlLRHl3cm1UVE1FZkhQUWJacHU4eHVscGdWMFNoQktxYnV0RnRuVGtsVFlwWU8za09PRmI1MkY3ZWhJNzRHV21pRHdqZzBUeHpETmtPVWItYzRSZ2ZGVHRCN1BUX2xSbzYtak10WmtTM1ZqU1BuVlkzSEVDTXpZ0gGUAkFVX3lxTE80SlZpMEpITjBuWDFjaTdJY1pCa2tIbDRodXIwZjVJYVg0dklVRUVLOTBqX3FYN1VEb0V1MFZRd0haX2U1d3B4blE1T1VKOGNlVWlrSEF1MWNlNmFrOHUtZXlDM1h1RWZXSEZVa1NpZlU2c3NicHZXSXBKcnkyZDRBRUpCbHRDQUxvTEtXMWtGdF9LNFgyX251azg5LXphY3ZJMXFpWVNfamJzMV9LOEtQRDVHOGJmdGNUQlk1elRmUzQ1LXVOVFJqSFBkYmwyakJJOEotSnoxVTBmeG14M0s0SG9SWlFQLTRya1lobWNJQk11emlma2pUVmFYQ0tvOWdjVjNkZm9sRUJvMjlxamZyTHVISQ?oc=5",
+      "published": "2026-12-16T09:09:57+00:00",
+      "source": {
+        "name": "Redacción Médica",
+        "url": "https://www.redaccionmedica.com"
+      }
+    },
+    {
+      "id": "4396f24dcb7b",
+      "title": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento - BURGOSconecta",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVHRVTl8xZTJjZDY5RlpCUTVPNXd1R1BwWDVQWUlSTXVOemwxa21rdXZ4aWluTURtVXNnWkRrSzBWbXFGQVdsSk8zb21TbXJ6OUlZdk55bVY3ZTlIX0RMdDNpOWZBekhROFh5M0RMM1dFakFlcm9rdk1aS0JLMkxTaGRtQ0Y0SWFSemxBb29EZHRESVZrZWprRXdkTU1WZlVjb2h6X3dFSHBiN1FYN0otbFFDRjJTS1l0NGVxSg?oc=5",
+      "published": "2026-12-16T13:01:54+00:00",
+      "source": {
+        "name": "BURGOSconecta",
+        "url": "https://www.burgosconecta.es"
+      }
+    },
+    {
+      "id": "9e099ce9819a",
+      "title": "Los veterinarios demandan una normativa del medicamento \"adaptada a la realidad de nuestra profesión\" - Redacción Médica",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQUExNZTBtcmJBQUFFUEc5LVlLblVueXhvcVVRM2FMR1FHRkpxZWl2eHM4bjRoWTgwSHBpTXhJVTlCLU5SZUViS2J0TWhVVEl3LW1NYmZIbGZCcnk0SXJQVmxxV2VfdkxtZDRfTmJzV1VFYVlxYWQ4N1V5Qnp2c0ZiR3NLUVNmeWw2endnNFViQmNkdG5pWGVHQ1d1SjQtY3BjUlJibUhoTGd3UHVhU201V1NCRTlScVAtMUZKbm5SOFI4Zm1WQnV5U3pFek9WeHlrcnF6Rk5qTFdEcUZNSFFwY1lTYVdGRmYybXc4d1dXOXFnV0tia2RmSUhTdVZCWGtERWdJVzJPOTlZUdIBjwJBVV95cUxNS2RMcDBob0JZemZneGtPTXRKZmNYUkQzc1ZKaGNtNXZQTTgzYUNlNjJRTUVuTjl3RmJNeXRxRU1WbXd2WksxNExBQlBRaWdYaks1anNiOTl3T3h0THIwaWNMODY2VEpQckYwZjRWY0FKT0ExSllrQnRTSXlMMDFJZjl0WGpoT01TX01nV3g3LWNQT1UwOFZpaFNNTjAtU205a3YxZXZPQW0weHNoX0ZUNWUxNTBUc0hrd01LNHFwUnNaRmVZbHhkMGR6ZFY3RzJBcHBSQWRhSmVyZ3g2ZDZaZERtYmNncUt0MFBmRHl1bWxOYjJ1eUlaMl9mdjY1Z2hpU0hJTTlCRzgtTldpUy04?oc=5",
+      "published": "2026-12-16T10:03:25+00:00",
+      "source": {
+        "name": "Redacción Médica",
+        "url": "https://www.redaccionmedica.com"
+      }
+    },
+    {
+      "id": "075fa38b51a9",
+      "title": "Las restricciones europeas a los PFAS podrían poner en riesgo la disponibilidad de medicamentos veterinarios - Diario Veterinario",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3VOSk5yQ0w4dk1Sc016ZDRiV24zR21fb1loS0pLc1RQVE1qSkNUeHhRazR0WFk4bzg1TGZ5ejBDbzdLNWZlUm5DXzktbURLY3ZGbWVjLWVxSGwyMTFvTk16dlM1SVJqR3BkdzR1YVpKOERTZzNhbHlxWnVUM2ZBeWg3UGNpQ1NlM3k1bEFUSXNzRVFCaDVYQ2lrWEVyUEhBclRKcTlNdlkzQ2hLdXlPYmlERTIwQXNpLUF4c3JpUHBBTE9MRVpiVUxZNW4xUQ?oc=5",
+      "published": "2026-12-16T11:00:00+00:00",
+      "source": {
+        "name": "Diario Veterinario",
+        "url": "https://www.diarioveterinario.com"
+      }
+    },
+    {
+      "id": "ef13bf8adc07",
+      "title": "Consolidar al farmacéutico y la red de farmacias como recurso estructural del sistema sanitario, eje del nuevo Plan Estratégico del COFM - Colegio Oficial de Farmacéuticos de Madrid",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5",
+      "published": "2026-12-16T11:16:56+00:00",
+      "source": {
+        "name": "Colegio Oficial de Farmacéuticos de Madrid",
+        "url": "https://www.cofm.es"
+      }
+    },
+    {
+      "id": "ac301e360927",
+      "title": "Vyvgart, en la polineuropatía desmielinizante inflamatoria crónica, disponible en España - Diariofarma",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMDRDaE01TnJ0dlpNSU9sa09rN05hZFlQckt1M1QxNjBrTk1VNV9qRlRLYUdNcm00Yml1OUduaGh1UUpqRnhPQmdHTzY5aW1YWWN1UjdIWnpxMGVVb3FmV1h1c3B2cHFpTkp0Y1RTV3gtM0lTcmFDY2JxcDh0TWdYTjRIdzhjckdZSlEtX2NxNGE1WXU4V2hHSXRjWEJLVUVzQ2x1SkxtRG1JNmxDejhqV2lkdGlzR1FaaVRweWFn?oc=5",
+      "published": "2026-12-15T23:03:36+00:00",
+      "source": {
+        "name": "Diariofarma",
+        "url": "https://diariofarma.com"
+      }
+    },
+    {
+      "id": "967b00108f0d",
+      "title": "Los médicos sénior piden una Ley de Protección de las Personas Mayores para atajar el problema del edadismo - Redacción Médica",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMHVPcnhMdDhxendPN1Q3OVpfS0lJUVpTVFdtRzBLc3dEY2JSUlpaY09nb1pnOEJJLUJzM2U0d1VyUjQ4U2txdGtxUk9TZENpM0Z0Y3NDa2NkUTJ0N01hUkJzRW10ME9rUmplS1RuMy1Dbno4dmFGUVpNcktJQkdrMDJSVU9fell6ZU1Tbnlud2pTUWdVbGtDVWRydXNYM2JaTjItdms5ZGZxcUh1WmowYkJVblVxVlJNRmJUWi1tcmF0bW1Kb1FFSldkSjF5TDQxWUtFVGU1ckNDWTVzSmk5ZE5iT00tc3hFRTdrQmgzQlo2TXJ4aFh1Z1Z3VUZqc3RHb1ZXUm5XNFRhVXlrSGhTZEVGWkVyY1B6SUpZ0gGgAkFVX3lxTE1PMTN4WEJheDJ1dnRWZ2xLSTR2bUJENzNoTTZGem1jR2FOUlRIaEc5cVhBcFI0dEMyRG5sbFQ4QW1KcUhobnRJX0ZXTm1PejhWUGg1b2RkYS0zd2pZaktPWkYySHQ1Q0RJMXotbmVHbFljX1B6U2pNUUJXS3ZCQU9jWDZVYVgyVUw0Ujh1akFfbVJiTHFHMVMxVlVBQlRsTmJSVGVxTWZJb2I1clQwYWRwc0FzWWR0NkliZXQzVkt6TU9IV2hkV2N4OHZnWlE3Uy1OYUwzZVpScUp3ZUFSN3BNazVWRk1aQWtqR3lmYjRacTB3REVTeVBlMnZSR3hSNE9Icmk3VGRzX1J1VnpQUXN3bEM0YXMyWXhhLVlnanBwcg?oc=5",
+      "published": "2026-12-16T17:19:09+00:00",
+      "source": {
+        "name": "Redacción Médica",
+        "url": "https://www.redaccionmedica.com"
+      }
+    },
+    {
+      "id": "dfc025535db7",
+      "title": "María Jesús Lamas, una trayectoria ligada a la farmacia hospitalaria y la regulación del medicamento - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNkluckZFbHVGQ3hMTnQtQ21GLW4zM24zcDJIMWJQNkVGZ2R0aHpSUEV2eEhweE9GckhES3lVUk9Hc29oNnoyeGRpQkR2dlNGYzU5R0I4cFhLS2lBWEdJeUNONGpYWDFYcGN4UmdCVmw2WDZwaTZFcHV4c3NJVXJycTRhUXE0eFNoT3c?oc=5",
+      "published": "2026-12-16T12:19:51+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
+      "id": "2b8a80d77135",
+      "title": "La española Maria Jesús Lamas, nueva directora de la Agencia Europea de Medicamentos - Diari ARA",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0lLdzlfWWxtUksycE1uT3RBUExWSjVuQm1KMWdzcWoxSHFmREdlbFM4akZoNmhCMUY3ZXJJNnhYeXVkOVhSX2VVMlpibk5nMk9jbEFQckdrRm1pV3NVQjU0eXA2bzJBQ3VnTkdhcU1pNGZ1NG1ILXdhZWUycHU5WkxJM3JjU3kyYlM5d1NJMHZKZWlFZjBXY2FBTzhGRmo1c3pjc3lHNVRkYm5zOFZWQTNFRjNaRTlMVU5iUA?oc=5",
+      "published": "2026-12-16T13:57:20+00:00",
+      "source": {
+        "name": "Diari ARA",
+        "url": "https://es.ara.cat"
+      }
+    },
+    {
+      "id": "0872996b3c4f",
+      "title": "El CACOF reivindica el papel de la farmacia comunitaria en la prevención del tabaquismo - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1JZZjF3eF9WYkpSZzlUcm1pQmNjT1JSS3NFMlo3UVRPaEpXRVROR2pydWJOYVc1aUlQWG9ORnVtWkhvdjdDamZQQ1FpR19JZEZZUGJnRHFWV0lIZjFkdkZybk5Ib2FYV1RZbnlUaE5sOG9HdHVtcEk0eC1aa3c5cG1FV0RMUFAtZkN5Rg?oc=5",
+      "published": "2026-12-15T15:22:37+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
+      "id": "5b7df65b7bd1",
+      "title": "La española María Jesús Lamas será la nueva directora ejecutiva de la Agencia Europea del Medicamento - ABC",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVldUTFVjT0JYeG1JSjVpejVUSElIR3RaVkk3WHFFTFNOeXVqcU9GQkZWTW1mMDJBdDNYSmdtd2NoTTV3ZFFnTnNVYk1SRDJrcmhrbm1EQThSdjFCZUp0YnQ5SDYtdmtpNXdIaVhZZTB4cmNLbVk0cV92ZVJIOUZMVTVieFN5SHdEVWhLaVRXSXFFS2hpcWg1OW5oMU1WZUQyUHctSFpR0gGrAUFVX3lxTE1yUEpGSDQ2TXY5TlBCd3JHNEoyNGx4enk5dW9JQlhtTHltNVBqZFAzWHdLYjhOQmd2alpPLWRqV1ROOU9qMHd2ZXdYSmlfR1pCenZ3TE9EVWl0dUtYX2dYc1ZQWWFvNFRmdTBPQ01peDVYZGdLRllINnpYWEJ3ZHBURVdUVVUwR3dhUC1CZVUzRmxYWHQ2ZEFGd2xFZThGaHVnX1VpVjR4ZGFXUQ?oc=5",
+      "published": "2026-12-16T12:33:34+00:00",
+      "source": {
+        "name": "ABC",
+        "url": "https://www.abc.es"
+      }
+    },
+    {
+      "id": "672e8d613d7a",
+      "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5",
+      "published": "2026-12-15T10:13:27+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
+      "id": "e035abbecdd0",
+      "title": "La Agencia Europea de Medicamentos elige a la española María Jesús Lamas como nueva directora - Servimedia",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVzBUbXdPLWx5eFVqOWpnUnNKNHpBcmdOdUVPTUg1MGFWNFphQzBMR3NSVDZMSmxwd01CdlBLOFVzYnVoeVZDbS1XZHpRWUh3dEhVU0szLVJabUxXZjJuWXZLQ2FaODlqSDVXN19adEM2dU11QkYyclhUSW5tWTBFTEx5M2tYc0ZnZnk1Q0xWZHhYM1Z6aW9EVEt3VnJ0VmRRdUxGQVpCQmdoMWNEUk5NdWV4VWRwMXJobThxSHVaUkJ0bGZlVFM0?oc=5",
+      "published": "2026-12-16T12:12:00+00:00",
+      "source": {
+        "name": "Servimedia",
+        "url": "https://www.servimedia.es"
+      }
+    },
+    {
+      "id": "3117b2b55b0d",
+      "title": "María Jesús Lamas, nueva directora ejecutiva de la Agencia Europea de Medicamentos - The Objective",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMHBKeDdJWUlNVl9rZ3RtQlJLQXNvZkh4ME1GcE5CRzdjb0hPZHVoTl9oS0FucmUxRG84cjFvWV8tZHF5YUFPMncxRGhOM2V5V01mN1FEYnRna1ZOMmU4ZEFUWXRrOUgzeFctSy1raVlTNkRORV8xdk5DSDNqQXBoWW9qbGlyMUJHcEsyeWNVczhRcDlzZEHSAZsBQVVfeXFMTjN0OEhNdHAxcF9FZzZ4M3dVd25WRTNjbDFXRzM2bnhqS1BtcnRVb2Y2UU10dTEwY1hFdnF2ZGltaHFWb3ltdXRzVThPelZOaXFjUTdtc21pYjlKODc0R1BaZUc2VmJNZlpEd2VZdXBEQUF2ZjEtc2RLemdvWnJzVWdtVUUzdjE4anJBTmVCQnp6Tjc0T0xhVnJpMzg?oc=5",
+      "published": "2026-12-16T12:48:18+00:00",
+      "source": {
+        "name": "The Objective",
+        "url": "https://theobjective.com"
+      }
+    },
+    {
+      "id": "51a9119adee1",
+      "title": "Sanidad recorta 79 días el acceso a medicamentos innovadores - Diario Médico",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2FMNmVyRnVHUUVnY3ozNFhKaTRzeEwzWEcxZGxRd2Z2VTkzZkJVbXJIYXljX0JRZGNERlM5MVZST2E1b1YzTGRpVkZ6VHg0MGJuQkpjNWtXOFRPNXE3T3c2SC1lMDBJN1FuUjlUX3gxZThlR0tfOVp5cGF4eDQ1RU9sa0xfUXR0WUl6WElYMGZoX0FlaWdfZ3BuRjlEZmZHbGdHSWVKWDFIOW8?oc=5",
+      "published": "2026-12-14T10:56:05+00:00",
+      "source": {
+        "name": "Diario Médico",
+        "url": "https://www.diariomedico.com"
       }
     },
     {
@@ -254,66 +444,6 @@
       }
     },
     {
-      "id": "4a165f92da6b",
-      "title": "MSD acerca a España la primera píldora que reduce hasta un 60% el colesterol malo - El Economista",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcklOQkQ2c1RyXzVFSzVNTnN6WkJlR0tXY3ZIQktzM3hDZVpsbjAyVXBVRTVUNkdBZ05XQk9VWXAyTnluSGpXRFQ5RDJROU5Lcnp0blVvN1hHdExSb3ZVNjNIVEZBNXRzWjNWZWNwbHZFczQ1bUpVaEMycWNRS2oyblZZYkEwTHkwanQzRmx2NXRnajJBMWdsbUFreXdick9rRWNwWFBPajVaTExuV3ZVWEk5TEhZRjlMd3FLSjhxbjM5TUh6V3NqQ2xRbkJtUy1TbVBSMTY0enlZWHNnSGFYemNLSUwzck1o0gHTAUFVX3lxTE1ONll0cHBVaHFsWHNaYTFicGxlcVRQTmFicllDWFl2b1dmSnltc0VuMzVIbl9mXzI5TXVCZXVUc1BraHdBaUJFVG0xUXRXU0w1MFo3NGpHY0duY1NoS2JTcTYxQWhEbDlMYy04T2VBR3RxaHpSS3B6UG1zQnFMX1VBX0dOWnpYQ3lWNk1QZ0lxSll5OXRZZ2FKdzlOcFVwbjNrNGxMMGg5dndreU12RzdBaHZ3cWpwM0s5S0xQTFVnNUZ3UFFBYjZYMjl2VUdtLTNMc0E?oc=5",
-      "published": "2026-12-16T05:00:05+00:00",
-      "source": {
-        "name": "El Economista",
-        "url": "https://www.eleconomista.es"
-      }
-    },
-    {
-      "id": "832123cf6bf2",
-      "title": "De los medicamentos a los pacientes electrodependientes: así prepara Sanidad la respuesta ante otro apagón - El Periódico",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObVgwUy1MbTNnbGI3QnNXRTlUQzN2UVRRRHpyTWdqeEhqVHZLQjN6UlVFYi1INi1OaXA1WGppaWJHSDkyVW5EZG1zbWZpT0lkSmRGUF9sUWZla0VqRnlzeVJYczVwRHFObE0zakNpTTZiZzBINWdsNVg3V1FLbi00Z1ZwWm82dlZXR0VHdnI0SXdTcHdzRGUzRjBUNVl3NjNwZDR3ckc0ZFFaRlNONXh6M281S0pyYjcwQ1RVd9IBvAFBVV95cUxQMGk1endKU2FBYmJ2eWU4Z2JyMldnT2FqaFRTYi0yUlcwbUVVVllDY3R6WWxFU2JacGh5SlZSdnFNcUVrWERJMzVub0N5a0lOT0JHVDFKUGdhOHNrRnJjOEZJMWpybzloQlZIb2lLZVJMV1VURzJRVm4taXdGMl9qZzhJb1R6cTR0VVh3Q1V1bUprbFRjUGxOVzQtRFpsUmh6R1EwSHRvejJfdzVtQUx3LWNPQTlXdUdla3hMbg?oc=5",
-      "published": "2026-12-15T11:19:02+00:00",
-      "source": {
-        "name": "El Periódico",
-        "url": "https://www.elperiodico.com"
-      }
-    },
-    {
-      "id": "018926e5cc26",
-      "title": "Los medicamentos innovadores esperan 465 días para obtener financiación pública en España - El Periódico",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYXFSNDJlUmNXSzFTNHE3RnRZdU0zb2kwRTBHMEk1Q2wwRlh0QUtWQ0pUTUZZcVdadkZRZlVnYUZJOUtOZmxpWGIwUXc5clRwenVGVlYwSGRzNXA3WVFZVXRjUUtKSWYxLWFWX05ZOGJUQWozbVd1ZDVETjh6a2RmajFyMnl6QlB5YXU4Ymo2ZFRUYXc0YnlDZllrWHh6ZVFRdHItN19aNF9OdWxRUGhGM1VvWTJ0YTdPYmc4ZjBRc2HSAcABQVVfeXFMTUN6TEVVVFhDb1dtNjR3ZTZEN3VadEtkNU1YMVRZb0hSbnZWOGxBczJ6R0RtaFJ3aktkMXZ3RVVrQXZlZE5BSl9QR1N4WUNRVlVhcUFQUlg2T2paVTBUYWM0YS05LTJoR0dUTXRMZ0ZvQXJNYy1xVUtvb0lVd2FoT29oaEF3ZXdwZkdPM3BpWjB1Ulg0b3dCSkZrY1BySkc0OWJmRTNFSXlrbXREU2NMT2FrTTJ2empmVmhyVDUzQlVq?oc=5",
-      "published": "2026-12-14T12:47:29+00:00",
-      "source": {
-        "name": "El Periódico",
-        "url": "https://www.elperiodico.com"
-      }
-    },
-    {
-      "id": "672e8d613d7a",
-      "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5",
-      "published": "2026-12-15T10:13:27+00:00",
-      "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
-      }
-    },
-    {
-      "id": "bc946ba5b13c",
-      "title": "Sanidad se dota de un plan frente a nuevos apagones - Diario Sanitario",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12amFTXzU3SkNGajlrZUF2cF9wdXNDbnpfMVRNRWxCVk56TlFQQzMzTlpraHhCalF0ZHJDVEVxQ1pWNWRTaU44bElScTNVUVp2enFtcC1sU3BTRFoyX1FJ?oc=5",
-      "published": "2026-12-15T13:12:38+00:00",
-      "source": {
-        "name": "Diario Sanitario",
-        "url": "https://diariosanitario.com"
-      }
-    },
-    {
-      "id": "c4f9cddd2bb1",
-      "title": "Los expertos alertan del aumento de jóvenes en urgencias por usar una inyección que prolonga las erecciones: puede acabar en una prótesis de pene - Telecinco",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbXJqaGdMOTVlTVpVRHpWa05SOHl0UjJrb1FFMFNWM05Xdm9fS1lUVkc3OFc5QXNhdEtfZVBEekQ2Tm13aFYzRzduZE9KUTIxVTZLYkFRUm1Zd09TZWNnWDdMMWc1aWdWU2pkcXU0LTBxc2F4UndHRU9YTjhBejJ3TDdOUFIxUzNqaHVmZFZseG5yVjR3YklpS2xYT2ktNFhUazNUZGFZUEJvUXNaY0t0elFOS1R6QnN2eVhJMk45RWo3THhqTkcyS2NqY2VZX1U4T3VpSA?oc=5",
-      "published": "2026-12-16T04:00:43+00:00",
-      "source": {
-        "name": "Telecinco",
-        "url": "https://www.telecinco.es"
-      }
-    },
-    {
       "id": "e580bc0e7716",
       "title": "UCI, quirófanos y pacientes electrodependientes: cómo deben actuar los hospitales ante un nuevo apagón - Gaceta Médica",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkFJRXM0Zl9qR2RFUzk1b0MxRXlUVjJmc1J2NTZqNUpFV2g3OGhvWUQyTU5xcmZUNHpPd2dYLW9NaEU1NGpINTBub190Sjc2blhmdU9WR3ZESWRTaGxFazcwR0hMamh3R1VwNkRuMzhWRlRKeGVYbUxlcWo0N2FTS2taWjg2R0twU1E?oc=5",
@@ -324,53 +454,83 @@
       }
     },
     {
-      "id": "0cf67f0fd0d5",
-      "title": "Sanidad publica un plan de contingencia ante episodios de falta de suministros esenciales como el del apagón de 2025 - Infosalus",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUI2MDBYVS1IejNUaUNtaTRWWmlEYXk2dVpRdDNTcDVObTNBM19BQ1VnUG5pUi05dDU2TVhzbHR4WTJoRTVad1BUT2NYaEpndXNGeGNQZHJYUGRLTlhDQnNLTzJtQ3pmOEIxTzNnSWZocnJ0bkpYTFpncmhlVWE2emMtSXJfQXJsMWxEblBGNDE1TEU4V0pOTmpjMkxWRTA5Yk5IOC1FekFSbEVmWUMzYkhXTXVNaGhEUU1XcnIwWmVRSV9YbUFSbk9KaEJxWVItLWNPZWdwOGNSTGtibnVuR2pVWQ?oc=5",
-      "published": "2026-12-15T09:57:06+00:00",
+      "id": "9d529514a65d",
+      "title": "Sanidad acelera la llegada de los medicamentos innovadores: 79 días menos que hace tres años - El Debate",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY1o5WnZwbURYV3J3VThSYW1ZLTlwbHk5V0xUNHRCQk9UWDFsZG5JQ3FEdWNUMHhzaXUxX3NETG9YNUIzcnBSaWI2amtsTHdiUklYeEx2SExGVUhNUUphLXoxaEQ1WUdrdEVjM2xjSWdQSl9FaXBxQWxINjc4czJhNGpadzNHN3Y1SUtCT1RqZHNldXUxUV90NXQ0RnQ0b1h3VzFnTDFZdUhkeXY1enVwbkNiOUxZbHBQREFlUGd3RFRUZGZUWE1na1lFc03SAdIBQVVfeXFMTlFpUGlEX2NKUFAyN3FFMlFRbm5xZWZKdzFxa3lhOGs0bTNueUJLVVY4dTJYaXJWZkNfSGw2R2J2TjFZYmhYTVlqcHY5RHFlRFNwZ1hzWkVQdy1rS3haZW5wWndpWU5ZcmdFWVZ3SjBqektHcXFXT3ZhQU02UHBxQ3BQVmRFRDRlcjUxM2xkUXRjeEZoZWhnVlNiYkpSU0pKMmJxb2xHbEdZR3QwbEN6eEtaTFFBT3Y0NERRYVJqZkhfTFRNU1JtcEdFRU9LLWxYSl9R?oc=5",
+      "published": "2026-12-14T15:35:31+00:00",
       "source": {
-        "name": "Infosalus",
-        "url": "https://www.infosalus.com"
+        "name": "El Debate",
+        "url": "https://www.eldebate.com"
       }
     },
     {
-      "id": "6794c41a487a",
-      "title": "El uso de antibióticos aumenta en Europa y subraya la necesidad de una acción sostenida para combatir la resistencia - Gaceta Médica",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXJiY0pnQTdhNno1Mkh1MkZ6YllTa3FMa0V0cnhQcXNZbUliX2tEQkpSYlBnMDNoZkJqUUZjaXNZSnkwcjlQOHhSSjZadDVGeHRsSFFsSUpraHRTTEJoVUh3bnpQODB6V2ZSZWpjTjZlMFdKVE1ZemZEQnJ5aS1CQTYwODNvOGhrOUF1U01mYUdtTS1KclhLcDYwSWQzSEVC?oc=5",
-      "published": "2026-12-15T15:36:24+00:00",
+      "id": "41fe7912a9b8",
+      "title": "Sanidad constata una reducción progresiva de los plazos de financiación de medicamentos innovadores - IM Médico",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN3RIbm5OX0FuSTh3RDdQNWJ3Yk52RmtseXExSUEtNnNzdjFMWmhBU0tQS1BwMlhPTmRVamphUFJycUpFYlRGZjVfMzl3LWlENE15Q0VyV3VhbzdoSmNyUDZyRUhzczg5VGJsdXcxcW96WlRQdG9jY1ZaQnJBSzFLRmd5MGRFcGl4OWJrV3RGQ0tEb0xySUxES2pGZHVWY0V2ZnBhd3pwaXdVcUt5WDhRRF9PT2lsODlhWDN5TXFNZ2xZUdIBvAFBVV95cUxPMUlOUmhQOHBIdno5MUhCX2tUWEgtbmJYak5CV3hTQlNJbjRZb09fQ25odEJyZW5JYXlMc2ltOXR4dkVZMlhsOXBhRVBqcjhEdEdtbVdBYzMzdWllaThOY24tc2l6eTlDNzV2Z2Q2RXYxUU1yTlg2NkpKbFQzdnhZX2tZZVIxczJLUTJvVkptOFNuRGxaNG5fb21qYUJGMzdYRURmOGF3cjZKTXhkYXVJaHNVdV9FQ0FlRUpBYQ?oc=5",
+      "published": "2026-12-14T10:32:00+00:00",
       "source": {
-        "name": "Gaceta Médica",
-        "url": "https://gacetamedica.com"
+        "name": "IM Médico",
+        "url": "https://www.immedicohospitalario.es"
       }
     },
     {
-      "id": "d34095fcacbe",
-      "title": "La futura restricción europea de los PFAS preocupa a la EFPIA por su impacto en el acceso a los medicamentos - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDU5d0hjbm9uV01ZcDFuS1VkaXBaSllSMVlibWF0cnlYSU9jZ2lvRG9HVVZSVWJMN1JZaTBCNDM1eUxrME9tdnpySV9KX0Ytb245UmNCYVJGXzVEV0E3elFScldxaTlVaDVYVGI2VXl6NlJjcHRVbG9Gejl2YUROWU00dndNQ0ZKNlBtQzN4UzhBRjdNN1ZnSEFmOExaczJtN21kTk5GVQ?oc=5",
-      "published": "2026-12-15T11:31:44+00:00",
+      "id": "addc63a91bce",
+      "title": "Sánchez alaba la elección de María Jesús Lamas para dirigir Agencia Europea de Medicamento - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOFdzUk5qOU1OSDF5Z0VuY3l6cDFyVHd0LVJBV1BUNVZtVzhVVjBubDF4Z1p6WERMTDMzZkVPT1VFZmdyWmx1anRkTG1iOUJlVW1RMzgxVWhRNEp6WXVpT05vMXE5cmtKS3N6WXNOYmFvR3UxdG1OZFhBSUduV3piVWV3aU40SENRV2lYMDdNeVBoSV9Dd0VNZjJGcGFRNTItNG1EZFhBOTdJLU9jNnI0MkxXRDAzV2xVUm9MZXJaMlliaER2NDlSbTFKUl81ZVVkVGV2RWI0TTFrd9IB9AFBVV95cUxNaEhnc1MxMjd2NlVGQXVYT0p0SURKTDZxTG9rLWVXakNUMXo0cGxRZzFnanhSQW9FVnl3RGMzbVNXVllodnFBdU1jWkF4SXQxbnY4SW00RmtnU2l1ODFHS2VjalVtRjhUWldabjNOSm80MTIyLTF1R25XMG5iMW1EQ2RVcXVEZ1ZOZG12SmJ4anhIRWZfOVJ0TlQ4aU14VVZsY2lkTmE1cWkwaV94WWc0MU9wM1VoMGt4SjY4TjQydHJCMkg4amk0U3NhSlk5dUw2UnYxdzhRY2FxT0UwTnRhaWZQRE12WV9XdFZvTUpoWU1oVU8w?oc=5",
+      "published": "2026-12-16T17:46:00+00:00",
       "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
+        "name": "Infobae",
+        "url": "https://www.infobae.com"
       }
     },
     {
-      "id": "cc132f6a8c78",
-      "title": "El sesgo de género atraviesa (también) la psoriasis: ellas sufren más efectos secundarios con los fármacos biológicos - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNy1EZjhfMWVhUmlBTlRGWjFUdHF2RGttTDZDTGJwMWFpU245VENIVExwQ3ZfcG9aRDZOR3Y4dEhSZ1BJb3B0dUhrbnFIN1NFWmFhZS1KcC1XVXpGbU5IcU9aX2ZSYXRDT2J4U2YtVk9YUW1fVEhlaDRMS3B4UlE2eEthUlhmT1M0c3ZoNWJTVHpCWGFOdmpJNl9CTUJEalJyem1UamZrdzFHNkZ3RXJ6MFJqN2NrYmF4bkNqVXJaRGN1dzI0c3NLUGxaYmRaM1hzRWcyNE9HWkhnODYxMFM4NkZvczg4QThGLWhFUzh5bG5oRVJKX0NLTzJhb9IBjwJBVV95cUxQTFI1MUswcjJqYzM5bXVudkJjLVlaZ0Q2N2I2UnZCcno4UmJMa3ZZUnE0ckF1bjFWV0QwWVljN2psdndjdTU1cTJ0YzNJWTl4dy1RdVZobk5CZUZRQmU1XzBhRWp0cUhCU3pWRWh2dDF5Q2ZkNHRBSExvUlRGWlZieWhyLWdBM3JYRWhBZ0RaMmxRQW9OaEwyeUJUei1sSkR4U0IyeDZCdjJnYndTRzBFUWxNYjVVUjFRZHlaaUFITFpaeHZNZzJ2WnBQUVhvTHFsdHhkalZZRm1ucmxQVXFmVmpKc1BiRTM3bmN4LVBEczZWSzQ3andjODItbnNHLXZCY2tJbmNiSUlUdDcydy1r?oc=5",
-      "published": "2026-12-15T07:00:00+00:00",
+      "id": "107760ced063",
+      "title": "La EMA elige a María Jesús Lamas como su próxima directora ejecutiva - iSanidad",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHFsNTFXUWpOV052RXVGVGhZSXFWOFBRdUdYQjdNaVBWVUJwSnFRMjFuNkFCU3pZU0ExSU9fQkxsV1hwQVBUaTlTTjBSV1RwcGphZkxqcWpoWm5xVkxuN1VzWW1aVGJoV2t2dUVXZDNPUHRFNGpUOUdGZUxIUG15ajBqOUlXN0UwZ1lrdnBWd1FUcV9jd1EtSDRKMy1Ndw?oc=5",
+      "published": "2026-12-16T13:11:56+00:00",
       "source": {
-        "name": "EL PAÍS",
-        "url": "https://elpais.com"
+        "name": "iSanidad",
+        "url": "https://isanidad.com"
       }
     },
     {
-      "id": "18ea6bb7ba3b",
-      "title": "Cofares reivindica la cercanía con las farmacias en su campaña de Navidad - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUm8tR2pDVlBsSXlYSmNQR2ZjVGh2TlRKemo2MWMtS29ydXpCdlZXNWh0QzhWdm5zd0ZSSVNoWWx0ZmdGSHJ3R2ZsSlpLeFpqUjl6TmJtYUEwWW1DZ0l2UnBGQ2pBQVpLNlFFZG9GazREOThMSzUtS043RHVfTE1URFBsODRwTWM?oc=5",
-      "published": "2026-12-15T12:26:21+00:00",
+      "id": "7c96362fbf97",
+      "title": "Actualización 2026: nuevos medicamentos en el Compendio Nacional de Insumos para la Salud - consultorsalud.com.mx",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZUlOSFVZd0lHaGxnWDN1dzR5c0FtMkQxQTh6TUZiZ0V4aUVBSV9QcHBGdHRDWHBabU5JeGk4TFMxa3Z1M0hlejQwQ0duTVRLd01oX0UybGk0SmN3SmpKR2lHTFhXUFJOV1ZUbGhvZi1XX0I5NmwxbnJhbVJfOE0ybQ?oc=5",
+      "published": "2026-12-16T16:17:01+00:00",
       "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
+        "name": "consultorsalud.com.mx",
+        "url": "https://consultorsalud.com.mx"
+      }
+    },
+    {
+      "id": "dfa5ff592c43",
+      "title": "El precio de los medicamentos modera su subida al 1,9% en noviembre mientras la inflación escala al 4,1% - Redacción Médica",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWFUyajBqSXdOZU53aE9xbUhtdmZYMW4xczl0R1JBNkFQWGJ3WXQyUWxSenNiZENMS3hkaDRTYnkyREtKM0pINkR4QzlBMFUwLTFEMWhZSGRmYkgyaklHaW1xVkVQVk5XRDVudzNoZkxtVmhkbHpHb1QyeC15dXBsaVdudW1GNnBjQkM5RXdVM1ZMeUN2NmZLYlN3Z1N2Szh1UWdBOWRKMG50alVhS2MzZk4tV2hxdmdNbHR2cFMyblRfRUdGNC1JNWZkR2x2bnJZcUcwS0F5cXdyUldsX2ZQSUlnaFN5dmN2RDhkYXZxMXVlV0FFVTJnTXN4NNIBgAJBVV95cUxQY0hLR2FCRkVyeldQR0QxZzBrZ0VhWHY5S1Z1U0g5SnZjMlpQVDZyRnpVZ1k4M1FweXlXOHdFMjFveVpUeTM5Q0YzSXlVVTBzT2lGZzNNMm9wZlRNOTBiNThhQXg0VGxlNE9CVEkzZHoyUVcybkJpQkdGLUdhWmdTR2cyLWNnWG9nVTlfZFZpQXJKekpJX1h3TVpmb096WUQyS0FvMHpMdGk0RjdwZnNJTTNkTUJhT2x2eU9EVWpHcngwSUQxQTY4VHhLbmRIOXk3eEJZSU9VWkI5OTdpX3cyYURWWkhmSjVub25lM0Z6cnZsM0VuOHdZUDVrbFB3TjVv?oc=5",
+      "published": "2026-12-15T08:56:37+00:00",
+      "source": {
+        "name": "Redacción Médica",
+        "url": "https://www.redaccionmedica.com"
+      }
+    },
+    {
+      "id": "9b8c629a875e",
+      "title": "España reduce en 79 días la financiación de medicamentos innovadores - Estrella Digital",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNelhwQTZNRmVNbEtRaDdOdTBTa3lBTnN4eUs0a2FYQkFpdWRadUlobk1fVE9aSExDamNrOG9fb1JoWFh1cUlsSGE5MVc1Z2VYSDNKTnBIeFY3MVF1SFdGelc2aGJMb2pEOGVRWVpVT3VqU3dFQmk5aEFpZTVEZl9uRVBjTTZycDNHMUdWRjdKYS05ZERPNjZ1dlJzWndqYjJGbHlpdU8zM21UX3pqYXJ0VFJXeTJBR2E2OEVvYVdZbC1NNF84VmlKNHBTUERSQkMtcVM40gHYAUFVX3lxTE5PNXczbFNKY1pqamRmeXpXMzQ3SlFRT2h4ejZTZ2FNWXYwMUQxUXF2YXlPV3Z4Ni16SFdnZmtjc1JfdXZuVjNGenhBZkxjZjlqc2pRUjk2blVUV3piaUxqT0VFcDhFTXBXb19VVFJ3UEllMzZ5d2g2aWR0Y0hxa0FWelVKd2ozLXJpcG5BUU1PVkgxTzFOQ2RpUm9zNS1TcVZhS2FVcGIwbmhTTnh5TWh3UEIwb3BQUWZMWlhVVDIwOHBqUmh0Q0o3UEVBNldRbVpxb1NtYVVrZA?oc=5",
+      "published": "2026-12-16T07:30:00+00:00",
+      "source": {
+        "name": "Estrella Digital",
+        "url": "https://www.estrelladigital.es"
+      }
+    },
+    {
+      "id": "08f47abc2c3c",
+      "title": "China, la gran farmacia del planeta: uno de cada tres nuevos medicamentos que llegan al mercado son de origen chino - El Mundo",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UeTUzd2pOSEp3ZGJodEIzcy10R1AyLUVpQ1dHeWFseXdvaURkem9jZ3NZTk9OeWhHVlZGN2VVSzVJSFYydUs3SUR6WTdBbk5nSHRUaE1YeHJYd1huUmVOQzYzLTI1N1N2REl6WWVpengwY3Roa0tvONIBeEFVX3lxTFBPNzBJTTU4S29kZVlKV09Jb2FpT25zZGFBWGE0M0JUSU5McU9zbUdqQkFXM3lBWTVRRGdmaEVGVF9wVFpkWExkYVBPTXNkVG9kSEV4QVRibWdZQXlDc2NFY1kxVGl4YXlxZzJyblJFM3FxWXRUYzhWYg?oc=5",
+      "published": "2026-12-14T21:24:39+00:00",
+      "source": {
+        "name": "El Mundo",
+        "url": "https://www.elmundo.es"
       }
     },
     {
@@ -384,83 +544,93 @@
       }
     },
     {
-      "id": "727ded360469",
-      "title": "Los expertos anticipan un nuevo bum tras la llegada a farmacias de la pastilla contra la obesidad - El Correo",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFJrcldoMWVfeVYyQmViRmVrR2RqVVd4Q1NRTjFJbncwWHZLOE1aWHhtTjZYMmY3bTFNYmYxS2lXQmNPZThrZXBFMF9DSGdvMkthdF9jQ0JhTmEwZmtmZGoxaFZwT0Jkd0NiNXlsd2R4ajBac2RFMUdSUDRiZXROYzVHN3FCcWVZUDMxZTYzNW1hNE1NYU9FaGY4bmlER202RzdxQlFnSGt1aU1sZHZBdUxvXzHSAboBQVVfeXFMTlJfY2ZvVjFwS3ZGU2JYeGsxY09FVVhxZFQ1NUFBWjBNUUYzaDRCU3dUS2hRX01ybnRUVW1MbnBmcFk5ZjlqZUpUc2xsNTc0bWMybVZNMk0yRG80S3o0VjBWbHU3TjJmLUFOV3FxdzEyMHBSY3FseW5pSGVnQVFRMGdLT0RuVGZ0Q3J5dFI0UW9CYkQ0Zk1nV1dpUHJoR2FIVHVfSUJKUi1IZFFsTjhycXlNd015ZFE1ajF3?oc=5",
-      "published": "2026-12-15T23:36:37+00:00",
-      "source": {
-        "name": "El Correo",
-        "url": "https://www.elcorreo.com"
-      }
-    },
-    {
-      "id": "d05888f16a5d",
-      "title": "Sanidad recorta los tiempos de espera, pero sigue sin financiar uno de cada tres medicamentos innovadores - El Economista",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSXhBQ1NaTVJTZDY3eE9wWENELXpKbGhnZWZNbHJwYnc1Vmdab0JIRjVWNE10VnM1QTBpblBUMDB6NC1KQzg1LW9naS01X0lkSU5rWXF6SGNESGtJY0pXRUhlSHlmVXIzTU1jZXBNakw2aDNEeUhaWDBqa2o2ZWlMb3N2WkdrZ1ZTMEtpSFN4RWZwYWVyU2lpVmFVaU52VVVDM21RUWN5NVlzVC1hQk5YVnJCWVAycm5nQXlBc3NvUGZrbkE2aVRSdDlMdWJSZUZrYUEyQ2xxcDRZTlAzcGVxY2h6cGJVMUVZdnZMZVB3Y3FhVWVNdVZlOFFkaEhqcXJZUWRvOUMzc1bSAfMBQVVfeXFMUGVETC03MHBReWJaWlFBTGJCbUVmdHNrTnZMeXJjRVB1Q0MtamVxbElTM191ZGhLRVItbnByYmMxR3FVYUxaUk1Gemk2NlgxVi1KVFVNZ1FyZ25iOXpMd05nU2lOaEVUX3BBdFczY0lXTzRaUlRDTVczUW8tWmx0bkRiWW9VNWpvc2dPS0Z1RXRUSmIySGlGeDU1TFdNVGlGOGtHMEV5NlZwRk1xaTlSYXdGOVJxRHBKZllJendZWi1uYTBFbXpZOFQ4SElGV3g0OHNsakZ0U0l1ZzdwNGxkWDQyOGFFUGhtQ3NzelFTbHJROHcw?oc=5",
-      "published": "2026-12-14T11:45:30+00:00",
-      "source": {
-        "name": "El Economista",
-        "url": "https://www.eleconomista.es"
-      }
-    },
-    {
-      "id": "a86524ac2d5b",
-      "title": "AESEG estima en 200 millones de euros anuales el ahorro bruto potencial de los genéricos de apixabán - Interempresas Media",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmpoVk5Kby0yWUtNNEQ4YWJqckhRRGlHTFJzemZ1bFo5cE9JV09Qal9yaGcxalpzb1lHLWxMRlQ5UkJLMl9CNmV0U09QYkJncHBmSGJBSXNnNlVzaE1zZzB2VHhVT29QVUY1bXpZaTNVTkRhSU9NM0RjNGRZd1M2MUd4VGt3ZXE2eHJlV3VlZ21Nc1ctYVRBYndSLTVpZE9rSFR5MmN6NGV3RjhwaWxJeEFlbWtqd3VkcGhPdXFmQmNETWwtU3lLcXViNzQ?oc=5",
-      "published": "2026-12-15T10:19:16+00:00",
-      "source": {
-        "name": "Interempresas Media",
-        "url": "https://www.interempresas.net"
-      }
-    },
-    {
-      "id": "04f007f0d64a",
-      "title": "La SEFH convoca nuevas becas para recertificar a farmacéuticos hospitalarios en oncohematología - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbG9ZU1VyLWdqdDNPYUlmd2xYU1lVYUU2THlqYV9pdzFCTG1RS1J2d05QdGdReF9vOGd3bXBLQTVjOFRRV21QTjNvWFNKU2M2NzhOc3RId0ZQUVVyRWJ2S2V3Q2hUUzBMcmZYc3lrTlhOVkZvSVhzU3c4eXUxWDYzLU9n?oc=5",
-      "published": "2026-12-15T11:34:43+00:00",
-      "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
-      }
-    },
-    {
-      "id": "22bf417ea9d5",
-      "title": "Los genéricos de apixabán podrían generar un ahorro de 200 millones de euros anuales - IM Médico",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN1lUeGxScTJjS3VhTWVmVGFCNkctenlmcjZhYkg5Q09WXzkzSDNicC1XX0k2a2w3b09na042OFZjOURFZVdkUnhVUlFicmZ1SFl5UVVDT3Bmc3dtM2NzOTBXMFpFVGtjWlFsLU9ra2U4djVmOFpwdlRKOGtJWUZ1Y0UzZnoyNFJycmZGZkxWM0h0RXA3LXZ0bkdoeTdDTU83bzh3enVFMTV6VlhuS1lUZW1PbXY3MXJwWUg0aGh5NNIBugFBVV95cUxQVXNsemRXeGRlOEx4QzBsUGlVNWhfbmZiSW1aRHRxV05wdVAtNjljQ0o4UFAxMXRmZmNpR0lJSC1ocDctdkktcS1SdFdoRC1Udl9DeEhQaEZaZjc2NDIwNW0zdldod0hiR0lMX3RZOUE4UEdtNnRTTVVjLWhHSlJIMm5nc3k5MnV2enBpazJEbFdrejJwTUU1ZjNra2JxblZKTDBxUFNpUVNEQ21LbS1XSzBsbXlWS2lOY1E?oc=5",
-      "published": "2026-12-15T07:45:00+00:00",
+      "id": "b8ebbafe50d5",
+      "title": "Enlicitida recibe el aval del CHMP para el tratamiento de la hipercolesterolemia - IM Médico",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQakJyUHBMVlFFS2tzVmZrcjMtQmhuRHgyeEVReHZ0emVCbEVpanJIVVl0cHJaYlZUbk42bVJ1YkRldlJFOEd3THlZUmpiTzhfVnZVaU5CVHFtdFdpdXd2bzZoTkNTR1ZNQ2VSQkp3SXRlczJ5Z2ZUcy1JSmN1NmROVFRZSnZZVXhTZHJUY2UxVF9ZQlU5T3VhaUNQNm1UeUoyZW1OeHVHZ3ROU1dZOEdIZUVXSzN2NHZuc3ZhZzJyY2RNZWvSAb4BQVVfeXFMT1lJLVg3My1SWGljWU5DVkhNUzU2SFZ1Z01VUGUxbkRlUDFZZGxsNE1sQ3FIWHR5dWZFR3I5dXJBbDRFaHY5WXVsaXJ3QW1hVEY2dnR3NHZGaFZDTGlDN0hIejNXUFRVTDhkN1lnVkUxczRSYzlpdWdPVWpiRjlodnJhVGZKMldIblRFMndKbmx3bWVMTWZNYmxyYmFSZm9DT3I3MGpKSURwVW1RbHRUdE45dGRjQm1LcGdna1JIdw?oc=5",
+      "published": "2026-12-16T08:30:00+00:00",
       "source": {
         "name": "IM Médico",
         "url": "https://www.immedicohospitalario.es"
       }
     },
     {
-      "id": "305c0d5641ff",
-      "title": "Preocupación por la falta de colirios en las farmacias españolas y el riesgo para la salud visual - 20 Minutos",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3FaQUhZZlFfNHlYUjJWSUhaV1YxamdNU0Z1ZTE1VzVySXFtZDdMdmRlRlhSeFcyazNWZGgwd1kwVGFVaXZhdEFxSnhPNVVrWlkzTEhHUTQwenlQX3A2NGlxOG1YSkc2WUZiQjhQd2NKVVV2bXZPSURNUjRCMUtTcElxREZvMEVOR1NiZVo4ckZfWEI1UmRjYXlaWW9YN3d5bVFkdlFHU2pldUdJMjJQM0Y0UVFMQy00TFJTeXZJc2ZMMVMx?oc=5",
-      "published": "2026-12-15T15:03:45+00:00",
-      "source": {
-        "name": "20 Minutos",
-        "url": "https://www.20minutos.es"
-      }
-    },
-    {
-      "id": "6d55bf3a2918",
-      "title": "El COF de Gipuzkoa advierte de que el omeprazol no es un “protector de estómago” para las comidas copiosas - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2VrTmN5RGVsVTZFNUdrdWpwZDRXVjBpN0xCTTR5VGFuMzc3UUxOQVh5WXBvNkxLOWdCckt5Y3ZkVDR5N1RLOURqb0E4cW9vdnpGVVNqVERKRTdKdlVPZE9uOEpETnAwbVU2YU1pdGQxSERXZE1vT2ZjMTZ5YTFoelB4V0RQSzNjNlZiSGNidUlBRGt6enEwaS1leGItUQ?oc=5",
-      "published": "2026-12-15T08:24:00+00:00",
+      "id": "d34095fcacbe",
+      "title": "La futura restricción europea de los PFAS preocupa a la EFPIA por su impacto en el acceso a los medicamentos - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDU5d0hjbm9uV01ZcDFuS1VkaXBaSllSMVlibWF0cnlYSU9jZ2lvRG9HVVZSVWJMN1JZaTBCNDM1eUxrME9tdnpySV9KX0Ytb245UmNCYVJGXzVEV0E3elFScldxaTlVaDVYVGI2VXl6NlJjcHRVbG9Gejl2YUROWU00dndNQ0ZKNlBtQzN4UzhBRjdNN1ZnSEFmOExaczJtN21kTk5GVQ?oc=5",
+      "published": "2026-12-15T11:31:44+00:00",
       "source": {
         "name": "El Globalfarma",
         "url": "https://elglobalfarma.com"
       }
     },
     {
-      "id": "e6606321a430",
-      "title": "La EMA, la HMA y la CE inician el despliegue de la información electrónica de medicamentos en la UE con las vacunas - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHZBZEpaSTA2QXVfNmM2bDA2OWhiYXlzMC1fNW9qakJ4OFdteHNiUUloRU9rNER6ek9FNkgyVVowLU41clBsVk4xYmFNSTFSQzhXYmxmMFNrRF9EdzY0eURRVmE1Z0NjN2xLRDFfcVcwa3lIYkowdWYwVkYyb0t2RWh6QTNkSkFWTmtadDZOQm1uMXZIZ2gxLWdKNjBrd1B4M1lDdXdrZVE5T0ZiZ3VZblY5OTZIWHIyeDAwLQ?oc=5",
-      "published": "2026-12-14T12:53:12+00:00",
+      "id": "196e2e1560cc",
+      "title": "Inmigrantes locales que han estado detenidos tienen dificultades para recibir atención adecuada de salud mental - El Planeta",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcjJzbHk0Z0Y3NDliaUg1cGhIUjd1WWROLWpia2Roay1TekpRb3hlNUpPLVFPX2ZFMnFOUThWZkRmM1J6VkZUcDR2Wjdrb2RQbDNhNmxIVFBQQmlpdnVnOTAyTV9PTFJJd1FIYzdEWHVBbmF3N3hhamtDWGlJZWdoQUY3N1RvYWpyZnd5TUZtU1FHSU5TemQwdnVHWjNIYXRtOVplRmpIZG9VSVRGRGNyME8zWjMtUVpoSlM1QVdwOHVkRXAtM0VmZkVUc2dkczBySHV1bGJndzR5clA1cEpBM3FydlV2MkRY?oc=5",
+      "published": "2026-12-16T17:47:47+00:00",
       "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
+        "name": "El Planeta",
+        "url": "https://elplaneta.com"
+      }
+    },
+    {
+      "id": "4ecb9b445e74",
+      "title": "La Efpia rechaza el enfoque de Europa sobre PFAS y alerta de riesgos a fármacos esenciales - Diariofarma",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQmRRcUdMZktIaDZoWk5yd1JMUmpwUndFYnQ0SVEzN2J3bHpQT05IVF9uaV9UTW9iOUZ4a2xuMGRVWm9EaXNpNExCQUlIMWc0UDdpbklMUGx3cldLbjB0SW92dXpsdmxnV1Jvck90V3c4UDFvM25odkIzNDVuam5pMEVXb0VKcDM0VGgwNUNHWFlSSG1VdnA0cE5abFBscWwyX2UyMGhDZzlmWmQ5ZjJ1YUI1TFRTRVNJbjBhQmVFanlHbE0?oc=5",
+      "published": "2026-12-15T16:21:05+00:00",
+      "source": {
+        "name": "Diariofarma",
+        "url": "https://diariofarma.com"
+      }
+    },
+    {
+      "id": "0cf67f0fd0d5",
+      "title": "Sanidad publica un plan de contingencia ante episodios de falta de suministros esenciales como el del apagón de 2025 - Infosalus",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUI2MDBYVS1IejNUaUNtaTRWWmlEYXk2dVpRdDNTcDVObTNBM19BQ1VnUG5pUi05dDU2TVhzbHR4WTJoRTVad1BUT2NYaEpndXNGeGNQZHJYUGRLTlhDQnNLTzJtQ3pmOEIxTzNnSWZocnJ0bkpYTFpncmhlVWE2emMtSXJfQXJsMWxEblBGNDE1TEU4V0pOTmpjMkxWRTA5Yk5IOC1FekFSbEVmWUMzYkhXTXVNaGhEUU1XcnIwWmVRSV9YbUFSbk9KaEJxWVItLWNPZWdwOGNSTGtibnVuR2pVWQ?oc=5",
+      "published": "2026-12-15T09:57:06+00:00",
+      "source": {
+        "name": "Infosalus",
+        "url": "https://www.infosalus.com"
+      }
+    },
+    {
+      "id": "bc946ba5b13c",
+      "title": "Sanidad se dota de un plan frente a nuevos apagones - Diario Sanitario",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12amFTXzU3SkNGajlrZUF2cF9wdXNDbnpfMVRNRWxCVk56TlFQQzMzTlpraHhCalF0ZHJDVEVxQ1pWNWRTaU44bElScTNVUVp2enFtcC1sU3BTRFoyX1FJ?oc=5",
+      "published": "2026-12-15T13:12:38+00:00",
+      "source": {
+        "name": "Diario Sanitario",
+        "url": "https://diariosanitario.com"
+      }
+    },
+    {
+      "id": "832123cf6bf2",
+      "title": "De los medicamentos a los pacientes electrodependientes: así prepara Sanidad la respuesta ante otro apagón - El Periódico",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObVgwUy1MbTNnbGI3QnNXRTlUQzN2UVRRRHpyTWdqeEhqVHZLQjN6UlVFYi1INi1OaXA1WGppaWJHSDkyVW5EZG1zbWZpT0lkSmRGUF9sUWZla0VqRnlzeVJYczVwRHFObE0zakNpTTZiZzBINWdsNVg3V1FLbi00Z1ZwWm82dlZXR0VHdnI0SXdTcHdzRGUzRjBUNVl3NjNwZDR3ckc0ZFFaRlNONXh6M281S0pyYjcwQ1RVd9IBvAFBVV95cUxQMGk1endKU2FBYmJ2eWU4Z2JyMldnT2FqaFRTYi0yUlcwbUVVVllDY3R6WWxFU2JacGh5SlZSdnFNcUVrWERJMzVub0N5a0lOT0JHVDFKUGdhOHNrRnJjOEZJMWpybzloQlZIb2lLZVJMV1VURzJRVm4taXdGMl9qZzhJb1R6cTR0VVh3Q1V1bUprbFRjUGxOVzQtRFpsUmh6R1EwSHRvejJfdzVtQUx3LWNPQTlXdUdla3hMbg?oc=5",
+      "published": "2026-12-15T11:19:02+00:00",
+      "source": {
+        "name": "El Periódico",
+        "url": "https://www.elperiodico.com"
+      }
+    },
+    {
+      "id": "8696c361ab10",
+      "title": "Sanidad lanza guía para abordar el sufrimiento emocional sin usar medicamentos - Diario en Positivo",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUUROVk9XWnRub0ZfTDlBLVl3VEJ3dnA3ci0wQjlubmYzOER0dTdaSURFQlZYa3VrUUNMWHRETUx0dU9uWHpJbUhkOXFDck9jV1luaEJMQVJUTVlFR0YwWl95ZGIwOFpHZVlpRkxyQkxRZUE5Q0U5bmFESFFNekw2ZUY2WVkycFlhWmgzS3BPQk9zSUZCUzJsTVpGVXUzUklPV0JkQUgzQ3Bxd1BOc1FTRUVzZ2pjVjVSX2IyRHVSVE5uYU5WRnFFcVZ30gHPAUFVX3lxTE9SNzd0ZzZnVVpjdm5NamJlSkJNLUNaQlo1V1BfWEZUeFZTSy1sNUVJRkJCdHFtTEZlU2xJc2xBTXk0VTdVdGZpak9NTnB4R2ZZQm1PdEtvYmYteGk0MXdZbXFlRWFSc0JBaW1taWRuM29PSDRYSUVqY2NJMGJ3amtTc3R3VFhhdlRTMHVoM3NsTEdwMlBkbnl4Q2pGNGR2aWhURVhVR3I3V1ZVU1RJTVNlYzlLUi0zSV90RW9rMmVIdTVHQmVJMmZDWm1SRlltaw?oc=5",
+      "published": "2026-12-16T11:18:27+00:00",
+      "source": {
+        "name": "Diario en Positivo",
+        "url": "https://www.diarioenpositivo.com"
+      }
+    },
+    {
+      "id": "a8187af74a49",
+      "title": "Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad - Telemundo",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5",
+      "published": "2026-12-16T06:03:00+00:00",
+      "source": {
+        "name": "Telemundo",
+        "url": "https://www.telemundo.com"
       }
     },
     {
@@ -474,33 +644,63 @@
       }
     },
     {
-      "id": "44e625f62fc4",
-      "title": "La OMS emite su 'sello de calidad' para el principio activo de Ozempic con estas tres implicaciones - Redacción Médica",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTUdLSmdsSGRZckZtbURQbHFma2l6Um90RkN2dnJDRUp3eVJKRmdKLVJXWEN4LXAtbk44dnhfa295VW9rMGFoQW5uLUZCdllzOV9lOXoyQTdZWHdjWnBBUEkyNzFvU0FDcFEtVGxGN3JDSWNJaV8zeE1JZ1lCVnNOSDZMTkxkVlgxUVc3RkpXSmtRc0pDQmRrbFBPS1lzaHpJUC02QVIwb1hOTlNmM3ppWWdGQUgyRG1KQ0Yyb1FrNXpuS24tMG1nSnZnUk1pbjd0Q0lyZFRkRF85dm0wQ0NDbTE4UklGT0swX2JXaVNhNmNJYjdRNUQ3YnRTU1pWeVNGTERXTWhvY0w4YkZZa1HSAZMCQVVfeXFMUENQRzRMUlZhdmlNLWRvV0NIRjNvNlU0VW83cjVRLUVJVXhtRFhJbmQ2NzJXTmdJUW0yVEZ3M2o5MHludjdoVWw1T1JfN3loR3p3X0cxeE82NlMzRm56am9Jc0pQeTB5a1ltS211NjRrOV96Z3h2aTJRMG16Q2FTcHZEOW8zTDdqZEtPaGJmamdNMFpMS09UdnNQeXNkdVJTWE9ZS3J5ME40SkVvVlBoQUFOX1NHNmhFLV9UMGJneFBPaEI0WnluUFRHbnJpTkdKMUhsdldnNjV5M2R5QW5oTXNCczRFSWxkODMxbGhyUk9lT3A1YlFEc1VIVFpQS2M3d2FXWXRWaldLZE5CZkNNdWNwTzg?oc=5",
-      "published": "2026-12-15T08:54:55+00:00",
+      "id": "ee9f9948bcf7",
+      "title": "La EMA nomina a María Jesús Lamas Díaz como su nueva directora ejecutiva - Redacción Médica",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV0tEaVVmUEJvQUlwWnpHZnBnV1JTdUdKM2lCQjFONklUSWM1SGZnTzNxQlpzWjhBX205MEh1Y1pUUW54NlllSHBnRWpaLUhZZi1LcFZ4LUtuRDB2M1E0SXdFaV9lN3ZUclYwanlzSGgyLTJtY2lDWGFxR0dpaVVTWThsY1BNNERjOGt0Z2lWWGhqUW9NbWZYX093YVNPLWxENTJTb21zSDBmVVhYc3N5MzVZSUtyZmN0LXY4RUNMWlUwdGlaSDZIUGowQ0MxMk5CNGRheFhWMXMxM2xITG1fTnVlSGpxRXRzN193TFlB0gHzAUFVX3lxTFBEOC1hMmMyX2MzamJFOTJWQllVMmtlNUlvdWxsbXdNb3o3OWdvT1Z0dExhOEk3ZzI0UllDV2F2U0NOQ1I2eDlxNDZXMV9ZaXdSY3N4U3lQLUdQQlk1YVN6QkM1RUJuS3ZyS2lobXE0UGlkbjItNGgxSUdxblpXMnJlcXpfZlNEbjhXeGNOenFvU215ajl4c3B2M19pYVpiYWlUT1lpUDRxTmdNSmNpUmZTTXJ5VGx4dmVYNlZVSFBqQjJObzk1RFRKSndldTNWSUgwX29kNlB4WTJsTG0zVUJsMUtBSkJsZHJyRlM1OVoybDNibw?oc=5",
+      "published": "2026-12-16T12:23:07+00:00",
       "source": {
         "name": "Redacción Médica",
         "url": "https://www.redaccionmedica.com"
       }
     },
     {
-      "id": "9082d0cd1327",
-      "title": "El fármaco que casi duplica la supervivencia en cáncer de páncreas sigue sin financiación en España - La Razón",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcU1PVmMxaENVc0tZcjhhWFFYR1hjZDV0UUptTUVqdWtCWTVQblZvajJDTVc5Q1E1enpEZndwd1hkMW5sS0RiRENocWdVdUI1b2d5ZllpTVZtSXRaSlFkRDMwSC1qbjdmRmpmd1Q3cUNPUEVVRjA3Ul8zd1BRQ0xmZkFRbXZZb0puR01YSU82LU9IRm1aREh3cGpkb2ZYa3FrdmhDWTZNOVN3SkR2YlJCSzRLS2dVTG1USGoxV0gtTjFZeUc3VWpUVFo2aUZxbUozelNaS0x0SzdkSUplNTQ2bUtvbTbSAfgBQVVfeXFMTkRmOHdjdXNqUlZRRWxMemdwczd1QUQtbE5LaE1DU3Q5MTJxanZFSDVfLVZkaEg4SzNSS1hjYVIzek9URWdhNjc3OW9ENTJWOEtJYjFUV2RVWUptMXF5Z1piLUFPOUVjOWl2SkpTMzNHWk5tLXZ0M183Tkh2WGtUZnNFVU9IMVp6ZklVNGptNG5TQnBkT2l5Y0NVV2FaOWo0QXVnQWxFb3dUYWdGdXh1Vy14eEVTaFBYUTV3QjRjQlB1UTlWSWllaEEtbl85UG96b1dmRnBRQWp3MUxXMmpFNmd5UUt4TzQ2TWl0OEFaUmV3LXc4dDdQU0k?oc=5",
-      "published": "2026-12-15T18:05:13+00:00",
+      "id": "c7f4423af93b",
+      "title": "Estados Unidos aprueba un test de sangre que permite detectar varios tipos de cáncer - La Voz de Galicia",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTXU0UERPNU9zbU1sNF9NZW9KOEk4cW15a3kxMXBJR2xsbnAwd09QX20wVmN5dGIycnZTZE41dzhlR1g5cGEyOEwtUUN4YXlodGZndTd1NUM3RXptQUYyMndoN2lMMTF0bnl6Q2NTWktPMWZjaGJLRm5qZnFiMUtHTVZUR0FRUGVGUlJrMUVPVklpVXVTSjRaYlV1bDcyN0tLWGktOGpmbUx3QlhRdjA4eU15cjc0WlV1SWFqZTc5cXNmMlp0NzNqR2xUZDRISU9Ka3B6WmYtZUctZ2tRUWdwVUJfNjIzNnFTSXNlMkpuNkNnaENGOUpUY2lYSzZTM1FaWW5yMkg1MNIBjAJBVV95cUxQN0psY21JLVR3NFZhV3dGZVpqdWxVQmhNMUp4LUxCYXlBTnNKOVFENkszaGdqNkFEakd2VlJWUjJUUVhINjRYQ0prOElDRUJBTnBpd25vOWhPenoydUJsNnczaXVzS1JHV3BYdHRyUmxDY3RSMlZnNTZvdmdKQlZNV0U2UWF1c1VmVl9JQlZXZXd0OWhERURVd3BSY0ZOdjJMTWlRS00tZk9EMEltLWlUdnZlTWhIOHpMU3lMMFo3dFA4Yzlfb3ROeXlHc2F5elpCWjZLQzA1b09VeF9ZVG1GVmFhMl95cGF1ejZORFRlSkhTd0JSb0QtSVc1OEhhV3RKZ1o1dGVkcUVLYWFY?oc=5",
+      "published": "2026-12-16T10:38:53+00:00",
       "source": {
-        "name": "La Razón",
-        "url": "https://www.larazon.es"
+        "name": "La Voz de Galicia",
+        "url": "https://www.lavozdegalicia.es"
       }
     },
     {
-      "id": "69fdbcf73e56",
-      "title": "La UE pone en marcha sistema de información electrónica de medicamentos y vacunas - La Web de la Salud",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUV1Z3d3eFdZa280S0k5ck5DYmdYSWp5YlhURU1kRG5SQVNUUW9DLXI1eXh0WFh2dmsxVzhFelBvZ25NYjNLN0l4RjJPV0YzWi1Yb0ViRzVJWFFlSzduaGxoOVlOZ1BzTGxyMS11dGpuTzN1Y05jeDlYMDBtcncydy1PdWhGYnJPZEV2dHVaN3gyWUxhWVh2WWhndHBrSmx3bXR4VFpyYjBab0NwZkE?oc=5",
-      "published": "2026-12-14T15:51:45+00:00",
+      "id": "43be9ec123bd",
+      "title": "¿Va a iniciar un tratamiento con GLP-1? Una experta le explica cómo cuidar su alimentación - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdU1lSTR3bmh2ME9WLWxrVWQ3VWt6bEZWVU1NMGhaUi1JSzdDdFJrZ2xIbHBYV3hYWDZZNFFXbnVfR012SHo2THotb0lTWDJvVEhkbFdFRVItSWFTSlljenhXSE5lUUpOaEFNRjdnczdCTXlXQ3MtZk96M2xLXzV3MUFSdGhQX1BPT2FxcXVPMllsOVlaSmdVdzFVQm1oeEM0ckpQTlYtX2xZakMyR0JrM1ZVcndhM3lMcm1xVHhTZmdqQ3l5Y3pTanNR0gHkAUFVX3lxTE5sSkZDZVkya1NZM1hwcUlKS1F6NjYtVURhUExXM2dNN1IzZnRlS2dPOS1jMU93c0NjN21DazFxMmwzS1VLZWtmWUJ0SE9CNGdQdWE2ZHZsV2JoV2ZtUS16R0V5WkN5YUNBQjZEbkV5ZVZkcnhNeVNubGp5VG12QmZfandha3Q3SWxBMWEwZjlQWXRicUhQWFZUVEJtc2RQUmEzbHcyTkZVekFaSnZhalU3WHZuM3VBRlYtVHo1NmtscU1GRkhHc3ZXekJEcWI2djVSb2g0UzR1WFAteVFkbVp3blA2dw?oc=5",
+      "published": "2026-12-16T15:00:00+00:00",
       "source": {
-        "name": "La Web de la Salud",
-        "url": "https://lawebdelasalud.com"
+        "name": "Infobae",
+        "url": "https://www.infobae.com"
+      }
+    },
+    {
+      "id": "e5a1f1626aee",
+      "title": "FDA amplía las opciones de tratamiento para pacientes con mieloma múltiple en recaída - Medicina y Salud Pública",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYU5SR09KcTJTYWZnQmZlaDdJdjVTNmExZmhhSF9HYXlpMnhUSHdNUmVzeTV6VzBsdWwycXFLMHVZQWoxc0R3RWdFQ05FaUdoVlFxWUV0WGpxRVdCd284ZDc0ajJyT05iMlRyRWZmVEdDbjFwM1ZwZXFXOGlHSnZqM3oyeEdaMFdUZUk3VGhlVE8zaE9WOU9qX0ZUeFlvM1hpM3ljNlZ2N1c3S3dDX3hmdFBOa1JnNlVBR1lTa05sWnE2dG1qcFhYbXBKdXQ2eTR2UnN6YmZaNHhFMER1WnBBQ3JHX0FSa1JMdEtRRmtR0gHyAUFVX3lxTFA3SWJ1eC1zMVA3d2dMWEdWUi1nWC1uQ3Exa1BHWTdmd1BZcVhEdk5saU9USHZvU3J1SEFkX3VlWDBPOTlYOVJMOGNaOFgwbzhWeklNMEhPNy00X1I4OUNJM3loYU9yMHdzLVFMQm00VjktNnI2dGpFLW8xVnhHMnh6enN5aEN2Q3lKTWFmeFZ0X0R6bGhrTjhPS2pzN0pRblZ0djFkSVVQM0dnd1EySU1lWlNmY1I0bE5ETmRWa2pnQmktZ1B3WC0xbkFCbHpaSmM3ZmhqNVhfY0VfZFV6eHJEV3dpZXRqckdqY1pEYTNSSXF3?oc=5",
+      "published": "2026-12-16T14:00:00+00:00",
+      "source": {
+        "name": "Medicina y Salud Pública",
+        "url": "https://medicinaysaludpublica.com"
+      }
+    },
+    {
+      "id": "2057b2710427",
+      "title": "Bruselas reconoce por primera vez la crisis de suministro de terapias para la menopausia - 65 y más",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRmxRSU1rQUpXazBVTmF4aGNEaWRXeTZsRjJuem8zVTZqd2Fha1JBSTBOeG01dXB0LXlRamNCSzRkWTg3N05CUUJsSW55bmx2S0t5bHFVZjhYN0laV2FIUjJGbGtXdFRSZDY4WHRRNGROTU5MRHByakFMMTUzZXdiZlpWeFZJOU5tVnQwUjFpcEJ3MEU0R2dJNmI2NUF0ejk3N3M4UVJKTU5MUnBDMkFaUENzMTV1dw?oc=5",
+      "published": "2026-12-16T11:58:00+00:00",
+      "source": {
+        "name": "65 y más",
+        "url": "https://www.65ymas.com"
+      }
+    },
+    {
+      "id": "4a165f92da6b",
+      "title": "MSD acerca a España la primera píldora que reduce hasta un 60% el colesterol malo - El Economista",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcklOQkQ2c1RyXzVFSzVNTnN6WkJlR0tXY3ZIQktzM3hDZVpsbjAyVXBVRTVUNkdBZ05XQk9VWXAyTnluSGpXRFQ5RDJROU5Lcnp0blVvN1hHdExSb3ZVNjNIVEZBNXRzWjNWZWNwbHZFczQ1bUpVaEMycWNRS2oyblZZYkEwTHkwanQzRmx2NXRnajJBMWdsbUFreXdick9rRWNwWFBPajVaTExuV3ZVWEk5TEhZRjlMd3FLSjhxbjM5TUh6V3NqQ2xRbkJtUy1TbVBSMTY0enlZWHNnSGFYemNLSUwzck1o0gHTAUFVX3lxTE1ONll0cHBVaHFsWHNaYTFicGxlcVRQTmFicllDWFl2b1dmSnltc0VuMzVIbl9mXzI5TXVCZXVUc1BraHdBaUJFVG0xUXRXU0w1MFo3NGpHY0duY1NoS2JTcTYxQWhEbDlMYy04T2VBR3RxaHpSS3B6UG1zQnFMX1VBX0dOWnpYQ3lWNk1QZ0lxSll5OXRZZ2FKdzlOcFVwbjNrNGxMMGg5dndreU12RzdBaHZ3cWpwM0s5S0xQTFVnNUZ3UFFBYjZYMjl2VUdtLTNMc0E?oc=5",
+      "published": "2026-12-16T05:00:05+00:00",
+      "source": {
+        "name": "El Economista",
+        "url": "https://www.eleconomista.es"
       }
     },
     {
@@ -514,23 +714,13 @@
       }
     },
     {
-      "id": "2e9b4a69cd26",
-      "title": "España recorta 79 días la espera para financiar nuevos fármacos, pero pierde velocidad en el acceso - Redacción Médica",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUEVGTUw4bjAtVW5WZkVlWmQ5d1pfSXFCUkhrYXhRRG5MeTM4N21aNEoyVEZUSHJETjg5eU5udUpJRGhZb3RTR0JBQTNtMHA4UW1hWWdHT3JUdGVjNVk3dFdPanVscVNtZk9jLXZGYzlnbDVPOXpZcFJoY1VkQmczc0Frel85aGcta19KTmpZaUNyc3AxNGtxelExMnVQMnZxRkRFUGJaQ2xUYWFhX1oxRG9fVHNIN0pYcHBwU1UzQzY3XzdkMzJ2VDk0cjNtaTh5UC1GMHZMaWFTRko0NTJhWW1qdHltU2RzNjg1NEZPdVpaUjNwcWxpSVFlQ3Z0UDg5TVF3WS11RjZ0dmdFckU40gGUAkFVX3lxTE5JM0kxOTJCdmhLd3pCOFBSdkVXYlNfOWVyeTZjbVdnOE5TZjBCRV9RcGFWNjNOWEVFTGVRM3pkSnYzbjlkbk9LMGlrb3EtS2FNSlFWOUM3TmZfcXB4d0xpOVRCZy1CMlE5eGlvNnpNR05jYUU5c1NlRERSSFpKMmxkU1lPekRyZmpLd0ZoS25iUGQ3MW5MZFFlU0U0T0NDSi1KTElaVUc2NmdVLV9qZ1ZtMEpZUExLTmRmSFpVZGFiUUNjTzZUUk9obWRVYjFuUGl4ZV8wRk4zQW41VWtYOHNVSTYzUWlZN0FwOFBWOWpReXhoNWd4YUhDMFl6S1FfTXhrRDhGY2pwT1B1dFphRnFIb3lfbQ?oc=5",
-      "published": "2026-12-14T11:00:57+00:00",
+      "id": "69fdbcf73e56",
+      "title": "La UE pone en marcha sistema de información electrónica de medicamentos y vacunas - La Web de la Salud",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUV1Z3d3eFdZa280S0k5ck5DYmdYSWp5YlhURU1kRG5SQVNUUW9DLXI1eXh0WFh2dmsxVzhFelBvZ25NYjNLN0l4RjJPV0YzWi1Yb0ViRzVJWFFlSzduaGxoOVlOZ1BzTGxyMS11dGpuTzN1Y05jeDlYMDBtcncydy1PdWhGYnJPZEV2dHVaN3gyWUxhWVh2WWhndHBrSmx3bXR4VFpyYjBab0NwZkE?oc=5",
+      "published": "2026-12-14T15:51:45+00:00",
       "source": {
-        "name": "Redacción Médica",
-        "url": "https://www.redaccionmedica.com"
-      }
-    },
-    {
-      "id": "53bcd2764b8f",
-      "title": "¿Cuáles son los 20 medicamentos que más gasto generan a la sanidad pública española? - ESdiario",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVlNwMEcxWWsxUE1UdGJZT2xPQWh5TDAzRXBGSHd3VEJMZGRsZS1FcUlFdzhhX3dudERSeFZVNWJuMVAzZlk1Qjlhd1d5TDh5dFJwcHFoTk9kOE12STQwVTJlUEU1RHpmZllkU1V5aHlfX3dDQVN2ZHJ2NURrRkxqYU5TUkRIUEVTSzlwS0JHN25RcjJ4SHloZVNvRjd0bmNyT09DbEh2ZTdZbklnMEhtR9IBtgFBVV95cUxQNnFrT2xNcEduc2R0NkR2aWJpeW9NdHcwQ1h0dzMxYXVlTGg1Vm5VOFZrNlpwMW42RThmZFRCMWZLR2hlSElrdHJTN1hGXzhpazFRX29GZTJZTWZ6YzJvVV8wR2gzdzhOWlB3YTJ1dGVQVW5FRk1KQTY4aThsb3YzOHBGcWJJQXpJYXNnb1hJdzg0ZWMxMlpjcUhtSmgwRXRKaVhaTkpQbWg5UXQtUUtBTzUwTkJaZw?oc=5",
-      "published": "2026-12-15T12:52:08+00:00",
-      "source": {
-        "name": "ESdiario",
-        "url": "https://www.esdiario.com"
+        "name": "La Web de la Salud",
+        "url": "https://lawebdelasalud.com"
       }
     },
     {
@@ -544,23 +734,13 @@
       }
     },
     {
-      "id": "c58ca7472db9",
-      "title": "Semaglutide y tirzepatida. Que tendría que hacer la salud pública. - Gestión y Economía de la Salud",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbTBtUTBsSHV0TG1ZY1FnemtMQmtlb1dlRmtLWHJiQldNb2Z0aHM0WFUyanVPLUZ2MWJPUHpMMDVjbVdxLTFvTFdsWFotQWZNWHkydXBvZVFHU2ZRSVVmQTJFelBmMVpYbkJjUzlaZndGaUtlMDZWWFVuV19hOXozbGVzR2FUby1mdW9FYVZ1cmdqQnpvWW5KaUFSd2phZTR1bnc?oc=5",
-      "published": "2026-12-15T18:35:24+00:00",
+      "id": "b10534267665",
+      "title": "Sanidad confirma problemas de suministro de diazepam y otros seis medicamentos en España: esta es la lista - El Digital de Albacete",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR1VPRERUbldkLUVmV0kwdEZId3R1RlZ2NFhtMTJJd3hoYmZuTVQwQ0x2dDVBeGQ5R0FpR3daMDFEdU02UzNnWlRVdzZCYkV6ZWhPb0RhcFMzQWRZam9JNmo1X0RXZUUtR0k0SmJ6LXN6MzB6UTZfUWNNeTBGS214ODBYTXpUZkVlbC1rdE5Hel9OWXdLcW9qazFidnpGejBlNGMwV1ZtV0RpM1ZvUmhXVXlLNkVkakp1UXhtVjZYM0tTa09sSXZ0WVVocWEwQk5YdjBVRWFTbnVBb3dHdVlTM0NWODhkU2tG?oc=5",
+      "published": "2026-12-15T22:15:33+00:00",
       "source": {
-        "name": "Gestión y Economía de la Salud",
-        "url": "https://saludbydiaz.com"
-      }
-    },
-    {
-      "id": "b6923ab56641",
-      "title": "Los nuevos medicamentos genéricos para prevenir el ictus pueden ahorrar 200 millones anuales al sistema sanitario - El Periódico",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUxpSUN5U2poeHUxQUdoRTdwRWpyaUQ5NHVZSC0wZ2FzQnltUFpHMVZnTHNLN2R0WThtRThFY0dRT3ZoRDhDdm9tUDF3V0FiRkF3RnozRHBNeGdnUnFicXBLMWpNd3dHMnVoMTZMcGxBRkpTd3FsRklxQlRYemNXQ0x3TThtUGpIZldZNkg1MnRpVWY0bEp1N1pxVU9BcXVkUl9qdUtaeEtkQ01nTU9pUHEtVUdiaHloTkI5TG4xcFMzNUNl0gHEAUFVX3lxTE9MYzhQZWRYOTd3bFQ5TjFlZEtBdlp0RjBraVViS0doZlhYdnNkN2lUTXhlSDBidlZGbnMtUk42c3R0UklrOXgxTW9FME9uY1JfU2FqRXl2ZzFFbWhJVHFHTnVlamxXdjN6cmh1Sk85eEhnWThldGRFLUQtUFktSV84Wi1ieHU0T3hlbDlXMkMzUEJuUnZtZm95WklPN3RPRWVYdWgtd3JEMHB2NmJ4cXFCZWttamFZT2I3d2E5T09MRER3dGE?oc=5",
-      "published": "2026-12-14T15:59:24+00:00",
-      "source": {
-        "name": "El Periódico",
-        "url": "https://www.elperiodico.com"
+        "name": "El Digital de Albacete",
+        "url": "https://www.eldigitaldealbacete.com"
       }
     },
     {
@@ -574,103 +754,23 @@
       }
     },
     {
-      "id": "f92932001d65",
-      "title": "Censos de electrodependientes y reserva de fármacos: así es el plan de Sanidad ante apagones - Redacción Médica",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNN1dnTXJ0R1VrNEdnNmlQdWNZMTdGem1jQUNhSHEzUXc4V0pDNnlTTURwejZ6M0pzZXJTUXdWVUxZZk1rSXVicGlrUHRSYkpha21LWjdQcnkzV1RvS1R5dFdQa0VSZXVoMDNRY3Z3ejROSUdpdEIwWGlmTk9RWU9hRDJXckVhVGFaSUdZQTFEOTVaNEk3SVZMY3NIUzR5YktLVkMweXJCRlBoRWdyUmRQb29Ha3FHbDlHSWlkVWZVcmF5WDlhTkxlUVJhbzlKcGFYaUhpbGhxUkFXbHRmWnRjeDNkcTZ0alJ5VXo4ckgzOXF2d2hGTVM1RFNB0gH_AUFVX3lxTE1TRnRKaGg0WHQzV2h0b0N1YmFGdnc2NUNqdWdCS1h4T2tTVXRSekdJelB2RUNNZEFYYk1mU1kwSEsxbzlNdERZNExtQlBneDA0WDVZVkxKemJLQzVuYlBvLUMtNl9Vb1BXazZqUW5ibmw0SmMxM19KZVNYSEtkM0RZWnpoTTFKUkZFRVRUcXh5NGNQcTNqbTR2SnU0QVo5WW8zTE9pQnJRcFBzWnRwejJOYTNGRDF5dGFEbEhENEVQTUpNMFU5WTR3aWFlN2dhZmZyNzE0ODVkZG0wTXc5WVVDWklYTFJROWhqUVJ5ZlI5U19XYUFjT1E1NHlweE4wcw?oc=5",
-      "published": "2026-12-15T11:22:14+00:00",
+      "id": "a400aea1e6f0",
+      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega - MinSalud",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5",
+      "published": "2026-12-16T02:50:25+00:00",
       "source": {
-        "name": "Redacción Médica",
-        "url": "https://www.redaccionmedica.com"
+        "name": "MinSalud",
+        "url": "https://www.minsalud.gov.co"
       }
     },
     {
-      "id": "b56024897dfc",
-      "title": "Sanidad recorta plazos de financiación y logra el mayor registro en la cuarta cohorte - Diariofarma",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT0l0aWNWY08yQ0FlMXN4eDBONjdPeDJ1bEFTaEZ3dDBNc2c5NUNMa0VPaEFSN0RmdHNEWGxtRzJJMEIwamdqR1UybVBzTWRmM1V4OW9oM2xpamtwYVA3VEJ3LVNjMFRtN09QS0ZDN244eWo5VjVidklZOXZPMzc2ODBIVC0wdjk1Q1E2SnA1dkJRV1RtTjlJWmhseEdyeVg0R1NIZmF1M1pGYU02cjdBRXU2Z3Y0V2lMeWsxbw?oc=5",
-      "published": "2026-12-14T11:17:54+00:00",
+      "id": "c4f9cddd2bb1",
+      "title": "Los expertos alertan del aumento de jóvenes en urgencias por usar una inyección que prolonga las erecciones: puede acabar en una prótesis de pene - Telecinco",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbXJqaGdMOTVlTVpVRHpWa05SOHl0UjJrb1FFMFNWM05Xdm9fS1lUVkc3OFc5QXNhdEtfZVBEekQ2Tm13aFYzRzduZE9KUTIxVTZLYkFRUm1Zd09TZWNnWDdMMWc1aWdWU2pkcXU0LTBxc2F4UndHRU9YTjhBejJ3TDdOUFIxUzNqaHVmZFZseG5yVjR3YklpS2xYT2ktNFhUazNUZGFZUEJvUXNaY0t0elFOS1R6QnN2eVhJMk45RWo3THhqTkcyS2NqY2VZX1U4T3VpSA?oc=5",
+      "published": "2026-12-16T04:00:43+00:00",
       "source": {
-        "name": "Diariofarma",
-        "url": "https://diariofarma.com"
-      }
-    },
-    {
-      "id": "e26396629208",
-      "title": "Cofares pone en valor su cercanía con la farmacia comunitaria en su campaña navideña - El Confidencial",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcmZSXzMwWXV6OVRCc1dVczFiSk9QR3VPaVRXT2FYZlJjZjQwRkxWSjRZcjlSTm9IZ1lzZUdScnp1OGJkNklYNzliNzgtREF0akFJQWFJWXJoZ01sZGRPZWo2WTZLdUp5aS13UDU3eUtLcG9JVmdrb1BtLTRaLWNWUUNOYzRNLWR5MVQzUXpPcEdUOFd4bENXUGxZRDNOU1B5?oc=5",
-      "published": "2026-12-15T12:46:00+00:00",
-      "source": {
-        "name": "El Confidencial",
-        "url": "https://www.elconfidencial.com"
-      }
-    },
-    {
-      "id": "2fcfda5067c4",
-      "title": "Sanidad establece plan de contingencia para crisis de suministros tras apagón 2025 - Córdoba Buenas Noticias",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQazdqaUptV2VxYlJacmNYeFoyXzB5Y1hob0xtVFBQT1ExM2JwMG1KNmxiN0VWWm54QXlselFRaXFTN3ZfTnFvakY2REd4dVZnOGZTTEQ4bjFUcmtGaVhPamRjd2E2eHpVZ09sNlV2QkFoVERxa2VnZ1dzUTEzLUxpN29sc1FDQkotakMxVFZZLTZNSGwwWEtPU3VjYmkzQjRONHZuZm1weHE5UEpnZ1RUclhBMDl5U0RKMExINUxEcTd5UmFLLTEtM0ctNDQyQ2dKLS1OcHlaM0htbi0tSVk5WENaNVDSAeoBQVVfeXFMUERTSF96NHFhc19jbzBBNzA3R0FIeG42YU1aYnFfdkRKRE1LYWxSa0c4azRvYVpjZXpUdmpHUWZtMTRvN0xQaXFMM2xVRHpScXRxYTZPZEFPR3lJcUxnMjY5UmxCejg5MzFJd3AtYjRKVWlDY1lJTVRmcUlsNktRYk1oWHAzcFM0WHBIUHJBZWw3Ul9BanVyREczdmlHMDVqRVlRWTFfSG9Na1pqRU9XaWhUc1VYNmxSNXVWZmJzYTM2eW0zX2J1aWphZVlfcTBKVDBlOHlJX1Z1Rnh5RExZT0xIYTMxZF9SemZ3?oc=5",
-      "published": "2026-12-15T10:13:35+00:00",
-      "source": {
-        "name": "Córdoba Buenas Noticias",
-        "url": "https://www.cordobabn.com"
-      }
-    },
-    {
-      "id": "91da872c6141",
-      "title": "El informe JIACRA V asocia menos uso de antimicrobianos a menor resistencia en Europa - Diariofarma",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNHhLdjFpVkhwVXYxMl9BOHBCSDNfRUJHdlJkZW5uLVFXNnoxcWUwbk1fQm0wUjFjNkdJWU5MbjVpY0FQSGZMbkxjbEFmeVlrOTZsVFdCWmhDYmZVUU1VNE8yQlgtdFhxT2t2M2Z0RXpMMDltTEJwR0c3b05aSDMxQ3kydWZKdGZBRXdQOTVyV0hlMHAxMGQta09VZTBVLXctRjJUOXR1SU9FMnUyaGh6cTEzek1uNENkT0RrWQ?oc=5",
-      "published": "2026-12-15T10:56:08+00:00",
-      "source": {
-        "name": "Diariofarma",
-        "url": "https://diariofarma.com"
-      }
-    },
-    {
-      "id": "9a3b9ca8e074",
-      "title": "La FDA aprueba Foundayo contra la diabetes tipo 2: una 2ª opción oral de GLP-1 - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPam5VUXo4Z2JjeENKb240eHFFcFNGSXFZc0o5aGtsWFFEN20yNmZudlE1bkxLNzBvTW9jbEhWTGFnTVpVUnRISWhHN2xvampPMHFQZkZSeXR3eWhoZ1hUaEhJVUdjWkpObE44ZHRWdFEzLWpFd1dweUFMcjNjTWRjd09pTEtGcGt6Vkp5ZHVLUGNlQ0hWNmpwMnBja01aTXROZnk4ZVkydlY2aVlNRUo0WnNtM1BsaGxUZ1HSAdQBQVVfeXFMUFFUVWlJeFZ3bTA5aTZadUtUNGF1RDdKODRKVnpMbjdORWowcU9pOE9HZ1FZTUFfRDgzS0pyMnR4S3BGelk5ZkI0YVZmSWtSaHZOcFBySHZ3RTJCVGtHQXlfdDY4OXVaQ1dSVEpldHl6TjF2MzNDZWVTNnMxSV9sajFJZ29hclRXOFpOZEEzNXk1R0VLRUV6Q0tWMW02NVpjTjRHdHU5cTRwWk8xdDFuR2FxYzA1dkYydUw4VUcxenR3OE5tNlRkQTNOeGs1UmdHaDhBWUY?oc=5",
-      "published": "2026-12-15T20:15:00+00:00",
-      "source": {
-        "name": "Infobae",
-        "url": "https://www.infobae.com"
-      }
-    },
-    {
-      "id": "a27148a7766b",
-      "title": "Sanidad reduce en 79 días los tiempos de financiación de fármacos innovadores - ConSalud",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZUl6R2IyaEdUQktoaGZxUzQ2OGZNMVhFZlA2Qnh6SmxXekhqaWJfcC1yUHFzSmM1NGxMNmUxelZrRWxkUnZoeS1pRUxSRGFZZl9ObUdYLTNrZURDOEV2REhRLVREMXFzcDNXSEdlUmdQRWRBVElEX3BVRDBpbEV4V2YwWjZXYlJCdVlXTjRyUjMzdU42VFYzR3B2SmsxUWdFbExhUEJlaU1Dc2xKY1BzanU4MldPakU?oc=5",
-      "published": "2026-12-14T14:57:27+00:00",
-      "source": {
-        "name": "ConSalud",
-        "url": "https://www.consalud.es"
-      }
-    },
-    {
-      "id": "e9ab3ba04789",
-      "title": "Salud mental y sueño: cómo funciona el sensor desarrollado por el MIT que detecta cuando alguien deja de tomar medicación - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSDZaNzRXdGlSVDFRMVlEaEtFb2pwWGYxLWwySjJtdGVDRGsxNjdPaldybTNEZ1p2amlmaVBIRWJPbll3bU5QaHg2THAzZGVoeFEtSFRFbmxtOGRFRzFVZjNqOF9xZE1GcEhZcnNyNG83WUdOMW52clptOGpQMUxxTngwa09CdXJrU3NYVFNJWGxFVlhMZTZqLXp2TVI3WkpsdnJ2alJPVmZQekM4Z3N4cl95Y0pKOEN3aGowdjFOQ0V4NXRsZDBnVDhEdGh5M0xiMDNxU2VPaTk2QWp0VFA3aEh0MGk2OVdfOTVBVXRsSlc4Yk5k0gGPAkFVX3lxTFBDSDMzYXZxcTZsNk5DQno3aW5ybk1hOVBCQV85cnIzVDBHQXh1WVlOdEQ1SHNSQW5tTER1b29WUXZBMnBMSGNkSGZCeXctdUV5eFFTOF9BME0xMzU3MG1XM0lXS25icXphWl9JdUhvLTI4cjdUbW5BQnJJRG12V2Exd09mVDZtV0JxYmpYRTRwbzBJbmhBNUxvU1V2Ry0wZnpBaC1IYTFTSUJONWF5bkxma1VVaUlUNDAyQnZNZURxOTNoa3p0ZGlmSTg5eGM0aDR3bHFfRGJ3YlExUmFXOGdvZ2E1eU5OR2tvVVJNQWVUU1QtX2RGUEFvSkhLcDdSNVVvRFQwR3pRdGlPel9sTFU?oc=5",
-      "published": "2026-12-15T18:13:00+00:00",
-      "source": {
-        "name": "Infobae",
-        "url": "https://www.infobae.com"
-      }
-    },
-    {
-      "id": "d2feab7901d2",
-      "title": "Birmex lanza licitación nacional para la logística y distribución de medicamentos en 2027 - CONSULTORSALUD",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mU24temREYnNocGgtX2YwYjZiZVlycDdvOGgwRDloMWZJMG1DMU4wNjhMSHJ4YWFobzdrSFpYbW1QOXNJT2NfNHowTmVEZi1sYTVoM1dxNGdxOGszYThQbGxlVXRFbUlrd3hkWXlKcVR0UUpQM0UwRmJQc3AzSlE?oc=5",
-      "published": "2026-12-15T13:59:54+00:00",
-      "source": {
-        "name": "CONSULTORSALUD",
-        "url": "https://consultorsalud.com.mx"
-      }
-    },
-    {
-      "id": "04d732e1b4ad",
-      "title": "FIR 2027: los aspirantes con adaptación de tiempo concedida se examinarán en la sede de Sanidad - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ0prSEdkWjJKYmo0aXIxYnJza0ZHbnBaek42eFBJRG4zV3M0SEdvM0xTYlozT1NqdWwxcnZhTGhBQlBqcUlfdUFZT0dBaEItdktSU0ljQnZuU2M4M1VHR3FPamk2cW1ZZkxZdXpkdFY2cEJmUHR3Z0FJQmhGRFNKZ0dhOA?oc=5",
-      "published": "2026-12-14T16:28:24+00:00",
-      "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
+        "name": "Telecinco",
+        "url": "https://www.telecinco.es"
       }
     },
     {
@@ -684,43 +784,23 @@
       }
     },
     {
-      "id": "b69aecc83b84",
-      "title": "La EFPIA pide una aplicación coordinada y pragmática de la Ley de Medicamentos Críticos - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNXRiTHI1LWZud1pESjZXSC00VFN6bXVfSWNoOXh5ckpPWUhEMkowOHBzck1hckFiMzdXMmtrRVNvbXM0cklxdEMyTlJFNnpEVTVpY05OZTAtYnFyQXpaQmJxWDBWMXFfRUw3dVBadUJFYlQxSmFNOGIyWTh4STVUY09VOTVOWHdNV1hYVDFYZDJEVTIwQUpHNVFNcjNORTZHS2JR?oc=5",
-      "published": "2026-12-14T10:14:31+00:00",
+      "id": "a0e0727d4862",
+      "title": "La FDA aprueba Foundayo contra la diabetes tipo 2 - Reporte Asia",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRV9vSzlwc1UwaUlXRHN6d05aSXVkaW5rbmtMVDJNa0dscEM3V3JJTDZURFJsb0FDNmJDeDE3SEhkTmQzLUNSeXJpdnFSVm5FNy1VQlZHY1F4SldLbjNZYzZsUG1kVFF1VUoyQ2N5UVJiRmJQdTlCeFZESGNyYUdoYnhzR2h4UUhpN2tHLXB0MEx1VDAyTV9COUZn?oc=5",
+      "published": "2026-12-16T17:15:29+00:00",
       "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
+        "name": "Reporte Asia",
+        "url": "https://reporteasia.com"
       }
     },
     {
-      "id": "4eae2a7e2c68",
-      "title": "AstraZeneca pagará 11.200 millones para hacerse con el fabricante de medicamentos contra la obesidad Rhythm - La Vanguardia",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSEhMbnZXNzZXX1RJTmg1UWdpVXhnNXdFel85dy1rTU5kckVKcjZRR05QN215azJHTktYVk5WckNlQlRBZkVuUFpsYTBZcGxtQ1FyOU1rUFpRSk56Skg5bkp3ZUpJMDBVaHU5elhxNExXZlpUSWhIa0tNdXJoZlNBUW1BbV9tXzRXbEdVNm9zN0U3Rk96UWtCOE1xU3hPUE5Wa0FId2NDelRsUjVtSFM5YWROREU3Tmx5NkkyVWNLVy1YN0VNSlNLZU1laUE0Uko4UFUxeWtFdGQ4dk3SAeABQVVfeXFMTUNmcnZJS0R3SWplSXppTHRxUkc5WnUwMW5wVF9fcG9OaExFbGVIRHcyck1mMW13VE9OUFBlYll3Nmp2NHp4OWJDeEdlN0JMN2h0cnkydjlGbm9KMWF6ZzQ3TDZ6dVRVLWNWckZHN1JMZGp0am9hakFKNjVHYXI3ZDVjd3c1VzgxLVE4d3BDTkRKTWE0dzM1VXJrT2k3UFB3dEVXa3Z3THl0cFdLQTVwd1NyWjZpQ2N0VnJqbHdBenF4d3V5Y3A4SHFBLVA2X19VSkQ4aXdFSFdjc29PeVhPM1g?oc=5",
-      "published": "2026-12-15T09:22:45+00:00",
+      "id": "df6bed332502",
+      "title": "Alerta por el medicamento más famoso para adelgazar: podrían perder la visión quienes lo consuman, según la FDA - El Cronista",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaWhTU1VPSEpPS0xpSEhvMGkzUkdIMURxNVNEckx6TG9OeGJwM09CVXFyMWxvTFlrUkN0a1dXdTB4dTI3V1E5eGRRbWthWkcwSl94QlJCd0p0enF5T0tBM2NvZGQ5LVVUdmNod193WFpXMDFqUzd2NUFEdDhjeW9fekhrejh2aC1zNGFYVTBhNTIwU2Q4Vi14NmxZdVpWY1VfaHV0aEhTOG9UTF93Z0R6aGxsOS1tOVBKZV9kOW5TRVVtZEl5Zjh4eUdtVVlDenQtelZITWYxTHlBQ3RRX3VJaGJqMXB2UzjSAYICQVVfeXFMTnhNRDYybmM0S3VuU1YyeTc0UmhuWUN5SmJmdjJXZm0tNlhXLU1vS1pORUhQcE9pcDBoNkM3cXl5Y1dHNXJhWTN1Q29kQ19jWThRTVVpa2ZLUTZULXlza0ZwWUtkSnVlMmtaaElENDNIa2VRcmZKcXhXZGVUaXp3VVRMSUhRSHh2TDRJZy1CRWctNm5OQlhTaVFWUndFRTBmc0s1VFdLdm1SQlhpX0R3emFWQTJ4aU93c3pjQy13ekNENmpycjVFaV9ZNGMzV0V6TUhBZEQtZFNYUThrWG5yM3pLY3pBbnFWWi0yLTY5R3NQd0l3clFSWXJUYzNpV3pfLXZB?oc=5",
+      "published": "2026-12-16T17:41:03+00:00",
       "source": {
-        "name": "La Vanguardia",
-        "url": "https://www.lavanguardia.com"
-      }
-    },
-    {
-      "id": "30be0f306632",
-      "title": "Mounjaro u Ozempic: ¿cuál rinde más por cada peso invertido? - Gestión y Economía de la Salud",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXY0SzJDaVZ0VnItYzk1TEdQR3lReE1XNlVfNHNkcGJwdDI3cjNsQnJYTS1XaGhldmp5R3NrY3hTQm1FLUNXdzdPbDFYTngxR1p6VzR5WkRpTjZGSU95TlhhQUpsd3l0NHRILWo3Y0JveVVWS3lKLXQzRkdjZmdKSVNtVDNZakozZDlnWENaR1dYSHVrejFudQ?oc=5",
-      "published": "2026-12-15T18:38:36+00:00",
-      "source": {
-        "name": "Gestión y Economía de la Salud",
-        "url": "https://saludbydiaz.com"
-      }
-    },
-    {
-      "id": "6d689c87ae8d",
-      "title": "Montserrat celebra la Ley de Medicamentos Críticos: «Europa no puede depender de lo que ocurra fuera - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbTIzemVsTWVEOWxnUEtlcm42YTU0cEtGV2E4bVdqREVRckZ2N0RBaTdTdnNJMnhIRWZDbW5Jc2tjNTdlRHljZ2t2ckFoSV9rYThxTDYwSmhBczVJRXFlY2V6bF9Dd3BNVHo5Vl9DTndzdUNMQVBqMEVaYk4?oc=5",
-      "published": "2026-12-14T15:14:38+00:00",
-      "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
+        "name": "El Cronista",
+        "url": "https://www.cronista.com"
       }
     },
     {
@@ -744,10 +824,40 @@
       }
     },
     {
+      "id": "5f81ab81381f",
+      "title": "Alto Paraguay recibe medicamentos e insumos valorados en más de G. 876 millones - Ministerio de Salud Publica y Bienestar Social",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFJlaExISEJld19Hb282ZUpGbDhsSjBPUzJYMmdjOC11U1UzUXdlakZ3OVdmNE5GV2IwWVlwQVpicFM5TFh6cVNJN1N0dXpxMUFUcDNHQXVfUUN3OWd1N1dBU1VHdGN2UDRXaHIzd1BwNHd1dXdaVnJkZ2hKTVMzTEszUXlNenhMaWJkZVItdEkwZ09sREFRUkhjVlJta1cyWXpkT08wMG5IVmsyZmRoTmZzMEYySHBJaEZLejhn?oc=5",
+      "published": "2026-12-16T13:44:55+00:00",
+      "source": {
+        "name": "Ministerio de Salud Publica y Bienestar Social",
+        "url": "https://www.mspbs.gov.py"
+      }
+    },
+    {
       "id": "8bc1fb14a0a6",
       "title": "El Gobierno actualiza la regulación del sistema de verificación de medicamentos y avanza hacia la eliminación del cupón precinto - Ministerio de Sanidad",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pQ21XZWY5b2ZBRlpfMnJndllJUW9aaDlpbE5HOV9NUmNaRXFMb2RXSHVmVk4tWGRsajJzUHU0QnNORk1Wd2JTcEQzUGxzemRGQ1dzclh4YTJ5X2VEa0NmRjhUbTFmV3BhYUE?oc=5",
       "published": "2026-06-09T11:58:27+00:00",
+      "source": {
+        "name": "Ministerio de Sanidad",
+        "url": "https://www.sanidad.gob.es"
+      }
+    },
+    {
+      "id": "80d858f19a4a",
+      "title": "Salud Pública oficializa la actualización del Listado de Tecnologías Sanitarias - Ministerio de Salud Publica y Bienestar Social",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWpXT2tWSWtYTl9PeEFWUk5tUWJjQ0VIcTdNeDRGaS1ud1FnNGRXZ2hieVFjTHRtVzN2MVRfMklXZXdXZDZGSUc1S2N2QmE5QTZoVzd4bWw5TVhhTkMxWFlYS0lhZkVKSk53XzF5NWFFMW5hSFF6M1RsZkZNcGdTbmZMaS11UXNnbExUdzg0R25adGd6TW13TDdfS2xoNlE5YllCMXdXZG9EckI0Vzg4a2U5c3dsd3l4RzFJVzI4Zw?oc=5",
+      "published": "2026-12-16T11:35:31+00:00",
+      "source": {
+        "name": "Ministerio de Salud Publica y Bienestar Social",
+        "url": "https://www.mspbs.gov.py"
+      }
+    },
+    {
+      "id": "ec253ef89e81",
+      "title": "Hospitales y farmacias duplican el consumo de biosimilares en cinco años - Ministerio de Sanidad",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOUDRkNGNPejUza0N4cUMtXzdibWVWcHVTTmtzOTFnd2hGR1pfMVJBdXB5a0oyWUZRQlRTZndGQ3Y1X1lzZmw5VzJwczNNR2RGV2g1QlFpQ2xyYndvcWt6VVUzTUlGVC1vWkE?oc=5",
+      "published": "2026-07-02T09:06:15+00:00",
       "source": {
         "name": "Ministerio de Sanidad",
         "url": "https://www.sanidad.gob.es"
@@ -764,16 +874,6 @@
       }
     },
     {
-      "id": "ec253ef89e81",
-      "title": "Hospitales y farmacias duplican el consumo de biosimilares en cinco años - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOUDRkNGNPejUza0N4cUMtXzdibWVWcHVTTmtzOTFnd2hGR1pfMVJBdXB5a0oyWUZRQlRTZndGQ3Y1X1lzZmw5VzJwczNNR2RGV2g1QlFpQ2xyYndvcWt6VVUzTUlGVC1vWkE?oc=5",
-      "published": "2026-07-02T09:06:15+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
       "id": "faba45ffd370",
       "title": "RDC | Cuatro áreas de salud de Beni reducen a menos de la mitad el desabastecimiento de medicamentos - Farmacéuticos Mundi",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQek1US0dNWXNaMUY5ellZR25EM3VLbkJsbTNDWEN3RkFnNWpfXy1ITXFXeUU2VWhSbzBtN25OdjNxUkdtYU5GbGNNanhnSnVUbHZjS0FpS3Npa2RkS3pvVHp0dU04TnNDS2FqNDhyTUFyY3UtNVpMZDc4SFM2NmtzNkpEckQ?oc=5",
@@ -781,16 +881,6 @@
       "source": {
         "name": "Farmacéuticos Mundi",
         "url": "https://farmaceuticosmundi.org"
-      }
-    },
-    {
-      "id": "c52bf4b25409",
-      "title": "Europa inicia la implantación de la información electrónica de los medicamentos con las vacunas - Redacción Médica",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPblprRWpzTGVrMUZlRWwyTW80eFJNOXJPUkItS1JrQzFqcm9ZclpoUm55WnZaQmtBd3VxRnBzUHA4VXVGQVRqbzh5dEowVEZRXzFzWDdkcWlxLS1RVVZjaU04N1A3VWdOaDVVMkhGX2Jfejc0SjJEcVlUZDNOWjRIRzcwa0JfejNaN1F0ZHMwb19vSjZZWW1VWjNXc1BmT2l0OEx6MVgwMmVucUpOcDFFcjg1aDZkbHJqc0FZS2JUX25jS19zN19qeFNfMUhjRHpUZ2FUQnoyU2FiYWhrTTVrcnJoaF9hLTlINGNVRjA2V004YXVJZ3BfOFgxa1JjNHF5bU84R21rSdIBjAJBVV95cUxPSlVQT1F5Q3RqMDR0SWV4enhPWHVDckxrMDUtMm95YVd2VEFtQ3ZCZkxoaUlfSnl4UjNzSDVHaTdoNW9jWUVEZUtVdGhELXNjZ05fdlRDRHp2dVlja1JxaXBRcGRFOGxOdEQ5NkRselZOR3JDOTN0YVdEanZpMnNSSlB3OVlQRG92cEhuLXF1d09xZklDNjRGWmx6YW9pLXRpWGkwRTM5WmdwUVZPM0N3eFlYbWFnMXl5dG4xUXBUNjQtVUdlMUlkLW5wRmpsbXFQMWhuaHFURThEVm9maV9wSTEzT2J6aE9QckJ1SHAyZUpfNmNsZy1Na0tsWUhlUHFRQlpYLWQ3dTlab3hK?oc=5",
-      "published": "2026-12-14T17:25:37+00:00",
-      "source": {
-        "name": "Redacción Médica",
-        "url": "https://www.redaccionmedica.com"
       }
     },
     {
@@ -804,6 +894,16 @@
       }
     },
     {
+      "id": "a608d5629c25",
+      "title": "El IPSS implementará recetas electrónicas para medicamentos de alto costo: Desde abril serán obligatorias - Gente de Salta",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcDhMQVhzOG9Cczk0T3J5U1pHWk9TWHJyZ25lQ1VHeFlSMUtad0RSbTJNbFh6SV9zZTF5QzhpVHZzMDdVbWwwRGpfZHhQSHROX0psOFUtZ0xSRDlnT2pxdFhJb3VHSWhTZGVJZzVGSnlXazBZRzhIczMxdmZDSlpBT0hfSjR0T082TGlGOUdMOVZRSFNaNGRxMng3a1NjLXR4QmxlRUZxc1d3d21UWWJHakFLNFAzclNzamxwbFprR1lfMWFZckQyNUJYZDFCcG1Z0gHWAUFVX3lxTFBrWEFRZXBVUGhhVThGUFAydnRSRjlGVFNua1Z0MEJMZjlSTHNJeXBBWU5hZHNRenlzWkdFazBRT0RtOVRZeEY4bmxXRUtwNlBkZzkzeW1wNFkyZjdhcmJEQWNLeVY4Q054Qnlyc3AwSk01TTA5ZjllWG5aM2U0WTc5VmloY24zdkxCWUVKYUZ5dWc2TllXMlcyTGRiaTl4bXBXQWxXOTk0U3p4RmtyRnJzakNLcTVFcVh4cnZ3WTZCNXozaVcyT2UyZUFZWFhwVFVweG40S2c?oc=5",
+      "published": "2026-12-16T14:35:00+00:00",
+      "source": {
+        "name": "Gente de Salta",
+        "url": "https://www.gentedesalta.com"
+      }
+    },
+    {
       "id": "258beff3bdea",
       "title": "Más de 108.000 sistemas personalizados de dosificación de medicamentos preparados en Euskadi gracias al Programa de mejora del uso de la medicación del Departamento de Salud del Gobierno Vasco - Gobierno Vasco - Euskadi.eus",
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdEQycU9Vc3dSdC1yTHY2cE56bzV6aW9FcU1iZndTX01SeVIwX3ljWS1hcnRJWHZxM05JaUF4NnJNUXFXNWpQY1AxZExvNUJENFJwTEV4X2I4cm9XSjBxcGtOYUxGcDBlTFJxb0xpRUlWbng5OXVBbnhnQV9reHlXQXJsWnJhbFhWVGlvWWpMVzRhdVAwT1hJdFpiV2x4WnJCeXBkWTFOcVUtYXlmTm9yRWFJaThxdERBbElxTzBuYmtVaHpFLU83ODV1cV9EVndUQ3lINngySVlKRUJPbHpYMGctLTRsOV9MMm1xTmNyRW45RnA1RElFTHlQcGxSWnRtM2hBdFlxdWR0S3NMOFdkclNwWDVxX1N5TmJ0M2lpN3ZNYkZXZjY1QzJIbGYzOE5EXzFNbENEZG1UUjNGdGlqekpMdkNaQQ?oc=5",
@@ -814,193 +914,13 @@
       }
     },
     {
-      "id": "adb1b6437b06",
-      "title": "EL GOBIERNO VASCO VOTA A FAVOR DE FINANCIAR EL MEDICAMENTO PARA LA ENFERMEDAD DE MARIPOSA, TRAS EXIGIR AL MINISTERIO DE SANIDAD EN MAYO SU TRAMITACIÓN URGENTE - Gobierno Vasco - Euskadi.eus",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbjhHbG01SXJaNU51b015R043djhhVUNXcTFEa19EZjU0V0VNcGJqUVl0d2gzMUlsZjNib05WX19kWFpfSlJTOHEwb0xXdVBaX1ZZUjRaUnVpUEMtdGhqN0V4R1JENEE5Vk93THRnOXk3NzFPMmw5cUNYcFpOUjZSWElkckRYT3ZoU2JtazhiWTdDNlVxZEkxSlEwX2RzOWhTYzhEVUZaZnRqQkh4RlhkNmVHU0FmSkdNR2h0WldFaFpwY3V5bWV1Q3liZUhKYXZHcXFOWkhBX0ctSk54bXZtaTgwQVF1WnVKbjRGUXRrR21UMllZRUZWMW8zQzFYWWJxX2VjYWxpX3ZUbWZ1NUVz?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
+      "id": "c0736867a3ed",
+      "title": "Cofares pone en valor su cercanía con la farmacia comunitaria - La Tribuna de Albacete",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2xkYm80a0VqYjZWaVhnTHdtQ3pwd05nZDA5dUpVcU1sR2pkNE5abEJWWjhqZG9rVkY4T2wyYmdTXzhtZ1NMZWNfekJLYnM1LVU5VEx0N3hVUVZvdndaZzVkWmxQckp3aWR1SzFFSi1URk9oa2Y2Q3pzdUtqMG9PX0d0eDd2Y0Q4N1hZcWNsNmRKcDZxOE5lVlZ1T2RZeXpmS0xBNzYzTHlrdDZKS2tWbExSWnNURVZpaDJfMU9yQW9XcWZZOERjZXhvbUptc0xSaWpCRGotdmFiX2FZaENsd193?oc=5",
+      "published": "2026-12-15T04:00:00+00:00",
       "source": {
-        "name": "Euskadi.eus",
-        "url": "https://www.euskadi.eus"
-      }
-    },
-    {
-      "id": "41522172826f",
-      "title": "Los pacientes de la Región pueden retirar sus medicamentos en 12 países europeos - CARM.es",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNengtX08tYUFockNfSGJ0anl4ODN0ZEgxUXVGNGxtNEVUZkg4VGVSNWN0Nm9aczFhZEhGM1RhR2dNYjdraU80cjFKeHdHLWw5aDlXTk1CVDR3cjNJNWtDVHV3OGdnQ3k0Tm5NXzZfYTRUQ1Q2ZkJiRzh2UHpqdEJaMnpn?oc=5",
-      "published": "2026-10-10T07:00:00+00:00",
-      "source": {
-        "name": "CARM.es",
-        "url": "https://www.carm.es"
-      }
-    },
-    {
-      "id": "9cc377fd7118",
-      "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMDI1cGlZSVJVNGpsTWN4QmlzYmlPbGpRcEdvUi02ME1SelFlajNVaUxlRFhVTWlsSVJ6UF81VzJsN2gwM1dvd1E5UHRQUndmRW5pUUpLdlVaU2JNOHNXRzgyRzEtbGpQdkE?oc=5",
-      "published": "2026-07-21T12:41:04+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "913c0d783d63",
-      "title": "La carrera por ocultar el precio de los medicamentos - Salud por Derecho",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS0g5NXc0YzBKZmlXSTVRSV9YMjJuNlk2RzFHOU9HVHpwLV9jWDE4Ykd6RXFsTDdEQ0I1SjNPY2J2VjRLLXdnYmdieGtGT0ctWWlPZjBYMkNoZ1NsRk5yVUI4N0xVbGJUTlZhSWVLekktS0I4Z1dIZ04xek9hOFVUcXA4VW1jVVd3?oc=5",
-      "published": "2026-07-16T07:00:00+00:00",
-      "source": {
-        "name": "Salud por Derecho",
-        "url": "https://saludporderecho.org"
-      }
-    },
-    {
-      "id": "9f52f19a10a3",
-      "title": "¿Cuánto tengo que pagar por mis medicamentos? - Comunidad de Madrid |",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQOUY0bHk1eks3V19NSGd2NDdLZzk2eER6RU9nV1ZwWEtpNG1aNEduX1lOa3daby0yRVFhMWZDUkNKUFFKUTQzbkpkTVF2V0lZcjc4bktiZnJhdmxSNjlpNnJrcmtYd3RINmFqZHJmQ09YNmN1UC0xOHpB?oc=5",
-      "published": "2026-04-26T16:58:31+00:00",
-      "source": {
-        "name": "Comunidad de Madrid |",
-        "url": "https://www.comunidad.madrid"
-      }
-    },
-    {
-      "id": "2d83f70625e1",
-      "title": "Porciones más pequeñas y menús ajustados: cómo los medicamentos contra la obesidad están transformando la comida rápida en EEUU - Univision",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSllGQUtmaFE4cjQ4MS13TmZlSW1Zc2xKVG1QMjNzQ2lDYmU2VEFLTnowcTFOX1I3RjNQemRQRWN0RGUxTUhfODJ6aFlyTU9jdTRyQ05NeVUwa09SemhENFEtU0ZDenZCeXZyeWxMVjRPdWJrMVVIR0M5MDVITGR3SElUcDRZVjF0R3pYazYyTnBFd3lWVmVISG5fV3RMTU1oRlhaZzgwWmJGMnFNWWxqQzliVVJHRUFlMGI1eTZUeUl1dms?oc=5",
-      "published": "2026-12-15T05:43:28+00:00",
-      "source": {
-        "name": "Univision",
-        "url": "https://www.univision.com"
-      }
-    },
-    {
-      "id": "762874471944",
-      "title": "El Gobierno reforma el sistema de copago farmacéutico para blindar la equidad y proteger a las rentas medias y bajas - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GeGNHdTJvcEFCejgyOUt5Qk5VNFpRREE3ZUlIMndGWWlKeUJWTk5JTGJnaUNIaGZOQnJmYlVneTNVOUhpTGFTOF9UeVQ5andLQndla1JsMU1RWG1UNXZ4WTdVcThzeXM2T1E?oc=5",
-      "published": "2026-05-12T13:12:45+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "a5de03d309e1",
-      "title": "Canindeyú recibe carga de insumos y medicamentos por más de G. 1.600 millones - Ministerio de Salud Publica y Bienestar Social",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFl2M0p0cHVNY05tLVk5QnlBQUZGVnd5SDdNXy12OXUwanB2dUE2RHA4RXRDWDg2RU9aLXVOSDdDeGEwQl9fd2gtNnlLS0xUWnh5SzZnOHl1M3liZnpVZUlTWktPazA1RzhCZG9Dc0hMNEhGZGFiTU1XTjBYSkFlYmlGVE9iaV9VSkc1X2tWU2FTQWZBbllKNERQd3B1WHZ1T1BKbnYzdjFUM1RpdzRGMFdRaVJ4eVNOTHc?oc=5",
-      "published": "2026-12-15T18:16:48+00:00",
-      "source": {
-        "name": "Ministerio de Salud Publica y Bienestar Social",
-        "url": "https://www.mspbs.gov.py"
-      }
-    },
-    {
-      "id": "6fd59c6515d9",
-      "title": "Chile exige nuevas advertencias para los medicamentos GLP-1 - consultorsalud",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lOV9IQ3U2WTh0NDB4OUE0NHJCODFybXpvenpfZlRiOFZ5LXR0RW9jTUh3Zk1vYlZ1X0U2d3hYaW5nSlFQWFJFb2VPWjF3MUdHOS1BOW9jMmNnM0ZEWFcxYThjUm5TOVNhWjd1UU94c2kyeG5Bamg2bWxiRFhaVGc?oc=5",
-      "published": "2026-12-14T19:52:53+00:00",
-      "source": {
-        "name": "consultorsalud",
-        "url": "https://consultorsalud.com"
-      }
-    },
-    {
-      "id": "41f2b80b2c09",
-      "title": "El valor social influirá en la financiación de medicamentos | Roche España - Roche España",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVNuX3ZXT05YWnR2d0w5RVV2YWdqOXNWUEhEN21pd21TdlFPR0xOX0R3WE9qMldTY1RCOHpSenU5SlVoeEtidHZ0TG81dzhPSHhFbXhhdUZsYWpyb1dpeldfS1NwcGNqZFNTRXFDdGFjU0ZpaXRMQlBNcEcxZ1hRZVkySDNnaFJ6YnZlcW4tbkotVVFDUjhOc2tPN1h0OWE4S2c?oc=5",
-      "published": "2026-07-02T07:00:00+00:00",
-      "source": {
-        "name": "Roche España",
-        "url": "https://www.roche.es"
-      }
-    },
-    {
-      "id": "32e67cc2333a",
-      "title": "FEDER traslada a Sanidad sus aportaciones para agilizar el acceso a medicamentos huérfanos - Diariofarma",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmZzSk5QZWZDZVBxOU56M2tKWG9HdFdjWGtZMV93Y2lHNW05ai1sVWl6djdWdVdLNF92YUZRQl93RS1JbHRYT2kwdFkyS2VkSUptZW5iNUF3ODF3WWFzTXR4VnVhTnZuSjRkM3lnblhIWHdQeVNVbzZIQWZ0aXVXYTdfcGV4YzRyQ0Q2QzkyWmVEU3I4bGdxRDE3Z0FZaTVqOG90WWQ3Qkp0bWxuTlREOG1MdkdYNEJDSVNrLUFFcFl3dHM?oc=5",
-      "published": "2026-09-09T07:00:00+00:00",
-      "source": {
-        "name": "Diariofarma",
-        "url": "https://diariofarma.com"
-      }
-    },
-    {
-      "id": "507ed31a26bc",
-      "title": "Llega a España 'Wevogy' con dosis triplicada: los pacientes pierden de media el 21% de su peso - Telecinco",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTHhOR3QycE52ejBubHBnV0JBLU9pZjBqNGFGSkcxRC1hT3N3STRtM3dweXFLalZEQkNuaFVOMXZuZGFXQUFQZzVlRDNESUlHRkxSbTJ3d2h2VUpNaVVzdTBYdVZMRzBuT0VnVG5jbWZQLWtZbmplZlFhQ0NWOVkzMTY1NXNsZm9pWElvOVpNMHo3ckFiN3NaN0tNNVdvNmhDZGtYa09CSlBqUm4tNE1sbmJCR1ZDdE5yWGg4?oc=5",
-      "published": "2026-12-15T12:52:59+00:00",
-      "source": {
-        "name": "Telecinco",
-        "url": "https://www.telecinco.es"
-      }
-    },
-    {
-      "id": "1c096c70d1cd",
-      "title": "Escasez de medicamentos en Europa: cómo está respondiendo la UE | Temas | Parlamento Europeo - European Parliament",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa2F5SllycVlQZmxTWGloeEMyOUdUZV81cXJyWkJkZWN3V2FOTk5QY19wODBNc19yMmExcmJtaWVERzBLazBQazE5R3E2dnBtSnNpWklpbTJ5VVBtQnFsRTFKOUxrQWI5UXExT2luTXZVdEVIZlhBSWZoTlhHWFAzcXY1SnRnVkhQSHA4am40QzVQOGFmclVXM1VVRjlHREJydXRrTEFPLVZpWkF4REFSTURyMkVFd1o3OFY3UUlUN00tUDJ0Zncw?oc=5",
-      "published": "2026-03-31T07:00:00+00:00",
-      "source": {
-        "name": "European Parliament",
-        "url": "https://www.europarl.europa.eu"
-      }
-    },
-    {
-      "id": "2fb2f2228676",
-      "title": "Paraguay inicia la evaluación de su sistema regulatorio de medicamentos con una herramienta de la OMS - Pan American Health Organization (PAHO)",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUhza2xVdlprTXdhLXZ6ejBZV2RSQkIyQ19EUEtoN3BpRUh1bG5RSktMVjlZd1Fqc3JCMFdEdUxzVjJyUnNPNzAyWUJ4RzdRMjNESWZLMHRBcUdTM2ItSlp0VzRrSktleERQQTZFM2dDV2pZRmRnYjZXWkM0N2FNbFpYMzVmdUVxcGM0eHVBOTJ5NlQ4WjM3Z0JPLWdCV3gzamcxNEVzLTFXc1FYT0tMN1psbkVvaURRS0w2SkdR?oc=5",
-      "published": "2026-12-03T18:11:42+00:00",
-      "source": {
-        "name": "Pan American Health Organization (PAHO)",
-        "url": "https://www.paho.org"
-      }
-    },
-    {
-      "id": "04330462fd65",
-      "title": "Press and communication - Noticias - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54SkZmakFMY1FfQ1BWdG13b3g1c096ck1Yd29jc09OamtXeHhkcThLTGEtSlF3QXpUM2ZIanJTQklMdkVwQ3VYZVJyaHRNWU5QVzJwY0JTNXZMNkhLb0h5cFVPSzNQUjF4ODNwWE5B?oc=5",
-      "published": "2026-02-18T08:54:45+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "be2d364d6bc3",
-      "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZTjNCZGwzT0FIenFmZVptV3JYUGVZU2JaY2hBVE1fSGx6THFpcFYtd194U1hCbW9HQ0tKWF9xNi1EejdzY2pRejhHZUFzcVBaZjlTS1RwM2IyX1FWdUVuM3BDeURoaHBNYkE?oc=5",
-      "published": "2026-05-26T11:48:39+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "3875c6aba60f",
-      "title": "ANMAT prohibió el uso de determinados medicamentos inyectables para adelgazar - Perfil",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNjFJcmJNVXNnRy1LSXhrRXMtRkFraHhVYXFPU3hxQmNjVVJfT1ZjOUNCOE9Mc3p0ZHF1bHd2V0dNS1NaN09rOHpiakh2RmlJeXVYSTJITGZTdmhLLVBFY3g4YkFGYVJibUw3V1ZhQ3VZUWRSNkRHNlhjdGNPYnc0SXN5U0RPdXQ0TWdjb3dOczE4b2ZpLXpFWk9NVFhERGJnVnhzWUt6alNPdWRBUnNqR1BXWmx0eWlZZlpQLWVQeU4zSjVCdnN5d1VNWm5hdmw4dmNR?oc=5",
-      "published": "2026-12-15T16:25:29+00:00",
-      "source": {
-        "name": "Perfil",
-        "url": "https://www.perfil.com"
-      }
-    },
-    {
-      "id": "fec1af0e524a",
-      "title": "Sanidad actualiza el sistema de precios de referencia de medicamentos con 26 nuevos conjuntos y suprime 21 - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2ZITnJINlV0VGhzRGJEX1FkbXEzYktrUTJyWmc3R2V0aXpnU1lwcDNVZmNVaHlRQUdCc0h2eDgyQjVJSmZidlBRLTFSbzA1SUtVUm5GMGltS3RYYkRuWmRnLWVoSGthdDBpOUxUWkVaYU5UTjRQYUMwcWlwMzEzVGh5MjBtQmpwZnhDLWJ5R1dBWXlIY2FISWxWNEptcElTckZrRVJFSi0?oc=5",
-      "published": "2026-10-07T07:00:00+00:00",
-      "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
-      }
-    },
-    {
-      "id": "b0ee7c5a7587",
-      "title": "Medicamentos para adelgazar: cuáles hay en España, para quién son y cuáles paga la Seguridad Social - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlo5MTM1a1p4dlZ2dmNhcFpPUEpjZEt4TG9oN0h2ZmE5a1ozcWtiRmRRdWtoRFp6eC13VXdXUHJpNFRJdUhmczN0NVg3TDYwRGRteVFhaGg2Z1pyeXVfRF8xajNubWphNUd4enhVNklyd3dSeG5HUmlVU3RuaFJJdQ?oc=5",
-      "published": "2026-11-04T08:00:00+00:00",
-      "source": {
-        "name": "CardioTeca",
-        "url": "https://www.cardioteca.com"
+        "name": "La Tribuna de Albacete",
+        "url": "https://www.latribunadealbacete.es"
       }
     }
   ]

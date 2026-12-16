@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sotatercept?">
-<strong>Sotatercept</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
+<strong>Sotatercept</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Sotatercept con las 
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [El Clínic-IDIBAPS inicia un ensayo clínico con una terapia CAR-T académica para el cáncer de mama HER2 positivo avanzado - Gaceta Médica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWVvSU5CdE40TGpWV1BQc2NObUFCOGxIUEJIX3VRREFGNVVVTHlZdDhQdDlRNWpsUVVrNHhRbGRoZU9rTW9lSHVBM3N6czhsWjY0VHZlNHJZYnFEbGY4YnllNE9yQnhxRXRlZ3dpLVJXa3lEbUJyWmhmOGZadXJSdXl2VFN1aGVzU0hqYWYzX1hCOWxfX1VVVEpYZW5RYnJnVVotTkkzanhBQ1NiNFFqUElEajlIZjBPeVhITg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de mama HER2 positivo</span>
+
+<span class="news-basis">Relación: “cáncer de mama HER2 positivo” → indicación predicha «Carcinoma de mama HER2 positivo (HER2 positive breast carcinoma)» (L5)</span>
+
+Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWVvSU5CdE40TGpWV1BQc2NObUFCOGxIUEJIX3VRREFGNVVVTHlZdDhQdDlRNWpsUVVrNHhRbGRoZU9rTW9lSHVBM3N6czhsWjY0VHZlNHJZYnFEbGY4YnllNE9yQnhxRXRlZ3dpLVJXa3lEbUJyWmhmOGZadXJSdXl2VFN1aGVzU0hqYWYzX1hCOWxfX1VVVEpYZW5RYnJnVVotTkkzanhBQ1NiNFFqUElEajlIZjBPeVhITg?oc=5)
+
+---
 
 ### [Retinopatía diabética se asocia con más deterioro cognitivo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLURsT0pvUlVzWU1TSXdwQnduQ3RwRWVXTWNDYlktZ19hT0pGYmdKdldGNVlIZnEwNGxlU2U3OVBQYjVHbUVORUJ1dVBuYVpKQjdEcldpQ0QzdjNPQkNIUzNxSkhiV2lEUnNURm5VaERtZUg0MXE3eDlrcFRvTmlIUVBjT3RQUjBxNjZpRndNY2N0eGVEMUpJR0N6RGNVRURNZkcwSGhFZllQZjU0Nzdha05iWHI?oc=5)
 

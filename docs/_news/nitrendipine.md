@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nitrendipine. 3 indicaciones predichas."
 permalink: /news/nitrendipine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Nitrendipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nitrendipine?">
-<strong>Nitrendipine</strong> tiene actualmente <strong>28 noticias</strong> y 3 indicaciones predichas.
+<strong>Nitrendipine</strong> tiene actualmente <strong>29 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Nitrendipine con las
 <p><a href="{{ '/drugs/nitrendipine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (29)
+
+### [Sanidad anuncia 6 meses de desabastecimiento para uno de los tratamientos más usados en hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2hSbHlIVmJkQ0p6TTJ5T2djMk5Eck5pQnQ4Uks2bkIwVzltaVJTU0V4Y1Z2bVBtTmRsWlFSV1pYLTk3MDBCWDFVV2MtNW0xN0RiNjI4MHkxWmtUTkVkb1EtT1ZrRzhlTXA2TkR1VS1iQ1kxY0ZCRTRzN1Bzald5Mm9fS2daeDc0bFpIc2JTOG56NVVWbTRyYjlLRHl3cm1UVE1FZkhQUWJacHU4eHVscGdWMFNoQktxYnV0RnRuVGtsVFlwWU8za09PRmI1MkY3ZWhJNzRHV21pRHdqZzBUeHpETmtPVWItYzRSZ2ZGVHRCN1BUX2xSbzYtak10WmtTM1ZqU1BuVlkzSEVDTXpZ0gGUAkFVX3lxTE80SlZpMEpITjBuWDFjaTdJY1pCa2tIbDRodXIwZjVJYVg0dklVRUVLOTBqX3FYN1VEb0V1MFZRd0haX2U1d3B4blE1T1VKOGNlVWlrSEF1MWNlNmFrOHUtZXlDM1h1RWZXSEZVa1NpZlU2c3NicHZXSXBKcnkyZDRBRUpCbHRDQUxvTEtXMWtGdF9LNFgyX251azg5LXphY3ZJMXFpWVNfamJzMV9LOEtQRDVHOGJmdGNUQlk1elRmUzQ1LXVOVFJqSFBkYmwyakJJOEotSnoxVTBmeG14M0s0SG9SWlFQLTRya1lobWNJQk11emlma2pUVmFYQ0tvOWdjVjNkZm9sRUJvMjlxamZyTHVISQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2hSbHlIVmJkQ0p6TTJ5T2djMk5Eck5pQnQ4Uks2bkIwVzltaVJTU0V4Y1Z2bVBtTmRsWlFSV1pYLTk3MDBCWDFVV2MtNW0xN0RiNjI4MHkxWmtUTkVkb1EtT1ZrRzhlTXA2TkR1VS1iQ1kxY0ZCRTRzN1Bzald5Mm9fS2daeDc0bFpIc2JTOG56NVVWbTRyYjlLRHl3cm1UVE1FZkhQUWJacHU4eHVscGdWMFNoQktxYnV0RnRuVGtsVFlwWU8za09PRmI1MkY3ZWhJNzRHV21pRHdqZzBUeHpETmtPVWItYzRSZ2ZGVHRCN1BUX2xSbzYtak10WmtTM1ZqU1BuVlkzSEVDTXpZ0gGUAkFVX3lxTE80SlZpMEpITjBuWDFjaTdJY1pCa2tIbDRodXIwZjVJYVg0dklVRUVLOTBqX3FYN1VEb0V1MFZRd0haX2U1d3B4blE1T1VKOGNlVWlrSEF1MWNlNmFrOHUtZXlDM1h1RWZXSEZVa1NpZlU2c3NicHZXSXBKcnkyZDRBRUpCbHRDQUxvTEtXMWtGdF9LNFgyX251azg5LXphY3ZJMXFpWVNfamJzMV9LOEtQRDVHOGJmdGNUQlk1elRmUzQ1LXVOVFJqSFBkYmwyakJJOEotSnoxVTBmeG14M0s0SG9SWlFQLTRya1lobWNJQk11emlma2pUVmFYQ0tvOWdjVjNkZm9sRUJvMjlxamZyTHVISQ?oc=5)
+
+---
 
 ### [La SEFH presenta la adaptación del Modelo CMO a la atención del paciente con migraña para transformar el seguimiento farmacoterapéutico en la práctica asistencial](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5)
 

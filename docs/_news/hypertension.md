@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 19 noticias, 6 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 20 noticias, 6 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre hipertensión (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>19 noticias</strong> y 6 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>20 noticias</strong> y 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (20)
+
+### [Sanidad anuncia 6 meses de desabastecimiento para uno de los tratamientos más usados en hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2hSbHlIVmJkQ0p6TTJ5T2djMk5Eck5pQnQ4Uks2bkIwVzltaVJTU0V4Y1Z2bVBtTmRsWlFSV1pYLTk3MDBCWDFVV2MtNW0xN0RiNjI4MHkxWmtUTkVkb1EtT1ZrRzhlTXA2TkR1VS1iQ1kxY0ZCRTRzN1Bzald5Mm9fS2daeDc0bFpIc2JTOG56NVVWbTRyYjlLRHl3cm1UVE1FZkhQUWJacHU4eHVscGdWMFNoQktxYnV0RnRuVGtsVFlwWU8za09PRmI1MkY3ZWhJNzRHV21pRHdqZzBUeHpETmtPVWItYzRSZ2ZGVHRCN1BUX2xSbzYtak10WmtTM1ZqU1BuVlkzSEVDTXpZ0gGUAkFVX3lxTE80SlZpMEpITjBuWDFjaTdJY1pCa2tIbDRodXIwZjVJYVg0dklVRUVLOTBqX3FYN1VEb0V1MFZRd0haX2U1d3B4blE1T1VKOGNlVWlrSEF1MWNlNmFrOHUtZXlDM1h1RWZXSEZVa1NpZlU2c3NicHZXSXBKcnkyZDRBRUpCbHRDQUxvTEtXMWtGdF9LNFgyX251azg5LXphY3ZJMXFpWVNfamJzMV9LOEtQRDVHOGJmdGNUQlk1elRmUzQ1LXVOVFJqSFBkYmwyakJJOEotSnoxVTBmeG14M0s0SG9SWlFQLTRya1lobWNJQk11emlma2pUVmFYQ0tvOWdjVjNkZm9sRUJvMjlxamZyTHVISQ?oc=5)
+
+2026-12-16
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2hSbHlIVmJkQ0p6TTJ5T2djMk5Eck5pQnQ4Uks2bkIwVzltaVJTU0V4Y1Z2bVBtTmRsWlFSV1pYLTk3MDBCWDFVV2MtNW0xN0RiNjI4MHkxWmtUTkVkb1EtT1ZrRzhlTXA2TkR1VS1iQ1kxY0ZCRTRzN1Bzald5Mm9fS2daeDc0bFpIc2JTOG56NVVWbTRyYjlLRHl3cm1UVE1FZkhQUWJacHU4eHVscGdWMFNoQktxYnV0RnRuVGtsVFlwWU8za09PRmI1MkY3ZWhJNzRHV21pRHdqZzBUeHpETmtPVWItYzRSZ2ZGVHRCN1BUX2xSbzYtak10WmtTM1ZqU1BuVlkzSEVDTXpZ0gGUAkFVX3lxTE80SlZpMEpITjBuWDFjaTdJY1pCa2tIbDRodXIwZjVJYVg0dklVRUVLOTBqX3FYN1VEb0V1MFZRd0haX2U1d3B4blE1T1VKOGNlVWlrSEF1MWNlNmFrOHUtZXlDM1h1RWZXSEZVa1NpZlU2c3NicHZXSXBKcnkyZDRBRUpCbHRDQUxvTEtXMWtGdF9LNFgyX251azg5LXphY3ZJMXFpWVNfamJzMV9LOEtQRDVHOGJmdGNUQlk1elRmUzQ1LXVOVFJqSFBkYmwyakJJOEotSnoxVTBmeG14M0s0SG9SWlFQLTRya1lobWNJQk11emlma2pUVmFYQ0tvOWdjVjNkZm9sRUJvMjlxamZyTHVISQ?oc=5)
+
+---
 
 ### [Dengue en Perú: ¿las personas con diabetes e hipertensión podrían sufrir complicaciones? - Exitosa Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5)
 

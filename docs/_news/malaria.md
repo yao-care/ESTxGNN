@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre paludismo (malaria)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre paludismo (malaria). 18 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre paludismo (malaria). 27 noticias, 3 medicamentos relacionados."
 permalink: /news/malaria/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre paludismo (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre paludismo (malaria)?">
-<strong>paludismo (malaria)</strong> tiene actualmente <strong>18 noticias</strong> y 3 medicamentos relacionados.
+<strong>paludismo (malaria)</strong> tiene actualmente <strong>27 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,79 @@ Esta página reúne las últimas noticias de salud sobre «paludismo» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (27)
+
+### [Sinaloa, libre de paludismo: un logro que debemos proteger - Sector Primario Informativo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclVsQWlNTVVQam9aQnE0Y0I2NDZnQkVvdXpNZGJ5SEZkSThObWM0Tk5NYTJRbnA0OV92YUtnVFpySERUTUNvSUEyN1lyNmJCRXE3TVAtbVNFLXlBUzhHNF9EWDVsUzJ2WUhRNHBxUWhBNW1MT01vZWltSUR4emJIMVJ6UVNkTTRLOXhMNU5nOENlaG02Z1Z6dklB?oc=5)
+
+2026-12-16
+
+Fuente: [Sector Primario Informativo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclVsQWlNTVVQam9aQnE0Y0I2NDZnQkVvdXpNZGJ5SEZkSThObWM0Tk5NYTJRbnA0OV92YUtnVFpySERUTUNvSUEyN1lyNmJCRXE3TVAtbVNFLXlBUzhHNF9EWDVsUzJ2WUhRNHBxUWhBNW1MT01vZWltSUR4emJIMVJ6UVNkTTRLOXhMNU5nOENlaG02Z1Z6dklB?oc=5)
+
+---
+
+### [Sonora es declarada libre de paludismo tras certificación federal e internacional: José Luis Alomía - La Tribuna (México)](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVBzRU1VSll3QVMyenlWelFWdUttVWd0dnBleWs0Vkg2cEpGMWVRMVRXTVlrLWY2bDVDQVFjRUJkYkZPRmc4dTVsSXh2S1RwRnZPU0lPWkc0QWdkVDlYT2FGck9NSnNrMEkxdU9QU003M201Q3QwVktqcC1aWmFJamhLMEJmR3VJVXBqeUVtR19tRzZORlEwa1dqYUUyMVlvN01TZTgzVllQbkZQUXZRcnVaM19xN05pT1VkZHNtdUh4azVuUHYzNF9KaFdLWHZtLVpHcEhISnFFYVVmWDlaaGJTZEktZ1dCNXZfUUY4OA?oc=5)
+
+2026-12-16
+
+Fuente: [La Tribuna (México)](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVBzRU1VSll3QVMyenlWelFWdUttVWd0dnBleWs0Vkg2cEpGMWVRMVRXTVlrLWY2bDVDQVFjRUJkYkZPRmc4dTVsSXh2S1RwRnZPU0lPWkc0QWdkVDlYT2FGck9NSnNrMEkxdU9QU003M201Q3QwVktqcC1aWmFJamhLMEJmR3VJVXBqeUVtR19tRzZORlEwa1dqYUUyMVlvN01TZTgzVllQbkZQUXZRcnVaM19xN05pT1VkZHNtdUh4azVuUHYzNF9KaFdLWHZtLVpHcEhISnFFYVVmWDlaaGJTZEktZ1dCNXZfUUY4OA?oc=5)
+
+---
+
+### [La región de Sonora es declarada libre de paludismo - El Sol de Hermosillo - El Sol de México](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGVQRlJ0V2xhcEY1Rzk3NmhLTDZxY20tV3M1YzRTaTlHalBCR2xnNWU3U0R5Vy11ZzhLSEFZTVZhYjNwazV5TFJsS2U1OE1hQ3Y3TmI0OUFqVDdTZFlTZ095N0hUSkZhUzdBN3JWbllwTnlON0lWOVg4cWZBTXZPYlhCTHp2NzJ1NE0yUFQzVFVhUEpKaHYxWVktWF9xN20yLTN4SUVB?oc=5)
+
+2026-12-16
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGVQRlJ0V2xhcEY1Rzk3NmhLTDZxY20tV3M1YzRTaTlHalBCR2xnNWU3U0R5Vy11ZzhLSEFZTVZhYjNwazV5TFJsS2U1OE1hQ3Y3TmI0OUFqVDdTZFlTZ095N0hUSkZhUzdBN3JWbllwTnlON0lWOVg4cWZBTXZPYlhCTHp2NzJ1NE0yUFQzVFVhUEpKaHYxWVktWF9xN20yLTN4SUVB?oc=5)
+
+---
+
+### [Informe mundial sobre malaria 2026](https://news.google.com/rss/articles/CBMizwFBVV95cUxPWXNwcDFCcmNZUjNmRFhBd08zdFdNR3ZvNmoyTno3X1dCREdaSnU1MWNOYXpBVHFWUVg1N0s1MWJkME8xMlhTdWhRbUN5ak1MZmdIYU9rd25rczY0RERQd2FoS2YyZkZxdllpMy1PMHE0TVI3eWVFTFRzSWdmam1uQ1BhajRQUHc4UnpJOXpKNVRySkpBd0JyMWV5dmxsa0dsclNUdjEtWWowM2Z3TDhvV2FhekhKV0JaREdrc1h6dUlsSmMzeEJnWm52cmJIQXM?oc=5)
+
+2026-12-16
+
+Fuente: [lagacetaonline.com.ar](https://news.google.com/rss/articles/CBMizwFBVV95cUxPWXNwcDFCcmNZUjNmRFhBd08zdFdNR3ZvNmoyTno3X1dCREdaSnU1MWNOYXpBVHFWUVg1N0s1MWJkME8xMlhTdWhRbUN5ak1MZmdIYU9rd25rczY0RERQd2FoS2YyZkZxdllpMy1PMHE0TVI3eWVFTFRzSWdmam1uQ1BhajRQUHc4UnpJOXpKNVRySkpBd0JyMWV5dmxsa0dsclNUdjEtWWowM2Z3TDhvV2FhekhKV0JaREdrc1h6dUlsSmMzeEJnWm52cmJIQXM?oc=5)
+
+---
+
+### [Certifican a Sonora libre de transmisión autóctona de paludismo - Radio Sonora](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN21SUTFmeWhfSWFuM0ZCbXJwWGRXVzVCMDZuTVBtNVo5U0ViNklLZURrT2drOFd2X3hrejJ5Q1h5Vm5vbVk2RHgzeGRiZTRqSGNIOUIzdjVsdmJKclpQZVVNS2Q2cm1zOS1jcjZOWUtSeTVPR2x1SmRJNVowYVZJQ2RHZjJFZGExOFlQM19RQnp0OFZuZnkwX2Utcw?oc=5)
+
+2026-12-16
+
+Fuente: [Radio Sonora](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN21SUTFmeWhfSWFuM0ZCbXJwWGRXVzVCMDZuTVBtNVo5U0ViNklLZURrT2drOFd2X3hrejJ5Q1h5Vm5vbVk2RHgzeGRiZTRqSGNIOUIzdjVsdmJKclpQZVVNS2Q2cm1zOS1jcjZOWUtSeTVPR2x1SmRJNVowYVZJQ2RHZjJFZGExOFlQM19RQnp0OFZuZnkwX2Utcw?oc=5)
+
+---
+
+### [Sonora obtiene certificación como estado libre de paludismo - RTN Medios](https://news.google.com/rss/articles/CBMikwFBVV95cUxONEFvOXpoUG5scGRNQ1Z4OFZGcTV5S3pnbzdqQmtCSXhKSmFMZDUxWndfeC04OVZwcVdVMjIxanhzM3BEbzB2ak80ajl6NEw2MUd6Z3NIX2M0TE1ickl4cFpGWG13NlpzSF9PRDhtNlRaeC1CV0dQUnF1X0lPaFl2eHpFbTYwd0dodFYxMXpRcFlYaHM?oc=5)
+
+2026-12-15
+
+Fuente: [RTN Medios](https://news.google.com/rss/articles/CBMikwFBVV95cUxONEFvOXpoUG5scGRNQ1Z4OFZGcTV5S3pnbzdqQmtCSXhKSmFMZDUxWndfeC04OVZwcVdVMjIxanhzM3BEbzB2ak80ajl6NEw2MUd6Z3NIX2M0TE1ickl4cFpGWG13NlpzSF9PRDhtNlRaeC1CV0dQUnF1X0lPaFl2eHpFbTYwd0dodFYxMXpRcFlYaHM?oc=5) · [Expreso](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGc3eTg4cUxXS0NGMkwyVHJWYUJnaUV5MDdfVlNZVWVwUDBaVUpVVGR1dEMzWTBTc2NESmpJT2ZST3M5ajFpeWs5U2l1ZGJNTnF1THdhZjVETlBhbDFhbGhhSkNCUmNPTEg5Ykw5NTBCdVN5TzFQWFU1S3lOS1FjQXJVdl9OV0RZd0J2NE9KSlRSS3E5YnVEZ3YxV2Zrd3UxQVHSAacBQVVfeXFMUGswQjNta1B3MERSc3gyTnY5bGxEcWlWenFDV0J5ZGRQM3JSYkJudnpKWHlnMkxjY2xoYk5IbDJSRUpaQmRSRk1uSWw1ZE5MQ3Y5bS0tWThKZURRam9UMUNMUUZKSUw2S1czQ3hLVTBZM3ZvRmVUbDNXV2hKemp4VnNXX3dCb2JEMzB1MGQ5XzExa0I2MU1PR29NX3pzYWFQeFp4YUtsclU?oc=5)
+
+---
+
+### [Confirman eliminación de la transmisión de la enfermedad del paludismo en Sonora - Proyecto Puente](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXBZVjBBekNaanJXZy02UDd6NXZxeVdmRWppcHEzOWppRk9vU1VhVkVZUVFNSEpkZ3lfZW92b19yVlBEaWRud0pla3RhMkpZcHVSSzhEMVNIa1BNNW5UUkkzOUlVd2tBSVEwQkxjNnpISVJXaml5TlhISXhpeHA3cDZzZjBtMFEzLXJjblN6YXFBdkVnT3ZFZXR4SUgwVXNTR2FrSUJITDlJOEltT3VieE9kXzNTM0w5ZXpyOGdqcw?oc=5)
+
+2026-12-15
+
+Fuente: [Proyecto Puente](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXBZVjBBekNaanJXZy02UDd6NXZxeVdmRWppcHEzOWppRk9vU1VhVkVZUVFNSEpkZ3lfZW92b19yVlBEaWRud0pla3RhMkpZcHVSSzhEMVNIa1BNNW5UUkkzOUlVd2tBSVEwQkxjNnpISVJXaml5TlhISXhpeHA3cDZzZjBtMFEzLXJjblN6YXFBdkVnT3ZFZXR4SUgwVXNTR2FrSUJITDlJOEltT3VieE9kXzNTM0w5ZXpyOGdqcw?oc=5)
+
+---
+
+### [Sonora recibe reconocimiento nacional por eliminar la transmisión local de paludismo - Medios OBSON](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnE1enBLc3l4aU9QMmp3RHpaUUNuMkRUVGx4clN0MVRmU0xDZ2trNmNVckRiRVdJeXZKNWFoMHJpVC15bG1fT0dWQy1tRVQ4T1FLMEtBcEJ4ZkhWSHRibjJYczRpTWcydnBveHg2Qkk0V0xUQnpNY3JRaHNSZmxGYTdFRm80SndEaDM3M3pRcmRxSjVZbHV0UE9xTW1ONXVNRkxXS0pCdENKWEFhZnB3dXhLaFVScDl3T3pFYQ?oc=5)
+
+2026-12-15
+
+Fuente: [Medios OBSON](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnE1enBLc3l4aU9QMmp3RHpaUUNuMkRUVGx4clN0MVRmU0xDZ2trNmNVckRiRVdJeXZKNWFoMHJpVC15bG1fT0dWQy1tRVQ4T1FLMEtBcEJ4ZkhWSHRibjJYczRpTWcydnBveHg2Qkk0V0xUQnpNY3JRaHNSZmxGYTdFRm80SndEaDM3M3pRcmRxSjVZbHV0UE9xTW1ONXVNRkxXS0pCdENKWEFhZnB3dXhLaFVScDl3T3pFYQ?oc=5)
+
+---
+
+### [Sonora luchó contra el paludismo desde los años cuarenta y ahora recibe la certificación como estado libre de transmisión - El Imparcial](https://news.google.com/rss/articles/CBMiggJBVV95cUxPaGRqdDVjTXJmMHVFU25UMGtBbTBCRk8zNG5nTG9mOXgwSko2RjNDbUdISG96ZzhGZDlzTTFFOGhtR0hIZ19UNk9RY2RjSXBBdWt3WU5uc3E2d2FvSXZSWG1BUmNkZGVOQWdnX0ZuZVF5T3F1SkY0SXdlSVk1NzI2WVJyczF5b2Q5SjFPT2FXaDVjSTREcmY1YV84WVR1LUdkYWM3X2VsTEFYX0YyTlByUVhVeDNKUF9mOERTZDdxNk9tcXlNRDlZM0tQMDM0MTl0QWtpSENMNlk0VmZreTFLMGd1eEdXbUlRLTBXeENsSGdndG95eE1mVU9hT0JjdlREMmfSAZwCQVVfeXFMT190M25lQXQ2bTdveWI4NnZXLXJHRnlUekVITms5YjJhRlZQd2hUZUFhTXl6N2x0VTd5aEdVOV82YUpKaGx6VmQ2SDZ2T3IyT3pLSEg1T0ZlZ244bXJaeENjTlpHSFpMa3lFRVFNS3hNTnlxY1JUTkY2R2NPRGY4ckFDSURxX0tVMTBSQXJKZ1RQdFNHeDVEMTJtZnphclZkYWVIdzhmaHpoNFFnU2hKcU01UG1iZndvQ0hkWklPQU1SZmJWZXVRMlZGYW1Vbm10RF95VkdnT1lfOUFvdnRlY0NwU0E0VkExN3FQWFZzRWF0VTF1SGd1em5lNXRENTQ1amI2M0RITTJweFdybXVPWmtzcDBxWm5XTllqOGI?oc=5)
+
+2026-12-15
+
+Fuente: [El Imparcial](https://news.google.com/rss/articles/CBMiggJBVV95cUxPaGRqdDVjTXJmMHVFU25UMGtBbTBCRk8zNG5nTG9mOXgwSko2RjNDbUdISG96ZzhGZDlzTTFFOGhtR0hIZ19UNk9RY2RjSXBBdWt3WU5uc3E2d2FvSXZSWG1BUmNkZGVOQWdnX0ZuZVF5T3F1SkY0SXdlSVk1NzI2WVJyczF5b2Q5SjFPT2FXaDVjSTREcmY1YV84WVR1LUdkYWM3X2VsTEFYX0YyTlByUVhVeDNKUF9mOERTZDdxNk9tcXlNRDlZM0tQMDM0MTl0QWtpSENMNlk0VmZreTFLMGd1eEdXbUlRLTBXeENsSGdndG95eE1mVU9hT0JjdlREMmfSAZwCQVVfeXFMT190M25lQXQ2bTdveWI4NnZXLXJHRnlUekVITms5YjJhRlZQd2hUZUFhTXl6N2x0VTd5aEdVOV82YUpKaGx6VmQ2SDZ2T3IyT3pLSEg1T0ZlZ244bXJaeENjTlpHSFpMa3lFRVFNS3hNTnlxY1JUTkY2R2NPRGY4ckFDSURxX0tVMTBSQXJKZ1RQdFNHeDVEMTJtZnphclZkYWVIdzhmaHpoNFFnU2hKcU01UG1iZndvQ0hkWklPQU1SZmJWZXVRMlZGYW1Vbm10RF95VkdnT1lfOUFvdnRlY0NwU0E0VkExN3FQWFZzRWF0VTF1SGd1em5lNXRENTQ1amI2M0RITTJweFdybXVPWmtzcDBxWm5XTllqOGI?oc=5)
+
+---
 
 ### [La OMS advirtió que la lucha contra la malaria se estanca: 287 millones de casos en el mundo, aunque Colombia y Brasil reducen sus contagios - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPblE4NmVhSHBheTlzR0F2dkVJaUt1U2MxTHJGWGstcEtZcVpYUHI2b05DN2NXSlJyb0RPRHA4VDBZLVprVWpjZHNCZVhXY1dhcXZza1A5a2hxRHRqVXdyeG5XZVlZWl9oUDBNd284czZ0RXFMeTJFQ3V1VFNaM2RvRGpYWWJYUW1ZX3F2VDgxdXp3dmdud3d3QTZoUExNWmVENW9YdTZZWHRMVHpfZnhseQ?oc=5)
 

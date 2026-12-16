@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Safinamide. 3 indicaciones predichas."
 permalink: /news/safinamide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Safinamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Safinamide?">
-<strong>Safinamide</strong> tiene actualmente <strong>39 noticias</strong> y 3 indicaciones predichas.
+<strong>Safinamide</strong> tiene actualmente <strong>41 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ Esta página combina las indicaciones predichas por IA para Safinamide con las �
 <p><a href="{{ '/drugs/safinamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (41)
+
+### [Consolidar al farmacéutico y la red de farmacias como recurso estructural del sistema sanitario, eje del nuevo Plan Estratégico del COFM - Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5)
+
+2026-12-16 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5)
+
+---
+
+### [Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [MinSalud](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5)
+
+---
 
 ### [Plan de Choque en Salud alcanza el 65,94 % de solicitudes resueltas y supera el millón de pacientes atendidos](https://news.google.com/rss/articles/CBMifkFVX3lxTE54Y1RuZFc4ZENqM05ONUVCNUU5N1FaWk1kcDhPTFROeEh2dmx0RmVwUkw3TXNzLVpHb1RjWnBpNXdzSXlTT0t5NW9UZGJYRjV0MlBBNTljT0pORzEyTWE5eGt2WjE5VGNqUkR3U0I2V1FLZlZEenF2cmZ0d2R6UQ?oc=5)
 

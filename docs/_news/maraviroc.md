@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Maraviroc. 10 indicaciones predichas."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Maraviroc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Maraviroc?">
-<strong>Maraviroc</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Maraviroc</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Maraviroc con las ú
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [El Clínic-IDIBAPS inicia un ensayo clínico con una terapia CAR-T académica para el cáncer de mama HER2 positivo avanzado - Gaceta Médica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWVvSU5CdE40TGpWV1BQc2NObUFCOGxIUEJIX3VRREFGNVVVTHlZdDhQdDlRNWpsUVVrNHhRbGRoZU9rTW9lSHVBM3N6czhsWjY0VHZlNHJZYnFEbGY4YnllNE9yQnhxRXRlZ3dpLVJXa3lEbUJyWmhmOGZadXJSdXl2VFN1aGVzU0hqYWYzX1hCOWxfX1VVVEpYZW5RYnJnVVotTkkzanhBQ1NiNFFqUElEajlIZjBPeVhITg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de mama HER2 positivo</span>
+
+<span class="news-basis">Relación: “cáncer de mama HER2 positivo” → indicación predicha «Carcinoma de mama HER2 positivo (HER2 positive breast carcinoma)» (L5)</span>
+
+Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWVvSU5CdE40TGpWV1BQc2NObUFCOGxIUEJIX3VRREFGNVVVTHlZdDhQdDlRNWpsUVVrNHhRbGRoZU9rTW9lSHVBM3N6czhsWjY0VHZlNHJZYnFEbGY4YnllNE9yQnhxRXRlZ3dpLVJXa3lEbUJyWmhmOGZadXJSdXl2VFN1aGVzU0hqYWYzX1hCOWxfX1VVVEpYZW5RYnJnVVotTkkzanhBQ1NiNFFqUElEajlIZjBPeVhITg?oc=5)
+
+---
 
 ### [Japón: 195 de 327 pacientes con cáncer de mama HER2 positivo evitaron la cirugía y 99% seguía con vida](https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXdTZmRQVGZ1NVZfeGFMcExGSlVvVEpQZHVxa0dXZF9WTmQ1WUp3RHk2QmZSQXBjRHdNWmd4VmJyR29qaVhfLWZZUHlDdnFiT0hEak5KMzc0X3pUaUNOZzNINFctNC1YanE4Z2FQWVU2aVJKUTNTOVZBLVpVNXgxWUpqc2t6bkJqYzFqd2lpZERPcmdGSWk0c0RsQVZDTGRLZjRnYVlOQW9SREo0MEhOOXpTcHc4WnZDM1p4UEpjWDZTbnpVR0R3?oc=5)
 

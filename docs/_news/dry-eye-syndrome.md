@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ojo seco (dry eye syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ojo seco (dry eye syndrome). 6 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre ojo seco (dry eye syndrome). 10 noticias, 4 medicamentos relacionados."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre ojo seco (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ojo seco (dry eye syndrome)?">
-<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>6 noticias</strong> y 4 medicamentos relacionados.
+<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>10 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,39 @@ Esta página reúne las últimas noticias de salud sobre «ojo seco» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (10)
+
+### [La dimensión invisible del ojo seco: síntomas persistentes, falta de diagnóstico y autocuidado](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjAzRFdMTFRfak9IbzRSbmxmNHFpM01vU2pBVkNYekwxRjFEMTFKZTJXOXBsM0FkcWEwWEc4ZktnU2tCUWk5S1ZaQ2FjNmVkamQ1aEx4eUJQTlNReTNaems4Z3Y2NXowZ3BfQmZabEhsd0V5aXNnb2g1b0xFYWdfUFV4dk1QMGlBNmtjeFV2WHdtMnV4Q21uZ0NVOVZGeC1hSl9DY1hEQVNnTUczcHpTLXpHb2RCbVU?oc=5)
+
+2026-12-16
+
+Fuente: [Modaengafas.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjAzRFdMTFRfak9IbzRSbmxmNHFpM01vU2pBVkNYekwxRjFEMTFKZTJXOXBsM0FkcWEwWEc4ZktnU2tCUWk5S1ZaQ2FjNmVkamQ1aEx4eUJQTlNReTNaems4Z3Y2NXowZ3BfQmZabEhsd0V5aXNnb2g1b0xFYWdfUFV4dk1QMGlBNmtjeFV2WHdtMnV4Q21uZ0NVOVZGeC1hSl9DY1hEQVNnTUczcHpTLXpHb2RCbVU?oc=5)
+
+---
+
+### [¿Ciclosporina A posquirúrgica en el ojo seco?](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0g1OGdYSm9qNUpXVjFCdUwxb2FGcHYyZXdhNWJ0UWVHbkx3UXlEQmlYaERsd0lOb3drdllMWk5uWXdLRmEzS0FYOWcxbklqclZzb19XNlhuNXdhM1NzSkxfNURSYklSUlJacGdyb0FuN05Ld0oybk9IRUlsMVZVdGlwbm1lU1J5d2tYV0Joclh0c3JzcEw4S2RZaFRYekJyUkdJ?oc=5)
+
+2026-12-14
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0g1OGdYSm9qNUpXVjFCdUwxb2FGcHYyZXdhNWJ0UWVHbkx3UXlEQmlYaERsd0lOb3drdllMWk5uWXdLRmEzS0FYOWcxbklqclZzb19XNlhuNXdhM1NzSkxfNURSYklSUlJacGdyb0FuN05Ld0oybk9IRUlsMVZVdGlwbm1lU1J5d2tYV0Joclh0c3JzcEw4S2RZaFRYekJyUkdJ?oc=5)
+
+---
+
+### [Miranza Algeciras apuesta por la luz pulsada para tratar el ojo seco - Europa Sur](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFczQVBrcUlUOFFGYUZIcEJ0YmktSXlCeUE5MjJ6bUpBVnVKMElzTzZrdjlDRm1kZk41c29hSUpmMG52ZTZwcWc3bkZEZ09neHBQU2JoSE9paDNyME1DMG9sS1dVMTVZQ2M3dTRkRVJMZFFUMXlrenBzb1h1YnppUDNYOU5YRDkzRHF5Qk5sV1RlTVUzVEhoQUVRRjVud3Zy0gGmAUFVX3lxTE1qcWZHQ2FMSFFwYk9vR0RsaGQ3VjFudzM3SV9Zc3I2ejBCS2xaQlpheExxTlM0cXAzUlo4VUs1R21QNlRmRXpEY1A2SjFjR001eWp1QXc4R1MybndQVUxzMlgwZEJoSXZGblVmYzZZeVRTdm11XzFZbTlOWGFob3NWWmVBdHB4ZFRxTVV6OFV6Y1dCREpZNHZ0dk43TWtRLWo0ZHJad3c?oc=5)
+
+2026-12-14
+
+Fuente: [Europa Sur](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFczQVBrcUlUOFFGYUZIcEJ0YmktSXlCeUE5MjJ6bUpBVnVKMElzTzZrdjlDRm1kZk41c29hSUpmMG52ZTZwcWc3bkZEZ09neHBQU2JoSE9paDNyME1DMG9sS1dVMTVZQ2M3dTRkRVJMZFFUMXlrenBzb1h1YnppUDNYOU5YRDkzRHF5Qk5sV1RlTVUzVEhoQUVRRjVud3Zy0gGmAUFVX3lxTE1qcWZHQ2FMSFFwYk9vR0RsaGQ3VjFudzM3SV9Zc3I2ejBCS2xaQlpheExxTlM0cXAzUlo4VUs1R21QNlRmRXpEY1A2SjFjR001eWp1QXc4R1MybndQVUxzMlgwZEJoSXZGblVmYzZZeVRTdm11XzFZbTlOWGFob3NWWmVBdHB4ZFRxTVV6OFV6Y1dCREpZNHZ0dk43TWtRLWo0ZHJad3c?oc=5)
+
+---
+
+### [Luz pulsada intensa contra el ojo seco: cómo tratar el origen del problema sin dolor - Diario de Jerez](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTdqWW1mTUlPWkhOWW1WTGFMNVF0Nl9jX0hMODl2dXFfZ0lJb20zalcwRFU1QmxYM3hSRzkweDlZUmtVNHlhc0hENUkxbW1SaEF5M2k3WEowRUZ1UUwxVW1ZMkFiVXYteHhSNkJrUU1mbXZlWk5CRFlic1lpYjlTamhjam1OTjhYd3lPZGg5TkVSUdIBkgFBVV95cUxQTTdqWW1mTUlPWkhOWW1WTGFMNVF0Nl9jX0hMODl2dXFfZ0lJb20zalcwRFU1QmxYM3hSRzkweDlZUmtVNHlhc0hENUkxbW1SaEF5M2k3WEowRUZ1UUwxVW1ZMkFiVXYteHhSNkJrUU1mbXZlWk5CRFlic1lpYjlTamhjam1OTjhYd3lPZGg5TkVSUQ?oc=5)
+
+2026-12-14
+
+Fuente: [Diario de Jerez](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTdqWW1mTUlPWkhOWW1WTGFMNVF0Nl9jX0hMODl2dXFfZ0lJb20zalcwRFU1QmxYM3hSRzkweDlZUmtVNHlhc0hENUkxbW1SaEF5M2k3WEowRUZ1UUwxVW1ZMkFiVXYteHhSNkJrUU1mbXZlWk5CRFlic1lpYjlTamhjam1OTjhYd3lPZGg5TkVSUdIBkgFBVV95cUxQTTdqWW1mTUlPWkhOWW1WTGFMNVF0Nl9jX0hMODl2dXFfZ0lJb20zalcwRFU1QmxYM3hSRzkweDlZUmtVNHlhc0hENUkxbW1SaEF5M2k3WEowRUZ1UUwxVW1ZMkFiVXYteHhSNkJrUU1mbXZlWk5CRFlic1lpYjlTamhjam1OTjhYd3lPZGg5TkVSUQ?oc=5)
+
+---
 
 ### [Aldeyra Therapeutics recibe solicitud de información de la FDA sobre su apelación para el fármaco contra el ojo seco - Investing.com España](https://news.google.com/rss/articles/CBMigAJBVV95cUxOTmJSZ3N1VXdWX01uejUtWmt2QVJBYmthRjBUd1hvSTlRdGlhQ0pvZ013TFVlTW5sWmIzcUtJMzkxUVM3el9RRDQ5Yl9hd01TSFlnZ2JrYjg3SnlNbjJCYk1UVjhCMkxFZzBxdm9ZRkY5TDBNUlRHV1dNN1E1MmxRVDFLNGt0ZDczVXRQcmZOQnVwdjN0NXZ2RUk0MzRuaWh4YmMwVFd0b2dXT3duMHcwT2JuejNOTHdLdElxclJkMmp5RUVKalZJX2thQWJRZXlnU0Q3WGstUG92Mzg1ODM5SkJKNmVpNElEZnNTME1lbjVHRnMwcy1RYnQ3cUlHRjY2?oc=5)
 
