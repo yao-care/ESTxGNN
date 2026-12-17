@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Raltitrexed. 10 indicaciones predichas."
 permalink: /news/raltitrexed/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Raltitrexed
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Raltitrexed?">
-<strong>Raltitrexed</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Raltitrexed</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Raltitrexed con las 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Faron comunica avances positivos tras su reunión de tipo D con la FDA sobre bexmarilimab en síndromes mielodisplásicos en recaída o refractarios - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEk1REFIamp6NWJjRnBSRmlRT0VWaWw2ckNhS3dSbHlGT3RVMHE5WWJSOHBRc3hKREs5Zk5VUi1neDJvRGxSQXNma0kyVzc0ZThCWGcycnRndzdDR3FURFZUdjlwYWNfSS1BLTc1b3JMb25vWjVQZkh6dHJLMXN5dEljang1Qk03WW1WZE5JUUlEWVBTZkZJcnVCX29fTzY0NU0xVkdBd1lWazZHM2pIaFE5NW9UT2pGeTJCYnJNbWoyUHJZd2ZQOTRCNUNSMmlrRXVTdTdDMlhaVUl4MWs1UnpWZEtMRmoyanJFZQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">síndromes mielodisplásicos</span>
+
+<span class="news-basis">Relación: “síndromes mielodisplásicos” → indicación predicha «Síndrome mielodisplásico (myelodysplastic syndrome)» (L5)</span>
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEk1REFIamp6NWJjRnBSRmlRT0VWaWw2ckNhS3dSbHlGT3RVMHE5WWJSOHBRc3hKREs5Zk5VUi1neDJvRGxSQXNma0kyVzc0ZThCWGcycnRndzdDR3FURFZUdjlwYWNfSS1BLTc1b3JMb25vWjVQZkh6dHJLMXN5dEljang1Qk03WW1WZE5JUUlEWVBTZkZJcnVCX29fTzY0NU0xVkdBd1lWazZHM2pIaFE5NW9UT2pGeTJCYnJNbWoyUHJZd2ZQOTRCNUNSMmlrRXVTdTdDMlhaVUl4MWs1UnpWZEtMRmoyanJFZQ?oc=5)
+
+---
 
 ### [Rigel Pharmaceuticals elige una dosis de 500 mg de R289 dos veces al día y planea ensayos para 2027 en pacientes con síndrome mielodisplásico de menor riesgo](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mVGgtWXQ0QzBTVjRXZ05NT283Q2hBY01Ma3NhY0duUzdFdHl2MWYtZWZ3blFraS1Sem5SU2FzZ3EtcjJnN0pXaHB1WWFKNmhpTXFrbVRXUlBNeXg3U25HcG5rblhZQklURUhWTlh3?oc=5)
 

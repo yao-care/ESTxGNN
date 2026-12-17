@@ -462,12 +462,12 @@
     {
       "url": "/news/bosentan/",
       "title": "Noticias sobre Bosentan",
-      "count": 31
+      "count": 33
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/gout/",
@@ -537,12 +537,12 @@
     {
       "url": "/news/brotizolam/",
       "title": "Noticias sobre Brotizolam",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
@@ -578,12 +578,12 @@
     {
       "url": "/news/busulfan/",
       "title": "Noticias sobre Busulfan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
-      "title": "Noticias sobre Síndrome mielodisplásico (myelodysplastic syndrome)",
-      "count": 1
+      "title": "Noticias sobre síndromes mielodisplásicos (myelodysplastic syndrome)",
+      "count": 2
     }
   ],
   "/drugs/cabazitaxel/": [
@@ -667,7 +667,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/alopecia/",
@@ -863,17 +863,17 @@
     {
       "url": "/news/clobetasone/",
       "title": "Noticias sobre Clobetasone",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/nephrotic-syndrome/",
+      "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
+      "count": 2
     },
     {
       "url": "/news/adrenocortical-insufficiency/",
       "title": "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)",
       "count": 2
-    },
-    {
-      "url": "/news/nephrotic-syndrome/",
-      "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
-      "count": 1
     }
   ],
   "/drugs/clofarabine/": [
@@ -1692,12 +1692,17 @@
     {
       "url": "/news/fenticonazole/",
       "title": "Noticias sobre Fenticonazole",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trichomonal-vulvovaginitis/",
       "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
       "count": 3
+    },
+    {
+      "url": "/news/herpetic-vulvovaginitis/",
+      "title": "Noticias sobre herpes genital (herpetic vulvovaginitis)",
+      "count": 1
     }
   ],
   "/drugs/fidaxomicin/": [
@@ -2112,24 +2117,29 @@
     {
       "url": "/news/idoxuridine/",
       "title": "Noticias sobre Idoxuridine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trichomonal-vulvovaginitis/",
       "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
       "count": 3
+    },
+    {
+      "url": "/news/herpetic-vulvovaginitis/",
+      "title": "Noticias sobre herpes genital (herpetic vulvovaginitis)",
+      "count": 1
     }
   ],
   "/drugs/iloprost/": [
     {
       "url": "/news/iloprost/",
       "title": "Noticias sobre Iloprost",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2250,12 +2260,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 47
+      "count": 48
     }
   ],
   "/drugs/ioversol/": [
@@ -2474,12 +2484,12 @@
     {
       "url": "/news/lidocaine/",
       "title": "Noticias sobre Lidocaine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/nephrotic-syndrome/",
       "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lipegfilgrastim/": [
@@ -2510,12 +2520,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Noticias sobre Lormetazepam",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -2909,12 +2919,12 @@
     {
       "url": "/news/moxonidine/",
       "title": "Noticias sobre Moxonidine",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/alopecia/",
@@ -3032,12 +3042,12 @@
     {
       "url": "/news/nitrendipine/",
       "title": "Noticias sobre Nitrendipine",
-      "count": 35
+      "count": 37
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3723,12 +3733,12 @@
     {
       "url": "/news/raltitrexed/",
       "title": "Noticias sobre Raltitrexed",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
-      "title": "Noticias sobre Síndrome mielodisplásico (myelodysplastic syndrome)",
-      "count": 1
+      "title": "Noticias sobre síndromes mielodisplásicos (myelodysplastic syndrome)",
+      "count": 2
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -4652,12 +4662,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Noticias sobre Treprostinil",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
