@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pioglitazone. 9 indicaciones predichas."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>35 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>36 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (36)
 
 ### [La CE aprueba Foundayo (Lilly), el primer oral GLP-1 no peptídico para el control del peso y la diabetes tipo 2 en adultos - El Globalfarma](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDFZcHdwc1oxeHVvZ05Qd0FJc0ZyMDhENUpJMnlaVTc4Y1R2djdoVk5ralpfU2VRazRwU05sY2E3WXhtb1l1SzR6MmFvY0FXSEI4U2hGWVZhb0U4dFNnRDNVclhRaUp0OWhtMER1eTJfYndhV0J3bG9YT19YbTUzSFpia1A2elhNalZqR1FfWjk0MFNCbkF3UmsyX3YyTWtpbU9aY0QxUUNSZzRTM0FidkF1WTgzWUhtaHc?oc=5)
 
@@ -70,6 +70,16 @@ Fuente: [Reporte Asia](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRV9v
 <span class="news-basis">Relación: “diabetes” → indicación original</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMiugFBVV95cUxPam5VUXo4Z2JjeENKb240eHFFcFNGSXFZc0o5aGtsWFFEN20yNmZudlE1bkxLNzBvTW9jbEhWTGFnTVpVUnRISWhHN2xvampPMHFQZkZSeXR3eWhoZ1hUaEhJVUdjWkpObE44ZHRWdFEzLWpFd1dweUFMcjNjTWRjd09pTEtGcGt6Vkp5ZHVLUGNlQ0hWNmpwMnBja01aTXROZnk4ZVkydlY2aVlNRUo0WnNtM1BsaGxUZ1HSAdQBQVVfeXFMUFFUVWlJeFZ3bTA5aTZadUtUNGF1RDdKODRKVnpMbjdORWowcU9pOE9HZ1FZTUFfRDgzS0pyMnR4S3BGelk5ZkI0YVZmSWtSaHZOcFBySHZ3RTJCVGtHQXlfdDY4OXVaQ1dSVEpldHl6TjF2MzNDZWVTNnMxSV9sajFJZ29hclRXOFpOZEEzNXk1R0VLRUV6Q0tWMW02NVpjTjRHdHU5cTRwWk8xdDFuR2FxYzA1dkYydUw4VUcxenR3OE5tNlRkQTNOeGs1UmdHaDhBWUY?oc=5)
+
+---
+
+### [Gatos y sed excesiva: la señal silenciosa que puede anticipar enfermedad renal, diabetes o tiroides - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmh6UWFYV0FrYkFsbHpQdkNaVUtnTzRYdXhDWTFHdDI5bm1pT09sVDV1aGpveFJyUzN5Zy1kZ0dValpYbm9iUWwycW8wWmp6N0dTV0NHaWw4VmVwSGYzcDU5SWthWERLZm5ZbkN5QnhYXzk4cFlWcmpvcWlWOXg3SUR2Mnc5ZDMxTzgtMXdtVEdxMzhUbTdJVFRBbFJNeDRiZjJFTWpKWG9WWnM4SC1yTTU2OEJZbDQ3bjlMX1ZWUXR6eThxM2tEU2diajl2c2JRWV9QLU9VRVdJd1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmh6UWFYV0FrYkFsbHpQdkNaVUtnTzRYdXhDWTFHdDI5bm1pT09sVDV1aGpveFJyUzN5Zy1kZ0dValpYbm9iUWwycW8wWmp6N0dTV0NHaWw4VmVwSGYzcDU5SWthWERLZm5ZbkN5QnhYXzk4cFlWcmpvcWlWOXg3SUR2Mnc5ZDMxTzgtMXdtVEdxMzhUbTdJVFRBbFJNeDRiZjJFTWpKWG9WWnM4SC1yTTU2OEJZbDQ3bjlMX1ZWUXR6eThxM2tEU2diajl2c2JRWV9QLU9VRVdJd1E?oc=5)
 
 ---
 

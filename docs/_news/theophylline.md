@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Theophylline. 6 indicaciones predichas."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Theophylline?">
-<strong>Theophylline</strong> tiene actualmente <strong>9 noticias</strong> y 6 indicaciones predichas.
+<strong>Theophylline</strong> tiene actualmente <strong>10 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Theophylline con las
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Cuidados para pacientes con EPOC y asma durante eventos de tiempo severo y falta de energía eléctrica - Ministerio de Salud Publica y Bienestar Social](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb19LajZyYWNaV3M0ZG4zeC1Ndjc3dm1RMF9MQWlGa3BneWFmME16b0tBUXlDdVNHX1g4aVc3UE5udXJldjlQbUwyZWhWakJ1cnFnMVhnY3d0YUNwOUpoLUFWS01GT25OTEpmbVRCWmVJZWdBd1pMQ3lvSTZLYWlYMk5vLUIxeXV0eEZPaGlhbzlxNTc2MG1NclJJY0ZQZDA2QlM3QTlOTDhFWUc0ZEJFZHJwMWhXd2dlNXdOaTZLbjh1VVdISGVjMU54aThWNlB3SFpwTDExcVpKZld4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">asma</span> <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “asma” → indicación original</span>
+
+Fuente: [Ministerio de Salud Publica y Bienestar Social](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb19LajZyYWNaV3M0ZG4zeC1Ndjc3dm1RMF9MQWlGa3BneWFmME16b0tBUXlDdVNHX1g4aVc3UE5udXJldjlQbUwyZWhWakJ1cnFnMVhnY3d0YUNwOUpoLUFWS01GT25OTEpmbVRCWmVJZWdBd1pMQ3lvSTZLYWlYMk5vLUIxeXV0eEZPaGlhbzlxNTc2MG1NclJJY0ZQZDA2QlM3QTlOTDhFWUc0ZEJFZHJwMWhXd2dlNXdOaTZLbjh1VVdISGVjMU54aThWNlB3SFpwTDExcVpKZld4?oc=5)
+
+---
 
 ### [Retiran medicamento para el asma por riesgo de convulsiones](https://news.google.com/rss/articles/CBMipwFBVV95cUxOaXRxSEcyb25VQzUtX3YyTlpCSkZlQkFGRy1PTXplM2lPME1jR29GYURRVTR6Y2JMQ2FZSDlsRjYtaTZtZnRwWlFINEwtbzRoWkFfQjI4QzFUcFBUbXNSX1lKZ2R0b0pWeXdmMEFNXzA2SXFkd215R3ppTllsRlNUMHdJa2hyVjIzM3FrMDhQNEo1cl91SDRLVVltNEtWRFVLNjF5S1lHVdIBrAFBVV95cUxQU05zNkFqclFUS1V1LUtJUWhWOHFxWTFuU0ZSZTZqTWVGbTdBVUs2Yi16RTdrb21nQUpsODA5cDI3RXVpR3c2cV8wWlFCWm9yeEN2S0lUTVRkRF9jMzFYdEVObnNBOGpINEhqQndENm55NXJRTjNBRXpxNHFMamdlekE2dGFORmFCRTRyTlJPTm9tN1VyMzZBQlVmeDVVNmJONEpSaUNtaFdsNWtW?oc=5)
 

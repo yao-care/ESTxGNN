@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nitrendipine. 3 indicaciones predichas."
 permalink: /news/nitrendipine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Nitrendipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nitrendipine?">
-<strong>Nitrendipine</strong> tiene actualmente <strong>29 noticias</strong> y 3 indicaciones predichas.
+<strong>Nitrendipine</strong> tiene actualmente <strong>35 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ Esta página combina las indicaciones predichas por IA para Nitrendipine con las
 <p><a href="{{ '/drugs/nitrendipine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (35)
+
+### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+---
+
+### [En Argentina, 4,3 millones de personas viven con migraña - El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRmx6R0l1clJwaHFSM1FMZ0xLdlNMRlhUQ2N6TEN2YTYweXhtUWVwYWRGbzlsZnlkcVJOUm9fVlE0eVNIODRuVnFMRHJMdVBKQ0g3UnRuN3hGN0hrNFFQOEdVUmVWeE8wUHl2NW5HWmVZalhseG1pcVVKTnJXandkd1ZxSkxmbEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRmx6R0l1clJwaHFSM1FMZ0xLdlNMRlhUQ2N6TEN2YTYweXhtUWVwYWRGbzlsZnlkcVJOUm9fVlE0eVNIODRuVnFMRHJMdVBKQ0g3UnRuN3hGN0hrNFFQOEdVUmVWeE8wUHl2NW5HWmVZalhseG1pcVVKTnJXandkd1ZxSkxmbEE?oc=5)
+
+---
+
+### [AbobotulinumtoxinA muestra eficacia en la prevención de la migraña episódica y crónica - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1B1ZXduQlRmeGZyQS12NkZqbmg1WXdzUGJ5LUJqSkJhRFdQRUVKcnlfVlRJWEFQdDFrUmtIUlFTX0RINWJlUUNjbEpoUmlnLWNSbENJSjh4a2FEdHAwVHNmTm9sTDJ4Tnh1Z0g2cHZ6TDl2ekpjNENBNHR6SWtYVnJETnRMX3ZCT1RNODBCNTB5SnBRamNEZktrdFRRNVlaUktIVC1tSXR2T2x2RGJsbVNRYVpYYXRkTUFLdjFpM2HSAbsBQVVfeXFMT3pjaGFhSmxpT0F0YmpqUHFlNFdsYjlDYzhDVEI1VVJHdzFmRmNoOTVnUzlKT0xaLXgteGZEZ21LS0EzMkxwRUtWVHhkS3BYV0hpSjd2OGlZOE10c2FubFZFZFc2LVdvSmlwbkozcUxqeXNuSkRoc3BIVUx0dldFOVJqTWlQdWxsci1HUkp5Njg3R2JkRFJSNnVRcFhZZkFYUC1hcXAwTk8xc0pPYjdMMTlnNmhxcDd6akNsSQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1B1ZXduQlRmeGZyQS12NkZqbmg1WXdzUGJ5LUJqSkJhRFdQRUVKcnlfVlRJWEFQdDFrUmtIUlFTX0RINWJlUUNjbEpoUmlnLWNSbENJSjh4a2FEdHAwVHNmTm9sTDJ4Tnh1Z0g2cHZ6TDl2ekpjNENBNHR6SWtYVnJETnRMX3ZCT1RNODBCNTB5SnBRamNEZktrdFRRNVlaUktIVC1tSXR2T2x2RGJsbVNRYVpYYXRkTUFLdjFpM2HSAbsBQVVfeXFMT3pjaGFhSmxpT0F0YmpqUHFlNFdsYjlDYzhDVEI1VVJHdzFmRmNoOTVnUzlKT0xaLXgteGZEZ21LS0EzMkxwRUtWVHhkS3BYV0hpSjd2OGlZOE10c2FubFZFZFc2LVdvSmlwbkozcUxqeXNuSkRoc3BIVUx0dldFOVJqTWlQdWxsci1HUkp5Njg3R2JkRFJSNnVRcFhZZkFYUC1hcXAwTk8xc0pPYjdMMTlnNmhxcDd6akNsSQ?oc=5)
+
+---
 
 ### [Sanidad anuncia 6 meses de desabastecimiento para uno de los tratamientos más usados en hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2hSbHlIVmJkQ0p6TTJ5T2djMk5Eck5pQnQ4Uks2bkIwVzltaVJTU0V4Y1Z2bVBtTmRsWlFSV1pYLTk3MDBCWDFVV2MtNW0xN0RiNjI4MHkxWmtUTkVkb1EtT1ZrRzhlTXA2TkR1VS1iQ1kxY0ZCRTRzN1Bzald5Mm9fS2daeDc0bFpIc2JTOG56NVVWbTRyYjlLRHl3cm1UVE1FZkhQUWJacHU4eHVscGdWMFNoQktxYnV0RnRuVGtsVFlwWU8za09PRmI1MkY3ZWhJNzRHV21pRHdqZzBUeHpETmtPVWItYzRSZ2ZGVHRCN1BUX2xSbzYtak10WmtTM1ZqU1BuVlkzSEVDTXpZ0gGUAkFVX3lxTE80SlZpMEpITjBuWDFjaTdJY1pCa2tIbDRodXIwZjVJYVg0dklVRUVLOTBqX3FYN1VEb0V1MFZRd0haX2U1d3B4blE1T1VKOGNlVWlrSEF1MWNlNmFrOHUtZXlDM1h1RWZXSEZVa1NpZlU2c3NicHZXSXBKcnkyZDRBRUpCbHRDQUxvTEtXMWtGdF9LNFgyX251azg5LXphY3ZJMXFpWVNfamJzMV9LOEtQRDVHOGJmdGNUQlk1elRmUzQ1LXVOVFJqSFBkYmwyakJJOEotSnoxVTBmeG14M0s0SG9SWlFQLTRya1lobWNJQk11emlma2pUVmFYQ0tvOWdjVjNkZm9sRUJvMjlxamZyTHVISQ?oc=5)
 
@@ -44,6 +74,36 @@ Esta página combina las indicaciones predichas por IA para Nitrendipine con las
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2hSbHlIVmJkQ0p6TTJ5T2djMk5Eck5pQnQ4Uks2bkIwVzltaVJTU0V4Y1Z2bVBtTmRsWlFSV1pYLTk3MDBCWDFVV2MtNW0xN0RiNjI4MHkxWmtUTkVkb1EtT1ZrRzhlTXA2TkR1VS1iQ1kxY0ZCRTRzN1Bzald5Mm9fS2daeDc0bFpIc2JTOG56NVVWbTRyYjlLRHl3cm1UVE1FZkhQUWJacHU4eHVscGdWMFNoQktxYnV0RnRuVGtsVFlwWU8za09PRmI1MkY3ZWhJNzRHV21pRHdqZzBUeHpETmtPVWItYzRSZ2ZGVHRCN1BUX2xSbzYtak10WmtTM1ZqU1BuVlkzSEVDTXpZ0gGUAkFVX3lxTE80SlZpMEpITjBuWDFjaTdJY1pCa2tIbDRodXIwZjVJYVg0dklVRUVLOTBqX3FYN1VEb0V1MFZRd0haX2U1d3B4blE1T1VKOGNlVWlrSEF1MWNlNmFrOHUtZXlDM1h1RWZXSEZVa1NpZlU2c3NicHZXSXBKcnkyZDRBRUpCbHRDQUxvTEtXMWtGdF9LNFgyX251azg5LXphY3ZJMXFpWVNfamJzMV9LOEtQRDVHOGJmdGNUQlk1elRmUzQ1LXVOVFJqSFBkYmwyakJJOEotSnoxVTBmeG14M0s0SG9SWlFQLTRya1lobWNJQk11emlma2pUVmFYQ0tvOWdjVjNkZm9sRUJvMjlxamZyTHVISQ?oc=5)
+
+---
+
+### [Migraña: un test de 7 preguntas permite medir cuánto está afectando la vida cotidiana](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREZEMGtkUVpPVl91M21kUENDQjVMZ2U5bW8tR0Z0cmg5c05NOXpuYXNjYUFLYUs1anhpQUkxRmFRQXc5LXlEUHJtZmtRb2RCb1FTZmQ1TjJCSUp4VGhXYnVqeGcxd3hNcFBsTHBQLUVtcVVGNDM3QVYweHBVakQ4allZRVRpalNnLTRoWXdDNHVzcHgzQTU2cm1FUWRiXzk2Skw2cl9QVnludE9NTVNYU0RwWHBZNTlhM3dnUVoxRmZxdEVUbWxNcUdKM0k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREZEMGtkUVpPVl91M21kUENDQjVMZ2U5bW8tR0Z0cmg5c05NOXpuYXNjYUFLYUs1anhpQUkxRmFRQXc5LXlEUHJtZmtRb2RCb1FTZmQ1TjJCSUp4VGhXYnVqeGcxd3hNcFBsTHBQLUVtcVVGNDM3QVYweHBVakQ4allZRVRpalNnLTRoWXdDNHVzcHgzQTU2cm1FUWRiXzk2Skw2cl9QVnludE9NTVNYU0RwWHBZNTlhM3dnUVoxRmZxdEVUbWxNcUdKM0k?oc=5)
+
+---
+
+### [Migraña: el neurólogo Schubaroff explicó los síntomas, los alimentos desencadenantes y los tratamientos](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1dPWm9uSUxrbE5QR2FSQXZlTWZ5aDFvV0t5QkplYWJjUTdZeGpKNnFFbFpkYTBxdWQwRVc5NThMN3FRZWZ2OTBPUDdpalBKV3h0R2xkeDlpMzdYUDRZa3FLeGRobGRQZzhRSkctYVNMam1CX3UyQ1B0czREZ285ZWI1Ymt0Y09sbjVINVI4VHM3d1RCZWIwc25WbmlZOFFFV3JYRjNZYzRsckxUWVVWSEVNd2lWVnk0SHUxa0xYTE5mOFBrWU1mSi03a09QWldr0gHMAUFVX3lxTFBQWFNINF9kSERrcjlDYlY1dU1acUNBeEZ3Q3dsbW5hMkVoVXJfZHptZzdPZUVHTjMzQmFEeVBMZG9qa3VrN3NHX3ZVSnYwaDYxanlfc2owQjExU0NyUzJqX21YS2JoTjYzNUFoTm9IY1pkWFdqS2REZ0czUHpWaGRqRkZaYUNGLTZOYjlaSWcwX1c1WDU1Zm51ejQwd08tZkJHZUVrYjNmeDVtLTNFNEs1djdQaDRxZDVpSnpOUGNRU2IxcjFZemZwWFAtMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1dPWm9uSUxrbE5QR2FSQXZlTWZ5aDFvV0t5QkplYWJjUTdZeGpKNnFFbFpkYTBxdWQwRVc5NThMN3FRZWZ2OTBPUDdpalBKV3h0R2xkeDlpMzdYUDRZa3FLeGRobGRQZzhRSkctYVNMam1CX3UyQ1B0czREZ285ZWI1Ymt0Y09sbjVINVI4VHM3d1RCZWIwc25WbmlZOFFFV3JYRjNZYzRsckxUWVVWSEVNd2lWVnk0SHUxa0xYTE5mOFBrWU1mSi03a09QWldr0gHMAUFVX3lxTFBQWFNINF9kSERrcjlDYlY1dU1acUNBeEZ3Q3dsbW5hMkVoVXJfZHptZzdPZUVHTjMzQmFEeVBMZG9qa3VrN3NHX3ZVSnYwaDYxanlfc2owQjExU0NyUzJqX21YS2JoTjYzNUFoTm9IY1pkWFdqS2REZ0czUHpWaGRqRkZaYUNGLTZOYjlaSWcwX1c1WDU1Zm51ejQwd08tZkJHZUVrYjNmeDVtLTNFNEs1djdQaDRxZDVpSnpOUGNRU2IxcjFZemZwWFAtMA?oc=5)
+
+---
+
+### [Migraña: el rol de los pacientes en los avances de la ciencia - El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
 
 ---
 

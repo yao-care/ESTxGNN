@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Naftidrofuryl. 1 indicaciones predichas."
 permalink: /news/naftidrofuryl/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Naftidrofuryl
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Naftidrofuryl?">
-<strong>Naftidrofuryl</strong> tiene actualmente <strong>40 noticias</strong> y 1 indicaciones predichas.
+<strong>Naftidrofuryl</strong> tiene actualmente <strong>41 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Naftidrofuryl con la
 <p><a href="{{ '/drugs/naftidrofuryl/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (40)
+## Noticias relacionadas (41)
+
+### [Fumar y sufrir migrañas triplica el riesgo de accidente cerebrovascular - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVV1Z3RQVHZ6MjIyRE1LY2JIYXJNVVlWa1Q0ZW80MTNoVjZfLVVqenVGQm5xUTBUN2IwMVA2ZFpvcE5sbFluRV9hc2FRQWdRODFqSE92QUI5ZTZxajdpNnljUURjWEtNSEN2YWV0TlJRNE9MXzNmLUZoM1VlbmplRkVnV1RkbWNzbWJjWkNmbmY2QnZ0Uko1QXJRMmJEV3hScjdSZXYtMXhvdS1oam1qZERPZVBLdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">accidente cerebrovascular</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVV1Z3RQVHZ6MjIyRE1LY2JIYXJNVVlWa1Q0ZW80MTNoVjZfLVVqenVGQm5xUTBUN2IwMVA2ZFpvcE5sbFluRV9hc2FRQWdRODFqSE92QUI5ZTZxajdpNnljUURjWEtNSEN2YWV0TlJRNE9MXzNmLUZoM1VlbmplRkVnV1RkbWNzbWJjWkNmbmY2QnZ0Uko1QXJRMmJEV3hScjdSZXYtMXhvdS1oam1qZERPZVBLdw?oc=5)
+
+---
 
 ### [Los nuevos medicamentos genéricos para prevenir el ictus pueden ahorrar 200 millones anuales al sistema sanitario - El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUxpSUN5U2poeHUxQUdoRTdwRWpyaUQ5NHVZSC0wZ2FzQnltUFpHMVZnTHNLN2R0WThtRThFY0dRT3ZoRDhDdm9tUDF3V0FiRkF3RnozRHBNeGdnUnFicXBLMWpNd3dHMnVoMTZMcGxBRkpTd3FsRklxQlRYemNXQ0x3TThtUGpIZldZNkg1MnRpVWY0bEp1N1pxVU9BcXVkUl9qdUtaeEtkQ01nTU9pUHEtVUdiaHloTkI5TG4xcFMzNUNl0gHEAUFVX3lxTE9MYzhQZWRYOTd3bFQ5TjFlZEtBdlp0RjBraVViS0doZlhYdnNkN2lUTXhlSDBidlZGbnMtUk42c3R0UklrOXgxTW9FME9uY1JfU2FqRXl2ZzFFbWhJVHFHTnVlamxXdjN6cmh1Sk85eEhnWThldGRFLUQtUFktSV84Wi1ieHU0T3hlbDlXMkMzUEJuUnZtZm95WklPN3RPRWVYdWgtd3JEMHB2NmJ4cXFCZWttamFZT2I3d2E5T09MRER3dGE?oc=5)
 

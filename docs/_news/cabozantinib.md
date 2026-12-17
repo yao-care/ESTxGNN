@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cabozantinib. 5 indicaciones predichas."
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Cabozantinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cabozantinib?">
-<strong>Cabozantinib</strong> tiene actualmente <strong>1 noticias</strong> y 5 indicaciones predichas.
+<strong>Cabozantinib</strong> tiene actualmente <strong>2 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Cabozantinib con las
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Esclerosis lateral amiotrófica y fútbol profesional: un estudio sugiere un vínculo inesperado que varía según el puesto](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOLUpvUkpFeUpHSUhtX1BDTnB1T3RjRkx5UEFtQTZ5RlZxaWM3a2hlWmVKRlc2N0FmQWZydmZwdDA5MGczaEhXd0Y4YUthcmVXWDNpQ0xHM2ZmMkpSX2h5bDlzd3NQMFExVkxDcGdLb0w4SG5zU1M0dVZXalE4X1Rjdm5HSzlYcGVLVVpKNEgxU1ZiWDMtTjFYQlI5YlFyUHA0a3l5dGVDdkxJbjdVN3lpaHgxcXB6WVRuc3E4ZXNmd0dDZG11RHlDTVA0anV0aHJhSVVDcmtJdFZ4czc5QkJrSUd2ck1KeFJVeGVOUGhSRkVhVTFma0VINl9lWE_SAZcCQVVfeXFMTk9WMThJcWs1eGdmSHJNOUQwbTBRY2FBWmJTOUNocUpUT0s5RkxRWVZTUFVnTFF6U3lPWEQ5X1M0V19vR2tzUzM5V2ZMbXVENUIyWnhIbDd4OEluang3MWhLajI4VHNZdklsVVpWM2tZN0RGMW93eEZRVE5ZYktPa090WVpPZkRKTXJtNU5sNmR3YmVMa2dobGNpS2RZQTljMWtyQUppNWVhSjh6VnRtX1U1QkVXQkNyM1BhMmdUakhjVkw4MERQQ3Jac29NSzV1ZmJQd0xSVnVNbnl6a01peWo1blA5NTFFMGVNYVdxQzBabG1wYUV2cnBQX0pTT0lna0lsMjBHcEJxNkhjX2VZdlpyajlKRTZr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Esclerosis lateral amiotrófica</span>
+
+<span class="news-basis">Relación: “Esclerosis lateral amiotrófica” → indicación predicha «Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOLUpvUkpFeUpHSUhtX1BDTnB1T3RjRkx5UEFtQTZ5RlZxaWM3a2hlWmVKRlc2N0FmQWZydmZwdDA5MGczaEhXd0Y4YUthcmVXWDNpQ0xHM2ZmMkpSX2h5bDlzd3NQMFExVkxDcGdLb0w4SG5zU1M0dVZXalE4X1Rjdm5HSzlYcGVLVVpKNEgxU1ZiWDMtTjFYQlI5YlFyUHA0a3l5dGVDdkxJbjdVN3lpaHgxcXB6WVRuc3E4ZXNmd0dDZG11RHlDTVA0anV0aHJhSVVDcmtJdFZ4czc5QkJrSUd2ck1KeFJVeGVOUGhSRkVhVTFma0VINl9lWE_SAZcCQVVfeXFMTk9WMThJcWs1eGdmSHJNOUQwbTBRY2FBWmJTOUNocUpUT0s5RkxRWVZTUFVnTFF6U3lPWEQ5X1M0V19vR2tzUzM5V2ZMbXVENUIyWnhIbDd4OEluang3MWhLajI4VHNZdklsVVpWM2tZN0RGMW93eEZRVE5ZYktPa090WVpPZkRKTXJtNU5sNmR3YmVMa2dobGNpS2RZQTljMWtyQUppNWVhSjh6VnRtX1U1QkVXQkNyM1BhMmdUakhjVkw4MERQQ3Jac29NSzV1ZmJQd0xSVnVNbnl6a01peWo1blA5NTFFMGVNYVdxQzBabG1wYUV2cnBQX0pTT0lna0lsMjBHcEJxNkhjX2VZdlpyajlKRTZr?oc=5)
+
+---
 
 ### [El Invima pide vigilar el corazón de pacientes con cáncer que usan cabozantinib: confirmó una señal de insuficiencia cardiaca - Mas Colombia](https://news.google.com/rss/articles/CBMidkFVX3lxTE1wdk1YZVctSWFQY1JSLXdNZGhBVTNZZHdadXlzYUNTOXAzVzlrYzc3ZW8xNTljVzBmSFhGWW9ET2h2U2VIRXpkcHZmWmVXZkxReFVNbTdTd2ktcldRS3lSYm9BZDJ1UFRLb0VRUUVDeVJ1Yks3VEE?oc=5)
 

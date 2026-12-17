@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Linfoma de células del manto (mantle cell lymphoma). 3 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre Linfoma de células del manto (mantle cell lymphoma). 5 noticias, 3 medicamentos relacionados."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Linfoma de células del manto (mantle cell lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Linfoma de células del manto (mantle cell lymphoma)?">
-<strong>Linfoma de células del manto (mantle cell lymphoma)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
+<strong>Linfoma de células del manto (mantle cell lymphoma)</strong> tiene actualmente <strong>5 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «Linfoma de células d
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (5)
+
+### [Zanubrutinib y rituximab reducen un 43% el riesgo de progresión o muerte en linfoma de células del manto - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenFjZUlBTHRGakRUa0R3dGwwWEZxbEt1MXRuUmhpRUx2MmthUmltVTNFejVQdVAxVDlyS2swdjNxR1ZjZWgxVnhpRnpSTE9RbVNkZmZvd3RCQXZUbGxzY2lDSVlZTi1UMkhCUVV0LVVyNGFKV2ZaZ1B6dDJqNW9mQXNxSHowZTk3WXVxQzNBTmVmU3EwU0ZaeHBjTWJfVURETnFEVUJqNEJsTkNjNVFmeW01NzA1NDhWaFpSTm9nQTDSAbsBQVVfeXFMUEMwSU9pQVpqTW1xRjloWGQxaWJXTl9uSTk0NWg4d2tLeDB5aUJDTGpicFRsQ0ZfLUJFemFFQnVRaDh0N3c2LTgwMUJ4Q29LMHhPbXNYUTYzZG4xWlBJVjdyNXZLLV93ZTR0bnhJUnRwLTFtZFBBcks3UnlzZzZpNHFka1hFODJUWFp3MWw1ZUlHVXY5cnBTbTBpOUxlV2laSEdydWplR2p6MXhSUWpoT3d0cHlvUGJqeTJpVQ?oc=5)
+
+2026-12-16
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenFjZUlBTHRGakRUa0R3dGwwWEZxbEt1MXRuUmhpRUx2MmthUmltVTNFejVQdVAxVDlyS2swdjNxR1ZjZWgxVnhpRnpSTE9RbVNkZmZvd3RCQXZUbGxzY2lDSVlZTi1UMkhCUVV0LVVyNGFKV2ZaZ1B6dDJqNW9mQXNxSHowZTk3WXVxQzNBTmVmU3EwU0ZaeHBjTWJfVURETnFEVUJqNEJsTkNjNVFmeW01NzA1NDhWaFpSTm9nQTDSAbsBQVVfeXFMUEMwSU9pQVpqTW1xRjloWGQxaWJXTl9uSTk0NWg4d2tLeDB5aUJDTGpicFRsQ0ZfLUJFemFFQnVRaDh0N3c2LTgwMUJ4Q29LMHhPbXNYUTYzZG4xWlBJVjdyNXZLLV93ZTR0bnhJUnRwLTFtZFBBcks3UnlzZzZpNHFka1hFODJUWFp3MWw1ZUlHVXY5cnBTbTBpOUxlV2laSEdydWplR2p6MXhSUWpoT3d0cHlvUGJqeTJpVQ?oc=5)
+
+---
+
+### [Una combinación sin quimioterapia logra mejores resultados en el linfoma de células del manto que el estándar con quimio en primera línea](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTnlrcXM0LWs4R3hfaXMzczFzSExqZHFqTzJBa2FIcHFoY1BuWEd6eEc3UEtwTmlWeHNSOFd5Q3hDRm41THJpWjBoS1k2ak94YWVsMHd1UDViTTd4eE1qaEQtdU1KYm5fd0JCYlZ6alJIVy1jLWdNaVNWdTh0akZITktTeXFMTXlwNTM5YUNNbTNYN3c2UzNObnc0bGp1d1djZ2ZLRnZMOFd3Zl9CeVpia3E3NkRCQmpfZFgxYWFFQUV0TnR1U3kyNXJfZmhiQ3VwdG1WSDVmT3lNWUpxVWRFMFNVVTNXdms0QWdkWTJ3YkdtWl9DOGVrYUR3?oc=5)
+
+2026-12-14
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTnlrcXM0LWs4R3hfaXMzczFzSExqZHFqTzJBa2FIcHFoY1BuWEd6eEc3UEtwTmlWeHNSOFd5Q3hDRm41THJpWjBoS1k2ak94YWVsMHd1UDViTTd4eE1qaEQtdU1KYm5fd0JCYlZ6alJIVy1jLWdNaVNWdTh0akZITktTeXFMTXlwNTM5YUNNbTNYN3c2UzNObnc0bGp1d1djZ2ZLRnZMOFd3Zl9CeVpia3E3NkRCQmpfZFgxYWFFQUV0TnR1U3kyNXJfZmhiQ3VwdG1WSDVmT3lNWUpxVWRFMFNVVTNXdms0QWdkWTJ3YkdtWl9DOGVrYUR3?oc=5)
+
+---
 
 ### [Avance en el tratamiento del linfoma de células del manto sin quimioterapia para adultos mayores - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzNicy1tRG42NVY5REx6LWwxTGhYcVN4LUZWZ2otalRyNGxrcmswdjB0R0dMX3J2dU94MlpDdXZxMmFLN1N4dXEwUjFOR1FxZ1NPZmkzNXUyVHhwaDE1RnREd0lSaXFHcFdQdG43N2RGZkhtb0ZXVHQ4ZzgyV1NMajJqa2c1OVV3ekFzRUNDZHFLdzJDN2NCazdkb3JLdEdlMnVYUUIwTjVQMFkzclQ4aA?oc=5)
 

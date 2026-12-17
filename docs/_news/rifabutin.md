@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rifabutin. 10 indicaciones predichas."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rifabutin?">
-<strong>Rifabutin</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Rifabutin</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Rifabutin con las ú
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (8)
+
+### [La Lepra conocerá este jueves a su rival para el "repechaje" de la Libertadores - Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTFIb19MYXc4c0tRRHBUY1l2OXBRSmM5a0RDaEdRUVNCWU5iSWZRV0dyMFlWaWNoTUlVMWdkZkx5QUhUOW43RTJ2QzFqQzRkLVRwd1U2cHM1RnhydmJmN1hPR3NzX3lHZHJwN2tSQ0c4RnQ3QmRzckFab0ptTUFwQVY3VGREbUh6X3kwbVcwZUowYlc4QnF5UWVWNHB3UlA0WGhDbWpiNlhXdW1RQTk5T2Rn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTFIb19MYXc4c0tRRHBUY1l2OXBRSmM5a0RDaEdRUVNCWU5iSWZRV0dyMFlWaWNoTUlVMWdkZkx5QUhUOW43RTJ2QzFqQzRkLVRwd1U2cHM1RnhydmJmN1hPR3NzX3lHZHJwN2tSQ0c4RnQ3QmRzckFab0ptTUFwQVY3VGREbUh6X3kwbVcwZUowYlc4QnF5UWVWNHB3UlA0WGhDbWpiNlhXdW1RQTk5T2Rn?oc=5)
+
+---
+
+### [Independiente Rivadavia: los posibles rivales de la Lepra en el Repechaje de la Copa Libertadores - Diario UNO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMmRJYlU1NkRaemZQai1WTW5UX1hSZFR2ZXRwLTA1WVJTRUxta3ZPQnMyWUhJUzA5VFlIYU94QUVyNGlnZVFJZW1oU0xSUlRVTUQtSU5DUkZYRXgzeXlaQ1RCajZmZHJweVl1QjZYWE85aEFhR09zR3B1N0hFT0FmT3VjMmo2R0ZaYThxTkl5V1lNTE5ySF92QVVlZHd1akxBRy10a25pai1LNjdQdG9KLUg0U0RaQzRsSGJqenFzUEVBWFJHVFhYVDlxd0NhNkRvZU9UbVBYNNIB3AFBVV95cUxPbVNNRWY1VWdUNk1ESWk5eXlUOU5ndW5RdVhtV0FiSUphZDN4RVhCMk1xcnN4WWhGZXJVeWZKMVVOTktVOXAtLWhmcUdNTXk4UEhlSWpOUE1ndkQ3ZnFOWVc3aGRjRXRPSjJBYWtWQWVSRUE0MUxQVWJVMlhKakJGSDBHRENHeVRaNW9MNlFiaGNrUF9OUHZKd25JeWgxOHVSY0pCVFdXWmhIdVpkMzFTdUtEdXN2eFg1VVRPcmlqTDJwVnJRTFpmLXk3REw1WVZ0T1QtQVhOSW9uY3RH?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario UNO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMmRJYlU1NkRaemZQai1WTW5UX1hSZFR2ZXRwLTA1WVJTRUxta3ZPQnMyWUhJUzA5VFlIYU94QUVyNGlnZVFJZW1oU0xSUlRVTUQtSU5DUkZYRXgzeXlaQ1RCajZmZHJweVl1QjZYWE85aEFhR09zR3B1N0hFT0FmT3VjMmo2R0ZaYThxTkl5V1lNTE5ySF92QVVlZHd1akxBRy10a25pai1LNjdQdG9KLUg0U0RaQzRsSGJqenFzUEVBWFJHVFhYVDlxd0NhNkRvZU9UbVBYNNIB3AFBVV95cUxPbVNNRWY1VWdUNk1ESWk5eXlUOU5ndW5RdVhtV0FiSUphZDN4RVhCMk1xcnN4WWhGZXJVeWZKMVVOTktVOXAtLWhmcUdNTXk4UEhlSWpOUE1ndkQ3ZnFOWVc3aGRjRXRPSjJBYWtWQWVSRUE0MUxQVWJVMlhKakJGSDBHRENHeVRaNW9MNlFiaGNrUF9OUHZKd25JeWgxOHVSY0pCVFdXWmhIdVpkMzFTdUtEdXN2eFg1VVRPcmlqTDJwVnJRTFpmLXk3REw1WVZ0T1QtQVhOSW9uY3RH?oc=5)
+
+---
+
+### [Atento, Lepra: al mediodía se sorteará la fase previa de la Copa Libertadores 2027 y se sabrá el destino azul - Mendoza Today](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWlNGNjBFVWpFZHBkUWtwX3dsZ2xjQkMyQy0xazktbF9uaDFIc2lhWmdqcnNRLWNGLVcxZGMtM2Fua2sycnVxWnFQMzRpdy1Wd0xIYUpqaWJSNVVFWHF6S3hpa0pzNkRXbUxVRHNpc0p0UFgxZkxrQXVJR21Qei10cmg3S3psaW5vUk9oR3lNODNkeVZzQkhpUlpwNk82dmFFWGUyUEktUnJXbWN2RDQwYmdmN0d1NlBKbE9RV1JLUERUR0hYcnhERnFSUkFDdU14WVhNeVVDV0xmaVZ1Q0HSAdcBQVVfeXFMT3VmWmRuVkQ3eWx3c3hHTF83Rm9KSzJyWlBlb1JIbjRXWXRwUGhYTTFpa0FTWUh5SVpZa2phdW00N05HRm9yWHBaS0VPaS1jSHJaYVZqUG40OWE1TjlTNzAwVWoxU0pqQ1R5aktjY25hWmhBNW13RHQzZThQbkJTSklWRW0xdDRZQ1BNdHpnUU83Vi1yUDJ0dFRyclNWRmV1QWk2RzIyTVVLX3JWRGxpZmZXbFBSc3Q1VGE3blA5dEQ2MkJoOUg4bVVzczlXRlFlVjlIbzNmVE0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWlNGNjBFVWpFZHBkUWtwX3dsZ2xjQkMyQy0xazktbF9uaDFIc2lhWmdqcnNRLWNGLVcxZGMtM2Fua2sycnVxWnFQMzRpdy1Wd0xIYUpqaWJSNVVFWHF6S3hpa0pzNkRXbUxVRHNpc0p0UFgxZkxrQXVJR21Qei10cmg3S3psaW5vUk9oR3lNODNkeVZzQkhpUlpwNk82dmFFWGUyUEktUnJXbWN2RDQwYmdmN0d1NlBKbE9RV1JLUERUR0hYcnhERnFSUkFDdU14WVhNeVVDV0xmaVZ1Q0HSAdcBQVVfeXFMT3VmWmRuVkQ3eWx3c3hHTF83Rm9KSzJyWlBlb1JIbjRXWXRwUGhYTTFpa0FTWUh5SVpZa2phdW00N05HRm9yWHBaS0VPaS1jSHJaYVZqUG40OWE1TjlTNzAwVWoxU0pqQ1R5aktjY25hWmhBNW13RHQzZThQbkJTSklWRW0xdDRZQ1BNdHpnUU83Vi1yUDJ0dFRyclNWRmV1QWk2RzIyTVVLX3JWRGxpZmZXbFBSc3Q1VGE3blA5dEQ2MkJoOUg4bVVzczlXRlFlVjlIbzNmVE0?oc=5)
+
+---
+
+### [«Villa es el mejor atacante del fútbol argentino»: Riquelme fue tajante sobre el exdelantero de la Lepra](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb09nRDV6OVVoZzl2U2dNb2NYOHlFTGtITHhZOW5FOUN1UVlhamxCSXVhVkNPcFZlTHItOXdNUGd4bHJSekdRLVotb2dZZzZOV1RueWNxRzhSNGZpczkwTk82aVppM3FpWGlzNGNmSGdOSFpsUkFWLVZjcnhUYWF5bkk3VU9mazhETGFOUEt0SVp5T0t5aXphOEF6WW43TzdhcC1BMG1xUnZlSW92eUJwWi1meFlNWXpKUWJod2NBdnRRbWZ6WnJjaVZZalpjQkNnMGstQVVmSGQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb09nRDV6OVVoZzl2U2dNb2NYOHlFTGtITHhZOW5FOUN1UVlhamxCSXVhVkNPcFZlTHItOXdNUGd4bHJSekdRLVotb2dZZzZOV1RueWNxRzhSNGZpczkwTk82aVppM3FpWGlzNGNmSGdOSFpsUkFWLVZjcnhUYWF5bkk3VU9mazhETGFOUEt0SVp5T0t5aXphOEF6WW43TzdhcC1BMG1xUnZlSW92eUJwWi1meFlNWXpKUWJod2NBdnRRbWZ6WnJjaVZZalpjQkNnMGstQVVmSGQ?oc=5)
+
+---
 
 ### [Dignidad sin fronteras: Interculturalidad y derechos humanos frente a la eliminación de la lepra en las Américas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDFHbnVQNUltcFUySlEtXzRFaXlTdjRLNF9PMXRIeGJtVElFWnppUFVhMkZSaFJ3OGxaWGNib3NRMFBSVnJvMUcxb0dHaTR5TXV4bDdrb25tbXlmbzVoemZYU25kalJIekdIaWhDQ0gzazZpVVFtWnluTVhqNXB3VzJjYThqVVNBMnlJM0JuRlUwZ3JpOFJlQlo4dnpBV2tlZEg3bk5mS29oRVZBRmtxUVA1OFIwdVdBX3QyZktvbmw?oc=5)
 
