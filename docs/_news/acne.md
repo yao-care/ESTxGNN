@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Acné (acne). 3 noticias, 18 medicamentos relacionados."
+description: "Noticias de salud sobre Acné (acne). 4 noticias, 18 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acné (acne)?">
-<strong>Acné (acne)</strong> tiene actualmente <strong>3 noticias</strong> y 18 medicamentos relacionados.
+<strong>Acné (acne)</strong> tiene actualmente <strong>4 noticias</strong> y 18 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -54,7 +54,15 @@ Esta página reúne las últimas noticias de salud sobre «Acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Sin acné por la vía clascoterona - EFE Salud](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQ3UzSU96OG1lZEt4Q2RIdHV2NV9ZME0zUkFnbDFUa0dVM19aeTRHcDNwRXY5LUxqeVg4MzBCOV9PT0Q2NDZ6a1hoNFRRaEds?oc=5)
+
+2026-12-16
+
+Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQ3UzSU96OG1lZEt4Q2RIdHV2NV9ZME0zUkFnbDFUa0dVM19aeTRHcDNwRXY5LUxqeVg4MzBCOV9PT0Q2NDZ6a1hoNFRRaEds?oc=5)
+
+---
 
 ### [Eucerin® promueve una atención al acné que va más allá del cuidado de la piel - IM Farmacias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnZCRUZXX1RnaTNlMi10U1haR28xVUV6M21mZXRZUjVDWlljWkY4eGRPX2JYemVGR3ZYZl8zeUFJc00yVkhtZGRVYzc3Nk5OQkFDTkVjdzlid3Vpc3dNZ3FwajF1RWFUNm95RWdMWDFtMzNMa1VRRHkwRUZpbDc2ek9KVU56VTk3VVd5a2ZvbFBvazk0VklVNjhNN0wwNWRVUFRqTFhONWk?oc=5)
 

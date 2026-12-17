@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thiopental?">
-<strong>Thiopental</strong> tiene actualmente <strong>21 noticias</strong> y 8 indicaciones predichas.
+<strong>Thiopental</strong> tiene actualmente <strong>23 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (23)
 
 ### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
 
@@ -62,6 +62,16 @@ Fuente: [El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRm
 
 ---
 
+### [El 80% de mujeres en tratamiento por abuso de sustancias ha sufrido violencia de género: "Hay que superar las intervenciones aisladas" - Diario de Navarra](https://news.google.com/rss/articles/CBMihAJBVV95cUxPcnNBcUZnbmZ5bmpNR2lRUVRETnFRMElGd3BJQ1FmMVdudGljVEp3QVBhV0tXalhQUEtYeTNUb19fendLMldxV3BlLXpnbjl6WGdXblJ1YmdSRnp5UzFTLWV6NEM3R2F3SG00N3BjLUFsUXh3NThtWG40U3l6VjhwTy1WOWVDdDF3bGNnN1hQazNQeF82ZGFNaWtBUWZneWZja1ZnWDFKY1pHaXpvbGQweE1EVzZFV240aXlhSHlJV1J1RXJ0Z0lqNVB0Q2pIYjU2cnlNZW1ZbkllWk9FeDI0ek9xVnRmSWxabEJRM21URDBGdVZtN3dRMkZ0QUhlV3BydTA2Vw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">abuso de sustancias</span>
+
+<span class="news-basis">Relación: “abuso de sustancias” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [Diario de Navarra](https://news.google.com/rss/articles/CBMihAJBVV95cUxPcnNBcUZnbmZ5bmpNR2lRUVRETnFRMElGd3BJQ1FmMVdudGljVEp3QVBhV0tXalhQUEtYeTNUb19fendLMldxV3BlLXpnbjl6WGdXblJ1YmdSRnp5UzFTLWV6NEM3R2F3SG00N3BjLUFsUXh3NThtWG40U3l6VjhwTy1WOWVDdDF3bGNnN1hQazNQeF82ZGFNaWtBUWZneWZja1ZnWDFKY1pHaXpvbGQweE1EVzZFV240aXlhSHlJV1J1RXJ0Z0lqNVB0Q2pIYjU2cnlNZW1ZbkllWk9FeDI0ek9xVnRmSWxabEJRM21URDBGdVZtN3dRMkZ0QUhlV3BydTA2Vw?oc=5)
+
+---
+
 ### [AbobotulinumtoxinA muestra eficacia en la prevención de la migraña episódica y crónica - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1B1ZXduQlRmeGZyQS12NkZqbmg1WXdzUGJ5LUJqSkJhRFdQRUVKcnlfVlRJWEFQdDFrUmtIUlFTX0RINWJlUUNjbEpoUmlnLWNSbENJSjh4a2FEdHAwVHNmTm9sTDJ4Tnh1Z0g2cHZ6TDl2ekpjNENBNHR6SWtYVnJETnRMX3ZCT1RNODBCNTB5SnBRamNEZktrdFRRNVlaUktIVC1tSXR2T2x2RGJsbVNRYVpYYXRkTUFLdjFpM2HSAbsBQVVfeXFMT3pjaGFhSmxpT0F0YmpqUHFlNFdsYjlDYzhDVEI1VVJHdzFmRmNoOTVnUzlKT0xaLXgteGZEZ21LS0EzMkxwRUtWVHhkS3BYV0hpSjd2OGlZOE10c2FubFZFZFc2LVdvSmlwbkozcUxqeXNuSkRoc3BIVUx0dldFOVJqTWlQdWxsci1HUkp5Njg3R2JkRFJSNnVRcFhZZkFYUC1hcXAwTk8xc0pPYjdMMTlnNmhxcDd6akNsSQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">Migraña</span>
@@ -69,6 +79,16 @@ Fuente: [El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRm
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1B1ZXduQlRmeGZyQS12NkZqbmg1WXdzUGJ5LUJqSkJhRFdQRUVKcnlfVlRJWEFQdDFrUmtIUlFTX0RINWJlUUNjbEpoUmlnLWNSbENJSjh4a2FEdHAwVHNmTm9sTDJ4Tnh1Z0g2cHZ6TDl2ekpjNENBNHR6SWtYVnJETnRMX3ZCT1RNODBCNTB5SnBRamNEZktrdFRRNVlaUktIVC1tSXR2T2x2RGJsbVNRYVpYYXRkTUFLdjFpM2HSAbsBQVVfeXFMT3pjaGFhSmxpT0F0YmpqUHFlNFdsYjlDYzhDVEI1VVJHdzFmRmNoOTVnUzlKT0xaLXgteGZEZ21LS0EzMkxwRUtWVHhkS3BYV0hpSjd2OGlZOE10c2FubFZFZFc2LVdvSmlwbkozcUxqeXNuSkRoc3BIVUx0dldFOVJqTWlQdWxsci1HUkp5Njg3R2JkRFJSNnVRcFhZZkFYUC1hcXAwTk8xc0pPYjdMMTlnNmhxcDd6akNsSQ?oc=5)
+
+---
+
+### [Tay Ninh: Se han añadido 22 centros médicos más a la lista de aquellos cualificados para determinar el estado de adicción a las drogas.](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZldZU25PYjNISHpWZlVjcGdZd1JOOWZ3Wk5ZVnd1QllJQ1FoV3VIek4tS3JjQ1dEeTd1NlIwSW53dklHQWJQMDZwdFYtTVVCTEM1dXBaTUxzN3JPQmEzQjVvU2lFa2xHU0hOVUFIeVhISmwtTVJIMkd0OUJaQzlCVkppcUV0MW11cVBNaHZBQlZrOHgwZkZ0MmtON1hGWFQ5Z2Fld1J5Q2NBN1AzUzItNW5UWjYyMkpCNmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">adicción a las drogas</span>
+
+<span class="news-basis">Relación: “adicción a las drogas” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZldZU25PYjNISHpWZlVjcGdZd1JOOWZ3Wk5ZVnd1QllJQ1FoV3VIek4tS3JjQ1dEeTd1NlIwSW53dklHQWJQMDZwdFYtTVVCTEM1dXBaTUxzN3JPQmEzQjVvU2lFa2xHU0hOVUFIeVhISmwtTVJIMkd0OUJaQzlCVkppcUV0MW11cVBNaHZBQlZrOHgwZkZ0MmtON1hGWFQ5Z2Fld1J5Q2NBN1AzUzItNW5UWjYyMkpCNmc?oc=5)
 
 ---
 

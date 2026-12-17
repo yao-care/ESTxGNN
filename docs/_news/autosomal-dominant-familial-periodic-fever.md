@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre TRAPS (autosomal dominant familial periodic fever)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre TRAPS (autosomal dominant familial periodic fever). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre TRAPS (autosomal dominant familial periodic fever). 3 noticias, 1 medicamentos relacionados."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre TRAPS (autosomal dominant familial periodic fever)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «TRAPS» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [In a Holidaze on Netflix Traps Mae in One Christmas After a Kiss With the Wrong Brother](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sa2NEWEhBMDVhWDBicXFsZ21JUmZOVHV4YU00N1ZESGdVYktHN3JyZWg0ZHFiRW1fUVJuN2xzUmVEQnZSTzhIckRzUTRRRGdhY2l4Q1ln?oc=5)
+
+2026-12-16
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sa2NEWEhBMDVhWDBicXFsZ21JUmZOVHV4YU00N1ZESGdVYktHN3JyZWg0ZHFiRW1fUVJuN2xzUmVEQnZSTzhIckRzUTRRRGdhY2l4Q1ln?oc=5)
+
+---
 
 ### [India mobilises air force, rescue teams after mine blast traps 40 workers](https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnlZMTZ5aV9VMlVKb0RqM0haekNmVjRWVmpCWmw1ai1hUUJfbmxCMVVjanA1YTlTRGs5WThpSEJJUFRxRDF0OVVkazdQSjVRbGdHdHRJeXU0OWVtVE5TSWcwNEk4TzlVUm94RkJmNUNMQUNfRHRPMjdDdTR0U2ZQcjRpeHByUENhMmhhcnEyWko2MVJzcGo0ZWFOY1RhQ0NCLXV3YWpraWw0TGVURkZhU19Ec3NXNVhCaVpTaHM0UVVlaFFFWFY3bFowRXBzYmNpVXRJNE9rSHg?oc=5)
 

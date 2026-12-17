@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ozenoxacin. 1 indicaciones predichas."
 permalink: /news/ozenoxacin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Ozenoxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ozenoxacin?">
-<strong>Ozenoxacin</strong> tiene actualmente <strong>30 noticias</strong> y 1 indicaciones predichas.
+<strong>Ozenoxacin</strong> tiene actualmente <strong>31 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Ozenoxacin con las �
 <p><a href="{{ '/drugs/ozenoxacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (31)
 
 ### [Sinaloa, libre de paludismo: un logro que debemos proteger - Sector Primario Informativo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclVsQWlNTVVQam9aQnE0Y0I2NDZnQkVvdXpNZGJ5SEZkSThObWM0Tk5NYTJRbnA0OV92YUtnVFpySERUTUNvSUEyN1lyNmJCRXE3TVAtbVNFLXlBUzhHNF9EWDVsUzJ2WUhRNHBxUWhBNW1MT01vZWltSUR4emJIMVJ6UVNkTTRLOXhMNU5nOENlaG02Z1Z6dklB?oc=5)
 
@@ -52,6 +52,16 @@ Fuente: [Sector Primario Informativo](https://news.google.com/rss/articles/CBMim
 <span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [La Tribuna (México)](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVBzRU1VSll3QVMyenlWelFWdUttVWd0dnBleWs0Vkg2cEpGMWVRMVRXTVlrLWY2bDVDQVFjRUJkYkZPRmc4dTVsSXh2S1RwRnZPU0lPWkc0QWdkVDlYT2FGck9NSnNrMEkxdU9QU003M201Q3QwVktqcC1aWmFJamhLMEJmR3VJVXBqeUVtR19tRzZORlEwa1dqYUUyMVlvN01TZTgzVllQbkZQUXZRcnVaM19xN05pT1VkZHNtdUh4azVuUHYzNF9KaFdLWHZtLVpHcEhISnFFYVVmWDlaaGJTZEktZ1dCNXZfUUY4OA?oc=5)
+
+---
+
+### [Sin acné por la vía clascoterona - EFE Salud](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQ3UzSU96OG1lZEt4Q2RIdHV2NV9ZME0zUkFnbDFUa0dVM19aeTRHcDNwRXY5LUxqeVg4MzBCOV9PT0Q2NDZ6a1hoNFRRaEds?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación original</span>
+
+Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQ3UzSU96OG1lZEt4Q2RIdHV2NV9ZME0zUkFnbDFUa0dVM19aeTRHcDNwRXY5LUxqeVg4MzBCOV9PT0Q2NDZ6a1hoNFRRaEds?oc=5)
 
 ---
 

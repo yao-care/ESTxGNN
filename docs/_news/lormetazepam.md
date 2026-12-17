@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lormetazepam?">
-<strong>Lormetazepam</strong> tiene actualmente <strong>49 noticias</strong> y 8 indicaciones predichas.
+<strong>Lormetazepam</strong> tiene actualmente <strong>50 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Lormetazepam con las
 <p><a href="{{ '/drugs/lormetazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (50)
 
 ### [Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5)
 
@@ -49,6 +49,26 @@ Esta página combina las indicaciones predichas por IA para Lormetazepam con las
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5)
+
+---
+
+### [¿La IA está causando ansiedad? Miedo de los trabajadores va más allá de perder su empleo - Imagen Radio](https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUh6YTZoRVBpOURfdXhhUDgybHpieUprVnBTcngwVVhoaHAzMnVKSGZtcXQyUzFBOE12M0hXWWpIR3pJSUtHRUFlM3hMTWtJc2I3Qm5HRHRqNWloR2VSNllkdDFFYlpTM3JCbnpSRjkzUjdTSldSdnc2R19JdGpuaGkyNC1VTXltUkhDanZaZXRqOVJ1bVQzdC1CaWsyaXpzZ3fSAacBQVVfeXFMTnpkbkdiVDE0bmdQVmVEMHFZeVdISWd6R05KN1lHN2hUMm5kaVJLc2dkaVk1Zm5wa1FOd0pkWTJOY3ZkRlEtX3pOTVlEX250cFF2Sl9lcUxDbVpKZlBQVTJocUVQT0pZZk5mcXVkSlNQSTg3NEFBWDM0MTYteGZ0djR1SEhJMGs5ZGMxSGZESExZU3BzSWRHdUVPUzhxZ1dxbWFuaGkxQkk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Imagen Radio](https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUh6YTZoRVBpOURfdXhhUDgybHpieUprVnBTcngwVVhoaHAzMnVKSGZtcXQyUzFBOE12M0hXWWpIR3pJSUtHRUFlM3hMTWtJc2I3Qm5HRHRqNWloR2VSNllkdDFFYlpTM3JCbnpSRjkzUjdTSldSdnc2R19JdGpuaGkyNC1VTXltUkhDanZaZXRqOVJ1bVQzdC1CaWsyaXpzZ3fSAacBQVVfeXFMTnpkbkdiVDE0bmdQVmVEMHFZeVdISWd6R05KN1lHN2hUMm5kaVJLc2dkaVk1Zm5wa1FOd0pkWTJOY3ZkRlEtX3pOTVlEX250cFF2Sl9lcUxDbVpKZlBQVTJocUVQT0pZZk5mcXVkSlNQSTg3NEFBWDM0MTYteGZ0djR1SEhJMGs5ZGMxSGZESExZU3BzSWRHdUVPUzhxZ1dxbWFuaGkxQkk?oc=5)
+
+---
+
+### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ansiedad</span> <span class="news-indication-tag">Trastorno de ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5); “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
 
 ---
 
@@ -519,16 +539,6 @@ Fuente: [Revista Selecciones México](https://news.google.com/rss/articles/CBMik
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Alvear Ya](https://news.google.com/rss/articles/CBMitAFBVV95cUxOczR5V3MxOEJlbWN4S3BkWDRvbXhTMmlqdnhnU0ZwU1RnYTN5eGNjR01aU25qSUF6VllKWTltbkNkYTJLTW5naUtSVkMxc05hMjVyM1lwYWlzanZYYTljSktUVnpkUHhGMnhSSmJkWjZTcG5RU1RSMk5QMlhfTWxXaUplYWM3MFAtcWFvdWE3Z2xKUnBTWWlNbk9odFA1RF9lXzN6UmFiWTBXd1gxeGFyX25xMDQ?oc=5)
-
----
-
-### [A una mujer de 32 años de San Diego le dijeron que sus síntomas podían ser ansiedad; terminaron operándola a corazón abierto](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUXlwVXZ4UU1qZ3JOTC1IWW1mUXdQZnkta0NuMGZMQlQ1ajl4aTRJYVJmZ0xsV1V6SmhNVTVzeDRLWEJGdUJvLXF1NE9pM2paVlc0Mm9BQy15ell2RzZ0c3NoVFZMLWVZUjZJVXczb0dRSzB4ZUptNmhhZElSS0lfdEJJSkVKYWRjN0ZyN2JDTUtBN3gtSk9Ua3dCQ2x2NzNCVHlpM3JSbTVPQ1M5LURtLWlJZ0xxdXdrdnhXcXJLT3B6akZyZk9HRE9zMmVNZmRlcUtPU3BuNTRsMUdrd2ItaDRYMG7SAeoBQVVfeXFMTjZFTlBzU1d5QXBfYV9XcW11MTVYbVNVUWxaTjZoMUhnbGt6VFJUcVJsUTJJenlXaUJhMWducDBNM2dMU2llTEhIVWtLT3k2azNxd2liR0hrMmVOMnJxSDkybERSLVlpYnZsbTBrTmFTcXlTaDNVRGM3ekt3ZHE0RkVuZWVSZk95c0NFdFZDWlBmN0loNlE4V2Jyb0cyTk5SZWdKck9FRjBPQ3czR0JEdEl0ZkI1UFpuYXM1MGhpektpQWk3dVhBeEFwZm5hRmhzLWpYNm9LVEg0VWJKd2h4dUg3Mm53TFBOVXhn?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUXlwVXZ4UU1qZ3JOTC1IWW1mUXdQZnkta0NuMGZMQlQ1ajl4aTRJYVJmZ0xsV1V6SmhNVTVzeDRLWEJGdUJvLXF1NE9pM2paVlc0Mm9BQy15ell2RzZ0c3NoVFZMLWVZUjZJVXczb0dRSzB4ZUptNmhhZElSS0lfdEJJSkVKYWRjN0ZyN2JDTUtBN3gtSk9Ua3dCQ2x2NzNCVHlpM3JSbTVPQ1M5LURtLWlJZ0xxdXdrdnhXcXJLT3B6akZyZk9HRE9zMmVNZmRlcUtPU3BuNTRsMUdrd2ItaDRYMG7SAeoBQVVfeXFMTjZFTlBzU1d5QXBfYV9XcW11MTVYbVNVUWxaTjZoMUhnbGt6VFJUcVJsUTJJenlXaUJhMWducDBNM2dMU2llTEhIVWtLT3k2azNxd2liR0hrMmVOMnJxSDkybERSLVlpYnZsbTBrTmFTcXlTaDNVRGM3ekt3ZHE0RkVuZWVSZk95c0NFdFZDWlBmN0loNlE4V2Jyb0cyTk5SZWdKck9FRjBPQ3czR0JEdEl0ZkI1UFpuYXM1MGhpektpQWk3dVhBeEFwZm5hRmhzLWpYNm9LVEg0VWJKd2h4dUg3Mm53TFBOVXhn?oc=5)
 
 ---
 
