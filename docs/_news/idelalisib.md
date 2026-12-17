@@ -40,6 +40,16 @@ Esta página combina las indicaciones predichas por IA para Idelalisib con las �
 
 ## Noticias relacionadas (50)
 
+### [Avance contra el cáncer: tratar antes el mieloma latente frena la progresión de la enfermedad - Libertad Digital](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSUl4U2k4Y3dLTUg3LW1IbUkzTkE1QWduMmhrdFBKYlRfRVktQVRYYkNVSW9mb3FEZ1JwUmVUdTJkWkNzVDM0dVlsN1VjUVR1Ql9QNkQ2YW5Fb240dlpNRmJjT1VBTkRfNmdHNDFZNG5qS08wSmc4cXo2V3RPeHF3bG9XQkpnZXZkQkZIS1NJZ0pGS2oyN054RFU1ZmFESjJvamVRWWUyTHdXVmNkTW5MS3h5QnN1QXZJZXhqN0Y5aWVGaEtpQ1dlb2psbVpTTFN4b1p4NEZtZzJnNXBHelFtVkNwUlBXTzBwTFhFdXlDN1ZIRUZqUS1FelFKbTdGd9IBiAJBVV95cUxPb0VxVFhoRmVhN2xyMzV6TUpMSW5MZEtuMXVZVTBmam1GZXlXd2VkUG5BT01MMjl5OEVHdG56QjdtZ0N1RGFMTEN3T0t3eUNkQVM4QVVFbER3ejhHeHBiZWhkYy04MXNDQ0xFOWZUTkJOVEtfRGR6SWkzYmR4b3dQVnJWTl9ZSE9SMGp4MG1FbklRempaYzI2NmxKVDZLTlRpQ3o5Mm5RSE5PU1BYbzlXN3gya3pzcmVEdFd4Q3VhVkxUeEtiQTFleU5NYVZsSE4xSi1Cb245YkVoeHNuVndhZmJsMjBvRFRLeVNobTlYVHVNcXNMSE5WX0MxVkkzUGItQkhnYXVxZTY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
+
+Fuente: [Libertad Digital](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSUl4U2k4Y3dLTUg3LW1IbUkzTkE1QWduMmhrdFBKYlRfRVktQVRYYkNVSW9mb3FEZ1JwUmVUdTJkWkNzVDM0dVlsN1VjUVR1Ql9QNkQ2YW5Fb240dlpNRmJjT1VBTkRfNmdHNDFZNG5qS08wSmc4cXo2V3RPeHF3bG9XQkpnZXZkQkZIS1NJZ0pGS2oyN054RFU1ZmFESjJvamVRWWUyTHdXVmNkTW5MS3h5QnN1QXZJZXhqN0Y5aWVGaEtpQ1dlb2psbVpTTFN4b1p4NEZtZzJnNXBHelFtVkNwUlBXTzBwTFhFdXlDN1ZIRUZqUS1FelFKbTdGd9IBiAJBVV95cUxPb0VxVFhoRmVhN2xyMzV6TUpMSW5MZEtuMXVZVTBmam1GZXlXd2VkUG5BT01MMjl5OEVHdG56QjdtZ0N1RGFMTEN3T0t3eUNkQVM4QVVFbER3ejhHeHBiZWhkYy04MXNDQ0xFOWZUTkJOVEtfRGR6SWkzYmR4b3dQVnJWTl9ZSE9SMGp4MG1FbklRempaYzI2NmxKVDZLTlRpQ3o5Mm5RSE5PU1BYbzlXN3gya3pzcmVEdFd4Q3VhVkxUeEtiQTFleU5NYVZsSE4xSi1Cb245YkVoeHNuVndhZmJsMjBvRFRLeVNobTlYVHVNcXNMSE5WX0MxVkkzUGItQkhnYXVxZTY?oc=5)
+
+---
+
 ### [Castración química en el cáncer de próstata: cómo funciona y qué efectos tiene en el organismo - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbjE4WE5kSWJHb1oxOEowNnJGV0dmSGo0Zl9zRmlHend5Tl94WHBBTjNuWGhXZFp6dDZ4M21GZjNkOGNiaWpHMklIbkYyUEdfSHJKalg5dnc5c0tLRmc0TDlWczlVUVhibzFGVVVNQ2FsSnVEN0tVUU1nM0lpSHZvRnA3UDZ6a1Eyc2ZYaEUyZFhIMVBWQmtVWGlDV25PX2hkbmxJcHEtQ0cxamUzWEtqaXJ3SFE4S3ZReEx5andvRnlEWWR3OXhtYlRuQzY4SGswTy1pNUcwVnNiQkFwVnNMTTd3dTV5SmvSAewBQVVfeXFMUDZ3YVVCY3o5MlBnQkFENElwbjdWUWx0TUVUOVhoYktIQjFBOFdmY0drVXRwbWVhcXk4bFFDT0R4azdRVU5KUjAzdWxzWHV6YU1JT3puclg2N0hSa3pNcFV4OXhIOElhNVZleHVvQWhqR2xzWC1mMXV3Y2h4aWtlWHBUeXN4MC1iVWt0Nk4zRHJGc1V1QkF4SFRUbDd5VG9ub0JXM2t4eHpvQUVxNXczTnVmc0ZhanVnMDkyNkNncDhodnFId1NRdUFPeGlxazhfRHBHTXJHOXFYVW1aSmN4N2VfRlp4WjNITGVoNFQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cáncer</span>
@@ -187,6 +197,16 @@ Fuente: [Diario Las Américas](https://news.google.com/rss/articles/CBMi1wFBVV95
 <span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
 
 Fuente: [Prensa Mercosur](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUd0eHFleHJ3cU5Uamp6M2ZFWUVId2txX3Zoal9qSnBiS19NclRjNXFSRUhaVkY0Tm5raHVsdkpsb3FJc2Z1SzVjSnd0OUpPWTdxMUI5NTRRUTB3amo5YmY2UmZzTDRIV2EwRVp5WFZtUE1ZV1A5cUtPdnBtS19TZU92Sk1fR3otUnRWNEgzZ3VuMWg4Z2d6MG5mY2ppOTZlTDdadDc3OVJEbnRLOWdDSDh3cVFKS09pbl93?oc=5)
+
+---
+
+### [¿Se Puede Detectar Cáncer con una Toma de Sangre? Lo que Aprobó la FDA y sus Límites](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV1VRSTNDNjVaN1RBT1NHbVA3U0xxWVRLNjgwTllJcGtYd2twNG5lSnVUclcyU0c0TEZ6UEplMWk2U3dVZTRNYTNBN3AxcDBPQllYc2V6SmpReEJ0Q1BDZUVWaEhkaldBcXdiYUdhb1lPQ0VuenA1QTZxOUJoUHpreVltRnhRZ2JENk5QUXVpMEhPV3BobUdLMUhCV21uTzJkajEzMTJuQkJiMS1zbXA1ZDJoOA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
+
+Fuente: [N+](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV1VRSTNDNjVaN1RBT1NHbVA3U0xxWVRLNjgwTllJcGtYd2twNG5lSnVUclcyU0c0TEZ6UEplMWk2U3dVZTRNYTNBN3AxcDBPQllYc2V6SmpReEJ0Q1BDZUVWaEhkaldBcXdiYUdhb1lPQ0VuenA1QTZxOUJoUHpreVltRnhRZ2JENk5QUXVpMEhPV3BobUdLMUhCV21uTzJkajEzMTJuQkJiMS1zbXA1ZDJoOA?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Fuente: [Alcanzando el Conocimiento](https://news.google.com/rss/articles/CBMi7w
 <span class="news-basis">Relación: “Linfoma de células del manto” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
 
 Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzNicy1tRG42NVY5REx6LWwxTGhYcVN4LUZWZ2otalRyNGxrcmswdjB0R0dMX3J2dU94MlpDdXZxMmFLN1N4dXEwUjFOR1FxZ1NPZmkzNXUyVHhwaDE1RnREd0lSaXFHcFdQdG43N2RGZkhtb0ZXVHQ4ZzgyV1NMajJqa2c1OVV3ekFzRUNDZHFLdzJDN2NCazdkb3JLdEdlMnVYUUIwTjVQMFkzclQ4aA?oc=5)
-
----
-
-### [Marcelo Chorny, paciente de cáncer de laringe: “Empecé con ronquera varios años antes. Al principio no le di i - Diario AS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNm1OTWJuMEI0dUQyUUtrUmJhaV82akwwLTBlbWRRNXgycmtpWEZ5bTVsOUQwWVZ5WlNfeDhZanZNM193MG5KMnBKWUJhYnVHZ1VkeXMzaFJfU0YwbDc3SDZqdTZjdkRnZVQzTU8xcklFV3VDMFVobjBGWk5pMldmNEZPMFhFWnR4QW9DTXBQSGdBdzVfTjhlTC13d1J0QVF1M192VXpTN2hmODBLZEhTemI2eTZCY0F4R043RUJZWE42SVAtSWJRQlA5SmtpZ3BleUw4QmdmVFh0eGNocE1MOThuQU5ldk9NVWVsS2FKVdIBgwJBVV95cUxQczJQdTRObm1yQVREVFdESEJjMENFd2k3bkNaMTY4eFgwOEktZzR4YW5vYUp4U25yMGJBYVdPX1lRbUhfcjRXaTRiU1V5NVBqc1VYS2hIcFJrRXU0bWNUQ1pxdVN5OVM3ZGhDeGVoRm9GSFFaaGcxRVJnNUNXVENjNlZEYlNEbHFRSXMtU0FwY1BMV3VhY2M0Q2Q3TTRqVG9sNTdNdEVFYmtuZHNVUW0yVE02V0dkdElRdW53NFNDMXNfSHBrQmVJYi1lQmlURllrd2laUXVSMWc2cWFrbEtFdk1SOTZ5M0NrZjdoZldkcGFvUmIwY25KOFVPTGE3RlhSVzFj?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
-
-Fuente: [Diario AS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNm1OTWJuMEI0dUQyUUtrUmJhaV82akwwLTBlbWRRNXgycmtpWEZ5bTVsOUQwWVZ5WlNfeDhZanZNM193MG5KMnBKWUJhYnVHZ1VkeXMzaFJfU0YwbDc3SDZqdTZjdkRnZVQzTU8xcklFV3VDMFVobjBGWk5pMldmNEZPMFhFWnR4QW9DTXBQSGdBdzVfTjhlTC13d1J0QVF1M192VXpTN2hmODBLZEhTemI2eTZCY0F4R043RUJZWE42SVAtSWJRQlA5SmtpZ3BleUw4QmdmVFh0eGNocE1MOThuQU5ldk9NVWVsS2FKVdIBgwJBVV95cUxQczJQdTRObm1yQVREVFdESEJjMENFd2k3bkNaMTY4eFgwOEktZzR4YW5vYUp4U25yMGJBYVdPX1lRbUhfcjRXaTRiU1V5NVBqc1VYS2hIcFJrRXU0bWNUQ1pxdVN5OVM3ZGhDeGVoRm9GSFFaaGcxRVJnNUNXVENjNlZEYlNEbHFRSXMtU0FwY1BMV3VhY2M0Q2Q3TTRqVG9sNTdNdEVFYmtuZHNVUW0yVE02V0dkdElRdW53NFNDMXNfSHBrQmVJYi1lQmlURllrd2laUXVSMWc2cWFrbEtFdk1SOTZ5M0NrZjdoZldkcGFvUmIwY25KOFVPTGE3RlhSVzFj?oc=5)
-
----
-
-### [La innovación terapéutica avanza en cáncer de mama precoz y leucemia mieloide crónica, pero persisten retos asistenciales](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2); “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5); “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
-
-Fuente: [iSanidad](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
 
 ---
 

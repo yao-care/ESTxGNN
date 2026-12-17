@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Golimumab. 2 indicaciones predichas."
 permalink: /news/golimumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Golimumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Golimumab?">
-<strong>Golimumab</strong> tiene actualmente <strong>1 noticias</strong> y 2 indicaciones predichas.
+<strong>Golimumab</strong> tiene actualmente <strong>2 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Golimumab con las ú
 <p><a href="{{ '/drugs/golimumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [“Tengo todos los exámenes”: mujer acusa que perdió pensión tras cuestionamiento a diagnóstico de artritis](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVlNncG1QRWg4T1FkdkdtcThmNDEzQWR2MWpicDJqVWhLbVM2enY3RW9QcGVFb2VMbW5rY2p6eUZWOEhWSWU0RlZONzF4ZXZweGV0VmNoZEJHUzBjZTBnUkFtdlA0bmpScWlsQ0trRHpwODY4MEFrWWEzQnhRaTBtanAtaHZEaFEyRE5wdDUtUDVZcXJMcWxHZDZHNHMtbGdmQ1hqai1rQWk0SGNvY2VFeVc0VHp6SDZkXzgwYTVIWENtSHdPbVFWbk92c2V0bUtMSVBHdFpaZGI0OHBDNmlmZDNSQkFXaGxkYmJaTUxSR3hkOXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">artritis</span>
+
+<span class="news-basis">Relación: “artritis” → indicación original</span>
+
+Fuente: [Chilevisión](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVlNncG1QRWg4T1FkdkdtcThmNDEzQWR2MWpicDJqVWhLbVM2enY3RW9QcGVFb2VMbW5rY2p6eUZWOEhWSWU0RlZONzF4ZXZweGV0VmNoZEJHUzBjZTBnUkFtdlA0bmpScWlsQ0trRHpwODY4MEFrWWEzQnhRaTBtanAtaHZEaFEyRE5wdDUtUDVZcXJMcWxHZDZHNHMtbGdmQ1hqai1rQWk0SGNvY2VFeVc0VHp6SDZkXzgwYTVIWENtSHdPbVFWbk92c2V0bUtMSVBHdFpaZGI0OHBDNmlmZDNSQkFXaGxkYmJaTUxSR3hkOXc?oc=5)
+
+---
 
 ### [Upadacitinib muestra eficacia y seguridad a largo plazo en artritis idiopática juvenil poliarticular - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnVPZ2lKbmowOFZSYW9MRnhickU3eUd0WWhBNmpCZkI5MVl2SllOUy1NeGZmcDFrMEJjWXFEZ29GcTIwZzk3S3M3dGVRQmpLakNFRFZsQVVUNF9ZQVgwS3R3VVlGVEFXU18tMHVESVR4VzlPWHdlYkw5R1NaX1paMEhMb0h1WUdhNjhaczlLUzh3WWFoeTB3ZmFFS19vbUlzVFhPblFuTi1oUWQxbldWVGJKQmtZVDEwLXh6cG1ITWtYOGPSAb4BQVVfeXFMUExub3FxTWViaEtad1UzSm1XeWl5eW9KUDJBTkF0UWQzQ3dWbkNjMnNPV3hzQWFPZ3p1ZVM0QUlaeHZSYlZjaTBJRmZsMnZkNVNlNVY4VUE4dHVWVHRiLWI4RDhqa20yclJWcGRkS1BFSEVXX0hJZHpNeDlnMm5vWjRqVUVaaTd4SU9EWldvVWtYSjZtTG9ERjJWVlhoeHEzOFZJWXZhMXBCZTlqVHpOQV9KRlpaSnZnUF9TQWxHQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pramipexole. 10 indicaciones predichas."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Pramipexole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pramipexole?">
-<strong>Pramipexole</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
+<strong>Pramipexole</strong> tiene actualmente <strong>33 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina las indicaciones predichas por IA para Pramipexole con las 
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (33)
+
+### [Estudio FONIS busca generar recomendaciones con perspectiva de género en el tratamiento de la esquizofrenia - Universidad de Valparaíso](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTjZjamJNVGdTWDNWSF9pZW1GS0h0YWFoTG92MlZnNGozdGlXa2lSOUZoYlc0RDJZSkdsNzN1TDVnU3VpM3htbjFVWmI2N0t1anVqck5weXlzWFhobnBWTXdxTnRpRHpQOTBRYjY1ejA3RmxtdUlwWFlXeGptSF9yemhFTTlRUjNWZURadElTYXFhYzlrV1FGUjk0ZWpzc2JNOWgteWJJNkRwZFp4VDlYczRKYzd0ZzJZNDRtRF9FUVpjOEtyTFVjYjVuYVRFUV9nelN1dzhsNGlfcE14Qm1lNWtuV0pMUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Universidad de Valparaíso](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTjZjamJNVGdTWDNWSF9pZW1GS0h0YWFoTG92MlZnNGozdGlXa2lSOUZoYlc0RDJZSkdsNzN1TDVnU3VpM3htbjFVWmI2N0t1anVqck5weXlzWFhobnBWTXdxTnRpRHpQOTBRYjY1ejA3RmxtdUlwWFlXeGptSF9yemhFTTlRUjNWZURadElTYXFhYzlrV1FGUjk0ZWpzc2JNOWgteWJJNkRwZFp4VDlYczRKYzd0ZzJZNDRtRF9FUVpjOEtyTFVjYjVuYVRFUV9nelN1dzhsNGlfcE14Qm1lNWtuV0pMUQ?oc=5)
+
+---
+
+### [El hallazgo de una variante genética neandertal revela una «sorprendente señal» de protección contra la esquizofrenia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObEtrSl9QRVRTTVQtMXBJZmk4cXQ4V0tzV2t4MDFfLVpyRk9uSWxic0pham1taTBEdFZzNVQ2RnBVYkJ6ZmRuNFRSWnFyWGNHLXVSRVo3Ry1ULU9RSmJTMWNiQWJLdldCS3V5MlN2czVHZm5fN0R4dk83V25xR18tNEk4YnhVaTJubU11aEN0anR3UFVRSjN0WGF2VFhtNWRRV3Q5aEM1dzRBczJmcGxabGtHN0hsRkUyNGdrWFQ3S2FJaDQ4QUdjZzY3b3FkZzlub0xaTVBCUjJuNU42YlVlM3puT1dXU2lhWFY4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [tvsantiago](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObEtrSl9QRVRTTVQtMXBJZmk4cXQ4V0tzV2t4MDFfLVpyRk9uSWxic0pham1taTBEdFZzNVQ2RnBVYkJ6ZmRuNFRSWnFyWGNHLXVSRVo3Ry1ULU9RSmJTMWNiQWJLdldCS3V5MlN2czVHZm5fN0R4dk83V25xR18tNEk4YnhVaTJubU11aEN0anR3UFVRSjN0WGF2VFhtNWRRV3Q5aEM1dzRBczJmcGxabGtHN0hsRkUyNGdrWFQ3S2FJaDQ4QUdjZzY3b3FkZzlub0xaTVBCUjJuNU42YlVlM3puT1dXU2lhWFY4?oc=5)
+
+---
+
+### [Un conductor con esquizofrenia logra en Palencia la incapacidad absoluta que le negaba la Seguridad Social - Cadena SER](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYmZOa012ZktLVFh5SUhPcEVSSlQ5Vk1VM1RHMk5lam1UOFJKaHMxV2NleUlRcm1ZUXVoZGV2cmtxN2VpellKa2lXOW9DNk4tTFloc2tSbkJFZHZFQUNRMDJZNUpURkVwMmUzMlVUSEJQdXBpRm16cThJbV9BWE9GbVVva1pVVXRWbXNCVFdheVZUSFhudzlnRFRRek9hRHVobDl6alpzdEQyZlJocThHTkhsWDJwZC1hM2cxMmZKMjdFbDZKTmIzMGxtcGlJbW5OamI1b2tIRGhjVFZWdFlmWmx6cnBxOWJlalRKU3I2T2dTWmQwdWhqblRraUFZUdIBkgJBVV95cUxPdFJDQmJaMjI3MFp1cEVldUpHWVVDdjlKMU9sc040NC1hZFhhSS1LN3c1Q0ZrajhrNWZMVlBRMkxmajNockFYdHh1Zk8xcjNvUlVoVDZlMnVRa09JWUxtc25zRWhlV3hqalE4MmtNdHZFb0puTDR6YktkaHFPN19aUHo1TmlSTENkRkFlZEJsa3UxSGV3S2pnS1k2MzhmRHJNN1dnZWJuenpHVmNBbE5qN2l3RW5WRHJzZ0RCY2kwTVJXSEQzQXcwTzg3N3BOZDZnX2I2bU1kTUplU25CZUo0b21UVTdTZFlRQU9WQnVNSjQtMEtQTjFtelA5QVpGUnFkOGxSM3E3N1pLRV9xTTM0eWxB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYmZOa012ZktLVFh5SUhPcEVSSlQ5Vk1VM1RHMk5lam1UOFJKaHMxV2NleUlRcm1ZUXVoZGV2cmtxN2VpellKa2lXOW9DNk4tTFloc2tSbkJFZHZFQUNRMDJZNUpURkVwMmUzMlVUSEJQdXBpRm16cThJbV9BWE9GbVVva1pVVXRWbXNCVFdheVZUSFhudzlnRFRRek9hRHVobDl6alpzdEQyZlJocThHTkhsWDJwZC1hM2cxMmZKMjdFbDZKTmIzMGxtcGlJbW5OamI1b2tIRGhjVFZWdFlmWmx6cnBxOWJlalRKU3I2T2dTWmQwdWhqblRraUFZUdIBkgJBVV95cUxPdFJDQmJaMjI3MFp1cEVldUpHWVVDdjlKMU9sc040NC1hZFhhSS1LN3c1Q0ZrajhrNWZMVlBRMkxmajNockFYdHh1Zk8xcjNvUlVoVDZlMnVRa09JWUxtc25zRWhlV3hqalE4MmtNdHZFb0puTDR6YktkaHFPN19aUHo1TmlSTENkRkFlZEJsa3UxSGV3S2pnS1k2MzhmRHJNN1dnZWJuenpHVmNBbE5qN2l3RW5WRHJzZ0RCY2kwTVJXSEQzQXcwTzg3N3BOZDZnX2I2bU1kTUplU25CZUo0b21UVTdTZFlRQU9WQnVNSjQtMEtQTjFtelA5QVpGUnFkOGxSM3E3N1pLRV9xTTM0eWxB?oc=5)
+
+---
 
 ### [Aumentan drásticamente las recetas de medicamentos para el TDAH en adultos: el número de pacientes de entre 40 y 49 años subió cerca de un 50% en dos años](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
 

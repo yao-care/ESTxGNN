@@ -127,6 +127,18 @@
       "count": 2
     }
   ],
+  "/drugs/alteplase/": [
+    {
+      "url": "/news/alteplase/",
+      "title": "Noticias sobre Alteplase",
+      "count": 1
+    },
+    {
+      "url": "/news/coronary-stenosis/",
+      "title": "Noticias sobre estenosis coronaria (coronary stenosis)",
+      "count": 1
+    }
+  ],
   "/drugs/amantadine/": [
     {
       "url": "/news/amantadine/",
@@ -220,12 +232,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Noticias sobre Apomorphine",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/aprepitant/": [
@@ -513,24 +525,24 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Noticias sobre Bromocriptine",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/brotizolam/": [
     {
       "url": "/news/brotizolam/",
       "title": "Noticias sobre Brotizolam",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
@@ -590,12 +602,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Noticias sobre Cabergoline",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "Noticias sobre glaucoma",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cabotegravir/": [
@@ -1148,24 +1160,24 @@
     {
       "url": "/news/dexibuprofen/",
       "title": "Noticias sobre Dexibuprofen",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Noticias sobre artritis (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/dexketoprofen/": [
     {
       "url": "/news/dexketoprofen/",
       "title": "Noticias sobre Dexketoprofen",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1764,12 +1776,12 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Noticias sobre Fluoxetine",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "Noticias sobre fobia (phobic disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/fluvoxamine/": [
@@ -1935,12 +1947,12 @@
     {
       "url": "/news/golimumab/",
       "title": "Noticias sobre Golimumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Noticias sobre artritis (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/goserelin/": [
@@ -2238,12 +2250,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 46
+      "count": 47
     }
   ],
   "/drugs/ioversol/": [
@@ -2498,12 +2510,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Noticias sobre Lormetazepam",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -2815,7 +2827,7 @@
     {
       "url": "/news/minoxidil/",
       "title": "Noticias sobre Minoxidil",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -3529,7 +3541,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Noticias sobre Pramipexole",
-      "count": 30
+      "count": 33
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3539,7 +3551,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/prasugrel/": [
@@ -3638,12 +3650,12 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 22
+      "count": 27
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/anaphylaxis/",
@@ -3801,6 +3813,18 @@
       "count": 1
     }
   ],
+  "/drugs/reteplase/": [
+    {
+      "url": "/news/reteplase/",
+      "title": "Noticias sobre Reteplase",
+      "count": 1
+    },
+    {
+      "url": "/news/coronary-stenosis/",
+      "title": "Noticias sobre estenosis coronaria (coronary stenosis)",
+      "count": 1
+    }
+  ],
   "/drugs/ribavirin/": [
     {
       "url": "/news/ribavirin/",
@@ -3882,12 +3906,12 @@
     {
       "url": "/news/risperidone/",
       "title": "Noticias sobre Risperidone",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -3906,19 +3930,19 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Noticias sobre Rivastigmine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "Noticias sobre glaucoma",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ropinirole/": [
     {
       "url": "/news/ropinirole/",
       "title": "Noticias sobre Ropinirole",
-      "count": 30
+      "count": 33
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3928,14 +3952,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Noticias sobre Rotigotine",
-      "count": 30
+      "count": 33
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3945,7 +3969,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/roxadustat/": [
@@ -4010,12 +4034,12 @@
     {
       "url": "/news/selegiline/",
       "title": "Noticias sobre Selegiline",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/selpercatinib/": [
@@ -4230,12 +4254,12 @@
     {
       "url": "/news/talc/",
       "title": "Noticias sobre Talc",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 18
+      "count": 23
     }
   ],
   "/drugs/tamsulosin/": [
@@ -4301,6 +4325,18 @@
       "url": "/news/pre-malignant-neoplasm/",
       "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
       "count": 4
+    }
+  ],
+  "/drugs/tenecteplase/": [
+    {
+      "url": "/news/tenecteplase/",
+      "title": "Noticias sobre Tenecteplase",
+      "count": 1
+    },
+    {
+      "url": "/news/coronary-stenosis/",
+      "title": "Noticias sobre estenosis coronaria (coronary stenosis)",
+      "count": 1
     }
   ],
   "/drugs/tenoxicam/": [
@@ -4599,12 +4635,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Noticias sobre Trazodone",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "Noticias sobre fobia (phobic disorder)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/agoraphobia/",

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Brotizolam. 5 indicaciones predichas."
 permalink: /news/brotizolam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Brotizolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Brotizolam?">
-<strong>Brotizolam</strong> tiene actualmente <strong>47 noticias</strong> y 5 indicaciones predichas.
+<strong>Brotizolam</strong> tiene actualmente <strong>48 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Brotizolam con las �
 <p><a href="{{ '/drugs/brotizolam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (48)
 
 ### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
 
@@ -46,6 +46,16 @@ Esta página combina las indicaciones predichas por IA para Brotizolam con las �
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
+
+---
+
+### [Silvia Vidal, psicóloga, sobre la ansiedad social: "Está en los genes, porque somos seres sociales y siempre hemos vivido en grupo" - El Periódico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWpmMlNWMEJXc0trWDEzeHVsZzR6MTdHdVo3c21OeFVyOGFsd3VDdlA5bHhnb09sd19YQUx6NHExNUhmVzFsZHBuMHlFNUJhX0taN1c4TGpvelFFZm1yZ2lqdHZoV21ITEhzeW1PM3N2a2V5Nlo4bXpIS24wMlpCOTMybUtNcVQ3ck15SGQ3dVRrWTl0SWFUaGY1UVJjZXhZOE92cC1odUlSSHcxUjdHNW9iX0fSAbQBQVVfeXFMT0JrNG9LcWlqdURYYWIyNWN4WUpzWWxDQ01FWWZ2MnpWS2NsNWtNRzRHM0tLaTdwb3AxV0d1aUI0OVIwdG1DUzR1MmtPelpHZThvbmZsbEpmcnFZcWNKZk5tNlRRc1I4bTVpSjNQTWUxS2pQVWdPMDBmSHhtazN5VnppajI5SVBfQzNhTWRReS1tMDh1cDg2UU9HSm83MW00RXdxbXozeDdOSEVhS0I5RTc2WjhI?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWpmMlNWMEJXc0trWDEzeHVsZzR6MTdHdVo3c21OeFVyOGFsd3VDdlA5bHhnb09sd19YQUx6NHExNUhmVzFsZHBuMHlFNUJhX0taN1c4TGpvelFFZm1yZ2lqdHZoV21ITEhzeW1PM3N2a2V5Nlo4bXpIS24wMlpCOTMybUtNcVQ3ck15SGQ3dVRrWTl0SWFUaGY1UVJjZXhZOE92cC1odUlSSHcxUjdHNW9iX0fSAbQBQVVfeXFMT0JrNG9LcWlqdURYYWIyNWN4WUpzWWxDQ01FWWZ2MnpWS2NsNWtNRzRHM0tLaTdwb3AxV0d1aUI0OVIwdG1DUzR1MmtPelpHZThvbmZsbEpmcnFZcWNKZk5tNlRRc1I4bTVpSjNQTWUxS2pQVWdPMDBmSHhtazN5VnppajI5SVBfQzNhTWRReS1tMDh1cDg2UU9HSm83MW00RXdxbXozeDdOSEVhS0I5RTc2WjhI?oc=5)
 
 ---
 
