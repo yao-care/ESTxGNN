@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procaine. 10 indicaciones predichas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Procaine?">
-<strong>Procaine</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
+<strong>Procaine</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Procaine con las úl
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
 
 ### [Fibromialgia y trabajo: el dolor que también amenaza el empleo y la economía de las familias salmantinas - Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNW1xRlhtalRIYTU4Tm5Zdk9OZEhqb2R5dUZMeWhMaHEtREdnVGV6WFZTM3NHdGJzcnc4VnFrNTZhYjdnSG5PanJtUFNGZnB3Z3o0Yk5DOEdRS0JTb04zbTlBYWJnVE9xdkFhbHk5MWxmZ0VCdkxtVk1qN25tZmlMTkVDSk94bFB1cG9RMnlnd1F0REZkc25EOER4VG9vUVphRUY4V212X01Nbm5lS0JzRzNtU3YxNE9ocGNhalpONHV1OXpNRWRJblp0dWhoc25oVERRdGJSanpWWjlTRDFKQlBUUm5OU1k?oc=5)
 

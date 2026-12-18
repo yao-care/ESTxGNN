@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Indacaterol?">
-<strong>Indacaterol</strong> tiene actualmente <strong>23 noticias</strong> y 10 indicaciones predichas.
+<strong>Indacaterol</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (24)
+
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
 
 ### [Dolor de cabeza e hinchazón: ¿qué tienen que ver con la histamina? - La Tercera](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWJyRlM4ODJpcXdYcmNFODdUOWNWVHFVSk82NTRBZzBnN01KemhMVGdPc3JvcHFoS0ExTzhzODloMkc2b3E4ZFFoNE93TXVzS2N6X09GNm5yZGM0amlSX3Jyak81YkZuN2VFX0MwN2Z0TmZicW5ESTFXMC12ZnhnTGJrOVBpbWNxc1pjX1NrVGJCLWR6OW90N19pQnJ0Qi15VU1SXy1Ea9IByAFBVV95cUxQYjUtS1VDdDFIV3RBZ2syOWtUdURhU2llMlF2NmVnYjhwNHNiZXNwRFdQaElGMkFpMHFxX0hPLUdnX0NQQkptYTBBWVU0RlA2eTk4N3ZrWlV3cnJUM0tTdktZRmVQUS16bU13N2V1OHNHVE5OU0FXYWYyWllkejdkSXo1LUZfOGJiaE9lc0VZOERERmlWODBKOXlKcWJDbjdLX1NZa3NTbG9DYWdyS0d2V0V6ckpqQm1sdkVOZ04tQksxUHZFV0RXcA?oc=5)
 

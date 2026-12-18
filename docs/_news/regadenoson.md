@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Regadenoson. 4 indicaciones predichas."
 permalink: /news/regadenoson/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Regadenoson
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Regadenoson?">
-<strong>Regadenoson</strong> tiene actualmente <strong>2 noticias</strong> y 4 indicaciones predichas.
+<strong>Regadenoson</strong> tiene actualmente <strong>3 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina las indicaciones predichas por IA para Regadenoson con las 
 <p><a href="{{ '/drugs/regadenoson/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
 
 ### [Ley Matías Colaprete: impulsan capacitaciones y un nuevo proyecto para concientizar sobre la anafilaxia](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPSTBIUnZoZlMwdXZ5SzVhV0VMRmVWbVJCOUs0WUZjeHV3T1I3dlQ0eEFHdGcyS3huRXBQUFFYUEIxa19NOENfVEdFd1prYW1Nb0lUNW5DaWl0VGpZMjFFWkxNbFNuRWJNTjVISXJ0UFYzYWxrRmFkSWVoNzF2Q1l2c2dvZTd5UFdqX0xNN1hiRTJJdlFFdzFtOFBfZG1PQUcwQ1pZcU5EVG0zTkZnaFN4V0dPTl9xRlRIa1p6NVJiZEw0YjMxNVhzdzktenR5aHFwTtIBzgFBVV95cUxPS2ZSRE82MktLVEJ4NkFSdVR6SzVIRG1PbU45OFJNWGNqc1Z5bG5YQ0swM2RCMFdOZ2p4bDZfWDkwYmNoMmQ2WTY2TEtlRWJ6WlpjWk04X3pBZkt1NnZud0swc1JRNlF6QVRseDhRX3ZHS1NXT1JXVGF6dV9pZ3FTWkY2elpLVEpKaEZqZ1htVm0wRDRidEt0cFZsbWhlWU51aHNIa1FRdWdxMnZDUjBvUWROVjlfd0llUjEwdUMyaU04ZFc3WC1OMm5VNV9RZw?oc=5)
 

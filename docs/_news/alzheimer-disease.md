@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre alzheimer (alzheimer disease)"
+title: "Noticias sobre demencia (alzheimer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre alzheimer (alzheimer disease). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre demencia (alzheimer disease). 9 noticias, 1 medicamentos relacionados."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
-# Noticias sobre alzheimer (alzheimer disease)
+# Noticias sobre demencia (alzheimer disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre alzheimer (alzheimer disease)?">
-<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre demencia (alzheimer disease)?">
+<strong>demencia (alzheimer disease)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «demencia» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Los nueve estudios científicos que han marcado 2026: del café contra la demencia a los antibióticos para evitar una operación de apendicitis - El Economista](https://news.google.com/rss/articles/CBMitwJBVV95cUxOeV9NYWFKSUIzamdkUjhfb1djZ1dHTnN6LXZEdzdHSTVJVTlJX29CSkVNM2piTGhBRE1EN3ltWWdmYUtDZ3hSc3JuV3J0X3hxU1lnVHhzQ3hFV2pSX0lDQmtuZ0MxcmljX19ZeGh0aW1HbnU3Y3JDVlI3RVFOclJORzZHZkR5Q3lpdFhLU0hDU0ZjNE54bUM3VVROMEdkY1dGWUlpbkNXdmxRT0FQV3I1cURrZ1c0bk9WS21nbFpTWkxuSi1XUUFVM1JWRDY3ak9DRmRkc3NySl9lMGdBNjlYU1ZVRmIzc3pEN3NLV202LUdycTZkV3g5S01mRFYxUlN1aEZfV2UwS0hfU1BtdGxlUFk3WENGckotTURGTmYxMy1kNDRrN2pKSzRZMTkwMTlLU2ZfU2pCb9IBogJBVV95cUxQRXVLVzJLTG1FQTVCa1VmMUhpellkbzludHlTZi1zM1RpOEN4M25oMmpzWXRnMDliS0NZRlRLUDlWR0hMbHJJWGF1SXNUNUlaSHNES3NvZUVXV1ZxUmZRWUQtUWxGSkRsY0Nab0x5elFUNmxvc0hVMkRFWlhqUEtTZFNVenlncHNmZ1M0V1kyd0tiSE8xa3BEZE1NZ2NPRVF1a05fdjVnZFhwWWRyY1hlVXpuTGVmRl9xeHdzYUR5NEFiTnBWQVRlY0dRdWdTdTJPMHlXSFVRanNSRS1iNHdoOVEzN19TM1VDeW1CcUk0OVNaSWZkR1NBVlNLaHJkbTE5YUlXdjJBYVd3eVhZd1cwRllxRDRPRjJBbk1jczFnV1AtQQ?oc=5)
+
+2026-12-15
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMitwJBVV95cUxOeV9NYWFKSUIzamdkUjhfb1djZ1dHTnN6LXZEdzdHSTVJVTlJX29CSkVNM2piTGhBRE1EN3ltWWdmYUtDZ3hSc3JuV3J0X3hxU1lnVHhzQ3hFV2pSX0lDQmtuZ0MxcmljX19ZeGh0aW1HbnU3Y3JDVlI3RVFOclJORzZHZkR5Q3lpdFhLU0hDU0ZjNE54bUM3VVROMEdkY1dGWUlpbkNXdmxRT0FQV3I1cURrZ1c0bk9WS21nbFpTWkxuSi1XUUFVM1JWRDY3ak9DRmRkc3NySl9lMGdBNjlYU1ZVRmIzc3pEN3NLV202LUdycTZkV3g5S01mRFYxUlN1aEZfV2UwS0hfU1BtdGxlUFk3WENGckotTURGTmYxMy1kNDRrN2pKSzRZMTkwMTlLU2ZfU2pCb9IBogJBVV95cUxQRXVLVzJLTG1FQTVCa1VmMUhpellkbzludHlTZi1zM1RpOEN4M25oMmpzWXRnMDliS0NZRlRLUDlWR0hMbHJJWGF1SXNUNUlaSHNES3NvZUVXV1ZxUmZRWUQtUWxGSkRsY0Nab0x5elFUNmxvc0hVMkRFWlhqUEtTZFNVenlncHNmZ1M0V1kyd0tiSE8xa3BEZE1NZ2NPRVF1a05fdjVnZFhwWWRyY1hlVXpuTGVmRl9xeHdzYUR5NEFiTnBWQVRlY0dRdWdTdTJPMHlXSFVRanNSRS1iNHdoOVEzN19TM1VDeW1CcUk0OVNaSWZkR1NBVlNLaHJkbTE5YUlXdjJBYVd3eVhZd1cwRllxRDRPRjJBbk1jczFnV1AtQQ?oc=5)
+
+---
 
 ### [Los 9 estudios científicos que marcaron 2026: de un análisis de sangre para anticipar el Alzheimer a nuevas opciones para tratar la depresión](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdFRIcXN0NG1YQXN1ZXBaWWFNa3huTkdHblRmdEFod1Q1aVAxYnpock9BcHdqLVZhVktwSE5YVE9vMVNVYnNNUHhLRmozT0RzSUlEc193Ulo5N2V6VGtkZGFobjI1SXpPR1hlTlNNU0JBWTdnUGxlQmlLdjVHRzhyTDVnZFo0TzdnYWpCekRzOE5POFA4azdWY3hETV80TjZlMlA4OFFwVHNzaDRLOGJFanYxbHVaNGtNNkcxUk9XT1ZtLXlwc3ZIcEYwZzZzeWVfNFFsWmR5QTR5ZGFCVDdZUzBtNHJYU2ZyVm0wVXBfVjdBc2ZaVlRWSmZEY19hajY3eVBPenZRS003SVBvdU15TFNfeml1YmFrMVHSAbQCQVVfeXFMTmQ4MEY5UUFQdjRwUVpnR1BzRDhMV3IxLVFVUTF3ZG01dWRWd2FONF85U3RDZWQxdDZCWURsY2kzdjg5WHdFRWdsUXBMMlA3dXBNYWRKWjdqOHY3Y1JtOUJCendYTEVRNWtyRjBJMXFTX1VmSHhSbUpIQ3NIc2RGZmpoWkpwU002NTBRdkZqQkRoOEo1TmhieV90czdWbVRWRkJFdURSYmJOcGV4T3hMVEJ2TkVLWkJucmhrSTBqUHNCb0tpWUY0T0l1WkFyS1VDTXRsZXplQ1ZjeFJyWmpoc013RmdnREtIZHprZGs3aDR6N045MUtzNXRiV1gybjhrMGRHSERVdFZidVJRS0FvQmN5TURMdzdEVndZTjRIVGMwNVV6TEdYQlA3SmY1dVpDMWFOdDE?oc=5)
 

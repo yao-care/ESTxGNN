@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Galantamine. 9 indicaciones predichas."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Galantamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Los nueve estudios científicos que han marcado 2026: del café contra la demencia a los antibióticos para evitar una operación de apendicitis - El Economista](https://news.google.com/rss/articles/CBMitwJBVV95cUxOeV9NYWFKSUIzamdkUjhfb1djZ1dHTnN6LXZEdzdHSTVJVTlJX29CSkVNM2piTGhBRE1EN3ltWWdmYUtDZ3hSc3JuV3J0X3hxU1lnVHhzQ3hFV2pSX0lDQmtuZ0MxcmljX19ZeGh0aW1HbnU3Y3JDVlI3RVFOclJORzZHZkR5Q3lpdFhLU0hDU0ZjNE54bUM3VVROMEdkY1dGWUlpbkNXdmxRT0FQV3I1cURrZ1c0bk9WS21nbFpTWkxuSi1XUUFVM1JWRDY3ak9DRmRkc3NySl9lMGdBNjlYU1ZVRmIzc3pEN3NLV202LUdycTZkV3g5S01mRFYxUlN1aEZfV2UwS0hfU1BtdGxlUFk3WENGckotTURGTmYxMy1kNDRrN2pKSzRZMTkwMTlLU2ZfU2pCb9IBogJBVV95cUxQRXVLVzJLTG1FQTVCa1VmMUhpellkbzludHlTZi1zM1RpOEN4M25oMmpzWXRnMDliS0NZRlRLUDlWR0hMbHJJWGF1SXNUNUlaSHNES3NvZUVXV1ZxUmZRWUQtUWxGSkRsY0Nab0x5elFUNmxvc0hVMkRFWlhqUEtTZFNVenlncHNmZ1M0V1kyd0tiSE8xa3BEZE1NZ2NPRVF1a05fdjVnZFhwWWRyY1hlVXpuTGVmRl9xeHdzYUR5NEFiTnBWQVRlY0dRdWdTdTJPMHlXSFVRanNSRS1iNHdoOVEzN19TM1VDeW1CcUk0OVNaSWZkR1NBVlNLaHJkbTE5YUlXdjJBYVd3eVhZd1cwRllxRDRPRjJBbk1jczFnV1AtQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">demencia</span> <span class="news-indication-tag">apendicitis</span>
+
+<span class="news-basis">Relación: “demencia” → indicación original</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMitwJBVV95cUxOeV9NYWFKSUIzamdkUjhfb1djZ1dHTnN6LXZEdzdHSTVJVTlJX29CSkVNM2piTGhBRE1EN3ltWWdmYUtDZ3hSc3JuV3J0X3hxU1lnVHhzQ3hFV2pSX0lDQmtuZ0MxcmljX19ZeGh0aW1HbnU3Y3JDVlI3RVFOclJORzZHZkR5Q3lpdFhLU0hDU0ZjNE54bUM3VVROMEdkY1dGWUlpbkNXdmxRT0FQV3I1cURrZ1c0bk9WS21nbFpTWkxuSi1XUUFVM1JWRDY3ak9DRmRkc3NySl9lMGdBNjlYU1ZVRmIzc3pEN3NLV202LUdycTZkV3g5S01mRFYxUlN1aEZfV2UwS0hfU1BtdGxlUFk3WENGckotTURGTmYxMy1kNDRrN2pKSzRZMTkwMTlLU2ZfU2pCb9IBogJBVV95cUxQRXVLVzJLTG1FQTVCa1VmMUhpellkbzludHlTZi1zM1RpOEN4M25oMmpzWXRnMDliS0NZRlRLUDlWR0hMbHJJWGF1SXNUNUlaSHNES3NvZUVXV1ZxUmZRWUQtUWxGSkRsY0Nab0x5elFUNmxvc0hVMkRFWlhqUEtTZFNVenlncHNmZ1M0V1kyd0tiSE8xa3BEZE1NZ2NPRVF1a05fdjVnZFhwWWRyY1hlVXpuTGVmRl9xeHdzYUR5NEFiTnBWQVRlY0dRdWdTdTJPMHlXSFVRanNSRS1iNHdoOVEzN19TM1VDeW1CcUk0OVNaSWZkR1NBVlNLaHJkbTE5YUlXdjJBYVd3eVhZd1cwRllxRDRPRjJBbk1jczFnV1AtQQ?oc=5)
+
+---
 
 ### [Los 9 estudios científicos que marcaron 2026: de un análisis de sangre para anticipar el Alzheimer a nuevas opciones para tratar la depresión](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdFRIcXN0NG1YQXN1ZXBaWWFNa3huTkdHblRmdEFod1Q1aVAxYnpock9BcHdqLVZhVktwSE5YVE9vMVNVYnNNUHhLRmozT0RzSUlEc193Ulo5N2V6VGtkZGFobjI1SXpPR1hlTlNNU0JBWTdnUGxlQmlLdjVHRzhyTDVnZFo0TzdnYWpCekRzOE5POFA4azdWY3hETV80TjZlMlA4OFFwVHNzaDRLOGJFanYxbHVaNGtNNkcxUk9XT1ZtLXlwc3ZIcEYwZzZzeWVfNFFsWmR5QTR5ZGFCVDdZUzBtNHJYU2ZyVm0wVXBfVjdBc2ZaVlRWSmZEY19hajY3eVBPenZRS003SVBvdU15TFNfeml1YmFrMVHSAbQCQVVfeXFMTmQ4MEY5UUFQdjRwUVpnR1BzRDhMV3IxLVFVUTF3ZG01dWRWd2FONF85U3RDZWQxdDZCWURsY2kzdjg5WHdFRWdsUXBMMlA3dXBNYWRKWjdqOHY3Y1JtOUJCendYTEVRNWtyRjBJMXFTX1VmSHhSbUpIQ3NIc2RGZmpoWkpwU002NTBRdkZqQkRoOEo1TmhieV90czdWbVRWRkJFdURSYmJOcGV4T3hMVEJ2TkVLWkJucmhrSTBqUHNCb0tpWUY0T0l1WkFyS1VDTXRsZXplQ1ZjeFJyWmpoc013RmdnREtIZHprZGs3aDR6N045MUtzNXRiV1gybjhrMGRHSERVdFZidVJRS0FvQmN5TURMdzdEVndZTjRIVGMwNVV6TEdYQlA3SmY1dVpDMWFOdDE?oc=5)
 

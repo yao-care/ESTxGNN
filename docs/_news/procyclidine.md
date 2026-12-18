@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procyclidine. 10 indicaciones predichas."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Procyclidine
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Procyclidine con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El convenio de Pafcan en Canarias asume las metas del Plan de Salud de 2026-2031](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV8yU25CYUphYVBnSUZkUFNKMXN0R0c0MUZQdGx4LVJucXpMcm5waFFfOEREcXRVcnRKTUYwdjZhQk1IbHEtRzlDeHFZdlplY1RxOXZDbEN1NVg5WUhTOFNiUHN4NG9RcGdkWE9KbHMyWGRKYlp4cm01cF83YjhjaGVXb1NXVnhwUDlnRDc1ajRFZzQzRk1DQVVaN0I2Q0xHY3Z0bm1pa2RYdE40eURHRkxtY1lBUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV8yU25CYUphYVBnSUZkUFNKMXN0R0c0MUZQdGx4LVJucXpMcm5waFFfOEREcXRVcnRKTUYwdjZhQk1IbHEtRzlDeHFZdlplY1RxOXZDbEN1NVg5WUhTOFNiUHN4NG9RcGdkWE9KbHMyWGRKYlp4cm01cF83YjhjaGVXb1NXVnhwUDlnRDc1ajRFZzQzRk1DQVVaN0I2Q0xHY3Z0bm1pa2RYdE40eURHRkxtY1lBUQ?oc=5)
+
+---
 
 ### [Estudiantes de Celaya crean copiloto con inteligencia artificial para apoyar a jóvenes con TDAH](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHlNWTJUdGtDSHlVTHNPM1lDaW5vRlNuNFhjeUJFUjI0XzdoeExfQTdUV24tUHJzMk1Gb0tXenhRV0xpaVB3SnN5MHZBZi1aWEppUlRsZG1HQWF2N3h4TVJQa2hYNUpZRUExQlV6T0hRWkVEVVAzSmQ3TkxqUE5QdVI5N3JZSHVQUExrZ0g5NnNXaTI4bVhPQnhMYTg0aHN4RHhEVGhWRllmUmVEc01JOU01am5YY3V1eFZCUXV1TzhJOWpGZDItek1RcE0?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Onda Cádiz](https://news.google.com/rss/articles/CBMiswFBVV95cUxQQzJhb
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [UPV](https://news.google.com/rss/articles/CBMic0FVX3lxTFBFcXJfVVlNcWEwbWwySkQ2N0JPV2NaZ25GZm9KakpUcG5PUHNYYlAyZHZYTy1oSURKdlR3SjZoeXRPVHlJRzRpcnpMcVF4eHl0dWZubTZsMnh1LWFmbEh5SDhTdWxEdURZa1JRUTVzMG9weUk?oc=5)
-
----
-
-### [Consell y Gobierno acuerdan la ejecución del Plan de vivienda, con 798 millones de euros - Valencia Plaza](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVnFfTlVJUTU5RW9ETWxvZUNzT3F0dFJ0eVJZQjlydWdJWW1NMnMwUl8wbDI1NHJOYzd2emlRelFRTnUyam9qekZBd05WaGlUSWtpek9CMTVXQUJmb0N5RXZJX2Jmc1Y4NVVoR3UwWXVOeWlZRDM0VUZyaFFyVXlsSU1UcXVXcGpqTDNpVWNabDhBSE9UWDBDeFQzMVV0UURHOVA0NUczN1JHd2RtcDR5RWtWNUkzQ1FoeC1veUdXY3ZQckxXVnBaQWN5cWgyVzZMbTY2MDRoR1BWUWpTclJF?oc=5)
-
-2026-12-04 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Valencia Plaza](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVnFfTlVJUTU5RW9ETWxvZUNzT3F0dFJ0eVJZQjlydWdJWW1NMnMwUl8wbDI1NHJOYzd2emlRelFRTnUyam9qekZBd05WaGlUSWtpek9CMTVXQUJmb0N5RXZJX2Jmc1Y4NVVoR3UwWXVOeWlZRDM0VUZyaFFyVXlsSU1UcXVXcGpqTDNpVWNabDhBSE9UWDBDeFQzMVV0UURHOVA0NUczN1JHd2RtcDR5RWtWNUkzQ1FoeC1veUdXY3ZQckxXVnBaQWN5cWgyVzZMbTY2MDRoR1BWUWpTclJF?oc=5)
 
 ---
 

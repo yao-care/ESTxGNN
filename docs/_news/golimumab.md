@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Golimumab. 2 indicaciones predichas."
 permalink: /news/golimumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Golimumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Golimumab?">
-<strong>Golimumab</strong> tiene actualmente <strong>2 noticias</strong> y 2 indicaciones predichas.
+<strong>Golimumab</strong> tiene actualmente <strong>3 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Golimumab con las ú
 <p><a href="{{ '/drugs/golimumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [“Tengo todos los exámenes”: mujer acusa que perdió pensión tras cuestionamiento a diagnóstico de artritis](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVlNncG1QRWg4T1FkdkdtcThmNDEzQWR2MWpicDJqVWhLbVM2enY3RW9QcGVFb2VMbW5rY2p6eUZWOEhWSWU0RlZONzF4ZXZweGV0VmNoZEJHUzBjZTBnUkFtdlA0bmpScWlsQ0trRHpwODY4MEFrWWEzQnhRaTBtanAtaHZEaFEyRE5wdDUtUDVZcXJMcWxHZDZHNHMtbGdmQ1hqai1rQWk0SGNvY2VFeVc0VHp6SDZkXzgwYTVIWENtSHdPbVFWbk92c2V0bUtMSVBHdFpaZGI0OHBDNmlmZDNSQkFXaGxkYmJaTUxSR3hkOXc?oc=5)
 
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Golimumab con las ú
 <span class="news-basis">Relación: “artritis” → indicación original</span>
 
 Fuente: [Chilevisión](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVlNncG1QRWg4T1FkdkdtcThmNDEzQWR2MWpicDJqVWhLbVM2enY3RW9QcGVFb2VMbW5rY2p6eUZWOEhWSWU0RlZONzF4ZXZweGV0VmNoZEJHUzBjZTBnUkFtdlA0bmpScWlsQ0trRHpwODY4MEFrWWEzQnhRaTBtanAtaHZEaFEyRE5wdDUtUDVZcXJMcWxHZDZHNHMtbGdmQ1hqai1rQWk0SGNvY2VFeVc0VHp6SDZkXzgwYTVIWENtSHdPbVFWbk92c2V0bUtMSVBHdFpaZGI0OHBDNmlmZDNSQkFXaGxkYmJaTUxSR3hkOXc?oc=5)
+
+---
+
+### [Artritis reumatoide en Yucatán: ¿por qué hay tantos casos y qué factores la agravan? - Diario de Yucatán](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVUwTWFVNGU1OXFxWFZuNjNDMnVvNS1GMVNFM1B0SFhEQ1pjalBNRjN3NW9rZHJ2ZC02TW5YcmJITk50MFR3N2dMRThLdXBRMUtnd19iTHN5aXpwNGRLeHVXc2VJR3hHYTJmN1lOcXE4NmdXdHZhY3A2VGl6LUVQLUZPYXF2R0dTV2hIcmlPMEp2VUFvdjAzRF9uUVluWnZSc2JDVGgyRGYxdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">artritis</span>
+
+<span class="news-basis">Relación: “artritis” → indicación original</span>
+
+Fuente: [Diario de Yucatán](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVUwTWFVNGU1OXFxWFZuNjNDMnVvNS1GMVNFM1B0SFhEQ1pjalBNRjN3NW9rZHJ2ZC02TW5YcmJITk50MFR3N2dMRThLdXBRMUtnd19iTHN5aXpwNGRLeHVXc2VJR3hHYTJmN1lOcXE4NmdXdHZhY3A2VGl6LUVQLUZPYXF2R0dTV2hIcmlPMEp2VUFvdjAzRF9uUVluWnZSc2JDVGgyRGYxdw?oc=5)
 
 ---
 

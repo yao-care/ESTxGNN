@@ -40,6 +40,16 @@ Esta página combina las indicaciones predichas por IA para Idelalisib con las �
 
 ## Noticias relacionadas (50)
 
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
 ### [El COFT y el ICAT visibilizan las experiencias de mujeres con cáncer a través de la fotografía - El Globalfarma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUdnZ1dLLTVwZVlNQzl2b3ZMZUNFc3JTMFgzT3ZRekxqbjdNT3dyYlRhcTRLOHNteXQ0ZUdWUnhCTUpkUkQybURkaGtQbkRrUllPTU0tWVVQY2M4V0RSYkhRRGI2ZC0yVGFoeTlnaWNuakVWdGZ3UTFhcndDdXczQWxsdUsya2dCWXY4?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cáncer</span>
@@ -527,16 +537,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzA3V2
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
 
 Fuente: [Murcia Actualidad](https://news.google.com/rss/articles/CBMihgJBVV95cUxQS0FHSjFMbVV1OVJ4Q3R3WEtwVDQ5MG1DcndoRkJBRk80ZFFQaGpmM1R4Nkh6MlFKUVRsWWRrdTQ1eGRFU1NnUERHMVJ0SVhOT1M5RWZuSXEteWhYWTJtaDB2WjQ0VDhCR0kwaVRKMXgyTncxTFZabGJPSm5Sc0VWMUVmWGVLbXQ4MENmY0x1VTczVzlha2dFbHh6WVBPVkg2b0hHUTdmckhLQzFEakcyREdlNDByZjBWWXBlRkdwb0dQZ09VV1E4djhOTFRlQk82Y0ZsWFRiS19JRjlVaU1TMlRHUU9hRGlac08tM2ZCNU1tLXJWSkpzakMzekdHcFZBZlBvR2hB?oc=5)
-
----
-
-### [Cáncer de mama HER2 positivo: una alternativa experimental permite prescindir de la cirugía en pacientes seleccionadas](https://news.google.com/rss/articles/CBMihgJBVV95cUxPZlRUN0VIM25RekZvMVpXejN2YWl0MWJmaktMYy1vNkcxdXJZdWJRcmxESEluZnY5am85d094VXdBUFBkcTc1Q3BVTFIzbEN0UTdZUnhNdWRUOURtQ01vcWVEaGY4N04zVFFGZ044Y09OMVN4aGtIb2w4Rm54ekladmpzUmpmXzdOZl91M25ERVFoNThhdzdPU3BUdjJCTlBDWHRPOGdIN3RfODJ1bW5BcTVCTlBfSWRfSS1xNHduMjZUYUpnb0JrUkc4djdGY1U3WDYtQ3ZVVWhydkZBVWhaNjItVE1hMTU1MXA1WFJlcnBTamItSEFWaDhuVGx2VDhOeXp0NDFn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
-
-Fuente: [Infosalus](https://news.google.com/rss/articles/CBMihgJBVV95cUxPZlRUN0VIM25RekZvMVpXejN2YWl0MWJmaktMYy1vNkcxdXJZdWJRcmxESEluZnY5am85d094VXdBUFBkcTc1Q3BVTFIzbEN0UTdZUnhNdWRUOURtQ01vcWVEaGY4N04zVFFGZ044Y09OMVN4aGtIb2w4Rm54ekladmpzUmpmXzdOZl91M25ERVFoNThhdzdPU3BUdjJCTlBDWHRPOGdIN3RfODJ1bW5BcTVCTlBfSWRfSS1xNHduMjZUYUpnb0JrUkc4djdGY1U3WDYtQ3ZVVWhydkZBVWhaNjItVE1hMTU1MXA1WFJlcnBTamItSEFWaDhuVGx2VDhOeXp0NDFn?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>36 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>39 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (39)
+
+### [Niño de 6 años supera anemia falciforme tras trasplante de médula y celebra la Navidad en el hospital](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTDJSRGQzc2JjcnFqdFJWdndCX242UzNvOWxmZ21CZndGaFRCa0dSVlVLUFZtQzZJZHZSZ1poMDZmY2hqNklYSVF6VHFkX2xaTllhdFByal9KTG5acFRCZ2tJTkY0LXVvQVRfV3c1MGtXS0pvaFFFaUYxWkNaX19hOUEzeWNzb01mSnhxTFpybTJjYV84RENEekd2MDQ5aGNEek5aTHA4RFpZUmRRQnZzYlNzX0xZLTZGR0pNUVFSUXFMcXdmQmtMYTZjaU1GdUllWTJvZ0JURXd0amZEZ2R2Y3d4c3VIeG0yX2s4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTDJSRGQzc2JjcnFqdFJWdndCX242UzNvOWxmZ21CZndGaFRCa0dSVlVLUFZtQzZJZHZSZ1poMDZmY2hqNklYSVF6VHFkX2xaTllhdFByal9KTG5acFRCZ2tJTkY0LXVvQVRfV3c1MGtXS0pvaFFFaUYxWkNaX19hOUEzeWNzb01mSnhxTFpybTJjYV84RENEekd2MDQ5aGNEek5aTHA4RFpZUmRRQnZzYlNzX0xZLTZGR0pNUVFSUXFMcXdmQmtMYTZjaU1GdUllWTJvZ0JURXd0amZEZ2R2Y3d4c3VIeG0yX2s4?oc=5)
+
+---
 
 ### [Fármaco experimental reduce en un 27 % las crisis dolorosas en pacientes con anemia falciforme - Diario de Salud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTY5WXNrMG16enlydXU1eUpXaThFU2RNSmEzcU45blJtMzc2NE9oalZGdWVxbk5Kek5zbnlmcjNCVE9oOVFNSlpReXA3dEJVbXdrM0tRYUg4UmJQeUNXbTUzTTZqUG81RjdJZU1Ha01SMXJkamw1UVNBRmhTWmpYTW5VTHlleTVsOXJ1UmxfRWJIUVBsQ19hOUxZYnRia0dYT0FSemxmY2lkWUxmRlpfV1AyVC1uSVFBV3RyVW80Y1BBNTBTVzhQREZZM1RsNnJNRFpr?oc=5)
 
@@ -51,6 +61,16 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
 
 Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTY5WXNrMG16enlydXU1eUpXaThFU2RNSmEzcU45blJtMzc2NE9oalZGdWVxbk5Kek5zbnlmcjNCVE9oOVFNSlpReXA3dEJVbXdrM0tRYUg4UmJQeUNXbTUzTTZqUG81RjdJZU1Ha01SMXJkamw1UVNBRmhTWmpYTW5VTHlleTVsOXJ1UmxfRWJIUVBsQ19hOUxZYnRia0dYT0FSemxmY2lkWUxmRlpfV1AyVC1uSVFBV3RyVW80Y1BBNTBTVzhQREZZM1RsNnJNRFpr?oc=5)
+
+---
+
+### [El etavopivat de Novo Nordisk muestra mejoras significativas en tratamiento de anemia falciforme](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjU3Y2ZzdWstUmoyQW1HcWNCZUtIOEFzTGZ4S1FrZkwwR0N6NVpDSl9CVGl6MUFFc2NVUFRabm9abHA4bWY1V2ZVTEs3ejlINVdIRFpnOEYzci10ekJfSHJzVi1EUGVzeEZSaG82M0xpWWdlbU9xYUlTREpWQk1hSG4yM0JtMUk4Nlhlc2cxcDM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjU3Y2ZzdWstUmoyQW1HcWNCZUtIOEFzTGZ4S1FrZkwwR0N6NVpDSl9CVGl6MUFFc2NVUFRabm9abHA4bWY1V2ZVTEs3ejlINVdIRFpnOEYzci10ekJfSHJzVi1EUGVzeEZSaG82M0xpWWdlbU9xYUlTREpWQk1hSG4yM0JtMUk4Nlhlc2cxcDM?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE16b0tNQU4ydi1nbm9malhnNTNyc1RCNFpmcURhcEVPWDRKakZCQmhxRG9XUHpUUmozQWxvS1VIRGJoaWpNVzhCWnQtZzBTeElYb3NFSmtGWnAzUzJwQmpzbGpQUVJBMU5ieGEwdU9LUlo3enI4V1NzSA?oc=5)
 
 ---
 
@@ -91,6 +111,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTVyZE
 <span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTB2WHFZU3UzLV9oWHU3aG5rSGZoc3JRUWx6a1IwQWI4eE5SaFNybHNMcE5YbHBIT3dCS2ZPY000dGZwdzNaaVJmbDZaTDVNTTdoRmNOU0N4ME1yUDh4bU83MEt0c0MzbGxVNE50a2F4VXpWeTVhQ1pQaEZDbXd3cjV5T1lwbDI4M243S1RpeWVnbUk?oc=5)
+
+---
+
+### [El recambio de glóbulos rojos reduce eventos agudos en anemia falciforme de alto riesgo](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdVIyOU5OT3EwZVFqazBjOFc4aHlOdWJnV0hQVk1na2FXQmlqbkNnXzhHT3ZKQlotUVRZX3M4SFJCUVQxWGhxT2lHSHYzX3dTWllmY1FESGhuRzhtdGxsRWVUd08wMERoS2pKbWZQSQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdVIyOU5OT3EwZVFqazBjOFc4aHlOdWJnV0hQVk1na2FXQmlqbkNnXzhHT3ZKQlotUVRZX3M4SFJCUVQxWGhxT2lHSHYzX3dTWllmY1FESGhuRzhtdGxsRWVUd08wMERoS2pKbWZQSQ?oc=5)
 
 ---
 

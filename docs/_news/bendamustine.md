@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Bendamustine con las
 
 ## Noticias relacionadas (50)
 
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
 ### [El COFT y el ICAT visibilizan las experiencias de mujeres con cáncer a través de la fotografía - El Globalfarma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUdnZ1dLLTVwZVlNQzl2b3ZMZUNFc3JTMFgzT3ZRekxqbjdNT3dyYlRhcTRLOHNteXQ0ZUdWUnhCTUpkUkQybURkaGtQbkRrUllPTU0tWVVQY2M4V0RSYkhRRGI2ZC0yVGFoeTlnaWNuakVWdGZ3UTFhcndDdXczQWxsdUsya2dCWXY4?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cáncer</span>
@@ -531,16 +541,6 @@ Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzNi
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [Diario AS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNm1OTWJuMEI0dUQyUUtrUmJhaV82akwwLTBlbWRRNXgycmtpWEZ5bTVsOUQwWVZ5WlNfeDhZanZNM193MG5KMnBKWUJhYnVHZ1VkeXMzaFJfU0YwbDc3SDZqdTZjdkRnZVQzTU8xcklFV3VDMFVobjBGWk5pMldmNEZPMFhFWnR4QW9DTXBQSGdBdzVfTjhlTC13d1J0QVF1M192VXpTN2hmODBLZEhTemI2eTZCY0F4R043RUJZWE42SVAtSWJRQlA5SmtpZ3BleUw4QmdmVFh0eGNocE1MOThuQU5ldk9NVWVsS2FKVdIBgwJBVV95cUxQczJQdTRObm1yQVREVFdESEJjMENFd2k3bkNaMTY4eFgwOEktZzR4YW5vYUp4U25yMGJBYVdPX1lRbUhfcjRXaTRiU1V5NVBqc1VYS2hIcFJrRXU0bWNUQ1pxdVN5OVM3ZGhDeGVoRm9GSFFaaGcxRVJnNUNXVENjNlZEYlNEbHFRSXMtU0FwY1BMV3VhY2M0Q2Q3TTRqVG9sNTdNdEVFYmtuZHNVUW0yVE02V0dkdElRdW53NFNDMXNfSHBrQmVJYi1lQmlURllrd2laUXVSMWc2cWFrbEtFdk1SOTZ5M0NrZjdoZldkcGFvUmIwY25KOFVPTGE3RlhSVzFj?oc=5)
-
----
-
-### [La innovación terapéutica avanza en cáncer de mama precoz y leucemia mieloide crónica, pero persisten retos asistenciales](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1); “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
-
-Fuente: [iSanidad](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
 
 ---
 

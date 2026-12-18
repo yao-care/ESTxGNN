@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Artemether. 8 indicaciones predichas."
 permalink: /news/artemether/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Artemether
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Artemether?">
-<strong>Artemether</strong> tiene actualmente <strong>1 noticias</strong> y 8 indicaciones predichas.
+<strong>Artemether</strong> tiene actualmente <strong>2 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Artemether con las �
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Bellvitge participa en el ensayo internacional de un posible nuevo tratamiento oral para el angioedema hereditario - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWU44YnloR2s2MXlMc2ZGYTZ2ZU1SR0tNTlRiOUZkODNWSDBIUjRVLTlxdjdjVElLTVhJWUpmUGhtQUt0YkdPdTlBTDg3WUhrRVpvZWdPdjA4Q3pzeGo3Vllrb3E1LTcxUE5wdi10cHpYcnlwaE42VGRxSzZ0OTNaOGF3WU5DZmtsLWY2SFNhS0VTU0l4QS01OGpjeDBUc212UThjbGFGcTRUQ2ZXLURRZVpSaF9QR0F5a0oyWmJaNXg3RHExLWlIVHp4MU9ZQWVFM05MUEdUd21TWUxSQk9V?oc=5)
+
+2026-12-18 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Relación: “angioedema” → indicación predicha «angioedema» (L5)</span>
+
+Fuente: [IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWU44YnloR2s2MXlMc2ZGYTZ2ZU1SR0tNTlRiOUZkODNWSDBIUjRVLTlxdjdjVElLTVhJWUpmUGhtQUt0YkdPdTlBTDg3WUhrRVpvZWdPdjA4Q3pzeGo3Vllrb3E1LTcxUE5wdi10cHpYcnlwaE42VGRxSzZ0OTNaOGF3WU5DZmtsLWY2SFNhS0VTU0l4QS01OGpjeDBUc212UThjbGFGcTRUQ2ZXLURRZVpSaF9QR0F5a0oyWmJaNXg3RHExLWlIVHp4MU9ZQWVFM05MUEdUd21TWUxSQk9V?oc=5)
+
+---
 
 ### [Donidalorsén, financiado para el tratamiento profiláctico a largo plazo del angioedema hereditario](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWVBN1RqcEJCYlFYcU5kRThSVHlQUWt2QlNORkljOVNydThXdmhxdDFrdHY4d2xzRlZWT0VDdUNvQjJLS1BSM3hUOEZUS21mTUtRd0JlbDB2Z2xnMHlGZ1NhSXhRdnAyallMVm9CcE9yVEpLRExpbEM1MlpER3NfVHc5NXRZanRmb2JiU2pMQU0zcEJVTUJiaE1aTUJ4X2cxUjN5dnZVSThSejJRX3BJUmpBWWtvLVVUenFOdG41VVY?oc=5)
 
