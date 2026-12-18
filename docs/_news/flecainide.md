@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flecainide. 9 indicaciones predichas."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Flecainide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flecainide?">
-<strong>Flecainide</strong> tiene actualmente <strong>41 noticias</strong> y 9 indicaciones predichas.
+<strong>Flecainide</strong> tiene actualmente <strong>42 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Flecainide con las �
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (42)
+
+### [Prevenir un infarto o un ictus: lo que dice la guía americana de 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
+
+---
 
 ### [Fumar y sufrir migrañas triplica el riesgo de accidente cerebrovascular - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVV1Z3RQVHZ6MjIyRE1LY2JIYXJNVVlWa1Q0ZW80MTNoVjZfLVVqenVGQm5xUTBUN2IwMVA2ZFpvcE5sbFluRV9hc2FRQWdRODFqSE92QUI5ZTZxajdpNnljUURjWEtNSEN2YWV0TlJRNE9MXzNmLUZoM1VlbmplRkVnV1RkbWNzbWJjWkNmbmY2QnZ0Uko1QXJRMmJEV3hScjdSZXYtMXhvdS1oam1qZERPZVBLdw?oc=5)
 

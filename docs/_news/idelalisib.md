@@ -230,6 +230,16 @@ Fuente: [Prensa Mercosur](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR
 
 ---
 
+### [La Castrilvestre corre contra el cáncer infantil - Diario Palentino](https://news.google.com/rss/articles/CBMiywFBVV95cUxORVdacWNPdFJGc1JFUkctREtmemhHR25QVmVJZXczYjRHYVRYSFhOREpSdmtJWmtKQVZzUU1EeXBFNTItcDFnMTdiem1ncnZ2WDVvS0JjbUpQYnFlSTlvTU1fSUNCcno5aEkxQ1dYUGhNWFZNVHVsN0V6am9iZjg4X29Dcmh6ZjdhUUNSRUo4d2lRTUs4M1R2ZnlJd1FlSUdWWTZQSXZpU1daZk5FS0gtLUlRdnVaTklEc012X1VfbG9vOXd0WnpYMXNSWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
+
+Fuente: [Diario Palentino](https://news.google.com/rss/articles/CBMiywFBVV95cUxORVdacWNPdFJGc1JFUkctREtmemhHR25QVmVJZXczYjRHYVRYSFhOREpSdmtJWmtKQVZzUU1EeXBFNTItcDFnMTdiem1ncnZ2WDVvS0JjbUpQYnFlSTlvTU1fSUNCcno5aEkxQ1dYUGhNWFZNVHVsN0V6am9iZjg4X29Dcmh6ZjdhUUNSRUo4d2lRTUs4M1R2ZnlJd1FlSUdWWTZQSXZpU1daZk5FS0gtLUlRdnVaTklEc012X1VfbG9vOXd0WnpYMXNSWQ?oc=5)
+
+---
+
 ### [¿Se Puede Detectar Cáncer con una Toma de Sangre? Lo que Aprobó la FDA y sus Límites](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV1VRSTNDNjVaN1RBT1NHbVA3U0xxWVRLNjgwTllJcGtYd2twNG5lSnVUclcyU0c0TEZ6UEplMWk2U3dVZTRNYTNBN3AxcDBPQllYc2V6SmpReEJ0Q1BDZUVWaEhkaldBcXdiYUdhb1lPQ0VuenA1QTZxOUJoUHpreVltRnhRZ2JENk5QUXVpMEhPV3BobUdLMUhCV21uTzJkajEzMTJuQkJiMS1zbXA1ZDJoOA?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cáncer</span>
@@ -527,16 +537,6 @@ Fuente: [Murcia Actualidad](https://news.google.com/rss/articles/CBMihgJBVV95cUx
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
 
 Fuente: [Infosalus](https://news.google.com/rss/articles/CBMihgJBVV95cUxPZlRUN0VIM25RekZvMVpXejN2YWl0MWJmaktMYy1vNkcxdXJZdWJRcmxESEluZnY5am85d094VXdBUFBkcTc1Q3BVTFIzbEN0UTdZUnhNdWRUOURtQ01vcWVEaGY4N04zVFFGZ044Y09OMVN4aGtIb2w4Rm54ekladmpzUmpmXzdOZl91M25ERVFoNThhdzdPU3BUdjJCTlBDWHRPOGdIN3RfODJ1bW5BcTVCTlBfSWRfSS1xNHduMjZUYUpnb0JrUkc4djdGY1U3WDYtQ3ZVVWhydkZBVWhaNjItVE1hMTU1MXA1WFJlcnBTamItSEFWaDhuVGx2VDhOeXp0NDFn?oc=5)
-
----
-
-### [La investigación clínica en cáncer de mama supera los 8.200 ensayos y se orienta hacia terapias dirigidas](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWXN6WHAyZ2E0VklOS1ladUN2MkEzVEt3NC1ELVkyOWRqOUhJb19xUUd6aVpjcm15U0FuUm4xaExjQnlvdEZnOXQyU1hkRHZEaS1kR3pYRFoxb0RXUEh4MzV3U3llS1k0eGxNM1VBSjQ5RGtEcEZ3Y29qQ0ZTcUZPYllacURyMGsxRkRCeGlEdVdNLWFFZXNNb3NiVUNTZWVZZTV3aURsMGlUb294eTRGT2lHZmdSd3RxdDJkdHYzM3dMUEFheVFiMUhHZDlTZE1ULUtDZDFTV1FXdFVRUm1xQmMzNjc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWXN6WHAyZ2E0VklOS1ladUN2MkEzVEt3NC1ELVkyOWRqOUhJb19xUUd6aVpjcm15U0FuUm4xaExjQnlvdEZnOXQyU1hkRHZEaS1kR3pYRFoxb0RXUEh4MzV3U3llS1k0eGxNM1VBSjQ5RGtEcEZ3Y29qQ0ZTcUZPYllacURyMGsxRkRCeGlEdVdNLWFFZXNNb3NiVUNTZWVZZTV3aURsMGlUb294eTRGT2lHZmdSd3RxdDJkdHYzM3dMUEFheVFiMUhHZDlTZE1ULUtDZDFTV1FXdFVRUm1xQmMzNjc?oc=5)
 
 ---
 

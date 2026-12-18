@@ -214,6 +214,16 @@ Fuente: [Diario Las Américas](https://news.google.com/rss/articles/CBMi1wFBVV95
 
 ---
 
+### [La Castrilvestre corre contra el cáncer infantil - Diario Palentino](https://news.google.com/rss/articles/CBMiywFBVV95cUxORVdacWNPdFJGc1JFUkctREtmemhHR25QVmVJZXczYjRHYVRYSFhOREpSdmtJWmtKQVZzUU1EeXBFNTItcDFnMTdiem1ncnZ2WDVvS0JjbUpQYnFlSTlvTU1fSUNCcno5aEkxQ1dYUGhNWFZNVHVsN0V6am9iZjg4X29Dcmh6ZjdhUUNSRUo4d2lRTUs4M1R2ZnlJd1FlSUdWWTZQSXZpU1daZk5FS0gtLUlRdnVaTklEc012X1VfbG9vOXd0WnpYMXNSWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Diario Palentino](https://news.google.com/rss/articles/CBMiywFBVV95cUxORVdacWNPdFJGc1JFUkctREtmemhHR25QVmVJZXczYjRHYVRYSFhOREpSdmtJWmtKQVZzUU1EeXBFNTItcDFnMTdiem1ncnZ2WDVvS0JjbUpQYnFlSTlvTU1fSUNCcno5aEkxQ1dYUGhNWFZNVHVsN0V6am9iZjg4X29Dcmh6ZjdhUUNSRUo4d2lRTUs4M1R2ZnlJd1FlSUdWWTZQSXZpU1daZk5FS0gtLUlRdnVaTklEc012X1VfbG9vOXd0WnpYMXNSWQ?oc=5)
+
+---
+
 ### [¿Se Puede Detectar Cáncer con una Toma de Sangre? Lo que Aprobó la FDA y sus Límites](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV1VRSTNDNjVaN1RBT1NHbVA3U0xxWVRLNjgwTllJcGtYd2twNG5lSnVUclcyU0c0TEZ6UEplMWk2U3dVZTRNYTNBN3AxcDBPQllYc2V6SmpReEJ0Q1BDZUVWaEhkaldBcXdiYUdhb1lPQ0VuenA1QTZxOUJoUHpreVltRnhRZ2JENk5QUXVpMEhPV3BobUdLMUhCV21uTzJkajEzMTJuQkJiMS1zbXA1ZDJoOA?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cáncer</span>
@@ -531,16 +541,6 @@ Fuente: [Diario AS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNm1OTWJ
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1); “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
-
----
-
-### [Dra. Calvo: «Tenemos nuevos fármacos contra el cáncer gástrico que hace años eran impensables»](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHVZakx4UkFuUTlYYnNzY1JrLXZ5clBUV3phSGR6Q0ZqVXZIOGNYbGVVOTNQYklRWDZzNFNpWHFKN2tkdVdmY01aNmFUWkxmY2RfQy1Jb25zYXlYX2I0Q3p6c3pabmFvU291Z3Z3aWhCTngyXzFsaTFlVTlETnhyV2V3Y0swXzhXSDZ4NTB0WVNKSnY2TlJOUmZORHppMGRSR3k3TXU4Sl9Vd3M2SXJxZ2xJakNYTFNOUE1QcEJwYmxOMEZFU0cxQ2FSQUl1RkVTejltTnBR0gHbAUFVX3lxTE9ucXBtZlNlN0t0cHBDbmpTVUNqNHhoNi1HbDR3WDZxcF9OTVNiZXdfMmsyWVFpSTlDS1d0NnJWOW5rNTdpRFZaaVlHa19kWFRoSXVhSlE3T0lzdkxNdGpSOXlWVmk2OVotb0hyMndONVpRMjJFdmJmdk5FRmlmQkdjV29xWnhYR19IdUZDTkx5NGRCRlRNcWlLOGRBd3RsTmtyNWtBci1vdm80T1FXd0UzNGY0ZzRnYjJsdTczVWFzMkpRbWhPdUE4bzY2TnNUSnZOSjI2aUtMQnBtZw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHVZakx4UkFuUTlYYnNzY1JrLXZ5clBUV3phSGR6Q0ZqVXZIOGNYbGVVOTNQYklRWDZzNFNpWHFKN2tkdVdmY01aNmFUWkxmY2RfQy1Jb25zYXlYX2I0Q3p6c3pabmFvU291Z3Z3aWhCTngyXzFsaTFlVTlETnhyV2V3Y0swXzhXSDZ4NTB0WVNKSnY2TlJOUmZORHppMGRSR3k3TXU4Sl9Vd3M2SXJxZ2xJakNYTFNOUE1QcEJwYmxOMEZFU0cxQ2FSQUl1RkVTejltTnBR0gHbAUFVX3lxTE9ucXBtZlNlN0t0cHBDbmpTVUNqNHhoNi1HbDR3WDZxcF9OTVNiZXdfMmsyWVFpSTlDS1d0NnJWOW5rNTdpRFZaaVlHa19kWFRoSXVhSlE3T0lzdkxNdGpSOXlWVmk2OVotb0hyMndONVpRMjJFdmJmdk5FRmlmQkdjV29xWnhYR19IdUZDTkx5NGRCRlRNcWlLOGRBd3RsTmtyNWtBci1vdm80T1FXd0UzNGY0ZzRnYjJsdTczVWFzMkpRbWhPdUE4bzY2TnNUSnZOSjI2aUtMQnBtZw?oc=5)
 
 ---
 

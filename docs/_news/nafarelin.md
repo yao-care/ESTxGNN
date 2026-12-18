@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nafarelin. 9 indicaciones predichas."
 permalink: /news/nafarelin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Nafarelin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nafarelin?">
-<strong>Nafarelin</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Nafarelin</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Nafarelin con las ú
 <li>Hipertricosis universal congénita tipo Ambras (Ambras type hypertrichosis universalis congenita)</li>
 <li>Síndrome malformativo con componente odontal y/o periodontal (malformation syndrome with odontal and/or periodontal component)</li>
 <li>Hipertricosis (hypertrichosis (disease))</li>
-<li>pelvic organ prolapse</li>
+<li class="indication-matched">pelvic organ prolapse<span class="indication-tag">📰 prolapso de órganos pélvicos</span></li>
 <li>syndrome with a Dandy-Walker malformation as major feature</li>
 <li>physiological sexual disorder</li>
 <li>female genital tuberculosis</li>
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Nafarelin con las ú
 <p><a href="{{ '/drugs/nafarelin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Dominio de las técnicas quirúrgicas laparoscópicas para el tratamiento del prolapso de órganos pélvicos.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2poeDNmY19sdDJ5NlhyX1dwak5VSmJsUndDYVBOR2pXcXJxSjY4SkhrRldIZ25iTU1UNTZCblFPMWNaeUhrZ0IyRXZnTVBqSkowRGdUTmk4MUFBWmkwQUN3QjI1d2pFanJ5WjhCcEVCWkh4YWdyU083Tm9CQmw1RW1IaFhqM1dJUlIw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">prolapso de órganos pélvicos</span>
+
+<span class="news-basis">Relación: “prolapso de órganos pélvicos” → indicación predicha «pelvic organ prolapse» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2poeDNmY19sdDJ5NlhyX1dwak5VSmJsUndDYVBOR2pXcXJxSjY4SkhrRldIZ25iTU1UNTZCblFPMWNaeUhrZ0IyRXZnTVBqSkowRGdUTmk4MUFBWmkwQUN3QjI1d2pFanJ5WjhCcEVCWkh4YWdyU083Tm9CQmw1RW1IaFhqM1dJUlIw?oc=5)
+
+---
 
 ### [Viviendo con hipertricosis, el "síndrome de hombre lobo" que afecta a una sola familia mexicana](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
 

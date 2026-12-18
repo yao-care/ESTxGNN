@@ -1373,12 +1373,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Noticias sobre Dronedarone",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/stroke/",
-      "title": "Noticias sobre accidente cerebrovascular (stroke)",
-      "count": 41
+      "title": "Noticias sobre ictus (stroke)",
+      "count": 42
     }
   ],
   "/drugs/droperidol/": [
@@ -1733,12 +1733,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Noticias sobre Flecainide",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/stroke/",
-      "title": "Noticias sobre accidente cerebrovascular (stroke)",
-      "count": 41
+      "title": "Noticias sobre ictus (stroke)",
+      "count": 42
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -2953,6 +2953,11 @@
     {
       "url": "/news/nafarelin/",
       "title": "Noticias sobre Nafarelin",
+      "count": 2
+    },
+    {
+      "url": "/news/pelvic-organ-prolapse/",
+      "title": "Noticias sobre prolapso de órganos pélvicos (pelvic organ prolapse)",
       "count": 1
     },
     {
@@ -2965,12 +2970,12 @@
     {
       "url": "/news/naftidrofuryl/",
       "title": "Noticias sobre Naftidrofuryl",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/stroke/",
-      "title": "Noticias sobre accidente cerebrovascular (stroke)",
-      "count": 41
+      "title": "Noticias sobre ictus (stroke)",
+      "count": 42
     }
   ],
   "/drugs/naphazoline/": [
