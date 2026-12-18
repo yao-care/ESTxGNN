@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad coronaria (coronary artery disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad coronaria (coronary artery disease). 3 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad coronaria (coronary artery disease). 4 noticias, 2 medicamentos relacionados."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre enfermedad coronaria (coronary artery disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad coronaria (coronary artery disease)?">
-<strong>enfermedad coronaria (coronary artery disease)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
+<strong>enfermedad coronaria (coronary artery disease)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad coronaria�
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Cómo ayuda el TAC coronario a detectar la enfermedad coronaria y prevenir el infarto](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0pFRDY0VFNXT2l0RXRicmdPVjlMUGJWNFlSeUZiTnhXRktUR0lpV1Jway1pVUtvVVV1T1R5UG9HTG16ZDd3MGtrOHQ1UHNub1A4RmRKZmFVdXptNGxkV1Byc2Z4UzE2TVZYejZjMC05QnRiYlI0UU1YYjZmeXZGM2VDMndxekF1VXo2MkFjaEpMclRjOXNoOTUta2JZYUdqRGtmMG9JdGxPd29QOHc?oc=5)
+
+2026-12-17
+
+Fuente: [Quirónsalud](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0pFRDY0VFNXT2l0RXRicmdPVjlMUGJWNFlSeUZiTnhXRktUR0lpV1Jway1pVUtvVVV1T1R5UG9HTG16ZDd3MGtrOHQ1UHNub1A4RmRKZmFVdXptNGxkV1Byc2Z4UzE2TVZYejZjMC05QnRiYlI0UU1YYjZmeXZGM2VDMndxekF1VXo2MkFjaEpMclRjOXNoOTUta2JZYUdqRGtmMG9JdGxPd29QOHc?oc=5)
+
+---
 
 ### [José Ramón Rumoroso, cardiólogo, sobre cómo el riesgo de infarto aumenta un 37% en Nochebuena: "afecta especialmente a pacientes mayores de 75 años y a pacientes de una enfermedad coronaria previa"](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQV0pqUDF4ZDF2d0NwZnhERU1fN2xhTGJQLXdGcW1XTDl2aUNESXF6Tk5NT1JXNnc3T3p5bWdwOGpac1d5VWQ1dFdIQXNYZXJwN1JtTzVNOEhfTFZzeVF2Z3VQRGZIT2VQUTlfNEZuQ1pKMlY5NWx6LWE0TnRfcmF1MmwyYURBX2VFbElYYkNpSHQwVGhmWl82OUlLTVdWb0J3dHEycXFWQms5eGNHZ1RseGZkeUdFRS1rSGFhR1ZrZjlLOFo2MnpyZWNKc0NUbnR4V3lXU0NRSjRETDRtVEN0TVZTRlgwOGVaWHdWRVZ1a1Jqa3ZMeGlRdU5ZLVJYS2JGWU9sUmY5eC0xRGwzQjA1dFZEald4bGt0YUgtQ0tSUlNvOUNpeFJvUDVvS3RQUkFqalNMWkVyRE82WE1Qd2NtdndZYkVKUE10U3FUdlROUVNUTm_SAdgCQVVfeXFMTk91TjYxWmthSGU4clhoRjZwcV9Ea05Lb1o1ZkMtTVEtOHhmbWtteGhpZFFtZ294bllNb3ExZVhwcVpaaVlyWXB6TV9oMjBNUTVtOTF4X1pTXzBmbTNoTUc5LWdKUkdGaGpOZFhtdmhJSjhJWVJUSzBhMWkwUnhFZ0tCbFhSS1RyYTFNRlJxY3E0X2FJYmFnTXpoa0dTUzd6V21RRkU2eVlaM3J0d3FvX3FZbHdzYkh6bjF4U3lkZERhLUJ4UEtYMGM5cm44V05qZHdFSTVUdllfd1VnYm1UQkp5UVZoTFlqelpieXMzSHRFa1ZiRWZpekNFaEU3YkkwdlgxMENHcndFUVV0clJaMGJKc21QelJoSzI2WEh0eEpNRk8zX3hTNTJ2OEdtSXQwVG9VQUk5QkJMdTZnbmFkSWE4dW1hbXhCejY2VG9qd1gzcVhMUVFqNVk?oc=5)
 

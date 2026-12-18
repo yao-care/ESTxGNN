@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Terazosin. 10 indicaciones predichas."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Terazosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Terazosin?">
-<strong>Terazosin</strong> tiene actualmente <strong>34 noticias</strong> y 10 indicaciones predichas.
+<strong>Terazosin</strong> tiene actualmente <strong>35 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (34)
+## Noticias relacionadas (35)
+
+### [Estiman que en Argentina, unos 4,3 millones de habitantes padecen migraña](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVhROWRjX195dllFcWYzZzBoSThzRjhoeHBraDh0M3hIY1JSbDhRa3l3RVBUUUV5RF82YTlVZ0hsTk9MaUFJS0lUREVieXdPWlZpTWpJSXNiRmI1cFpsWVVycEM5c2R1M2xWbEIyN3pSa0JjdkdiSkxBNE1rTHpoWUVTTW5SdFFweUFwVFNGd1FZNDhOcmZoM290Qkk1MGhIQk9QaXZRUHd0QllJeEHSAbMBQVVfeXFMTmVjWXVETTBhN2V0RkJ5UER2M1hfaU1ub3pTb3JJSTBSc0J4c2I5T2JPdGFTTXBOSnNpRFlYendKeUdxOXJhZzVsNTZ3bXhKYUxYcVpHNTlsNm1BR2ZsZlVnSmdzRldXSGd2cFlNYnNQYXdRdVg1VmNUUDhOTkRjeGNvaG5td2MtdEdnaDN2eW8xSEoxS0JHY1BVamQwbVJ3M0JDSlZCVHBuV1ZLcm1jdXh3SkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [puntal.com.ar](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVhROWRjX195dllFcWYzZzBoSThzRjhoeHBraDh0M3hIY1JSbDhRa3l3RVBUUUV5RF82YTlVZ0hsTk9MaUFJS0lUREVieXdPWlZpTWpJSXNiRmI1cFpsWVVycEM5c2R1M2xWbEIyN3pSa0JjdkdiSkxBNE1rTHpoWUVTTW5SdFFweUFwVFNGd1FZNDhOcmZoM290Qkk1MGhIQk9QaXZRUHd0QllJeEHSAbMBQVVfeXFMTmVjWXVETTBhN2V0RkJ5UER2M1hfaU1ub3pTb3JJSTBSc0J4c2I5T2JPdGFTTXBOSnNpRFlYendKeUdxOXJhZzVsNTZ3bXhKYUxYcVpHNTlsNm1BR2ZsZlVnSmdzRldXSGd2cFlNYnNQYXdRdVg1VmNUUDhOTkRjeGNvaG5td2MtdEdnaDN2eW8xSEoxS0JHY1BVamQwbVJ3M0JDSlZCVHBuV1ZLcm1jdXh3SkE?oc=5)
+
+---
 
 ### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
 

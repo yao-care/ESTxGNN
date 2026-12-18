@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>34 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>36 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (34)
+## Noticias relacionadas (36)
+
+### [Fármaco experimental reduce en un 27 % las crisis dolorosas en pacientes con anemia falciforme - Diario de Salud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTY5WXNrMG16enlydXU1eUpXaThFU2RNSmEzcU45blJtMzc2NE9oalZGdWVxbk5Kek5zbnlmcjNCVE9oOVFNSlpReXA3dEJVbXdrM0tRYUg4UmJQeUNXbTUzTTZqUG81RjdJZU1Ha01SMXJkamw1UVNBRmhTWmpYTW5VTHlleTVsOXJ1UmxfRWJIUVBsQ19hOUxZYnRia0dYT0FSemxmY2lkWUxmRlpfV1AyVC1uSVFBV3RyVW80Y1BBNTBTVzhQREZZM1RsNnJNRFpr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTY5WXNrMG16enlydXU1eUpXaThFU2RNSmEzcU45blJtMzc2NE9oalZGdWVxbk5Kek5zbnlmcjNCVE9oOVFNSlpReXA3dEJVbXdrM0tRYUg4UmJQeUNXbTUzTTZqUG81RjdJZU1Ha01SMXJkamw1UVNBRmhTWmpYTW5VTHlleTVsOXJ1UmxfRWJIUVBsQ19hOUxZYnRia0dYT0FSemxmY2lkWUxmRlpfV1AyVC1uSVFBV3RyVW80Y1BBNTBTVzhQREZZM1RsNnJNRFpr?oc=5)
+
+---
+
+### [Éxito clínico de fase 3 para el etavopivat de Novo en la drepanocitosis - MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnZ1TzFYZFVFRzJlNkxDS3NPNDlFRXhHaGRxT3pIY2xrelB2d0VqNExNeEYtMG9QUDRDUUdTTW1wVTJBemVtT3Y3MC1hNlpwN1VYdTExejFybncwYXI3NWJxbFJJczhlS1EzenZWSVI4TlhQODNpZXA3d0RIRzNDV3ZDODZGUExBNVdUanEwaF84YVZDNkd5dTVsN1lWeE95RmlOb1g5RVVfYTlzbDNvZXpZM29aeDQ2ZjJkZjZpazJySEtJRFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">drepanocitosis</span>
+
+<span class="news-basis">Relación: “drepanocitosis” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnZ1TzFYZFVFRzJlNkxDS3NPNDlFRXhHaGRxT3pIY2xrelB2d0VqNExNeEYtMG9QUDRDUUdTTW1wVTJBemVtT3Y3MC1hNlpwN1VYdTExejFybncwYXI3NWJxbFJJczhlS1EzenZWSVI4TlhQODNpZXA3d0RIRzNDV3ZDODZGUExBNVdUanEwaF84YVZDNkd5dTVsN1lWeE95RmlOb1g5RVVfYTlzbDNvZXpZM29aeDQ2ZjJkZjZpazJySEtJRFE?oc=5)
+
+---
 
 ### [Tome medidas proactivas para prevenir y proteger a los niños de la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEVvN0x0ellqV0I1U1FnNEZtNU10MkJRQ3BwVHJ2UkVlZVlWUTlnVW5RbjZDeWRYYXpydllpd1hfZE5kbVY3bE5yYkJ4LWtNQ3dHQ01iVmRpVnVTRmJpSy15N2t6dTRhOEhNWEFHUGIyTmRGV0pGRG5fUFQ3RWQzc1NGekhGYkxYakN5dHBabWtyVWFsMFc3eDFWalZoY1U?oc=5)
 

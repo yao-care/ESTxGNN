@@ -1,7 +1,1689 @@
 {
-  "generated": "2026-12-17T20:42:33.692151+00:00",
-  "count": 840,
+  "generated": "2026-12-18T00:49:45.346915+00:00",
+  "count": 857,
   "news": [
+    {
+      "id": "ebee759b96e6",
+      "title": "Oficial y confirmado: Sanidad Sanidad alerta de 6 meses de desabastecimiento para uno de los tratamientos más utilizados en hipertensión - El Economista",
+      "published": "2026-12-17T20:51:45+00:00",
+      "sources": [
+        {
+          "name": "El Economista",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPaC1zbUJJVndQTmhPcXFCUUI1RE5fbXVfejlveVFUZTJlUEFKSzFzQTUzR0VlSW56LXJoNHFmTXoyZk5WU2pxLV9xVUVvUGFsa3hjU1BRTmVEeVFOSUJwLXZoMXJKLWhFZkNSODJjYVc5cGd4MmJGNWw1T1RsckZCVXZKTHZaYkpiTC1HUlczUnNqNGZOYVhlRjBmSjN0aVRQczgxNjJZZmtJaWZOMEZud0p4eHVubWhrTkNXUFBORFRwZC1kMjhOMDZRWklKMTZMUF8wc20ydTJNOEdMQ0NuS2FDUUo0bm55ZDFkSnE5Ulcwckk3SHRabTh5RGhWTGlyaUpVQmh5MGFjb2dEVnZVVmQxeHFpNGRicC1tbHg4SWk4S1A0SElrNjdrSnBhY3lfVmtiajAzeEdpTS1vcjBoVVBHSXRfZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1440b7a5cb47",
+      "title": "Dolor de cabeza e hinchazón: ¿qué tienen que ver con la histamina? - La Tercera",
+      "published": "2026-12-17T19:18:33+00:00",
+      "sources": [
+        {
+          "name": "La Tercera",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWJyRlM4ODJpcXdYcmNFODdUOWNWVHFVSk82NTRBZzBnN01KemhMVGdPc3JvcHFoS0ExTzhzODloMkc2b3E4ZFFoNE93TXVzS2N6X09GNm5yZGM0amlSX3Jyak81YkZuN2VFX0MwN2Z0TmZicW5ESTFXMC12ZnhnTGJrOVBpbWNxc1pjX1NrVGJCLWR6OW90N19pQnJ0Qi15VU1SXy1Ea9IByAFBVV95cUxQYjUtS1VDdDFIV3RBZ2syOWtUdURhU2llMlF2NmVnYjhwNHNiZXNwRFdQaElGMkFpMHFxX0hPLUdnX0NQQkptYTBBWVU0RlA2eTk4N3ZrWlV3cnJUM0tTdktZRmVQUS16bU13N2V1OHNHVE5OU0FXYWYyWllkejdkSXo1LUZfOGJiaE9lc0VZOERERmlWODBKOXlKcWJDbjdLX1NZa3NTbG9DYWdyS0d2V0V6ckpqQm1sdkVOZ04tQksxUHZFV0RXcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "tramazoline",
+              "name": "Tramazoline",
+              "url": "/drugs/tramazoline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6b852570050",
+      "title": "Pierde 75.000 euros en una enfermedad de Lyme que en realidad no tenía: \"Me han estafado\" - Antena 3",
+      "published": "2026-12-17T17:14:56+00:00",
+      "sources": [
+        {
+          "name": "Antena 3",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkkzcXA5ZUNWb0dONjZwcnRIQUR6M0ItOWVBMDdJZ0JmTENLRXM0T1JLR0xSNTFtNjRuSC0zdUI4Z1VKN0dBVmI5OWhpWXhwbUFmTXRMdmJGT3lzODFKMVdsZjlULUhnZkJvUTlyeE52VWZoN3U5RjU1aFhKUVpjMFl1a2tfVHZWMVM1V2tuUUFqeW1pU05zV3dmazJId1FtVUM4V21YM1hralJTelZZWjF1dFctempOaGRiRW8xZ1ZpM0RmSmVUbnhfMW9Ma2ZwWUl4SXFRVENuN0x6RGFMeTdQbW9FZi02c2Zz0gHrAUFVX3lxTE9aMEJ2R294bzV5dlYyZy1MMEFoWXVYcTNsNjNZUEFMSDNNNVBZTDFjeWlJUDFJeTdPNUZINW56TEdqSE5tTVdvMGwtZW1aVFhYM0hWbUhzMkRhdzQ4UnRWMmtjeXI4c29EdjVvOUpYLXk3RW5pU1VDRVBmVFBiT2VPWVJHSjRJVERyUFFGcTFJeC12Tlh4ZHdXb0VXZ3NPdUduNkpnOHkzdk9VQk9mNHpwMk54TUU0aUZUbF9CVTBTWTMyeldLd1hUQUR2aWZYMHF3eTl6aERhWjNVbGdwanE4MXRlRHRjUHE2eGM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "enfermedad de Lyme",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b90788f83e3",
+      "title": "El COFT y el ICAT visibilizan las experiencias de mujeres con cáncer a través de la fotografía - El Globalfarma",
+      "published": "2026-12-17T16:13:27+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUdnZ1dLLTVwZVlNQzl2b3ZMZUNFc3JTMFgzT3ZRekxqbjdNT3dyYlRhcTRLOHNteXQ0ZUdWUnhCTUpkUkQybURkaGtQbkRrUllPTU0tWVVQY2M4V0RSYkhRRGI2ZC0yVGFoeTlnaWNuakVWdGZ3UTFhcndDdXczQWxsdUsya2dCWXY4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db3338401a24",
+      "title": "Mestalla, el gran dolor de cabeza del Espanyol en los últimos años",
+      "published": "2026-12-17T15:41:03+00:00",
+      "sources": [
+        {
+          "name": "Betsuites",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hT0g1R0IyYUVNNDdFTWZvQjMyYlpCOEI0bElXRC1aam9aa2luc2VlcFdjOFR0a0hQb2g2UHdma1VJaG54ZUtJVnhNclQ1a1J2c0traGF3azhfVHRSTm1MWFNTTHRZYjZ2N3dBa0tKT2xXRi1xcVJKalI3eEo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "tramazoline",
+              "name": "Tramazoline",
+              "url": "/drugs/tramazoline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "240a8862f2d9",
+      "title": "«No hay manera de ponerse de acuerdo en tener dolor de cabeza a 3 kilómetros a la redonda» - Argentar Noticias",
+      "published": "2026-12-17T15:04:48+00:00",
+      "sources": [
+        {
+          "name": "Argentar Noticias",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWxmXzl1VlBIX0R5V0U1ZzhNS25EZDFwU2NDUm9aaXczVmk1LTFVNFFsMGVWT2hkQklGdHRJSC1Zc3NmOTlsWGktYVFySUJWc3ZROExWdmFFbzh3MHBRcXptZGhjZDdxaFJzMnFlelJlRGxwbEZxazY1dWFBUkdmbWx0T0pWOW1pNjY5YTY5NF9fWFFLYVIycW5yUDN2bWRJSXNOZi1TclEyLTN1ZVVGNkFsMkVQQ08zU3N5THFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "tramazoline",
+              "name": "Tramazoline",
+              "url": "/drugs/tramazoline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f04d7b501e85",
+      "title": "Alertan por mayor depresión durante fiestas decembrinas - Hora Cero Web",
+      "published": "2026-12-17T14:33:51+00:00",
+      "sources": [
+        {
+          "name": "Hora Cero Web",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hV0d3N1FlWlFJRC1PcjAwUUs0OVJSYWJzV05fd3RTNVhkVjUwdGwyWVhtQ2pSR1JnNllPR3lwUlYtS0l0VFIyNEtkMVpWWGlZOERSQ1lHM1ZEVkRZUU84M1hNUVFNZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a10aa6edec64",
+      "title": "EDITORIAL. Tránsito: llega el verano y las motocicletas son un dolor de cabeza - Diario de Las Varillas",
+      "published": "2026-12-17T14:32:49+00:00",
+      "sources": [
+        {
+          "name": "Diario de Las Varillas",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXVhcmxob0FxUDVKc0pZTFgxUFZNcURJbWtZdUxwX243WDNwOXdkRXBaQXdwZ2pRcVRhb3BZNE5NdFd6enY5MVBKdU1YX3U4ZlFfbF90Wks3QUV0cEg1U1RFczBBQ2VPZ0RRNTI5YUUzTzRxY0RqN054Y2FOX3J4YnZ2VG5nWm9ncTRUb2haM0xWVmdSRVBDcE9ZTk1leG9XeE5qTG5DYzk3c29OSGFmODJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "tramazoline",
+              "name": "Tramazoline",
+              "url": "/drugs/tramazoline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5c9c3ff5aee",
+      "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”",
+      "published": "2026-12-17T13:56:47+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "brotizolam",
+              "name": "Brotizolam",
+              "url": "/drugs/brotizolam/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff4090baf470",
+      "title": "Estiman que en Argentina, unos 4,3 millones de habitantes padecen migraña",
+      "published": "2026-12-17T12:53:00+00:00",
+      "sources": [
+        {
+          "name": "puntal.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVhROWRjX195dllFcWYzZzBoSThzRjhoeHBraDh0M3hIY1JSbDhRa3l3RVBUUUV5RF82YTlVZ0hsTk9MaUFJS0lUREVieXdPWlZpTWpJSXNiRmI1cFpsWVVycEM5c2R1M2xWbEIyN3pSa0JjdkdiSkxBNE1rTHpoWUVTTW5SdFFweUFwVFNGd1FZNDhOcmZoM290Qkk1MGhIQk9QaXZRUHd0QllJeEHSAbMBQVVfeXFMTmVjWXVETTBhN2V0RkJ5UER2M1hfaU1ub3pTb3JJSTBSc0J4c2I5T2JPdGFTTXBOSnNpRFlYendKeUdxOXJhZzVsNTZ3bXhKYUxYcVpHNTlsNm1BR2ZsZlVnSmdzRldXSGd2cFlNYnNQYXdRdVg1VmNUUDhOTkRjeGNvaG5td2MtdEdnaDN2eW8xSEoxS0JHY1BVamQwbVJ3M0JDSlZCVHBuV1ZLcm1jdXh3SkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migraña",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1395e540377a",
+      "title": "Dean Huijsen, un nuevo dolor de cabeza para José Mourinho en Real Madrid - FOX Deportes",
+      "published": "2026-12-17T11:01:24+00:00",
+      "sources": [
+        {
+          "name": "FOX Deportes",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWTJVajBRaXI0WEtfMWRzTGkwOHRHcnNKa0ZYWE9LWm05c0dJZTZMLVI1MDctZXl0MGhXMmJPNmt4eDVQamlWY3I1a0lEc3QzeWthTVFjRHJaSEQxc19MdG9tU2N2bWs0RkF4UDJmWmNkS3JpMXhjRG1vNkdfcE9CV1BKR1pSNzdTNDZla2xuUkZuaFdtYWU1cWtacTRSMGFyMS1TZ0E1dy1PUGcxRklTSl8wZTNsN3Vm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "tramazoline",
+              "name": "Tramazoline",
+              "url": "/drugs/tramazoline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71a4b074d9f4",
+      "title": "Sanidad anuncia casi seis meses de desabastecimiento para uno de los fármacos más usados en la hipertensión",
+      "published": "2026-12-17T07:06:00+00:00",
+      "sources": [
+        {
+          "name": "Xataka",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0NUWDdIcGJyZFB1MTBXalNQQl94QzZHSU1kVmJ6eUpYaUlVMnVHSlBTdFB2NW51bTVmOGRQQm5aV0N1RHJvSG91QWhuODgzcUZpZWV5VDQwR2ZGU3FFVHR4eGR3QzBnYlN2X1ZQaXYzQzZBZ2ZkLXVlNjF1bVFMemRBdm5GeWJtZFpGOC1TbTFGbjQtWHhJQW1YOTh2TTdVaURZWGJtQ3k3U3VzTG1OUmFLQVNjSEtHdG1JMDV6Z2NMWWZsbnfSAcsBQVVfeXFMTVRDa2JjdEtIWE41LVNwWU1hbExuQzhpVWZnX2I3VmdnWU1QbVpPLVVZNno4ZGtsbW51c2tSY3VUZEphaHIwVG9zY0NYbVdLZnpETmhmcmROWHJlY3JoWjA1MkRIUFhWNDNreWNBMEk1Y2JKVGd1NzdFNXZZOTF3ZHR1d0dPVHZqOTFuTEd3S0FvdEhvQ1cydTVCc19oNGhrdUR1cWs2amQzRjJPMmt1Q2pQRlN6MVkxWm1Fc0s4UTkxZmRvWGgwb1ltV1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b27bc379781d",
+      "title": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial - 20 Minutos",
+      "published": "2026-12-17T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODkxSS1wbGV6Mzh1bWhlZnFIclRmRl9UdXA0Q3FLbWNhTXFLLTZZcHd2enV6YkdBSE5Kd0k2b3BfSkU0VktvcGhfOGpJYlhSaEJhaEMxWXN2X2ZfNVhyMzlMOFpadTA5cWR5MXVlemtCMFFSZFRpTTh2Zng1NHBKelF5UkIxSVExWnJOS01mX0ZScjhCd2lwdjkySTNEajhhVVl6cVVCRVJHRnAxYnRTU1lVOFM5RFo1aFdJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
+    {
+      "id": "36aa73a33f52",
+      "title": "Cómo ayuda el TAC coronario a detectar la enfermedad coronaria y prevenir el infarto",
+      "published": "2026-12-17T01:54:43+00:00",
+      "sources": [
+        {
+          "name": "Quirónsalud",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0pFRDY0VFNXT2l0RXRicmdPVjlMUGJWNFlSeUZiTnhXRktUR0lpV1Jway1pVUtvVVV1T1R5UG9HTG16ZDd3MGtrOHQ1UHNub1A4RmRKZmFVdXptNGxkV1Byc2Z4UzE2TVZYejZjMC05QnRiYlI0UU1YYjZmeXZGM2VDMndxekF1VXo2MkFjaEpMclRjOXNoOTUta2JZYUdqRGtmMG9JdGxPd29QOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "enfermedad coronaria",
+          "related_drugs": [
+            {
+              "slug": "ebastine",
+              "name": "Ebastine",
+              "url": "/drugs/ebastine/"
+            },
+            {
+              "slug": "vinpocetine",
+              "name": "Vinpocetine",
+              "url": "/drugs/vinpocetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a29284313876",
+      "title": "Fármaco experimental reduce en un 27 % las crisis dolorosas en pacientes con anemia falciforme - Diario de Salud",
+      "published": "2026-12-16T22:46:00+00:00",
+      "sources": [
+        {
+          "name": "Diario de Salud",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTY5WXNrMG16enlydXU1eUpXaThFU2RNSmEzcU45blJtMzc2NE9oalZGdWVxbk5Kek5zbnlmcjNCVE9oOVFNSlpReXA3dEJVbXdrM0tRYUg4UmJQeUNXbTUzTTZqUG81RjdJZU1Ha01SMXJkamw1UVNBRmhTWmpYTW5VTHlleTVsOXJ1UmxfRWJIUVBsQ19hOUxZYnRia0dYT0FSemxmY2lkWUxmRlpfV1AyVC1uSVFBV3RyVW80Y1BBNTBTVzhQREZZM1RsNnJNRFpr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "anemia falciforme",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab4402ea6608",
+      "title": "El latarcibart de Incyte muestra una reducción sostenida de los sangrados en la enfermedad de von Willebrand, según Bank of America - MarketScreener España",
+      "published": "2026-12-16T16:13:19+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener España",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR0Q3M0pWWmc4ZnZzeVJMZHdZckFJY0d6QVhYRzF3WEg3QVhFOFRXdG1TTHZiakt6ZXN2Nm1VeEZKdTJKWGtoQ2Q2REJ2TlNwS0txWU1uTDZIYmhXekYwTWxRNHRFWDdremg2ZFBpZXJSVkhnZlZqSUpHRHNEUGRDcUg5U1N5UkRsTVM5UDRQRFAtNTExVFctSC1YbVRSNHltSWlZVnJiRE1ObzdzSGVETkE4eS05TDJTX0M0dnd4MTJiY180STA4MFFBRVE5cmtkRGgzV25OS0FZd1BTVF9OaVhac052WHpZX1RIMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hereditary von willebrand disease",
+          "keyword": "enfermedad de von Willebrand",
+          "related_drugs": [
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eef6362f4a35",
+      "title": "La enfermedad de Lyme podría dejar una huella duradera en el sistema inmunitario: qué descubrieron científicos de Tufts en ratones",
+      "published": "2026-12-16T08:29:02+00:00",
+      "sources": [
+        {
+          "name": "Clarin.com",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUndJdGZFbks1Mm53SnZOS25pMEdDSFJ1RFNvSGpmbFJzUkRqaWFRVjQwUUdpODFpbUhydDZtUTM3bDBiOG5JcF9oclpCX0JJMW5fR19OMktOLU9KRzZadm5Dejh5UXZKYnFGNm9xYWFpVWsyckRWSDJOa2VZanVkM1pVeDlOWDdwLUFYanE2cEp1WnZXdnZrVEdNR282bldzcndZUGlra2ZXNWpTbUl1YXpSSENMTWVzVEdNVUpNUjhScVZjeTU1YzN0aXdSY3FmYlkxOG9PeE1icHlNTTV5ay11b3RxaEl6akFMeFU3UFA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "enfermedad de Lyme",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a400aea1e6f0",
+      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
+      "published": "2026-12-16T02:50:25+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd70adbaff2a",
+      "title": "Éxito clínico de fase 3 para el etavopivat de Novo en la drepanocitosis - MarketScreener España",
+      "published": "2026-12-15T13:50:30+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener España",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnZ1TzFYZFVFRzJlNkxDS3NPNDlFRXhHaGRxT3pIY2xrelB2d0VqNExNeEYtMG9QUDRDUUdTTW1wVTJBemVtT3Y3MC1hNlpwN1VYdTExejFybncwYXI3NWJxbFJJczhlS1EzenZWSVI4TlhQODNpZXA3d0RIRzNDV3ZDODZGUExBNVdUanEwaF84YVZDNkd5dTVsN1lWeE95RmlOb1g5RVVfYTlzbDNvZXpZM29aeDQ2ZjJkZjZpazJySEtJRFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "drepanocitosis",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc946ba5b13c",
+      "title": "Sanidad se dota de un plan frente a nuevos apagones - Diario Sanitario",
+      "published": "2026-12-15T13:12:38+00:00",
+      "sources": [
+        {
+          "name": "Diario Sanitario",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12amFTXzU3SkNGajlrZUF2cF9wdXNDbnpfMVRNRWxCVk56TlFQQzMzTlpraHhCalF0ZHJDVEVxQ1pWNWRTaU44bElScTNVUVp2enFtcC1sU3BTRFoyX1FJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "396ec6c7598a",
+      "title": "Etiqueta: Hemofilia - Correo del Orinoco",
+      "published": "2026-12-15T12:24:26+00:00",
+      "sources": [
+        {
+          "name": "Correo del Orinoco",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYXJINS11a1ptSlJZekYyS0xUTll2U2ttV3RsS3IycHlLYlo3dnBKZnNXelA5Z1lkbWpBREx5MXJUNDhpLWVqcllnaE4xWXB6WkRsdUozTVpHNzZIN2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            },
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "672e8d613d7a",
+      "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón - El Globalfarma",
+      "published": "2026-12-15T10:13:27+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cf67f0fd0d5",
+      "title": "Sanidad publica un plan de contingencia ante episodios de falta de suministros esenciales como el del apagón de 2025",
+      "published": "2026-12-15T09:57:06+00:00",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUI2MDBYVS1IejNUaUNtaTRWWmlEYXk2dVpRdDNTcDVObTNBM19BQ1VnUG5pUi05dDU2TVhzbHR4WTJoRTVad1BUT2NYaEpndXNGeGNQZHJYUGRLTlhDQnNLTzJtQ3pmOEIxTzNnSWZocnJ0bkpYTFpncmhlVWE2emMtSXJfQXJsMWxEblBGNDE1TEU4V0pOTmpjMkxWRTA5Yk5IOC1FekFSbEVmWUMzYkhXTXVNaGhEUU1XcnIwWmVRSV9YbUFSbk9KaEJxWVItLWNPZWdwOGNSTGtibnVuR2pVWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9fd588cc2098",
+      "title": "Incyte presenta en la ASH nuevos datos sobre INCA033989 en trombocitemia esencial y mielofibrosis y sobre latarcibart en la enfermedad de von Willebrand - MarketScreener España",
+      "published": "2026-12-15T08:20:08+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener España",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN2FDN3VWUUxLQkRZNG9sc2ZVVHJTdFc3OFByajVpM255U1hIUU00M1JEV0xYcE9jU2p3TWVfc2J2endzWkxmRzAzcmthQ1JaVVBKajcyVk5ySW1PZWJUZkRPWUJWYVlwSlJFYzhjT1VieGJBRExjZ3NTTDdHbFFYcjBueWNXZ09VY2NIM2l2aEtuS0FMbHJDWWN4QktYTUJDdnk1U1lBYVZPV29PcXZyYTkxMV8xT3RKbi1JLS1tbkZDaTQ5LTliOGdkanh5Y0xETVlqYzlMTU00ZlhiN2xleXRPVHJDZTV0NHRZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hereditary von willebrand disease",
+          "keyword": "enfermedad de von Willebrand",
+          "related_drugs": [
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88f74ed843c6",
+      "title": "Nueva técnica de imagen para predecir arritmias en la miocardiopatía dilatada",
+      "published": "2026-12-14T23:01:00+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2hnWTk3UW8wdm9qdjlRRHhPVFU3Z05OcXJGZ2djeVVNOVNxcm05R0t3RHhXVWFNa3J1RHZmMWQzZmdxQ2daelZhWmVDS0I3RGpkUjVJOWF5WUg5OW13dGEwWHY4WDBBSmVJd3I4RlJBNzBIX1VTWHQzaVY2NWkyZ3V5RVo5VnlqZGhKcEM3ZTNtNDRjdFlLWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4aaba524ec7c",
+      "title": "Los 9 estudios científicos que marcaron 2026: de un análisis de sangre para anticipar el Alzheimer a nuevas opciones para tratar la depresión",
+      "published": "2026-12-14T13:27:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOdFRIcXN0NG1YQXN1ZXBaWWFNa3huTkdHblRmdEFod1Q1aVAxYnpock9BcHdqLVZhVktwSE5YVE9vMVNVYnNNUHhLRmozT0RzSUlEc193Ulo5N2V6VGtkZGFobjI1SXpPR1hlTlNNU0JBWTdnUGxlQmlLdjVHRzhyTDVnZFo0TzdnYWpCekRzOE5POFA4azdWY3hETV80TjZlMlA4OFFwVHNzaDRLOGJFanYxbHVaNGtNNkcxUk9XT1ZtLXlwc3ZIcEYwZzZzeWVfNFFsWmR5QTR5ZGFCVDdZUzBtNHJYU2ZyVm0wVXBfVjdBc2ZaVlRWSmZEY19hajY3eVBPenZRS003SVBvdU15TFNfeml1YmFrMVHSAbQCQVVfeXFMTmQ4MEY5UUFQdjRwUVpnR1BzRDhMV3IxLVFVUTF3ZG01dWRWd2FONF85U3RDZWQxdDZCWURsY2kzdjg5WHdFRWdsUXBMMlA3dXBNYWRKWjdqOHY3Y1JtOUJCendYTEVRNWtyRjBJMXFTX1VmSHhSbUpIQ3NIc2RGZmpoWkpwU002NTBRdkZqQkRoOEo1TmhieV90czdWbVRWRkJFdURSYmJOcGV4T3hMVEJ2TkVLWkJucmhrSTBqUHNCb0tpWUY0T0l1WkFyS1VDTXRsZXplQ1ZjeFJyWmpoc013RmdnREtIZHprZGs3aDR6N045MUtzNXRiV1gybjhrMGRHSERVdFZidVJRS0FvQmN5TURMdzdEVndZTjRIVGMwNVV6TEdYQlA3SmY1dVpDMWFOdDE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresión",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5838af714f26",
+      "title": "Resumen semanal: Plan de adquisición de Insmed y revisión del gasto en I+D",
+      "published": "2026-12-14T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QUFZjcWhobzFrdzctMDlmNUlZVGRNa1QtR0NtVk9xZWRNY1BUNGdOV3VyN0VTemlNZ05RX3d6ZGt1NzdScDJVOFlqYVc2a2xhYkhibWZva2x3dDF6cVE3dFprVEtLZFhxc2gyVg?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxeWV5UWx4bzlVYThyNU1rV3ZlZ3I3SVEwRlZoN2ZnU2xkQlNCd00yTmpBU2stckhFdHNTMEhxMW40Mkl4N0ZvM0d2OEpYT05XbjhpQ216SGZuRE9XVHRXMUNiRjFMek9Kbk9WeEJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3252d372b6e",
+      "title": "José Ramón Rumoroso, cardiólogo, sobre cómo el riesgo de infarto aumenta un 37% en Nochebuena: \"afecta especialmente a pacientes mayores de 75 años y a pacientes de una enfermedad coronaria previa\"",
+      "published": "2026-12-13T17:42:01+00:00",
+      "sources": [
+        {
+          "name": "COPE",
+          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQV0pqUDF4ZDF2d0NwZnhERU1fN2xhTGJQLXdGcW1XTDl2aUNESXF6Tk5NT1JXNnc3T3p5bWdwOGpac1d5VWQ1dFdIQXNYZXJwN1JtTzVNOEhfTFZzeVF2Z3VQRGZIT2VQUTlfNEZuQ1pKMlY5NWx6LWE0TnRfcmF1MmwyYURBX2VFbElYYkNpSHQwVGhmWl82OUlLTVdWb0J3dHEycXFWQms5eGNHZ1RseGZkeUdFRS1rSGFhR1ZrZjlLOFo2MnpyZWNKc0NUbnR4V3lXU0NRSjRETDRtVEN0TVZTRlgwOGVaWHdWRVZ1a1Jqa3ZMeGlRdU5ZLVJYS2JGWU9sUmY5eC0xRGwzQjA1dFZEald4bGt0YUgtQ0tSUlNvOUNpeFJvUDVvS3RQUkFqalNMWkVyRE82WE1Qd2NtdndZYkVKUE10U3FUdlROUVNUTm_SAdgCQVVfeXFMTk91TjYxWmthSGU4clhoRjZwcV9Ea05Lb1o1ZkMtTVEtOHhmbWtteGhpZFFtZ294bllNb3ExZVhwcVpaaVlyWXB6TV9oMjBNUTVtOTF4X1pTXzBmbTNoTUc5LWdKUkdGaGpOZFhtdmhJSjhJWVJUSzBhMWkwUnhFZ0tCbFhSS1RyYTFNRlJxY3E0X2FJYmFnTXpoa0dTUzd6V21RRkU2eVlaM3J0d3FvX3FZbHdzYkh6bjF4U3lkZERhLUJ4UEtYMGM5cm44V05qZHdFSTVUdllfd1VnYm1UQkp5UVZoTFlqelpieXMzSHRFa1ZiRWZpekNFaEU3YkkwdlgxMENHcndFUVV0clJaMGJKc21QelJoSzI2WEh0eEpNRk8zX3hTNTJ2OEdtSXQwVG9VQUk5QkJMdTZnbmFkSWE4dW1hbXhCejY2VG9qd1gzcVhMUVFqNVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "enfermedad coronaria",
+          "related_drugs": [
+            {
+              "slug": "ebastine",
+              "name": "Ebastine",
+              "url": "/drugs/ebastine/"
+            },
+            {
+              "slug": "vinpocetine",
+              "name": "Vinpocetine",
+              "url": "/drugs/vinpocetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b73f0fbb363",
+      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
+      "published": "2026-12-12T14:51:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "488b31210d4f",
+      "title": "Greter Pérez Orta, dermatóloga: “Detectar la alopecia en sus primeras fases es clave para poner un tratamiento precoz y evitar la progresión”",
+      "published": "2026-12-12T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vozpopuli",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ec4f20d08ba",
+      "title": "Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Noticias de Navarra",
+      "published": "2026-12-11T18:01:06+00:00",
+      "sources": [
+        {
+          "name": "Noticias de Navarra",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Síndrome de piernas inquietas",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "oxcarbazepine",
+              "name": "Oxcarbazepine",
+              "url": "/drugs/oxcarbazepine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "brotizolam",
+              "name": "Brotizolam",
+              "url": "/drugs/brotizolam/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "16293f71165d",
       "title": "Estudiantes de Celaya crean copiloto con inteligencia artificial para apoyar a jóvenes con TDAH",
@@ -282,29 +1964,6 @@
       ]
     },
     {
-      "id": "24093c46aac2",
-      "title": "Sanidad anuncia 6 meses de desabastecimiento para uno de los tratamientos más usados en hipertensión - Xataka Ciencia",
-      "published": "2026-12-17T07:06:00+00:00",
-      "sources": [
-        {
-          "name": "Xataka Ciencia",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZF9aTDJsT0Jxa1luMUtpOXFZdko4VV8zRWxsRnB6bl9sNDZzX3JHSy0yaVBqZWxEYXhkWERQd0kzMVYxanlyNGZpTWdmbmh0Vk1VcGpsTGNGTE5NRDBQczNVLW1waGhUX1NqRmxCZFI0TEhwQW12bXpFU09fdkJhbFAyMjNWdlVfZHJxdlVrLTNCSXQyajVmT2V6SG5qRWZzVDFKWG5faUpST0tqSzMybEpUcmQxVXphNGNN0gHAAUFVX3lxTE1kdUJXVE9Lay1rSlVYbGo2TnhkSVhKZkl1UjRNWl9BWno1ZWx4ZWJhS1RId0tILVhXZmtwak10akh6V2ZkVFM2VkZWeVdUYnMxMDNnSDU4VWZvVUZqbEhqek9zRUxHT2FxMU5JR0pxVjBCOHpfdzM2azI3WEpicXlnVFhpNlhSbURVTVgzbUxJR2ZuT0dJdVpDRU8wVGJjaTd2YTBNQlRteF9JLWNaOExkdFRNSHk1djhRSFdGUWFKMQ?oc=5"
-        },
-        {
-          "name": "Xataka",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0NUWDdIcGJyZFB1MTBXalNQQl94QzZHSU1kVmJ6eUpYaUlVMnVHSlBTdFB2NW51bTVmOGRQQm5aV0N1RHJvSG91QWhuODgzcUZpZWV5VDQwR2ZGU3FFVHR4eGR3QzBnYlN2X1ZQaXYzQzZBZ2ZkLXVlNjF1bVFMemRBdm5GeWJtZFpGOC1TbTFGbjQtWHhJQW1YOTh2TTdVaURZWGJtQ3k3U3VzTG1OUmFLQVNjSEtHdG1JMDV6Z2NMWWZsbnfSAcsBQVVfeXFMTVRDa2JjdEtIWE41LVNwWU1hbExuQzhpVWZnX2I3VmdnWU1QbVpPLVVZNno4ZGtsbW51c2tSY3VUZEphaHIwVG9zY0NYbVdLZnpETmhmcmROWHJlY3JoWjA1MkRIUFhWNDNreWNBMEk1Y2JKVGd1NzdFNXZZOTF3ZHR1d0dPVHZqOTFuTEd3S0FvdEhvQ1cydTVCc19oNGhrdUR1cWs2amQzRjJPMmt1Q2pQRlN6MVkxWm1Fc0s4UTkxZmRvWGgwb1ltV1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "0590f58bcc25",
       "title": "Oficial y confirmado: Sanidad Sanidad alerta de 6 meses de desabastecimiento para uno de los tratamientos más utilizados en hipertensión - El Economista",
       "published": "2026-12-17T14:52:35+00:00",
@@ -320,41 +1979,6 @@
           "name": "hypertension",
           "keyword": "hipertensión",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "d5c9c3ff5aee",
-      "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”",
-      "published": "2026-12-17T13:56:47+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "brotizolam",
-              "name": "Brotizolam",
-              "url": "/drugs/brotizolam/"
-            },
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
         }
       ]
     },
@@ -855,26 +2479,6 @@
               "url": "/drugs/solriamfetol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "b27bc379781d",
-      "title": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial - 20 Minutos",
-      "published": "2026-12-17T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "20 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODkxSS1wbGV6Mzh1bWhlZnFIclRmRl9UdXA0Q3FLbWNhTXFLLTZZcHd2enV6YkdBSE5Kd0k2b3BfSkU0VktvcGhfOGpJYlhSaEJhaEMxWXN2X2ZfNVhyMzlMOFpadTA5cWR5MXVlemtCMFFSZFRpTTh2Zng1NHBKelF5UkIxSVExWnJOS01mX0ZScjhCd2lwdjkySTNEajhhVVl6cVVCRVJHRnAxYnRTU1lVOFM5RFo1aFdJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "minoxidil",
-          "name": "Minoxidil",
-          "slug": "minoxidil",
-          "url": "/drugs/minoxidil/"
         }
       ]
     },
@@ -1656,61 +3260,6 @@
       ]
     },
     {
-      "id": "bc946ba5b13c",
-      "title": "Sanidad se dota de un plan frente a nuevos apagones - Diario Sanitario",
-      "published": "2026-12-15T13:12:38+00:00",
-      "sources": [
-        {
-          "name": "Diario Sanitario",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12amFTXzU3SkNGajlrZUF2cF9wdXNDbnpfMVRNRWxCVk56TlFQQzMzTlpraHhCalF0ZHJDVEVxQ1pWNWRTaU44bElScTNVUVp2enFtcC1sU3BTRFoyX1FJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f18ab1d221ce",
       "title": "La Facultad de Medicina presenta el proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas - Canal UGR",
       "published": "2026-12-15T11:55:00+00:00",
@@ -1829,116 +3378,6 @@
               "slug": "urofollitropin",
               "name": "Urofollitropin",
               "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "672e8d613d7a",
-      "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón - El Globalfarma",
-      "published": "2026-12-15T10:13:27+00:00",
-      "sources": [
-        {
-          "name": "El Globalfarma",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0cf67f0fd0d5",
-      "title": "Sanidad publica un plan de contingencia ante episodios de falta de suministros esenciales como el del apagón de 2025",
-      "published": "2026-12-15T09:57:06+00:00",
-      "sources": [
-        {
-          "name": "Infosalus",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUI2MDBYVS1IejNUaUNtaTRWWmlEYXk2dVpRdDNTcDVObTNBM19BQ1VnUG5pUi05dDU2TVhzbHR4WTJoRTVad1BUT2NYaEpndXNGeGNQZHJYUGRLTlhDQnNLTzJtQ3pmOEIxTzNnSWZocnJ0bkpYTFpncmhlVWE2emMtSXJfQXJsMWxEblBGNDE1TEU4V0pOTmpjMkxWRTA5Yk5IOC1FekFSbEVmWUMzYkhXTXVNaGhEUU1XcnIwWmVRSV9YbUFSbk9KaEJxWVItLWNPZWdwOGNSTGtibnVuR2pVWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
             }
           ]
         }
@@ -2084,25 +3523,6 @@
           "type": "indication",
           "name": "depression",
           "keyword": "depresión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3b73f0fbb363",
-      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
-      "published": "2026-12-12T14:51:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
           "related_drugs": []
         }
       ]
@@ -2278,88 +3698,6 @@
         }
       ],
       "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "brotizolam",
-              "name": "Brotizolam",
-              "url": "/drugs/brotizolam/"
-            },
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6ec4f20d08ba",
-      "title": "Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Noticias de Navarra",
-      "published": "2026-12-11T18:01:06+00:00",
-      "sources": [
-        {
-          "name": "Noticias de Navarra",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Síndrome de piernas inquietas",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "guanfacine",
-              "name": "Guanfacine",
-              "url": "/drugs/guanfacine/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "oxcarbazepine",
-              "name": "Oxcarbazepine",
-              "url": "/drugs/oxcarbazepine/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        },
         {
           "type": "indication",
           "name": "anxiety",
@@ -3262,61 +4600,6 @@
               "slug": "selegiline",
               "name": "Selegiline",
               "url": "/drugs/selegiline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a400aea1e6f0",
-      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
-      "published": "2026-12-16T02:50:25+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
             }
           ]
         }
@@ -12163,31 +13446,6 @@
       ]
     },
     {
-      "id": "9fd588cc2098",
-      "title": "Incyte presenta en la ASH nuevos datos sobre INCA033989 en trombocitemia esencial y mielofibrosis y sobre latarcibart en la enfermedad de von Willebrand - MarketScreener España",
-      "published": "2026-12-15T08:20:08+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener España",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN2FDN3VWUUxLQkRZNG9sc2ZVVHJTdFc3OFByajVpM255U1hIUU00M1JEV0xYcE9jU2p3TWVfc2J2endzWkxmRzAzcmthQ1JaVVBKajcyVk5ySW1PZWJUZkRPWUJWYVlwSlJFYzhjT1VieGJBRExjZ3NTTDdHbFFYcjBueWNXZ09VY2NIM2l2aEtuS0FMbHJDWWN4QktYTUJDdnk1U1lBYVZPV29PcXZyYTkxMV8xT3RKbi1JLS1tbkZDaTQ5LTliOGdkanh5Y0xETVlqYzlMTU00ZlhiN2xleXRPVHJDZTV0NHRZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hereditary von willebrand disease",
-          "keyword": "enfermedad de von Willebrand",
-          "related_drugs": [
-            {
-              "slug": "hemin",
-              "name": "Hemin",
-              "url": "/drugs/hemin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c8fe26ea0771",
       "title": "Tome medidas proactivas para prevenir y proteger a los niños de la enfermedad meningocócica.",
       "published": "2026-12-15T07:25:40+00:00",
@@ -12438,120 +13696,6 @@
           "name": "asthma",
           "keyword": "asma",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4aaba524ec7c",
-      "title": "Los 9 estudios científicos que marcaron 2026: de un análisis de sangre para anticipar el Alzheimer a nuevas opciones para tratar la depresión",
-      "published": "2026-12-14T13:27:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOdFRIcXN0NG1YQXN1ZXBaWWFNa3huTkdHblRmdEFod1Q1aVAxYnpock9BcHdqLVZhVktwSE5YVE9vMVNVYnNNUHhLRmozT0RzSUlEc193Ulo5N2V6VGtkZGFobjI1SXpPR1hlTlNNU0JBWTdnUGxlQmlLdjVHRzhyTDVnZFo0TzdnYWpCekRzOE5POFA4azdWY3hETV80TjZlMlA4OFFwVHNzaDRLOGJFanYxbHVaNGtNNkcxUk9XT1ZtLXlwc3ZIcEYwZzZzeWVfNFFsWmR5QTR5ZGFCVDdZUzBtNHJYU2ZyVm0wVXBfVjdBc2ZaVlRWSmZEY19hajY3eVBPenZRS003SVBvdU15TFNfeml1YmFrMVHSAbQCQVVfeXFMTmQ4MEY5UUFQdjRwUVpnR1BzRDhMV3IxLVFVUTF3ZG01dWRWd2FONF85U3RDZWQxdDZCWURsY2kzdjg5WHdFRWdsUXBMMlA3dXBNYWRKWjdqOHY3Y1JtOUJCendYTEVRNWtyRjBJMXFTX1VmSHhSbUpIQ3NIc2RGZmpoWkpwU002NTBRdkZqQkRoOEo1TmhieV90czdWbVRWRkJFdURSYmJOcGV4T3hMVEJ2TkVLWkJucmhrSTBqUHNCb0tpWUY0T0l1WkFyS1VDTXRsZXplQ1ZjeFJyWmpoc013RmdnREtIZHprZGs3aDR6N045MUtzNXRiV1gybjhrMGRHSERVdFZidVJRS0FvQmN5TURMdzdEVndZTjRIVGMwNVV6TEdYQlA3SmY1dVpDMWFOdDE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depresión",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "alzheimer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5838af714f26",
-      "title": "Resumen semanal: Plan de adquisición de Insmed y revisión del gasto en I+D",
-      "published": "2026-12-14T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QUFZjcWhobzFrdzctMDlmNUlZVGRNa1QtR0NtVk9xZWRNY1BUNGdOV3VyN0VTemlNZ05RX3d6ZGt1NzdScDJVOFlqYVc2a2xhYkhibWZva2x3dDF6cVE3dFprVEtLZFhxc2gyVg?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxeWV5UWx4bzlVYThyNU1rV3ZlZ3I3SVEwRlZoN2ZnU2xkQlNCd00yTmpBU2stckhFdHNTMEhxMW40Mkl4N0ZvM0d2OEpYT05XbjhpQ216SGZuRE9XVHRXMUNiRjFMek9Kbk9WeEJ3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a3252d372b6e",
-      "title": "José Ramón Rumoroso, cardiólogo, sobre cómo el riesgo de infarto aumenta un 37% en Nochebuena: \"afecta especialmente a pacientes mayores de 75 años y a pacientes de una enfermedad coronaria previa\"",
-      "published": "2026-12-13T17:42:01+00:00",
-      "sources": [
-        {
-          "name": "COPE",
-          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQV0pqUDF4ZDF2d0NwZnhERU1fN2xhTGJQLXdGcW1XTDl2aUNESXF6Tk5NT1JXNnc3T3p5bWdwOGpac1d5VWQ1dFdIQXNYZXJwN1JtTzVNOEhfTFZzeVF2Z3VQRGZIT2VQUTlfNEZuQ1pKMlY5NWx6LWE0TnRfcmF1MmwyYURBX2VFbElYYkNpSHQwVGhmWl82OUlLTVdWb0J3dHEycXFWQms5eGNHZ1RseGZkeUdFRS1rSGFhR1ZrZjlLOFo2MnpyZWNKc0NUbnR4V3lXU0NRSjRETDRtVEN0TVZTRlgwOGVaWHdWRVZ1a1Jqa3ZMeGlRdU5ZLVJYS2JGWU9sUmY5eC0xRGwzQjA1dFZEald4bGt0YUgtQ0tSUlNvOUNpeFJvUDVvS3RQUkFqalNMWkVyRE82WE1Qd2NtdndZYkVKUE10U3FUdlROUVNUTm_SAdgCQVVfeXFMTk91TjYxWmthSGU4clhoRjZwcV9Ea05Lb1o1ZkMtTVEtOHhmbWtteGhpZFFtZ294bllNb3ExZVhwcVpaaVlyWXB6TV9oMjBNUTVtOTF4X1pTXzBmbTNoTUc5LWdKUkdGaGpOZFhtdmhJSjhJWVJUSzBhMWkwUnhFZ0tCbFhSS1RyYTFNRlJxY3E0X2FJYmFnTXpoa0dTUzd6V21RRkU2eVlaM3J0d3FvX3FZbHdzYkh6bjF4U3lkZERhLUJ4UEtYMGM5cm44V05qZHdFSTVUdllfd1VnYm1UQkp5UVZoTFlqelpieXMzSHRFa1ZiRWZpekNFaEU3YkkwdlgxMENHcndFUVV0clJaMGJKc21QelJoSzI2WEh0eEpNRk8zX3hTNTJ2OEdtSXQwVG9VQUk5QkJMdTZnbmFkSWE4dW1hbXhCejY2VG9qd1gzcVhMUVFqNVk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "enfermedad coronaria",
-          "related_drugs": [
-            {
-              "slug": "ebastine",
-              "name": "Ebastine",
-              "url": "/drugs/ebastine/"
-            },
-            {
-              "slug": "vinpocetine",
-              "name": "Vinpocetine",
-              "url": "/drugs/vinpocetine/"
-            }
-          ]
         }
       ]
     },
@@ -26565,86 +27709,6 @@
           "name": "diabetes mellitus",
           "keyword": "diabetes",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "488b31210d4f",
-      "title": "Greter Pérez Orta, dermatóloga: “Detectar la alopecia en sus primeras fases es clave para poner un tratamiento precoz y evitar la progresión”",
-      "published": "2026-12-12T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vozpopuli",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            }
-          ]
         }
       ]
     },

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bendamustine. 10 indicaciones predichas."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Bendamustine
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Bendamustine con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El COFT y el ICAT visibilizan las experiencias de mujeres con cáncer a través de la fotografía - El Globalfarma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUdnZ1dLLTVwZVlNQzl2b3ZMZUNFc3JTMFgzT3ZRekxqbjdNT3dyYlRhcTRLOHNteXQ0ZUdWUnhCTUpkUkQybURkaGtQbkRrUllPTU0tWVVQY2M4V0RSYkhRRGI2ZC0yVGFoeTlnaWNuakVWdGZ3UTFhcndDdXczQWxsdUsya2dCWXY4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUdnZ1dLLTVwZVlNQzl2b3ZMZUNFc3JTMFgzT3ZRekxqbjdNT3dyYlRhcTRLOHNteXQ0ZUdWUnhCTUpkUkQybURkaGtQbkRrUllPTU0tWVVQY2M4V0RSYkhRRGI2ZC0yVGFoeTlnaWNuakVWdGZ3UTFhcndDdXczQWxsdUsya2dCWXY4?oc=5)
+
+---
 
 ### [El Teto Medina reapareció en televisión y reveló cómo cambió su vida tras el diagnóstico de cáncer - Net tv | Aire Fresco](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMmZBRXptaTRqeDR1enZ6SDRfcHB3cjZ0amY5UV9rWE1hOVlmX3NWb2drRkphVHkyMWR4Tm9kMTc0TkhXWFJDdXFLaUt0M0NhYURmamlfUFpNejdFdUswbHV6N256T2JSa1FoN0hrQXRLVHVJNGhpbWI1QTlpaGppenF3ejBobGpnTll5QkxJcGQ0YkQ1MzAtU0tRdmRGQVp6U3NKMUwzaHBZOThHVXIxeXBQbVJNbndrTVNjcW11cnJuTUhIMDYzbTIwMy1heVo1V0J2MGdZVFE3NFdNVXZwR1pwd2l0NHViVkU0eFNsRy0zTEE?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [iSanidad](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdq
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHVZakx4UkFuUTlYYnNzY1JrLXZ5clBUV3phSGR6Q0ZqVXZIOGNYbGVVOTNQYklRWDZzNFNpWHFKN2tkdVdmY01aNmFUWkxmY2RfQy1Jb25zYXlYX2I0Q3p6c3pabmFvU291Z3Z3aWhCTngyXzFsaTFlVTlETnhyV2V3Y0swXzhXSDZ4NTB0WVNKSnY2TlJOUmZORHppMGRSR3k3TXU4Sl9Vd3M2SXJxZ2xJakNYTFNOUE1QcEJwYmxOMEZFU0cxQ2FSQUl1RkVTejltTnBR0gHbAUFVX3lxTE9ucXBtZlNlN0t0cHBDbmpTVUNqNHhoNi1HbDR3WDZxcF9OTVNiZXdfMmsyWVFpSTlDS1d0NnJWOW5rNTdpRFZaaVlHa19kWFRoSXVhSlE3T0lzdkxNdGpSOXlWVmk2OVotb0hyMndONVpRMjJFdmJmdk5FRmlmQkdjV29xWnhYR19IdUZDTkx5NGRCRlRNcWlLOGRBd3RsTmtyNWtBci1vdm80T1FXd0UzNGY0ZzRnYjJsdTczVWFzMkpRbWhPdUE4bzY2TnNUSnZOSjI2aUtMQnBtZw?oc=5)
-
----
-
-### [BeOne: los resultados del estudio de fase 3 MANGROVE sobre BRUKINSA muestran una supervivencia libre de progresión sin precedentes en pacientes con linfoma de células del manto sin tratamiento previo - Yahoo Finanzas](https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1lwbFdEQ2dWaWFRUkQ3d294eGw2aTNIZzNULVY4NkdhcEd6eGhoa0poaktlSmJiX1Nrd1dYOERySUlPMVJiQjFoYnEtMWo1TDU2c0doNnpBc3VjVTcxaFFyLXJZSkl6QU9oMnlTYVJlQlJYQjFSV2pGRzFfcWN5YTlXaVd2N3ZmdG9PY3JYV192dw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">Linfoma de células del manto</span>
-
-<span class="news-basis">Relación: “Linfoma de células del manto” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Yahoo Finanzas](https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1lwbFdEQ2dWaWFRUkQ3d294eGw2aTNIZzNULVY4NkdhcEd6eGhoa0poaktlSmJiX1Nrd1dYOERySUlPMVJiQjFoYnEtMWo1TDU2c0doNnpBc3VjVTcxaFFyLXJZSkl6QU9oMnlTYVJlQlJYQjFSV2pGRzFfcWN5YTlXaVd2N3ZmdG9PY3JYV192dw?oc=5)
 
 ---
 

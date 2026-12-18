@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemofilia (hemophilia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemofilia (hemophilia). 6 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre hemofilia (hemophilia). 7 noticias, 3 medicamentos relacionados."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre hemofilia (hemophilia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemofilia (hemophilia)?">
-<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>6 noticias</strong> y 3 medicamentos relacionados.
+<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>7 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «hemofilia» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Etiqueta: Hemofilia - Correo del Orinoco](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYXJINS11a1ptSlJZekYyS0xUTll2U2ttV3RsS3IycHlLYlo3dnBKZnNXelA5Z1lkbWpBREx5MXJUNDhpLWVqcllnaE4xWXB6WkRsdUozTVpHNzZIN2c?oc=5)
+
+2026-12-15
+
+Fuente: [Correo del Orinoco](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYXJINS11a1ptSlJZekYyS0xUTll2U2ttV3RsS3IycHlLYlo3dnBKZnNXelA5Z1lkbWpBREx5MXJUNDhpLWVqcllnaE4xWXB6WkRsdUozTVpHNzZIN2c?oc=5)
+
+---
 
 ### [La hemofilia necesita atención oportuna, no espera](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXcxREc3ekNhLVMwNVBMSE5rNjhEemdGUkdsRTFYZy1BSlpiUWFfN0h1c2xHOVRORUU0Z1h3emRIR3lxYVZWQXV6dDRXTHVST1BIa2loQWFENjE5QU1feGJSb0VfUGYweHl5NmxSa3dUQjV5dUI0bTdTMm44UHVuc2NtQkdwZDMzdnduTnFLYVNBWmRMc0J4TTNycTh6cm9pM3VDSw?oc=5)
 

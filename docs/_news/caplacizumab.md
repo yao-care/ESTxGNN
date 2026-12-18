@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Caplacizumab. 9 indicaciones predichas."
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Caplacizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Caplacizumab?">
-<strong>Caplacizumab</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Caplacizumab</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Caplacizumab con las
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Etiqueta: Hemofilia - Correo del Orinoco](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYXJINS11a1ptSlJZekYyS0xUTll2U2ttV3RsS3IycHlLYlo3dnBKZnNXelA5Z1lkbWpBREx5MXJUNDhpLWVqcllnaE4xWXB6WkRsdUozTVpHNzZIN2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [Correo del Orinoco](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYXJINS11a1ptSlJZekYyS0xUTll2U2ttV3RsS3IycHlLYlo3dnBKZnNXelA5Z1lkbWpBREx5MXJUNDhpLWVqcllnaE4xWXB6WkRsdUozTVpHNzZIN2c?oc=5)
+
+---
 
 ### [La hemofilia necesita atención oportuna, no espera](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXcxREc3ekNhLVMwNVBMSE5rNjhEemdGUkdsRTFYZy1BSlpiUWFfN0h1c2xHOVRORUU0Z1h3emRIR3lxYVZWQXV6dDRXTHVST1BIa2loQWFENjE5QU1feGJSb0VfUGYweHl5NmxSa3dUQjV5dUI0bTdTMm44UHVuc2NtQkdwZDMzdnduTnFLYVNBWmRMc0J4TTNycTh6cm9pM3VDSw?oc=5)
 

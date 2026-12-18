@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Hemin. 10 indicaciones predichas."
 permalink: /news/hemin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Hemin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hemin?">
-<strong>Hemin</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
+<strong>Hemin</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Hemin con las últim
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (9)
+
+### [El latarcibart de Incyte muestra una reducción sostenida de los sangrados en la enfermedad de von Willebrand, según Bank of America - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR0Q3M0pWWmc4ZnZzeVJMZHdZckFJY0d6QVhYRzF3WEg3QVhFOFRXdG1TTHZiakt6ZXN2Nm1VeEZKdTJKWGtoQ2Q2REJ2TlNwS0txWU1uTDZIYmhXekYwTWxRNHRFWDdremg2ZFBpZXJSVkhnZlZqSUpHRHNEUGRDcUg5U1N5UkRsTVM5UDRQRFAtNTExVFctSC1YbVRSNHltSWlZVnJiRE1ObzdzSGVETkE4eS05TDJTX0M0dnd4MTJiY180STA4MFFBRVE5cmtkRGgzV25OS0FZd1BTVF9OaVhac052WHpZX1RIMg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">enfermedad de von Willebrand</span>
+
+<span class="news-basis">Relación: “enfermedad de von Willebrand” → indicación predicha «hereditary von Willebrand disease» (L5)</span>
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR0Q3M0pWWmc4ZnZzeVJMZHdZckFJY0d6QVhYRzF3WEg3QVhFOFRXdG1TTHZiakt6ZXN2Nm1VeEZKdTJKWGtoQ2Q2REJ2TlNwS0txWU1uTDZIYmhXekYwTWxRNHRFWDdremg2ZFBpZXJSVkhnZlZqSUpHRHNEUGRDcUg5U1N5UkRsTVM5UDRQRFAtNTExVFctSC1YbVRSNHltSWlZVnJiRE1ObzdzSGVETkE4eS05TDJTX0M0dnd4MTJiY180STA4MFFBRVE5cmtkRGgzV25OS0FZd1BTVF9OaVhac052WHpZX1RIMg?oc=5)
+
+---
+
+### [Etiqueta: Hemofilia - Correo del Orinoco](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYXJINS11a1ptSlJZekYyS0xUTll2U2ttV3RsS3IycHlLYlo3dnBKZnNXelA5Z1lkbWpBREx5MXJUNDhpLWVqcllnaE4xWXB6WkRsdUozTVpHNzZIN2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [Correo del Orinoco](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYXJINS11a1ptSlJZekYyS0xUTll2U2ttV3RsS3IycHlLYlo3dnBKZnNXelA5Z1lkbWpBREx5MXJUNDhpLWVqcllnaE4xWXB6WkRsdUozTVpHNzZIN2c?oc=5)
+
+---
 
 ### [Incyte presenta en la ASH nuevos datos sobre INCA033989 en trombocitemia esencial y mielofibrosis y sobre latarcibart en la enfermedad de von Willebrand - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN2FDN3VWUUxLQkRZNG9sc2ZVVHJTdFc3OFByajVpM255U1hIUU00M1JEV0xYcE9jU2p3TWVfc2J2endzWkxmRzAzcmthQ1JaVVBKajcyVk5ySW1PZWJUZkRPWUJWYVlwSlJFYzhjT1VieGJBRExjZ3NTTDdHbFFYcjBueWNXZ09VY2NIM2l2aEtuS0FMbHJDWWN4QktYTUJDdnk1U1lBYVZPV29PcXZyYTkxMV8xT3RKbi1JLS1tbkZDaTQ5LTliOGdkanh5Y0xETVlqYzlMTU00ZlhiN2xleXRPVHJDZTV0NHRZ?oc=5)
 

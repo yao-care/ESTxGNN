@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad de Lyme (lyme disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad de Lyme (lyme disease). 5 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad de Lyme (lyme disease). 7 noticias, 2 medicamentos relacionados."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre enfermedad de Lyme (lyme disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad de Lyme (lyme disease)?">
-<strong>enfermedad de Lyme (lyme disease)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
+<strong>enfermedad de Lyme (lyme disease)</strong> tiene actualmente <strong>7 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad de Lyme» 
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (7)
+
+### [Pierde 75.000 euros en una enfermedad de Lyme que en realidad no tenía: "Me han estafado" - Antena 3](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkkzcXA5ZUNWb0dONjZwcnRIQUR6M0ItOWVBMDdJZ0JmTENLRXM0T1JLR0xSNTFtNjRuSC0zdUI4Z1VKN0dBVmI5OWhpWXhwbUFmTXRMdmJGT3lzODFKMVdsZjlULUhnZkJvUTlyeE52VWZoN3U5RjU1aFhKUVpjMFl1a2tfVHZWMVM1V2tuUUFqeW1pU05zV3dmazJId1FtVUM4V21YM1hralJTelZZWjF1dFctempOaGRiRW8xZ1ZpM0RmSmVUbnhfMW9Ma2ZwWUl4SXFRVENuN0x6RGFMeTdQbW9FZi02c2Zz0gHrAUFVX3lxTE9aMEJ2R294bzV5dlYyZy1MMEFoWXVYcTNsNjNZUEFMSDNNNVBZTDFjeWlJUDFJeTdPNUZINW56TEdqSE5tTVdvMGwtZW1aVFhYM0hWbUhzMkRhdzQ4UnRWMmtjeXI4c29EdjVvOUpYLXk3RW5pU1VDRVBmVFBiT2VPWVJHSjRJVERyUFFGcTFJeC12Tlh4ZHdXb0VXZ3NPdUduNkpnOHkzdk9VQk9mNHpwMk54TUU0aUZUbF9CVTBTWTMyeldLd1hUQUR2aWZYMHF3eTl6aERhWjNVbGdwanE4MXRlRHRjUHE2eGM?oc=5)
+
+2026-12-17
+
+Fuente: [Antena 3](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkkzcXA5ZUNWb0dONjZwcnRIQUR6M0ItOWVBMDdJZ0JmTENLRXM0T1JLR0xSNTFtNjRuSC0zdUI4Z1VKN0dBVmI5OWhpWXhwbUFmTXRMdmJGT3lzODFKMVdsZjlULUhnZkJvUTlyeE52VWZoN3U5RjU1aFhKUVpjMFl1a2tfVHZWMVM1V2tuUUFqeW1pU05zV3dmazJId1FtVUM4V21YM1hralJTelZZWjF1dFctempOaGRiRW8xZ1ZpM0RmSmVUbnhfMW9Ma2ZwWUl4SXFRVENuN0x6RGFMeTdQbW9FZi02c2Zz0gHrAUFVX3lxTE9aMEJ2R294bzV5dlYyZy1MMEFoWXVYcTNsNjNZUEFMSDNNNVBZTDFjeWlJUDFJeTdPNUZINW56TEdqSE5tTVdvMGwtZW1aVFhYM0hWbUhzMkRhdzQ4UnRWMmtjeXI4c29EdjVvOUpYLXk3RW5pU1VDRVBmVFBiT2VPWVJHSjRJVERyUFFGcTFJeC12Tlh4ZHdXb0VXZ3NPdUduNkpnOHkzdk9VQk9mNHpwMk54TUU0aUZUbF9CVTBTWTMyeldLd1hUQUR2aWZYMHF3eTl6aERhWjNVbGdwanE4MXRlRHRjUHE2eGM?oc=5)
+
+---
+
+### [La enfermedad de Lyme podría dejar una huella duradera en el sistema inmunitario: qué descubrieron científicos de Tufts en ratones](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUndJdGZFbks1Mm53SnZOS25pMEdDSFJ1RFNvSGpmbFJzUkRqaWFRVjQwUUdpODFpbUhydDZtUTM3bDBiOG5JcF9oclpCX0JJMW5fR19OMktOLU9KRzZadm5Dejh5UXZKYnFGNm9xYWFpVWsyckRWSDJOa2VZanVkM1pVeDlOWDdwLUFYanE2cEp1WnZXdnZrVEdNR282bldzcndZUGlra2ZXNWpTbUl1YXpSSENMTWVzVEdNVUpNUjhScVZjeTU1YzN0aXdSY3FmYlkxOG9PeE1icHlNTTV5ay11b3RxaEl6akFMeFU3UFA?oc=5)
+
+2026-12-16
+
+Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUndJdGZFbks1Mm53SnZOS25pMEdDSFJ1RFNvSGpmbFJzUkRqaWFRVjQwUUdpODFpbUhydDZtUTM3bDBiOG5JcF9oclpCX0JJMW5fR19OMktOLU9KRzZadm5Dejh5UXZKYnFGNm9xYWFpVWsyckRWSDJOa2VZanVkM1pVeDlOWDdwLUFYanE2cEp1WnZXdnZrVEdNR282bldzcndZUGlra2ZXNWpTbUl1YXpSSENMTWVzVEdNVUpNUjhScVZjeTU1YzN0aXdSY3FmYlkxOG9PeE1icHlNTTV5ay11b3RxaEl6akFMeFU3UFA?oc=5)
+
+---
 
 ### [La estafa del falso diagnóstico de la enfermedad de Lyme: "Vendimos la casa y el coche porque no disponíamos de de esa liquidez; ¿ahora en quién confío si no puedo confiar en un médico?"](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcjJtWDd4cXpXV1FNb0xCakVDQmNnZTlOdm5tN2o5X1E2d1I5ODhqUjBzS3RwWWFlcUNwR3FTWUNRZ3ZjTDRoS1p6eW96VjlDMWNhV2ZnbFdza0djcTJOLTRnRjEtaWtyVUdLVnVQeHM4cEY1d053S3ByemNHakdnM0hTUW1hTDloczNvTjlBWHdadGNtVFRIUzU1YXg4ZFJxVGk2LXNvSVZsWFlMOWZ6TjZEUllmVFNHUFJDaGlBdG00eGt5UjNMU05ZQ2VYYjZZNlRUa2NfRm5qSnk4MmJZSk9aeGtkbmRGTTcxWE9oSWItb3d2TFJGT1FhSmZzUFVxS1BaaHpfN1JFVjTSAZACQVVfeXFMT2hjYTZhalZNY3p6eEdFTlZ4emI3a05PYVdjWWVDTTdwUlhMSzFpdDFUbmpzU01KZENzZWUzNVpnRExfSWdHSTNudFJXeVpLX09GYjl0RjR1UTVYaGU4aWpSc3BocG5fOVFfWURQVDZ4c0NvaGdXOGFWMjdzZTQ4SDNQMnBQamRTbzhJUGx6RTRjNmx3RHFQVzlHUUVyUzdfY0R5VkI1MF9lLVhudENReGF5NGVBc291NlNQeHhIVGFlc1ozcURwS3JhN213cTRiUWxhbHY4X0dqVTVoUlRkTDJ4aUV3MzBXVEFKaFlRWkNHSjhHM2Vvbm8yeGcxNnhXNmNoZ04yTHpKTTFxZklwTWQ?oc=5)
 
