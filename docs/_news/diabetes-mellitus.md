@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 36 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 37 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>36 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>37 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (37)
 
 ### [La CE aprueba Foundayo (Lilly), el primer oral GLP-1 no peptídico para el control del peso y la diabetes tipo 2 en adultos - El Globalfarma](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDFZcHdwc1oxeHVvZ05Qd0FJc0ZyMDhENUpJMnlaVTc4Y1R2djdoVk5ralpfU2VRazRwU05sY2E3WXhtb1l1SzR6MmFvY0FXSEI4U2hGWVZhb0U4dFNnRDNVclhRaUp0OWhtMER1eTJfYndhV0J3bG9YT19YbTUzSFpia1A2elhNalZqR1FfWjk0MFNCbkF3UmsyX3YyTWtpbU9aY0QxUUNSZzRTM0FidkF1WTgzWUhtaHc?oc=5)
 
@@ -45,6 +45,14 @@ Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdD
 2026-12-16
 
 Fuente: [Reporte Asia](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRV9vSzlwc1UwaUlXRHN6d05aSXVkaW5rbmtMVDJNa0dscEM3V3JJTDZURFJsb0FDNmJDeDE3SEhkTmQzLUNSeXJpdnFSVm5FNy1VQlZHY1F4SldLbjNZYzZsUG1kVFF1VUoyQ2N5UVJiRmJQdTlCeFZESGNyYUdoYnhzR2h4UUhpN2tHLXB0MEx1VDAyTV9COUZn?oc=5)
+
+---
+
+### [Los pacientes con hipertensión y diabetes en Can Tho serán atendidos en los centros de salud locales.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
+
+2026-12-16
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
 
 ---
 

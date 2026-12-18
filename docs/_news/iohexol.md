@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Iohexol. 2 indicaciones predichas."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Iohexol
@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Iohexol con las últ
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Herramientas para el abordaje veterinario del miedo y la ansiedad en perros ante la llegada de la Navidad - Diario Veterinario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3plVV9EVEtpcFc3eWhHWVpxcHdZb25BeW9OWW4weVVCRWRSVG13U21SYi1vWGJzdjltdV9HN2hOSzcyR1loYVptdHNPc1hhZVpER0JKWlFXTGU0UmxEc2xsYkpaSWM1M2NWcFdYVlFtYWFxZTdPRzRRODByZUJUa0ZxT21ibmFUWTA3dkdZOEdFdzI0cUFpY3lPTzhkUVUwbEwxTUhzbmxhY1k?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Diario Veterinario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3plVV9EVEtpcFc3eWhHWVpxcHdZb25BeW9OWW4weVVCRWRSVG13U21SYi1vWGJzdjltdV9HN2hOSzcyR1loYVptdHNPc1hhZVpER0JKWlFXTGU0UmxEc2xsYkpaSWM1M2NWcFdYVlFtYWFxZTdPRzRRODByZUJUa0ZxT21ibmFUWTA3dkdZOEdFdzI0cUFpY3lPTzhkUVUwbEwxTUhzbmxhY1k?oc=5)
+
+---
 
 ### [Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5)
 
@@ -523,16 +533,6 @@ Fuente: [Revista Selecciones México](https://news.google.com/rss/articles/CBMik
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Alvear Ya](https://news.google.com/rss/articles/CBMitAFBVV95cUxOczR5V3MxOEJlbWN4S3BkWDRvbXhTMmlqdnhnU0ZwU1RnYTN5eGNjR01aU25qSUF6VllKWTltbkNkYTJLTW5naUtSVkMxc05hMjVyM1lwYWlzanZYYTljSktUVnpkUHhGMnhSSmJkWjZTcG5RU1RSMk5QMlhfTWxXaUplYWM3MFAtcWFvdWE3Z2xKUnBTWWlNbk9odFA1RF9lXzN6UmFiWTBXd1gxeGFyX25xMDQ?oc=5)
-
----
-
-### [A una mujer de 32 años de San Diego le dijeron que sus síntomas podían ser ansiedad; terminaron operándola a corazón abierto](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUXlwVXZ4UU1qZ3JOTC1IWW1mUXdQZnkta0NuMGZMQlQ1ajl4aTRJYVJmZ0xsV1V6SmhNVTVzeDRLWEJGdUJvLXF1NE9pM2paVlc0Mm9BQy15ell2RzZ0c3NoVFZMLWVZUjZJVXczb0dRSzB4ZUptNmhhZElSS0lfdEJJSkVKYWRjN0ZyN2JDTUtBN3gtSk9Ua3dCQ2x2NzNCVHlpM3JSbTVPQ1M5LURtLWlJZ0xxdXdrdnhXcXJLT3B6akZyZk9HRE9zMmVNZmRlcUtPU3BuNTRsMUdrd2ItaDRYMG7SAeoBQVVfeXFMTjZFTlBzU1d5QXBfYV9XcW11MTVYbVNVUWxaTjZoMUhnbGt6VFJUcVJsUTJJenlXaUJhMWducDBNM2dMU2llTEhIVWtLT3k2azNxd2liR0hrMmVOMnJxSDkybERSLVlpYnZsbTBrTmFTcXlTaDNVRGM3ekt3ZHE0RkVuZWVSZk95c0NFdFZDWlBmN0loNlE4V2Jyb0cyTk5SZWdKck9FRjBPQ3czR0JEdEl0ZkI1UFpuYXM1MGhpektpQWk3dVhBeEFwZm5hRmhzLWpYNm9LVEg0VWJKd2h4dUg3Mm53TFBOVXhn?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUXlwVXZ4UU1qZ3JOTC1IWW1mUXdQZnkta0NuMGZMQlQ1ajl4aTRJYVJmZ0xsV1V6SmhNVTVzeDRLWEJGdUJvLXF1NE9pM2paVlc0Mm9BQy15ell2RzZ0c3NoVFZMLWVZUjZJVXczb0dRSzB4ZUptNmhhZElSS0lfdEJJSkVKYWRjN0ZyN2JDTUtBN3gtSk9Ua3dCQ2x2NzNCVHlpM3JSbTVPQ1M5LURtLWlJZ0xxdXdrdnhXcXJLT3B6akZyZk9HRE9zMmVNZmRlcUtPU3BuNTRsMUdrd2ItaDRYMG7SAeoBQVVfeXFMTjZFTlBzU1d5QXBfYV9XcW11MTVYbVNVUWxaTjZoMUhnbGt6VFJUcVJsUTJJenlXaUJhMWducDBNM2dMU2llTEhIVWtLT3k2azNxd2liR0hrMmVOMnJxSDkybERSLVlpYnZsbTBrTmFTcXlTaDNVRGM3ekt3ZHE0RkVuZWVSZk95c0NFdFZDWlBmN0loNlE4V2Jyb0cyTk5SZWdKck9FRjBPQ3czR0JEdEl0ZkI1UFpuYXM1MGhpektpQWk3dVhBeEFwZm5hRmhzLWpYNm9LVEg0VWJKd2h4dUg3Mm53TFBOVXhn?oc=5)
 
 ---
 

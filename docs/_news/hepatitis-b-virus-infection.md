@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hepatitis B (hepatitis b virus infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 5 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 7 noticias, 9 medicamentos relacionados."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre hepatitis B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hepatitis B (hepatitis b virus infection)?">
-<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>5 noticias</strong> y 9 medicamentos relacionados.
+<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>7 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Esta página reúne las últimas noticias de salud sobre «hepatitis B» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (7)
+
+### [El cáncer de hígado puede desarrollarse incluso sin cirrosis; no se confíe si es portador del virus de la hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5)
+
+2026-12-18
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5)
+
+---
+
+### [Guerrero registra 117 casos de hepatitis A y 17 de hepatitis B hasta la semana epidemiológica 46 de 2026 - Azteca Guerrero](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2QyWXFPcWQ0TG9mV1ptekxzS1BVbTlqb2pBSjY5elI5aDBYdkpEMTAwRTZNTmk4cl90YkR3ZGhVd25SMWR0WUVDdUt4dm5YdlhCWW1vaUZZcnpPUkFuMkNtd1NRZHo2cXNSOXJGZlE2U3VXdHNObWd1ZGhsMjB5Y2gyQXd5WWIyNWdOelFyZEJ4MXNlTnJFUU9OT3ZYUlNqanNfNkZuQnA2bkpadU1ra0NZWmFCc1BYcVFLUV9GcjNRS09paEFoeDY3QjVLNElCalQwRnVtTk9odGhYWVE?oc=5)
+
+2026-12-16
+
+Fuente: [Azteca Guerrero](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2QyWXFPcWQ0TG9mV1ptekxzS1BVbTlqb2pBSjY5elI5aDBYdkpEMTAwRTZNTmk4cl90YkR3ZGhVd25SMWR0WUVDdUt4dm5YdlhCWW1vaUZZcnpPUkFuMkNtd1NRZHo2cXNSOXJGZlE2U3VXdHNObWd1ZGhsMjB5Y2gyQXd5WWIyNWdOelFyZEJ4MXNlTnJFUU9OT3ZYUlNqanNfNkZuQnA2bkpadU1ra0NZWmFCc1BYcVFLUV9GcjNRS09paEFoeDY3QjVLNElCalQwRnVtTk9odGhYWVE?oc=5)
+
+---
 
 ### [Nueva York reportó 16% menos casos nuevos de hepatitis B crónica: es la primera caída en cinco años](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ3M5Y094aVZ0NXpSdFY5d3owNGpYODZRdl9na1E4a1ZiUUV5a1hoTk1aYXlNY3BUeklsWUtxcFhuX0t3TXF6ZzJ3WmQzUVI3ZUNsODNzU2NCeUF1Sk05Xy1MazNmNFNTQmlkeWVFdlFDZ19veDhfU0J0QW8wbG9MNjBJY1Rmd19fVUU4UUt3RlIwY2hEQmhicVZxc1Q2WjFPaHpJeG5LZlRQQkMteWluYTRfQWxHeE9lazlUM3ZMTFhSTTJlaGUyUU1wTU9tdmRpRnJkb2V5VHc4Zm50Wk5MWDNR0gH8AUFVX3lxTE9qaExrVDBzUkl6V1Z1ckhwWmx1cUxjcm11WUg3NURXeWZGSDlDOTRSbzdDYWRybmhqNV9nMi1BcDRmYkIyZklKbERySTVEbDdUODN5YW1SOXpwZE4wbW1MbzV5RzdPRWlTaUtrcURZdGY3dms3RG9MWlhIY0NxSThaSWowOUhpYmhjVGtyemgxUml2aTVDellibkNqektFakZMcFJvWG1VMmVBdzVuak1EMkFfNlNQRXdiZFdxZElmZXp3R0JFdGo4WHBOR19hSlQ0R3hfbTJNNkk5SnhVR2Rfd3RpdEw1VWxpdHlVVmxPMzdHSFZzbUpKRmFOUA?oc=5)
 

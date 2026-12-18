@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Entecavir. 9 indicaciones predichas."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Entecavir?">
-<strong>Entecavir</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Entecavir</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Entecavir con las ú
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Guerrero registra 117 casos de hepatitis A y 17 de hepatitis B hasta la semana epidemiológica 46 de 2026 - Azteca Guerrero](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2QyWXFPcWQ0TG9mV1ptekxzS1BVbTlqb2pBSjY5elI5aDBYdkpEMTAwRTZNTmk4cl90YkR3ZGhVd25SMWR0WUVDdUt4dm5YdlhCWW1vaUZZcnpPUkFuMkNtd1NRZHo2cXNSOXJGZlE2U3VXdHNObWd1ZGhsMjB5Y2gyQXd5WWIyNWdOelFyZEJ4MXNlTnJFUU9OT3ZYUlNqanNfNkZuQnA2bkpadU1ra0NZWmFCc1BYcVFLUV9GcjNRS09paEFoeDY3QjVLNElCalQwRnVtTk9odGhYWVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hepatitis B</span> <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Relación: “hepatitis A” → indicación predicha «hepatitis A virus infection» (L5)</span>
+
+Fuente: [Azteca Guerrero](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2QyWXFPcWQ0TG9mV1ptekxzS1BVbTlqb2pBSjY5elI5aDBYdkpEMTAwRTZNTmk4cl90YkR3ZGhVd25SMWR0WUVDdUt4dm5YdlhCWW1vaUZZcnpPUkFuMkNtd1NRZHo2cXNSOXJGZlE2U3VXdHNObWd1ZGhsMjB5Y2gyQXd5WWIyNWdOelFyZEJ4MXNlTnJFUU9OT3ZYUlNqanNfNkZuQnA2bkpadU1ra0NZWmFCc1BYcVFLUV9GcjNRS09paEFoeDY3QjVLNElCalQwRnVtTk9odGhYWVE?oc=5)
+
+---
 
 ### [Lluvias ad portas del verano: cómo prevenir virus respiratorios y hepatitis A - Portal Red Salud](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTl8tenk1Tm1Pbjd2MEtGenFPOFNEcnpmOHgwLU5KTmwyeTV1Z3B4NTN0N1pJT21VSk01NUZqZkFJcEZjZUs4SW5WVTBPNXdyUkczcDB2Q19VVloyYXhCU2NRenRJb0hOUDRuVzlXODNEcXlvOF9OQndhbmN4QVhnOVBfR09VVUdvY2tyTXNWWENMd20wX0NJUXhuVUpFNjY4eWtyMzdDRmlqNnBTc3Nma1M4NEY?oc=5)
 

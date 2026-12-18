@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fosaprepitant. 10 indicaciones predichas."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Fosaprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
+<strong>Fosaprepitant</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
 
 ### [La Lepra conocerá este jueves a su rival para el "repechaje" de la Libertadores - Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTFIb19MYXc4c0tRRHBUY1l2OXBRSmM5a0RDaEdRUVNCWU5iSWZRV0dyMFlWaWNoTUlVMWdkZkx5QUhUOW43RTJ2QzFqQzRkLVRwd1U2cHM1RnhydmJmN1hPR3NzX3lHZHJwN2tSQ0c4RnQ3QmRzckFab0ptTUFwQVY3VGREbUh6X3kwbVcwZUowYlc4QnF5UWVWNHB3UlA0WGhDbWpiNlhXdW1RQTk5T2Rn?oc=5)
 
@@ -81,6 +81,16 @@ Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWlN
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb09nRDV6OVVoZzl2U2dNb2NYOHlFTGtITHhZOW5FOUN1UVlhamxCSXVhVkNPcFZlTHItOXdNUGd4bHJSekdRLVotb2dZZzZOV1RueWNxRzhSNGZpczkwTk82aVppM3FpWGlzNGNmSGdOSFpsUkFWLVZjcnhUYWF5bkk3VU9mazhETGFOUEt0SVp5T0t5aXphOEF6WW43TzdhcC1BMG1xUnZlSW92eUJwWi1meFlNWXpKUWJod2NBdnRRbWZ6WnJjaVZZalpjQkNnMGstQVVmSGQ?oc=5)
+
+---
+
+### [Hidatidosis: la vacuna ganadera que Chile prueba y que es clave en Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEVtYzBqa21MdXlaM0xwNjktdE1zUnE1QWVTYVNIWmcxclptNWsyMUVhaTFwS0RCRUtyN3RMamItQTIxWEx0dUpaNkIyaXlxZjUyQ0FERnRNaXlNRHd6Ql9OVmR0TzY1S1dRTkJvcElsVmpvNE9rU2J1NjF1aWhYX2tXZ0p4SU9EaEtFWWVqVG5PMERuNDYxTHpoSVFLblVrdmY3WDI1RVlpMUQtNHExWnJGZHU3bWFod1RhVFRac1LSAcYBQVVfeXFMTVZEUnNMeUxBR0RIY001RVVidUxiSmotVGlIc0c2dHVNcjdKSlVxODdJaUd2TF9nREdLRkFnZUJUVWFsTTJTa1lfMDBPdjVDX3ZwWDVQMURrbFYxREJQTEo0UEF4UnMzcWM5Ujh5T3pzNGVTVVBMRGtMdEZOSVpYYkNwR0JaN1dNeUxqR1pKT0NNSllKM1UzSk9DWTRPaDZpaGMtLWlqVnYyel8wMFRUMnBsekhUdXhoMFZjVXI2dmxIQ2hNalpR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hidatidosis</span>
+
+<span class="news-basis">Relación: “hidatidosis” → indicación predicha «echinococcus granulosus infectious disease» (L5)</span>
+
+Fuente: [Fortuna/Perfil](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEVtYzBqa21MdXlaM0xwNjktdE1zUnE1QWVTYVNIWmcxclptNWsyMUVhaTFwS0RCRUtyN3RMamItQTIxWEx0dUpaNkIyaXlxZjUyQ0FERnRNaXlNRHd6Ql9OVmR0TzY1S1dRTkJvcElsVmpvNE9rU2J1NjF1aWhYX2tXZ0p4SU9EaEtFWWVqVG5PMERuNDYxTHpoSVFLblVrdmY3WDI1RVlpMUQtNHExWnJGZHU3bWFod1RhVFRac1LSAcYBQVVfeXFMTVZEUnNMeUxBR0RIY001RVVidUxiSmotVGlIc0c2dHVNcjdKSlVxODdJaUd2TF9nREdLRkFnZUJUVWFsTTJTa1lfMDBPdjVDX3ZwWDVQMURrbFYxREJQTEo0UEF4UnMzcWM5Ujh5T3pzNGVTVVBMRGtMdEZOSVpYYkNwR0JaN1dNeUxqR1pKT0NNSllKM1UzSk9DWTRPaDZpaGMtLWlqVnYyel8wMFRUMnBsekhUdXhoMFZjVXI2dmxIQ2hNalpR?oc=5)
 
 ---
 

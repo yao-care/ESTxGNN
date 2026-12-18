@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 24 noticias, 6 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 25 noticias, 6 medicamentos relacionados."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>24 noticias</strong> y 6 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>25 noticias</strong> y 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (25)
 
 ### [Sanidad alerta de desabastecimiento de uno de los medicamentos más utilizados contra la hipertensión - 20 Minutos](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5)
 
@@ -74,6 +74,14 @@ Fuente: [El Economista](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPZFF
 2026-12-17
 
 Fuente: [Ideal](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1pPbFhsaWxlWGZ2NE9jUml6VXlFYkpFakd4TG9fdkxiZG42UjUtQnNsUjV6d0gtQjZLRDVVZTh0Mk1ad0tVNFpUaTJmdHBEWXhiNGpYX2k4S3J1Qk1xRDl5MHAza3QxS0lJcEFIYjFRM3RmSmxqTkt0emVXWFc3SFphUTFXelM3T2cyTUhpSWxmYjdhSGRJREIyMlZFWHRibXV1WjQweF80ZXVP0gGyAUFVX3lxTE82MjEwbi10WElxZU9EdWxJZFRlUDg2bkljZVBjZXVsQXhDbnFoOVZ4cDFvOHZtZkFKRGRTR1I1dlk3V0NyOTFodFFVNE5JalFGSHJLZ1N4UFk2R2NBb19yNVlsbTlsOWNSTXVJOUlWdWNQWTV5dVNGOWg4Nkw5RHd5bWVMQnpDMGtNeEd0dzdRZ0E5dEc2QmF3VExxaXJtNGF3UWVqT29saDdVR2F2MVdKb3c?oc=5)
+
+---
+
+### [Los pacientes con hipertensión y diabetes en Can Tho serán atendidos en los centros de salud locales.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
+
+2026-12-16
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
 
 ---
 

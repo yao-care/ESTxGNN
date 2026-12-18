@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Talc. 10 indicaciones predichas."
 permalink: /news/talc/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Talc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Talc?">
-<strong>Talc</strong> tiene actualmente <strong>23 noticias</strong> y 10 indicaciones predichas.
+<strong>Talc</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Talc con las última
 <p><a href="{{ '/drugs/talc/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (27)
+
+### [Cómo se manifiesta la fibromialgia en mujeres y cómo se trata - Medios AZ](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWV9hUndlekFwQkVieHJZM19YXy0zZ25hMEZYMHNLVHhab2R1MVdHZmExQ2w0c0tvWTJhTXZ4dmR4VDViUl9uQzBSLVdJOWtaSWstZV8wcTBFQktNSkpfOUxFemNGYzNPOGVRSUFyZ01sT05NNi1qQmNPaXVpSHB2RVRURnJBcDd2ZENyUG1yemRzWXREMUEwamhCdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Medios AZ](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWV9hUndlekFwQkVieHJZM19YXy0zZ25hMEZYMHNLVHhab2R1MVdHZmExQ2w0c0tvWTJhTXZ4dmR4VDViUl9uQzBSLVdJOWtaSWstZV8wcTBFQktNSkpfOUxFemNGYzNPOGVRSUFyZ01sT05NNi1qQmNPaXVpSHB2RVRURnJBcDd2ZENyUG1yemRzWXREMUEwamhCdw?oc=5)
+
+---
+
+### [Los enfermos de fibromialgia denuncian que ocultan su enfermedad por miedo a no encontrar trabajo o ser despedidos - Cadena SER](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5)
+
+---
+
+### [UniRadio Jaén inaugura su nuevo proyecto ‘Simplemente Solidario’, dando voz y visibilidad a AFIXA y a las personas afectadas por fibromialgia | Diario Digital de la UJA | Compromiso con la sociedad - Universidad de Jaén](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGVQNEtaTHZCV25MM0Iyc3huMFFBQ2pTRFh6djJqQ1Z6aXZMcUFQM3lFSkRjQ2hrQkE5dFJJTEJCeWNFcEhTZTlPWnRBVXBJOWFlOWNSS3FtLW1jV1c3VGllV1A0UDRZaV9VWHVkNjZ4R00xRU51UHNsZ0czUmRwc1RBZ012N3hQYTFjS2h3ajFNMzh2LVVSWGFaNGZFd3h1TmZJQ3BtS3hScTQ2bFVaT2ZDaVF4bGRzWml1cFFTazZUTVdiYkxZ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Universidad de Jaén](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGVQNEtaTHZCV25MM0Iyc3huMFFBQ2pTRFh6djJqQ1Z6aXZMcUFQM3lFSkRjQ2hrQkE5dFJJTEJCeWNFcEhTZTlPWnRBVXBJOWFlOWNSS3FtLW1jV1c3VGllV1A0UDRZaV9VWHVkNjZ4R00xRU51UHNsZ0czUmRwc1RBZ012N3hQYTFjS2h3ajFNMzh2LVVSWGFaNGZFd3h1TmZJQ3BtS3hScTQ2bFVaT2ZDaVF4bGRzWml1cFFTazZUTVdiYkxZ?oc=5)
+
+---
+
+### [La justicia niega la incapacidad permanente a una cuidadora de Córdoba con discapacidad, fibromialgia y depresión](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
+
+---
 
 ### [Fibromialgia y trabajo: el dolor que también amenaza el empleo y la economía de las familias salmantinas - Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNW1xRlhtalRIYTU4Tm5Zdk9OZEhqb2R5dUZMeWhMaHEtREdnVGV6WFZTM3NHdGJzcnc4VnFrNTZhYjdnSG5PanJtUFNGZnB3Z3o0Yk5DOEdRS0JTb04zbTlBYWJnVE9xdkFhbHk5MWxmZ0VCdkxtVk1qN25tZmlMTkVDSk94bFB1cG9RMnlnd1F0REZkc25EOER4VG9vUVphRUY4V212X01Nbm5lS0JzRzNtU3YxNE9ocGNhalpONHV1OXpNRWRJblp0dWhoc25oVERRdGJSanpWWjlTRDFKQlBUUm5OU1k?oc=5)
 

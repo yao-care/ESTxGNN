@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Brotizolam. 5 indicaciones predichas."
 permalink: /news/brotizolam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Brotizolam
@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Brotizolam con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Herramientas para el abordaje veterinario del miedo y la ansiedad en perros ante la llegada de la Navidad - Diario Veterinario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3plVV9EVEtpcFc3eWhHWVpxcHdZb25BeW9OWW4weVVCRWRSVG13U21SYi1vWGJzdjltdV9HN2hOSzcyR1loYVptdHNPc1hhZVpER0JKWlFXTGU0UmxEc2xsYkpaSWM1M2NWcFdYVlFtYWFxZTdPRzRRODByZUJUa0ZxT21ibmFUWTA3dkdZOEdFdzI0cUFpY3lPTzhkUVUwbEwxTUhzbmxhY1k?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Diario Veterinario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3plVV9EVEtpcFc3eWhHWVpxcHdZb25BeW9OWW4weVVCRWRSVG13U21SYi1vWGJzdjltdV9HN2hOSzcyR1loYVptdHNPc1hhZVpER0JKWlFXTGU0UmxEc2xsYkpaSWM1M2NWcFdYVlFtYWFxZTdPRzRRODByZUJUa0ZxT21ibmFUWTA3dkdZOEdFdzI0cUFpY3lPTzhkUVUwbEwxTUhzbmxhY1k?oc=5)
+
+---
 
 ### [Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5)
 
@@ -526,16 +536,6 @@ Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHJ5a
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Revista Selecciones México](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXNUaEZFY1M5NHZPb0NMWjdMZVBMZTVtb3RBX0JWOW84bHhjMDhndG96dDdHeHJtV096U2JLNlNpVXRZQ0NldHZ5dkxoeklfbWpFUkt6emwzVEZ4TTJNU1dadTJuQ2V5OTJ2d2NFSEhEQkhpR05tdy1ZNlNubDdFZUJncTZOcWtVVmhic055Mkk?oc=5)
-
----
-
-### [Salud Mental: "Más que epidémico, el fenómeno de la ansiedad hoy es endémico" - Alvear Ya](https://news.google.com/rss/articles/CBMitAFBVV95cUxOczR5V3MxOEJlbWN4S3BkWDRvbXhTMmlqdnhnU0ZwU1RnYTN5eGNjR01aU25qSUF6VllKWTltbkNkYTJLTW5naUtSVkMxc05hMjVyM1lwYWlzanZYYTljSktUVnpkUHhGMnhSSmJkWjZTcG5RU1RSMk5QMlhfTWxXaUplYWM3MFAtcWFvdWE3Z2xKUnBTWWlNbk9odFA1RF9lXzN6UmFiWTBXd1gxeGFyX25xMDQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Alvear Ya](https://news.google.com/rss/articles/CBMitAFBVV95cUxOczR5V3MxOEJlbWN4S3BkWDRvbXhTMmlqdnhnU0ZwU1RnYTN5eGNjR01aU25qSUF6VllKWTltbkNkYTJLTW5naUtSVkMxc05hMjVyM1lwYWlzanZYYTljSktUVnpkUHhGMnhSSmJkWjZTcG5RU1RSMk5QMlhfTWxXaUplYWM3MFAtcWFvdWE3Z2xKUnBTWWlNbk9odFA1RF9lXzN6UmFiWTBXd1gxeGFyX25xMDQ?oc=5)
 
 ---
 

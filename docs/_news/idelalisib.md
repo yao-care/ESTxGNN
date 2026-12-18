@@ -40,6 +40,16 @@ Esta página combina las indicaciones predichas por IA para Idelalisib con las �
 
 ## Noticias relacionadas (50)
 
+### [Refuerza prevención de hantavirus y cáncer de piel para trabajadores agrícolas de Los Ríos - Diario Futrono](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOalF5N1ExT2dDV0xGbU9EWXkwUkNMdk9xbks3NUdtZnVITHBkc2tSdE5QOHRJWU5HZHZrMTZxUXR4MEFCR3lIS1hyc1p4TTNPS3Y1Q0ZGb1NWZ1lsQl9OOE1XMHhiLVVTWHdxRU4zY011YkhjLUNPSWZha2Zwa1JISmxvMWJHUGFwYUZEOWVIdDRaRWxzYk9jaDMwRV9oNU9lU2ozSWRLYWplSVp4SEhCa09hZXlWZlRsb3NSRDV5SzVrYlBiaVBRQ1BSWXJnbWhoWFBoSDgyRjVxWUl1NVBF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
+
+Fuente: [Diario Futrono](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOalF5N1ExT2dDV0xGbU9EWXkwUkNMdk9xbks3NUdtZnVITHBkc2tSdE5QOHRJWU5HZHZrMTZxUXR4MEFCR3lIS1hyc1p4TTNPS3Y1Q0ZGb1NWZ1lsQl9OOE1XMHhiLVVTWHdxRU4zY011YkhjLUNPSWZha2Zwa1JISmxvMWJHUGFwYUZEOWVIdDRaRWxzYk9jaDMwRV9oNU9lU2ozSWRLYWplSVp4SEhCa09hZXlWZlRsb3NSRDV5SzVrYlBiaVBRQ1BSWXJnbWhoWFBoSDgyRjVxWUl1NVBF?oc=5)
+
+---
+
 ### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Anafilaxia</span>
@@ -47,6 +57,16 @@ Esta página combina las indicaciones predichas por IA para Idelalisib con las �
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
+### [El cáncer de hígado puede desarrollarse incluso sin cirrosis; no se confíe si es portador del virus de la hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5)
 
 ---
 
@@ -320,6 +340,16 @@ Fuente: [Gizmodo en Español](https://news.google.com/rss/articles/CBMi_gFBVV95c
 
 ---
 
+### [El estremecedor caso de un joven vallisoletano que murió por un tumor cerebral sin diagnosticar y obliga a indemnizar a su familia - Valladolid Plural](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczQtTGM4SlhJZUFHUmZNN3pRVTFuaWhZOVVBZnJqaWFlRXRTU1dqLTlRSGVrU3FMN0Z3aHQxN0hPRjZpbHowTmdoZnJydmlRajBYNlNnV0FBak9ZaWpNVlRmclJPRE1MV212eDFuYWhmLWF0Z1FHQlQ2clZKSkYzZHhLX3lfWWR0T2VVX250NkIyc1dXcWVrM0pVNWVMZEVleHBvMko3aDlaX0RyQWtIbWdna0taNGFDYjBlME12eHdXSldvRnppOGtMQTF1Wk90LWxZQ1hSaXltYlhya3JOeDhHMVN0TDF2Q3RhM3lUdzY2R2loWWtvUy11ZTfSAYICQVVfeXFMTzdUSUhaTS1SNm9VeUZ2WWpkdXc5N3Y3U1plcVFPd0dnTGdJeHQyanM2bXlvYWJlY1QwVGZFRkUzejIyNldHdEJPbFcyS2xCSGVfZTNyRkhfRFlmd0dUTGFnRFVOSlhzbWtkbFhUWHRvOTVfVDRFcE9JN2hkd212OWsxMnNQLVpXOXQ4UklhalR2Nl9PR3cxWkJSTW85ekxCQWRJQlJxQUNwbzZLSUtpcmJJU2k4OW10ZFJuelZ5SGZaRFo5SlVRMmJRUFVKTXhzTEhlQjBFYW5wT3c0TU9NTDdoYzhJWndmaGk3T0FxSXlpclFuRUY4WDNzTkIxZzkwZWV3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
+
+Fuente: [Valladolid Plural](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczQtTGM4SlhJZUFHUmZNN3pRVTFuaWhZOVVBZnJqaWFlRXRTU1dqLTlRSGVrU3FMN0Z3aHQxN0hPRjZpbHowTmdoZnJydmlRajBYNlNnV0FBak9ZaWpNVlRmclJPRE1MV212eDFuYWhmLWF0Z1FHQlQ2clZKSkYzZHhLX3lfWWR0T2VVX250NkIyc1dXcWVrM0pVNWVMZEVleHBvMko3aDlaX0RyQWtIbWdna0taNGFDYjBlME12eHdXSldvRnppOGtMQTF1Wk90LWxZQ1hSaXltYlhya3JOeDhHMVN0TDF2Q3RhM3lUdzY2R2loWWtvUy11ZTfSAYICQVVfeXFMTzdUSUhaTS1SNm9VeUZ2WWpkdXc5N3Y3U1plcVFPd0dnTGdJeHQyanM2bXlvYWJlY1QwVGZFRkUzejIyNldHdEJPbFcyS2xCSGVfZTNyRkhfRFlmd0dUTGFnRFVOSlhzbWtkbFhUWHRvOTVfVDRFcE9JN2hkd212OWsxMnNQLVpXOXQ4UklhalR2Nl9PR3cxWkJSTW85ekxCQWRJQlJxQUNwbzZLSUtpcmJJU2k4OW10ZFJuelZ5SGZaRFo5SlVRMmJRUFVKTXhzTEhlQjBFYW5wT3c0TU9NTDdoYzhJWndmaGk3T0FxSXlpclFuRUY4WDNzTkIxZzkwZWV3?oc=5)
+
+---
+
 ### [Un estudio logró reconstruir cómo la leucemia mieloide aguda se desarrolla durante décadas](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeW8zWF83aDFLNUp3WHdIenYwQVppUllqQVRUUEF6a2NLRmhSSGtqcWNvWmV5Zml0WUd2UDlXUnk2N2oyV1g1cFNDd3hGdzVCSjdEaFVfZXF1NC1oa2NxUlJoZ2FHVGUzbExSLTBkb29kRDVhMEMyRGZUOC1FVGhPSWQ3QW5hcktlTFhacEdqZ2Q0TlRSSTRjOEZ5OXY2WmlBZXAwY2tWa0ZOTC1JQk01akZBQ2FyOWM5RGxiekhmQjRtWEpnS3BocTdza1ctRlQ2c1JYRXFia9IB8gFBVV95cUxQVEhiYVNLRlZQRnljb1VMVk02SG5SOEVFeGY0RTViRGoyT2VhR2FWSUszX2pFSzRrZkpfSERjR2RPT0hXX2VkdndVN1dwTTQ3UkZ0UE1PVWctbVRyd283Tl9pYnRuazZpVFdUZ1VGZXRVOE5EUkZGUlFSaDU5bDVtRUNPNUo1QUUteDJoMWtYaG9DcU9XLUpaZVFIZkV3b19uUDF4YkV4UnBYX3dLV1lsX2Zad2VZVTQ0dElyM1kwVzlIc1NzMVJUajQtcDdENVp0RXNxcUhDTGVzSUFpdE54OG1RNVgwNGhhbE5RLTgwMUxhdw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">Leucemia mieloide</span>
@@ -507,36 +537,6 @@ Fuente: [El Debate](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQk5QTVR
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
 
 Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdEtoYjJtMHNMX2hKWnlOV2NvdFBKV0plSlVobHY0aFdpN3BlYmpfVmlLZGtIMFRoNnJYLWZzM0UteVNBUUZXVGt6ZktlQWJIeGl1ZklITE42cnFTZmVWZFlpbDhINnJsRElsbFdhQ3dxcGlyblBfbU83a3pndXk1VFI2VjNYS1ZFcG4tclF4TGQ5UXBKSlBmLVYwOEtUYVlSNV9qQ3I3dmc0YmhKb19OSHVnT2pjY183RXFiVjVRV21tcW1nYnc?oc=5)
-
----
-
-### [Investigación: Una nueva herramienta de IA ayuda a detectar el cáncer de riñón mediante tomografías computarizadas.](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1JxS21oVE9ZcXRydHdZVWJacXVkRU5jRXNTOTZ1UDdDNVhRdS1QN0pKOGZlekRpa1FETnFwU0JyX002RFNVcEZTeGtxb2Z5V2gxSTBvcTZkUC15TGZWS0FjS0h5elVhTENMRU1ZS3c5Slc2aFlHTEt1eW1rZ2hYbTdoQnZRMEw2WVowNzBFMnpwaEpfc2VRMlUtVHJ0dw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de riñón</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1JxS21oVE9ZcXRydHdZVWJacXVkRU5jRXNTOTZ1UDdDNVhRdS1QN0pKOGZlekRpa1FETnFwU0JyX002RFNVcEZTeGtxb2Z5V2gxSTBvcTZkUC15TGZWS0FjS0h5elVhTENMRU1ZS3c5Slc2aFlHTEt1eW1rZ2hYbTdoQnZRMEw2WVowNzBFMnpwaEpfc2VRMlUtVHJ0dw?oc=5)
-
----
-
-### [AbbVie presenta nuevos datos de investigación en cinco tipos de cáncer hematológico en ASH 2026 - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzA3V2lvZWFFcEExdWRvMS13UVNkT3h5SklyRV9jTURDUlhyMFdkT3FqOEUtNF9IMl9ZLWdPU1BTaWFHTXdud3hDMUNfcTBuYmFsNmp1T1EyZ08tb1k0dTN5RWFia3ZtSzFTWWg3d3BrcjJRN3VHSHRFQ0JEbDlwMHI0S204OEQ1bVhvZklnS1NKNmxXUFRMdnNCOFR2VmZ6STBmNjcyYzVKNHlkcktLckRmZTNMYUJGZ2EtYzFtUTXSAbsBQVVfeXFMTm9hOV9BdC1FWGJIT2hON0hhY0xaODhqQTUxRUpnTDM1YnVrREJFbGpHMWZmNU81MU9Udk1zWmtwWHlFbTNmTVo2d002U1V0RXJOcjlReGVzNEpXRGthbm55NUxhZ3lGdk5Haml0T3RkSkk1WjVqdnJTVE5jWS1yVlFSWDZmTmd4dXd4Zng3UG1BQ2t3dUtSdDZMNlA2ejlsMndpM2JNU243WTBBNFlZb1B4V0k0a2pYVjV2SQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzA3V2lvZWFFcEExdWRvMS13UVNkT3h5SklyRV9jTURDUlhyMFdkT3FqOEUtNF9IMl9ZLWdPU1BTaWFHTXdud3hDMUNfcTBuYmFsNmp1T1EyZ08tb1k0dTN5RWFia3ZtSzFTWWg3d3BrcjJRN3VHSHRFQ0JEbDlwMHI0S204OEQ1bVhvZklnS1NKNmxXUFRMdnNCOFR2VmZ6STBmNjcyYzVKNHlkcktLckRmZTNMYUJGZ2EtYzFtUTXSAbsBQVVfeXFMTm9hOV9BdC1FWGJIT2hON0hhY0xaODhqQTUxRUpnTDM1YnVrREJFbGpHMWZmNU81MU9Udk1zWmtwWHlFbTNmTVo2d002U1V0RXJOcjlReGVzNEpXRGthbm55NUxhZ3lGdk5Haml0T3RkSkk1WjVqdnJTVE5jWS1yVlFSWDZmTmd4dXd4Zng3UG1BQ2t3dUtSdDZMNlA2ejlsMndpM2JNU243WTBBNFlZb1B4V0k0a2pYVjV2SQ?oc=5)
-
----
-
-### [Nuevas investigaciones sobre la biología del cáncer de mama identifican factores asociados a la respuesta al tratamiento y a la supervivencia - Murcia Actualidad](https://news.google.com/rss/articles/CBMihgJBVV95cUxQS0FHSjFMbVV1OVJ4Q3R3WEtwVDQ5MG1DcndoRkJBRk80ZFFQaGpmM1R4Nkh6MlFKUVRsWWRrdTQ1eGRFU1NnUERHMVJ0SVhOT1M5RWZuSXEteWhYWTJtaDB2WjQ0VDhCR0kwaVRKMXgyTncxTFZabGJPSm5Sc0VWMUVmWGVLbXQ4MENmY0x1VTczVzlha2dFbHh6WVBPVkg2b0hHUTdmckhLQzFEakcyREdlNDByZjBWWXBlRkdwb0dQZ09VV1E4djhOTFRlQk82Y0ZsWFRiS19JRjlVaU1TMlRHUU9hRGlac08tM2ZCNU1tLXJWSkpzakMzekdHcFZBZlBvR2hB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
-
-Fuente: [Murcia Actualidad](https://news.google.com/rss/articles/CBMihgJBVV95cUxQS0FHSjFMbVV1OVJ4Q3R3WEtwVDQ5MG1DcndoRkJBRk80ZFFQaGpmM1R4Nkh6MlFKUVRsWWRrdTQ1eGRFU1NnUERHMVJ0SVhOT1M5RWZuSXEteWhYWTJtaDB2WjQ0VDhCR0kwaVRKMXgyTncxTFZabGJPSm5Sc0VWMUVmWGVLbXQ4MENmY0x1VTczVzlha2dFbHh6WVBPVkg2b0hHUTdmckhLQzFEakcyREdlNDByZjBWWXBlRkdwb0dQZ09VV1E4djhOTFRlQk82Y0ZsWFRiS19JRjlVaU1TMlRHUU9hRGlac08tM2ZCNU1tLXJWSkpzakMzekdHcFZBZlBvR2hB?oc=5)
 
 ---
 

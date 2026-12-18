@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Bendamustine con las
 
 ## Noticias relacionadas (50)
 
+### [Refuerza prevención de hantavirus y cáncer de piel para trabajadores agrícolas de Los Ríos - Diario Futrono](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOalF5N1ExT2dDV0xGbU9EWXkwUkNMdk9xbks3NUdtZnVITHBkc2tSdE5QOHRJWU5HZHZrMTZxUXR4MEFCR3lIS1hyc1p4TTNPS3Y1Q0ZGb1NWZ1lsQl9OOE1XMHhiLVVTWHdxRU4zY011YkhjLUNPSWZha2Zwa1JISmxvMWJHUGFwYUZEOWVIdDRaRWxzYk9jaDMwRV9oNU9lU2ozSWRLYWplSVp4SEhCa09hZXlWZlRsb3NSRDV5SzVrYlBiaVBRQ1BSWXJnbWhoWFBoSDgyRjVxWUl1NVBF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Diario Futrono](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOalF5N1ExT2dDV0xGbU9EWXkwUkNMdk9xbks3NUdtZnVITHBkc2tSdE5QOHRJWU5HZHZrMTZxUXR4MEFCR3lIS1hyc1p4TTNPS3Y1Q0ZGb1NWZ1lsQl9OOE1XMHhiLVVTWHdxRU4zY011YkhjLUNPSWZha2Zwa1JISmxvMWJHUGFwYUZEOWVIdDRaRWxzYk9jaDMwRV9oNU9lU2ozSWRLYWplSVp4SEhCa09hZXlWZlRsb3NSRDV5SzVrYlBiaVBRQ1BSWXJnbWhoWFBoSDgyRjVxWUl1NVBF?oc=5)
+
+---
+
 ### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Anafilaxia</span>
@@ -51,6 +61,16 @@ Esta página combina las indicaciones predichas por IA para Bendamustine con las
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
+### [El cáncer de hígado puede desarrollarse incluso sin cirrosis; no se confíe si es portador del virus de la hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5)
 
 ---
 
@@ -294,6 +314,16 @@ Fuente: [Gizmodo en Español](https://news.google.com/rss/articles/CBMi_gFBVV95c
 
 ---
 
+### [El estremecedor caso de un joven vallisoletano que murió por un tumor cerebral sin diagnosticar y obliga a indemnizar a su familia - Valladolid Plural](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczQtTGM4SlhJZUFHUmZNN3pRVTFuaWhZOVVBZnJqaWFlRXRTU1dqLTlRSGVrU3FMN0Z3aHQxN0hPRjZpbHowTmdoZnJydmlRajBYNlNnV0FBak9ZaWpNVlRmclJPRE1MV212eDFuYWhmLWF0Z1FHQlQ2clZKSkYzZHhLX3lfWWR0T2VVX250NkIyc1dXcWVrM0pVNWVMZEVleHBvMko3aDlaX0RyQWtIbWdna0taNGFDYjBlME12eHdXSldvRnppOGtMQTF1Wk90LWxZQ1hSaXltYlhya3JOeDhHMVN0TDF2Q3RhM3lUdzY2R2loWWtvUy11ZTfSAYICQVVfeXFMTzdUSUhaTS1SNm9VeUZ2WWpkdXc5N3Y3U1plcVFPd0dnTGdJeHQyanM2bXlvYWJlY1QwVGZFRkUzejIyNldHdEJPbFcyS2xCSGVfZTNyRkhfRFlmd0dUTGFnRFVOSlhzbWtkbFhUWHRvOTVfVDRFcE9JN2hkd212OWsxMnNQLVpXOXQ4UklhalR2Nl9PR3cxWkJSTW85ekxCQWRJQlJxQUNwbzZLSUtpcmJJU2k4OW10ZFJuelZ5SGZaRFo5SlVRMmJRUFVKTXhzTEhlQjBFYW5wT3c0TU9NTDdoYzhJWndmaGk3T0FxSXlpclFuRUY4WDNzTkIxZzkwZWV3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Valladolid Plural](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczQtTGM4SlhJZUFHUmZNN3pRVTFuaWhZOVVBZnJqaWFlRXRTU1dqLTlRSGVrU3FMN0Z3aHQxN0hPRjZpbHowTmdoZnJydmlRajBYNlNnV0FBak9ZaWpNVlRmclJPRE1MV212eDFuYWhmLWF0Z1FHQlQ2clZKSkYzZHhLX3lfWWR0T2VVX250NkIyc1dXcWVrM0pVNWVMZEVleHBvMko3aDlaX0RyQWtIbWdna0taNGFDYjBlME12eHdXSldvRnppOGtMQTF1Wk90LWxZQ1hSaXltYlhya3JOeDhHMVN0TDF2Q3RhM3lUdzY2R2loWWtvUy11ZTfSAYICQVVfeXFMTzdUSUhaTS1SNm9VeUZ2WWpkdXc5N3Y3U1plcVFPd0dnTGdJeHQyanM2bXlvYWJlY1QwVGZFRkUzejIyNldHdEJPbFcyS2xCSGVfZTNyRkhfRFlmd0dUTGFnRFVOSlhzbWtkbFhUWHRvOTVfVDRFcE9JN2hkd212OWsxMnNQLVpXOXQ4UklhalR2Nl9PR3cxWkJSTW85ekxCQWRJQlJxQUNwbzZLSUtpcmJJU2k4OW10ZFJuelZ5SGZaRFo5SlVRMmJRUFVKTXhzTEhlQjBFYW5wT3c0TU9NTDdoYzhJWndmaGk3T0FxSXlpclFuRUY4WDNzTkIxZzkwZWV3?oc=5)
+
+---
+
 ### [La infertilidad masculina se asocia con un mayor riesgo de cáncer y enfermedades cardiovasculares en la edad adulta](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTGtReXZmT1llNXIzX0NGOS1XQTlhYldyMFhMSUc4RV9wNG5CdGZna1ViMlpoMllVeC1MMHcwdnl3QzE5WWpGR1dvUjY0aGFLcG5zeHp0cTd5bG1oaXBIei1wamNmWmpTSkxMdGFTRjVIZ0xxOFh1Wkt6U0g5c0tmc3AyMFlVb096NWFmSHFlZ0FFOUdVTW1kczJmNTVDbExRX3ZVWmFxSkIyRGNsRkJuM2NHUlpSa3dzc2tQWFM3UHUtUmpiUXBsbExDTXVROVhUcENnQWNqUFdsblUzeHZzdkFMSHdoTnhPQmc?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cáncer</span>
@@ -511,36 +541,6 @@ Fuente: [El Economista](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ0l
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUxPSnVFZ3pZUEU1SDU5R0RYbWtFenNMUmljY05LWTZpcVF2a0hhS3k4dW1uSTdpdXRJU250bzYyTnNJd2c1SlU4WTZseng5UzNaV0ZfNXV3UGo3NWFub2txOVA5djlOcGgtc3M0QjVKeTRVMWtqMFVkMUU0UHpza2Q2Y0w2a3ZoTWVPSzlKRkdRd1AwbEZxZjVqS1FPVUhBVFVpQm1XQXJFQVhZTmFtUDlmMlFLRXV3ZkNGWlFhU25DdEROTUk1aFNJMFBLQXVtVDk3amxYNHAxZ0t3UzA5SnhudUVPZTVENTF6M2R3aHNKdzdwb3o2ZTc2NjV2RWh5bmR4dnEw0gGDAkFVX3lxTE9KdUVnellQRTVINTlHRFhta0V6c0xSaWNjTktZNmlxUXZrSGFLeTh1bW5JN2l1dElTbnRvNjJOc0l3ZzVKVThZNmx6eDlTM1pXRl81dXdQajc1YW5va3E5UDl2OU5waC1zczRCNUp5NFUxa2owVWQxRTRQenNrZDZjTDZrdmhNZU9LOUpGR1F3UDBsRnFmNWpLUU9VSEFUVWlCbVdBckVBWFlOYW1QOWYyUUtFdXdmQ0ZaUWFTbkN0RE5NSTVoU0kwUEtBdW1UOTdqbFg0cDFnS3dTMDlKeG51RU9lNUQ1MXozZHdoc0p3N3BvejZlNzY2NXZFaHluZHh2cTA?oc=5)
-
----
-
-### [Inmunoterapia logra avances históricos contra el cáncer de pulmón más agresivo, pero su alto costo limita el acceso - Alcanzando el Conocimiento](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb1hFSG94ODU5aG5jNVhDRzMxMjNDZUZCVEdRZVE3MlQtRWtnRk1LSlh0MHlPTDFPT3NXdlhVMTlVUXlDQkpBR3hfUEJyVTdkOV85S2VkRlZqWmZmaC1HOTF1UUdDTVc4Z1RpOXhKYm1Yc2U3RHFrcWt1MzhwTU9pSktJTEI5Wkh0RHJuR1NpZGdDeGg4Mmw2dEJ0RHpTc09XSHl1aS1lX2dSR0Nta1NyYm1saHREd0pCWGhocWFZUnphbHJaU2JUSEZ0ZlphSENNSkd3dWJJcS13Q1JocVNUbkdWUHJhZVFSaF84Sl9GMA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Alcanzando el Conocimiento](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb1hFSG94ODU5aG5jNVhDRzMxMjNDZUZCVEdRZVE3MlQtRWtnRk1LSlh0MHlPTDFPT3NXdlhVMTlVUXlDQkpBR3hfUEJyVTdkOV85S2VkRlZqWmZmaC1HOTF1UUdDTVc4Z1RpOXhKYm1Yc2U3RHFrcWt1MzhwTU9pSktJTEI5Wkh0RHJuR1NpZGdDeGg4Mmw2dEJ0RHpTc09XSHl1aS1lX2dSR0Nta1NyYm1saHREd0pCWGhocWFZUnphbHJaU2JUSEZ0ZlphSENNSkd3dWJJcS13Q1JocVNUbkdWUHJhZVFSaF84Sl9GMA?oc=5)
-
----
-
-### [Avance en el tratamiento del linfoma de células del manto sin quimioterapia para adultos mayores - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzNicy1tRG42NVY5REx6LWwxTGhYcVN4LUZWZ2otalRyNGxrcmswdjB0R0dMX3J2dU94MlpDdXZxMmFLN1N4dXEwUjFOR1FxZ1NPZmkzNXUyVHhwaDE1RnREd0lSaXFHcFdQdG43N2RGZkhtb0ZXVHQ4ZzgyV1NMajJqa2c1OVV3ekFzRUNDZHFLdzJDN2NCazdkb3JLdEdlMnVYUUIwTjVQMFkzclQ4aA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">Linfoma de células del manto</span>
-
-<span class="news-basis">Relación: “Linfoma de células del manto” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzNicy1tRG42NVY5REx6LWwxTGhYcVN4LUZWZ2otalRyNGxrcmswdjB0R0dMX3J2dU94MlpDdXZxMmFLN1N4dXEwUjFOR1FxZ1NPZmkzNXUyVHhwaDE1RnREd0lSaXFHcFdQdG43N2RGZkhtb0ZXVHQ4ZzgyV1NMajJqa2c1OVV3ekFzRUNDZHFLdzJDN2NCazdkb3JLdEdlMnVYUUIwTjVQMFkzclQ4aA?oc=5)
-
----
-
-### [Marcelo Chorny, paciente de cáncer de laringe: “Empecé con ronquera varios años antes. Al principio no le di i - Diario AS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNm1OTWJuMEI0dUQyUUtrUmJhaV82akwwLTBlbWRRNXgycmtpWEZ5bTVsOUQwWVZ5WlNfeDhZanZNM193MG5KMnBKWUJhYnVHZ1VkeXMzaFJfU0YwbDc3SDZqdTZjdkRnZVQzTU8xcklFV3VDMFVobjBGWk5pMldmNEZPMFhFWnR4QW9DTXBQSGdBdzVfTjhlTC13d1J0QVF1M192VXpTN2hmODBLZEhTemI2eTZCY0F4R043RUJZWE42SVAtSWJRQlA5SmtpZ3BleUw4QmdmVFh0eGNocE1MOThuQU5ldk9NVWVsS2FKVdIBgwJBVV95cUxQczJQdTRObm1yQVREVFdESEJjMENFd2k3bkNaMTY4eFgwOEktZzR4YW5vYUp4U25yMGJBYVdPX1lRbUhfcjRXaTRiU1V5NVBqc1VYS2hIcFJrRXU0bWNUQ1pxdVN5OVM3ZGhDeGVoRm9GSFFaaGcxRVJnNUNXVENjNlZEYlNEbHFRSXMtU0FwY1BMV3VhY2M0Q2Q3TTRqVG9sNTdNdEVFYmtuZHNVUW0yVE02V0dkdElRdW53NFNDMXNfSHBrQmVJYi1lQmlURllrd2laUXVSMWc2cWFrbEtFdk1SOTZ5M0NrZjdoZldkcGFvUmIwY25KOFVPTGE3RlhSVzFj?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Diario AS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNm1OTWJuMEI0dUQyUUtrUmJhaV82akwwLTBlbWRRNXgycmtpWEZ5bTVsOUQwWVZ5WlNfeDhZanZNM193MG5KMnBKWUJhYnVHZ1VkeXMzaFJfU0YwbDc3SDZqdTZjdkRnZVQzTU8xcklFV3VDMFVobjBGWk5pMldmNEZPMFhFWnR4QW9DTXBQSGdBdzVfTjhlTC13d1J0QVF1M192VXpTN2hmODBLZEhTemI2eTZCY0F4R043RUJZWE42SVAtSWJRQlA5SmtpZ3BleUw4QmdmVFh0eGNocE1MOThuQU5ldk9NVWVsS2FKVdIBgwJBVV95cUxQczJQdTRObm1yQVREVFdESEJjMENFd2k3bkNaMTY4eFgwOEktZzR4YW5vYUp4U25yMGJBYVdPX1lRbUhfcjRXaTRiU1V5NVBqc1VYS2hIcFJrRXU0bWNUQ1pxdVN5OVM3ZGhDeGVoRm9GSFFaaGcxRVJnNUNXVENjNlZEYlNEbHFRSXMtU0FwY1BMV3VhY2M0Q2Q3TTRqVG9sNTdNdEVFYmtuZHNVUW0yVE02V0dkdElRdW53NFNDMXNfSHBrQmVJYi1lQmlURllrd2laUXVSMWc2cWFrbEtFdk1SOTZ5M0NrZjdoZldkcGFvUmIwY25KOFVPTGE3RlhSVzFj?oc=5)
 
 ---
 

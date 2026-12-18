@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Caplacizumab?">
-<strong>Caplacizumab</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
+<strong>Caplacizumab</strong> tiene actualmente <strong>11 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Caplacizumab con las
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (11)
+
+### [“Nuestra meta es cero sangrados”: hematólogo pediátrico explica cómo detectar a tiempo la hemofilia en los niños - Metro Puerto Rico](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZFRmV1gxUEJKNUZRQ3Nhd25fUnF5RnlaMzItc3JEVjNVWmMtQ0VPeVZhMjhqVmp0Q2REODhWOWVIMHpEd2pzQkRiMWRsZVNySVB1ZUk0bEtHVFY3d0o4Y1M2WUpXQW9tcTk4S1ptdjFqQ2xwX0FyUlVCZ2F6RV9iVDNSVk95aTFEREpaSXEzcm51Q245d0tnMHg5WDN6blVFbTFzSV8wOVlDOFNlSmhnc1gwTThLeTVaMEtuRjA1VVZNajdUMWxTYUZZNW1kMVJrWHFLaXk1X0VPa04tWGt5c29PN29IQ1pjdlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [Metro Puerto Rico](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZFRmV1gxUEJKNUZRQ3Nhd25fUnF5RnlaMzItc3JEVjNVWmMtQ0VPeVZhMjhqVmp0Q2REODhWOWVIMHpEd2pzQkRiMWRsZVNySVB1ZUk0bEtHVFY3d0o4Y1M2WUpXQW9tcTk4S1ptdjFqQ2xwX0FyUlVCZ2F6RV9iVDNSVk95aTFEREpaSXEzcm51Q245d0tnMHg5WDN6blVFbTFzSV8wOVlDOFNlSmhnc1gwTThLeTVaMEtuRjA1VVZNajdUMWxTYUZZNW1kMVJrWHFLaXk1X0VPa04tWGt5c29PN29IQ1pjdlE?oc=5)
+
+---
+
+### [Denecimig muestra resultados favorables en la prevención de hemorragias en pacientes con hemofilia A - Diario de Salud](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTnhyWG9maExiSENNbU5jamVqR3c2UEZqVEptaXZLYUhnWlVZNVNkZlpBbWNoemhvOEFGOWU2dHBMbVBiT21fbG1IS2RUMnFLcHktMEhCZkp4VkVYS2FEMjdwaVRkMjhWT05kbGJkNW5FQUtYVkFIbzJhb3VwdmMwOFVKNkluR3o4UndTemx0a1JYUjNhU2pfU3duWXdhcGMyNFk5Z3hRaWJYMnp0MlNqeUVuUEhOY1JueWpuR3lrdmpFU1p1dEJxNGp3akhvOGh0UFg3TkxNelc2WGt3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTnhyWG9maExiSENNbU5jamVqR3c2UEZqVEptaXZLYUhnWlVZNVNkZlpBbWNoemhvOEFGOWU2dHBMbVBiT21fbG1IS2RUMnFLcHktMEhCZkp4VkVYS2FEMjdwaVRkMjhWT05kbGJkNW5FQUtYVkFIbzJhb3VwdmMwOFVKNkluR3o4UndTemx0a1JYUjNhU2pfU3duWXdhcGMyNFk5Z3hRaWJYMnp0MlNqeUVuUEhOY1JueWpuR3lrdmpFU1p1dEJxNGp3akhvOGh0UFg3TkxNelc2WGt3?oc=5)
+
+---
 
 ### [Etiqueta: Hemofilia - Correo del Orinoco](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYXJINS11a1ptSlJZekYyS0xUTll2U2ttV3RsS3IycHlLYlo3dnBKZnNXelA5Z1lkbWpBREx5MXJUNDhpLWVqcllnaE4xWXB6WkRsdUozTVpHNzZIN2c?oc=5)
 
@@ -53,6 +73,36 @@ Fuente: [Correo del Orinoco](https://news.google.com/rss/articles/CBMiXkFVX3lxTE
 
 ---
 
+### [Hemofilia en Colombia: derecho a una infancia saludable y activa. - El Espectador](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjFHNGJfNWtEXzdTMDFScTgzdFF0LUNQSFk2eUh3cTFjbVItbTJRTjRGZU5mTHVQMFROazIzcXp3QzkzY2FoalRiaXF1WUJZVk1VZl80a0wwUzdHY1VvaW9ad2ZuY21JZlloSEJSY09DX0tNU1Q3aUFheXBxU1dpRnFhNmRKVkNsX3pEdGFRTUU0X0E0SnIzZHhGLWx4NGFk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [El Espectador](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjFHNGJfNWtEXzdTMDFScTgzdFF0LUNQSFk2eUh3cTFjbVItbTJRTjRGZU5mTHVQMFROazIzcXp3QzkzY2FoalRiaXF1WUJZVk1VZl80a0wwUzdHY1VvaW9ad2ZuY21JZlloSEJSY09DX0tNU1Q3aUFheXBxU1dpRnFhNmRKVkNsX3pEdGFRTUU0X0E0SnIzZHhGLWx4NGFk?oc=5)
+
+---
+
+### [Metagenomi presenta datos preclínicos de MGX-001 para hemofilia A en ASH - Investing.com España](https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzA2T3hxUy0wc2dudTVka2pmNnkyNUNRck4zNjlNS3I5NnRHQ0dwWVA1eW9KTTQ4elI4enJLcVdKcGFtVjByMVNJMXFXS013Z0g1NEVneFJWRWp6c1BhekQ0aUM3V09iWUVteG5pbnF1ZHZ3RjF4aGZwSi1zOXR4LUJaTTJ4MzRod0tqbDM3di01cktTdm1kNmtFSklaNC1KcDd1ZDdVbzZKUkVTMGkzTjgwSzVnM1IyM2lRTUxZS3pJOUxtLXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzA2T3hxUy0wc2dudTVka2pmNnkyNUNRck4zNjlNS3I5NnRHQ0dwWVA1eW9KTTQ4elI4enJLcVdKcGFtVjByMVNJMXFXS013Z0g1NEVneFJWRWp6c1BhekQ0aUM3V09iWUVteG5pbnF1ZHZ3RjF4aGZwSi1zOXR4LUJaTTJ4MzRod0tqbDM3di01cktTdm1kNmtFSklaNC1KcDd1ZDdVbzZKUkVTMGkzTjgwSzVnM1IyM2lRTUxZS3pJOUxtLXc?oc=5)
+
+---
+
+### [Estudio revela que la prueba de hemofilia A no es confiable en mujeres](https://news.google.com/rss/articles/CBMib0FVX3lxTE1mTllKLXJwb1dIeTByaUFmY0RSUENmRlJRYnJkOWRJTmNPU05rYkVDVVo4d1Z6ZDU2SVNxY1I2NmhwbVlHcTMtRF8tQm9JeGRGWnFEVHRXMlF5dFZ3RUV5LUNfck1RVTY1bU0zUkpkcw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMib0FVX3lxTE1mTllKLXJwb1dIeTByaUFmY0RSUENmRlJRYnJkOWRJTmNPU05rYkVDVVo4d1Z6ZDU2SVNxY1I2NmhwbVlHcTMtRF8tQm9JeGRGWnFEVHRXMlF5dFZ3RUV5LUNfck1RVTY1bU0zUkpkcw?oc=5)
+
+---
+
 ### [La hemofilia necesita atención oportuna, no espera](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXcxREc3ekNhLVMwNVBMSE5rNjhEemdGUkdsRTFYZy1BSlpiUWFfN0h1c2xHOVRORUU0Z1h3emRIR3lxYVZWQXV6dDRXTHVST1BIa2loQWFENjE5QU1feGJSb0VfUGYweHl5NmxSa3dUQjV5dUI0bTdTMm44UHVuc2NtQkdwZDMzdnduTnFLYVNBWmRMc0J4TTNycTh6cm9pM3VDSw?oc=5)
 
 2026-12-10 <span class="news-indication-tag">hemofilia</span>
@@ -60,16 +110,6 @@ Fuente: [Correo del Orinoco](https://news.google.com/rss/articles/CBMiXkFVX3lxTE
 <span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
 
 Fuente: [ElHeraldo.hn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXcxREc3ekNhLVMwNVBMSE5rNjhEemdGUkdsRTFYZy1BSlpiUWFfN0h1c2xHOVRORUU0Z1h3emRIR3lxYVZWQXV6dDRXTHVST1BIa2loQWFENjE5QU1feGJSb0VfUGYweHl5NmxSa3dUQjV5dUI0bTdTMm44UHVuc2NtQkdwZDMzdnduTnFLYVNBWmRMc0J4TTNycTh6cm9pM3VDSw?oc=5)
-
----
-
-### [Noticias de Hemofilia En Colombia Derecho A Una Infancia Saludable Y Activa - El Espectador](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjFHNGJfNWtEXzdTMDFScTgzdFF0LUNQSFk2eUh3cTFjbVItbTJRTjRGZU5mTHVQMFROazIzcXp3QzkzY2FoalRiaXF1WUJZVk1VZl80a0wwUzdHY1VvaW9ad2ZuY21JZlloSEJSY09DX0tNU1Q3aUFheXBxU1dpRnFhNmRKVkNsX3pEdGFRTUU0X0E0SnIzZHhGLWx4NGFk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hemofilia</span>
-
-<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
-
-Fuente: [El Espectador](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjFHNGJfNWtEXzdTMDFScTgzdFF0LUNQSFk2eUh3cTFjbVItbTJRTjRGZU5mTHVQMFROazIzcXp3QzkzY2FoalRiaXF1WUJZVk1VZl80a0wwUzdHY1VvaW9ad2ZuY21JZlloSEJSY09DX0tNU1Q3aUFheXBxU1dpRnFhNmRKVkNsX3pEdGFRTUU0X0E0SnIzZHhGLWx4NGFk?oc=5)
 
 ---
 
