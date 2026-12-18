@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sulfanilamide. 4 indicaciones predichas."
 permalink: /news/sulfanilamide/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Sulfanilamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sulfanilamide?">
-<strong>Sulfanilamide</strong> tiene actualmente <strong>3 noticias</strong> y 4 indicaciones predichas.
+<strong>Sulfanilamide</strong> tiene actualmente <strong>4 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -29,14 +29,24 @@ Esta página combina las indicaciones predichas por IA para Sulfanilamide con la
 <li><strong>Indicaciones predichas (4)</strong>:<ul>
 <li>Vaginitis atrófica posmenopáusica (postmenopausal atrophic vaginitis)</li>
 <li>ulceration of vulva</li>
-<li>vulvar neoplasm</li>
+<li class="indication-matched">vulvar neoplasm<span class="indication-tag">📰 cáncer de vulva</span></li>
 <li class="indication-matched">trichomonal vulvovaginitis<span class="indication-tag">📰 tricomoniasis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/sulfanilamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva - Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vulva</span>
+
+<span class="news-basis">Relación: “cáncer de vulva” → indicación predicha «vulvar neoplasm» (L5)</span>
+
+Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5)
+
+---
 
 ### [Investigan presunto caso de tricomoniasis en niña de 10 años en Monclova](https://news.google.com/rss/articles/CBMixgFBVV95cUxQY3NTS09XOG9ZR0J3LWk1TGhYLU15YWhrdWZlUTVnV2d2TkFuY2liclFZZWRraC12clQ3aVdKU3U0UlByUUJCN3hzaHdqSkRYQ1lBVEpZZi1DT2JzYjE1T3ZUM3pRQ0N4cHBLWERpN2ZKYmF4WDlPTjZoVzRaMi1NSFJ4YS1TbXowaEZpY1VHOW41a0tpbjJiS21MVlg4NW5VTm0wd3NnTnJlQWZtTUIycTBzWEItMnBrMDFSTEd6dHVRNGtnRlE?oc=5)
 

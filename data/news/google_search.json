@@ -1,1357 +1,1201 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T19:00:30.840604+00:00",
-  "count": 99,
+  "fetched_at": "2026-12-18T22:53:33.589074+00:00",
+  "count": 87,
   "queries": [
-    "fenómeno de Raynaud",
-    "fibroma condromixoide",
-    "fibromatosis gingival",
-    "fibromialgia",
-    "fibrosis retroperitoneal relacionada con IgG4",
-    "fiebre catarral maligna",
-    "fiebre hemorrágica con síndrome renal",
-    "fiebre hemorrágica de Omsk",
-    "fiebre mediterránea familiar",
-    "fiebre paratifoidea",
-    "fiebre tifoidea",
-    "filariasis linfática",
-    "flujo vaginal",
-    "fobia",
-    "foliculitis decalvante",
-    "foliculitis pustulosa eosinofílica",
-    "fístula arteriovenosa pulmonar",
-    "gammapatía monoclonal",
-    "gingivitis crónica",
-    "gingivitis ulcerativa necrotizante",
-    "gingivitis ulcerosa necrotizante",
-    "glaucoma agudo",
-    "glaucoma crónico simple",
-    "glaucoma hereditario",
-    "glosodinia",
-    "glucogenosis",
-    "glucogenosis hepática",
-    "glucogenosis tipo 1",
-    "hamartoma condroide",
-    "hamartoma pulmonar",
-    "hantavirus",
-    "hemangioendotelioma",
-    "hemangioendotelioma epitelioide",
-    "hemofilia",
-    "hemoglobinopatías",
-    "hemoglobinuria paroxística nocturna",
-    "hemorragia cerebral",
-    "hemorragia intracerebral",
-    "hemorragia por varices esofágicas",
-    "hepatitis A",
-    "hepatitis B",
-    "hepatitis B crónica",
-    "hepatitis C",
-    "hepatitis C crónica",
-    "hepatitis E",
-    "hepatitis tóxica",
-    "hepatotoxicidad",
-    "herpes genital",
-    "herpes zóster oftálmico",
-    "hidatidosis",
-    "hiperamilasemia",
-    "hiperargininemia",
-    "hiperlipidemia familiar combinada",
-    "hipermovilidad del cóccix",
-    "hiperoxaluria primaria",
-    "hipertensión arterial pulmonar",
-    "hipertensión pulmonar del grupo 3",
-    "hipertensión pulmonar persistente del recién nacido",
-    "hipertensión pulmonar por enfermedad pulmonar",
-    "hipertensión renal maligna"
+    "miositis por cuerpos de inclusión",
+    "mixoma",
+    "mononucleosis",
+    "mononucleosis infecciosa",
+    "mucinosis folicular",
+    "muguet",
+    "narcolepsia",
+    "necrosis grasa de mama",
+    "nefroesclerosis maligna",
+    "nefrolitiasis",
+    "nefropatía aguda por ácido úrico",
+    "nefropatía diabética",
+    "neoplasia",
+    "neoplasia de células B",
+    "neoplasia hematológica",
+    "neoplasia intraepitelial cervical",
+    "neoplasia linfoide",
+    "neoplasia mucinosa papilar intraductal",
+    "neoplasia trofoblástica gestacional",
+    "neumonía estafilocócica",
+    "neumonía neumocócica",
+    "neumonía por Mycoplasma pneumoniae",
+    "neumonía por Pneumocystis",
+    "neumonía por micoplasma",
+    "neumonía por neumococo",
+    "neuralgia del trigémino",
+    "neuralgia trigeminal",
+    "neuropatía dolorosa",
+    "neurosis",
+    "neutropenia congénita grave",
+    "neutropenia cíclica",
+    "nevus de Ito",
+    "niños de la luna",
+    "obesidad monogénica",
+    "obstrucción duodenal",
+    "obstrucción intestinal",
+    "oclusión de la arteria cerebral",
+    "oclusión intestinal",
+    "ojo seco",
+    "oncología",
+    "orzuelo",
+    "osteodistrofia renal",
+    "osteoporosis asociada al embarazo",
+    "osteoporosis del embarazo",
+    "osteoporosis secundaria a fármacos",
+    "osteorradionecrosis mandibular",
+    "osteítis deformante",
+    "otitis del nadador",
+    "otitis interna",
+    "otitis media",
+    "otitis media aguda",
+    "otitis media con derrame",
+    "otitis media crónica",
+    "otitis media serosa",
+    "otitis media supurativa",
+    "otitis serosa",
+    "otitis supurativa",
+    "paludismo",
+    "paludismo por Plasmodium falciparum",
+    "papilitis óptica"
   ],
-  "failed": 12,
+  "failed": 0,
   "news": [
     {
-      "id": "3469ea67a4b2",
-      "title": "Darío Fernández, doctor: \"A finales de este mes y principios del que viene vamos a tener un repunte de la gripe, por favor, que la gente se vacune\" - COPE",
-      "published": "2026-12-17T18:18:23+00:00",
-      "summary": "Darío Fernández, doctor: \"A finales de este mes y principios del que viene vamos a tener un repunte de la gripe, por favor, que la gente se vacune\"&nbsp;&nbsp;COPE",
-      "sources": [
-        {
-          "name": "COPE",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVnNKMWpLTF96UkFsWDhGc01mVjRlVXNub0pfdWRPelpNWW5QcGZ0a29mYXFqcFRMY2hhVTE1dVRKT2s2TkZSMWNIRDF2Y3hrVlVTWnZwREVRcWoxSkpkNE9fME41SFVjdG1IbmR3eEl2dzZjRFluOXpnbjZ0OTlXalAxQXhEMmNRelBFSWN4dVFEUVNUYTA5M3dvOHBhNXJFZ0Z4VlhSWDNreS1uT3M3b1dlN0M5eFJlM2QycGNoWFZidFNzR2J0YU9aQmJuaDd4c0pMa0dPbTczeEF4cG9MS2o1WWZsWURoZWw2bkxPUjFSTW5hQ0llT9IB_gFBVV95cUxNdTFpTUpFMXFza3I3YkFGdHYwQUFsdjZIN09CQzVRWkhuMy16cExfQzM3YXg4b1VSUU9tQXhqNVBWQ0lxUU53VjRsUlpoeXZ5ZkZ5VXdFRW5rQzBvUFYwbFFIdDg3Mm0tT2JFNFhhaVBuVnI3bTc5aVFwVzAzUnFsazBncEpHTWViY2phMUxJZEp0VkZqSWJkRlJwa2ExSnZTYkVqc1plQzJicG1Db0IyeWliVWxYT05UaUVWbTBCYWVkMjFMb1k3RlN1OTVTV0JGTEtrQXZ5SUotVnpIdHl0SzYyLVhKZjF2R1pOQXhzZUxKY0lBbndqYnVPbi1ZQQ?oc=5"
-        }
-      ],
-      "query": "fenómeno de Raynaud"
-    },
-    {
-      "id": "29bc1da43b7d",
-      "title": "Hielo en la cara: qué hace de verdad este truco viral según los dermatólogos y quiénes deben evitarlo - Vía País",
-      "published": "2026-12-11T23:05:52+00:00",
-      "summary": "Hielo en la cara: qué hace de verdad este truco viral según los dermatólogos y quiénes deben evitarlo&nbsp;&nbsp;Vía País",
-      "sources": [
-        {
-          "name": "Vía País",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmFaZUxycHNYeHh3Si1UZVFmd0t3UVVOV096RDFDSVRxelR4bmoyLWVEa2tvVm5YSV9OU2I0WHRfMVVpZ01USjZxYWpaMFdVOC0zQ0g5OUtjUEpYVm5SQjZaOWdXZFgxdjFaaVJEUFUxUDY5U2MyUFpNb2NHZ3dkdmNZeHFhUnp5LVlMYndSX2hrR3NfNFZCSkZTdXR4N2JqVEw2TXc4YU5DV1hJ?oc=5"
-        }
-      ],
-      "query": "fenómeno de Raynaud"
-    },
-    {
-      "id": "4daa2bfe2d18",
-      "title": "Cómo se manifiesta la fibromialgia en mujeres y cómo se trata - Medios AZ",
-      "published": "2026-12-18T13:18:09+00:00",
-      "summary": "Cómo se manifiesta la fibromialgia en mujeres y cómo se trata&nbsp;&nbsp;Medios AZ",
-      "sources": [
-        {
-          "name": "Medios AZ",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWV9hUndlekFwQkVieHJZM19YXy0zZ25hMEZYMHNLVHhab2R1MVdHZmExQ2w0c0tvWTJhTXZ4dmR4VDViUl9uQzBSLVdJOWtaSWstZV8wcTBFQktNSkpfOUxFemNGYzNPOGVRSUFyZ01sT05NNi1qQmNPaXVpSHB2RVRURnJBcDd2ZENyUG1yemRzWXREMUEwamhCdw?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "2c388813f210",
-      "title": "El frío y cambios climáticos pueden aumentar el dolor articular sin empeorar enfermedades reumáticas - Córdoba Buenas Noticias",
-      "published": "2026-12-18T13:00:08+00:00",
-      "summary": "El frío y cambios climáticos pueden aumentar el dolor articular sin empeorar enfermedades reumáticas&nbsp;&nbsp;Córdoba Buenas Noticias",
-      "sources": [
-        {
-          "name": "Córdoba Buenas Noticias",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQR0JjSWdZVjJyd3NsWnJxMFdEaUlXYmxybDZNVUdqaURPemd5MVp5bUF1VEFRWXZCN2hTSUpxdGhYMjMyeXJxdkszbk9UNTlqOExoUElNSFJFTzBuN3JyQjNzX1JhMWhGZ0VCSkstSExsSUlJa1JpdVlXMmRVWlQtNnM4QzJ2V2Zfd3p6SjFVZU9IYUd2VlBBeEU1YldTZ1Y2YVZpakhiblpDaVIxb3cxQW96aExSQmxpUTNHSWNISHlhTERBRWNOaXlwSkNjYXMwbTk3T3kwalVTT0dva05TNWdxM3Z1YjZ3VjdWZkdSOHVrOC1mQU8xY3hoa9IBgAJBVV95cUxNcWt3bmkxajRMME5SYjd3QlFQVDl2dS1uQk5PWHZ3U3lNeVNpRmpReXJOY0xubTBNTFgxdC13SXZVWnhET2prOXE3SFBIOXVOR1lNbGZNcmIwdW8xSlRIR2h6T2toaEFYcGoteFRrUUxOV3phUmZTdHZzM19WMHp0emVRcnpUM0JvUzRhdzBMYm5fT0o4NDR1b0hNdHhQS0ZKZ2J1OEhuYXg5RjViLXNFb0NEdFBkeTZrMnJlYTU1djhfT2pOOFRFNlN5ejlVYm9JWUx0eXlzcnQtb3hGaDZFSWlWUjlpeS1oRFAwdnFRTjVSUGppa2YzejhQYkstbE9K?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "d974a8d5856a",
-      "title": "Los enfermos de fibromialgia denuncian que ocultan su enfermedad por miedo a no encontrar trabajo o ser despedidos - Cadena SER",
-      "published": "2026-12-18T12:30:00+00:00",
-      "summary": "Los enfermos de fibromialgia denuncian que ocultan su enfermedad por miedo a no encontrar trabajo o ser despedidos&nbsp;&nbsp;Cadena SER",
-      "sources": [
-        {
-          "name": "Cadena SER",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "b7706626a511",
-      "title": "UniRadio Jaén inaugura su nuevo proyecto ‘Simplemente Solidario’, dando voz y visibilidad a AFIXA y a las personas afectadas por fibromialgia | Diario Digital de la UJA | Compromiso con la sociedad - Universidad de Jaén",
-      "published": "2026-12-18T12:00:00+00:00",
-      "summary": "UniRadio Jaén inaugura su nuevo proyecto ‘Simplemente Solidario’, dando voz y visibilidad a AFIXA y a las personas afectadas por fibromialgia | Diario Digital de la UJA | Compromiso con la sociedad&nbsp;&nbsp;Universidad de Jaén",
-      "sources": [
-        {
-          "name": "Universidad de Jaén",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGVQNEtaTHZCV25MM0Iyc3huMFFBQ2pTRFh6djJqQ1Z6aXZMcUFQM3lFSkRjQ2hrQkE5dFJJTEJCeWNFcEhTZTlPWnRBVXBJOWFlOWNSS3FtLW1jV1c3VGllV1A0UDRZaV9VWHVkNjZ4R00xRU51UHNsZ0czUmRwc1RBZ012N3hQYTFjS2h3ajFNMzh2LVVSWGFaNGZFd3h1TmZJQ3BtS3hScTQ2bFVaT2ZDaVF4bGRzWml1cFFTazZUTVdiYkxZ?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "f96415e18a79",
-      "title": "La justicia niega la incapacidad permanente a una cuidadora de Córdoba con discapacidad, fibromialgia y depresión - elDiario.es",
-      "published": "2026-12-17T18:57:53+00:00",
-      "summary": "La justicia niega la incapacidad permanente a una cuidadora de Córdoba con discapacidad, fibromialgia y depresión&nbsp;&nbsp;elDiario.es",
-      "sources": [
-        {
-          "name": "elDiario.es",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "b604606fcfe5",
-      "title": "Fibromialgia y trabajo: el dolor que también amenaza el empleo y la economía de las familias salmantinas - Tribuna de Salamanca.",
-      "published": "2026-12-16T21:29:00+00:00",
-      "summary": "Fibromialgia y trabajo: el dolor que también amenaza el empleo y la economía de las familias salmantinas&nbsp;&nbsp;Tribuna de Salamanca.",
-      "sources": [
-        {
-          "name": "Tribuna de Salamanca.",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNW1xRlhtalRIYTU4Tm5Zdk9OZEhqb2R5dUZMeWhMaHEtREdnVGV6WFZTM3NHdGJzcnc4VnFrNTZhYjdnSG5PanJtUFNGZnB3Z3o0Yk5DOEdRS0JTb04zbTlBYWJnVE9xdkFhbHk5MWxmZ0VCdkxtVk1qN25tZmlMTkVDSk94bFB1cG9RMnlnd1F0REZkc25EOER4VG9vUVphRUY4V212X01Nbm5lS0JzRzNtU3YxNE9ocGNhalpONHV1OXpNRWRJblp0dWhoc25oVERRdGJSanpWWjlTRDFKQlBUUm5OU1k?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "33dde520b667",
-      "title": "Un estudio de FFISCYL pone de manifiesto el importante impacto de la fibromialgia en el empleo y la economía familiar - Palencia en la Red",
-      "published": "2026-12-16T17:44:53+00:00",
-      "summary": "Un estudio de FFISCYL pone de manifiesto el importante impacto de la fibromialgia en el empleo y la economía familiar&nbsp;&nbsp;Palencia en la Red",
-      "sources": [
-        {
-          "name": "Palencia en la Red",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeHhEMlg4ZF9xSEZGYi04d20tbDNvTVRiX2FtUXcxQ3BSZmNuVk1IUzM2NkxKb2poVnEzOVJFVVgwTjc1VEh6LS1ibmFiRFhPb0h4aXV5SnVSak1GOE1ER2VsX21mQlpjVWtVMXYwSUlLREZ4VlYyNWFERlA0NGlmdGpuSFlWaDUtQjd1bEtkMWoxSVc3UGZWRnNiMEllU3B0dXg5WjI4cEFBYkJ2WDc3NktvNlFjTngzQXZucFpHeEwyblQ5aTJvdi1Gako3M2JsMVVXYjk0NGQweDNXWkVZRGV0RQ?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "afad68a3c67e",
-      "title": "Aitziber Arancón publica ‘Fibroplaylist’, un viaje musical por la enfermedad crónica - tele7.tv",
-      "published": "2026-12-16T17:27:59+00:00",
-      "summary": "Aitziber Arancón publica ‘Fibroplaylist’, un viaje musical por la enfermedad crónica&nbsp;&nbsp;tele7.tv",
-      "sources": [
-        {
-          "name": "tele7.tv",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY0haVm55NGZRSFBpOXBYMmpqbmRSaW1OTHdBSzR0ZkFtWFVfVHRqTmNJWDVnYkJ3cmRnYnNFdEZXUWdDbnBNTk9TbFFZcmtDeTNTZTJMS3NSajNQZ1AwcjlIQkVQRmNkSXhFSEJOODBZczR0NkhUNktxX1pWRXFWVVdZRUdEMDcydk11U09ieW9QM3huWG1rR1l2bkw1VENzQ2RtdDNlcG9aQQ?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "c3fe42afbadb",
-      "title": "El apoyo del Puerto da continuidad a la fisioterapia, el pilates y la gimnasia terapéutica de Fibronuba - Teleprensa",
-      "published": "2026-12-16T16:12:30+00:00",
-      "summary": "El apoyo del Puerto da continuidad a la fisioterapia, el pilates y la gimnasia terapéutica de Fibronuba&nbsp;&nbsp;Teleprensa",
-      "sources": [
-        {
-          "name": "Teleprensa",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTzJQSzdGTlhueGNjOUFjNl9NaEY4dXRoYk9zd01Pd2V5VHRRbkk2dTAxWXZQQnlQbnpsQW16RUQyMVg0MVJEUkphM091c3N6TXpRRkhlblFlOTZYV2dxWE9fOXJxeExsQjc4dWdSX1pVcGRHa0lhMEVzWm5OazBxRnhXT0RfNktETG05WGxrT2NyRWRwN3VOSlVLM0gxLV94U2ZSdEI5TGF0c25ucGlsWU55MEN5am9xZUYtSmU0RjZKRE1GNVJGVmtrdlB0U3RlTkhiTTJ3QkFycExfcEpqUmk3aUXSAeoBQVVfeXFMT3A0ZzczWWxkVHdqbER0NzhLVy1PazRwRE9hSjBXeGx5bzNHWG14eWJ5eDRYOF9aZ1FwNG5vRmh3TXM1a0ttY2VSVWNsOFVNSTA0dThQd3VVNzlhMkppMkk1UVFHUjRTdktOdzhlRDZ4Z1A1UWtPTnNaX21xcV9NMDRWY2pyWWlobVZuOXdPa0xNTGgweXBvMDFtbjZpWlRYcXN4aTdvLTVuYWU1ZkxWeDk5dExTMzVaMG1Wa1Fmd3ZjSmZLUGpfenAwWFpvaG9LcWVsei1WSWNEN0diQkZGNHhRVkhTbHdPZkln?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "510ca8c691ba",
-      "title": "Simplemente Solidario archivos - Hora Jaén",
-      "published": "2026-12-16T13:05:14+00:00",
-      "summary": "Simplemente Solidario archivos&nbsp;&nbsp;Hora Jaén",
-      "sources": [
-        {
-          "name": "Hora Jaén",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBldHk3NXRrSjVBamY2cmpKVU1FWXZNbkZnSmd4WTRuRG90SEdVRldMS3MtalFsZlJUU3RkOGdIc01BaDRsdDY5Q1NYOG9PZ2VFdEFTcVV5OEN0VmZnZ0IxZw?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "3e9696003a17",
-      "title": "Hantavirus en las Américas: diez países reportan casos y defunciones; OPS llama a reforzar vigilancia epidemiológica - La Web de la Salud",
-      "published": "2026-12-14T11:21:36+00:00",
-      "summary": "Hantavirus en las Américas: diez países reportan casos y defunciones; OPS llama a reforzar vigilancia epidemiológica&nbsp;&nbsp;La Web de la Salud",
-      "sources": [
-        {
-          "name": "La Web de la Salud",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR013YzJtVXJ0a2JNZGFJSXgtalVaWmZON09rRVYzVzNSaGotNnRhYy0tODFCX1VoUGZ6YmhDNG1COG9rSlRUbmJrZWVrOFRPT2wzV242c2g2ck14ZFFENDl0b3VHY0dweFlOVnhxdWZHVnY1amhLUmhBdWRnbEJvNTNVTXo3SXl1T3BDdmxvVV8yblo1VDU2RmEwVQ?oc=5"
-        }
-      ],
-      "query": "fiebre hemorrágica con síndrome renal"
-    },
-    {
-      "id": "e4db9d2310ee",
-      "title": "Limpieza de cisternas: deben lavarse y desinfectarse dos veces al año - El Sol de México",
-      "published": "2026-12-18T18:07:51+00:00",
-      "summary": "Limpieza de cisternas: deben lavarse y desinfectarse dos veces al año&nbsp;&nbsp;El Sol de México",
-      "sources": [
-        {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUpzdU90TTVqNXMxaFhwaHBmeVlLVUE1aVhLZEZucmdZczlha3RZU3JIanVnWlBlaVVockZWb21rZEdWWW82RTJpMERmdWtwZVljajVYYUlKa2J3X04wRUp1VDJwN3B3WEJaMC10ZWt2WlplOUtRQjlZdUJzb2NhNW1oYVpZMXUzT2VOSnJ6RmF2YWJybVFmWmI4N0ltY2tCY1Rza0JVVkltNEdGMUhJQUVWTXlFcE16OHBoMkItampjN1BQckE?oc=5"
-        }
-      ],
-      "query": "fiebre tifoidea"
-    },
-    {
-      "id": "9a153e881ef9",
-      "title": "Deportación a un tercer país: un eritreo con protección contra la deportación enfrenta su devolución el 20 de diciembre - immigration-analytics.com",
-      "published": "2026-12-17T22:33:50+00:00",
-      "summary": "Deportación a un tercer país: un eritreo con protección contra la deportación enfrenta su devolución el 20 de diciembre&nbsp;&nbsp;immigration-analytics.com",
-      "sources": [
-        {
-          "name": "immigration-analytics.com",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3RsUnI5Tno3MFBlaTNlWmZZS3dWMEFTc1ZBRHVEZnd2b3J0cmlrV1dYaXZJeHpXQmRlNGE1VDFnSHFaME53aVgzOUtVZjlYbmh1WjZkS3hPaUl1cjNlNUFqVFNVaEMtMVBwdFpna3VMaWZIaWVyQURfSWNhMmM2ejlMXzlqRUxrNnpFQlBvT08?oc=5"
-        }
-      ],
-      "query": "fiebre tifoidea"
-    },
-    {
-      "id": "b65ce64f52d4",
-      "title": "Cantabria apoya el acceso al agua potable en escuelas de Lima Norte - Ifomo Noticias 24h",
-      "published": "2026-12-17T18:02:43+00:00",
-      "summary": "Cantabria apoya el acceso al agua potable en escuelas de Lima Norte&nbsp;&nbsp;Ifomo Noticias 24h",
-      "sources": [
-        {
-          "name": "Ifomo Noticias 24h",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRGdwaDFuMTlHTzlyQnNBbDNXd0UxNXFLYXJRLTJCa1k3MHVNZGtGM3lJRHdOa3lHRFBmcUE0NmdLVEZMLUdWR1IzNmthT3NwdTAzOVRlMzRBQkt2NXY1Ry1xbDFXY1RYcUNZbUlFX2pibUVIdW1sdVBsV2FqcUFmNkV1ekQ1TUlscnpJb1dTYzl3VHZpcmhBazR4eGtCblJ6d2t5ak9LcEZ6cWF2Y1dmS3p4a2JMZWNsc0pCUXJ5ampHb19nZjY4Z1ZtaElMX3RRV0c2ekE5Qi1td1E2aThKY9IB5gFBVV95cUxPMW42TldMckZCMzNnclVHcXpWTzl3Ml8xU180OFpLTXd0YlFkMWpKeXczTnBCR2p5TEw3VnAxVzNjdWhJYURKdk1OaU9Ea1NUVU5QejNRR3JsNGJ2MWVrenY3SFNLQ2VCakxhVlZGX3hRckZGT2JHaVNMUVFNWFZkWjFhcko5bE5odi1GNXItNzctSzZBZXpMQ1NSU2dPT2V3OV96Z3NnQU94T08xTHdTaWkwemlJVmlSQ1NuT3dQM3VFMGIzZW9qOFRhaXNHdVJSRXUzOUpmbkxPRll5bFZHTHlKeThaQQ?oc=5"
-        }
-      ],
-      "query": "fiebre tifoidea"
-    },
-    {
-      "id": "0c3143df58d9",
-      "title": "Refugiado eritreo deportado a Guinea Ecuatorial por EE.UU. podría ser devuelto a su país - Infobae",
-      "published": "2026-12-16T18:16:00+00:00",
-      "summary": "Refugiado eritreo deportado a Guinea Ecuatorial por EE.UU. podría ser devuelto a su país&nbsp;&nbsp;Infobae",
+      "id": "37fa4acf954a",
+      "title": "Brandi Glanville asegura que la protuberancia que tenía en el abdomen ahora le deformó la cara - Infobae",
+      "published": "2026-12-17T15:48:00+00:00",
+      "summary": "Brandi Glanville asegura que la protuberancia que tenía en el abdomen ahora le deformó la cara&nbsp;&nbsp;Infobae",
       "sources": [
         {
           "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLXd5emlMbmJsaGJtTGZlMWxrdC0wMmRLMVZCajlHRDlNdXlsQjN0X0RFVDFwSV9TSldZc040Q0ttMzVWc0k2aXJfeXhnMVVyWUMyRnlZWFIzSUkwbmtLWVJfQklPWWlmZWdOTlNxOHhsbHhqcnY2X0VVQlMxVy1lMkFENEFmTzRzQk1ZU3JIQzRscW1ONGVKWTg0dDVkSExpd24tSjNXQTdHRE1BOUQ5X3NLVnNWQU9KTjVGYXNwYUM1dG1FZDB0bTB3eGY0LW5HeVhrbmx30gHwAUFVX3lxTE1WZHpyMmlKVEp5ZDhnRjM2MEUteHNOdV9jdUNKNnFXWG1Mb0pFbTItQU1xUWVtcm9GRHVLbXFBMzdWanR2ay1TeWZuYnFvdllpTXU3VVo5Y2ZVN0NLRllUQURtWUwxU2VZc3B3OEl2bzJDVXJsUXlJNXFFOFVTLU9YcGotTDd3aUpZSXV3QWtMWWNtaEYtUHFtalRyS0MyWDdNWDZRMlZNOGEyYnRjZDdEUTZxZUxTNDU3ZUxjR0FHeElwWG5mVHM3VlRjSFlYdzdkQzV2QkZVdkdJbG1IaFZfQ1lpLVhBZ1VGcmxRRW9BbA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVGRjbENhanFuTGNJUW5HdGpjMGVnNC14QVBmYUZ3TWlTLXh5amJldWM5eXowYTBSTTJ6VUVfRnF6ZnVzV2pqWUFmaGR2Mnd1QS1CbC1RVUtGajA5alhmbG5OcXpvZW5wU3FJVk8yWEZKOHZPOV9aN0VuRU9qTDdTYzd6WmRIcTc5dEdSSVE5T0JNb1M5elVUVjFtTEQ1cnNpcm1aSFlXYUIzNjZZUzAxRVB6RjhCYzJsb3E5YzJXLUtzb0tvc1VqOG10dVdnVXNyakJDTUJuc2ZMTWNfUHV30gH6AUFVX3lxTE1NcEFZWmpWVk0zdGkwMS1WT1NkYTN2YmMySG01cWRIdHd5WVJmMmxFSHBUOGNOdDA1T2E2YzVham9WVmN3NjZSV1hpLVpjVGZjdHhxLTNSR2VQQWRXblBmMnJ0N3BzZ1hwd2NjWG5IdGxuSzBzbk1Jcm9HdjVOZWttTlExWnRoMllRNC15cmFCbnZ2Y3h2ZlJWMGl6WVE5RkhEQkdweTVkNzRWZ09HMmxuSzU4NVZzZlJGTGE0bWxZZ2RBUnBXN1FISXdpWDVDQkN5YXk3REdsQnRUTjJrWG5STGMxT2Z4LUNwRW5tOVZuRmVZaDYxZDJtWmc?oc=5"
         }
       ],
-      "query": "fiebre tifoidea"
+      "query": "mononucleosis"
     },
     {
-      "id": "29395351aee0",
-      "title": "Panel diagnóstico de bajo costo facilita detección y vigilancia del dengue - Lab Medica en Español",
-      "published": "2026-12-16T04:33:34+00:00",
-      "summary": "Panel diagnóstico de bajo costo facilita detección y vigilancia del dengue&nbsp;&nbsp;Lab Medica en Español",
-      "sources": [
-        {
-          "name": "Lab Medica en Español",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMWxBXy13bTFzQzdwamNxbTlMeXFMUmxxUnlHRWplVzdpRklHUmhDeDd4SFVaaTJIeWVoQVNaZkdWN2I2VkhZd0NlY2JZbVVHbXNzTWpreWRiSWI2aElCal9YYWlQcXlhVXI2QWhDTzhlT1djdVZkcXVQVF9WMlNuNC1vVWEyWjI0Y1RzY3dOVlI4eVZOVi12elY4dzZjbGxKb2VlVzlwVTJEeXZsZ3hjNGl6cUdqMzh0bDRfYTJ4X1djcnF0X0tPYTR2UENvS2NqTXY40gHcAUFVX3lxTE9WRlotaktfU3FzRWptNmpoOUhCSXVHVE4wdlItUHQtVklsMFNfclUyVms1TmVKY1d5c2k5dDNHYmV5eGFHNUpNeE1Pcm1HRlZXdS1MckFNNEJHUGMyUjRkbmRyNGlYc1E5bHlzTHFUcjA1ZlZMR21SSmNTZE1ieDdiOWEtTktlMW5xN0ZGX1pIM0JaYkVMRnBFVlhuSUJpLWQzRl85NkhwZG12d0RTNmlNYkxrWWlGQXV0RkVRVEE0Zy1QWjEtTm5kdWNBcFFhSXBwSFh1TXRLSVRLUFQ?oc=5"
-        }
-      ],
-      "query": "fiebre tifoidea"
-    },
-    {
-      "id": "b065d1af5308",
-      "title": "Urge tener un marco regulador de las aguas ante cinco años de retrasos y riesgos latentes de salud pública - primicias.net",
-      "published": "2026-12-14T13:26:57+00:00",
-      "summary": "Urge tener un marco regulador de las aguas ante cinco años de retrasos y riesgos latentes de salud pública&nbsp;&nbsp;primicias.net",
-      "sources": [
-        {
-          "name": "primicias.net",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaTNMWGx5b242VXFETldBcWFyODRkRmwySFVsN18zR09haF9JbEJmcWhsTU4wdVdKaXVYSXZLWldqUWJVMFlaaHFCUlBRMFpYUmhSeXhsNGNMNm55N3NubURrQkhQMWFXb253RUdsVXlqR1Z0TEJXLUgyMFZhc25rb2R6bHU2QlduLWZybk93RGdLbFFkLTNBNUtEMWFfTnhoS2xldWFMbDFqMFlnbkM3NUVkMWwzejNHLVhiUUJheFVHR25qU09ZX2tLb3kzUQ?oc=5"
-        }
-      ],
-      "query": "fiebre tifoidea"
-    },
-    {
-      "id": "55ba92f0a6a5",
-      "title": "La arena y la alambrada. Los republicanos españoles en los campos franceses de 1939 - El Independiente",
-      "published": "2026-12-13T23:06:56+00:00",
-      "summary": "La arena y la alambrada. Los republicanos españoles en los campos franceses de 1939&nbsp;&nbsp;El Independiente",
-      "sources": [
-        {
-          "name": "El Independiente",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRzVUYjRCakFXQTVvd3doNVBGdS05WlVmWFRKbl9WY09RNm5IVXE4M0kxX2JZX2FPdFJVSnlDTVFxYmVLbjNDdU5sc3ViMlVDeDMzX0xiSzBFR3pNRU03WmRxbmlpOGVvTzU5UjBuVHlRMndCTWg0NHV0anNjb3NqMEJFMFk5YU13Qk9VZFBEREVwQ3NUek42c2tacUlDVFZ2QXRTdnM1Q2ZNWjlDWmJYVGRITGIwa3dSaFdZTllJRVhxZzBseHZzdFpvT2VMV3JHRUtTONIB1AFBVV95cUxQRzVUYjRCakFXQTVvd3doNVBGdS05WlVmWFRKbl9WY09RNm5IVXE4M0kxX2JZX2FPdFJVSnlDTVFxYmVLbjNDdU5sc3ViMlVDeDMzX0xiSzBFR3pNRU03WmRxbmlpOGVvTzU5UjBuVHlRMndCTWg0NHV0anNjb3NqMEJFMFk5YU13Qk9VZFBEREVwQ3NUek42c2tacUlDVFZ2QXRTdnM1Q2ZNWjlDWmJYVGRITGIwa3dSaFdZTllJRVhxZzBseHZzdFpvT2VMV3JHRUtTOA?oc=5"
-        }
-      ],
-      "query": "fiebre tifoidea"
-    },
-    {
-      "id": "2bf0db944bb6",
-      "title": "Crítico desabastecimiento de agua potable desata protestas en Piura - Diario El Tiempo Piura",
-      "published": "2026-12-13T13:04:45+00:00",
-      "summary": "Crítico desabastecimiento de agua potable desata protestas en Piura&nbsp;&nbsp;Diario El Tiempo Piura",
-      "sources": [
-        {
-          "name": "Diario El Tiempo Piura",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjRRbmd2SFQ1bzhjUm96QndPbTRITmJGMy1FRzhPNTQwa2NYTUZYblYwWndlT2Y1RERUMm5RNF9CaDJlY1B0aFNhbzZJYldtd2dZTTBDVkdEZ1JoaXBUNHNSbHUwNXFqMldxZlJVVWdBdEhFV0RKUWJSZEt4X0N2NHFNWWNRZjhoSGV6TXJ0R0xxLVNkMWZQWGN3?oc=5"
-        }
-      ],
-      "query": "fiebre tifoidea"
-    },
-    {
-      "id": "84f1b9fd20a1",
-      "title": "Magh Mela 2027 en Prayagraj: fechas, acceso y alojamiento - Pixidia",
-      "published": "2026-12-13T05:38:21+00:00",
-      "summary": "Magh Mela 2027 en Prayagraj: fechas, acceso y alojamiento&nbsp;&nbsp;Pixidia",
-      "sources": [
-        {
-          "name": "Pixidia",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GTkRSN0RIa1RDYy1zLWtyR0ZydXBlRXR6aVB5SnpZcl9zX1gyRnFFcU5TREZLUWxnUWkzY3lBZ3NqZXhCM3JiRE0yZ0x6OFllSURLYzRtUlNnVWZfbnVadlRKbEo5V0hJWHQ1VDlFZ2wtOXlWTHc?oc=5"
-        }
-      ],
-      "query": "fiebre tifoidea"
-    },
-    {
-      "id": "fc16ee96d96c",
-      "title": "No solo el dengue: leptospirosis, chikungunya y otras enfermedades preocupan en Perú por El Niño - Infobae",
-      "published": "2026-12-12T20:04:00+00:00",
-      "summary": "No solo el dengue: leptospirosis, chikungunya y otras enfermedades preocupan en Perú por El Niño&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObUk3eUluYzhnZk0tUlM0X3ZsRF9NSDhLY2ZYNnQ3dlNqcTlrOWtKQlNyX0Q4ZTFfSTNJelNQczZMUGxqWkNXQTJTZTVzcklweF9yYzlIZG9HX3RHSWg2MUtLLUMzVnNKc01XNGNiOHZER3FaV3NZUmstNkg3c0hNWEM4YldhZktxT19qN3pzcVlFZndZbEM1ZUNQdmppQW9SdEJqbnBxcElsSlZvM1l2N3E4dnNTLU1MVDJxam01M2pkTUhWSXBfLU5ES21oeUlO0gHrAUFVX3lxTE8zMUx1RnBBdTZSWHhkSGFkd1lQOTFrcXhMZFRpM1ZHRlFhMGwxWnpoYTI2TGI2QWRYeHNFbl9oODljTzVVTU9Cb1R6ZkpfZTJTTUhRZ0ZTejNhYm55LWJZNGk5RW9pTXlnMnBYQ3hVNkF3Z0ZlTktIejhoZXdyU1VLZERKMXdSSllzY0tRSnVyYnp4aE1PTTAxNGw4aEhKbl85czdCcC0yR19TRkt5dWNZYjNKbmJYZkFVUDRoLWN3RW9aSDJRR053MWM1V3NDR3FwX3A2N3hmaENEODJBcHJENzdzOFJpYnhqdVk?oc=5"
-        }
-      ],
-      "query": "fiebre tifoidea"
-    },
-    {
-      "id": "96718eae3356",
-      "title": "Los servicios de emergencia rescataron con éxito a una mujer embarazada que estaba dando a luz en un taxi. - Vietnam.vn",
-      "published": "2026-12-18T11:22:24+00:00",
-      "summary": "Los servicios de emergencia rescataron con éxito a una mujer embarazada que estaba dando a luz en un taxi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xN1NnUnhncTVwVWMyS09MX2ZQQVdHM3pjRTNtRGU2N0tqeVBxc0RnQVpHRXFhdlkyb0hEaXlGcGN5XzZhS2JfQVpoOXpHM3B3VlZrcWxkYWNKek9CUmVFNEhkWnNkLUdwa3NoZTkyckFaY2lFNWVWZmdnMjJpZ1U?oc=5"
-        }
-      ],
-      "query": "flujo vaginal"
-    },
-    {
-      "id": "a0949ffac0a4",
-      "title": "Si una mujer no presenta síntomas, ni picazón, ni dolor, ¿aún necesita un chequeo ginecológico regular? - Vietnam.vn",
-      "published": "2026-12-16T03:57:42+00:00",
-      "summary": "Si una mujer no presenta síntomas, ni picazón, ni dolor, ¿aún necesita un chequeo ginecológico regular?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXBYTGYzRjEyLWNnQW1peE1ILWE0V1VGaWxOdGpCa09pQ0lva3M5MVBBUzNnbHVyMlJlNV9MemJVZktWMEdVb2xGekdKRHg3c0F0Q0xYSGMxV0dlbllMeW1xcm8yOU56WEYwckE3S19MRGNKbThjbGxfZVlQLUQxN0t6VmFRQzJjMHhQcVdlRlM4U2toQjc3OHc1VklhWEtjbTNUdllUNUg1R3B6dF9UYw?oc=5"
-        }
-      ],
-      "query": "flujo vaginal"
-    },
-    {
-      "id": "3dd80705c545",
-      "title": "Familia denuncia negligencia en IMSS Bienestar, les entregaron el cuerpo de una bebé que no era suya - La Silla Rota",
-      "published": "2026-12-16T01:14:00+00:00",
-      "summary": "Familia denuncia negligencia en IMSS Bienestar, les entregaron el cuerpo de una bebé que no era suya&nbsp;&nbsp;La Silla Rota",
-      "sources": [
-        {
-          "name": "La Silla Rota",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdEgwMExRMlJQa0hoWlB3MTdISWhEa0hKU3JId0M1VjN6Z3M4YzB5T0hoUGlDcXZTTmdZdnhUaUEyY3FGRTFVQzk4RWlzT1M0MmplS2Z1STNNN0dsVF9aVHpuaktJT3NwWWR1Nm9EUHVkWmotNUVhZTZIcHpMdllpNTRaaGY5NTR2cW0xaTF1U2prQnRJODlTOWE1OEN0eFU2R3NRaTF5WHRLVDY2dGtmN0hoeXJPeUpwWGlxSFE2a2U?oc=5"
-        }
-      ],
-      "query": "flujo vaginal"
-    },
-    {
-      "id": "6231141f86cd",
-      "title": "Frente frío 12 provoca temperaturas de hasta -15 grados en México - Notigram",
-      "published": "2026-12-15T13:58:55+00:00",
-      "summary": "Frente frío 12 provoca temperaturas de hasta -15 grados en México&nbsp;&nbsp;Notigram",
-      "sources": [
-        {
-          "name": "Notigram",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHVzQnRGb3lkeGxUMHRWcWt5dC1ESGJ3X3BsYjZpYTRrRU1QQTF0YlhyaVZYb2Q0ZmY4Tmx2WGdMVUFOTHVQQ1ExVk4yZXUzWHBFZlN6MzRORDd0Tkx4emhSM0ZYdnhVcVlTMWZWT2xqM042VU9ZM05MWUh0SnJteUVMMUN6ZnlaQV8yV0lEWmdsTVN4ekgzbEpuYmxMeF9tVVI1SjIzcHJ6alFDU0JNU1ZCRlg3QWZlbUE?oc=5"
-        }
-      ],
-      "query": "flujo vaginal"
-    },
-    {
-      "id": "6caaca4cf838",
-      "title": "IX Festival contra la LGBTI+Fobia de Taco - Lagenda",
-      "published": "2026-12-18T13:59:06+00:00",
-      "summary": "IX Festival contra la LGBTI+Fobia de Taco&nbsp;&nbsp;Lagenda",
-      "sources": [
-        {
-          "name": "Lagenda",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1pFbzhlTGtEM0FWVGhOTTdKMnJqNnVaZlVTY2tmU09SQW5qLWtiejVuamZJemdmREZQTlhocEt5dnd5czlJbk1HaXJQSWJ1MHVZMlZRZFJSazJVckh2VkVBQ2Q5MHhKbndiYU5FcDFVUXh5ME9aQi1QWW15bDhELUdJVlk1YTlUTWozMWN3R0xseXJCXzF5SXlHcnNMZ2dHUkVKc09n?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "aa2c50551447",
-      "title": "Herramientas para el abordaje veterinario del miedo y la ansiedad en perros ante la llegada de la Navidad - Diario Veterinario",
-      "published": "2026-12-18T08:30:00+00:00",
-      "summary": "Herramientas para el abordaje veterinario del miedo y la ansiedad en perros ante la llegada de la Navidad&nbsp;&nbsp;Diario Veterinario",
-      "sources": [
-        {
-          "name": "Diario Veterinario",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3plVV9EVEtpcFc3eWhHWVpxcHdZb25BeW9OWW4weVVCRWRSVG13U21SYi1vWGJzdjltdV9HN2hOSzcyR1loYVptdHNPc1hhZVpER0JKWlFXTGU0UmxEc2xsYkpaSWM1M2NWcFdYVlFtYWFxZTdPRzRRODByZUJUa0ZxT21ibmFUWTA3dkdZOEdFdzI0cUFpY3lPTzhkUVUwbEwxTUhzbmxhY1k?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "e03461687e12",
-      "title": "Caifanes, Fobia y Moenia encabezarán el Vive Latino España 2027 - renegado",
-      "published": "2026-12-18T02:06:49+00:00",
-      "summary": "Caifanes, Fobia y Moenia encabezarán el Vive Latino España 2027&nbsp;&nbsp;renegado",
-      "sources": [
-        {
-          "name": "renegado",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY3dnOHp6dU1SR1NvekJQTUZwTnBTTnZCd3YwTHNILTRtM1hYUEl6YXlGS2ZyR0ozdnI5bVBhRE11aHBLV2hUMW5pZml4OFJSUnFhekRBYVhMelFaWjBOOFhvUzR2U2ZZS0FFSENpZERaQjFNU3dnaUdGZkxrOUhYZWEwZ1ROOEZMUi1zX1B6SjFsWWczSzViMWRjUUFMSEsycVFOZU10X0RZSnlxZ29Fd1N5YXNub1I4eXNNYnVYT19RLThGNGowakRlZW5ldGZ2MlhMMUlfY3lMWDYtcmhxbA?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "9ce606f478ea",
-      "title": "La Laguna acoge este viernes el IX Festival contra la LGBTI+fobia de Taco - El Digital Sur",
-      "published": "2026-12-17T21:30:39+00:00",
-      "summary": "La Laguna acoge este viernes el IX Festival contra la LGBTI+fobia de Taco&nbsp;&nbsp;El Digital Sur",
-      "sources": [
-        {
-          "name": "El Digital Sur",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbmY2U1V6NEw4UWJlR25vY1RiS2ZTUTZTcGZTWDZ5bHIyRnd1SXNpcV9NT1BJUUFwUWN4dXNrRHdIS01xNjZvZXRrdFdyU1F2VTd0a3F6d3pRcVFpWkRnem1neldWZlpaaUd3VDZIdHNRZW5DcndlcE9vbVp2YlMxVXNGcWZud1VhLUYwTUpB?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "fc0c027d3a65",
-      "title": "Taco celebra este viernes su festival contra la LGBTI+fobia con una marcha y actuaciones drag - Eldía",
-      "published": "2026-12-17T20:00:58+00:00",
-      "summary": "Taco celebra este viernes su festival contra la LGBTI+fobia con una marcha y actuaciones drag&nbsp;&nbsp;Eldía",
-      "sources": [
-        {
-          "name": "Eldía",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjN6LTRVS01UaEQtbzBObWFseTVUM1dDWXpNQnB0OWZmdktFRHlOeTdvWkZ1YXp4MFp3RHFRMm5zcy1faDNubHEtajVUREdFM2stNUtoSnBMamcxemlLelpnM1lpNEdDSHJkZlBXVzlNQklFTjlxMk1jdGY2d3ItTDZDMkZmbWJva3FaX0hTdnpkeEUyalk00gGcAUFVX3lxTE9DZkg5a0RZTkFiZUVBcVMwaWQ5MGNHY1JXV2J4cHBJWmNqUktVN3ZrUHg3Qmw1aGhYeGFhLWFaMTRUUEM1NnUtMF9TWnI5RVV2TmZVazNvN2JSY1R6RjV0Vk12UDl0emJJX2pvemphemdydFhaQUViOUJYbGQwV002WEZ2R3VmVXRoVGhzUTB0dXNTYkVZSVRjMzdGcw?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "7ee9372fa5a1",
-      "title": "Cartel del Vive Latino España 2027 con Caifanes, Fobia y más: Checa fechas, boletos y todo el dato - Sopitas.com",
-      "published": "2026-12-17T18:18:21+00:00",
-      "summary": "Cartel del Vive Latino España 2027 con Caifanes, Fobia y más: Checa fechas, boletos y todo el dato&nbsp;&nbsp;Sopitas.com",
-      "sources": [
-        {
-          "name": "Sopitas.com",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3RTbW9jeF9TZGlOSW1uU0JoMGNIWHEtNUYwRFBrTXFPbldrRnVTc21lUlg4aHpwVThjZ09xTnJKLWJ6NU5jbDZjNzRBdWZQY05feURYeHV6Ul8xMXVsbDhjNnFrM01jSm00VGo3T08wMmhsVmdXNGhmclIzNl91OEpyOA?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "38fe1fdd9c21",
-      "title": "La Laguna celebra mañana la novena edición del Festival contra la LGBTI+fobia de Taco - La Voz Canaria",
-      "published": "2026-12-17T15:09:32+00:00",
-      "summary": "La Laguna celebra mañana la novena edición del Festival contra la LGBTI+fobia de Taco&nbsp;&nbsp;La Voz Canaria",
-      "sources": [
-        {
-          "name": "La Voz Canaria",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0w3OFo3dEZidGpld3hDS0dqTjRrM1o1dFpaaktWV1dfTjUwWHByUzJ5VWs3UlZMeEk4MjNCdEFtamFPd3I2WXRMdk5CcUVBb3NQUTdzaHp6a01FTndFc2w1bUhHVTRfR04xVHo0RkpSNkV2cVBLdmhYSnZCc290VnloN3dIazBHc1ZLYWpOandJcTRGdkc5Qk5LNTBxRzN2eThIbnNGZGdyZDloY0JBZHN2ZnVmNTloZEpFS1dBemxhSWNNRE5Oel83MDdLUEhQMGRJLXYwalNCbVdyakE?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "57e1b6a35bf7",
-      "title": "Festival contra la LGBTI+fobia de Taco: novena edición - Canarias en Pleno",
-      "published": "2026-12-17T14:46:17+00:00",
-      "summary": "Festival contra la LGBTI+fobia de Taco: novena edición&nbsp;&nbsp;Canarias en Pleno",
-      "sources": [
-        {
-          "name": "Canarias en Pleno",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3cXA3a3U2TGJ5RXFnUHl0SFVFalMwcjF1aXB0blhUdzBReHY1NjdpZWc3eHpvNDJYUVNhd21naENnODFEYjZJR1NqMUdyZDJkbFVPNWlxMVlHUmJLVG1HTkl1WEtOM1RyMzVPWVhQcmphZw?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "f37102d30fab",
-      "title": "La Laguna celebra mañana la novena edición del Festival contra la LGBTI+fobia de Taco - Ayuntamiento de San Cristóbal de La Laguna",
-      "published": "2026-12-17T14:18:25+00:00",
-      "summary": "La Laguna celebra mañana la novena edición del Festival contra la LGBTI+fobia de Taco&nbsp;&nbsp;Ayuntamiento de San Cristóbal de La Laguna",
-      "sources": [
-        {
-          "name": "Ayuntamiento de San Cristóbal de La Laguna",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb3drN0V3UHNQOHNOdC1GN3VOajhDTEY1aWtVdXRRTWZiTzNVX2FSNGpwbXBfNVlUQ2F5Z0N5RG9qSEZiZkxHV0dnd2RJQlF6ZHJ0VG5hVk12UVNzRjlDeGRUZm9mNGlrc0JGT3Z0MTBtTGY5bzBLM3dKWk55ZzZQU1cyeWwxRG9HblVjTElFeXR5Z2ZOS19WaXZYZ0loWnRBaURUWUVfMVRsRWxKZnUwNFJJUjlvSWtiMHhqby0wYkJRbHg3SmRLbFQya3BUdw?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "2a151af1ef3f",
-      "title": "El rock mexicano de Caifanes y Fobia destaca en el cartel del Vive Latino España 2027 - Consequence of Sound",
-      "published": "2026-12-17T13:49:18+00:00",
-      "summary": "El rock mexicano de Caifanes y Fobia destaca en el cartel del Vive Latino España 2027&nbsp;&nbsp;Consequence of Sound",
-      "sources": [
-        {
-          "name": "Consequence of Sound",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdkFlRDZCQmRjWHhIUWxDQ3UwcmtTRVV4emw2S2tUQXJPT1FtVHROOGw5aHA3ZHExYTRDMXdUSUExZXloV0NNaFliV0FUdG9Hd3prVTlTNmt6OHNYY0pyaTJWcUpBRHJNVUFtdEZkWnE0dENzM1FvVlF5bHY0RGl0N2hxN0U1b0Y3?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "91fa7e356032",
-      "title": "Avance contra el cáncer: tratar antes el mieloma latente frena la progresión de la enfermedad - Libertad Digital",
-      "published": "2026-12-17T03:00:12+00:00",
-      "summary": "Avance contra el cáncer: tratar antes el mieloma latente frena la progresión de la enfermedad&nbsp;&nbsp;Libertad Digital",
-      "sources": [
-        {
-          "name": "Libertad Digital",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSUl4U2k4Y3dLTUg3LW1IbUkzTkE1QWduMmhrdFBKYlRfRVktQVRYYkNVSW9mb3FEZ1JwUmVUdTJkWkNzVDM0dVlsN1VjUVR1Ql9QNkQ2YW5Fb240dlpNRmJjT1VBTkRfNmdHNDFZNG5qS08wSmc4cXo2V3RPeHF3bG9XQkpnZXZkQkZIS1NJZ0pGS2oyN054RFU1ZmFESjJvamVRWWUyTHdXVmNkTW5MS3h5QnN1QXZJZXhqN0Y5aWVGaEtpQ1dlb2psbVpTTFN4b1p4NEZtZzJnNXBHelFtVkNwUlBXTzBwTFhFdXlDN1ZIRUZqUS1FelFKbTdGd9IBiAJBVV95cUxPb0VxVFhoRmVhN2xyMzV6TUpMSW5MZEtuMXVZVTBmam1GZXlXd2VkUG5BT01MMjl5OEVHdG56QjdtZ0N1RGFMTEN3T0t3eUNkQVM4QVVFbER3ejhHeHBiZWhkYy04MXNDQ0xFOWZUTkJOVEtfRGR6SWkzYmR4b3dQVnJWTl9ZSE9SMGp4MG1FbklRempaYzI2NmxKVDZLTlRpQ3o5Mm5RSE5PU1BYbzlXN3gya3pzcmVEdFd4Q3VhVkxUeEtiQTFleU5NYVZsSE4xSi1Cb245YkVoeHNuVndhZmJsMjBvRFRLeVNobTlYVHVNcXNMSE5WX0MxVkkzUGItQkhnYXVxZTY?oc=5"
-        }
-      ],
-      "query": "gammapatía monoclonal"
-    },
-    {
-      "id": "5ebf80cdeaf2",
-      "title": "Un fármaco logra retrasar la progresión del mieloma múltiple latente en pacientes de alto riesgo - Infosalus",
-      "published": "2026-12-16T06:48:47+00:00",
-      "summary": "Un fármaco logra retrasar la progresión del mieloma múltiple latente en pacientes de alto riesgo&nbsp;&nbsp;Infosalus",
-      "sources": [
-        {
-          "name": "Infosalus",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQY21ENUg4VmUwZFUtM2s2cW52Mzk2ZXlPTmVCSEdmT2tDMFpsWXNHMHZQcmM5OFItMVJHTkpLRENvN0RyWXlqNmVwMGZvRjg3WWlJU0t0ajdlaDc0Q1VWTFNnbEoyVEFucWJKRlk4NXByMVpFLWt4TTNFSElSWkwxdS1DVTJ5RG1OM2c4N1NDenZETmJpVXFkbDJ0VUJ0TElzU3pzUlpMSUIyckFkdm5OTXNodlAtMEZkY1c4Y2ZKRE5BUmJycVpUUXZUWURnQkd6aW9XUzUxNUl4SllkOWdPV2h6U0JQQVRfMWc?oc=5"
-        }
-      ],
-      "query": "gammapatía monoclonal"
-    },
-    {
-      "id": "688f774050a4",
-      "title": "¿Se Puede Detectar Cáncer con una Toma de Sangre? Lo que Aprobó la FDA y sus Límites - N+",
-      "published": "2026-12-15T18:30:45+00:00",
-      "summary": "¿Se Puede Detectar Cáncer con una Toma de Sangre? Lo que Aprobó la FDA y sus Límites&nbsp;&nbsp;N+",
-      "sources": [
-        {
-          "name": "N+",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV1VRSTNDNjVaN1RBT1NHbVA3U0xxWVRLNjgwTllJcGtYd2twNG5lSnVUclcyU0c0TEZ6UEplMWk2U3dVZTRNYTNBN3AxcDBPQllYc2V6SmpReEJ0Q1BDZUVWaEhkaldBcXdiYUdhb1lPQ0VuenA1QTZxOUJoUHpreVltRnhRZ2JENk5QUXVpMEhPV3BobUdLMUhCV21uTzJkajEzMTJuQkJiMS1zbXA1ZDJoOA?oc=5"
-        }
-      ],
-      "query": "gammapatía monoclonal"
-    },
-    {
-      "id": "5ba1cbbed6e2",
-      "title": "Mieloma latente: cuándo conviene tratarlo y a quién ayuda - MUNDIARIO",
-      "published": "2026-12-15T16:45:16+00:00",
-      "summary": "Mieloma latente: cuándo conviene tratarlo y a quién ayuda&nbsp;&nbsp;MUNDIARIO",
+      "id": "fd6293ca61a6",
+      "title": "Esclerosis múltiple: el virus que podría estar en su origen - MUNDIARIO",
+      "published": "2026-12-14T19:17:14+00:00",
+      "summary": "Esclerosis múltiple: el virus que podría estar en su origen&nbsp;&nbsp;MUNDIARIO",
       "sources": [
         {
           "name": "MUNDIARIO",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSktJY1ZsazdXQlIzWHBGb0dDTzFxM3RQaWRTckZidnRFajhZSm1oWXV3U0ZjRzRoM3hxVTFlV1ZxYzZuLXVheVhieF9iRS05ejdLdGZUajJ2anNTenJMM0VXR1VkRDBaZW1FR2RxdGhsR1B3V2NIOWdOM1FxN1FZX1pDYXpVdVQ0ckhkWWZ1NGxYM2RwMG5ZNWRwYlVUUThRNnEzbVQxU3dvSlZETVJQeVR3Y252MFowVFQzT3IzbWFaaGF6dXk0LdIBzgFBVV95cUxPdVdHcGN4dlhUNWVxanJhZExyZXNGVnltUUtGT1k5RlR2UnVpSFFtOHVRR2NzQkk5dHpNaFo2QTFPNjFIRjl2Z0VrYWtHZEZPY29JZ19nVFMzZ3NWTS1Xc1MtSWRVZTZTTl9Jbnd4OEpBSDB0Z3dXaUZJVlY0NUJDcFZMYno2NFQ1R2NSZHBOQ2Fpbm5ycjFmTm1JbE1UdmdIam56QlRMY3JLRkxsY3BKMFQ5RlR0QXh3NTJ1TFBCOW1zWG9TS3d5WWZlb09NZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLXBudGhYdXNMclZSejlUQUdhWWRiRmpEN1EtbFlwc0dRRnNHc0x3NEx2cWZQZUNKZnhOQWtEamVWZzd1Rm1oRjc2QWNtcVI3YjVHWlBxUW5sR0xqcUxuNXprTjlYdTVaamZuTjhCc1FRVzl6T2NGeEFGUWtieGZOUUpVSXNNaUN4LVRuU3dUYjNoRUY1NnNfVnE3Q0VfMzhMc3c4T1NrMnN0a3JwOU1peW8xVXB5MGZtT2lHa0hiZF9WUW5HclBsR1JhVDZZQdIB0wFBVV95cUxNSHVib2p1SmhzeVlpN1VBY1RtWC1ZVmZaYXJMb1dSYUk5d0gtUGJlQWVDMlJKNWxMTGxhZUZ5bjZQRDRfaGNoNXMtWEhiWDdhTXRMYzlqLWhxNVNBQndud3R2M0N0bGVqc3pTYm1tUGJVV0owSFFhSUdhSzNqWUtQWU5JYk5pNnBHNGlndGZfaDhfaVN4cHhlVlJwZkJlNGNCTWY4Nlp4X1RiSUlvakpKVE1UcHhHY1hIMHZ6dkpiMkt2b1VpZzBPS2pwOHJXSGEza2xV?oc=5"
         }
       ],
-      "query": "gammapatía monoclonal"
+      "query": "mononucleosis"
     },
     {
-      "id": "7995ec2f124a",
-      "title": "Inglaterra: un periodista de la BBC se hizo extirpar los ojos tras sufrir dolores insoportables - Agencia NOVA",
-      "published": "2026-12-15T18:12:07+00:00",
-      "summary": "Inglaterra: un periodista de la BBC se hizo extirpar los ojos tras sufrir dolores insoportables&nbsp;&nbsp;Agencia NOVA",
+      "id": "c6c55b7c2d39",
+      "title": "Identifican la conexión genética entre el virus Epstein-Barr y la esclerosis múltiple - La Razón",
+      "published": "2026-12-14T16:30:19+00:00",
+      "summary": "Identifican la conexión genética entre el virus Epstein-Barr y la esclerosis múltiple&nbsp;&nbsp;La Razón",
       "sources": [
         {
-          "name": "Agencia NOVA",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvRHphZU5FMHhsOVpiQnZMX1ZfWVF1N0g4VTZsY3dfdjdaa01oWWpSX2RSa0k3bXJ2R19mUi1LZkxrT0dBUGNWdEFaNkgweFhxMjZ2U3MzWndIMG54WnZyUzlBR3JqM2lSREtHcVZZalJGUm1VUmxsQ1dYN1VBQkE?oc=5"
+          "name": "La Razón",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONU1YTGsxdnl3dkhyTm5ETU9HZV9KUHhIck1BMlJ5VHc0VWlMVnhLMkotZkxIQTVVV3lCOXVJZmFiSXZVbU1kVzNDQXNuakExT3pBYXVXV212bjc2cVU1Mjd2VEIxQnUxdkdQQzQ3YWhNWjNwNVMxcGdLeHdEN1ZtY2d3clFrQlBqdGhOdjZNR0dkWWJrYWtlZHZ0QnA4VUk2VDlVYWpjMzNUdTNObUVfWUdwREZSTWJTc1RzcC1SVGQyVDIyWTlydGVyOGZLT2xrRDJaSEtJTW9EUl9nSDNuLWdTTdIB4wFBVV95cUxONU1YTGsxdnl3dkhyTm5ETU9HZV9KUHhIck1BMlJ5VHc0VWlMVnhLMkotZkxIQTVVV3lCOXVJZmFiSXZVbU1kVzNDQXNuakExT3pBYXVXV212bjc2cVU1Mjd2VEIxQnUxdkdQQzQ3YWhNWjNwNVMxcGdLeHdEN1ZtY2d3clFrQlBqdGhOdjZNR0dkWWJrYWtlZHZ0QnA4VUk2VDlVYWpjMzNUdTNObUVfWUdwREZSTWJTc1RzcC1SVGQyVDIyWTlydGVyOGZLT2xrRDJaSEtJTW9EUl9nSDNuLWdTTQ?oc=5"
         }
       ],
-      "query": "glaucoma agudo"
+      "query": "mononucleosis infecciosa"
     },
     {
-      "id": "7dcd87dfc464",
-      "title": "Un reconocido periodista se sometió a una extraña operación para sacarse los dos ojos: el contundente motivo - La 100",
-      "published": "2026-12-14T20:19:23+00:00",
-      "summary": "Un reconocido periodista se sometió a una extraña operación para sacarse los dos ojos: el contundente motivo&nbsp;&nbsp;La 100",
+      "id": "f0a53346fe89",
+      "title": "Harmony Biosciences compra Neurelis por hasta 1.065 millones de euros para entrar en epilepsia - ConSalud",
+      "published": "2026-12-17T09:19:23+00:00",
+      "summary": "Harmony Biosciences compra Neurelis por hasta 1.065 millones de euros para entrar en epilepsia&nbsp;&nbsp;ConSalud",
       "sources": [
         {
-          "name": "La 100",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNjREalFZb2dVNHNfWmdvM1ZwSFNtVXFGMFZuaEhqR1NJVTBrTzJOSEg0eVZGN3FMOFBUMU9VWlR1MXEtSS1RbHdZQ0JNS1dzRmhqOUc1WFdpOVlqNkFEdEZqeDBpVUVfVC10STRFcldNLUI4RWItbkMwV1hEamdWN0Y3VUtPcl9EcUlueDhnMUhSdkxZYnFPdV9zMUtFeVdNTnA3RVUtVDI3ajcxT09wYUFxZ0dNNzFvaXYzNGR5eDdFS3A4bEVWSDVNNDVDVXZ4ODVDQTVPWXA2bTA?oc=5"
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNWZ6dF9kTnZOdFJuWWZpcThzbGxySTYwQkNDOHgxM1dyeVUwbGJKWnlwQnpnVUNQRjRHOE44cTltdHlwcF9rc1hnUDd4aUZTQnRnYWlpVC1ZeXo0VkVobE1fUWhVSnZfeXdxT1dPV1hrS0ZpVWJXU0ZDSTZvY0ptSU5EbWxRdVBtamNsZHRoeVdMcERpanlRSlV4YnhzQXZLSG1WTGZNYlRNZ0hPWS00V054bk5sNFJXQ0ZTME1TVEZIT2JicmxTS1BxeXRvWFVtaEZTQWlGanZXSXA3?oc=5"
         }
       ],
-      "query": "glaucoma agudo"
+      "query": "narcolepsia"
     },
     {
-      "id": "55f9e5426868",
-      "title": "Jornada Científica de Oftalmología: 50 años de impulso a la salud visual - Radio Angulo",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Jornada Científica de Oftalmología: 50 años de impulso a la salud visual&nbsp;&nbsp;Radio Angulo",
+      "id": "1d37e989fbd7",
+      "title": "Truist mantiene su calificación de Hold en Harmony Bio ante la competencia en narcolepsia - Investing.com España",
+      "published": "2026-12-16T17:04:00+00:00",
+      "summary": "Truist mantiene su calificación de Hold en Harmony Bio ante la competencia en narcolepsia&nbsp;&nbsp;Investing.com España",
       "sources": [
         {
-          "name": "Radio Angulo",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSTB4VDM3RTNMTWVRUk5CVEM4YW1IZjRzUmRZRkdKOVlQQVlCcE9sRUlETlFqbTh4clFScktOaUVFbm9ZVG1BQUk3SGN0SS0wZElpbVZZelhKVURQT1dpTng0OThaQlR0SkxIQW5CUTRSZC05c3U4V2UxcDlMbW5QSU5udU5ES0hQRkhkWnJOWUJwaWRFS3VNYVZFOTBNN3ZCdmVVNHVhMGJMUjl5djhR?oc=5"
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb2I2S3JicDhuVnNNWERLVkk3UXhKdXcwQ0VwU0xmbkdVMUM0MzJaOWtya2hRSm54VTBsSWVxbFNmVGJMUXNHeEhidmhTbTJoYXpEOFZ1Mm55QVdmbDJldUtCXzlIc3lsd1dSdVh4aGc0ODhqUDdiYmlnVHQ0VklQMVdtellkSXdlVC1PX2FwUlRIWHQyWXUtSjVRTGVZWTl5ekNrU2QxckNXN2xZeHZuUnhkRmhMQXdFbnNBNzVBR21mMnN1dHRJcUYyTHRONzZnUmsxM1NqRU1CcU9INkRvVlBR?oc=5"
         }
       ],
-      "query": "glaucoma agudo"
+      "query": "narcolepsia"
     },
     {
-      "id": "ed8756ca56eb",
-      "title": "Refuerza prevención de hantavirus y cáncer de piel para trabajadores agrícolas de Los Ríos - Diario Futrono",
-      "published": "2026-12-18T18:05:01+00:00",
-      "summary": "Refuerza prevención de hantavirus y cáncer de piel para trabajadores agrícolas de Los Ríos&nbsp;&nbsp;Diario Futrono",
+      "id": "7c1c7f634cc1",
+      "title": "Alkermes Soars 14% on Positive Sleep Disorder Trial Results: “An Exciting Development” - TIKR.com",
+      "published": "2026-12-16T15:17:01+00:00",
+      "summary": "Alkermes Soars 14% on Positive Sleep Disorder Trial Results: “An Exciting Development”&nbsp;&nbsp;TIKR.com",
       "sources": [
         {
-          "name": "Diario Futrono",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOalF5N1ExT2dDV0xGbU9EWXkwUkNMdk9xbks3NUdtZnVITHBkc2tSdE5QOHRJWU5HZHZrMTZxUXR4MEFCR3lIS1hyc1p4TTNPS3Y1Q0ZGb1NWZ1lsQl9OOE1XMHhiLVVTWHdxRU4zY011YkhjLUNPSWZha2Zwa1JISmxvMWJHUGFwYUZEOWVIdDRaRWxzYk9jaDMwRV9oNU9lU2ozSWRLYWplSVp4SEhCa09hZXlWZlRsb3NSRDV5SzVrYlBiaVBRQ1BSWXJnbWhoWFBoSDgyRjVxWUl1NVBF?oc=5"
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2Y0bGZCb1k2bkdBY2VBTnlhRGFRZ2QtS1dTTGJDbEVkMnhBQ2lCdEIxc0J5R0dKNEFpSXhoYVpCRHNwWDR3LXBacVF4UUVmZnVEVHZsUURvcEpQTXN3RURjdjY3WEtuSnFUN01wX3BZUjZUcHBuRExZZUdhRlowMi1pelRFelU3NGd6VUM0MGxpeG9PSTlKRmFNUjRaV2M0MU4wek1wQjJleGx2UGNtRg?oc=5"
         }
       ],
-      "query": "hantavirus"
+      "query": "narcolepsia"
     },
     {
-      "id": "7e8d9cd6b664",
-      "title": "Hantavirus: cómo se contagia entre personas y quiénes están en riesgo - El Mostrador",
-      "published": "2026-12-18T17:30:41+00:00",
-      "summary": "Hantavirus: cómo se contagia entre personas y quiénes están en riesgo&nbsp;&nbsp;El Mostrador",
+      "id": "6b2daa0d63ae",
+      "title": "Alkermes plc (ALKS) comunica resultados positivos de fase 2 en hipersomnia idiopática y prevé iniciar la fase 3 en 2027 - TradingView",
+      "published": "2026-12-16T12:00:00+00:00",
+      "summary": "Alkermes plc (ALKS) comunica resultados positivos de fase 2 en hipersomnia idiopática y prevé iniciar la fase 3 en 2027&nbsp;&nbsp;TradingView",
       "sources": [
         {
-          "name": "El Mostrador",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPb085eFNFVHRDd09NUEp2MnZkMFJZSEFwUTE2LWo2enhGRTBNLVhpWG0zVTNxS2ZwSEprcTFrVGNMOXI2YXFwVjRGUW5vRWJWSkM0VHctT2VaRjF4TnYxeHowRkdDX0tRejZlRzl5ejFjSkE2VDdnUTIxTVhZWTJqbUl0MjJTWk5VNEtMMzMxd0tmN2RpM2ppd0xfOXBKMC1HNXFnelhmaDFIME5tUGROeHFhNHhhbDI2RFdEbW5RRHdYVThVaFF2UnFGZFMxOC03b1dqUmtGblhoLW54QVhfdW5LckU2TTF3Uk9mRHpiMA?oc=5"
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ekdvamd3WVFQZkpQOVMtNEgydTQzUE5nb09ZN0JqX21TMkF6UWN5QmV1TFVIN3JjU210NDhPUXF4cWZjZ2J2cUc2NUdoSmw4NWs1M2JvLUdoU1l3MHFYSVN1OE9XQUw5VjFabA?oc=5"
         }
       ],
-      "query": "hantavirus"
+      "query": "narcolepsia"
     },
     {
-      "id": "be317b1cb98b",
-      "title": "Atención si viajás a Chile: por el \"Súper Niño\", sube el riesgo de dengue, hantavirus o infecciones - Sitio Andino",
-      "published": "2026-12-18T11:55:00+00:00",
-      "summary": "Atención si viajás a Chile: por el \"Súper Niño\", sube el riesgo de dengue, hantavirus o infecciones&nbsp;&nbsp;Sitio Andino",
-      "sources": [
-        {
-          "name": "Sitio Andino",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSzNQWmtiM29ITjh5T0hmbXdxTzg5RzVwQWJ5RF9iOUNNZTdCUmxKRElaTG51bllwS3c0QWFCZVBDSXVLRUhDQ0w2enZLd19SMGZfcHZuTTA2NlBYdkhTMUZoM1FCSnpqQVdfNERCby1CUHBxQ3FRU1pTbTJQdEFBUFVJWEtQM1dCOUVVQ1FXb0FiZGJZdnBlelEwNEl4bXVhWTA0Y2pKWlNMaHk4TDRuWnJIUUlEOXQxM3F4MjR5SzE4cHZURk5wQUxPMGFhaXPSAdQBQVVfeXFMT3hxM1ZGODVRWXBFR3VKQmJhQmRhMFhDM015TUlqYmljamlGMkZSYnFyME53M0lidC1LNjdLY0oxc0pUai1tckJvcVJGelRIOG5GbHN4MG1vdVdwZ0xGSTZWN0xHZWNPekt5cUt3SUhfT3g4M0dHdERFbUdfWmVWZzZfRzhucFZKRTFMdGFOXzZJZ1F4QnZiY1FzVHQ1NXcwcGd0YnZQVkFXUjM3aGd2cHZKc0hOdS1WMHVyR0FiRHhhMjZvMlhIdDRieXVINXh2SWtqai0?oc=5"
-        }
-      ],
-      "query": "hantavirus"
-    },
-    {
-      "id": "44e78d55c20b",
-      "title": "Hantavirus y leptospirosis: cómo prevenir los contagios y cuáles son los cuidados necesarios - Vía País",
-      "published": "2026-12-17T13:19:33+00:00",
-      "summary": "Hantavirus y leptospirosis: cómo prevenir los contagios y cuáles son los cuidados necesarios&nbsp;&nbsp;Vía País",
-      "sources": [
-        {
-          "name": "Vía País",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWXZ0d1RsbTluLWZoWGNUVnZfaHd2YzNaSmpqY0ZmdUcwZFVhT1cwWWIxeUFwZjJjaXEybEs2RW5lUWItbDVtLWhZenlEdFpQMFg4RTVxN2N2WEZmS1g1bFRhQVRBVzlxdGxaU0dieHUwTzdMUl9zTWN4Wms4b2pETHpmQkdldDV2LXRfODhYbjNMNW5fTFNrekQ2WWRRem1TVzhxNUd0SmhCbTA1eUJ1UnJyUXJRaEpk?oc=5"
-        }
-      ],
-      "query": "hantavirus"
-    },
-    {
-      "id": "dfe1224c79cb",
-      "title": "CONAF refuerza medidas de prevención contra el Hantavirus y la radiación UV entre trabajadores de la Reserva Nacional Coyhaique - El Divisadero",
-      "published": "2026-12-17T03:00:40+00:00",
-      "summary": "CONAF refuerza medidas de prevención contra el Hantavirus y la radiación UV entre trabajadores de la Reserva Nacional Coyhaique&nbsp;&nbsp;El Divisadero",
-      "sources": [
-        {
-          "name": "El Divisadero",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdGdRWWZiOUg2c1RERE50Tnd3T3NhQlJGa0dnNXFTZHo4WERtQ1V2cC1nMVJyNFlqcHFpRnZld2VEZFFFYlRyNGFfWnFSeEFTcG5zTVZ6c2ZDOFoxZGRCa2x6ZnlQeDZXLXNkTWNyTWlBdDcxYm1zaFhFMVNUcDl2WTBGQUtPOXpzOUYxekNBbUpiQXZFZDdNTjlFOUhZeVc0T3hDa2JtTzNxb0xodEhDV0ZfY0IwOGdpRFBjVVlZOU5OSDB2Zjhyc0NLZW9fbXRZQ2FYMk0yRXplOF94NlpONGEtS002ZTY0SVRsLXFyb0p0QWFWdzUyODBIVUFrTVlLd2tJQzFwR1FWckZSbTEtbw?oc=5"
-        }
-      ],
-      "query": "hantavirus"
-    },
-    {
-      "id": "cd6a0b984daf",
-      "title": "Salud refuerza prevención del Hantavirus y protección por Rayos UV en trabajadores forestales de CONAF - Canal Sur Patagonia",
-      "published": "2026-12-16T18:55:00+00:00",
-      "summary": "Salud refuerza prevención del Hantavirus y protección por Rayos UV en trabajadores forestales de CONAF&nbsp;&nbsp;Canal Sur Patagonia",
-      "sources": [
-        {
-          "name": "Canal Sur Patagonia",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVy1hTzJEekRXNkJ1Y1BVM0pwNDNCTUdydXNaQVZBSFF0ZGtReEllYllhMGJ0aWt4QV9wT3k1bjdUOFNRb0tPM3Q0SFZpREdWY2E5RjVUbl9MSzJiSWN3Q05aY2pGcGJMNkh0YnNRMDRvZk5qYnJocHNiYWtqSXBESmJreTJTOXg0OTA4cmxZTGl4cElYRmUzVXVzUHJCWmQxMUp3ZzNJZlRZdFk3amNGYWFLSWdyUjI4ZFpkU0lIcFR0Qk56ZXRUamZxMl9VSDBubWc?oc=5"
-        }
-      ],
-      "query": "hantavirus"
-    },
-    {
-      "id": "bb1f549925e6",
-      "title": "Recomendaciones para prevenir el hantavirus y la leptospirosis - www.examedia.com.ar",
-      "published": "2026-12-16T13:46:09+00:00",
-      "summary": "Recomendaciones para prevenir el hantavirus y la leptospirosis&nbsp;&nbsp;www.examedia.com.ar",
-      "sources": [
-        {
-          "name": "www.examedia.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDM1NqMmk1dVRzM1I0M1JJS2lxMjl6ZjZreEFUTFJ2bnBCc3NPN3F2bnd6eW90WXh0RENkNjdVNHNnelByRU1OSW93NkczT3dUQlhVZzRTYUI0N0ZiNXc?oc=5"
-        }
-      ],
-      "query": "hantavirus"
-    },
-    {
-      "id": "e197bb93c336",
-      "title": "Hantavirus - Diario Palentino",
-      "published": "2026-12-15T07:44:22+00:00",
-      "summary": "Hantavirus&nbsp;&nbsp;Diario Palentino",
-      "sources": [
-        {
-          "name": "Diario Palentino",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RdFd2eEdEaUU4YmFBZnljcjZnSC11VEQzLXNERC00bWdPT1F3RXFXeE90VzJRN1hrTWZQdnN2c0RNSklfcTllSFZ0Qy1CQVJFMGt6cW43UHRJc2NDbzJWVGhXTzNENjA?oc=5"
-        }
-      ],
-      "query": "hantavirus"
-    },
-    {
-      "id": "b7a0942e49e9",
-      "title": "OPS. Hantavirus en las Américas en 2026: Casos y Defunciones Reportadas en Diez Países - Atlas Global de Riesgo",
-      "published": "2026-12-15T07:40:22+00:00",
-      "summary": "OPS. Hantavirus en las Américas en 2026: Casos y Defunciones Reportadas en Diez Países&nbsp;&nbsp;Atlas Global de Riesgo",
-      "sources": [
-        {
-          "name": "Atlas Global de Riesgo",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNi0zY0FCeVJHR2lPY25aNEFKSlFkTTNneG93R3YwWEJpeWxyM0EzNkFTOExEVm1KTTA3TnUtSDlGaWIwMWo2X05SQmxsVEJJRUZvbVBGekNXRk41UElfZkhhaTJHR1VoY2FhS0dicjFEc1o2SGY1ZUtUbXQwX2FfZ0xuWjZsTWVHeS1odkFHZEZiY1c4Y0xhU1hpY0ZMNnVjSVo3VnhYbVhwN1cxNktIWXF4TQ?oc=5"
-        }
-      ],
-      "query": "hantavirus"
-    },
-    {
-      "id": "109c6bd36618",
-      "title": "Hantavirus suma 60 casos y 23 fallecidos en Chile: Advierten sobre el contagio entre personas - El Observatodo",
-      "published": "2026-12-14T22:44:36+00:00",
-      "summary": "Hantavirus suma 60 casos y 23 fallecidos en Chile: Advierten sobre el contagio entre personas&nbsp;&nbsp;El Observatodo",
-      "sources": [
-        {
-          "name": "El Observatodo",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYXN6eFBNa1FVanNzR1V5cEVDaDMwTGx2c2hpRzNZZTBkRUF6NWlla1BEX2QzUDRDcW5vN0w1cEFFcFVzYUtXQ0JBcjAzcTJLRl95cTRvUFZkUE03d2xCbnBhcl9oTEp2akxjUjZ5SGVSZGtNOF8tMkZ3bWc4SWtrdzBQOUVjTUJZczhNbVEtSWNfR09IWk5CWEdscHdxZVlSWWRlOUdDZjlZOWl6Nnk1YWZiUG9sQy1kXzlOTkpPSzlUc3BCMnl2Zw?oc=5"
-        }
-      ],
-      "query": "hantavirus"
-    },
-    {
-      "id": "ae6671b3ae00",
-      "title": "Salud insiste sobre plomo en juguetes - Metro Puerto Rico",
-      "published": "2026-12-18T07:02:18+00:00",
-      "summary": "Salud insiste sobre plomo en juguetes&nbsp;&nbsp;Metro Puerto Rico",
-      "sources": [
-        {
-          "name": "Metro Puerto Rico",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFBXdGs1MXlmZkh3WnFSVnpFdVNRLXIyY2ltemdURTgyY1FUbDRseDhWeWhObDB3dmpWTVprNmZmMTZkOHYxaEN5eF9TXzJBZ3R6MlJBbTMzY0t5VmtnMEpKMy1ET1JPbGtTQnc4LWwzSk9CTFo5TFpVQlN6NmhXMjNHcXVLVWN0anc?oc=5"
-        }
-      ],
-      "query": "hemofilia"
-    },
-    {
-      "id": "a4c0d958b867",
-      "title": "“Nuestra meta es cero sangrados”: hematólogo pediátrico explica cómo detectar a tiempo la hemofilia en los niños - Metro Puerto Rico",
-      "published": "2026-12-17T07:03:25+00:00",
-      "summary": "“Nuestra meta es cero sangrados”: hematólogo pediátrico explica cómo detectar a tiempo la hemofilia en los niños&nbsp;&nbsp;Metro Puerto Rico",
-      "sources": [
-        {
-          "name": "Metro Puerto Rico",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZFRmV1gxUEJKNUZRQ3Nhd25fUnF5RnlaMzItc3JEVjNVWmMtQ0VPeVZhMjhqVmp0Q2REODhWOWVIMHpEd2pzQkRiMWRsZVNySVB1ZUk0bEtHVFY3d0o4Y1M2WUpXQW9tcTk4S1ptdjFqQ2xwX0FyUlVCZ2F6RV9iVDNSVk95aTFEREpaSXEzcm51Q245d0tnMHg5WDN6blVFbTFzSV8wOVlDOFNlSmhnc1gwTThLeTVaMEtuRjA1VVZNajdUMWxTYUZZNW1kMVJrWHFLaXk1X0VPa04tWGt5c29PN29IQ1pjdlE?oc=5"
-        }
-      ],
-      "query": "hemofilia"
-    },
-    {
-      "id": "7072f31dbe16",
-      "title": "Denecimig muestra resultados favorables en la prevención de hemorragias en pacientes con hemofilia A - Diario de Salud",
-      "published": "2026-12-16T22:35:00+00:00",
-      "summary": "Denecimig muestra resultados favorables en la prevención de hemorragias en pacientes con hemofilia A&nbsp;&nbsp;Diario de Salud",
-      "sources": [
-        {
-          "name": "Diario de Salud",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTnhyWG9maExiSENNbU5jamVqR3c2UEZqVEptaXZLYUhnWlVZNVNkZlpBbWNoemhvOEFGOWU2dHBMbVBiT21fbG1IS2RUMnFLcHktMEhCZkp4VkVYS2FEMjdwaVRkMjhWT05kbGJkNW5FQUtYVkFIbzJhb3VwdmMwOFVKNkluR3o4UndTemx0a1JYUjNhU2pfU3duWXdhcGMyNFk5Z3hRaWJYMnp0MlNqeUVuUEhOY1JueWpuR3lrdmpFU1p1dEJxNGp3akhvOGh0UFg3TkxNelc2WGt3?oc=5"
-        }
-      ],
-      "query": "hemofilia"
-    },
-    {
-      "id": "87c1640b7b7b",
-      "title": "Víctor Jiménez Yuste mejor médico de Hematología en España - El Mundo",
-      "published": "2026-12-16T01:18:52+00:00",
-      "summary": "Víctor Jiménez Yuste mejor médico de Hematología en España&nbsp;&nbsp;El Mundo",
+      "id": "f49de110ad5d",
+      "title": "El mejor cocido de Madrid se sirve en Sevilla - El Mundo",
+      "published": "2026-12-14T23:05:00+00:00",
+      "summary": "El mejor cocido de Madrid se sirve en Sevilla&nbsp;&nbsp;El Mundo",
       "sources": [
         {
           "name": "El Mundo",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxalJyUExtdlBZNGFiT2gwc2VBZFVqT0VYOHJZWWF5RkNwQmFQdlhSRjYwZ3NlRTVqUGRlUVhBdVIwUmo5dXJDc1lndTZQY2RjbVptd1FGemdxWENvMWlWa09vM1lwUzdOSXNlc0FieHpIR1JFVnFwQVBR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4Vkk3TEs5MWNQMG5MNkRENnRfM3dJWWFhRDQxajJKMUdPb0xUNnpNR3lzcUhvTVNtNE5rR3Q3QnVuMU5JLVNmOENGM2JiUFFXQTlYVE1tRmZnOTBKcjlXUUQ3TWUxMTdtTTdVVnFQeXdWU1VMWks0eWZB0gF6QVVfeXFMT3VZR1VLUDYxS1A0bzdFcFc3RkZQck9mWUNCbEhfTjJ1VkR3bHFiZG0wWWNpZmVYY2ZYdEExa3N6dE5fczNCeXlsREdJRlVwdlJuMnBTZDZjUUE3VjFsRmNNcVhIbW9McmkyYmY1WjZ3VG5saUxJTGljREE?oc=5"
         }
       ],
-      "query": "hemofilia"
+      "query": "narcolepsia"
     },
     {
-      "id": "396ec6c7598a",
-      "title": "Etiqueta: Hemofilia - Correo del Orinoco",
-      "published": "2026-12-15T12:24:26+00:00",
-      "summary": "Etiqueta: Hemofilia&nbsp;&nbsp;Correo del Orinoco",
+      "id": "87c3bdad4faf",
+      "title": "El Molina Orosa logra detectar antes la enfermedad renal y frenar la diálisis: el modelo que rige en todo el Servicio Canario de Salud - El Faro de La Palma",
+      "published": "2026-12-18T10:58:30+00:00",
+      "summary": "El Molina Orosa logra detectar antes la enfermedad renal y frenar la diálisis: el modelo que rige en todo el Servicio Canario de Salud&nbsp;&nbsp;El Faro de La Palma",
       "sources": [
         {
-          "name": "Correo del Orinoco",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYXJINS11a1ptSlJZekYyS0xUTll2U2ttV3RsS3IycHlLYlo3dnBKZnNXelA5Z1lkbWpBREx5MXJUNDhpLWVqcllnaE4xWXB6WkRsdUozTVpHNzZIN2c?oc=5"
+          "name": "El Faro de La Palma",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVHVtVUVVdElJVmlISUZoQ3plXzJIR2JzcDRrVUtzT3N1ZDYwTXRtT1loQXJMQUQtOW5VSDIzQ3paRDJSeER0QkREZHlPTWVRTHRPLTRBdmVQMWV1S0wyWGF3Q2stODJZNXpOUUwyaUZ3MHVORTU1VGZienFhTm1NMWI3SDV0NzRXckVyUEV1Z3B3Zw?oc=5"
         }
       ],
-      "query": "hemofilia"
+      "query": "nefropatía diabética"
     },
     {
-      "id": "d18cb6e4f780",
-      "title": "Hemofilia en Colombia: derecho a una infancia saludable y activa. - El Espectador",
-      "published": "2026-12-15T02:53:16+00:00",
-      "summary": "Hemofilia en Colombia: derecho a una infancia saludable y activa.&nbsp;&nbsp;El Espectador",
+      "id": "5fdee426956d",
+      "title": "Nefrología del Molina Orosa incrementa su actividad asistencial y refuerza la atención integral a los pacientes renales - diariodelanzarote.com",
+      "published": "2026-12-18T10:25:35+00:00",
+      "summary": "Nefrología del Molina Orosa incrementa su actividad asistencial y refuerza la atención integral a los pacientes renales&nbsp;&nbsp;diariodelanzarote.com",
       "sources": [
         {
-          "name": "El Espectador",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjFHNGJfNWtEXzdTMDFScTgzdFF0LUNQSFk2eUh3cTFjbVItbTJRTjRGZU5mTHVQMFROazIzcXp3QzkzY2FoalRiaXF1WUJZVk1VZl80a0wwUzdHY1VvaW9ad2ZuY21JZlloSEJSY09DX0tNU1Q3aUFheXBxU1dpRnFhNmRKVkNsX3pEdGFRTUU0X0E0SnIzZHhGLWx4NGFk?oc=5"
+          "name": "diariodelanzarote.com",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN1h2bTlJSHlXWlcxVzFpZ2ZGdFNDeDFJYlBnS253VzNtQ2djSTZQWWxhSlpBOVlFMmN2N0Y3UUo4YzZXMkdSZGZFV3hZYWc3dmRvc3VGZ1IwV3lVWHVVUlhZMVdYcUJoN3hJTzFSa3RBYWtSeGNFMzB1SkRBWmVhdEtTaFpFOEhLTWMxc2w5T2dBVllCaERXRXpCOHhpX1ZRQklMdlpPOElKd25QOVhYSnNoSTJFUjBvTlBXdnNMX1NJUF9IcTUtdDB0ektSOVU?oc=5"
         }
       ],
-      "query": "hemofilia"
+      "query": "nefropatía diabética"
     },
     {
-      "id": "180f349f665b",
-      "title": "Metagenomi presenta datos preclínicos de MGX-001 para hemofilia A en ASH - Investing.com España",
-      "published": "2026-12-14T21:14:00+00:00",
-      "summary": "Metagenomi presenta datos preclínicos de MGX-001 para hemofilia A en ASH&nbsp;&nbsp;Investing.com España",
+      "id": "f1081af9495f",
+      "title": "¿Tienes diabetes en Panamá? Estos son los cuidados que debes tener durante las fiestas de fin de año - La Estrella de Panamá",
+      "published": "2026-12-17T20:16:00+00:00",
+      "summary": "¿Tienes diabetes en Panamá? Estos son los cuidados que debes tener durante las fiestas de fin de año&nbsp;&nbsp;La Estrella de Panamá",
       "sources": [
         {
-          "name": "Investing.com España",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzA2T3hxUy0wc2dudTVka2pmNnkyNUNRck4zNjlNS3I5NnRHQ0dwWVA1eW9KTTQ4elI4enJLcVdKcGFtVjByMVNJMXFXS013Z0g1NEVneFJWRWp6c1BhekQ0aUM3V09iWUVteG5pbnF1ZHZ3RjF4aGZwSi1zOXR4LUJaTTJ4MzRod0tqbDM3di01cktTdm1kNmtFSklaNC1KcDd1ZDdVbzZKUkVTMGkzTjgwSzVnM1IyM2lRTUxZS3pJOUxtLXc?oc=5"
+          "name": "La Estrella de Panamá",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdGVrWGM2YlFoUjZkS19DaWRLek1QTUQyMjN6eXZlcE9wcHoxZVpwUEk3Y1puVjQwRkQ4cDNHRjdvVGk0bmR1enIyZFkxZ3pPbllDRmUtRk1YWHo4OWl3MjNDcXQwaDNwa1hwT3NfS0NDWnZ1bmo4THZDaFlrSVRPeW90eS1RQm5qSHNNa19UTEpVU2Y1V0VhbEUxSlplNnVCOWdOVkQ4Rlo3ZHF2eHBISXRjdGJjakJlaWo2b0UySC14SjlPU24yMEFtdWtzVmJ0UTFkWkRoRFVrTHM3dmlzU0NLMWhyV2ROazFYb1dPLWh0UdIB9wFBVV95cUxOYV9najJmZ1ptNHFlMDFETGNJN2lONFRBZHhUTVFoWlduS1FPVjJxQ0ltNE1MRWU3NjVIVGUyRTBBRy0wNkIxWTlJQjdYZTRiWkhGOVljeExnTVdCUjRUYWZJUGZIdVp1MWtBVDBqNWlUM2pZWmV6SnpXRngwdTNUTFBUZVJQT1pxeXpDQVBLYWhCVHJwajhTVGdOUXFpWVZxa0hkbC05bDUwUUFGQnVVTFNGZ2JwYWtjME1jc0RyNEZvT0VGR09YNEpEMWc1YXB5WWVrZkwzTVNmMXhwVE5yb096TGRocUZKMmtXUEM5SU1takh0T044?oc=5"
         }
       ],
-      "query": "hemofilia"
+      "query": "nefropatía diabética"
     },
     {
-      "id": "ae13e9a93fec",
-      "title": "Estudio revela que la prueba de hemofilia A no es confiable en mujeres - consultorsalud",
-      "published": "2026-12-14T19:32:25+00:00",
-      "summary": "Estudio revela que la prueba de hemofilia A no es confiable en mujeres&nbsp;&nbsp;consultorsalud",
+      "id": "fcf6e7727b3a",
+      "title": "Las fiestas de fin de año representan un reto para las personas con diabetes: casi 4 de cada 10 casos en Panamá no están diagnosticados - Panama 24 Horas",
+      "published": "2026-12-16T06:20:08+00:00",
+      "summary": "Las fiestas de fin de año representan un reto para las personas con diabetes: casi 4 de cada 10 casos en Panamá no están diagnosticados&nbsp;&nbsp;Panama 24 Horas",
       "sources": [
         {
-          "name": "consultorsalud",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mTllKLXJwb1dIeTByaUFmY0RSUENmRlJRYnJkOWRJTmNPU05rYkVDVVo4d1Z6ZDU2SVNxY1I2NmhwbVlHcTMtRF8tQm9JeGRGWnFEVHRXMlF5dFZ3RUV5LUNfck1RVTY1bU0zUkpkcw?oc=5"
+          "name": "Panama 24 Horas",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPRjN3SFdTbkJNTHBlODMtSV9SejlETV92ZzVpMGZDajl1a3h6TUE4RGJ2bWJWZHJlMjdNbmJVOUdfejdzTjRkdmowMjN4WnV4TjhmNnVIVjRMSENaY2dPcUZ5aE5LSDdBT0tJZjl4VEI0bHAtc19UMHNoWlFvU2xucWZZS1g3eFFla0FfM2NKT0dKZGJYcXBmYWM0SGV4QVNvTlNfbXo2elBoXzZhajdCM2wxR0FTNWNieS1aODRlOFlMXy1HNlFCeTVHLS1DcVJnQWp4MzA4UzBadVQyd2E1UmVBYWIwbUctYVU1aWl2aEtQMU1obXN5MjVVOEt2YmZtd19OVEJlX085SnUyenlwaXl6SVpDcGNzc2VYVENVLUZ4czJ1c3hKcFFlZk9CcVRzWHN2bnZueDV5eE00eGlnSlVn?oc=5"
         }
       ],
-      "query": "hemofilia"
+      "query": "nefropatía diabética"
     },
     {
-      "id": "2648d40cb09b",
-      "title": "Nuevos medicamentos innovadores reciben aprobación en Brasil - consultorsalud",
-      "published": "2026-12-14T17:41:56+00:00",
-      "summary": "Nuevos medicamentos innovadores reciben aprobación en Brasil&nbsp;&nbsp;consultorsalud",
+      "id": "6ac154ce16f4",
+      "title": "Javier Escalada San Martín mejor médico de Endocrinología en España - El Mundo",
+      "published": "2026-12-16T01:20:45+00:00",
+      "summary": "Javier Escalada San Martín mejor médico de Endocrinología en España&nbsp;&nbsp;El Mundo",
       "sources": [
         {
-          "name": "consultorsalud",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaXhBLUtDZjNVS1l4eVV1UmNkcEwzNnVBT2toVzZpYW1Ddk5TVS1IdWc1VEx0X2Rzczc3elV3ZDU4SWVPdF9vVHBucGpUNFc0WEVhNU1hRUJ0aFpyNWs4WFVvLWpCVE00dzAxVXFTMTJTNG9BS3ZFSmpJaF9OUnhxVg?oc=5"
+          "name": "El Mundo",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTlpJbU5yMEFBWThXc0lJSTFlYldPczNFZzdrUkRvX29BZEltRmZIdkdNX0UtSUhiR0JQaXJSV2owMkRpWWpqVk0ya2lDOHBYRF92RVpBSjM3OGhZYk1hdjI2RzJYcW9weVlpdlhCS1BVZlZTNEZmZldyZVNCU2FSRnp3?oc=5"
         }
       ],
-      "query": "hemofilia"
+      "query": "nefropatía diabética"
     },
     {
-      "id": "18ec05c7a5df",
-      "title": "Lucid Capital Markets inicia cobertura de Jasper Therapeutics con recomendación de compra - Investing.com España",
-      "published": "2026-12-16T11:16:00+00:00",
-      "summary": "Lucid Capital Markets inicia cobertura de Jasper Therapeutics con recomendación de compra&nbsp;&nbsp;Investing.com España",
+      "id": "0739f3134288",
+      "title": "José Luis Górriz Teruel mejor médico de Nefrología en España - El Mundo",
+      "published": "2026-12-16T01:18:50+00:00",
+      "summary": "José Luis Górriz Teruel mejor médico de Nefrología en España&nbsp;&nbsp;El Mundo",
       "sources": [
         {
-          "name": "Investing.com España",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYVJkYmsxaWE4Q2RPNllsamZVcVAzRlo1OGNjajRNWDdvZjEzcWRmWXB6Vml0cEptWDBYcGRMVzlwdWg1OUc1aWNoUHk3MmlvMzFQVkVqWjRQa0Nra2gxUHNaWW81TUIwb3N4ZXhmNjdheFIyejBjOVZSWHJUMlhzMFh1YUp0VmhvbklYZ0JBSnJLRjdtYXF5LWljLVhEMFJoZnN5aHFld2hXS0EtY3JiaS1iZ054NWFTczhpZXR2TFFZMzBweWdfZWVMM2N1OEthUGhaOGlaZ2wwazUyX2dfTVB3?oc=5"
+          "name": "El Mundo",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPc1NET1B3aDRFbU9uMzlRV0hncGZWTW5uQ3NHX19QejlNcUtndDZVUkRobWJlOVUzczVrRzBUblp2VVB2UXlMM0Z6dXliei1aWWxWOUE4MlJTRXdGX3h2UlZKdUloZXBya2J6b2RxZlBLaERPa0ZuS2VTbjE3UQ?oc=5"
         }
       ],
-      "query": "hemoglobinuria paroxística nocturna"
+      "query": "nefropatía diabética"
     },
     {
-      "id": "7e12a74888ac",
-      "title": "Premios Panorama 2026: el Consejo General de Farmacéuticos anunciará los medicamentos del año - El Diario de Madrid",
-      "published": "2026-12-13T18:08:27+00:00",
-      "summary": "Premios Panorama 2026: el Consejo General de Farmacéuticos anunciará los medicamentos del año&nbsp;&nbsp;El Diario de Madrid",
+      "id": "08f4224ef7fc",
+      "title": "Enemigo silencioso: 5 órganos que sufren por la glucosa alta sin causar dolor - Debate",
+      "published": "2026-12-13T15:01:34+00:00",
+      "summary": "Enemigo silencioso: 5 órganos que sufren por la glucosa alta sin causar dolor&nbsp;&nbsp;Debate",
       "sources": [
         {
-          "name": "El Diario de Madrid",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa3Rva1pnc1p1SUMtSE9vVDkwc2pLM0tySWUyRDBJTlo0N2ZoYjcxVkZBWE1oR280SnhhVUFrc2pLUG0tVXotTEFFQnhtdEpnNnRyRUVGUXJrb3FFWjVSMkx1NktxVnpia0kwTGUxNFdUVUZ5OGM5VVRvX211OC1odE81aThNZ3RxR3V6NmZrcUU4N3lWcFJvMGM0bHJHT0daZEVwMVZZdFNTN3kxcERfT2FVTzBMMWZaelhlNjZ1NlhzazlYRlBJ0gHMAUFVX3lxTFBvQ2VyejVZYzZILTh2LXVJSHJURnJYTWQ2MEw5bkdlVlJZd0tjUnBmQ0VvNmVXYXNBbm5vbWhVTFNFOFdCUkNpelpIVEJCRnp1aGJOb3g1bERmbzk2Q1VSdlBDYmZOOUczbEc1WDZWeGVVeVlYcmNJTXpvbFdSVTRXU3lJbktybW9QcnlSeHk4ZkZ4SUdLay1iOGFlcUFfYjRoVUlEaVFTUUhFdXRSQXdjZFIwd0FRU3Q5NE9xRHJJVVlUUC1HTWwyNnU1UA?oc=5"
+          "name": "Debate",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY0FkQzlWTmR2SkVTbWNjOGViS1NxVDVCVkZTcWpURDFqZGptSTJxMW11RFUtOXY0dG9BeXRTTjhnUGRrOFBNQlJSTHlVZ2Y3Q01uQ1ZCOGJYSEoyeUFhb20wZEJxeWQ2QnZFT3A2Uk9oal81X0Mxb2V1bW8yS1EzX1BpeUZ1bjE0YjBUWHdsQjhIY1l3SDVWN1RjYjN2WWxJcFAzampwcmxFR3o3eTdGbUd0NXhYOUw3d1UxVUpB?oc=5"
         }
       ],
-      "query": "hemoglobinuria paroxística nocturna"
+      "query": "nefropatía diabética"
     },
     {
-      "id": "78012b3f5ebf",
-      "title": "Vinculan el consumo elevado de alcohol con hemorragias cerebrales más graves - Diario de Salud",
-      "published": "2026-12-18T18:17:00+00:00",
-      "summary": "Vinculan el consumo elevado de alcohol con hemorragias cerebrales más graves&nbsp;&nbsp;Diario de Salud",
+      "id": "7a81ccabb096",
+      "title": "8 daños silenciosos de la glucosa alta sostenida en el organismo - Debate",
+      "published": "2026-12-12T21:23:03+00:00",
+      "summary": "8 daños silenciosos de la glucosa alta sostenida en el organismo&nbsp;&nbsp;Debate",
       "sources": [
         {
-          "name": "Diario de Salud",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPck1teTU4RV9DLVZnclp3Y0YzeWZYYTJFZkpFNE40WkdGTGVfVk1oOWdHaWpkLXpFZFNXT2NJZVg4Uk9MWm5EWEphd3hTNVlvenlFWUtBZUxCaDVGR0ZoQnFIQUtrcElxdXlHYk14LVBrRGhBb0JYNWstN2R2U2ZoWi1ORUt2V1diVmJPbkZUWWp1S043Z2RNWGxNZmNzcmd0WGRVb3NCc0pxWXRrMEgzTms4T29Gb3BfZWNPLWFUeC1vdw?oc=5"
+          "name": "Debate",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzc0amktMGFCSWo1Ym0xb3oxcDZHcFN4bUpJVUpyQ182TVFwNl9MemM0M0pob1AxQURMQnVMNE9DdTlzM01QV0lFVThfcEhwS0tIaDl2SnVZbFo1YjRGMEdJRkxUNnlnWjFWTmR2akI4Y2xMQ3RQWVZ2cy1LdllTT2xlc0JUNGtqck5YT3JDRGZ4eDlSU0tLcHg4Y3Z0aTFEMEZZYVlabXRFQXdsX3c?oc=5"
         }
       ],
-      "query": "hemorragia cerebral"
+      "query": "nefropatía diabética"
     },
     {
-      "id": "e7307a04c83d",
-      "title": "Estudio vincula el consumo frecuente de alcohol con hemorragias cerebrales más graves y a menor edad - El Dia.com.do",
-      "published": "2026-12-18T17:21:25+00:00",
-      "summary": "Estudio vincula el consumo frecuente de alcohol con hemorragias cerebrales más graves y a menor edad&nbsp;&nbsp;El Dia.com.do",
+      "id": "8005bf2dc702",
+      "title": "El sistema de estadificación GTN de la FIGO de 2026: novedades clave e implicaciones clínicas - figo.org",
+      "published": "2026-12-18T20:25:08+00:00",
+      "summary": "El sistema de estadificación GTN de la FIGO de 2026: novedades clave e implicaciones clínicas&nbsp;&nbsp;figo.org",
       "sources": [
         {
-          "name": "El Dia.com.do",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ01xNHduZjVLQzNmTmNBMUxrODRSTzBkNV9nZ2E1UGwxZXNISFctUGhXY21ZNExtc0RMd3FfU1hfRUZ4SHVTMkQzLXlPdlVSVjVyVzN6S0p6bWNwcnMzZmNUSDExM1NwX0ZhRFdFLTNzNkNtWDY1Q2Vjb09LNl9aY19LNXZEbTNEaEFhOTJWbTA4NlN4VFk3cExCMmpHSGRJckpaa2J1aFFDS1JnWkNxSWw4SFpNVkN2TTZnN25Cbw?oc=5"
+          "name": "figo.org",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObzlieWJ3ZVJJZFpBOFFocGtyZ0dhc1JLaTU1cEU3YXlKZUxxdnBCTjU2d3Y1Nkh0eW9IbTZodXQ2c1l0NGdZaXRSalFWcm1kV0ZFUVNMckh6VjZuTUpJblV6YWxMYk94ckhrMnMzWGNRR05hSGZuamlPVTRCbnFqaTFXUkR3VGRnRU5vUEhxb3EtanNGRVh1TWlLRXptZ09sRWFKVnByV1ZuTEgtUmRlTlRVU0FTZ2JYR3FSajBHSQ?oc=5"
         }
       ],
-      "query": "hemorragia cerebral"
+      "query": "neoplasia"
     },
     {
-      "id": "41d85b2a8a2e",
-      "title": "Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular?&nbsp;&nbsp;Medicina y Salud Pública",
+      "id": "f6778ff2c34b",
+      "title": "Un hombre reclama 245.000 euros al SAS por las secuelas tras una operación de un cáncer de páncreas que no tenía - Antena 3 Noticias",
+      "published": "2026-12-18T18:57:54+00:00",
+      "summary": "Un hombre reclama 245.000 euros al SAS por las secuelas tras una operación de un cáncer de páncreas que no tenía&nbsp;&nbsp;Antena 3 Noticias",
       "sources": [
         {
-          "name": "Medicina y Salud Pública",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5"
+          "name": "Antena 3 Noticias",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOTBkUmdzYkYyMHdHNlNENVl6ZlV0b1ZGLWViczRjLUxBZG1XOW1FVUdobFJBZVllampad1NQbFhzVlpzQ1pISGtYZWFZd0NUQS0waHdLUHVFbTZ3UXJsMERvVVhUeDl6MjN6bnhJd1BJalVwbEdnd2NlLVlub2ZmX1ZvWE9yek1DdHpNTWF1dWVuNXZBUkhySm1yM1cwbkx0eTdwcTExdW11eU03LTgzVEtDcGdscVM4OTBfS29SdnRBVmdiX1dfeWJkalBNLXFSSjh3d1FjTVNYNjFUeUQ3enBKY0t2Y3dVdFNNS9IB7AFBVV95cUxPMmVOR1dYSVBHeTNDY01pSlhpSGNtei1ybEZ2SzBpckRMRkVOVnUzaHBmMjc4ZGwyU2swSXNqeWdXemIxMEx4YTdWSDZSR2NxMGtGSW5jdV8wb3Mwb09Gc2NGSzlGV2NvRS1ncmR5QmVlTVpYZXRlYVczaHRuMnFHYVFWYVY1dkFIdFV1d1NISFp4blJWcTdwbHhlM1pDTFRpZHdMUG1QalhTclRQcGRZdk5QMkVzUkJKdXZqVkEzZU9EZXhkQkR3VzM1SnowdExsenhfQ282dzh4TlhmWDRONXQ2NGMwUXZ5bV9yXw?oc=5"
         }
       ],
-      "query": "hemorragia cerebral"
+      "query": "neoplasia"
     },
     {
-      "id": "52239ecd3112",
-      "title": "Consumo excesivo de alcohol puede aumentar el riesgo de hemorragia cerebral, advierte investigación - Noticias SIN",
-      "published": "2026-12-17T15:50:50+00:00",
-      "summary": "Consumo excesivo de alcohol puede aumentar el riesgo de hemorragia cerebral, advierte investigación&nbsp;&nbsp;Noticias SIN",
+      "id": "38938abe4f70",
+      "title": "Unión Europea registró 40 mil casos de cáncer ocupacional - Prensa Latina",
+      "published": "2026-12-18T07:16:00+00:00",
+      "summary": "Unión Europea registró 40 mil casos de cáncer ocupacional&nbsp;&nbsp;Prensa Latina",
       "sources": [
         {
-          "name": "Noticias SIN",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQmxFMkRWejJseEhWUkdNSjRfRVRSTUdqZDlwYVhkSUhvc3BMbGR1NjIxZWF5ckdERTZsYlJnVVJpdDI4Uk90bTRtcEV6N2pnMkZFcU1oaW9KOUlObzRQQXdtaHlwU1Q4ME1Pd1h0R1lsWGhjMjctZGU1aUJVbWMtTHZzNWNWeGJWZWxGZ0J2cVRLQzBWWDFXRnFnSFlJSFlpTU9FU0RIc3hNSHZXdkpSU3J3dm4wZ9IBvgFBVV95cUxPWmVDMUI1clRWRGlxZVBRU0daOElsLUhKSEE0VTd5dElDMzhpMnFacUM1eklTeHFBWE9mWkxZRHZXd1BpZFpGV18ybkJfby1GNGFVSXE3SmdPU243MXQ1TENTb3R4SWNaNWtkTjNzWVNYa3hkUUZtUGRsOWFtcEp0OE5OUmlzOVRjS1VlMVlwei1OVm1ZZUtEWEZ2S3BiNUw1MXNXTEhzT0MtZmRaVmRpNHk0R21MdDctbDQ3OW5n?oc=5"
+          "name": "Prensa Latina",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2U5UzV6VHExb3JmSm1feFd4RkNULWc3aXNFclNuT21kYTgzZDBqU3VHQ1Y4TUpaVHduaUVtWnJCZHlnaEZYYVltRjl1b3R0bUstOHlyWHJNaEJGU2EyeHpYeXQ3cFdMVU0xdVdtbHRxbm00aG9qNEFTSFdySlNHbU9LekhicGlpWnFud2ZOTW1aTGdjMGxxNzl2T3ExQ0E?oc=5"
         }
       ],
-      "query": "hemorragia cerebral"
+      "query": "neoplasia"
     },
     {
-      "id": "f55bfaa7da8c",
-      "title": "El consumo elevado de alcohol se asocia con hemorragias cerebrales más graves y a menor edad - Diario Libre",
-      "published": "2026-12-17T14:00:00+00:00",
-      "summary": "El consumo elevado de alcohol se asocia con hemorragias cerebrales más graves y a menor edad&nbsp;&nbsp;Diario Libre",
+      "id": "26b7cd95d987",
+      "title": "Datos histológicos abiertos permiten predecir mediante IA el estado de receptores en cáncer de mama - LabMedica.es",
+      "published": "2026-12-17T01:39:16+00:00",
+      "summary": "Datos histológicos abiertos permiten predecir mediante IA el estado de receptores en cáncer de mama&nbsp;&nbsp;LabMedica.es",
       "sources": [
         {
-          "name": "Diario Libre",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPczJjQmp2Z0prT1EwZ1VwLWVwN2N4ZlRaMGVaZ3RSWmFvQ2x0VDZ3N3BsWGo5TUowbHE5LXJNQ0N1ZWJsM0JEWnNWV3FlRkdub21RSHZrWlB0VlRiMkg2WjhocXQybTJKWDU3T1Y2SzFWRnVfMVBHclRHcEJuWU5Sem1LNHJTbjBpRUJHUWtBQ3VGMGlyZFVDcUtHbHdWWFJSN01FTy1qNXB4dlpnMkVFZzl2Qkl1Vzl00gG-AUFVX3lxTE1oNnZEX3N1Sy03QkJ3VE9Ccm5YMEpHVm0xQU1Rc1ZFQTV0QU4zVFdjZ2lKaVhkOVY4RkdHQ3Zqc2FhNnJnMU9WWW43enBScXV6Vl9oOHFHYmR1LWRVTXNMQzVRZlpWTHVUYU1SOVpMTGJkTzhPQUp0a1hrSFFTS1U0a1owRWN6aFNXdGI3R200WHJHclZwTlBSd1ZPUGtTUXRWMjRWVHVsU0ZqVFlhaUxKb3hLdGsxU3JXeGVhM2c?oc=5"
+          "name": "LabMedica.es",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQNDI5TjVqZV9FdDQxWm1VWlhmNTNvZWQzcTNodFFMNGMyZkVkbC1rNWZTYzdDUlZCU1BvVTBIZUQxZVg0RW9vblNWTzNpOFRjb2x4LXFjN255VGt5eFJIR1QwT216bjdENlZjcnBvaW81YmpPOXdCb3hTLUJ0dWc2WGNqZHZ2ck9uM0ZzMExkTlltNmlBaDJ4ZjhCM2gwODRNUjN5ZEpkSjlHbi1HWlNaNVdLTU5vandMMElFOE9EeTB2cy1sV1c3Yjd2eEN2NGdHbkxNSTdmMmFoT3lIMXJDbElCQzVZM3NPUUo3YVA2aXBoUGhnQklxWU1jZFhtN2RyMk1pc3p6LXBBbXJ2VU43S2RkdkV1TXdzem5rNlY5Yk04V3FrVWdtdFBmb2VJYlpkb01nMW5JWVV6S3dqb21fREtKeUNKaTdsMEFMTE8wbkZROEZxQ0pBM0Vya1BLOGRGYzFjY1l1WQ?oc=5"
         }
       ],
-      "query": "hemorragia cerebral"
+      "query": "neoplasia"
     },
     {
-      "id": "1610c5030ebc",
-      "title": "La nueva guía sobre ataques o derrames cerebrales aboga por un diagnóstico más rápido y un tratamiento coordinado de los ataques o derrames cerebrales hemorrágicos - www.heart.org",
-      "published": "2026-12-17T10:06:58+00:00",
-      "summary": "La nueva guía sobre ataques o derrames cerebrales aboga por un diagnóstico más rápido y un tratamiento coordinado de los ataques o derrames cerebrales hemorrágicos&nbsp;&nbsp;www.heart.org",
+      "id": "2546bd847f95",
+      "title": "Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva - Lab Medica en Español",
+      "published": "2026-12-16T06:13:56+00:00",
+      "summary": "Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva&nbsp;&nbsp;Lab Medica en Español",
       "sources": [
         {
-          "name": "www.heart.org",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPY044dnVUV3EyLTVEamxQMGl1UThjMFd1bklvUDFhcWFORFpzWlg5aHlsVC11aFg4cXNQWG42Z3BNZXdwQ2tvdWFYZUxnbEVpOUotQkY1UjM2bXhkdmpSUlp6SlU0X3l4b2Z0V25fVUFjbGl2Ulo5OTJSbEliMl9LRXRjUWRlMFlyUlBKR2RYZzhOQy0zLXIxNFVJbUdxU1VMSHU4eG5ra0ZDYVZPMGRyN2ZFSEVZUjU2MF9sZHdYZDJ0M3RaYWRrT09JSWtYZVB1enVFODBRR1ZyNVFyTXA4RTNkb2lsakwxYjdXVnN1enFMZmtUUWdWOV8zSmlwOThjRW9jQ0U3bm5OR2R1eGZRcWU0aUN2b25ISC1YdGpkOVI?oc=5"
+          "name": "Lab Medica en Español",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5"
         }
       ],
-      "query": "hemorragia cerebral"
+      "query": "neoplasia"
     },
     {
-      "id": "ddef61615ef1",
-      "title": "Beneficiará donación de órganos en Saltillo a 80 pacientes - El Horizonte",
-      "published": "2026-12-16T17:09:53+00:00",
-      "summary": "Beneficiará donación de órganos en Saltillo a 80 pacientes&nbsp;&nbsp;El Horizonte",
-      "sources": [
-        {
-          "name": "El Horizonte",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2RUd2lzdHZQZG1Sd1dFZXJXZHViQ0FhTldlenFnSlduZWNIRjZCZUt3WGxaRy0xWFBvZDZ3YklFaXNpeWhPUW13OTlhcnI2djVSQ2NEUmZEN3FoUXV3a3FwQmFXbC1FRy1RQ0ozdFl1MkJ5UmtQODZ1UGh1N1JEYlhKRFJzeXpkZDdqejB1aVRLOTVLX0VaQnVKQ2h5OE96TW1Dc1BMS04?oc=5"
-        }
-      ],
-      "query": "hemorragia cerebral"
-    },
-    {
-      "id": "085469c15a10",
-      "title": "Park Gyu-ri: \"A los 34 años sufrí una hemorragia cerebral aguda... me quedaron secuelas de estrabismo divergente\", su primera confesión - 스타뉴스",
-      "published": "2026-12-16T02:38:20+00:00",
-      "summary": "Park Gyu-ri: \"A los 34 años sufrí una hemorragia cerebral aguda... me quedaron secuelas de estrabismo divergente\", su primera confesión&nbsp;&nbsp;스타뉴스",
-      "sources": [
-        {
-          "name": "스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gb20zT1dPRXAwSlM4a0g3dUNIeF9SYTdKYVgtdmtLdUdHQ1lfZ3lsOVhtcWVKdTM5ckVDTlVfbzNMV25mUWpSYUN5SW53cUxpYXdBUi1xRXhYWE4tVkRPemtNN2J5dlJRdDY0YTF0RmpTLWJ3RndF?oc=5"
-        }
-      ],
-      "query": "hemorragia cerebral"
-    },
-    {
-      "id": "2c324a25e741",
-      "title": "Autopsia de Sandoval: el policía murió por una hemorragia cerebral tras ser embestido - https://www.diarioya.ar/",
-      "published": "2026-12-15T21:38:07+00:00",
-      "summary": "Autopsia de Sandoval: el policía murió por una hemorragia cerebral tras ser embestido&nbsp;&nbsp;https://www.diarioya.ar/",
-      "sources": [
-        {
-          "name": "https://www.diarioya.ar/",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVXloR0pLczdxcWkxM1hTaWlma3hoRjJLYTlDb0pOeThmM3ItM0h3eklqQWVrMXhmNU5qc1A5c2JqeFpUR0Zlb284YjZ3OW83V3JTaE9wMG9GdTNTUl9JUS1wMEtWMDdQVTZTNEJPeHRwN0lFdllGZnVicjlQUWNtNC1mOGdvSFFMT2xSOVM5R0xBVzViaEdDTFVrTlpqT0VVTlpnUlRFRkY?oc=5"
-        }
-      ],
-      "query": "hemorragia cerebral"
-    },
-    {
-      "id": "72e4f95f7487",
-      "title": "El estremecedor caso de un joven vallisoletano que murió por un tumor cerebral sin diagnosticar y obliga a indemnizar a su familia - Valladolid Plural",
-      "published": "2026-12-15T11:34:15+00:00",
-      "summary": "El estremecedor caso de un joven vallisoletano que murió por un tumor cerebral sin diagnosticar y obliga a indemnizar a su familia&nbsp;&nbsp;Valladolid Plural",
-      "sources": [
-        {
-          "name": "Valladolid Plural",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczQtTGM4SlhJZUFHUmZNN3pRVTFuaWhZOVVBZnJqaWFlRXRTU1dqLTlRSGVrU3FMN0Z3aHQxN0hPRjZpbHowTmdoZnJydmlRajBYNlNnV0FBak9ZaWpNVlRmclJPRE1MV212eDFuYWhmLWF0Z1FHQlQ2clZKSkYzZHhLX3lfWWR0T2VVX250NkIyc1dXcWVrM0pVNWVMZEVleHBvMko3aDlaX0RyQWtIbWdna0taNGFDYjBlME12eHdXSldvRnppOGtMQTF1Wk90LWxZQ1hSaXltYlhya3JOeDhHMVN0TDF2Q3RhM3lUdzY2R2loWWtvUy11ZTfSAYICQVVfeXFMTzdUSUhaTS1SNm9VeUZ2WWpkdXc5N3Y3U1plcVFPd0dnTGdJeHQyanM2bXlvYWJlY1QwVGZFRkUzejIyNldHdEJPbFcyS2xCSGVfZTNyRkhfRFlmd0dUTGFnRFVOSlhzbWtkbFhUWHRvOTVfVDRFcE9JN2hkd212OWsxMnNQLVpXOXQ4UklhalR2Nl9PR3cxWkJSTW85ekxCQWRJQlJxQUNwbzZLSUtpcmJJU2k4OW10ZFJuelZ5SGZaRFo5SlVRMmJRUFVKTXhzTEhlQjBFYW5wT3c0TU9NTDdoYzhJWndmaGk3T0FxSXlpclFuRUY4WDNzTkIxZzkwZWV3?oc=5"
-        }
-      ],
-      "query": "hemorragia cerebral"
-    },
-    {
-      "id": "11e4a0421173",
-      "title": "Vacunas contra sarampión, VPH y neumococo gratis en Huamanga - Jornada",
-      "published": "2026-12-16T21:31:53+00:00",
-      "summary": "Vacunas contra sarampión, VPH y neumococo gratis en Huamanga&nbsp;&nbsp;Jornada",
-      "sources": [
-        {
-          "name": "Jornada",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGp4NmVkTHpqSEZaaXV3bDRVSk80a1N4OGgtYlRMLWlDTDRMLTkyd0U4aVU3UC1XTWp4dzZ3NzRyb2lHZ2NuYUNJLTM5LTlsMnhXeThEMXpOS0RjUGgtbUlTSUhMcUtPcGJKcEZFV2d6MWlHX1NmbGhybVExLTNocE45VW5ZbHRtcFljU3FfSUxDbmxUdHRwcF9tdktXRkRtMkk2Sy05dzI0T3VCRlUwSjJXOWplOFRhT3NRRU04TQ?oc=5"
-        }
-      ],
-      "query": "hepatitis A"
-    },
-    {
-      "id": "2ba198d6493b",
-      "title": "Guerrero registra 117 casos de hepatitis A y 17 de hepatitis B hasta la semana epidemiológica 46 de 2026 - Azteca Guerrero",
-      "published": "2026-12-16T21:16:51+00:00",
-      "summary": "Guerrero registra 117 casos de hepatitis A y 17 de hepatitis B hasta la semana epidemiológica 46 de 2026&nbsp;&nbsp;Azteca Guerrero",
-      "sources": [
-        {
-          "name": "Azteca Guerrero",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2QyWXFPcWQ0TG9mV1ptekxzS1BVbTlqb2pBSjY5elI5aDBYdkpEMTAwRTZNTmk4cl90YkR3ZGhVd25SMWR0WUVDdUt4dm5YdlhCWW1vaUZZcnpPUkFuMkNtd1NRZHo2cXNSOXJGZlE2U3VXdHNObWd1ZGhsMjB5Y2gyQXd5WWIyNWdOelFyZEJ4MXNlTnJFUU9OT3ZYUlNqanNfNkZuQnA2bkpadU1ra0NZWmFCc1BYcVFLUV9GcjNRS09paEFoeDY3QjVLNElCalQwRnVtTk9odGhYWVE?oc=5"
-        }
-      ],
-      "query": "hepatitis A"
-    },
-    {
-      "id": "79870e7b920d",
-      "title": "El Ministerio de Salud actualizó el calendario infantil ante el aumento de tres enfermedades prevenibles: cuáles son - Infobae",
-      "published": "2026-12-15T18:16:00+00:00",
-      "summary": "El Ministerio de Salud actualizó el calendario infantil ante el aumento de tres enfermedades prevenibles: cuáles son&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOFNYNlBTWWVkWE4yZnFwXzZlZE1CYi10MG5yWnhkb3BHR0JvRUlDRGp6T2tEVHJGV1BaOEVmUFlFbEthV0ZGMFRXU0NJQ0RaTjdRMEROcW1Rbl9QVVdDYzRGTmd3QWM5SkhfV3hsV0pXc2lGdmhPQ0FFM2h1SlZORzZ4elJHb25SX3c5aWY2SmdZdXBMOEhvemsteVRmSGNHMkkzLXJ4OTBIa3NBYUIzbUtSZlFGVUtFTE1BZHh0RnhLYURiSXgySUJRNFFJZE1QVlpBYnJnN3ZPYTBmbW1tTjhYTWxITHJVN1JVaFpoWWY0Z9IBjAJBVV95cUxPMVAzUGFjbm5oYkhweWpCQTVzcTVLdlpVVFkxSkI4TVZFczIzRUl5SExZUVVMMUJrR0ZfWlF6a2JsYTU5amxJbnVDVllNb0podnN2Q1FmUXVqWGJGRHJiOTRKNkcyOVB5d2RiTEQ5SHhfYnp6Nkk0bC1JV2RHSGJ1V1d3TlVOcURyOVF2NjV0ZVozbXlQX0dtck9GQmtKdjZ3NG5ndnJLeDFjVk1CQWpuR1NVNWFad21hNUhXS2N5WDhUMlNNRXZkYWpkanM5S2czUWh4anZ3WTBjSlJwSVN4RUhfU203b2IyOUZqV29uVU9SVFZxcGswanFzNHNVbThlUy1wQlBwT1NJeFhE?oc=5"
-        }
-      ],
-      "query": "hepatitis A"
-    },
-    {
-      "id": "3ae2bc083293",
-      "title": "La Secretaría de Salud garantiza el abasto de vacunas contra influenza, COVID-19 y neumococo - El Diario de Sonora",
-      "published": "2026-12-15T17:13:33+00:00",
-      "summary": "La Secretaría de Salud garantiza el abasto de vacunas contra influenza, COVID-19 y neumococo&nbsp;&nbsp;El Diario de Sonora",
-      "sources": [
-        {
-          "name": "El Diario de Sonora",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGc0bkY1WW82Wnh2ZTlUSHpKLTV0YU5mT0tVNHFaYXNIUTU1aE1XNGZuMUVtdmY0LUF0aWhYT0hBZjhmSlZUa0xUSlFVQTUwb2x5YkFiZ2thMl9vLXoyUHFlVnhGLUlEUVVqU2pWX0YyaHBtcTlDR1ZoODZwWGg2YU1CT0tQV0w0ZkZ0Slk3UTl4Wjg2d0JIbWNvaWZKREpFY1B4elYxM29IOWF1MkpzMTVKclJobjcyV0NzanRrOUE4MmM?oc=5"
-        }
-      ],
-      "query": "hepatitis A"
-    },
-    {
-      "id": "be5461a99514",
-      "title": "México refuerza vacunación invernal: estas son las dosis contra influenza y Covid-19 - La Silla Rota",
-      "published": "2026-12-15T16:44:51+00:00",
-      "summary": "México refuerza vacunación invernal: estas son las dosis contra influenza y Covid-19&nbsp;&nbsp;La Silla Rota",
-      "sources": [
-        {
-          "name": "La Silla Rota",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOREtkUjdqcXdXSlNxOF9OSDVFSHJnWk96cW9fT2hwNGp3V3NwYkVBRExCQ2xtZjhJSDJiREQ1SzNaZER1SlJXbkxydUFXQXg0R2NxalhBWllMSUNLd1htS1NTa0xzV1pvdnZ2R2NnZmQxbi1HdE9SWXVHMTJjRGF2SkNCaFRDS1ZGbVpsUmI1dVZNM0VyZDFKa294T1ZRblc3aW9heU1lS3VrQXhP?oc=5"
-        }
-      ],
-      "query": "hepatitis A"
-    },
-    {
-      "id": "b375209ae7a9",
-      "title": "MILENIO. . ▶️ David Kershenobich, secretario de Salud, llama a la población, en especial a niños y adultos mayores, a vacunarse contra el covid-19, influenza y neumococo en esta temporada invernal\n\n📺 #LaMañaneraDelPueblo por Milenio Televisión - Facebook",
-      "published": "2026-12-15T14:27:46+00:00",
-      "summary": "MILENIO. . ▶️ David Kershenobich, secretario de Salud, llama a la población, en especial a niños y adultos mayores, a vacunarse contra el covid-19, influenza y neumococo en esta temporada invernal 📺 #LaMañaneraDelPueblo por Milenio Televisión&nbsp;&nbsp;Facebook",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWTNra2lzTmlCNE5Na2dILWQxLUo1YldqdXRSVVoyVUJzeHhjZElTRXJDUmdFU1d1eVk5MExFbl9JazhNdVVTLVlWUHpXdkh0Y2pSWTZzQ1dURXpybUlPQ0xMSU9sMGN3b0x0dllwRVFDYlN6bWY4ci04aFBxQ2tLb0pFaXVXeXRNRncyM2ZyWXVsME1zMTVYeDZpU3VpRGRQc3p2eUotX2hUaC1KMVpPaUpEdE1ZejMwdDhBbzRNM2xTNkdkX2p5Q0xCa0x5a3lrLXYxS0tvNDNCOEpZLXc3dG9TbGZsX3JiS0E?oc=5"
-        }
-      ],
-      "query": "hepatitis A"
-    },
-    {
-      "id": "b100e78b12ee",
-      "title": "MILENIO. . #ENVIVO | Ya comienza la conferencia matutina con Rosa Icela Rodríguez desde Palacio Nacional\n\nSigue #LaMañaneraDelPueblo por Milenio Televisión - Facebook",
-      "published": "2026-12-15T13:40:19+00:00",
-      "summary": "MILENIO. . #ENVIVO | Ya comienza la conferencia matutina con Rosa Icela Rodríguez desde Palacio Nacional Sigue #LaMañaneraDelPueblo por Milenio Televisión&nbsp;&nbsp;Facebook",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1FhRjJDYkltcGhTdnp5SWtEVkphQ0tINzV2RDZuelpWcjE4ZGduZzFFLTF5cWRQb05faE54aHE2WEtwTjcteEQwU09xUERlT3JacnJNVUlvdnJLeTNwVDV2WlRPdUlJYkw3Q28zYnFjWjlwbThmcDJJVDBHbHgtNTIzZ0FHMEdDQUM4cjduRHRpTlQxeXVSUVloVE5ZMm9hUHRmWTYwelA?oc=5"
-        }
-      ],
-      "query": "hepatitis A"
-    },
-    {
-      "id": "c431bd59a2b0",
-      "title": "Noticias Mundo - lafmnativa.com",
-      "published": "2026-12-15T02:17:02+00:00",
-      "summary": "Noticias Mundo&nbsp;&nbsp;lafmnativa.com",
-      "sources": [
-        {
-          "name": "lafmnativa.com",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVnptcXA2ZFEyd3Y4dDRCOU9RTHlsMU1zd1pjc3BGYndoajk1d2tSbVBLaFJ5b3U0SzE1RWVKd2RYMHJJdFVyRDl3SFdwRW41WVJjbkFHNGxqbExMMWlDMUYtN1hCOV9sWk0yNXdkU29tb21YaF9sVVQ1RGE1MDRfR1FWT3Z6WVZuY3BHUzRoMTdqLUFaTzdVTTNUT0xOZ3JDVHgzS2t6R2J3cVluWW9hZWYxWmN3V1duMFJzaGZ0LUJNSjZzRVN6ZkxiT2pnVFBpT2tRb0h0aGdqSWNp?oc=5"
-        }
-      ],
-      "query": "hepatitis A"
-    },
-    {
-      "id": "1a86847f70cf",
-      "title": "Jornada de salud especializada favorece a pacientes de la Unidad de Diálisis Aragua - MPPS",
-      "published": "2026-12-14T22:42:50+00:00",
-      "summary": "Jornada de salud especializada favorece a pacientes de la Unidad de Diálisis Aragua&nbsp;&nbsp;MPPS",
-      "sources": [
-        {
-          "name": "MPPS",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFc4RmtWUl8wYUhPM0x1cWppNmo1SzJzVVZtc1djbjhqb0NfQmhheXFjVDhEUXdORkZCSEtFYmtEQld1UTk2LVBaV2RCQVpoaDk4cXRfSVZwc1g0MWpvMFhxSHFTdko1WWRRR3VYeXNNYUJONGpNTHRtTXA5eHJoZlFmQjJ2MFBnVk1Nb0RuTXN1YWh0U0ZIMXhuNDQxTTE4cDBlR2hVWQ?oc=5"
-        }
-      ],
-      "query": "hepatitis A"
-    },
-    {
-      "id": "4faf05188d39",
-      "title": "Esquema de vacunación infantil en Colombia: todas las novedades - Noticiero 90 Minutos",
-      "published": "2026-12-14T21:22:59+00:00",
-      "summary": "Esquema de vacunación infantil en Colombia: todas las novedades&nbsp;&nbsp;Noticiero 90 Minutos",
-      "sources": [
-        {
-          "name": "Noticiero 90 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbEZTZDYtajBPak1pUDlnT1l4UDZUR0hvQ1hJeE1sYm9tdGFCcE5jaDJkcldyaWZ1NkREUjlHSE12VGVQSENFcUJELXlwT29zVHppRnNibWZNREtSbnF3MjI4cy1zSmd3azlBZnBhYW9YajJRUlQzcWJYTDNRQUp5dlI2NG9oTTVCMnN6VExaemV0Smp1dVg1akNINmNYMElKclphUDVvYU1ZZ29iVmQ4YnExQW7SAboBQVVfeXFMUFY1M0t1amNGSFItVk9oLW42RjlvUEJ6LUY4VVREOW5RQ2UyVnRDanQwWkN6a09kMlZ5TnpCQkpJcEx4NVUwR0xldUFGckI5TG05eDFTNFJjejlVcE1VdkUzanBibVRTc0ktZjZnb1ZOZWk5dWc0dkZobUpMZTlNOWtVUDkwN3FGY045eTZlY0tPdFh0OXRWN01hb3d2SnRuSll3XzJVOWI2QnFNblRsbUxGXzJVcnlKdlJR?oc=5"
-        }
-      ],
-      "query": "hepatitis A"
-    },
-    {
-      "id": "20fde2bce0c2",
-      "title": "El cáncer de hígado puede desarrollarse incluso sin cirrosis; no se confíe si es portador del virus de la hepatitis B. - Vietnam.vn",
-      "published": "2026-12-18T00:49:29+00:00",
-      "summary": "El cáncer de hígado puede desarrollarse incluso sin cirrosis; no se confíe si es portador del virus de la hepatitis B.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5"
-        }
-      ],
-      "query": "hepatitis B crónica"
-    },
-    {
-      "id": "d40df497bc4b",
-      "title": "La revolución matemática de la IA encabeza los diez avances científicos del año para la revista 'Science' - ABC",
-      "published": "2026-12-17T19:00:01+00:00",
-      "summary": "La revolución matemática de la IA encabeza los diez avances científicos del año para la revista 'Science'&nbsp;&nbsp;ABC",
-      "sources": [
-        {
-          "name": "ABC",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzNEc2R5T0I5dXVuTEZYNlJwTUt4dnM1RGRRdGxfenF6U3BSSk1LWDBsUUJzb0tsLVVIOXJ2OUtYUGI0clc1Q3c2V09laTJtekRDSmNwaFU1UHRnLUlvaWxBLU1VT0JWY2VBT2dpcDNMcHRqNlJiU0lGZHZzdFJqVUNtaGs2azRPbDhselRwNWhYOXhlQjRyelNCOVEtX1gtVGfSAacBQVVfeXFMTkdZaTN5VU9mRlJ6M3UxOTc2aThOYXlrX2hnQkZDTnVXbjFGZDY2T3VNNW4zSUJMRjZ2NEhwaUJyLTBmZld5NnF6WE0yVUkyWGQ2QlA4RjFvdHB6RjRkLWNlMUxxbGlyZ1VGbk53MmxPT2tiM2RCeEFlbDVxU1hfdnRuU2VLSElkN1VMc1BJcVo5Y2FOMjVTNFJPaXFjVFJWZlJTdmN5RTA?oc=5"
-        }
-      ],
-      "query": "hepatitis B crónica"
-    },
-    {
-      "id": "ba09421efb69",
-      "title": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año - EL PAÍS",
-      "published": "2026-12-17T19:00:00+00:00",
-      "summary": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año&nbsp;&nbsp;EL PAÍS",
-      "sources": [
-        {
-          "name": "EL PAÍS",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFFZSXJxNkwtSlBJRl9iTVVLb1pqaW5Va0dsVzNRVEFER0pTZFpiTnlJNE9iU0NUZnRSQXlpWXFGSldsVUFzWHhBZ2wzcWtoOS1uZkZ5aHVGLU9IakhMRC1LSlNPUWJ4dWZXTlZONHpPVmNaX0lMSWsyamx2Z1BoUzVTeFRueUI4eUh2bktMVXp4bWdyOGVSVWVBaWFBS19HQW9rQ3ZOaWVqb19xbW5YS1hTV1pIaldheDZ4eElEZlTSAdQBQVVfeXFMTXh3Q3oteEprVzVzeThyTVZTa3hmYk1BYmt3T2RYaWxmYVVJWEhwRUZQUFlxcm1MczV3Zm1tZFVFRG02S3I3MlQ0ZS04eldpS2puejdyQ0V4RkJyNk5Ld0pzdDh4Q1VQTHNjUXIwUGJyZV9IVk9XdlRKUjBuVTRZMWNtYmlXZU14TTBHT0l0Z0Yxdlo5c1VuQ3ppRi1YTWdnOXF0aXoydzlVbjc5blJBU1EwTDEwZmc2VzlfMDZjV2x6STRDSnF1T1A2QXhHUnJBZ3Jpc2Q?oc=5"
-        }
-      ],
-      "query": "hepatitis B crónica"
-    },
-    {
-      "id": "a419785c6c43",
-      "title": "Los pacientes con hipertensión y diabetes en Can Tho serán atendidos en los centros de salud locales. - Vietnam.vn",
-      "published": "2026-12-16T08:46:37+00:00",
-      "summary": "Los pacientes con hipertensión y diabetes en Can Tho serán atendidos en los centros de salud locales.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5"
-        }
-      ],
-      "query": "hepatitis B crónica"
-    },
-    {
-      "id": "052febf10a43",
-      "title": "TD Cowen inicia cobertura de Precision BioSciences con recomendación de compra - Investing.com España",
-      "published": "2026-12-16T06:51:00+00:00",
-      "summary": "TD Cowen inicia cobertura de Precision BioSciences con recomendación de compra&nbsp;&nbsp;Investing.com España",
-      "sources": [
-        {
-          "name": "Investing.com España",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGFjLTJlMGh5cUNWbGd3MURSRVAtMm9hR0Nkb1p3cnRUa3Q3WG5temJ1aGlTV3dqbWRhRjl4ZWlRZ1RLYS01ZXBSXzA5MllsVTJJVnd2cHZqdnU4XzJRM3ZVNVRyOXI1OF9qV2tfRm13YmhCbWpMZVhKdDBHWVZEVjJUM3lpNnE0bnpydzJrQnhwQ2ZZQ3BlQ3VYbDRDWTR2cmFaTjBKakg5US1kbmNyaktkM3U0Ymx0UHYyRjVvNXBJSG5lR09QblE1UGxoSU85Zy1J?oc=5"
-        }
-      ],
-      "query": "hepatitis B crónica"
-    },
-    {
-      "id": "155e8ee7aaf2",
-      "title": "Precios transparentes de los medicamentos, mayores beneficios para los pacientes. - Vietnam.vn",
-      "published": "2026-12-13T16:20:22+00:00",
-      "summary": "Precios transparentes de los medicamentos, mayores beneficios para los pacientes.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4TXdjS29NMnU1S002N1hPWGNPdXRvdlZKSVR3dzR3ejhaLV91cDBwNWRhanlyNzVhTHdnNXU3MTJKZmMzM25BSFRhTGFzQXVXb0pVRzdoWTVpRkVXODNHVnlidDhVSVp2RDlZYmR0bkhwb05kYnJYNE14OA?oc=5"
-        }
-      ],
-      "query": "hepatitis B crónica"
-    },
-    {
-      "id": "4e798980297f",
-      "title": "Más calor, más sudor: cómo cuidar la salud íntima durante el verano - ABC Color",
-      "published": "2026-12-18T15:04:00+00:00",
-      "summary": "Más calor, más sudor: cómo cuidar la salud íntima durante el verano&nbsp;&nbsp;ABC Color",
-      "sources": [
-        {
-          "name": "ABC Color",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjdVZnpRdzJDVkNDM05YVTJDbElVSUQ3WFl5U0RHSS1veXlLbzFYWHFBaDFDUlVpaDBuS3E2MVdSdXlEaVJSczV1MnNuTmszSW12am0wVlF4UlJIVnRQWDd5TDdqa2dyREVrRjFjcy13bDRieVNOeGZJVFhETVhJbGdtaWtGSk5CTW1naExxc0VWSlBodm5zWlBIdmJIazF6ODBsa09jTURRNV9hMGhUMg?oc=5"
-        }
-      ],
-      "query": "herpes genital"
-    },
-    {
-      "id": "c2d694c79032",
-      "title": "Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - Sexualidad - ABC Color",
-      "published": "2026-12-16T18:30:00+00:00",
-      "summary": "Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - Sexualidad&nbsp;&nbsp;ABC Color",
-      "sources": [
-        {
-          "name": "ABC Color",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5"
-        }
-      ],
-      "query": "herpes genital"
-    },
-    {
-      "id": "27e7fbe53737",
-      "title": "Las ventas para la neurología se dispersan en un mercado de escaso crecimiento - IM Médico",
-      "published": "2026-12-15T12:00:00+00:00",
-      "summary": "Las ventas para la neurología se dispersan en un mercado de escaso crecimiento&nbsp;&nbsp;IM Médico",
-      "sources": [
-        {
-          "name": "IM Médico",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUmZHVGN5ZEt6RTJ5N2pDbXNyb2M2SHE2Z3MxenhLZTNpRXAwdWNWN29tMW1HU1N2bzc2Qk95TzZYOVFhczFGZ2cxSnJxRVlPb2wzTUVmMUhaeHR4N3cwcjJ2SXlzUGdPQ3VMWUhtUDY5UDBBZFJtNEdMWTF3S1J5ZU53SGNtOFVQc0RfRTJzOWtjcmdiREZRQm43NERJMjZEaHM2U09wRmlDUFB0V29yVnY3UTVjcGVaY05wSzYtQXJxUdIBvAFBVV95cUxQMk52MWkxN0NkSnRqWGtXWFZJWVp2cngxWGZIaUNlYWhQaFVCY3Y3aHhPTFBmeVBWbGZnc0VLSVFVcERCSXo2cU1OcVFCWE8zMGx4N3hNN21yR2pXOTNuZzR2Mlg5YzVrYnNkUkZOOEZ4bFVTbUNrYzRrXzZMbFFJVm5ueGhMN28wQ1JpVUtUdEIwMlZISk5pampvSzlvckY4X1RZNmVnekhoQ3JoaF9TbGlWdHVpNFJVTzM1ZA?oc=5"
-        }
-      ],
-      "query": "herpes genital"
-    },
-    {
-      "id": "ca67083592f0",
-      "title": "El «virus misterioso» de Estados Unidos: ¿qué hay detrás del aumento de las infecciones respiratorias? - INFOMED",
-      "published": "2026-12-13T15:06:43+00:00",
-      "summary": "El «virus misterioso» de Estados Unidos: ¿qué hay detrás del aumento de las infecciones respiratorias?&nbsp;&nbsp;INFOMED",
+      "id": "ccf993b9d828",
+      "title": "La FDA de Estados Unidos aprobó el primer análisis de sangre para detectar múltiples tipos de cáncer: ¿qué sabemos? - INFOMED",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "La FDA de Estados Unidos aprobó el primer análisis de sangre para detectar múltiples tipos de cáncer: ¿qué sabemos?&nbsp;&nbsp;INFOMED",
       "sources": [
         {
           "name": "INFOMED",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRlFvemVCODJrWTBkc3kzOFBkNWl0d01FLWNIVnIzcXYxSDhKZWlubjhtZE13OWVFZS1COTlyZkZRbTZLTUR2VkVkZlpSVmNTb2pXVDNJZE9KSHdjTHoyYjJTU0cyeDZPTDlBeGhDdnNXWGFsc3E1Q0pwWEIwaVZwR3lXTWxkMlJyRGxKNzJHQ2dkM29WZW5SNHB3blRqRVRodTlqTFVzMmw2X2FHT2ZlSXdfZkZfRkNIX25OYkNB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObkpVTmVET3pyRmpXS2ZqNzBab2loN18wZS1QMHFLak1WLWIzak55NDJTQ1pHcFNhLUY0TEJwQVhmM21ZRmw4alpPbHd6bmJ5dDRjbjlRVHE3TUVybVBmZE5DSHpvUkkwLWptc2dSVXNqb3hSSUdORndzalZTQnd0MldJc0NDS3VLTjgzMTViNm1kTXRUcTBhMTJ1Uk1kWUViYW4tQTBzSG9Yb1RkWFd2aEhuS3oyckxWLVpoZHZDb3lOMGhtNGVJQlBCUE1aU2h4Snc?oc=5"
         }
       ],
-      "query": "herpes genital"
+      "query": "neoplasia"
     },
     {
-      "id": "0b3b050101ea",
-      "title": "Gobernador Gregores cierra el año con 260 castraciones y campañas de zoonosis - Tiempo Sur",
-      "published": "2026-12-18T13:49:00+00:00",
-      "summary": "Gobernador Gregores cierra el año con 260 castraciones y campañas de zoonosis&nbsp;&nbsp;Tiempo Sur",
+      "id": "2515b38cc9b2",
+      "title": "INEN exhorta a protegerse de la radiación UV durante todo el año - - Perú Informa",
+      "published": "2026-12-13T16:52:54+00:00",
+      "summary": "INEN exhorta a protegerse de la radiación UV durante todo el año -&nbsp;&nbsp;Perú Informa",
       "sources": [
         {
-          "name": "Tiempo Sur",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1YwSlVVeVZVSVpTREdNSVd5cjhack1uSTRzLTZMMlZFOHA2TlFRTDE5U3FhTWJyUGlvM3RfVkx4MzBvRWFCa05sanlsaTA5TzFNN3dsVld6b2FORjI1RmZES2hWcXF6M0lMRjRjd0t4Z2FIT3lNVTQzUG5CbE1zQ09Mb2dPNnFtYzdKdUpGaUZMSURma2Q1NG81b3BOamNWNmpsOHI1Tm5FRl9ha1N2Rg?oc=5"
+          "name": "Perú Informa",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFQ5cnVCb2ZmZU9VMEVwSVBJVk84WkNPemloSW9tdGc0ak5WaGdUNjAtanNQWDA5UWdtbkpDdTdrN25BUHZuTm5Nd3pXMnpzZ1FZQzZMelY0Q2JFNDVDTkI4cGNNdFAxRmx1ejVjd3FrbzJMNGVuOUJ4Tl9iYmRoSk1tSkllWFJhQ2lLZXBOMHh4RUVRTnpaQQ?oc=5"
         }
       ],
-      "query": "hidatidosis"
+      "query": "neoplasia"
     },
     {
-      "id": "b3ff6dce4d1f",
-      "title": "Hidatidosis: la vacuna ganadera que Chile prueba y que es clave en Argentina - Fortuna/Perfil",
-      "published": "2026-12-16T16:40:52+00:00",
-      "summary": "Hidatidosis: la vacuna ganadera que Chile prueba y que es clave en Argentina&nbsp;&nbsp;Fortuna/Perfil",
+      "id": "90fc1a75c63f",
+      "title": "Cáncer de sangre: Reconocer las anomalías y prevenirlo a través del estilo de vida. - Vietnam.vn",
+      "published": "2026-12-18T06:35:28+00:00",
+      "summary": "Cáncer de sangre: Reconocer las anomalías y prevenirlo a través del estilo de vida.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Fortuna/Perfil",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEVtYzBqa21MdXlaM0xwNjktdE1zUnE1QWVTYVNIWmcxclptNWsyMUVhaTFwS0RCRUtyN3RMamItQTIxWEx0dUpaNkIyaXlxZjUyQ0FERnRNaXlNRHd6Ql9OVmR0TzY1S1dRTkJvcElsVmpvNE9rU2J1NjF1aWhYX2tXZ0p4SU9EaEtFWWVqVG5PMERuNDYxTHpoSVFLblVrdmY3WDI1RVlpMUQtNHExWnJGZHU3bWFod1RhVFRac1LSAcYBQVVfeXFMTVZEUnNMeUxBR0RIY001RVVidUxiSmotVGlIc0c2dHVNcjdKSlVxODdJaUd2TF9nREdLRkFnZUJUVWFsTTJTa1lfMDBPdjVDX3ZwWDVQMURrbFYxREJQTEo0UEF4UnMzcWM5Ujh5T3pzNGVTVVBMRGtMdEZOSVpYYkNwR0JaN1dNeUxqR1pKT0NNSllKM1UzSk9DWTRPaDZpaGMtLWlqVnYyel8wMFRUMnBsekhUdXhoMFZjVXI2dmxIQ2hNalpR?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMThXeG5fcW56UDVzYThkNDJLSnBodEZ4aWhwaVpkeHl4SEhfaFNTeUhweFhtTXZhZDQtdkh3QzZJRjVOX0lKRUtucXZmd1ZRZ1F0ZUZ0Y2tiZk5HbE9FcGlwWWRBYW45Yzhad0gzNm92T0thQjRwTlVCVmFyajJUeThsSWNYZElsN2ZWUERjWHFMc2c?oc=5"
         }
       ],
-      "query": "hidatidosis"
+      "query": "neoplasia hematológica"
     },
     {
-      "id": "4283b54bfcb2",
-      "title": "Con éxito culmina plan piloto educativo sobre tenencia responsable de mascotas en la Escuela San José Obrero - Canal Sur Patagonia",
-      "published": "2026-12-15T12:17:44+00:00",
-      "summary": "Con éxito culmina plan piloto educativo sobre tenencia responsable de mascotas en la Escuela San José Obrero&nbsp;&nbsp;Canal Sur Patagonia",
+      "id": "4000a79e7d39",
+      "title": "Vacuna contra la influenza seguirá disponible en 1 900 centros hasta marzo - El Comercio",
+      "published": "2026-12-14T23:23:09+00:00",
+      "summary": "Vacuna contra la influenza seguirá disponible en 1 900 centros hasta marzo&nbsp;&nbsp;El Comercio",
       "sources": [
         {
-          "name": "Canal Sur Patagonia",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORGpYb0NpdkhSRWNYRmR2NlI5VEtWV2VJQjhQd2htVlpfbkhvTE5DOVc1alZvbUZIM2J5eWI2akRUZDJNZ2FhZldSd0hKYmFlMGcyZkgyZF9pS0RURlNwY2twTW94SjhCeWVUUWtZaTFIdkpZMnpsckZoMzZ4N00tYnlnTC1kNlJjYUdjc0RfU1dQQVhLeW1ydjVWejRmU0NXcXFIYnNDcXFVYlJ0YmtsV2U4UlkxaWtPMXNOa0x4OFFmbzIyZk1RaC1sTFBoNERBaW1OU1ZvZkRwUQ?oc=5"
+          "name": "El Comercio",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmZGVVVoaTVaeUQ4RXFfZVg2QVk2RE9leWZKX1p4RDUwQWFBd2JyVFVpdW5fdDl1ZTZnNkNmTUEtUGFlaE5Gdk1kNUl2Mmg2TDA3NUg2d2ZCWGtnMXJOdnM4MlR4Ulo3YWhUaEFCTGo3TTNXVmlMd2NtaTZqTHZjVW1qaUFlb2ZES0gtdzhNbW05VnhpcVREWl9GZGlMNTg5SnNjcVN1LThId2x1bW5zbE1sUGE?oc=5"
         }
       ],
-      "query": "hidatidosis"
+      "query": "neumonía neumocócica"
     },
     {
-      "id": "bdd45dde7823",
-      "title": "Estudiantes se certifican como tutores responsables en Coyhaique - El Divisadero",
-      "published": "2026-12-14T22:17:31+00:00",
-      "summary": "Estudiantes se certifican como tutores responsables en Coyhaique&nbsp;&nbsp;El Divisadero",
+      "id": "1dbd5a70100c",
+      "title": "Vacunación contra la influenza se extiende hasta marzo de 2027 - Ecuador 221",
+      "published": "2026-12-14T22:21:00+00:00",
+      "summary": "Vacunación contra la influenza se extiende hasta marzo de 2027&nbsp;&nbsp;Ecuador 221",
       "sources": [
         {
-          "name": "El Divisadero",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHBua25jZjFGbU82Ym5LM3dmbHY2YmpDTklCOHBudEQ4NU44WVYwVEpxOVluVWVMenJuMndxMm50SXBUWkY2dWV6UTQ3d1BqTmIzeDRQRVdzYzhId2w2ZTVaZUpvQWlDY1JaT2ZlZnBWUWxfLXQyaWNMTlZtWThubWY1X2NydU9wNmNzTXRqRkxNQTNXNlFJdU1rUGxqcmI2cDQ2aE5tX3ZoZWNlOVE?oc=5"
+          "name": "Ecuador 221",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEx0UW96c25EQXVveUxtT3Q4YVNpcFh4bURTSmJRMmxsOW41WTFzRGpSOGhNZ1lzSmpFTTBhSWFJa0hvVm80bndaYjZuUGdiaFpIUWw5VTFMVVJUUVVuWlgwQWtEcXJtaVl2Qkw2cXNCNmdDTlM1SUt1T1JPRHhrNkRUOEdjTDQyOHRjbFg3RVE4eWs?oc=5"
         }
       ],
-      "query": "hidatidosis"
+      "query": "neumonía neumocócica"
+    },
+    {
+      "id": "2c10f4d964a7",
+      "title": "El Gobierno Nacional refuerza la vacunación ante el aumento de virus respiratorios: más de 69 mil dosis aplicadas el fin de semana – Ministerio de Salud Pública - Ministerio de Salud Pública",
+      "published": "2026-12-14T19:27:01+00:00",
+      "summary": "El Gobierno Nacional refuerza la vacunación ante el aumento de virus respiratorios: más de 69 mil dosis aplicadas el fin de semana – Ministerio de Salud Pública&nbsp;&nbsp;Ministerio de Salud Pública",
+      "sources": [
+        {
+          "name": "Ministerio de Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdDZ4bE1zMzlpVGMtNmpfY294R3VsRkpvald0d2N0WDZmVklOX0JiVl9OUGtzSTVVZFgwb0Z4ZHA5MVV0Qm1NVlluc0Q1MXFIRi12SmNvOWVxcnJjWFk0WmRORUJUUDl2SzY5UENHYXRfYWxRbFk5amR3LThObmdCNjVramtCUGlOTUQxSFFRbjlnZTA3QlI3SVV1R21OLTRZM1p0T2hsT25nMUc5b3NLeDhOTVhkaFBZUVF2b3JiY2pleTl6bVZSdW9KYUNnZzhSQUJ4dkJ1N0l0cDd6N1pxZ293eG1fX2RkNW1z?oc=5"
+        }
+      ],
+      "query": "neumonía neumocócica"
+    },
+    {
+      "id": "f9cce607be4c",
+      "title": "¿Qué es la rabdomiolisis que padeció el “Maestro Shifu” tras su peregrinar hacia la Basílica? - Su Médico",
+      "published": "2026-12-15T21:03:17+00:00",
+      "summary": "¿Qué es la rabdomiolisis que padeció el “Maestro Shifu” tras su peregrinar hacia la Basílica?&nbsp;&nbsp;Su Médico",
+      "sources": [
+        {
+          "name": "Su Médico",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOek5YSUhKdU15TTZHWnNsdjlPOFVTMnE3UGs3TmRRMDZvTTdubHJmSkhscVNDLXNhZ0FIWHE4MWd0VUkwdThqOVZuVlo3S0l6dFBzelpaR0w4QV9ta0NpNnEtUHloZFhENjl3UTlRTEhjNDBaSnd4U2JlWDNiRDB2LWdobTRmMUlRekVGdm9WaWgzQU8zZGZFdGUzRWVhSUNLRFJHSkNET3VwV0RVZmE1VVFBX2I5c2hQcTlfUkFfQXlXb2tKei1uRWF0MmR6RlpOZ0hYMzNTY2l0SnZNQlNqS3oxRUo0TEZ0ak9KWkNOSnJDZHpVSXNyTVJLcGdiTFE?oc=5"
+        }
+      ],
+      "query": "neumonía por neumococo"
+    },
+    {
+      "id": "90707d8006c3",
+      "title": "Centro de Cáncer Emma Romero de Callejas inaugura tecnología de vanguardia para fortalecer la atención del Cáncer en Honduras - Diario La Tribuna",
+      "published": "2026-12-18T17:15:28+00:00",
+      "summary": "Centro de Cáncer Emma Romero de Callejas inaugura tecnología de vanguardia para fortalecer la atención del Cáncer en Honduras&nbsp;&nbsp;Diario La Tribuna",
+      "sources": [
+        {
+          "name": "Diario La Tribuna",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZWNCV2QyLU5DY3F2RS1XZDhjTG4xSHhjUGVkMTJFWWoyZlQ2VVR4MmFJQWVoYWg1SWdxRDRHamE5Z25DV3RtalUwZm9FODNRbUpmOEpZUUJIOHpjS1R3VjlsbGhDQ0F4ZTI3WGRhaWxLcFZsd1E3bEplaWczTHMyMFo0b2FiLWtpNUw2TnpRLW9XbzNvWkItbENVczBLX21yZ3RfNkNHaHZTbjdNS2lucmVja0lnM080Z0tScWpXNjdBamZPQnBrUDA3TkFSaWFfNVV3UkFvcjdNYURLdWc4dmo4LTVPYnRxSHctbnRrczF1U2pV?oc=5"
+        }
+      ],
+      "query": "neuralgia del trigémino"
+    },
+    {
+      "id": "83bafa7ee471",
+      "title": "Dolor crónico en esclerosis múltiple: Mecanismos, características clínicas y estrategias de tratamiento - INFOMED",
+      "published": "2026-12-16T10:01:24+00:00",
+      "summary": "Dolor crónico en esclerosis múltiple: Mecanismos, características clínicas y estrategias de tratamiento&nbsp;&nbsp;INFOMED",
+      "sources": [
+        {
+          "name": "INFOMED",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUm93eV9hUG9CY2pvLW43NTdzSy1qVWNuR25EUGhqZmRKa3hTWGctXzVseGRQR3N5NEJjT19qaGxHV0tvNWUwbUtfUGxPblFZdkxFMklwU0M4SmF0WDU1emdobUpzQzRtTG5TRU5aRUMteTNtSTdySjRMR2R2XzZnSVdTT01KblRzc0tEaDN2S2piQU92WGhwRkpkN2J5UVVBeGRUZ0RJa3NaT3NVOE1WZWNDdDZuRGxxNGpzczRBVmc2NkU?oc=5"
+        }
+      ],
+      "query": "neuralgia del trigémino"
+    },
+    {
+      "id": "b82675b765e3",
+      "title": "El Salvador invertirá $9.2 millones para ampliar el acceso a radioterapia en el oriente del país - Infobae",
+      "published": "2026-12-15T12:01:00+00:00",
+      "summary": "El Salvador invertirá $9.2 millones para ampliar el acceso a radioterapia en el oriente del país&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc2EyY09oTlJNd3d4aXM0RTBfbXNrRHRtakk4aUYwbEVwS0o3dk5qTm1IRWcwU1FMeFZMWG0tYkZDaWJnWWhsdW5uaVRrY0JxLVc1aFRUQkllc01QdFRlZk9sVk1mWHhQakU0Mkhsb3VMbGZibWxTUTd0enVZRXd5Z1V1X0FaYl92LTVRVVBRc2JMTXYtWXRyUU5RWm92bFYtLUZoYS1ERElsc3JrTGxzbno3bUwzVUFwSjZYNVd6UG9pVzJqdjZVMWxielBvTHdlbGVoTVI1a0JUd9IB9AFBVV95cUxNdzFoQTBCb1pqZ1hNTU5MY3dJOFRNdkhhbzdMNHM4VmY4cE9Nd2M0QV9wUHM2SnVEcUFVQVRtb3VGeU5mSGZnWktjYTZBOTdPOXBIUldXT19TbWJQeXExekpWeEp4VDBKMFpVM3gtd2JzZ3JfSUhjRFBjdEVSQlhacVlDbl9uS2dXMEMwX3pXUmNDQWZUREhRckNWVDFUeUtSSlBCRDlVQUp1dEtyak1MQlBHQzJ2a3BnTnZ4V1pKTnRKWl9BU1ZUNnhXNlZvRTVIRE0yelg0aERjMG1xMk1naVN4eGFXendSdUVvX01tUm05VDhz?oc=5"
+        }
+      ],
+      "query": "neuralgia del trigémino"
+    },
+    {
+      "id": "ec571a3a7e48",
+      "title": "Yolanda Andrade: Las enfermedades y secuelas que enfrenta - El Informador",
+      "published": "2026-12-15T02:48:21+00:00",
+      "summary": "Yolanda Andrade: Las enfermedades y secuelas que enfrenta&nbsp;&nbsp;El Informador",
+      "sources": [
+        {
+          "name": "El Informador",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFZET1d6dG9vbzUwUV9xQTBNZ2ttSUZzQnBDV191OTlUN1JoWmlQTk9hOTFvTFpJZHB0elJLb2pnTVVGU0FhREZ2VmEyM093WGVVRUl4bTVVc2FBUHBSQkxkNnVST2JBUGlQbHNodUJGQVJncmV5ak9Qd2tZaDl2dFpQaFVpNjhYLXBVT1pKQ1RhcGpCWDF5cnhpWThqbWlMb2Q1V3FkME9SaFhRNkFrOUlDWjNxcUlt0gG-AUFVX3lxTFBDUmM5MV9rck95V1dKdWRGSmk3MHpyeHZXTUh3YWNnQ055d05sRXJBRzRmc1g5TEpaYWFwSHc3YTE0OVl3ZUtkSWhJTThCZkhXNDA3V0d3RWUwc0tGSnR0b0JScm1kbDVNQmMyc3VaZ25wZ2tKck45dkV3SGtESGVqTGRMMDBENTlpV2VpLU9YWEF0MUlTS0lfUzJCNVB2aEthNC1lQmxyZFQwZHcyQW9hMHc3b2gxVWxYWnFLYkE?oc=5"
+        }
+      ],
+      "query": "neuralgia del trigémino"
+    },
+    {
+      "id": "e5c2dae8fb28",
+      "title": "El Salvador ampliará acceso a la radioterapia con una inversión de 9,2 millones de dólares - HolaNews",
+      "published": "2026-12-14T17:44:07+00:00",
+      "summary": "El Salvador ampliará acceso a la radioterapia con una inversión de 9,2 millones de dólares&nbsp;&nbsp;HolaNews",
+      "sources": [
+        {
+          "name": "HolaNews",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR0tYZ215bGc1OGM3aFQxdVNoU2JIdU90Rm03UHpBUEFLSTV2SUZsYU5iMm9aSS1OTHZYWlJyd19IYzhfSWI3anJ5amdJcDFvYXM1RzMyQ3Z1bkxkTngybGh4YlE1LXdMUzVZWW5majhoV21mYU5uWTNFLUZoeWJIXzBjS1ltN2wwYi1TQVZrVEJ1Si1KX3pqUm93SW1SQXBRY2NnbnNaYWlzSU5EbEhDNQ?oc=5"
+        }
+      ],
+      "query": "neuralgia del trigémino"
+    },
+    {
+      "id": "bc7c31f5a7e9",
+      "title": "Neurosis anuncia su inminente regreso al estudio con material inédito - El Cuartel del Metal",
+      "published": "2026-12-18T22:05:29+00:00",
+      "summary": "Neurosis anuncia su inminente regreso al estudio con material inédito&nbsp;&nbsp;El Cuartel del Metal",
+      "sources": [
+        {
+          "name": "El Cuartel del Metal",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "f9fd1007307d",
+      "title": "How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy - IMDb",
+      "published": "2026-12-18T18:50:35+00:00",
+      "summary": "How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy&nbsp;&nbsp;IMDb",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0JfZlVPY0xhb3ZzUzlVQ2lPV0t2TVNfcDZzSzVNSENJbkh1OWxPX21oM0dYSXRCOXdhWEJTWGxvVFJlYW5QRHhpQ3RWUG1mZmxhNFNCOXgwaE9UYlhjVmVU?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "a684c1b038a8",
+      "title": "Las soluciones al quiz de ¡HOLA! por el especial 70 años de TVE - HOLA",
+      "published": "2026-12-18T08:48:44+00:00",
+      "summary": "Las soluciones al quiz de ¡HOLA! por el especial 70 años de TVE&nbsp;&nbsp;HOLA",
+      "sources": [
+        {
+          "name": "HOLA",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSTdYSmJKZmM3bmg5aEdWUkpfU040eG94NU9vV0ZMUXdtSGNFRmRCYXJoTko4WmNRZXp2TUc1Z3ZEZmFpYlNPSVJubHhLVDZPeEdoUHpPeUpXcVRKMmh1RUxPMVF4azJSWjMtOUVqZmFrSkVFa2EtR1hyQlhLdGxQRDBhTFVIdnlzdGJUeVhkUDJLd1Z3S0RwNA?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "3ce8cab5ae23",
+      "title": "Diálogos en el infierno: ¿quién escucha el dolor de la pobreza frente al cambio climático? - El Economista",
+      "published": "2026-12-16T15:20:06+00:00",
+      "summary": "Diálogos en el infierno: ¿quién escucha el dolor de la pobreza frente al cambio climático?&nbsp;&nbsp;El Economista",
+      "sources": [
+        {
+          "name": "El Economista",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFRwU3M2a3JleDhpNUZHVXhKUFQzQTJ6VVZQV2k1XzczZkVFWVFpSHdUTjgzdWFkeWp3cUtrd1dEUkdHcVdEUnNsYkdpUE92MTd5Ry01LU44VkUtX2Zlc2ljbjA3bmRhWkhteWhVLXRZUFhVUG9mMHg3MHdncE1tSXM5Q09OLXRYa1FEdTdLVkJrLUJQQmJ0c2RsQTZtamhoYjZzX3NJUDRpTV8tcWJQemZGam9lejd3UF85UlZqWWZQQdIBxwFBVV95cUxPVnRrV191WnFJbjhkQXduNUNldTlkazE1dDV3NlB1YlRKbENNYUVvZ3V6NlJ5bGtUdmJRazVSSF9XbDZ4UWtZNEk1OWhocklaZkF0T3l1NmFrdFM0b1VvUHBzakMxYkRkMk05bURDWTg2aXFIZGtrTFFwaXRuWVR2U01pNDlMMzZ1V0wtNWFFemdvemVHS2JwRy1va0Y0Rlh0UTJxMVNLaXJaMVI1X2ZoMUhoTEVLMG9PT0dOMHN5eS0wV2ZubGVj?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "88aed384ba7e",
+      "title": "Los mejores discos del 2026 por el staff de Freim TV - Freim TV",
+      "published": "2026-12-15T02:30:08+00:00",
+      "summary": "Los mejores discos del 2026 por el staff de Freim TV&nbsp;&nbsp;Freim TV",
+      "sources": [
+        {
+          "name": "Freim TV",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NckpRbHlhNXdmTElTdUd3cy1UM3BralZaQ01DR0hhZm5pekM4NkVVMThXcnBrVy1iWmtueDBEaVdHTFNDanN6cWtsa3lkQzhaMU4zZVk0WDVCRzJUa1dyUG5rN2lxeENJelZXak8zc0hibmVQUTJHbWtB?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "10c759b850de",
+      "title": "Escritores, editores y críticos eligieron sus libros del año: ‘Koljós’, de Emmanuel Carrère, el más votado - Infobae",
+      "published": "2026-12-14T21:32:00+00:00",
+      "summary": "Escritores, editores y críticos eligieron sus libros del año: ‘Koljós’, de Emmanuel Carrère, el más votado&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbmtYVWZJSUVlWUc2NFNETVItTVppcXM4TEptNldkOXduZnVGM241ck1VOTVhUXpqamlrSEtaYURvb3MyeEZKRUFSTl93ZGN4RUF5OU5JV003X3pkakFkc3ZyVmNoazN2alQtUS1vOVBpVWVVRGkzNUJET1FXUGNrY0lkMzJhZWJGbzl3aVNkYjdjTXBmZEdEMUVSNXlSbGtYYWdWaGZ6RnBRam1xNkdHRGJHWng3cW04ZWFHSkdrcnZDZDVVUlluN0toeW1pMkdUXzF6NVlyRzHSAfMBQVVfeXFMUHlrc2FWQ0prNjROcVZtb3dsSHNQRkp1WXBlb0I0bjlDMnBvc2tWX1hfald4N29tcnpTX2lUeUZSYXdSTjNSQ2tWYVBwTE4tR0txUi1kUHY2NTI2ek5fY0dDLUMyOVI3NjhCN1NVZFRWN1NGV3ZaVXJ3NVQwdHVRWGRjMUtuQ29tc0FIUXRSSTFqX0ZJekJ6aF9LZkFPRWJSTzFlWFZxR081am5IakxPNnZ3M2UyZTI1dlo0cWw3RUNCbm1QXzVGckpPMjYwbHllQ09MSndQUDJzaThFcnM2SjRuYzlCOUk3SzRFNmJsTndUWFpz?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "386b813ff7d8",
+      "title": "Perfil B presenta Ecos: La vigilia - Matucana 100",
+      "published": "2026-12-14T18:57:56+00:00",
+      "summary": "Perfil B presenta Ecos: La vigilia&nbsp;&nbsp;Matucana 100",
+      "sources": [
+        {
+          "name": "Matucana 100",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2laRVhxTENiUWZMeVM4SktJOU1LUlVOTkNlY0w0UWJFWjhzM1BWZ0EzdWRudkRZelNBc25mZFNyQWJsTTJURjZ0UWhYSl9yYlM0ck1uRFM5VnFRTC1uWi10RGJ5dTdiOVZ3aTVXS0dDaFVRTlJoWFJGVWlmSjBUS2RwbEVMcy10UjJtN01YSQ?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "6d4e48426e60",
+      "title": "Los mejores discos internacionales de 2026 (V y final) - Hipersónica",
+      "published": "2026-12-14T05:01:19+00:00",
+      "summary": "Los mejores discos internacionales de 2026 (V y final)&nbsp;&nbsp;Hipersónica",
+      "sources": [
+        {
+          "name": "Hipersónica",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pNGF4Y3F4Vjc2aHROT0F5al9sREttVDJ5NGxOVmU0dTRiejdQajZ6N0dETTZVbVV1LVBTNkY3VWQxMmRTSEFOOUVEQTlSWEdRcDFBTEdOa3IzdkMxaUhaU3VKM2VDd29WNzNJQ0tJMnkzcGxuNTF3?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "02e81a0fc2ca",
+      "title": "Órdenes secretas del Palacio de Hielo en Genshin Impact: Cómo completar la reputación de la 2.ª y 3.ª Reina - Wotpack.ru",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Órdenes secretas del Palacio de Hielo en Genshin Impact: Cómo completar la reputación de la 2.ª y 3.ª Reina&nbsp;&nbsp;Wotpack.ru",
+      "sources": [
+        {
+          "name": "Wotpack.ru",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUViaU1DTjJLYURBdlo1RUFFRWZKSVFkbEttZlZZRGJzRC1mNmVrRTlMOXZIVmt2MWlQdjBOOG5zOTNwMG96dGRIRjZHRUcxMWg2aDFHazg4azJuU1UyaVNPOWFGdjJha3VnTlh3RmZpUzBDWlJKWUtaWTZlN2xGbXFKSGh1MG9Ld1hGYmloVGNzeVYtRjBvc2hhUldmLVI3T0VDWmNfSEs1dVo0dk0wMmxITDRtdw?oc=5"
+        }
+      ],
+      "query": "niños de la luna"
+    },
+    {
+      "id": "3b11d0905ff8",
+      "title": "Defensa de Jair Bolsonaro pide a la Corte Suprema reducir la sentencia por golpe de Estado - LatinUS",
+      "published": "2026-12-17T15:21:32+00:00",
+      "summary": "Defensa de Jair Bolsonaro pide a la Corte Suprema reducir la sentencia por golpe de Estado&nbsp;&nbsp;LatinUS",
+      "sources": [
+        {
+          "name": "LatinUS",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTTNTSjFmVjVXVld2a093Q0RLYjBsM1NBTGdacDhaNC1nVXV2d05EWkszWVJZbjFrZmxPeDFhWklsNEtvaXE5cG5ON0ZkZ1JQcHpmYUZaSC0zV1NwV0d4NUhLRGx4OGhVNUJtZDk5TGZsVDJCSjhqX3ROajMyMVNrY3lwUjBtSnVyY3BLaHVpNTVVOFJaMUJNMXUxTWstN3pad2FIRVpubmdHTXd3TWYzZmp3aEZMTmItNnBQd3JTMlhJdU13YzJLcklNTmhsNGlWY0tqNw?oc=5"
+        }
+      ],
+      "query": "obstrucción intestinal"
+    },
+    {
+      "id": "385fd29330e5",
+      "title": "Despiden al líder indígena Raoni Metuktire con rituales ancestrales en la Amazonía brasileña - N Digital",
+      "published": "2026-12-16T23:59:22+00:00",
+      "summary": "Despiden al líder indígena Raoni Metuktire con rituales ancestrales en la Amazonía brasileña&nbsp;&nbsp;N Digital",
+      "sources": [
+        {
+          "name": "N Digital",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOano4S0RDSDN2NldGcnFhNWdFd29KeGVpbG9GckdGSkxmajdiMUhOQWptV1lHUXpzdWRtQVRjOWRKa29naTFZanNIZXk4X3RZZnd5OTZlSFkzcm5JNFhuYktLdHVxZHFmSUo1YkJpbGJWSkhldDU4TDJZaU53cUltekRNWFdzZjRxNnlNZ1EtVzFrRXVJNS0zQVF1Y0tnNE1neHkzb1paRDIwSFpOTnVPRjloMmRLMFN1OUtXdmxR?oc=5"
+        }
+      ],
+      "query": "obstrucción intestinal"
+    },
+    {
+      "id": "3464cc163351",
+      "title": "Valida Supremo de Brasil ley que reduciría condena de Jair Bolsonaro - MVS Noticias",
+      "published": "2026-12-16T14:01:11+00:00",
+      "summary": "Valida Supremo de Brasil ley que reduciría condena de Jair Bolsonaro&nbsp;&nbsp;MVS Noticias",
+      "sources": [
+        {
+          "name": "MVS Noticias",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWGU1R3VUSGRJMU9ZbVNrb0U4MGVCaHhvc29nRjhUR0xja2poNlg4XzdWRnhvS0Vzdlplb0pNLWFnYmdkVVh2a2NaUzV4LXE5aV9RdVFxM01oZ2lsVG52cnVZVDNsR3hWN09QeENYNUo2d054RWdUcEw1STBMcnJHcTYxVFRFWnlUQlJvb1hXLVF1LWZFTnk1X0RPLUZYUFlTMk9aLUJOVkZMZmFENXdfNGV1dlJaZHVoSGMwVmpR?oc=5"
+        }
+      ],
+      "query": "obstrucción intestinal"
+    },
+    {
+      "id": "33cc74f2c151",
+      "title": "Exige Lula da Silva la extradición de brasileños ligados a Bolsonaro - MVS Noticias",
+      "published": "2026-12-16T04:20:59+00:00",
+      "summary": "Exige Lula da Silva la extradición de brasileños ligados a Bolsonaro&nbsp;&nbsp;MVS Noticias",
+      "sources": [
+        {
+          "name": "MVS Noticias",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa3pzTF9rMlg4VkhjRWVybjZ3RnpqT09DNkhjYjIzZkMyN3VSRFpQSXQ2YUV5Y1BPUENEbmpxQmFrVlNOTDZlYlhUWWVYRWNkV3FMNkkxNUZHdElOWTRfR0NBTGxmM29QU1NIN1NaRnRtVjI4d0dTRW9CclRyZGpzOG5YaWdfb3JJN2hidUxGeHByVUJfaW8xQkwzQTZWaWpfZTdzUHpGc1BYZ1pmdGpzOWhpXzctWTZRdlU3b0VB?oc=5"
+        }
+      ],
+      "query": "obstrucción intestinal"
+    },
+    {
+      "id": "facbd8c5b4cc",
+      "title": "Familia de Florentina Rodríguez espera su recuperación en el IMSS de Monclova - Periódico La Voz",
+      "published": "2026-12-16T02:04:00+00:00",
+      "summary": "Familia de Florentina Rodríguez espera su recuperación en el IMSS de Monclova&nbsp;&nbsp;Periódico La Voz",
+      "sources": [
+        {
+          "name": "Periódico La Voz",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcURQc0t4Mm02RTlBQ09ITldOSVQ3eW92VXlXRXFDVmRqSFFTdHNUQXVpbVFKVDR6cHpuNlhOamExdUxZdEg5VklJX2MtWGxwbU5QY1RwSUtDLXl6d2dQUFdacFpJejN3emptR3FVbkw0Y1VsekZrZ0xqaG1mekhsZFR4bUFHRzEyY2ZBZW9VWFZ1dVkyakUyYURrZm1kQkVPSVZpMExqQdIBrAFBVV95cUxOcjNlaldpUmdtWXRrWXVzTmlQR2JJZlAycXdJdWszLWdqaXBuRVhaZnM4YUNhVlJOUlppRng2dlpFOGF1dlVKUnZuZFRxSGgySllmdS0wWl9QakV5aEtmSmxzRlNITF9tOTJ0cE5xckpRYlRyWUgwMGRUZm1EVmxZUy1lLVdxZXdJcnhSS1pEREQzbC13RWlKNm9QVlF5b3ZMWHp0VVNtWlNrZjVU?oc=5"
+        }
+      ],
+      "query": "obstrucción intestinal"
+    },
+    {
+      "id": "c65ce26bdad8",
+      "title": "Marina Calabró reveló que deberán operar a Coca Calabró: \"No tiene opción\" - Exitoina",
+      "published": "2026-12-15T20:08:30+00:00",
+      "summary": "Marina Calabró reveló que deberán operar a Coca Calabró: \"No tiene opción\"&nbsp;&nbsp;Exitoina",
+      "sources": [
+        {
+          "name": "Exitoina",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZFBJWDRsLVFjYWFSMEs5OXc4Q0ZVREk3QU4wbnFkUVp5ZkNRazZGbGFFcERWR19sbzRpSnVrMkVfZDFXVmd0MktEeW5zLXVHbjFqb2VqR2UyU3FpTXhWMVUzVFZTNGZKb1Foc3BNMVFyd3hYM2hpZlJNall6OE4wSEVxNGppVUs2dGJpYjBPZjVrbnM5RXNocFd0dWZvNlJWYjlvbXZYYkV1VDZZSVFiTWJn0gG3AUFVX3lxTFBMWU9JN1RBazNBRkNJZU1ha1I2UktfR1lQMi11aG0wSEdDZUFHQ3phX2N3SjVqUHlTN0dZcFZENEVxQnR1SGZETktMLWVhQzI4NVgxRUQ4ZEU5Rl9NT3d4NlNPNDhteGxlaHpiZ05fQ3V6NkpCOFQ3NkZCV3NoNnhKYUZPMUhjcWdmX29sYWRjVHVoY19FRVp0eHJISTAtTVVVcFlPdXhkZnFTVzFWR3dSamotVTRTRQ?oc=5"
+        }
+      ],
+      "query": "obstrucción intestinal"
+    },
+    {
+      "id": "eaa3b224a52e",
+      "title": "Brasil: Jair Bolsonaro permanece \"estable\" en cuidados intensivos - FM Alpina",
+      "published": "2026-12-15T16:42:38+00:00",
+      "summary": "Brasil: Jair Bolsonaro permanece \"estable\" en cuidados intensivos&nbsp;&nbsp;FM Alpina",
+      "sources": [
+        {
+          "name": "FM Alpina",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3JmczM0MUV4d01oamloUjhEcGViMUhiRERnSVlKa3k5aDdqY3FxSDFKYzZtbE1Denc5ODJnd2k1YVlaNDdGcGRwc1RMajdSNTlPbFFlcndvdWQzNWcybFVpQVkyM3N2YWVsb1VmaS1LaDBVeEp0M2ZFMzI5Z2YxOExnSkN6Zmh0QVZzNjJzenNkUGxfS0d6aUlQTzMwX3Vx?oc=5"
+        }
+      ],
+      "query": "obstrucción intestinal"
+    },
+    {
+      "id": "222e154f3a58",
+      "title": "Fue al hospital por un dolor de estómago y le encontraron unas tijeras: llevaban 5 años en su intestino - La 100",
+      "published": "2026-12-15T12:55:35+00:00",
+      "summary": "Fue al hospital por un dolor de estómago y le encontraron unas tijeras: llevaban 5 años en su intestino&nbsp;&nbsp;La 100",
+      "sources": [
+        {
+          "name": "La 100",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbE93a0pucmJTa0tJQ3Azb1hUckpkQVAtYW1rWHA3ME9hZFlJaHdjX1FSWWxhalgyOWxEOW91MUwyZHMxMlppbXpaUlp5ekF5Y1pUTWdfZ0pWZGpsa0lYOElCLVFZc3ByT2lMaTk2VnVHbHN3dGl3Y1d6bzNhRjFsa3E1OFRYQkVsOXpCUjJPS0dmblBBUnctUVdqd2xrREhuN3Y3eUZybFBhNFdrNUR5VEh4dUZDc3FlTzlUcHFXQ2lwNUY5eEpMX2Q3VF9JN3FHLUJfQg?oc=5"
+        }
+      ],
+      "query": "obstrucción intestinal"
+    },
+    {
+      "id": "a76c985d6231",
+      "title": "Mujer acudió al hospital por dolor de estómago y estreñimiento: médicos encontraron unas tijeras que llevaba cinco años en el intestino - www.diarioadn.co",
+      "published": "2026-12-14T20:19:36+00:00",
+      "summary": "Mujer acudió al hospital por dolor de estómago y estreñimiento: médicos encontraron unas tijeras que llevaba cinco años en el intestino&nbsp;&nbsp;www.diarioadn.co",
+      "sources": [
+        {
+          "name": "www.diarioadn.co",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLW9ncF9hb2hjZlhtTkNaRksxUkdPN1dlUERfUTU5dDUwZnRic2Z4VEljSGxjMVRvT2pwaDdhRVd1ZU14elQxX2xVNTZJdk56Y0hiRC13QkFWeTlSUmdYM0tVTGVtdi03RzhfWFNSMXJpb2t2QzA3cEpzZV9CUjFIU1hra1Fsa1gtUVVrVVc4QWNyUGNBRGpxWEpzMDdUczBWcjczMGlQZmhKcTdFcEc3ZS1qeTZTUUpQMmxlVmJSdXBFSU9UVkFoZmZXUlpvQk8wY1E?oc=5"
+        }
+      ],
+      "query": "obstrucción intestinal"
+    },
+    {
+      "id": "864cc28dfdc5",
+      "title": "Preocupación por la salud de Coca Calabró: tuvo que ser internada nuevamente - Exitoina",
+      "published": "2026-12-12T15:31:53+00:00",
+      "summary": "Preocupación por la salud de Coca Calabró: tuvo que ser internada nuevamente&nbsp;&nbsp;Exitoina",
+      "sources": [
+        {
+          "name": "Exitoina",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQXzN3cWtROElJeFN3b3BqSDVRbXZLSUdabGFaTW9ybGhhaW41eGdoUVh6QXAtMUd4TTlieTg5d0tkdjNhLUNMWlU5eXZtNEd2dXZiRjJjQ3I2Z25YOG5oVWJ3SjExVlFZZDMxWEt6dFU0QTh2MFZqSGxkMTQ3WXNqc251SWYwck42aUdwcVV5S2tCSHNMMWdNUENvckNVRUh4RVdrY1NR0gGrAUFVX3lxTE5QOXdnY25ja3lTcjQ4MFVIOXl0ekY1RThaTFEyc2VWOW9iNEtXY18zOTlGRHB6R0V1RzI2SmdKeFdCS08zblBxTXRreU5kVWhfLURENWJxRjItVmRMMXZXZ1RYTkN3dVY2MHBPZklSbjZTLWd1S1hyUGZpQl84Yno4VzI0a0t4OG5HbUp6blVHaXJ5OWU5cWo4TEdLckZiczJka3J1R1JJWktDSQ?oc=5"
+        }
+      ],
+      "query": "obstrucción intestinal"
+    },
+    {
+      "id": "1ba51ca9bfec",
+      "title": "Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios",
+      "published": "2026-12-18T20:51:21+00:00",
+      "summary": "Verano: cuidado con el ojo seco en playas y piletas&nbsp;&nbsp;Uno Entre Rios",
+      "sources": [
+        {
+          "name": "Uno Entre Rios",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5"
+        }
+      ],
+      "query": "ojo seco"
+    },
+    {
+      "id": "f8add90e7eaa",
+      "title": "Ojo seco en vacaciones: cómo prevenir las molestias durante los viajes y el verano - Primera Edición",
+      "published": "2026-12-18T14:46:07+00:00",
+      "summary": "Ojo seco en vacaciones: cómo prevenir las molestias durante los viajes y el verano&nbsp;&nbsp;Primera Edición",
+      "sources": [
+        {
+          "name": "Primera Edición",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaEFrcmw2NW42Q20zbzd1QkVNOHVTdlVSX1ZTMFdBb18tQmEyRmExT3AtNWFHZ3JqaV9MaUc1Rjg2bjBNT3MyYXVURnVvdG03dmZwTlo1dHpXZHBOT1lPTWJDMWx3S19EWTBkWXhIRV9SN2ZaNEd5UDM2aFVHSjlYanJnSFBfd2tmbTY3eVhLZGFMYWViZmtYMWNHMmc?oc=5"
+        }
+      ],
+      "query": "ojo seco"
+    },
+    {
+      "id": "888697348585",
+      "title": "Eficacia del ácido hialurónico sin conservantes en el síndrome de ojo seco - SAVALnet",
+      "published": "2026-12-18T03:04:45+00:00",
+      "summary": "Eficacia del ácido hialurónico sin conservantes en el síndrome de ojo seco&nbsp;&nbsp;SAVALnet",
+      "sources": [
+        {
+          "name": "SAVALnet",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3RTWk9hMGtTbVB0MWdYbDF2amRUOFZFeTR6R3NsOGxGRmxxc2N1bmhRVXJaa1NwV0NLbkxhVlRhd1lYejl0eS15THF4bVRaS2tCRElXSldZZlhCU2NodDlpd3NiT0h0QkZFZXg1dDVrOV96NFRjRENWX0M0V3MwOFJFV2lydFNDaDhmcUpXQ2FCZjVMb256UDI2TEhELTR1YXdkTElGVXlkM2NsMldLWGdUQkx3R1ZNNU1uOHJmTzNneVRWM3BaaG9HNA?oc=5"
+        }
+      ],
+      "query": "ojo seco"
+    },
+    {
+      "id": "5e3e933a15d6",
+      "title": "ATROP3LL4N a un adulto mayor a la altura de Ojo Seco y lo dejan abandonado en la carretera - Azteca Bajío",
+      "published": "2026-12-17T23:19:18+00:00",
+      "summary": "ATROP3LL4N a un adulto mayor a la altura de Ojo Seco y lo dejan abandonado en la carretera&nbsp;&nbsp;Azteca Bajío",
+      "sources": [
+        {
+          "name": "Azteca Bajío",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmROa1B6RS02UTUxZFc5WXBQV3U5TDZ1dmk0RzVLZmJvZ3ZoZXc5VkJjb1hxQlduUzlWRHJfZHg0ZTRBSnUzbjBrMld6c1FVYjJiMkNqaW9samkzTGJWVHk5ck01N013WG5yX3VmOVhGMjFMM1J2NTFrUmdLWF82SEg0ZEV3UHgxU1laUWNVR0Z1V2VpOHNaVlA1Y1ptc3V2b0k3VVF5U3RVV3dqWm9DNDNXYmRhQkE?oc=5"
+        }
+      ],
+      "query": "ojo seco"
+    },
+    {
+      "id": "0aab6ff202ae",
+      "title": "Cómo prevenir el síndrome de ojo seco durante las vacaciones para evitar complicaciones oculares - Radio Rafaela",
+      "published": "2026-12-17T21:45:00+00:00",
+      "summary": "Cómo prevenir el síndrome de ojo seco durante las vacaciones para evitar complicaciones oculares&nbsp;&nbsp;Radio Rafaela",
+      "sources": [
+        {
+          "name": "Radio Rafaela",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFdjOXZfRzM2enF2Rno0Q2RSZ3U0SndBVzdjZkVPTkh6c2NGN2VKcldMT1FISkxnNDNGV1FPNHZTeW84ZDlFZE1iRFMtLW1hTnVXaVJHSVJDYl8teGs1YnBQQnRaQl9Qb2d4Tm9iNDFEcENoNmpZNVdVRWc5Uk9US2FOb3RuMHkySkFSN2ZqaU8yYUlxbFlHbXBnaWlIMy04VmdxcHZpOEd3V1VSQVBtR29jN2F1YVRZeWl4QXJJSE16NnNQVlJqYk5ubVR5VlJxcWs3Ty1jSQ?oc=5"
+        }
+      ],
+      "query": "ojo seco"
+    },
+    {
+      "id": "6b00c3bc1fdd",
+      "title": "Ojo seco en verano: especialistas alertan por síntomas, riesgos del cloro y consejos para proteger la vista - Columna Digital",
+      "published": "2026-12-17T16:40:08+00:00",
+      "summary": "Ojo seco en verano: especialistas alertan por síntomas, riesgos del cloro y consejos para proteger la vista&nbsp;&nbsp;Columna Digital",
+      "sources": [
+        {
+          "name": "Columna Digital",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORWRMQWFXbWQ1d3hqN1hSVzlpQUtPMHI4azhUV1ZLYjgxaEtyT2xHbDdVbjdPblNhVGZWcmVWOGcwRFFnZU5jRlIyVEhGbzdfSDJGLXRmR1FselR2RVJ2ZmFaR05nOTVSN0ZWU0hkSENxbnJjbjc5THZPbWIxeHMzb1VSZWllVUFzb25td04waGlrZHJCbEcxMGp2SUo1QQ?oc=5"
+        }
+      ],
+      "query": "ojo seco"
+    },
+    {
+      "id": "15ed79bd392f",
+      "title": "Playa, pileta y aire acondicionado: cómo proteger los ojos en verano - Infobae",
+      "published": "2026-12-17T16:40:00+00:00",
+      "summary": "Playa, pileta y aire acondicionado: cómo proteger los ojos en verano&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzBzRG1YcEMybGQ0T0pSZmpOV2s5eEFiWnVDVGRaNnp3a29ndnR1bUt3bGpQR0xzM0x6WndvRDAzOGhtd3M2TzRPeU1kbWpxTHVDbFpiV1VaTjJiWWEwMGp5U094OWxfM3ZZcUc4a1dBMWE3QUV0eGYyUW9YS0VpUUFkRi1Bc1R3RnhwWUV1QVBXVGsyWVZKQ25UZ3Z4LTZEZ2Mxa0xMcG5BLXJS0gHHAUFVX3lxTE5lSkhGeHl3bFo2blFhWXV6RVNORGJWX0lpNW9OeU52Y2Rsbkk1cm84NEtUZjdLLWMzakJnZlNhdmx4VzdXNWgzN3RPWVZkbUs2LU1vei1mSktRLTdtelN3QjB0NGF3bS1WSW5ncm1vODhIZDNLTXJGMjdRTkc0TUlSWlhjRWxZR0NpQ09Cckc2ckVTcnRlM19nMVZmc1dEWXNLZUo1YWczaXBjUkhlMi1wa3FrLWxyaWFhaFJ0aFEtSWFIMEVZSzQ?oc=5"
+        }
+      ],
+      "query": "ojo seco"
+    },
+    {
+      "id": "d0dd68d10a9b",
+      "title": "Ruta, pileta y aire acondicionado: los factores que resecan los ojos durante el verano - LA17",
+      "published": "2026-12-17T11:38:00+00:00",
+      "summary": "Ruta, pileta y aire acondicionado: los factores que resecan los ojos durante el verano&nbsp;&nbsp;LA17",
+      "sources": [
+        {
+          "name": "LA17",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzhiLTBPWlNIZjVzbFhUUFl6dnRLVTQzbnEzeDVFUDVJcHlIUkNSQVpqSmc0cmZRSV9FdnRLTlhoWU8zTkUyRlJKbUs3bFN0enFTQnpPenpsRGJTU1RRb3AtTUJHNzNiSVJjTjc5RFNBUnd5b3ktQk5famYzcGFnek00WEs1LVRUd0ZoQkIzQjgzeTZHWXBibDltNFZfdE4xN0x4TTNFcFlDeFJJa3dHV1BoNEJ1aTdyZFE?oc=5"
+        }
+      ],
+      "query": "ojo seco"
+    },
+    {
+      "id": "2a57ec6d78d9",
+      "title": "Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones - Diario El Día de La Plata",
+      "published": "2026-12-17T11:04:35+00:00",
+      "summary": "Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones&nbsp;&nbsp;Diario El Día de La Plata",
+      "sources": [
+        {
+          "name": "Diario El Día de La Plata",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5"
+        }
+      ],
+      "query": "ojo seco"
+    },
+    {
+      "id": "779517d7a664",
+      "title": "Ojos secos en vacaciones: claves para prevenir molestias - Diario El Norte - San Nicolás",
+      "published": "2026-12-17T11:00:43+00:00",
+      "summary": "Ojos secos en vacaciones: claves para prevenir molestias&nbsp;&nbsp;Diario El Norte - San Nicolás",
+      "sources": [
+        {
+          "name": "Diario El Norte - San Nicolás",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQnI4OEtjclJRN3dQNVhVSlM0dWdzbGo1RnpKMzVKSmM1a09fN1lQU2oyeVBwQTNHRTVHNU4wTnRRQmFtMW9heDc0Q0oxVnJEbEVGbS13bUN2akJXekFwbTBrTnlzdlBidklYN2NOQW5CYlVVeGZjZXBVLTJRcDNuMDZLWUFsVWVaaFhlb1Jn?oc=5"
+        }
+      ],
+      "query": "ojo seco"
+    },
+    {
+      "id": "4232b5a2e7b2",
+      "title": "El presidente de oncología de Corcept Therapeutics vende acciones por 507.000 dólares - Investing.com España",
+      "published": "2026-12-18T20:47:00+00:00",
+      "summary": "El presidente de oncología de Corcept Therapeutics vende acciones por 507.000 dólares&nbsp;&nbsp;Investing.com España",
+      "sources": [
+        {
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORk42WVo1Sm5xREw5cmdBWlVXR2VvYWxVem9WNUJyRmVYWjRNLUd6a042eXlLU2loa2Q3VnZGbld2YjlxcmQ2YXRqRGNuYUxSZ1ZmcjJqa0lpYktJTDNtUVA1SjRFcGszLWFKclpmaFB3N3EtRG13MnZhTmRtYW42b3pNbWE0WEpaY00xcVVpeEszNEhSWUxFSXk3LWVycnNPM3o3dU43RDZTYlI0Sm1HQXUzalc4Mng5TUF4NzBwNEtLWjBvbDNneXpXQl9YSm51a19XS1dtenBKSWlVODNlVFNn?oc=5"
+        }
+      ],
+      "query": "oncología"
+    },
+    {
+      "id": "fb3675099b95",
+      "title": "Una investigación granadina desarrolla nanofármacos magnéticos que abren nuevas posibilidades para el diagnóstico y tratamiento del cáncer de colon - El Independiente de Granada",
+      "published": "2026-12-18T17:07:48+00:00",
+      "summary": "Una investigación granadina desarrolla nanofármacos magnéticos que abren nuevas posibilidades para el diagnóstico y tratamiento del cáncer de colon&nbsp;&nbsp;El Independiente de Granada",
+      "sources": [
+        {
+          "name": "El Independiente de Granada",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjdXc1JkcVB2UVoxdVBJeGdLRlo0SEpxME13UURSNngtWjRQUXM4WU9iSlZON0lmOWZYX05LVnFHV2w2eVBNWnNhaHM2MGNrazJheDN5MnhwYTktRG50aFRsN0ZKYUpOR204NWFILW96MGwtcWFLUXZfeVBKZ2FTbjJZZDFCb2tHVXF1VGMyVnJicUtxdVpVQ1JlMnZ2N2p5M3hldTYyaVJRbzhqS0FRMHp5WkVzeUR0YnhRUmlHUmkwaVZ1MXU2M0FXZUVuNlpRbXNmZg?oc=5"
+        }
+      ],
+      "query": "oncología"
+    },
+    {
+      "id": "07b51ece9a0d",
+      "title": "El Virgen Macarena refuerza su apuesta por una radioterapia de precisión, accesible y personalizada - Junta de Andalucía",
+      "published": "2026-12-18T13:48:11+00:00",
+      "summary": "El Virgen Macarena refuerza su apuesta por una radioterapia de precisión, accesible y personalizada&nbsp;&nbsp;Junta de Andalucía",
+      "sources": [
+        {
+          "name": "Junta de Andalucía",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkdHSF9Bal9TZFBuSFpyVWFELWVlWWFZN1JGbjNVUTdYWG1OaXczc3ZHa3dXeVJ1dFM1UzM3eDhyNmNjMFZxTGxZeFIzaHk5Y0hWdHFWaUk0MUNVa3dwQlJ6enNYbWJUdU5pTnhXT2I1aHV0R2lsYVVSWE9qend4NlMtdjZ6Z21id0dzR0RTaXMwTXJjcU9vZnZiUGdiTUx3RXhrUVZMTFRPUW5jWXI4Z2hvbG9WTERnNDRDOUl5MUc?oc=5"
+        }
+      ],
+      "query": "oncología"
+    },
+    {
+      "id": "c35f78f50690",
+      "title": "Josep Tabernero y Luis Paz-Ares analizan en \"La Brújula\" los avances en la lucha contra el cáncer - LaSexta",
+      "published": "2026-12-18T12:48:00+00:00",
+      "summary": "Josep Tabernero y Luis Paz-Ares analizan en \"La Brújula\" los avances en la lucha contra el cáncer&nbsp;&nbsp;LaSexta",
+      "sources": [
+        {
+          "name": "LaSexta",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMkxDcWl2MWQ2TTl6dGt5bFZUME5tLUV0RU5GRVZpNUtvLTBvX3BUclFMUWpKX1BDX0JsWElzSVhpV2tvV2VHalZBN1ZtWlFkNnc0dGd6eVRzOGxXZjdPbnJQbTZVNENXZkVoTW1MeHpRRVlFbVkxR3NjSDN5YlNOMEtpeVFVM3NweVVUSFAyTTZHSnZYaC1qcmxsdjY0S3U3TVo3WkJidk14T1JpWVhaMkI4OHU5RlpiOUkzSHR4MHh4Sm5UcFJ0WjJ5VWs0dFJ2SlRPempTNEdUUENNZ1ROWWd0Q2FNLUNKVGxXN0tRblFhUGNZ0gH0AUFVX3lxTE4wTTA0cVYwQWNLbUxlaDhBaVRwN0pweWg3SDhqZWU0SWdPQmxBTWxVd3lCYUxzYk1hRXlCYXJMeU1IekZ1ZDJncVZtQXVzdUdYTVpfeFVlTkZwSzg0bXl6T3lOWEx6SldLQnM4LWJFRkVmT0FSSFpDellwTzdEbUxKZ3BBakpsaU1yS3MybTFfOHM0STFyZXNmZnNSSHljN3ZUcUtzRDVuVGdwbG8tbTF1MlZUTWs2aXUtU2dZbVhzOUEtQnlQOFR1R2pTRzA3eWFnY3ozb1VodFUwWUtYNDQ5SERnektoY0o0and4eU56akhTMEI?oc=5"
+        }
+      ],
+      "query": "oncología"
+    },
+    {
+      "id": "ffc9afbd66d1",
+      "title": "Identifican bacterias en la saliva asociadas con una peor evolución del cáncer de cabeza y cuello - Infosalus",
+      "published": "2026-12-18T12:18:13+00:00",
+      "summary": "Identifican bacterias en la saliva asociadas con una peor evolución del cáncer de cabeza y cuello&nbsp;&nbsp;Infosalus",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVBDaEcwTlp4TTNJTUQzd0VfS3BCWHJPV1AxSEhvSE9wWW12YkdRcmRiS18yTWVxcHlORzB3YVhFdVE5ZGxxY3JmOFRyY1FaWElJMktlOFpfSWNFcjNKNzVYX0dLQlBuNFV5bDZyaUNrcUgyOXFrc0J2OVpvaGt1TzdSZWtYVGtDNUhzVEd2RzlydjZzekZ3UFBQZGdYR1JkRVR4ZTMwd05HV0hPUGRXM0hIVzNwQVBmS0RGNV8tSUkwWnBrdmFHaldiZkZHZnpLNGpjblUwUFFWWUM4WVlvVEJ3?oc=5"
+        }
+      ],
+      "query": "oncología"
+    },
+    {
+      "id": "f3500db7421e",
+      "title": "Clínic-Idibaps inicia un ensayo fase I con CAR-T académica para mama HER2+ - Diariofarma",
+      "published": "2026-12-18T12:02:36+00:00",
+      "summary": "Clínic-Idibaps inicia un ensayo fase I con CAR-T académica para mama HER2+&nbsp;&nbsp;Diariofarma",
+      "sources": [
+        {
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWxnaHFyUm5XU3FJQ2Y3Tk9ITG9LVzdBOWl3TzF0VHdydy1XYVh2MUQ4RWFXdnFlUVY0MzZaZmhhTi1UV3N4clhmRU9YTFNJSXdRelBCRHgxbFdraWVzUVc2d0V3dzNvM2pybGFGMXJKV0oxcmVWUnlqMGh2NUl1aWgtc3RDRWdOaUs1UnJnT1ZEZ2F4V2ItRnRKWGM1VFJ3aWplb3pYOVprS3JX?oc=5"
+        }
+      ],
+      "query": "oncología"
+    },
+    {
+      "id": "1d569dcfbc30",
+      "title": "Oncología Radioterápica: el tratamiento que está presente en cuatro de cada diez curaciones en cáncer - El Mundo",
+      "published": "2026-12-18T11:35:44+00:00",
+      "summary": "Oncología Radioterápica: el tratamiento que está presente en cuatro de cada diez curaciones en cáncer&nbsp;&nbsp;El Mundo",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14WXBPV191UDBxbVZvVmJBOUNfbDV4dkZpRk8zWnFBTXhubTdKaGp2anpXdXR4NjExQmpwb3h6akFsTW5KUHRQa0U1YkFnV1h6dnNPRlhrTl9XX09Wbl8tRnFLU19EM2xFOWdnMmdTZzd5UUFrMmR5YUYwaUTSAXxBVV95cUxOUm5heFJXNjhXRnBiSllXWm9LWWc0dHAxZmtzNjhLbS0wZzZWV0lGbzdJWHAtR0htS0tOUEQwMmUwQmRzTG50bzVsSU9EdEdiY2hMaV9ULU1BT3owcEluTkJjS3BQNk5FSXVTVmxMbEFmQWNKM3JzXzV2Mk9u?oc=5"
+        }
+      ],
+      "query": "oncología"
+    },
+    {
+      "id": "0d3181a4a22b",
+      "title": "Oncología Radioterápica del Macarena ha atendido este año a un 25% más de pacientes - ABC",
+      "published": "2026-12-18T11:24:07+00:00",
+      "summary": "Oncología Radioterápica del Macarena ha atendido este año a un 25% más de pacientes&nbsp;&nbsp;ABC",
+      "sources": [
+        {
+          "name": "ABC",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb25jRnBsSHdnZGwtX2ZyLU5yRE9wUnZneUhVTjJoaGdMSnBKYjlRSGMtcHItemF4cGRob1JDM0RydnZsOWlYLTVuWTBaT1VUd3FNM2FQMjdTeGpBc3dlZ2NoTUNweWMxd3ZIWEdRN3dsbXhqenlPd3RXVno3bWwzZC1sZ3BsWjNoVk1pVjhKZ1RKT1JIWTlKNXJuMTB2anFNTmxoS2xvQTFrX3drZkwwVmotUHFQUHVNXzE0ZTF6ONIBxAFBVV95cUxOZkJCdTA4cnZmTEwza2JUVTIwdmcxd19acTBJUVAyZTcxbmJrVENMM0RieVNKRnQ4OEpMNDZyOTAtRG9hZGNQcm5xLUxVVzF0Q1hwa0ZKbUlJR3Q4d2lXTGpMLXNTVHc3RWp0aTZhdDFRbnpBMF84aVAyZ00ycE1sQWFORGVNTDlDclVhdURHaHoyTFJvNER3aHVmYlg1UlUxQmZiTEZSQ1h5X3h0S2ZoQU8xb090S1NTMzk3aks5TE4tLW55?oc=5"
+        }
+      ],
+      "query": "oncología"
+    },
+    {
+      "id": "82c3a152441e",
+      "title": "Desarrollan nanofármacos magnéticos multifuncionales que abren nuevas posibilidades frente al cáncer de colon - Infosalus",
+      "published": "2026-12-18T11:16:43+00:00",
+      "summary": "Desarrollan nanofármacos magnéticos multifuncionales que abren nuevas posibilidades frente al cáncer de colon&nbsp;&nbsp;Infosalus",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQLVlzUjhuR3JsQUY5Qlk2ZFl0NElpZ3gzR01rdHVXYUVFS2JQMTJXS2c2Z0UwcFZjVzNDd19ZWU9mY0JHZDByZ3IyZjM3bi10MVFmclIzU1RLVndWSHlFY0NnOWZGQjRMeDlyWE45YnplajlnQm92WlV6aHdrd2Ntbm1kTm12MUxCUWtidW9CSVhpWmdMOXdTSmFzR000UFQ3YmFiSjd6M0VaN1lhWkYxcEdXT2pkb3RPSzNvNlZ1ZGRJVF9PX3N6Z1JhMHNCRzZPMjJuaVdpdkU2WmlZTEE4Q1ZON29SYk9zZ2F0UXlmalAzblVubjVJaWZUdXFmemNoX2Fv?oc=5"
+        }
+      ],
+      "query": "oncología"
+    },
+    {
+      "id": "b2d61ef843fe",
+      "title": "Desarrollan nanofármacos que abren nuevas posibilidades para tratar el cáncer de colon - Infobae",
+      "published": "2026-12-18T10:46:00+00:00",
+      "summary": "Desarrollan nanofármacos que abren nuevas posibilidades para tratar el cáncer de colon&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOUEzMjFldHdTMGl0MUx5VmE4VThwZkk2TUY2MXR4bW9yQzQxZmMyazFWM0o0TDZveElic1hGVWhaQ0ZBeGRycmo1VlVEYi1jd0RNNlRnN3dmSjA3M2treS1SVG1RTzZHZ2lvWjVQTHo2X1lDUnVRMHctcFV0cTE2WmZBM1ZJYXdhZjJrNml0LTVzamRUTERPRkt6dl9FR0lkNVdsWUVJRVdlY0hHejByUGxreWs5WWlXckoyZG1RLTlxM3RRWVhnZUFBaVp1YTZNc1JiStIB7wFBVV95cUxNTFlBaGUwWk40LUxRZzlRbG92aXNrZ2JsUENRZkVseHJkZk5EdEx3cU5XVGRqX1VmRDdUYmU5X1FrbF9SNFppNTBVYXFjaWR6Z0p6TEp1ejVYTmlLaC1nQzNMcXE0V2hWTWFDeXpEX0o5dlJ1NFJiZUhzUXFWTG44cFFLN3VxNXYxYTlKWjBDNHdadS1sRUxiaXN3UE1jN2JWNE82UUJRekM3M013bGNHS0pRVGN5UXVPcHNCVXF0dVNaLXJWZXBnNV9qT0NqSVF6WWtVMXg4ckhkQVB0dkdaVllfZ1BPUldNUklDU2dsbw?oc=5"
+        }
+      ],
+      "query": "oncología"
+    },
+    {
+      "id": "90249dd7f0c8",
+      "title": "orzuelo - PostaMx",
+      "published": "2026-12-17T19:43:53+00:00",
+      "summary": "orzuelo&nbsp;&nbsp;PostaMx",
+      "sources": [
+        {
+          "name": "PostaMx",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tSm1ROWpveEtWLUxHQm5PSTNMNjhnSC1VejFwT3JnNHRqeTVSLTFqN1Y5WVhWVzlLQjVPUjRsaEpfUXdOS1BnZGZlUEg?oc=5"
+        }
+      ],
+      "query": "orzuelo"
+    },
+    {
+      "id": "34551ed1ae43",
+      "title": "Tomar vitaminas no garantiza \"subir las defensas\" en invierno; esta es la clave para no enfermarse - xeu.mx",
+      "published": "2026-12-18T18:53:00+00:00",
+      "summary": "Tomar vitaminas no garantiza \"subir las defensas\" en invierno; esta es la clave para no enfermarse&nbsp;&nbsp;xeu.mx",
+      "sources": [
+        {
+          "name": "xeu.mx",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUWxuTTlhYzVORUxjOXA1NVNvb3RrTGZrd1ZpSjNTbzJCSERacDBDYUdTNmlnRDJrcW9JeWtucThUOHRtb0NPcFdxWHN2WGxhdm1SNV9IY2JYanNfaFY1RFZ6QkYzQkJ1bmc4YUkxenUxSUlKa2pUV09PejV1VmVpdV9fMl9CbEx5Vkp2WU9JZWVrS2xwOEE4bVlIZlRLUUZIMk9qSURKd19fRFg5V2xVTExkcU9MVU4yYURyaDJyLU1kQmdka3c?oc=5"
+        }
+      ],
+      "query": "otitis media"
+    },
+    {
+      "id": "b9790cd153e4",
+      "title": "Manténgase alerta ante la presencia de sarampión en niños pequeños que aún no tienen la edad suficiente para ser vacunados. - Vietnam.vn",
+      "published": "2026-12-17T05:38:26+00:00",
+      "summary": "Manténgase alerta ante la presencia de sarampión en niños pequeños que aún no tienen la edad suficiente para ser vacunados.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXZPNlBRVGJCN2RTbDc1ZkZORXBtUVZDdXdFNkVNRzdzN1hmRjRqaTJ6YmRLNWdub0FfSzZJWS1jSDJCVWI3clNNaWlWbmlkWDdON3pzNUR1UWlxWFJLUV9HdFdKcEdKR0oxclRYRnczdnVDZGpNQ1FMSW9uRjZ1enJyQmdqQQ?oc=5"
+        }
+      ],
+      "query": "otitis media"
+    },
+    {
+      "id": "5813d5643b23",
+      "title": "Tras sufrir tinnitus y secreción en el oído durante una semana, la mujer descubrió que tenía colesteatoma. - Vietnam.vn",
+      "published": "2026-12-15T15:53:30+00:00",
+      "summary": "Tras sufrir tinnitus y secreción en el oído durante una semana, la mujer descubrió que tenía colesteatoma.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXd0Nk1XZWk0eThsN3VxcjE2Tkxfc25peTBNdVVqUzh1Mmhuc3dVQURDYmVpMFpGUDdiN0Y1Nm5rV3BWR2YxVFhnQUhYdGQtMnQ1LTNraVBwX2ZSbVJieFhwNVNBMEM3ZHRqanZhMW5OTV85Nml3Q2wwemJNaXNQeXNZSW1ISWZrcnl2ZEYtcmVBaVhhZ1E?oc=5"
+        }
+      ],
+      "query": "otitis media"
+    },
+    {
+      "id": "f7856f0f4871",
+      "title": "¿Cómo saber si tu hijo tiene problemas de audición? Estas señales pueden alertarte - Trome.com",
+      "published": "2026-12-15T12:30:00+00:00",
+      "summary": "¿Cómo saber si tu hijo tiene problemas de audición? Estas señales pueden alertarte&nbsp;&nbsp;Trome.com",
+      "sources": [
+        {
+          "name": "Trome.com",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdHRBa3VlVXhjam5GM1pFU2FUTnFrZW93bEFmVUhsOTFSRWk1MUUyckNzVEZKQk01X0V0UWdpZlJBU1g1M0ZCVkE3WGZqNlZGZlcxQktRRlIwTW9ERXN1LUNQekN0NUxpQ3lOYXdrNFZlMzVDYU02WlJqa3lYQ29RdTF5QWcweGxISk1TZlpJQTZxTE5rcGY2WFJ1a200RVpzWWZHdWtXZW9tLTRHVzh5U1I1TlZDRTJUWDl1cGlHOWpLNUVxMmtYQXM2S2cwNlF3T1g3Z3N2Y2t2RjVNbDF6UtIB9AFBVV95cUxPR1ktclF3Y3dpV3NfNzBjVERxVnVMV0FHTzUtOUtfOTEzSF92bFNaTUItZkl3Tk9JVXdKZ2k1cW40MHFhdUVqVFllY0tDc3ozME01OTY4WXNMTXlTa0lBVGFlVlg0Z044STktREZ2N1NET2kzeVlweklQTmt2VllDT21aT1c5aEZxQnZqUExYSlc4MWpDVUxFUmFCYXBNbmdSeWlMUzA5SnNseXVPd3BNbW5hUllfQk16eVU5LW5yNzVfem9SSWZFVU9OOHd4QTR2Sm1QSWJDRnMzTjJ3N2lNRVUxQzEyT3ZtM2ZBQ3UtZnFWdDVQ?oc=5"
+        }
+      ],
+      "query": "otitis media"
+    },
+    {
+      "id": "944900205918",
+      "title": "Brigadistas tras certificación por estado libre de paludismo - FM105.com.mx",
+      "published": "2026-12-18T15:53:07+00:00",
+      "summary": "Brigadistas tras certificación por estado libre de paludismo&nbsp;&nbsp;FM105.com.mx",
+      "sources": [
+        {
+          "name": "FM105.com.mx",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRktoR3dFcFM3RkJ2QnRrVmdIVGFXelFUaEo3SG9mS1cyRTV4eVk2YUlLMVFhQm53ZFo4VEU5dHhNcEJ3RDdxUEJLeE44OVM2bU54c0ZMRi1paURlNjF1QmRGal9mT0RheXZsMFRTX3NUVHdPRnVoNTVTT2xVZXVGRjIwU2stX20tQWNIRWduXzRaNDNOSWNxNUdBVHpFWHRGWTRBZFVOcXZCYVR4dHhaQmdvYmUxUFlpVTBlVmFVUQ?oc=5"
+        }
+      ],
+      "query": "paludismo"
+    },
+    {
+      "id": "1195897eb86d",
+      "title": "Bhután elimina el paludismo, certifica la OMS - Maya Comunicación",
+      "published": "2026-12-17T13:13:45+00:00",
+      "summary": "Bhután elimina el paludismo, certifica la OMS&nbsp;&nbsp;Maya Comunicación",
+      "sources": [
+        {
+          "name": "Maya Comunicación",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RMHBJSk1kM1dWWG40WkNqLWF6OVdjdmxBLWdwdk12bGZuX0JiLUFyQmEwUHhkaDYySVBkSGhsdFZ0aENiYVhfZ28wZTNxY3ZHN2luZ3BaRm9hcENyb1BRWjZpdW1pNUFXeF9sMWxrZzk?oc=5"
+        }
+      ],
+      "query": "paludismo"
+    },
+    {
+      "id": "ea88833df861",
+      "title": "Chiapas concentra todos los casos de malaria en México y supera cifras de 2025 - El Sol de México",
+      "published": "2026-12-17T11:24:32+00:00",
+      "summary": "Chiapas concentra todos los casos de malaria en México y supera cifras de 2025&nbsp;&nbsp;El Sol de México",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1d0VXhoM1E1enBYRHA1REdOSUo3RHBQelE1REtic3pyamc1aXNCcVFEaWZyMzZndUx4T1hHRENvTElKVHQzYmE1eG1aemxObG93Ym9TVzBrZHZXdW93cHdkYWptUDhvVGhpdmFIdDNmZFNmYjF2NWJqZGVodkhVMm5oa1RpMF9SX3dKa3VON3FtMktodzFDcmlCN0Y0eW1fOVp5amtqQ2ZjdmJoeHhsZWFuaU95ZFJ0VFVaUXkzVHZRVkE?oc=5"
+        }
+      ],
+      "query": "paludismo"
+    },
+    {
+      "id": "028403352e2d",
+      "title": "La OMS certifica que Bhután está libre de paludismo - www.examedia.com.ar",
+      "published": "2026-12-17T06:10:56+00:00",
+      "summary": "La OMS certifica que Bhután está libre de paludismo&nbsp;&nbsp;www.examedia.com.ar",
+      "sources": [
+        {
+          "name": "www.examedia.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sVmhITDZ3aHUzNWdXSlpKVTRNY2Jma3pLQ3lDMVlhMG9jdXFMeHJpd2MxMm45RWZ1TmhHbEdQcTN3cHZTUTRtNTdpNXMyTmI5UHNwV2Nlek9OWGc0MUE?oc=5"
+        }
+      ],
+      "query": "paludismo"
+    },
+    {
+      "id": "ee69d6655467",
+      "title": "Sinaloa obtiene certificación nacional por ausencia de transmisión autóctona de paludismo - LM Noticias",
+      "published": "2026-12-17T05:36:18+00:00",
+      "summary": "Sinaloa obtiene certificación nacional por ausencia de transmisión autóctona de paludismo&nbsp;&nbsp;LM Noticias",
+      "sources": [
+        {
+          "name": "LM Noticias",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSlhsRG1fMHZjOE5UM011N05Hb0ZKeXROa3NTSFdULWJEOHAzYldpRDJXWC1tXzRjaDQ2R3JvNVBfeExzZzJYOUpkb29wM2k1dGs1NVNPTWRTQnN2ODNNbDdaSzhLRnZlQWhtVHhkRjVlanFWcTk0eGJfQUt4VWg2Qzl1Z0g4ZjItUE5xaHFKYzBVZjNxcThxMFg1YTJGN1p6OEJEVGxYa21UV1VtQk85NHdlbXNTZ2dZRE0za05nR09RbU1sZnBvbkhzNDgxVXEySk9EUw?oc=5"
+        }
+      ],
+      "query": "paludismo"
+    },
+    {
+      "id": "9a505a3abfc2",
+      "title": "Sonora recibe certificación como estado libre de transmisión de paludismo - alfredoalvarez.mx",
+      "published": "2026-12-17T05:33:06+00:00",
+      "summary": "Sonora recibe certificación como estado libre de transmisión de paludismo&nbsp;&nbsp;alfredoalvarez.mx",
+      "sources": [
+        {
+          "name": "alfredoalvarez.mx",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ081T0ExcU14S0VZOUhPOHllajBMbkVhR1F6T2l3ZGJocUtoeV9fS0Q4VWFpNUNFWHNySXViZWt0a243Q0ZlMm1STEJneGg5QVBXblZqUXFoNC16SURTMWxwdS0zUnlsV3NfenZkQWMzcVlLSllEUURQd25HMzkwZjkxRXpqanplSnRqazBlN19OUXhVOWxOSTRQUDJ0LWRyeHc?oc=5"
+        }
+      ],
+      "query": "paludismo"
+    },
+    {
+      "id": "dc01bc100fbd",
+      "title": "Sonora recibe certificación como estado libre de paludismo tras años de trabajo - Canal Sonora",
+      "published": "2026-12-17T04:55:22+00:00",
+      "summary": "Sonora recibe certificación como estado libre de paludismo tras años de trabajo&nbsp;&nbsp;Canal Sonora",
+      "sources": [
+        {
+          "name": "Canal Sonora",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZm5FdnR6S1FxWWt1VTdCZ3VOakJKUFQ5dUlrTEg3UVNqdGhQR3J1M2xFbkFxa1R4NUZlLXExeWhhVXVNcEhDRUx6V05RYU81OWhOcnd6d1BpQ3M1czlELVNHYmFXRDNqZmJCbDJ5N0tnelNIQ085MHpmdGp6SDh4WTBNZ00wc21PMzRKMUdRejMtdU1RTlpzeGM0SWZrMHZMZTJCYlJHSWpDV1AzdU9WN0V3?oc=5"
+        }
+      ],
+      "query": "paludismo"
+    },
+    {
+      "id": "118f9bd22959",
+      "title": "La OMS certifica que Bhután está libre de paludismo - World Health Organization (WHO)",
+      "published": "2026-12-17T01:58:24+00:00",
+      "summary": "La OMS certifica que Bhután está libre de paludismo&nbsp;&nbsp;World Health Organization (WHO)",
+      "sources": [
+        {
+          "name": "World Health Organization (WHO)",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcllzMm1TcEVmM0g5aWxNZ01yRE1kcUtLeVdRdUJXaElCbFVnNUFOdS1kLWJCN0ZVSzEzMHdwTVBPWDQxM1UyODNMOUxjNXBlQXc5a3o0US04MnBwNkZ4ZzBrS3BmUDlvYmRmM3pNa21od295SjBfZjc4T1pMaDF5MkRyaFRFV1U?oc=5"
+        }
+      ],
+      "query": "paludismo"
+    },
+    {
+      "id": "a011c35c92fc",
+      "title": "Sinaloa recibe certificación como estado libre de transmisión autóctona de paludismo - Gobierno del Estado de Sinaloa",
+      "published": "2026-12-17T00:20:49+00:00",
+      "summary": "Sinaloa recibe certificación como estado libre de transmisión autóctona de paludismo&nbsp;&nbsp;Gobierno del Estado de Sinaloa",
+      "sources": [
+        {
+          "name": "Gobierno del Estado de Sinaloa",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaG5UdDVjOXVKUjhpQWhvUURBOGVxLXF5bjgzQkw0QWlsTV9mUk13X18wcmZrSm1TRkxJalZLd2NuSEgxaU1jbXZOOTJGS3VLVlZnTUlKR0tSNm1fVkxOSXlZZlUzVGRuWnR5NlR4MXFKcWxGR2U5R29CRUh0LWhteFIxajhlVUFmakpJb3VDQkFQdEttWHdhME82SmRxX2lRYUJiSDhwVGJsOHRI?oc=5"
+        }
+      ],
+      "query": "paludismo"
+    },
+    {
+      "id": "8d2df0b8e7b2",
+      "title": "Sinaloa obtiene certificación de ausencia de paludismo - Punto MX",
+      "published": "2026-12-17T00:07:44+00:00",
+      "summary": "Sinaloa obtiene certificación de ausencia de paludismo&nbsp;&nbsp;Punto MX",
+      "sources": [
+        {
+          "name": "Punto MX",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVlxVHlOOFVsT3ZOR1dZNERxT0VuckV1Q2FjTzJHc0dTRGtDLXFiUXk2cGdQWWFWYWZBUEZpREh2Xy0xRWxIQzJBQnJiTURRazlPQnZsU0Q0a1JWYkxabkdMNTE4WTdwMXl6MHBCVl9Vd05YeTdlanIybHB0ZUZxTnpabk5NdklibzVJ0gGTAUFVX3lxTFBqa1d2VUo2Vk5DNHk0UzhRRU9YY0o5V3NvMTRuVTR1NWg4b0JrakIydm8tNEw0bVFiRU81RkxjU1l2VGNfYV9JSnZXQzVvVnFSQlJNWVVpbzlTX2JraWUxUzNHY2YxNEVUY2hkX3pfeW15TTlSbHZMSEs3NTk5SFN4VExIZHZwaTNsSWJXZjE2Qmg4NA?oc=5"
+        }
+      ],
+      "query": "paludismo"
     }
   ]
 }

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de cabeza y cuello (head and neck cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de cabeza y cuello (head and neck cancer). 3 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de cabeza y cuello (head and neck cancer). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre cáncer de cabeza y cuello (head and neck cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de cabeza y cuello (head and neck cancer)?">
-<strong>cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de cabeza y c
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Identifican bacterias en la saliva asociadas con una peor evolución del cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVBDaEcwTlp4TTNJTUQzd0VfS3BCWHJPV1AxSEhvSE9wWW12YkdRcmRiS18yTWVxcHlORzB3YVhFdVE5ZGxxY3JmOFRyY1FaWElJMktlOFpfSWNFcjNKNzVYX0dLQlBuNFV5bDZyaUNrcUgyOXFrc0J2OVpvaGt1TzdSZWtYVGtDNUhzVEd2RzlydjZzekZ3UFBQZGdYR1JkRVR4ZTMwd05HV0hPUGRXM0hIVzNwQVBmS0RGNV8tSUkwWnBrdmFHaldiZkZHZnpLNGpjblUwUFFWWUM4WVlvVEJ3?oc=5)
+
+2026-12-18
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVBDaEcwTlp4TTNJTUQzd0VfS3BCWHJPV1AxSEhvSE9wWW12YkdRcmRiS18yTWVxcHlORzB3YVhFdVE5ZGxxY3JmOFRyY1FaWElJMktlOFpfSWNFcjNKNzVYX0dLQlBuNFV5bDZyaUNrcUgyOXFrc0J2OVpvaGt1TzdSZWtYVGtDNUhzVEd2RzlydjZzekZ3UFBQZGdYR1JkRVR4ZTMwd05HV0hPUGRXM0hIVzNwQVBmS0RGNV8tSUkwWnBrdmFHaldiZkZHZnpLNGpjblUwUFFWWUM4WVlvVEJ3?oc=5)
+
+---
 
 ### [‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
 

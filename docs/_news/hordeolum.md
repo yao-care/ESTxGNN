@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre orzuelo (hordeolum)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre orzuelo (hordeolum). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre orzuelo (hordeolum). 3 noticias, 1 medicamentos relacionados."
 permalink: /news/hordeolum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre orzuelo (hordeolum)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre orzuelo (hordeolum)?">
-<strong>orzuelo (hordeolum)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>orzuelo (hordeolum)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «orzuelo» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [orzuelo](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tSm1ROWpveEtWLUxHQm5PSTNMNjhnSC1VejFwT3JnNHRqeTVSLTFqN1Y5WVhWVzlLQjVPUjRsaEpfUXdOS1BnZGZlUEg?oc=5)
+
+2026-12-17
+
+Fuente: [PostaMx](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tSm1ROWpveEtWLUxHQm5PSTNMNjhnSC1VejFwT3JnNHRqeTVSLTFqN1Y5WVhWVzlLQjVPUjRsaEpfUXdOS1BnZGZlUEg?oc=5)
+
+---
 
 ### [Pasó en LU5: los insólitos remedios para caseros para curar un orzuelo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGIwVkRobFBBVGR3T3JJVzcxYm8yTkhCdnU5Y1llN0x0Z2VKZURSUEVickhCM2pFbnF4V1ROakVJSTFfWkt3Zm82M254QU8zMnljMjNQcjM2NVFUTXVXeE05RnFvajlXUmdfMGJCUjl1SWptWHg0cWllLVZOTEpNcVRuaFB4ZGNvc3BmWGlsQ1IxX2RtOTQtV2Jsd21RWDFXWHNRUmw1X3NJQdIBrwFBVV95cUxNZ1dlakRQZGJ6Z1RhVG8xVkpxX1FuMEJZSkNCWEVWUFE3Rnc3YjhrNWJKZXR6R3Nlc0lKZWtsRTl2UE5xaGhTZHdWQ29GVzRJVjhDaWFWcy10WVlPT3hlX2tkRW80NWRmbWZEVUlKaWk2ODFVLURGc2w3cEVuTXNFVWM1LTBCVFRqZWIxSTFpbldEN2FnaWRET1ppaUoxd0hVRm1nbGRxSjRXT1lxY2VF?oc=5)
 

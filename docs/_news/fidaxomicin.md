@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fidaxomicin. 9 indicaciones predichas."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Fidaxomicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fidaxomicin?">
-<strong>Fidaxomicin</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
+<strong>Fidaxomicin</strong> tiene actualmente <strong>3 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Fidaxomicin con las 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [orzuelo](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tSm1ROWpveEtWLUxHQm5PSTNMNjhnSC1VejFwT3JnNHRqeTVSLTFqN1Y5WVhWVzlLQjVPUjRsaEpfUXdOS1BnZGZlUEg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">orzuelo</span>
+
+<span class="news-basis">Relación: “orzuelo” → indicación predicha «hordeolum» (L5)</span>
+
+Fuente: [PostaMx](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tSm1ROWpveEtWLUxHQm5PSTNMNjhnSC1VejFwT3JnNHRqeTVSLTFqN1Y5WVhWVzlLQjVPUjRsaEpfUXdOS1BnZGZlUEg?oc=5)
+
+---
 
 ### [Pasó en LU5: los insólitos remedios para caseros para curar un orzuelo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGIwVkRobFBBVGR3T3JJVzcxYm8yTkhCdnU5Y1llN0x0Z2VKZURSUEVickhCM2pFbnF4V1ROakVJSTFfWkt3Zm82M254QU8zMnljMjNQcjM2NVFUTXVXeE05RnFvajlXUmdfMGJCUjl1SWptWHg0cWllLVZOTEpNcVRuaFB4ZGNvc3BmWGlsQ1IxX2RtOTQtV2Jsd21RWDFXWHNRUmw1X3NJQdIBrwFBVV95cUxNZ1dlakRQZGJ6Z1RhVG8xVkpxX1FuMEJZSkNCWEVWUFE3Rnc3YjhrNWJKZXR6R3Nlc0lKZWtsRTl2UE5xaGhTZHdWQ29GVzRJVjhDaWFWcy10WVlPT3hlX2tkRW80NWRmbWZEVUlKaWk2ODFVLURGc2w3cEVuTXNFVWM1LTBCVFRqZWIxSTFpbldEN2FnaWRET1ppaUoxd0hVRm1nbGRxSjRXT1lxY2VF?oc=5)
 
