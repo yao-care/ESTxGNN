@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Ribociclib con las �
 
 ## Noticias relacionadas (50)
 
+### [Cáncer en Venezuela: el diagnóstico llega con el miedo a la enfermedad y no tener dinero para el tratamiento - Efecto Cocuyo](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPczBOX0F2UWNJNXBPTTJNS29ES1JLUElZclRvNmhVbGVJeUttaE5mb2VoTzdFN2dyVUhfSkJfM0JZeHhQRW1QRWVEN001ZW9UY3lZNHFiYUZoZkkxRXBwUEZycDd5Q0RSalJUYjNLS0RaRl96RHJSWHp0SUN1UGQ3REV0cFJ3UEFYaWd1SHJ0MS11eWFUNkJnSDdpcWp5bUU5V1hZN1A4cjRnMkNlZVRwMHhibFpzRmhuRVhBcElzLXRJak1TTG1YTS1qWWlzcVpLOVpNTm1R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
+
+Fuente: [Efecto Cocuyo](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPczBOX0F2UWNJNXBPTTJNS29ES1JLUElZclRvNmhVbGVJeUttaE5mb2VoTzdFN2dyVUhfSkJfM0JZeHhQRW1QRWVEN001ZW9UY3lZNHFiYUZoZkkxRXBwUEZycDd5Q0RSalJUYjNLS0RaRl96RHJSWHp0SUN1UGQ3REV0cFJ3UEFYaWd1SHJ0MS11eWFUNkJnSDdpcWp5bUU5V1hZN1A4cjRnMkNlZVRwMHhibFpzRmhuRVhBcElzLXRJak1TTG1YTS1qWWlzcVpLOVpNTm1R?oc=5)
+
+---
+
 ### [PAN plantea atención en 30 días por sospecha de cáncer de mama o cervicouterino - de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [Net tv | Aire Fresco](https://news.google.com/rss/articles/CBMi8wFBVV95
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
 
 Fuente: [Bolsamania](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWG9fWUwxQWRCbDdQZW5aeXBmZ2oxajhid295SHFCMS03WUd2V0JWV1FnbFY0QXF5OVQwcEJmVU1YNl8wTHZ1YXAzSEYtT0swNGhycHlZWlhXckN1YndsTWxqMTVSTk81WUVLUTJQSU43cEVsUTZFSjhiNUFTTnlGaGN6d1R2Vk5GR3Blc0V2VFFZUi1CX1BheElpYVFfVTBpNkZILV9zVmlvczNSUXg3S3NaTVl0LU9zNHUySmNWMHFwUVVHdFJHZFNHMC1ONXQ1RFJEWGo5OTlCTjR2V3NCbng1SEVhSXFlRmJyc3RiaU1JbEsw0gH6AUFVX3lxTE95OXVvWXhHQlFLV1paUFRGMU1kZTNrOWZOYXFVcEY3TFBzRmpldklRM3F5VmxBbDliQmVKcUV1TWJjYmlCMlI5MUs2bE1mc3dLS0Z5RGdMcjdQYlNSMzdPU1o3czdzV1d2U2tZOWxGdS1ULWFCN0doSDBEMGctNWF1R3FwTldPaTFZNGVnYTU4M0tBUkVIZHJuVW8yVkd0Rk10ZUY3a0pseXFiTHRXeXMwWkRLdUNlc2FaQVJoUXdHWGF0WVIwSVc3RlVtb2tiTkEtVS02SjFKMHdsa3JRUHI3aExQa2I5RUxNZTAzbWVtbFBWLW5adnFBNlE?oc=5)
-
----
-
-### [Jefferies reitera su valoración de Moderna en medio de actualización del ensayo contra el cáncer de vejiga - Investing.com España](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaGtUZVhya0hSLWhXNWtkTTloYld2dlhiSEpsZG1IY0RsZU1IMVFEcEoybDdSamRxNGh3T1A0bWpFTWdHQzBpYWdJRjZnenpVRGw5bWdEaXlGU3BSSGwxVnNLWHNnRVo0V19fajlhS2w1cGVfNTVKc3Vyc2dTVVlZQXEwdzRleEZKTkVYTkhvSmNqaWNHWlAxUFlNUGZSZHBiS2tMRTVzT1lXSFk5SWVmTVAyNW1oZlJkZzdZRHNlb2R3enl2S2pXc0loWGFzanVWQ1NJdU5VZzNieDB3d3JDSm1ySGZVTFlhYUhHSkpWSktXREVRUFhuag?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
-
-Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaGtUZVhya0hSLWhXNWtkTTloYld2dlhiSEpsZG1IY0RsZU1IMVFEcEoybDdSamRxNGh3T1A0bWpFTWdHQzBpYWdJRjZnenpVRGw5bWdEaXlGU3BSSGwxVnNLWHNnRVo0V19fajlhS2w1cGVfNTVKc3Vyc2dTVVlZQXEwdzRleEZKTkVYTkhvSmNqaWNHWlAxUFlNUGZSZHBiS2tMRTVzT1lXSFk5SWVmTVAyNW1oZlJkZzdZRHNlb2R3enl2S2pXc0loWGFzanVWQ1NJdU5VZzNieDB3d3JDSm1ySGZVTFlhYUhHSkpWSktXREVRUFhuag?oc=5)
 
 ---
 

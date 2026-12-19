@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 
 ## Noticias relacionadas (50)
 
+### [Cáncer en Venezuela: el diagnóstico llega con el miedo a la enfermedad y no tener dinero para el tratamiento - Efecto Cocuyo](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPczBOX0F2UWNJNXBPTTJNS29ES1JLUElZclRvNmhVbGVJeUttaE5mb2VoTzdFN2dyVUhfSkJfM0JZeHhQRW1QRWVEN001ZW9UY3lZNHFiYUZoZkkxRXBwUEZycDd5Q0RSalJUYjNLS0RaRl96RHJSWHp0SUN1UGQ3REV0cFJ3UEFYaWd1SHJ0MS11eWFUNkJnSDdpcWp5bUU5V1hZN1A4cjRnMkNlZVRwMHhibFpzRmhuRVhBcElzLXRJak1TTG1YTS1qWWlzcVpLOVpNTm1R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Efecto Cocuyo](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPczBOX0F2UWNJNXBPTTJNS29ES1JLUElZclRvNmhVbGVJeUttaE5mb2VoTzdFN2dyVUhfSkJfM0JZeHhQRW1QRWVEN001ZW9UY3lZNHFiYUZoZkkxRXBwUEZycDd5Q0RSalJUYjNLS0RaRl96RHJSWHp0SUN1UGQ3REV0cFJ3UEFYaWd1SHJ0MS11eWFUNkJnSDdpcWp5bUU5V1hZN1A4cjRnMkNlZVRwMHhibFpzRmhuRVhBcElzLXRJak1TTG1YTS1qWWlzcVpLOVpNTm1R?oc=5)
+
+---
+
 ### [PAN plantea atención en 30 días por sospecha de cáncer de mama o cervicouterino - de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cáncer</span>
@@ -522,16 +532,6 @@ Fuente: [Bolsamania](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWG9fWU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaGtUZVhya0hSLWhXNWtkTTloYld2dlhiSEpsZG1IY0RsZU1IMVFEcEoybDdSamRxNGh3T1A0bWpFTWdHQzBpYWdJRjZnenpVRGw5bWdEaXlGU3BSSGwxVnNLWHNnRVo0V19fajlhS2w1cGVfNTVKc3Vyc2dTVVlZQXEwdzRleEZKTkVYTkhvSmNqaWNHWlAxUFlNUGZSZHBiS2tMRTVzT1lXSFk5SWVmTVAyNW1oZlJkZzdZRHNlb2R3enl2S2pXc0loWGFzanVWQ1NJdU5VZzNieDB3d3JDSm1ySGZVTFlhYUhHSkpWSktXREVRUFhuag?oc=5)
-
----
-
-### [MRNA Stock Rally On Track To Push Moderna’s Market Cap Above $100B After Merck Expands Bladder Cancer Vaccine Program](https://news.google.com/rss/articles/CBMihwJBVV95cUxOa2dEZ2ZOYTdhNHFOdF84a1RQcTNhbktNSUxTQ3JneGFCbFBNbXJuNFVnWXNXQ0ZPczluSUIyX1pGQkZyaV80T1dZZzFiWUVCUFoyZllRbTNQTmF3ZTR2UGlCRlBaQ3lNX0w0VVJWZWhfdXpaV19LSFkxMUVNMXRtVjAxQ2daWG14X2FGVDNwazhkcF84c24yVmw4NElMcGFmbjhTd0VYRGJwSWNqcHZKUl90RkN4ckEzTFhYUGZDUHZVc09EWHUwMUVNMTU4dTA0MnhaRHp3SDFHQWFrdkVuc3QyMUFldWZiSEw0ZzlRNzZNNGtZQTlvWDFTZlhtakhRQURZbmNiaw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Relación: “cancer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMihwJBVV95cUxOa2dEZ2ZOYTdhNHFOdF84a1RQcTNhbktNSUxTQ3JneGFCbFBNbXJuNFVnWXNXQ0ZPczluSUIyX1pGQkZyaV80T1dZZzFiWUVCUFoyZllRbTNQTmF3ZTR2UGlCRlBaQ3lNX0w0VVJWZWhfdXpaV19LSFkxMUVNMXRtVjAxQ2daWG14X2FGVDNwazhkcF84c24yVmw4NElMcGFmbjhTd0VYRGJwSWNqcHZKUl90RkN4ckEzTFhYUGZDUHZVc09EWHUwMUVNMTU4dTA0MnhaRHp3SDFHQWFrdkVuc3QyMUFldWZiSEw0ZzlRNzZNNGtZQTlvWDFTZlhtakhRQURZbmNiaw?oc=5)
 
 ---
 

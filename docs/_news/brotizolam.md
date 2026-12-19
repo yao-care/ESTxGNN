@@ -39,6 +39,16 @@ Esta página combina las indicaciones predichas por IA para Brotizolam con las �
 
 ## Noticias relacionadas (50)
 
+### [Ansiedad afecta a 25% de la población en México, pero pólizas no incluyen la salud mental: psiquiatra](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnZNVU5FOUg1Uk96MjJyaTZTSXI0MFM4WFhVakRua0w2XzhYcThBODZxZFE3dXFDLUxRZ1Z1YmY3YlExRlpfOHhjX3E0RTBGMDE3aUlWNzUwLUZvTHUxMmJpNlhIVDBoU3Q1eUthc0RDZDVrMWhPQkRiWUUzLUlrOG1sQVpqbS1XT2FUNkJkRzhLNHfSAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [MILENIO](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnZNVU5FOUg1Uk96MjJyaTZTSXI0MFM4WFhVakRua0w2XzhYcThBODZxZFE3dXFDLUxRZ1Z1YmY3YlExRlpfOHhjX3E0RTBGMDE3aUlWNzUwLUZvTHUxMmJpNlhIVDBoU3Q1eUthc0RDZDVrMWhPQkRiWUUzLUlrOG1sQVpqbS1XT2FUNkJkRzhLNHfSAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
+
+---
+
 ### [La intolerancia a la incertidumbre genera cada vez más ansiedad en los jóvenes - Montevideo Portal](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSnhZVUhhNGotN1U0eldfdjJQQ0oxbE9keHBHakdudFBWYXMwOEJ4UVpIcWY1NmsxNDJ0TTBNaEE5cnhLbnVlX3ZsQTN5OGVDb29ZR3BQSzMxU3JOTU1RR1NhRERjc013UkJjM0N0SHVkQUZaSEZWZ29kV29NdFpER2VucmI3MEZ2LWtpMTQtODRub1RVYmdZMDRaNFRKd2M5amhVMF9qTmRfMmh1Ti1ya19ISG1IOVFZYTdoMURtbGtpUWV6ZWRyMG5YbGNDSWdfaFpRdFFydWFJaUlXNWMzM3Z2SjIxT1hGcVhSY1R1SETSAfABQVVfeXFMTkp4WVVIYTRqLTdVNHpXX3YyUENKMWxPZHhwR2pHbnRQVmFzMDhCeFFaSHFmNTZrMTQydE0wTWhBOXJ4S251ZV92bEEzeThlQ29vWUdwUEszMVNyTk1NUUdTYUREY3NNd1JCYzNDdEh1ZEFGWkhGVmdvZFdvTXRaREdlbnJiNzBGdi1raTE0LTg0bm9UVWJnWTA0WjRUSndjOWpoVTBfak5kXzJodU4tcmtfSEhtSDlRWWE3aDFEbWxraVFlemVkcjBuWGxjQ0lnX2haUXRRcnVhSWlJVzVjMzN2dkoyMU9YRnFYUmNUdUhE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ansiedad</span>
@@ -526,16 +536,6 @@ Fuente: [Noticias de Almería y provincia](https://news.google.com/rss/articles/
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0ljRTJpYlJEanlwOHI2OFdfZ3hpcmZldUM2M0xJRmh3SzZIcXRtNmloZ0M5RUYtV09zUE5xcDFyZ3k5cTdudmVYdFJNZUVhYXkwbFdjWmVRaldsaEZNaVh1WElHelBqNV9RdzY0OVF4ZVFaX1l2dlE1X0o5QTE1cg?oc=5)
-
----
-
-### [¿Tu antialérgico te pone más nervioso? Experto advierte que algunos medicamentos pueden provocar ansiedad y taquicardia - Portal Red Salud](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSGJQZ3V6a1pQUXhoaENZVDBPTFd0MHpWTFBma0NGLWhMUkNmVG83RDZxRFFzWmJKTUxMbUZkbVhQbVZXSVVPQVJZaEtiLWs2ZEVsWTRkR3ZyLVBaY3FETTZ5dTl0dlZ1RWt4SlVTV2IzUDR6UHVpckllTFY3ZUJfZ1lRakUxWldwMUNIZW55MmJNZ1QwTFBCMDd4VmpXdmtUME41Mk9hTUN1d2x4b0hoaGxnVnNvOTd3ZnJvZnB1WGhRTjAweEI1WlJ3QVp2ck11amJDbG5fbGsyVk9WdGUzUHlyZGJzSUVPLUg0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSGJQZ3V6a1pQUXhoaENZVDBPTFd0MHpWTFBma0NGLWhMUkNmVG83RDZxRFFzWmJKTUxMbUZkbVhQbVZXSVVPQVJZaEtiLWs2ZEVsWTRkR3ZyLVBaY3FETTZ5dTl0dlZ1RWt4SlVTV2IzUDR6UHVpckllTFY3ZUJfZ1lRakUxWldwMUNIZW55MmJNZ1QwTFBCMDd4VmpXdmtUME41Mk9hTUN1d2x4b0hoaGxnVnNvOTd3ZnJvZnB1WGhRTjAweEI1WlJ3QVp2ck11amJDbG5fbGsyVk9WdGUzUHlyZGJzSUVPLUg0?oc=5)
 
 ---
 
