@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clomipramine. 8 indicaciones predichas."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clomipramine?">
-<strong>Clomipramine</strong> tiene actualmente <strong>33 noticias</strong> y 8 indicaciones predichas.
+<strong>Clomipramine</strong> tiene actualmente <strong>34 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Clomipramine con las
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (34)
 
 ### [Estudiantes de Celaya crean copiloto con inteligencia artificial para apoyar a jóvenes con TDAH](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHlNWTJUdGtDSHlVTHNPM1lDaW5vRlNuNFhjeUJFUjI0XzdoeExfQTdUV24tUHJzMk1Gb0tXenhRV0xpaVB3SnN5MHZBZi1aWEppUlRsZG1HQWF2N3h4TVJQa2hYNUpZRUExQlV6T0hRWkVEVVAzSmQ3TkxqUE5QdVI5N3JZSHVQUExrZ0g5NnNXaTI4bVhPQnhMYTg0aHN4RHhEVGhWRllmUmVEc01JOU01am5YY3V1eFZCUXV1TzhJOWpGZDItek1RcE0?oc=5)
 
@@ -99,6 +99,16 @@ Fuente: [Radio Comarca de Barros](https://news.google.com/rss/articles/CBMisAFBV
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNREY3bGY5cGlTOFN3U0tONlBGQlMzXzFqdXlPSTlBU1E1a2lJOXIteUFCakctb0FSN2FvSjgwRG5jRDBVSUZHei1WSHRGUjItMTU0aTBXOHgyOVhqWDdIQ1NzbUg4TXFCOUI5eUpzNTRfTHdJMVZfRmhXOFZRUm9jaWFzcEkwS1VUX2xWYlh3cEdrdVBINEhKaXRUUEJvR29pNmU1RzlTLVVTcWxESW10eGRWRnd3YmZjX1M1clRwNGlvd2RwUGtGaQ?oc=5)
+
+---
+
+### [Advertencia moderna sobre salud mental - Parte 2: Trastornos de ansiedad causados ​​por imperfecciones personales y la autoinfligencia de emociones.](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSWFsUzJlamNnMVJycjltSzZDZXpzQnJVN2U5cDl6WlZUX0dDRXJkeDdrS3c4LVZ1ZXYyamtLeW9abm9CNUxVZWVETXpfX2lCX0VMZXpaeXk2RE1SM1lRYzFnd1N3TElQZ25mbWdUd1RMTXRaUG5JMS0tUFhHWTNrelNYV3R5ODhRUnBuSzlLUktPMGFkNXQ2ZUFsYkNUSEhqTktxcTBHWGRxT0tQa3p4RVFQUnVIQmJzU01GOThlU0JJblJKYXpQbnJtcTR2dk5BQ2tfYy12cm5kN1JJTmc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ansiedad</span> <span class="news-indication-tag">trastornos de ansiedad</span>
+
+<span class="news-basis">Relación: “trastornos de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSWFsUzJlamNnMVJycjltSzZDZXpzQnJVN2U5cDl6WlZUX0dDRXJkeDdrS3c4LVZ1ZXYyamtLeW9abm9CNUxVZWVETXpfX2lCX0VMZXpaeXk2RE1SM1lRYzFnd1N3TElQZ25mbWdUd1RMTXRaUG5JMS0tUFhHWTNrelNYV3R5ODhRUnBuSzlLUktPMGFkNXQ2ZUFsYkNUSEhqTktxcTBHWGRxT0tQa3p4RVFQUnVIQmJzU01GOThlU0JJblJKYXpQbnJtcTR2dk5BQ2tfYy12cm5kN1JJTmc?oc=5)
 
 ---
 

@@ -1,18 +1,8 @@
 {
-  "fetched_at": "2026-12-18T22:53:23.882718+00:00",
+  "fetched_at": "2026-12-19T02:19:03.278346+00:00",
   "source": "Google News Health RSS",
-  "count": 99,
+  "count": 100,
   "articles": [
-    {
-      "id": "87281b2591dc",
-      "title": "Sanidad anuncia seis meses de desabastecimiento de enalapril, uno de los fármacos más usados para controlar la tensión arterial - El Mundo",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uRXBmQ1IwRk03a005MGpSdnhUOHpOQnNsVXJjZllaQjFYaHNYbFZ0UlZoV3NDNmZOTER0dGN3cFpHdi1ndm1yaS1sN0FUd1dESDV4QUoxVjFjcUo0Nm56aU1wY3NJdlZaUTlZMWdjdDkySERSNzRJONIBeEFVX3lxTE9SaG9USzFaM3dNdnhmc0lmOFl2YUU1eE8tRzYzck9oYnZnOV9jbHJiV2duSko3Q0tvQTVWSllqUDhPVlBESnVnNFFiWGhnQzhwdDJ1V2lBZFAwODNkdGFYUkh1S2VOYTZZLU1ocGp3eDRYRlh3WFMxZQ?oc=5",
-      "published": "2026-12-17T10:12:43+00:00",
-      "source": {
-        "name": "El Mundo",
-        "url": "https://www.elmundo.es"
-      }
-    },
     {
       "id": "226b5272c648",
       "title": "Sanidad investiga una web que estaría prescribiendo fármacos contra la obesidad a personas que no los tienen indicados - EL PAÍS",
@@ -21,6 +11,16 @@
       "source": {
         "name": "EL PAÍS",
         "url": "https://elpais.com"
+      }
+    },
+    {
+      "id": "87281b2591dc",
+      "title": "Sanidad anuncia seis meses de desabastecimiento de enalapril, uno de los fármacos más usados para controlar la tensión arterial - El Mundo",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uRXBmQ1IwRk03a005MGpSdnhUOHpOQnNsVXJjZllaQjFYaHNYbFZ0UlZoV3NDNmZOTER0dGN3cFpHdi1ndm1yaS1sN0FUd1dESDV4QUoxVjFjcUo0Nm56aU1wY3NJdlZaUTlZMWdjdDkySERSNzRJONIBeEFVX3lxTE9SaG9USzFaM3dNdnhmc0lmOFl2YUU1eE8tRzYzck9oYnZnOV9jbHJiV2duSko3Q0tvQTVWSllqUDhPVlBESnVnNFFiWGhnQzhwdDJ1V2lBZFAwODNkdGFYUkh1S2VOYTZZLU1ocGp3eDRYRlh3WFMxZQ?oc=5",
+      "published": "2026-12-17T10:12:43+00:00",
+      "source": {
+        "name": "El Mundo",
+        "url": "https://www.elmundo.es"
       }
     },
     {
@@ -44,16 +44,6 @@
       }
     },
     {
-      "id": "cda4676814c2",
-      "title": "La sanidad pública española añade en diciembre dos nuevos medicamentos y una nueva indicación - Redacción Médica",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcFFzY1lBZ2RqTWpyUl9kX1A3MnVGamprVUV1WFdyS21UQ295TUVUaFdCeEZXbEw0ZzY5M3REOVUtRVNSQ3JVcG04WFlFYzd1MTBfcFVxejJCUmlaSWEzeTZxcGVBOHhoWHBUaWFackF1WFhZOVVWX0ZtcWFneGFvbVc2Mlg5dGRlczhJVThjUngwRW90cnFlVlE3RDlVZDg2M1JNTDl5NHc4dTQ1SXo3VTJEdmZka3l5QTdtZXJlRnN0U2Q5RDFRcVVIVDU4c1haVTE2MlQ5THA5a3hFQnhZdmVvQXFxRkhuYXFuNkU2UTloOGJHdnQtUi1BSTgzX1o5dWhyRVlSVlJHUdIBjwJBVV95cUxPUjA2ajI4VE82ajNCal9IRk9FQUpaSFJ3TWg5S29GbXE5RXZGQTdYUnhlVTNEcFktU3BuNm5GMTZxcDlKZkNCampZdGZUWTNPSDFwSENvNy1RQktuR3dCenJaOWV3ZzdMcG5xamYwTG1RRWstRHc4bXFVLTY5VXNraXJjSlNBbjdOd1JEMnBRM3dMSFNjaVhPMk5kWG9TNFMzajM1cGFiVzM4Vm1jek96WFg3M3lQSW9WaDNOYnA1LWRzTk1SejllTmZyenc2Y041eUtXU0lfZzFINHl2NUR6Ylh3ZWpjbVlFa3hfN1Boc1VxMGFfb0x4T3hhN1hBS2FRNkdITUVRM1QxaWhWVG9n?oc=5",
-      "published": "2026-12-17T13:00:46+00:00",
-      "source": {
-        "name": "Redacción Médica",
-        "url": "https://www.redaccionmedica.com"
-      }
-    },
-    {
       "id": "d5c9c3ff5aee",
       "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas” - Infobae",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5",
@@ -61,6 +51,16 @@
       "source": {
         "name": "Infobae",
         "url": "https://www.infobae.com"
+      }
+    },
+    {
+      "id": "cda4676814c2",
+      "title": "La sanidad pública española añade en diciembre dos nuevos medicamentos y una nueva indicación - Redacción Médica",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcFFzY1lBZ2RqTWpyUl9kX1A3MnVGamprVUV1WFdyS21UQ295TUVUaFdCeEZXbEw0ZzY5M3REOVUtRVNSQ3JVcG04WFlFYzd1MTBfcFVxejJCUmlaSWEzeTZxcGVBOHhoWHBUaWFackF1WFhZOVVWX0ZtcWFneGFvbVc2Mlg5dGRlczhJVThjUngwRW90cnFlVlE3RDlVZDg2M1JNTDl5NHc4dTQ1SXo3VTJEdmZka3l5QTdtZXJlRnN0U2Q5RDFRcVVIVDU4c1haVTE2MlQ5THA5a3hFQnhZdmVvQXFxRkhuYXFuNkU2UTloOGJHdnQtUi1BSTgzX1o5dWhyRVlSVlJHUdIBjwJBVV95cUxPUjA2ajI4VE82ajNCal9IRk9FQUpaSFJ3TWg5S29GbXE5RXZGQTdYUnhlVTNEcFktU3BuNm5GMTZxcDlKZkNCampZdGZUWTNPSDFwSENvNy1RQktuR3dCenJaOWV3ZzdMcG5xamYwTG1RRWstRHc4bXFVLTY5VXNraXJjSlNBbjdOd1JEMnBRM3dMSFNjaVhPMk5kWG9TNFMzajM1cGFiVzM4Vm1jek96WFg3M3lQSW9WaDNOYnA1LWRzTk1SejllTmZyenc2Y041eUtXU0lfZzFINHl2NUR6Ylh3ZWpjbVlFa3hfN1Boc1VxMGFfb0x4T3hhN1hBS2FRNkdITUVRM1QxaWhWVG9n?oc=5",
+      "published": "2026-12-17T13:00:46+00:00",
+      "source": {
+        "name": "Redacción Médica",
+        "url": "https://www.redaccionmedica.com"
       }
     },
     {
@@ -134,6 +134,16 @@
       }
     },
     {
+      "id": "14c5ca6450f7",
+      "title": "¿Desabastecimiento de medicamentos veterinarios en 2027? La pharma europea avisa de unas restricciones \"irreparables\" - Redacción Médica",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOFRVdklmWXhfQU9WbTBSTGhsQmpHMlJmb2Z4NUxhb25uSF9yZTVzdWU5WUZqWUF4SVZyQTUyMmk0eFlfanQtbW1KeXVCaTdSWnZNc2t3S295SnNRMlYxRU5MTDZHbEJkNW5tNnZNLVBxdTZQVjZKSGZWZU9fMkxOYm91R0lxZU5pYzg0X1JucUVpX0pWUU9BOGdzUUc3OXhpdXpXS3A3eE9MMXd6LXo1b2VDc1hiU2N6VHZYZXlVWjRMeVlUZTFmNV9XZV9HZ0FYbnlSdkZTQWxORE00V0w1UDFuNGEwTXBxMUcwVENkTmtINFdEMGcwSGR6Qk9EQVdXV29r0gGIAkFVX3lxTE1CR1E1SUMxOFNzMVFnOTloMHhPSEFCVjF4cDMtV1lTNHk1UnIwcEFTanRaRXBiWnhlSXJaeDc5eHBqbWJtZ1JVRFdZQkpWeVREOUFzVE1obFFjTGp5dkRnR18tb3plMXc2bnhtbWhPa3NmR2p4OGNoUzRsNVkxSTg3NWEybEo4NUk2Q09kVTNuRkJJZUZSS2VnRldUSHFCbXBBRThSLWFTbVVyRTdMQ21fcHNMV2hSbFJ2VVp0akFDUEZFSW9TU0ZIeXBES29HVlZUdnlKS1VoNnZ1aHBtRVBjdDlJM2QxNzdZZWFMOHlYTGdwbGVhYzI0SHpCMkZid19xaXEtTUlGRw?oc=5",
+      "published": "2026-12-17T11:02:14+00:00",
+      "source": {
+        "name": "Redacción Médica",
+        "url": "https://www.redaccionmedica.com"
+      }
+    },
+    {
       "id": "c1794c3cc5c1",
       "title": "Recetas de Ozempic por 25 euros y un formulario fácil de falsear: el agujero de la telemedicina que investiga Sanidad - Xataka",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdXFtVktOdVRRdmtCSDdGS0M1emNOWTRzLV9YMEd4OUtKc1o0VGpXZF9VOHdkSnZ5clVVUURvblRqVDVOTGZ0R3d0U0NMS3lVTDVpZjVqdmZ5TkZ4d01zUXl2VUJPTnVkRlJGVE11WlZtUWxYZUhxQ1pkOF80aXBYQ09zQ3FJcGFZU3ktZzJyRE1ORnN5eFBiMHg0WTBpdllxdG5OZU9vcE1rSHBmbUNKT0VsSW5aZTR6OW5WaTB0T20yTFM4MmFqdU9xOE3SAdIBQVVfeXFMTVJackYycVB0eTdqY1BpYUdHa2hJSUE0WXVJR053RWtSRDR6YUtlVTRJaHlwV054QUJLYm9Eb1FyN3ZIX3R4WHItRGFpb0pmLWdvQUIyNXFkSkpUa01nUl9EQ2ZOamJ4UDNxblRIX285cGlRUXJMRHdfZHNDRGxwUktRNmYwR1c4SGxwUXBaR181eTJXU3IzRmdDbUJ3c1J0b05pZEZZN05QUldJLWNrV25yQ2dwcnRSUWF2TmotR2R5SUZQalEtUXotQ0NieDJRbTVR?oc=5",
@@ -144,23 +154,13 @@
       }
     },
     {
-      "id": "6683426b34fa",
-      "title": "El cupón precinto de los medicamentos desaparecerá de las farmacias gallegas en seis meses - El Español",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLUF5Qjh1RndhNVI0a0VReTVxUGcwdEVLU2pqYVMzcUtYcmNNREdDUVdieEttdHQzUW85bXdWVTV6eDhXakREN1RtMTBEYTZrNk11dmRDV3hHZ1RPQ3BBbWpTcm9aVEc1S2x0MXUwS3VRUDZoYk53enNscUktUUhWdG5JWkJuTWJnZXZrLWEzYnd4R09vc2hVVGFlTlRmdDd4WGFOU0tCYUw5SWEyb3ZSdmhReEdVckxwRTBQRWw4QlJvNmZKZFNIaEtxV2hHYmRWTkdWV21Sam13REHSAeABQVVfeXFMTTJwRkFWU2tkT0thZVhad2pfMkZISUg5Tlpfa1czYW5xcjdMbFNfQk1Cb2lMWmI1MXN1cEY0NzR0WWtkSUZlOUVQa0taYWJhTGJEX1FGeVk4OFUzN0c0NDNlU0pCcnl0Xy1Rb0tmb3ExV2lEb3JCajFpWWhxV3lWSXREVW9jOFhmSmV1a2VYdjRUTk56Q2dVbE52QnJKdHhmMHk2YnBmUkpjOGJYUUZOa19tbnI5bHVhTFRZRXlxUC1TYVlhV0lPMGFtVFNSYV9FSGxFLVBGbmx2YkJxdl9qa0w?oc=5",
-      "published": "2026-12-18T14:54:49+00:00",
+      "id": "ff6adf6d4eb1",
+      "title": "Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5",
+      "published": "2026-12-19T00:01:52+00:00",
       "source": {
-        "name": "El Español",
-        "url": "https://www.elespanol.com"
-      }
-    },
-    {
-      "id": "783f70180216",
-      "title": "FDA aprueba nuevo fármaco combinado para la pérdida de peso de Novo Nordisk - Telemundo Miami (51)",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDB6YVM2UGNwWl9IQnV4OWgxTGNBZktBTWd5Y2lJeFBqZU5RSmdrZGVBTktjdG90VDBtZmZybG5pRHIyMktOaGVkRC1fOVpNSDBqcTZyeGtueElWUjVpSzFZcl9DWnpraHc0cktzM25YRXNOYW9KVEwxVHI2VWtMM2JiM3IwNHZnSVgxNm04MVA4S3lHa0kwYjhqYlRyQdIBpgFBVV95cUxPSThwbkZMdnJJOTVBeGFxQ1FXbzVmVEUwSzJhWTZYNVQ5STZKb3R4enRnakJsaEdWdERnYXVIMldUY0NYNDhQaEtlRmpJT0ZIdlVNMWpnNHhEdXhqbDV0c2MyaHFxb0RZLVFyUUpvV1EweVc1TlNod3NmVFB0alhUUVJMOWpzZGpodkh0NUpjazdWbWtCMkJxU3FNZVk2TE5YSk5IelF3?oc=5",
-      "published": "2026-12-18T19:23:18+00:00",
-      "source": {
-        "name": "Telemundo Miami (51)",
-        "url": "https://www.telemundo51.com"
+        "name": "Instagram",
+        "url": "https://www.instagram.com"
       }
     },
     {
@@ -174,43 +174,23 @@
       }
     },
     {
-      "id": "eeccd71e8270",
-      "title": "Adiós al cupón precinto en las farmacias de Galicia: los medicamentos tendrán un identificador digital único - El Debate",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYjBBNWRyblRXZWh4TTBiV0lfRl9CMVlPS2NZNnd6N3BHYVd4MTN5Y3VmZlcxZ0Y2QkNUdjlOZVlKMHlMQ2dYd3NsdUtSVmdBX0Z6YnlXSkpwZ3d1RVllazR3eU9hZ1EzcENPQVF4ZS1ENXVfYzhGbHhOMlMtWXdsUk95MjFMR2lkTll5a3ctT2pvVzVnQU5uZGNHUDRZd3kwMjNOTU1HelpPR1B3MEstX1I5Tk81TWpGdmNoQWYzUksydlVSU0tBUVRCSlB0Zy1UaUM2QjNrRnNiMkl2NHJpbm1n0gHnAUFVX3lxTE5rc1F6a2VNSXg4cF81OF9hMkFOYzNSMXdTOFQ5bGQ3VTZFUkZvR0hPbERKNFhYd0RmQmh3MXFmYUZmLVgyQzY1TDdUcnlPRnhnRnNHN2szZ0xtQXAtb1JNVHc0Tk43M1cyRE5URUM0MWpuZWdEc1d5d0hFQ3dRRE9kR29Ec3BBRWdXOFZ5RHh4TVpDbDIzM3paVzJlVzlPQnlSekdBNnVSSG9UUTRlN1QxYmt4cUJYWlFBNXl5NmNESVBEUzVCZ0pLVHBSVzlzdGpuaEpjMjRNT2NjeUswRE4xSC1WNC1UOA?oc=5",
-      "published": "2026-12-18T18:14:15+00:00",
+      "id": "d7093c9ec431",
+      "title": "Sanidad estudia investigar una web por entregar presuntamente recetas de fármacos para adelgazar sin indicación - Faro de Vigo",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2d1MF9oZVZNZ1BNWkg0R0FGaWhaYlRvbHdOU1E2OHZvREVmcmhLSktraDI0d2NYVllqeF82U3NHd0hLbk9qX3loajc0MkYzT0cyZGNMWVZOUEdmdGJTelRUNDJ5MlJDbzlIOXFuT2ZpUHUyNDcyanhjMXlnUjVxazJXS096eXdpTTJxSjl5ZGc3Uno4MlJ1NTA5cm5FM0xVeTlGZlEzMl9XY0pqSzI3cjdXT1pFVkJjWGROSnI1WlZEZzFWTlHSAcsBQVVfeXFMT2hxVXpIc2lfaWNsZHJaUUNnSUMtSXFYRldsZ29GVGgtYmxJUVhoMHR6eml1U1d0UDRWU0xBbWJVZkVsaEEzR2ViUUdMcmdqVHdUM09vcWV4bzYzQWtKakRnaEt1Q2RMYmV2aVR6TGNyM2VyVXhsUDdFVGJiTnU3d3RVQXZEbU44MzZkU0NvQjBjeko4TG54dU1TWUxDNzRyT3I0T2VnaGtlbWV2dHVfSXk5Z0pFeHVDdjFoZW4tdWpmWjl4ekM2cVppNVU?oc=5",
+      "published": "2026-12-18T23:09:13+00:00",
       "source": {
-        "name": "El Debate",
-        "url": "https://www.eldebate.com"
+        "name": "Faro de Vigo",
+        "url": "https://www.farodevigo.es"
       }
     },
     {
-      "id": "2b02baa66c43",
-      "title": "El doctor López-Nava advierte de que los fármacos para adelgazar no son necesarios para todos los pacientes - Infosalus",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVlNEMFd1ZXJPVWNvdlNOakR6TEZ2dGlHVVo2WUF1SlpMS2hPS0VFaDItYVBMblpMekduTHA1YS15aHlUbDQwMWZ1ejMzbFVXWVpaWGUzZTFQalh6LXBDeG1Uc1FPTnNKSmRzcTdvMFRmNFhDbG9XTEp4Z3pLckwzSlJnbkRBckE2dXNIa2V6Q3owbUFERk9OaTdsaWdWZEY1VXg0aE1vcUFtT2JOVkl5TkdqRmtfRDROZG50aHE4Z0NMNEVqb0JHbjZ0RmZzUVNBQjJKOGZWbVJQUFFvUWdaNWFHREUxZDdZ?oc=5",
-      "published": "2026-12-18T09:43:05+00:00",
+      "id": "90b86038d5dd",
+      "title": "FDA aprueba nuevo fármaco combinado para la pérdida de peso de Novo Nordisk - Telemundo Tampa (49)",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRU5aN2ZuckNZYkpkN25uRmJ1QUVOTzk3NXF3dHVEd2I3WUh4VkFhYXFEV05uZnZ6MGQ0cFlkQlVSUU1JeXZrTVJ3R01GQW1CWnB2SkR4U0FYRkNKVkp5S3hkclJQdEoyZzdsMDdDcFVUWEZtMzdSS3F0R3Q1Q3k1QXJzV0MtUExHRmdSNUdJUEJaMTVhMzlQcG5UTElBZ9IBpgFBVV95cUxNbW9Nc2Y1dlFDQnhvTHlUbzFpTHJTVTJUUS0tYWk0a0J5R0RGV2RwN283dTF3Y2tVdEtOc3FZNGwxLWppdTFkNDdRZjFJUUZQTl9BeHI1NHVuazB6WU1tV1hvZ0dZdEtxOTlWWkxTM2tfc2c5TjJWTDV6M3Y1aHRRdjMzUlZDRGVfQjZ4Z203VG1UdFlKcW85alNIRHlOdzNOVmo1REVn?oc=5",
+      "published": "2026-12-18T19:23:18+00:00",
       "source": {
-        "name": "Infosalus",
-        "url": "https://www.infosalus.com"
-      }
-    },
-    {
-      "id": "6ce889063b5b",
-      "title": "Tomás Cobo, presidente de la Organización Médica Colegial, sobre 'Hi, Doctor': \"Hemos actuado desde que los pacientes han dicho que les han dado recetas sin mirarles\" - Telecinco",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa3NDeHBGdlpEX2F6dFpVUTIwa1BWRHdXRks5bURKMWVBcXdzWGx6Q2RySF9ka1B6QU5BQmlvM25oMWNfRTNLVGJsVy0zOUFXZGFpaTgyRXdDYl9vdHo1RldRVVpDOGQyX3NmcVUzODAxWlk4dXFZbFo0VXN1QllHNm1oWjdENGJDcUxtSEZpVFdWajZDVTFabkRmWHVBRnQxTmxYMnAtNVVQVVZXZ21MTmJnc3c2YnJadnJid2tYakR1dnFRRzBjY2sySVZBMWwtY2ZyYUlFRk1sSW4yM3I5WGFVSkpXNkk?oc=5",
-      "published": "2026-12-18T20:55:23+00:00",
-      "source": {
-        "name": "Telecinco",
-        "url": "https://www.telecinco.es"
-      }
-    },
-    {
-      "id": "14c5ca6450f7",
-      "title": "¿Desabastecimiento de medicamentos veterinarios en 2027? La pharma europea avisa de unas restricciones \"irreparables\" - Redacción Médica",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOFRVdklmWXhfQU9WbTBSTGhsQmpHMlJmb2Z4NUxhb25uSF9yZTVzdWU5WUZqWUF4SVZyQTUyMmk0eFlfanQtbW1KeXVCaTdSWnZNc2t3S295SnNRMlYxRU5MTDZHbEJkNW5tNnZNLVBxdTZQVjZKSGZWZU9fMkxOYm91R0lxZU5pYzg0X1JucUVpX0pWUU9BOGdzUUc3OXhpdXpXS3A3eE9MMXd6LXo1b2VDc1hiU2N6VHZYZXlVWjRMeVlUZTFmNV9XZV9HZ0FYbnlSdkZTQWxORE00V0w1UDFuNGEwTXBxMUcwVENkTmtINFdEMGcwSGR6Qk9EQVdXV29r0gGIAkFVX3lxTE1CR1E1SUMxOFNzMVFnOTloMHhPSEFCVjF4cDMtV1lTNHk1UnIwcEFTanRaRXBiWnhlSXJaeDc5eHBqbWJtZ1JVRFdZQkpWeVREOUFzVE1obFFjTGp5dkRnR18tb3plMXc2bnhtbWhPa3NmR2p4OGNoUzRsNVkxSTg3NWEybEo4NUk2Q09kVTNuRkJJZUZSS2VnRldUSHFCbXBBRThSLWFTbVVyRTdMQ21fcHNMV2hSbFJ2VVp0akFDUEZFSW9TU0ZIeXBES29HVlZUdnlKS1VoNnZ1aHBtRVBjdDlJM2QxNzdZZWFMOHlYTGdwbGVhYzI0SHpCMkZid19xaXEtTUlGRw?oc=5",
-      "published": "2026-12-17T11:02:14+00:00",
-      "source": {
-        "name": "Redacción Médica",
-        "url": "https://www.redaccionmedica.com"
+        "name": "Telemundo Tampa (49)",
+        "url": "https://www.telemundo49.com"
       }
     },
     {
@@ -244,6 +224,16 @@
       }
     },
     {
+      "id": "c8814f21f207",
+      "title": "Los farmacéuticos de Aragón trasladan a Sanidad propuestas para reforzar la farmacia rural - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS21KZjVmVmk5bjd2TGhka19lR21xeHRpMkRqRGtENC1QWW9mX0tmWFVVSldLQnNvWGYxbEJMdVJmNjNkbnNKbU56blM1d3VhaEpQQ0NXMlcwcE5EZkg1RjdFeTJHQTNYWkhnNVhvamY5alhZS29RNG1wd1YtWENPWnpOVmlBbGVyU1FNRWtQWkRUekRO?oc=5",
+      "published": "2026-12-16T15:08:21+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
       "id": "a2687c4e4634",
       "title": "Retatrutida, orforglipron y los medicamentos para adelgazar que vienen: qué se sabe - CardioTeca",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2d6eXQ5UUF4dFRLOVpNVFkzNnR2ZGltM3V0YW5vbFppLThhU1lRamJQY1UteWVwX3ZrNThkU1p2RTFJWkg4N0M5Y25tN190Q2M4UThiUktGWW5DbFBwX3NMZkZzekVsVndxa1RxSERtRjVtOGxQZDNBTnFhVzhTZUJXVGlZWXhETjUyTS1RbThlN0kyeEFjdVYydk8?oc=5",
@@ -251,6 +241,46 @@
       "source": {
         "name": "CardioTeca",
         "url": "https://www.cardioteca.com"
+      }
+    },
+    {
+      "id": "eeccd71e8270",
+      "title": "Adiós al cupón precinto en las farmacias de Galicia: los medicamentos tendrán un identificador digital único - El Debate",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYjBBNWRyblRXZWh4TTBiV0lfRl9CMVlPS2NZNnd6N3BHYVd4MTN5Y3VmZlcxZ0Y2QkNUdjlOZVlKMHlMQ2dYd3NsdUtSVmdBX0Z6YnlXSkpwZ3d1RVllazR3eU9hZ1EzcENPQVF4ZS1ENXVfYzhGbHhOMlMtWXdsUk95MjFMR2lkTll5a3ctT2pvVzVnQU5uZGNHUDRZd3kwMjNOTU1HelpPR1B3MEstX1I5Tk81TWpGdmNoQWYzUksydlVSU0tBUVRCSlB0Zy1UaUM2QjNrRnNiMkl2NHJpbm1n0gHnAUFVX3lxTE5rc1F6a2VNSXg4cF81OF9hMkFOYzNSMXdTOFQ5bGQ3VTZFUkZvR0hPbERKNFhYd0RmQmh3MXFmYUZmLVgyQzY1TDdUcnlPRnhnRnNHN2szZ0xtQXAtb1JNVHc0Tk43M1cyRE5URUM0MWpuZWdEc1d5d0hFQ3dRRE9kR29Ec3BBRWdXOFZ5RHh4TVpDbDIzM3paVzJlVzlPQnlSekdBNnVSSG9UUTRlN1QxYmt4cUJYWlFBNXl5NmNESVBEUzVCZ0pLVHBSVzlzdGpuaEpjMjRNT2NjeUswRE4xSC1WNC1UOA?oc=5",
+      "published": "2026-12-18T18:14:15+00:00",
+      "source": {
+        "name": "El Debate",
+        "url": "https://www.eldebate.com"
+      }
+    },
+    {
+      "id": "704259def326",
+      "title": "Una puerta abierta en la EMA - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42cWk4dmJqWk42blM3SzhlMnpfbWJia1Z1VE1aZWN3blhkYTlNdUJYQ3hmbWhobjFOVElBRUdMV1VXV25DWlA1NTJSbTk3NmtmdW9nNTV0TFl2RlZVWDB3TEg0U0NCTFdwU3hjdHZ2d3o?oc=5",
+      "published": "2026-12-18T12:43:24+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
+      "id": "2b02baa66c43",
+      "title": "El doctor López-Nava advierte de que los fármacos para adelgazar no son necesarios para todos los pacientes - Infosalus",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVlNEMFd1ZXJPVWNvdlNOakR6TEZ2dGlHVVo2WUF1SlpMS2hPS0VFaDItYVBMblpMekduTHA1YS15aHlUbDQwMWZ1ejMzbFVXWVpaWGUzZTFQalh6LXBDeG1Uc1FPTnNKSmRzcTdvMFRmNFhDbG9XTEp4Z3pLckwzSlJnbkRBckE2dXNIa2V6Q3owbUFERk9OaTdsaWdWZEY1VXg0aE1vcUFtT2JOVkl5TkdqRmtfRDROZG50aHE4Z0NMNEVqb0JHbjZ0RmZzUVNBQjJKOGZWbVJQUFFvUWdaNWFHREUxZDdZ?oc=5",
+      "published": "2026-12-18T09:43:05+00:00",
+      "source": {
+        "name": "Infosalus",
+        "url": "https://www.infosalus.com"
+      }
+    },
+    {
+      "id": "6ce889063b5b",
+      "title": "Tomás Cobo, presidente de la Organización Médica Colegial, sobre 'Hi, Doctor': \"Hemos actuado desde que los pacientes han dicho que les han dado recetas sin mirarles\" - Telecinco",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa3NDeHBGdlpEX2F6dFpVUTIwa1BWRHdXRks5bURKMWVBcXdzWGx6Q2RySF9ka1B6QU5BQmlvM25oMWNfRTNLVGJsVy0zOUFXZGFpaTgyRXdDYl9vdHo1RldRVVpDOGQyX3NmcVUzODAxWlk4dXFZbFo0VXN1QllHNm1oWjdENGJDcUxtSEZpVFdWajZDVTFabkRmWHVBRnQxTmxYMnAtNVVQVVZXZ21MTmJnc3c2YnJadnJid2tYakR1dnFRRzBjY2sySVZBMWwtY2ZyYUlFRk1sSW4yM3I5WGFVSkpXNkk?oc=5",
+      "published": "2026-12-18T20:55:23+00:00",
+      "source": {
+        "name": "Telecinco",
+        "url": "https://www.telecinco.es"
       }
     },
     {
@@ -264,10 +294,30 @@
       }
     },
     {
-      "id": "c8814f21f207",
-      "title": "Los farmacéuticos de Aragón trasladan a Sanidad propuestas para reforzar la farmacia rural - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS21KZjVmVmk5bjd2TGhka19lR21xeHRpMkRqRGtENC1QWW9mX0tmWFVVSldLQnNvWGYxbEJMdVJmNjNkbnNKbU56blM1d3VhaEpQQ0NXMlcwcE5EZkg1RjdFeTJHQTNYWkhnNVhvamY5alhZS29RNG1wd1YtWENPWnpOVmlBbGVyU1FNRWtQWkRUekRO?oc=5",
-      "published": "2026-12-16T15:08:21+00:00",
+      "id": "a59eec838b9e",
+      "title": "Aguilar pide al próximo Gobierno reforzar el modelo de farmacia y su independencia - Diariofarma",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVFBZZG9kMG40NHV4ckdPMWZKQmIwanJNUGt1SHpJOEFsYmhKcjE1RjBmSFVhczFXZEJZbjBvSTZiRVljLXBMOFFaZDlzc0Z3UFQwbl9HTU5XWE9idFJ6Q3k5Wms5QXJXVFlFS2JkbWxnZVpSOXZmWURzYkZ3NmFRdVRYYnRRUHNYMkFPNjBybm1fbjZUUFFvU3JsVV9IdzFEajNMU09YOVZBODZ1WFAyaHFxczVFYnh3?oc=5",
+      "published": "2026-12-16T22:11:50+00:00",
+      "source": {
+        "name": "Diariofarma",
+        "url": "https://diariofarma.com"
+      }
+    },
+    {
+      "id": "6683426b34fa",
+      "title": "El cupón precinto de los medicamentos desaparecerá de las farmacias gallegas en seis meses - El Español",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLUF5Qjh1RndhNVI0a0VReTVxUGcwdEVLU2pqYVMzcUtYcmNNREdDUVdieEttdHQzUW85bXdWVTV6eDhXakREN1RtMTBEYTZrNk11dmRDV3hHZ1RPQ3BBbWpTcm9aVEc1S2x0MXUwS3VRUDZoYk53enNscUktUUhWdG5JWkJuTWJnZXZrLWEzYnd4R09vc2hVVGFlTlRmdDd4WGFOU0tCYUw5SWEyb3ZSdmhReEdVckxwRTBQRWw4QlJvNmZKZFNIaEtxV2hHYmRWTkdWV21Sam13REHSAeABQVVfeXFMTTJwRkFWU2tkT0thZVhad2pfMkZISUg5Tlpfa1czYW5xcjdMbFNfQk1Cb2lMWmI1MXN1cEY0NzR0WWtkSUZlOUVQa0taYWJhTGJEX1FGeVk4OFUzN0c0NDNlU0pCcnl0Xy1Rb0tmb3ExV2lEb3JCajFpWWhxV3lWSXREVW9jOFhmSmV1a2VYdjRUTk56Q2dVbE52QnJKdHhmMHk2YnBmUkpjOGJYUUZOa19tbnI5bHVhTFRZRXlxUC1TYVlhV0lPMGFtVFNSYV9FSGxFLVBGbmx2YkJxdl9qa0w?oc=5",
+      "published": "2026-12-18T14:54:49+00:00",
+      "source": {
+        "name": "El Español",
+        "url": "https://www.elespanol.com"
+      }
+    },
+    {
+      "id": "8aa144e0f032",
+      "title": "Por qué la elección de María Jesús Lamas al frente de la EMA es tan importante - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0U0UlZMbmQ1cEY5WEgtWlE5M1dEdGpULVhlZ0c0SFcwVklPWjVGc3hUUXNKalRYN0FhYnBzYVlyc1JLa0RuNzYwSkpDaGhwVmNKaDRlTDQtU0tHeGxSbDN2MHVNY0J1Ym5qQ0JVRURaRjJMVE01UUM1SDRZb29FZDdJNA?oc=5",
+      "published": "2026-12-17T10:00:45+00:00",
       "source": {
         "name": "El Globalfarma",
         "url": "https://elglobalfarma.com"
@@ -284,16 +334,6 @@
       }
     },
     {
-      "id": "a59eec838b9e",
-      "title": "Aguilar pide al próximo Gobierno reforzar el modelo de farmacia y su independencia - Diariofarma",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVFBZZG9kMG40NHV4ckdPMWZKQmIwanJNUGt1SHpJOEFsYmhKcjE1RjBmSFVhczFXZEJZbjBvSTZiRVljLXBMOFFaZDlzc0Z3UFQwbl9HTU5XWE9idFJ6Q3k5Wms5QXJXVFlFS2JkbWxnZVpSOXZmWURzYkZ3NmFRdVRYYnRRUHNYMkFPNjBybm1fbjZUUFFvU3JsVV9IdzFEajNMU09YOVZBODZ1WFAyaHFxczVFYnh3?oc=5",
-      "published": "2026-12-16T22:11:50+00:00",
-      "source": {
-        "name": "Diariofarma",
-        "url": "https://diariofarma.com"
-      }
-    },
-    {
       "id": "3b73f0fbb363",
       "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién - CardioTeca",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5",
@@ -301,6 +341,16 @@
       "source": {
         "name": "CardioTeca",
         "url": "https://www.cardioteca.com"
+      }
+    },
+    {
+      "id": "b27bc379781d",
+      "title": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial - 20 Minutos",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODkxSS1wbGV6Mzh1bWhlZnFIclRmRl9UdXA0Q3FLbWNhTXFLLTZZcHd2enV6YkdBSE5Kd0k2b3BfSkU0VktvcGhfOGpJYlhSaEJhaEMxWXN2X2ZfNVhyMzlMOFpadTA5cWR5MXVlemtCMFFSZFRpTTh2Zng1NHBKelF5UkIxSVExWnJOS01mX0ZScjhCd2lwdjkySTNEajhhVVl6cVVCRVJHRnAxYnRTU1lVOFM5RFo1aFdJ?oc=5",
+      "published": "2026-12-17T04:00:00+00:00",
+      "source": {
+        "name": "20 Minutos",
+        "url": "https://www.20minutos.es"
       }
     },
     {
@@ -314,10 +364,10 @@
       }
     },
     {
-      "id": "8aa144e0f032",
-      "title": "Por qué la elección de María Jesús Lamas al frente de la EMA es tan importante - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0U0UlZMbmQ1cEY5WEgtWlE5M1dEdGpULVhlZ0c0SFcwVklPWjVGc3hUUXNKalRYN0FhYnBzYVlyc1JLa0RuNzYwSkpDaGhwVmNKaDRlTDQtU0tHeGxSbDN2MHVNY0J1Ym5qQ0JVRURaRjJMVE01UUM1SDRZb29FZDdJNA?oc=5",
-      "published": "2026-12-17T10:00:45+00:00",
+      "id": "3f25159a9adc",
+      "title": "Sanidad y representantes políticos celebran la nominación de María Jesús Lamas para dirigir la EMA - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWUhrWVpsZ29XMFJ6c0pjS01fZlFYbmplYi1GZV9XYU91aVJKbkt0T3NMaUQ1RDlxR1dQQTRad3BYOU4yNUVPLTR2RENMNG5uQzhsRDdTZzNDdTBnOUNfQ3lzTUl1a0xvQnhKTHF6MzRCeDdlbWFSVEVCT2ZSUnBzTnp4c2pmdw?oc=5",
+      "published": "2026-12-16T16:16:31+00:00",
       "source": {
         "name": "El Globalfarma",
         "url": "https://elglobalfarma.com"
@@ -341,56 +391,6 @@
       "source": {
         "name": "MUNDIARIO",
         "url": "https://www.mundiario.com"
-      }
-    },
-    {
-      "id": "b27bc379781d",
-      "title": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial - 20 Minutos",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODkxSS1wbGV6Mzh1bWhlZnFIclRmRl9UdXA0Q3FLbWNhTXFLLTZZcHd2enV6YkdBSE5Kd0k2b3BfSkU0VktvcGhfOGpJYlhSaEJhaEMxWXN2X2ZfNVhyMzlMOFpadTA5cWR5MXVlemtCMFFSZFRpTTh2Zng1NHBKelF5UkIxSVExWnJOS01mX0ZScjhCd2lwdjkySTNEajhhVVl6cVVCRVJHRnAxYnRTU1lVOFM5RFo1aFdJ?oc=5",
-      "published": "2026-12-17T04:00:00+00:00",
-      "source": {
-        "name": "20 Minutos",
-        "url": "https://www.20minutos.es"
-      }
-    },
-    {
-      "id": "3f9ccf49a379",
-      "title": "Prevenir un infarto o un ictus: lo que dice la guía americana de 2026 - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5",
-      "published": "2026-12-18T02:24:00+00:00",
-      "source": {
-        "name": "CardioTeca",
-        "url": "https://www.cardioteca.com"
-      }
-    },
-    {
-      "id": "6c12ef3ee037",
-      "title": "Ronald Araujo: \"Nunca lo había dicho, pero estuve tomando medicamentos para dormir durante más de un año. Mi esposa incluso me escondía las pastillas\" - Mundo Deportivo",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSE1RN0JYYzVBcmtaemJPaC1LRHFrVU53eHYwQUlDaWFoNjlGM3JsMXRYdFVFM0pkV3hkSHcyVi1Ba2dyZzVQa25TTEdNaUlvRGkzX25NRWVRa0Q2OFZYVlFOM3cySjhtVlpsSVFtRktfTnVuVGplSXF3QURMV3NGc0FBbi1CNTl2bVpPY1RrWUhYQTBsbndtRUVEMlNRRjBrRHd3NUhjY2dXWVcxZHhsVUJKNVBQR0NMbWlkZDlrS2FUUkdteUJjdHpXNkFjSmhYRThBTDhqM3JGX1BGbjdhUmpnMUZ2bWxGRzgzcWZYZ012RkV5ZVNsYkpZVm1YejRlSlNtYjBXeUJRTHPSAZgCQVVfeXFMTTFiTmlrSWgtT0puaWp0a2lfSlNFaEZobW1BQ2cwZlhZNUpESHU4TzRENnFMbjFtSjdYOVkxUkt2QkpueGRZb3VqSUdEVmpPeUF2M0hSa2RLdGp2c0Z1U2Z1ZWhFNlBJYXdIclo4TGI3QzNXV2lSQ3k1VmtvaGFrM1RVY2hTRUNBZlJWcEJZcmJJVU9kQTlYUFYyQjdmcjFDWGxYbEhTYnNpc1JaR1VBcDJWelFTVC1PZkpjVVZrQWRJb1J2TDM2QjVDaWpxS2NDOWtLaXU3WG9zSE5MWFZOZ2JDY0hEVzZpRnpwTFFTcVJ0aF9lU2tBV0Jsb3dXOEljWmJKeU5PNDhDZVVNTlVOU0EzcWlfejhRYQ?oc=5",
-      "published": "2026-12-18T16:12:00+00:00",
-      "source": {
-        "name": "Mundo Deportivo",
-        "url": "https://www.mundodeportivo.com"
-      }
-    },
-    {
-      "id": "499b712bfe20",
-      "title": "Comer menos con fármacos GLP-1 no garantiza bajar las emisiones: el tipo de dieta importa más que la cantidad - ConSalud",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVG5kOGl5N2tzRFB1a2NfWWVaRTFxcURzbDZZNVY0ek5nN2d6ODQxNTk2UHBzR3IwVVlKdjhyd1pfV29BazVsMkpUUW4wWlNJTmtMdjNaSkJuX1RiSmhEY1VLNWs0N0VKdmExUFBGcWxEWXRUTnhmN2pBZjVfLTBpNWlCbVB1cEVsajFwaDlvRFJPa1RJMjZ3bUNZTTVIU2pwa3hMNlczY1pZSWVKV0hhenBSZ1VUX2ljNEJaZ1dDMXRic0dQRk1xeVg3WXpEUDBiMV9nOG1yMURtVG83RkhvYg?oc=5",
-      "published": "2026-12-18T11:45:26+00:00",
-      "source": {
-        "name": "ConSalud",
-        "url": "https://www.consalud.es"
-      }
-    },
-    {
-      "id": "b77baee2f8de",
-      "title": "Sanidad estudia la presunta prescripción irregular en línea de fármacos para adelgazar - Redacción Médica",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcnRoS29NbTRWSDhUazA3bTFBRVdHVEhZRUVWUkdsYUdUcjU1ZWtOZ2JieVgtYV80OXpUTGJ4akNXSW5uRXdqMFV1RGdSZnNLN1ZhcTE0eUh4SGZRbzJpdUo4azZDRkszMnRZSWNUVDFMVUg5OV9JYlItVTFfVWRwd2d4ZTRtZWt2VE0tTF9yeEMxSjRzYnh4eVZyUnRhOWRxNzVQU0ozcGxNT1V1OEtUMDBYc2tPa1BTTHBkRXZDSzlqNS1hS0hWT2t0VFRGY3lZaGZqSnJrVG1wdHFuSlZocWlaY1lpSEhlNkpTZTVMRDRUTGdr0gH6AUFVX3lxTE5mMXdpSU1YNVZxci1BT3d5UVF0VDZRRjNVVFlqY2pJUjdKMEdreFduckJwUEYtYTVGNnc5MGxFcUx3eHRFQ1p6UVNjemg3blVUX2tLU3VFRWtoWUlBc3RhT1h2Rzd4V2Nzd0xfN1J2N1o4b0c2bTBiSjRRSWFfOWVJRklrMFFSSURZcXBaaUlmN0YyUXNZM0lwTlVQcVNwQnp0VS1maVdhM2hfWEJ2MjFwZnRDbV9ta0tseU5TNWYzdkxiV0hVUElpb2FFYlNMV1VkZHR4WXpnTGdEUXdoeW5LdGRuVUFkUU94ZUF0Y0tRaDE1bVZLMkEycXc?oc=5",
-      "published": "2026-12-18T13:09:52+00:00",
-      "source": {
-        "name": "Redacción Médica",
-        "url": "https://www.redaccionmedica.com"
       }
     },
     {
@@ -434,10 +434,10 @@
       }
     },
     {
-      "id": "f3c71b48aedd",
-      "title": "La SEFH refuerza sus alianzas internacionales y amplía su colaboración con la ASHP - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVDdMV194aUJGdC0tZ3RJM0tIWGhKcnc3ZWZTS0V6d2VmUnlyenZlbVBPSDVYcVRrX3BYeURfaDdVa0ZuZUNpUFFVOHRISkZwaXU1bFp4LUpzUVcyOHVVbl8zX0VOa1U1Ym1CNVZpRHBVRkF5bHVac2xGRmh5bVB3R3BOVm93eVVKMzZV?oc=5",
-      "published": "2026-12-17T09:38:07+00:00",
+      "id": "82cb02789847",
+      "title": "\"Queremos seguir trabajando desde el diálogo y la colaboración para impulsar políticas que favorezcan el autocuidado responsable\" - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTkU3aEE3T2gtRk8zTnhzZXhLdzJCdkF5ck9kMlAxaU43enVhemNBWXFXUmtiNnlxU3ByZEZPUTU5M1ctY2xhMVNtcmxCcWpya2tGRWpyOWJmblBIdloyNjh3Tk84LVZpTl80M2Y5M2JreFZLYXYtMUpFTjh2RmV5QXV2eUhvc1I5TVpjWFpNQ2ZaRmF2TDZNRU9MZDVtLTZSYktaMUFGNnVIVTRWbXppeWMtWnUxX1ZXX2c?oc=5",
+      "published": "2026-12-17T09:42:54+00:00",
       "source": {
         "name": "El Globalfarma",
         "url": "https://elglobalfarma.com"
@@ -454,13 +454,43 @@
       }
     },
     {
-      "id": "dbab12fcde9c",
-      "title": "Auditoría: A pesar de que el presupuesto se duplicó, las instituciones de salud recibieron solo alrededor de la mitad de los medicamentos aprobados - KoSSev",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRFZfSXhXZDZmMW1oLTVvWG9RcDhoU0xLTDcxNnJXMlJTbUx2eXZFeHBYdUZmT21TNmlJM2pkMGVGaTNFNXVTak4xbmFxN2piNTBBLTZVUVZ3WXYzeXY3Y0JFamV1QXMwMVhocWtiQUtkc3BmLVAtdGNrNlYzdTZ2MmNLRzVYTm1HRjNVUl92SmZJdXNUMzI3MVhzSElXbEN3clo5RDJFbzJJZnA0blZHckJ2VTl2bUZrcWg5QjZMeTJBVnc?oc=5",
-      "published": "2026-12-18T14:30:30+00:00",
+      "id": "499b712bfe20",
+      "title": "Comer menos con fármacos GLP-1 no garantiza bajar las emisiones: el tipo de dieta importa más que la cantidad - ConSalud",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVG5kOGl5N2tzRFB1a2NfWWVaRTFxcURzbDZZNVY0ek5nN2d6ODQxNTk2UHBzR3IwVVlKdjhyd1pfV29BazVsMkpUUW4wWlNJTmtMdjNaSkJuX1RiSmhEY1VLNWs0N0VKdmExUFBGcWxEWXRUTnhmN2pBZjVfLTBpNWlCbVB1cEVsajFwaDlvRFJPa1RJMjZ3bUNZTTVIU2pwa3hMNlczY1pZSWVKV0hhenBSZ1VUX2ljNEJaZ1dDMXRic0dQRk1xeVg3WXpEUDBiMV9nOG1yMURtVG83RkhvYg?oc=5",
+      "published": "2026-12-18T11:45:26+00:00",
       "source": {
-        "name": "KoSSev",
-        "url": "https://kossev.info"
+        "name": "ConSalud",
+        "url": "https://www.consalud.es"
+      }
+    },
+    {
+      "id": "b77baee2f8de",
+      "title": "Sanidad estudia la presunta prescripción irregular en línea de fármacos para adelgazar - Redacción Médica",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcnRoS29NbTRWSDhUazA3bTFBRVdHVEhZRUVWUkdsYUdUcjU1ZWtOZ2JieVgtYV80OXpUTGJ4akNXSW5uRXdqMFV1RGdSZnNLN1ZhcTE0eUh4SGZRbzJpdUo4azZDRkszMnRZSWNUVDFMVUg5OV9JYlItVTFfVWRwd2d4ZTRtZWt2VE0tTF9yeEMxSjRzYnh4eVZyUnRhOWRxNzVQU0ozcGxNT1V1OEtUMDBYc2tPa1BTTHBkRXZDSzlqNS1hS0hWT2t0VFRGY3lZaGZqSnJrVG1wdHFuSlZocWlaY1lpSEhlNkpTZTVMRDRUTGdr0gH6AUFVX3lxTE5mMXdpSU1YNVZxci1BT3d5UVF0VDZRRjNVVFlqY2pJUjdKMEdreFduckJwUEYtYTVGNnc5MGxFcUx3eHRFQ1p6UVNjemg3blVUX2tLU3VFRWtoWUlBc3RhT1h2Rzd4V2Nzd0xfN1J2N1o4b0c2bTBiSjRRSWFfOWVJRklrMFFSSURZcXBaaUlmN0YyUXNZM0lwTlVQcVNwQnp0VS1maVdhM2hfWEJ2MjFwZnRDbV9ta0tseU5TNWYzdkxiV0hVUElpb2FFYlNMV1VkZHR4WXpnTGdEUXdoeW5LdGRuVUFkUU94ZUF0Y0tRaDE1bVZLMkEycXc?oc=5",
+      "published": "2026-12-18T13:09:52+00:00",
+      "source": {
+        "name": "Redacción Médica",
+        "url": "https://www.redaccionmedica.com"
+      }
+    },
+    {
+      "id": "f3c71b48aedd",
+      "title": "La SEFH refuerza sus alianzas internacionales y amplía su colaboración con la ASHP - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVDdMV194aUJGdC0tZ3RJM0tIWGhKcnc3ZWZTS0V6d2VmUnlyenZlbVBPSDVYcVRrX3BYeURfaDdVa0ZuZUNpUFFVOHRISkZwaXU1bFp4LUpzUVcyOHVVbl8zX0VOa1U1Ym1CNVZpRHBVRkF5bHVac2xGRmh5bVB3R3BOVm93eVVKMzZV?oc=5",
+      "published": "2026-12-17T09:38:07+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
+      "id": "6c12ef3ee037",
+      "title": "Ronald Araujo: \"Nunca lo había dicho, pero estuve tomando medicamentos para dormir durante más de un año. Mi esposa incluso me escondía las pastillas\" - Mundo Deportivo",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSE1RN0JYYzVBcmtaemJPaC1LRHFrVU53eHYwQUlDaWFoNjlGM3JsMXRYdFVFM0pkV3hkSHcyVi1Ba2dyZzVQa25TTEdNaUlvRGkzX25NRWVRa0Q2OFZYVlFOM3cySjhtVlpsSVFtRktfTnVuVGplSXF3QURMV3NGc0FBbi1CNTl2bVpPY1RrWUhYQTBsbndtRUVEMlNRRjBrRHd3NUhjY2dXWVcxZHhsVUJKNVBQR0NMbWlkZDlrS2FUUkdteUJjdHpXNkFjSmhYRThBTDhqM3JGX1BGbjdhUmpnMUZ2bWxGRzgzcWZYZ012RkV5ZVNsYkpZVm1YejRlSlNtYjBXeUJRTHPSAZgCQVVfeXFMTTFiTmlrSWgtT0puaWp0a2lfSlNFaEZobW1BQ2cwZlhZNUpESHU4TzRENnFMbjFtSjdYOVkxUkt2QkpueGRZb3VqSUdEVmpPeUF2M0hSa2RLdGp2c0Z1U2Z1ZWhFNlBJYXdIclo4TGI3QzNXV2lSQ3k1VmtvaGFrM1RVY2hTRUNBZlJWcEJZcmJJVU9kQTlYUFYyQjdmcjFDWGxYbEhTYnNpc1JaR1VBcDJWelFTVC1PZkpjVVZrQWRJb1J2TDM2QjVDaWpxS2NDOWtLaXU3WG9zSE5MWFZOZ2JDY0hEVzZpRnpwTFFTcVJ0aF9lU2tBV0Jsb3dXOEljWmJKeU5PNDhDZVVNTlVOU0EzcWlfejhRYQ?oc=5",
+      "published": "2026-12-18T16:12:00+00:00",
+      "source": {
+        "name": "Mundo Deportivo",
+        "url": "https://www.mundodeportivo.com"
       }
     },
     {
@@ -494,23 +524,33 @@
       }
     },
     {
-      "id": "fe9ff100cc0f",
-      "title": "La gripe y los virus respiratorios, bajo control en Extremadura - Canal Extremadura",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUpOSWc0MHF6enV3OXpXQ3Y5amZvN2FNaHFDQ1FGZS1xT0tEdkJnVHdNd0V1STJFd2M0RFhvVkF4TWdVbzk5bzNlZFBSRFhRQUtRemhvT1NWRm9DampZbm5LWThoZWp2WHMwRFlvQUlCb0JOUE90ZE1oZVNWMFRKV21BSEd3SHpuME1FM2hBdjRfVVhZdWNGSWoyUWQ5d1J6a3ZIQmVfWUJrSzRQZE9ZbVo5T3E?oc=5",
-      "published": "2026-12-17T12:02:01+00:00",
+      "id": "1a527e55ccb1",
+      "title": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento - El Correo",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFhxV01qeVJIWlZWTDB5QUpXNGh2aXV2WWNzLTctX3ZRaE1rSjBmLV9YLUpxQVhEYkNRRndzZGlmLUNXMjVkWHctUEdHMUg2WG5fMUNtaWQwT21aR2VIUjh0eXdhT2g5U3MwcnVqOXZUTmRNc01sdmxDdnVVemlVT2FRRk40VWdXcWxCdHRfeEVjbjdqMkd4cFRkLVEydVN0OXZkYXB6Y0ZIYkd5VXZ0SFo5cV9DUWvSAbwBQVVfeXFMUHlyU3RFYXlCb3RCUm1ZZ2VWNjhtNHVKOG91VHdzOGM0LTNXYzRVbFFuNUZ0ZFlVb2lfUmNqM1JfTEdJelZVTFFBalNDa21EQzgxbXNDSHRqZGlaSl9UM1o4Rzg2ZVVqUHFOWGtCdy1IZk14QjVhbS14OFZBVU9XelJ4eTVqNlNMWHFvT0hxOWtUSlJfZk5iQzlYZXFVTDVzdTFVMnJPNjlWa1pjMHVwOXo0MkhGdmFpclNsQW8?oc=5",
+      "published": "2026-12-16T13:01:54+00:00",
       "source": {
-        "name": "Canal Extremadura",
-        "url": "http://www.canalextremadura.es"
+        "name": "El Correo",
+        "url": "https://www.elcorreo.com"
       }
     },
     {
-      "id": "f5abe5bab0b9",
-      "title": "La FDA aprueba nuevo un medicamento para bajar de peso de Novo Nordisk - Telemundo",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS0poQnpXLWhiTUJGX1JlMVpnaEFBbkRnLVZ2WWt1cXZwdDN2djdLclduV0N4UUV5ZTY2N3EwN0NoeGpaUVlzR3ppVFpCMDlKVFpsdHMyc2FEc2JvN1BsTkhkaWV1NWpNRWdNZnpvTm1fbVJ1d1NUcnRaV0VaQVcxSzlrZ1VPdGxsY1l2TEtwa1g1X0tNdnNtUGpMX3pHRVRiZDNBTWQ3a3AyYmVteXREZXVKSWNPdmwxeDRvZTZLM3FsWVdMVWM1TXNkWVd1MWk0MGRBYWhHVHo?oc=5",
-      "published": "2026-12-18T03:54:00+00:00",
+      "id": "dbab12fcde9c",
+      "title": "Auditoría: A pesar de que el presupuesto se duplicó, las instituciones de salud recibieron solo alrededor de la mitad de los medicamentos aprobados - KoSSev",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRFZfSXhXZDZmMW1oLTVvWG9RcDhoU0xLTDcxNnJXMlJTbUx2eXZFeHBYdUZmT21TNmlJM2pkMGVGaTNFNXVTak4xbmFxN2piNTBBLTZVUVZ3WXYzeXY3Y0JFamV1QXMwMVhocWtiQUtkc3BmLVAtdGNrNlYzdTZ2MmNLRzVYTm1HRjNVUl92SmZJdXNUMzI3MVhzSElXbEN3clo5RDJFbzJJZnA0blZHckJ2VTl2bUZrcWg5QjZMeTJBVnc?oc=5",
+      "published": "2026-12-18T14:30:30+00:00",
       "source": {
-        "name": "Telemundo",
-        "url": "https://www.telemundo.com"
+        "name": "KoSSev",
+        "url": "https://kossev.info"
+      }
+    },
+    {
+      "id": "3f9ccf49a379",
+      "title": "Prevenir un infarto o un ictus: lo que dice la guía americana de 2026 - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5",
+      "published": "2026-12-18T02:24:00+00:00",
+      "source": {
+        "name": "CardioTeca",
+        "url": "https://www.cardioteca.com"
       }
     },
     {
@@ -531,16 +571,6 @@
       "source": {
         "name": "Redacción Médica",
         "url": "https://www.redaccionmedica.com"
-      }
-    },
-    {
-      "id": "550155b8a085",
-      "title": "La FDA aprueba un medicamento combinado de GLP-1, lo que ofrece una nueva opción para bajar de peso - CNN en Español",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSVNCaHVIREJUdTItVE0tamVGRzRiYlIyTGxtSjFFSEtfQXNNcTJScjhGNFNLMEZPX3lvMTk3OUF2elpiN01aQUstbG11cDRiOS1ZSmtFaHdQNGRsOThXUm9xUzgwTk8xWlFLbFZjdE4tMDVTbGVqM2NjU1NrelE0cHRTUlZ6bTQ?oc=5",
-      "published": "2026-12-18T02:24:00+00:00",
-      "source": {
-        "name": "CNN en Español",
-        "url": "https://cnnespanol.cnn.com"
       }
     },
     {
@@ -574,16 +604,6 @@
       }
     },
     {
-      "id": "b7dc13d9efda",
-      "title": "PVEM propone 15 años de prisión por robo de medicamentos del Sector Salud - El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMHljT0QzY09BRVRIZ2wxZXJGcWNOTTdRZkw1YzRDQmhBV05JRFMxYUIyX3N0WjVVaWhnaFVpeVg0NjB6V2tkdFBSaTdQZHo1MkFBd3BsVlZsb2VJdXdDb1ZZUGl1UHVKZ3VKWFVtSHQ0M20xOTh2M19rRW82cmNSdC1DRDdBd1BLUkwwa0l2VGVHSi1vZVVxZ2NnQ3RBVFhkbzNoLU0zT0FYbGFnNUY5Zmt5N3Y3QkJ2TERIQi1vcWlEQUFIVWxNNkFnU242ODZWZ3BONEhPZW5NY3dSZ1UwN9IB9AFBVV95cUxQcW9PTThMOHRIWHRaU1hFbmNpUVJzYWtyV1NFZzk3YjVfNDJENTBWSUtPdlhJeEY4Zk1XNzk2Y1BCcDh0VlFoWF9sZFM1ZnJwZjFJZFBBb0pleXFlRmJVNmN5Z1ZOa3RiNXFTMEhOakNBSDVyeVNBTzFEUG1rUm5VZXZMaTRMaXZCMHgwb00xc05HWlpYaTdtOFg3OFZ3anhndUo0blo3MGgtaXE0WWxIR3lSbzZLZUFNOEZHWHp0a2VSZUJ5QWRGdGM2T2RoOTVUN0phS2Z6dlRYNFdRS2RXdkdCV0ZmUm52MzZESk90clF3RzZN?oc=5",
-      "published": "2026-12-18T17:01:29+00:00",
-      "source": {
-        "name": "El Universal",
-        "url": "https://www.eluniversal.com.mx"
-      }
-    },
-    {
       "id": "ac6038813706",
       "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pQ21XZWY5b2ZBRlpfMnJndllJUW9aaDlpbE5HOV9NUmNaRXFMb2RXSHVmVk4tWGRsajJzUHU0QnNORk1Wd2JTcEQzUGxzemRGQ1dzclh4YTJ5X2VEa0NmRjhUbTFmV3BhYUE?oc=5",
@@ -591,16 +611,6 @@
       "source": {
         "name": "Ministerio de Sanidad",
         "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "51439d5adfe1",
-      "title": "Sanidad estudia inspeccionar a Hi Doctor por recetas de fármacos para adelgazar - Demócrata",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWtFMU1XUThJQk92TUd2ZzlYREtIU2t4YWtPeUlsemRMSEptcm1LQ0ZIN0VzQVA1S1Z0RDFEYWhpWEtwVFpVbVI2N2NPR2xsM0ZrV0xfNUlQUkM1Y1lXRDdyR1lVNmJjNU1ldHB1TmNSUmlVdTRsUTdUdEJteTY4N1llbFNpVEVxWV9vOVM0aFVrejMwdE1RTUFRMFdfMnZxR1RNalgyN3hhX1pTRTJoVnRPOA?oc=5",
-      "published": "2026-12-18T13:06:41+00:00",
-      "source": {
-        "name": "Demócrata",
-        "url": "https://www.democrata.es"
       }
     },
     {
@@ -624,13 +634,13 @@
       }
     },
     {
-      "id": "ec989fde301a",
-      "title": "Sanidad investiga a página web por entregar recetas de fármacos para adelgazar sin criterios médicos - Diario en Positivo",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMWVTMW5nbWpmQVJHX2dPN2FWWVBHRmptU0FHNU5BNE10QWtFd09KdFB6c3kxalBtX3FoRjk1eHBxSVZpdFl3eW0yYjA4el8xdkQ5WDJCN2pRN2d6cmFsWWNsd0VRMC16RTZNZjM5aTBtRXdmUUF0bnpaUE4zdWMyOWMyNlV3bnR6bXNOZmk0Zm1PZXVXRXJtUzhtakE3UjFlb2MzSV9YS3ZWelRscFdKSFFpSHl0cHliZjBBUEdrelJYd0gzNlR0R1VPT1YyVmx0cDByV1JESHhRRnlTcHNqTUZNbEJnNWFjbnfSAe8BQVVfeXFMTjJKWm5NcE1KVHhVRGY5ZkhMTmsxWHhxNU5IdTktWUhtNWdkaHI1c2Z0d0duNUNrRFowbUFVSkFwR01Fd19vMXpCMHNOenduZVlpaEFldU1jU3B0S1hQSkRnUGNLRV9yaVJHeFZFM01tN0xQQy1Qckx5d0ZjeDlMLUptQ0VWSnhlZ2l4U0w4ZXNNZHpEN1FGNFlEVGtoWVNWUWRHRVoyUG1QaWR3V212cmhlSDRFdV80eFdPQ2hWWVVjd0RLSGtiRmhObzQtVDJja25JcEwyS1U1aFlvYnRUUzY2djBMaTk5UHdyUDh1U0k?oc=5",
-      "published": "2026-12-18T13:12:05+00:00",
+      "id": "550155b8a085",
+      "title": "La FDA aprueba un medicamento combinado de GLP-1, lo que ofrece una nueva opción para bajar de peso - CNN en Español",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSVNCaHVIREJUdTItVE0tamVGRzRiYlIyTGxtSjFFSEtfQXNNcTJScjhGNFNLMEZPX3lvMTk3OUF2elpiN01aQUstbG11cDRiOS1ZSmtFaHdQNGRsOThXUm9xUzgwTk8xWlFLbFZjdE4tMDVTbGVqM2NjU1NrelE0cHRTUlZ6bTQ?oc=5",
+      "published": "2026-12-18T02:24:00+00:00",
       "source": {
-        "name": "Diario en Positivo",
-        "url": "https://www.diarioenpositivo.com"
+        "name": "CNN en Español",
+        "url": "https://cnnespanol.cnn.com"
       }
     },
     {
@@ -654,13 +664,13 @@
       }
     },
     {
-      "id": "c0c472529a61",
-      "title": "Lo más reciente de la AEMPS: últimas actualizaciones - Medscape",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGdNSFh4cUlNWllxNTMzX1pDVTFfR1NfQURoZy1pUUZLNUp5ai10bGRVMGxxR25Sa0tvSklXNzl1MDhYdUZjYkpwLUU4Sk1UQ19lMVJxTlQzVW5PZ3piRFVRbDFQQWVoZ2w5MnBhOS1BeHI2V3FWc0x5VzFveVZYN2JuR0JaOE54bEYxUm16N0pHSGc?oc=5",
-      "published": "2026-12-18T04:27:47+00:00",
+      "id": "f5abe5bab0b9",
+      "title": "La FDA aprueba nuevo un medicamento para bajar de peso de Novo Nordisk - Telemundo",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS0poQnpXLWhiTUJGX1JlMVpnaEFBbkRnLVZ2WWt1cXZwdDN2djdLclduV0N4UUV5ZTY2N3EwN0NoeGpaUVlzR3ppVFpCMDlKVFpsdHMyc2FEc2JvN1BsTkhkaWV1NWpNRWdNZnpvTm1fbVJ1d1NUcnRaV0VaQVcxSzlrZ1VPdGxsY1l2TEtwa1g1X0tNdnNtUGpMX3pHRVRiZDNBTWQ3a3AyYmVteXREZXVKSWNPdmwxeDRvZTZLM3FsWVdMVWM1TXNkWVd1MWk0MGRBYWhHVHo?oc=5",
+      "published": "2026-12-18T03:54:00+00:00",
       "source": {
-        "name": "Medscape",
-        "url": "https://espanol.medscape.com"
+        "name": "Telemundo",
+        "url": "https://www.telemundo.com"
       }
     },
     {
@@ -684,13 +694,13 @@
       }
     },
     {
-      "id": "322f739ba657",
-      "title": "Esto se sabe del nuevo medicamento para bajar de peso aprobado por la FDA - Telemundo",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdGpvQm52ektFSUNuUndlS1gxcU93V0V2WFA2WHRfWnN6d3d3UmpsbU9lRVFiZllmS2h6enNoSVREb1hFc19Cek9FdHV0eWJQeHB4Sm5TSXBCZ3NSTHFfTWl3elh5OUhrWnRYYXhrQzd0UzlhN3cyTDE5YW80M2RuVV8wa2xNMUhsbDVMejlYQTIzNG0zc3F4U1NrazJrdHN1MG9ZZVBtVUo2cHNEQ09XTTNtbnRZbFFaRzBmQ2ktRXVQdmY3TkQ3WUtUaDJMRnlvS0otQ1dZemU4aVFYamxpRF9VN0pybGN5VHhuTDRCTTlJRGc?oc=5",
-      "published": "2026-12-18T05:30:00+00:00",
+      "id": "b7dc13d9efda",
+      "title": "PVEM propone 15 años de prisión por robo de medicamentos del Sector Salud - El Universal",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMHljT0QzY09BRVRIZ2wxZXJGcWNOTTdRZkw1YzRDQmhBV05JRFMxYUIyX3N0WjVVaWhnaFVpeVg0NjB6V2tkdFBSaTdQZHo1MkFBd3BsVlZsb2VJdXdDb1ZZUGl1UHVKZ3VKWFVtSHQ0M20xOTh2M19rRW82cmNSdC1DRDdBd1BLUkwwa0l2VGVHSi1vZVVxZ2NnQ3RBVFhkbzNoLU0zT0FYbGFnNUY5Zmt5N3Y3QkJ2TERIQi1vcWlEQUFIVWxNNkFnU242ODZWZ3BONEhPZW5NY3dSZ1UwN9IB9AFBVV95cUxQcW9PTThMOHRIWHRaU1hFbmNpUVJzYWtyV1NFZzk3YjVfNDJENTBWSUtPdlhJeEY4Zk1XNzk2Y1BCcDh0VlFoWF9sZFM1ZnJwZjFJZFBBb0pleXFlRmJVNmN5Z1ZOa3RiNXFTMEhOakNBSDVyeVNBTzFEUG1rUm5VZXZMaTRMaXZCMHgwb00xc05HWlpYaTdtOFg3OFZ3anhndUo0blo3MGgtaXE0WWxIR3lSbzZLZUFNOEZHWHp0a2VSZUJ5QWRGdGM2T2RoOTVUN0phS2Z6dlRYNFdRS2RXdkdCV0ZmUm52MzZESk90clF3RzZN?oc=5",
+      "published": "2026-12-18T17:01:29+00:00",
       "source": {
-        "name": "Telemundo",
-        "url": "https://www.telemundo.com"
+        "name": "El Universal",
+        "url": "https://www.eluniversal.com.mx"
       }
     },
     {
@@ -704,6 +714,26 @@
       }
     },
     {
+      "id": "ec989fde301a",
+      "title": "Sanidad investiga a página web por entregar recetas de fármacos para adelgazar sin criterios médicos - Diario en Positivo",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMWVTMW5nbWpmQVJHX2dPN2FWWVBHRmptU0FHNU5BNE10QWtFd09KdFB6c3kxalBtX3FoRjk1eHBxSVZpdFl3eW0yYjA4el8xdkQ5WDJCN2pRN2d6cmFsWWNsd0VRMC16RTZNZjM5aTBtRXdmUUF0bnpaUE4zdWMyOWMyNlV3bnR6bXNOZmk0Zm1PZXVXRXJtUzhtakE3UjFlb2MzSV9YS3ZWelRscFdKSFFpSHl0cHliZjBBUEdrelJYd0gzNlR0R1VPT1YyVmx0cDByV1JESHhRRnlTcHNqTUZNbEJnNWFjbnfSAe8BQVVfeXFMTjJKWm5NcE1KVHhVRGY5ZkhMTmsxWHhxNU5IdTktWUhtNWdkaHI1c2Z0d0duNUNrRFowbUFVSkFwR01Fd19vMXpCMHNOenduZVlpaEFldU1jU3B0S1hQSkRnUGNLRV9yaVJHeFZFM01tN0xQQy1Qckx5d0ZjeDlMLUptQ0VWSnhlZ2l4U0w4ZXNNZHpEN1FGNFlEVGtoWVNWUWRHRVoyUG1QaWR3V212cmhlSDRFdV80eFdPQ2hWWVVjd0RLSGtiRmhObzQtVDJja25JcEwyS1U1aFlvYnRUUzY2djBMaTk5UHdyUDh1U0k?oc=5",
+      "published": "2026-12-18T13:12:05+00:00",
+      "source": {
+        "name": "Diario en Positivo",
+        "url": "https://www.diarioenpositivo.com"
+      }
+    },
+    {
+      "id": "322f739ba657",
+      "title": "Esto se sabe del nuevo medicamento para bajar de peso aprobado por la FDA - Telemundo",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdGpvQm52ektFSUNuUndlS1gxcU93V0V2WFA2WHRfWnN6d3d3UmpsbU9lRVFiZllmS2h6enNoSVREb1hFc19Cek9FdHV0eWJQeHB4Sm5TSXBCZ3NSTHFfTWl3elh5OUhrWnRYYXhrQzd0UzlhN3cyTDE5YW80M2RuVV8wa2xNMUhsbDVMejlYQTIzNG0zc3F4U1NrazJrdHN1MG9ZZVBtVUo2cHNEQ09XTTNtbnRZbFFaRzBmQ2ktRXVQdmY3TkQ3WUtUaDJMRnlvS0otQ1dZemU4aVFYamxpRF9VN0pybGN5VHhuTDRCTTlJRGc?oc=5",
+      "published": "2026-12-18T05:30:00+00:00",
+      "source": {
+        "name": "Telemundo",
+        "url": "https://www.telemundo.com"
+      }
+    },
+    {
       "id": "9cc377fd7118",
       "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMDI1cGlZSVJVNGpsTWN4QmlzYmlPbGpRcEdvUi02ME1SelFlajNVaUxlRFhVTWlsSVJ6UF81VzJsN2gwM1dvd1E5UHRQUndmRW5pUUpLdlVaU2JNOHNXRzgyRzEtbGpQdkE?oc=5",
@@ -714,13 +744,23 @@
       }
     },
     {
-      "id": "9ab8aad0d388",
-      "title": "Enalapril: Sanidad alerta de desabastecimiento de un fármaco clave para controlar la tensión arterial - Diario de Sevilla",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzc0dTA2QzdmX1lCYWpkYnpBOEo5cnhsSWJCSU8ycFhqaGlOTW9oMWkzTVpZU0J4bXBqYTA4aFpGTTllZHFhVk01Z1g2a1pXVGNBbkFNLUIwTWVwQ0RJSl9DMTBIVWJhdkg4b3U2cl94MG1fWHM4SWNxTE9fTVVycWY3RnctY2xxRE5xellLZnhxRnNZRldtVk9PT29ETGROa0c4dG9md2ZScDRZa3otUG54UzdTM2ZCR1HSAb8BQVVfeXFMTW9BNVdLN0h3TmI5MzdFMUhrNDBmdkVCT3VpX0JBd2JZRUZjSVhBelduZWZzclUyMzlpYWhzSGcwLUFNT0JuZ0oyWEtFakZWeEtOWGUySndCNlM3bXpfQkwxVWVWYmdEbmFzWWRWaFEzOVpDb1M5ckNmcUFTQ2pLQlE4Y3pxT0dsRzlNOS1UTllqbUNxeFctTG1ybGZaUmFJSFctakFGTFpqeURaQU1EbDcwMkZUOE9aMHA1MlVSZ0E?oc=5",
-      "published": "2026-12-18T07:07:45+00:00",
+      "id": "adb1b6437b06",
+      "title": "EL GOBIERNO VASCO VOTA A FAVOR DE FINANCIAR EL MEDICAMENTO PARA LA ENFERMEDAD DE MARIPOSA, TRAS EXIGIR AL MINISTERIO DE SANIDAD EN MAYO SU TRAMITACIÓN URGENTE - Gobierno Vasco - Euskadi.eus",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbjhHbG01SXJaNU51b015R043djhhVUNXcTFEa19EZjU0V0VNcGJqUVl0d2gzMUlsZjNib05WX19kWFpfSlJTOHEwb0xXdVBaX1ZZUjRaUnVpUEMtdGhqN0V4R1JENEE5Vk93THRnOXk3NzFPMmw5cUNYcFpOUjZSWElkckRYT3ZoU2JtazhiWTdDNlVxZEkxSlEwX2RzOWhTYzhEVUZaZnRqQkh4RlhkNmVHU0FmSkdNR2h0WldFaFpwY3V5bWV1Q3liZUhKYXZHcXFOWkhBX0ctSk54bXZtaTgwQVF1WnVKbjRGUXRrR21UMllZRUZWMW8zQzFYWWJxX2VjYWxpX3ZUbWZ1NUVz?oc=5",
+      "published": "2026-11-18T08:00:00+00:00",
       "source": {
-        "name": "Diario de Sevilla",
-        "url": "https://www.diariodesevilla.es"
+        "name": "Euskadi.eus",
+        "url": "https://www.euskadi.eus"
+      }
+    },
+    {
+      "id": "f3ac9caaf756",
+      "title": "FDA aprueba Glemway, medicamento inyectable contra la obesidad que combina dos principios activos - Telemundo",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnlMOXFOR0tuSGwzVk42QW1wcUsxeXRUdll3bXJhZjF0OE5WZWlmSTNSVGxoSUtsdWlpbExOcWNYLTNwejhFcHRiMzdlOXB5Ny1Tb040TVV1eUtHUXFlcVdPWXF3SV91VDY5T2VjaXU2NHV0YWt4dEMwcjc3eVEwOXpONjJqSk5nZ01CN0o3d3FaQ1B1bU5md2hVWEgydEl3eVllWkdxd1JraVpySjVaYUtEdW9HWVgwckNaMW0zSlBYYlQyT0JqTVJCVkxHV2tPRklDQi1TWUJ2YWRBa0dpUXZTQzdhYnQ2VXVxbG1LQnVDZllLS1dsQ2FB?oc=5",
+      "published": "2026-12-18T05:38:00+00:00",
+      "source": {
+        "name": "Telemundo",
+        "url": "https://www.telemundo.com"
       }
     },
     {
@@ -754,23 +794,13 @@
       }
     },
     {
-      "id": "290fa5c96a5c",
-      "title": "PROFARSE: muchos sectores y un mismo objetivo, que cada medicamento llegue a quien lo necesita - Prensa Río Negro",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQanpxaWRtaXpvOXRPcDVIVUFlVzdncnJ0LVMxNlUtRWx1Y3oxTE1yc1FKbXlSYnE3MzU2UUtvVlhoUFZVNGdiQXV3OTVNcGlLb3ZLVTM2QTNUYlBCdE1OdXhNV29OUGQ4bzBLZy00UVRuLU1SWkNnVmpULUFxdlpIaDJZbUZLVjY1VE91ZlBoTzRQU0RtU19KSElFOFRyaVlpM2g5cjhxN2w2dXhxQXhhRUpXWjh1VHEyTlAtQ0pXcHhmNUdwVVBmcUJ6Rk1PbDNEVnVJSUs4cEJHcnRH?oc=5",
-      "published": "2026-12-18T14:27:31+00:00",
+      "id": "c0c472529a61",
+      "title": "Lo más reciente de la AEMPS: últimas actualizaciones - Medscape",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGdNSFh4cUlNWllxNTMzX1pDVTFfR1NfQURoZy1pUUZLNUp5ai10bGRVMGxxR25Sa0tvSklXNzl1MDhYdUZjYkpwLUU4Sk1UQ19lMVJxTlQzVW5PZ3piRFVRbDFQQWVoZ2w5MnBhOS1BeHI2V3FWc0x5VzFveVZYN2JuR0JaOE54bEYxUm16N0pHSGc?oc=5",
+      "published": "2026-12-18T04:27:47+00:00",
       "source": {
-        "name": "Prensa Río Negro",
-        "url": "https://prensa.rionegro.gov.ar"
-      }
-    },
-    {
-      "id": "adb1b6437b06",
-      "title": "EL GOBIERNO VASCO VOTA A FAVOR DE FINANCIAR EL MEDICAMENTO PARA LA ENFERMEDAD DE MARIPOSA, TRAS EXIGIR AL MINISTERIO DE SANIDAD EN MAYO SU TRAMITACIÓN URGENTE - Gobierno Vasco - Euskadi.eus",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbjhHbG01SXJaNU51b015R043djhhVUNXcTFEa19EZjU0V0VNcGJqUVl0d2gzMUlsZjNib05WX19kWFpfSlJTOHEwb0xXdVBaX1ZZUjRaUnVpUEMtdGhqN0V4R1JENEE5Vk93THRnOXk3NzFPMmw5cUNYcFpOUjZSWElkckRYT3ZoU2JtazhiWTdDNlVxZEkxSlEwX2RzOWhTYzhEVUZaZnRqQkh4RlhkNmVHU0FmSkdNR2h0WldFaFpwY3V5bWV1Q3liZUhKYXZHcXFOWkhBX0ctSk54bXZtaTgwQVF1WnVKbjRGUXRrR21UMllZRUZWMW8zQzFYWWJxX2VjYWxpX3ZUbWZ1NUVz?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "source": {
-        "name": "Euskadi.eus",
-        "url": "https://www.euskadi.eus"
+        "name": "Medscape",
+        "url": "https://espanol.medscape.com"
       }
     },
     {
@@ -794,16 +824,6 @@
       }
     },
     {
-      "id": "f740d08c6db0",
-      "title": "FDA autoriza medicamento de última generación contra la obesidad de Novo Nordisk - Forbes México",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWZIUmhlUnN1QWdGRVkwdndCaldvSlpxNzE0eEY0bnhuaDFHTHhiWmpNalhMa3U4a2tOc3pBY3dKdndjYzJKRWRCVnoxMzB3X2UwX0NsV2F3TWhua2ppOXJFLUU1cGtxUTFNbWlVMng3dmI0ZVFMZXN2c1lOdXVtLXRjTTZuTFJ2VUtQelBFNkpVbWxUZnZqclRUN2stazdGWmVIRXlR?oc=5",
-      "published": "2026-12-18T17:06:00+00:00",
-      "source": {
-        "name": "Forbes México",
-        "url": "https://forbes.com.mx"
-      }
-    },
-    {
       "id": "a400aea1e6f0",
       "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega - MinSalud",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5",
@@ -811,16 +831,6 @@
       "source": {
         "name": "MinSalud",
         "url": "https://www.minsalud.gov.co"
-      }
-    },
-    {
-      "id": "32e67cc2333a",
-      "title": "FEDER traslada a Sanidad sus aportaciones para agilizar el acceso a medicamentos huérfanos - Diariofarma",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmZzSk5QZWZDZVBxOU56M2tKWG9HdFdjWGtZMV93Y2lHNW05ai1sVWl6djdWdVdLNF92YUZRQl93RS1JbHRYT2kwdFkyS2VkSUptZW5iNUF3ODF3WWFzTXR4VnVhTnZuSjRkM3lnblhIWHdQeVNVbzZIQWZ0aXVXYTdfcGV4YzRyQ0Q2QzkyWmVEU3I4bGdxRDE3Z0FZaTVqOG90WWQ3Qkp0bWxuTlREOG1MdkdYNEJDSVNrLUFFcFl3dHM?oc=5",
-      "published": "2026-09-09T07:00:00+00:00",
-      "source": {
-        "name": "Diariofarma",
-        "url": "https://diariofarma.com"
       }
     },
     {
@@ -834,6 +844,16 @@
       }
     },
     {
+      "id": "290fa5c96a5c",
+      "title": "PROFARSE: muchos sectores y un mismo objetivo, que cada medicamento llegue a quien lo necesita - Prensa Río Negro",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQanpxaWRtaXpvOXRPcDVIVUFlVzdncnJ0LVMxNlUtRWx1Y3oxTE1yc1FKbXlSYnE3MzU2UUtvVlhoUFZVNGdiQXV3OTVNcGlLb3ZLVTM2QTNUYlBCdE1OdXhNV29OUGQ4bzBLZy00UVRuLU1SWkNnVmpULUFxdlpIaDJZbUZLVjY1VE91ZlBoTzRQU0RtU19KSElFOFRyaVlpM2g5cjhxN2w2dXhxQXhhRUpXWjh1VHEyTlAtQ0pXcHhmNUdwVVBmcUJ6Rk1PbDNEVnVJSUs4cEJHcnRH?oc=5",
+      "published": "2026-12-18T14:27:31+00:00",
+      "source": {
+        "name": "Prensa Río Negro",
+        "url": "https://prensa.rionegro.gov.ar"
+      }
+    },
+    {
       "id": "be2d364d6bc3",
       "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZTjNCZGwzT0FIenFmZVptV3JYUGVZU2JaY2hBVE1fSGx6THFpcFYtd194U1hCbW9HQ0tKWF9xNi1EejdzY2pRejhHZUFzcVBaZjlTS1RwM2IyX1FWdUVuM3BDeURoaHBNYkE?oc=5",
@@ -841,16 +861,6 @@
       "source": {
         "name": "Ministerio de Sanidad",
         "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "a8187af74a49",
-      "title": "Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad - Telemundo",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5",
-      "published": "2026-12-16T06:03:00+00:00",
-      "source": {
-        "name": "Telemundo",
-        "url": "https://www.telemundo.com"
       }
     },
     {
@@ -864,6 +874,16 @@
       }
     },
     {
+      "id": "a8187af74a49",
+      "title": "Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad - Telemundo",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5",
+      "published": "2026-12-16T06:03:00+00:00",
+      "source": {
+        "name": "Telemundo",
+        "url": "https://www.telemundo.com"
+      }
+    },
+    {
       "id": "04330462fd65",
       "title": "Press and communication - Noticias - Ministerio de Sanidad",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54SkZmakFMY1FfQ1BWdG13b3g1c096ck1Yd29jc09OamtXeHhkcThLTGEtSlF3QXpUM2ZIanJTQklMdkVwQ3VYZVJyaHRNWU5QVzJwY0JTNXZMNkhLb0h5cFVPSzNQUjF4ODNwWE5B?oc=5",
@@ -871,6 +891,26 @@
       "source": {
         "name": "Ministerio de Sanidad",
         "url": "https://www.sanidad.gob.es"
+      }
+    },
+    {
+      "id": "f740d08c6db0",
+      "title": "FDA autoriza medicamento de última generación contra la obesidad de Novo Nordisk - Forbes México",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWZIUmhlUnN1QWdGRVkwdndCaldvSlpxNzE0eEY0bnhuaDFHTHhiWmpNalhMa3U4a2tOc3pBY3dKdndjYzJKRWRCVnoxMzB3X2UwX0NsV2F3TWhua2ppOXJFLUU1cGtxUTFNbWlVMng3dmI0ZVFMZXN2c1lOdXVtLXRjTTZuTFJ2VUtQelBFNkpVbWxUZnZqclRUN2stazdGWmVIRXlR?oc=5",
+      "published": "2026-12-18T17:06:00+00:00",
+      "source": {
+        "name": "Forbes México",
+        "url": "https://forbes.com.mx"
+      }
+    },
+    {
+      "id": "32e67cc2333a",
+      "title": "FEDER traslada a Sanidad sus aportaciones para agilizar el acceso a medicamentos huérfanos - Diariofarma",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmZzSk5QZWZDZVBxOU56M2tKWG9HdFdjWGtZMV93Y2lHNW05ai1sVWl6djdWdVdLNF92YUZRQl93RS1JbHRYT2kwdFkyS2VkSUptZW5iNUF3ODF3WWFzTXR4VnVhTnZuSjRkM3lnblhIWHdQeVNVbzZIQWZ0aXVXYTdfcGV4YzRyQ0Q2QzkyWmVEU3I4bGdxRDE3Z0FZaTVqOG90WWQ3Qkp0bWxuTlREOG1MdkdYNEJDSVNrLUFFcFl3dHM?oc=5",
+      "published": "2026-09-09T07:00:00+00:00",
+      "source": {
+        "name": "Diariofarma",
+        "url": "https://diariofarma.com"
       }
     },
     {
@@ -891,26 +931,6 @@
       "source": {
         "name": "CardioTeca",
         "url": "https://www.cardioteca.com"
-      }
-    },
-    {
-      "id": "53f1a4792c19",
-      "title": "Farmacias alertan por una crisis que amenaza el acceso a medicamentos - Diario Núcleo",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLUJfbEs3M0tRRzRWeFg4MXM0SjVJUDhWVlJFUWQxTTVwSXQ2QzBrdE1jYkdKNkdMQmxyT0dXWDM0aEN3b1VfWDBnXzB0a3FXV2I0X1BYZElMbEhfX2k4LWVoQXJIQ29zRG5FY2cxRFdwMzJHUHJLQTFqQjlVQXRSSFd6c1MxWUE4R2JKTzFBVXlFUXgyT2JpcUdB?oc=5",
-      "published": "2026-12-18T12:03:19+00:00",
-      "source": {
-        "name": "Diario Núcleo",
-        "url": "https://diarionucleo.com"
-      }
-    },
-    {
-      "id": "aceae44fe37d",
-      "title": "La FDA aprueba un nuevo medicamento para bajar de peso que combina el GLP-1 con otro ingrediente - Telemundo",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVzB6UkhEc20yeVJkRi1NdXZFWTdDSVJ1NnUyVHV0bUtPeWNSUFNFZEVXOW85QzRySGlHRUozdW1GMlhoUlJVX2VTdUhfcDlTTXVzMUotaHhOTFFQeGxBYXozby13aGNxMGFrWkpKQkVpYXFsUU90RFViWFg0Q2lGd0c1dGVBM3FYSVJuNWtmTUxCNWx4VEp4YTlLZjlYVHh5dUxnRUdfcTVZTW9QdFY3Y0VEU0w5U0E1bTVLLVdXSUE3OWR0Tl9aaDJVRmt2T1c2dVdMc2kzVk1pMEdSc3hmS0FwSlVaYzJDMWZTTFRwZG5pZGZQbjVKb2FuUDdtc1lFQ0JDRUZ3?oc=5",
-      "published": "2026-12-18T05:24:00+00:00",
-      "source": {
-        "name": "Telemundo",
-        "url": "https://www.telemundo.com"
       }
     },
     {
@@ -944,16 +964,6 @@
       }
     },
     {
-      "id": "650be5d5023c",
-      "title": "Nueva EPS reporta más de 15,5 millones de unidades de medicamentos entregadas mediante el Plan de Choque nacional - Portafolio.co",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd3pXb0swZ1FicUtEdTFLc1hoT2F1cjQ3NlR6UDVySldQNmNwRl9qaDBhdlpIcUk2alo3aFB3UXZHSmgtMUtoQm5PNmxmU2RDOUY1b3k4UHVzWkwtTHE2dEQzZFRlMjFTbi05RnFyX05UMjhBaWthSml4U1ZNbjF1eVBDcy0yU2pzSEFHeTIxR052ZGdMWENHRFFfVHRFcThobTl2eTF3a21zWk90eTl3bnY5aF83WFFsam5DUTZBcDJCbEdNOXVLNFNMQzkzU1M4TnhkVDdLM0pvVjNRem50ZXFTNlFWQmtaNW5nelZrVmduUHJxbU440gH8AUFVX3lxTE5SYjRpQldLREFfN1YtUm1menpQUmdYVGtid05PdGR2ajUwVlNlRnNpbXZidkZkQV9HUU1Vd0xNQWlzU2hMVjczalpMU1doVndZcE1SeHFXVFg4TEE4dTZTZGZiZlRtOHpKd2JIc2tYcnFMZDR6WUZveEdoamF1WEFNdV90UnVZczZISnlaZGtaVEtjNTQ1RUREbzR3TklxMFM0dHdWQU5KM1FtNEtldjZyNHY5VW1aNVplNXN4azJUOFJFampuaEdPbldfRWQwQUtIYnpMQ3FCWWwzcmtJbTFxbW9hWFRSaGRsMDV3N1c5OU4tTE40dTlpbnNaRg?oc=5",
-      "published": "2026-12-18T14:14:35+00:00",
-      "source": {
-        "name": "Portafolio.co",
-        "url": "https://www.portafolio.co"
-      }
-    },
-    {
       "id": "4ce22fcd80a8",
       "title": "Medicamentos biosimilares - Comunidad de Madrid |",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BeTNHRXV0cVdnbU5XSEhRRUVwTmlnT1EzbWlEbDFGX2dUMG5FbzU2bW5xbWVadkRDVDJuOURLTkZQVmx5cG4tZ3dNU0Q2ODZCYTBNdjlKLS1KZzA2VkgtMDFyd3JvX2xaTVdVXw?oc=5",
@@ -974,6 +984,16 @@
       }
     },
     {
+      "id": "53f1a4792c19",
+      "title": "Farmacias alertan por una crisis que amenaza el acceso a medicamentos - Diario Núcleo",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLUJfbEs3M0tRRzRWeFg4MXM0SjVJUDhWVlJFUWQxTTVwSXQ2QzBrdE1jYkdKNkdMQmxyT0dXWDM0aEN3b1VfWDBnXzB0a3FXV2I0X1BYZElMbEhfX2k4LWVoQXJIQ29zRG5FY2cxRFdwMzJHUHJLQTFqQjlVQXRSSFd6c1MxWUE4R2JKTzFBVXlFUXgyT2JpcUdB?oc=5",
+      "published": "2026-12-18T12:03:19+00:00",
+      "source": {
+        "name": "Diario Núcleo",
+        "url": "https://diarionucleo.com"
+      }
+    },
+    {
       "id": "dc69b35e9837",
       "title": "Propone senadora Corona Nakamura sancionar robo y venta de medicamentos del sector salud - Hoja de Ruta Digital",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEtZWUVVMndDWlJGVWtBcHBWanUxWmxvSEdybHpraEE2R2VEUFNRTEpxcDRBc0toMHJUOC1Xb0szZWNDa3pRWi1jNHZCQ0dRNVQ3QURWN1Zpc1RLMWdlaDRqVWJBMmtOamprUzlrMHdjWVhpZVc3aDZ4MWhCQW5vamx0NGw1Rks2VjlmckNUR0ttUGdDUzNMX1hTajBuWHZseFJQN2JNM2d4bDRzNFVWVzBZY0lHY3lzbVE?oc=5",
@@ -981,16 +1001,6 @@
       "source": {
         "name": "Hoja de Ruta Digital",
         "url": "https://hojaderutadigital.mx"
-      }
-    },
-    {
-      "id": "b77a5d277861",
-      "title": "Contraloría alerta grietas, bombas malogradas y fallas en medicamentos en centros de salud de Marcavelica - Norte Sostenible",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeGt3eFd2WVJIc0FFVHBWUjhCbzdfMVRobEZyVnVWbnJENEtaOURDeklaMlo4NG5yOC1RcGVkaFpmUWVIYTMwUUpNUUtNRXNMRDQ4SkJuYjZhenYycWgyZXh5bHYyVlhkakRxX29xdmtBQ0M5SC1ZMHVKVDY4NE44SFpzX3U0MVJxdm1yTmNNSHBTZm1MUXM5ci1VVi1iSDJ4el9YcF9NeFMtdHZVdy00OWxBazN2WkVOblBZbDltT01QNEUtbzZ1RzkxUlNLZw?oc=5",
-      "published": "2026-12-18T13:34:42+00:00",
-      "source": {
-        "name": "Norte Sostenible",
-        "url": "https://nortesostenible.com"
       }
     }
   ]

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Galantamine. 9 indicaciones predichas."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Galantamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Neumonía, demencia y párkinson: causa de muerte más común](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVdWdDJLeEJrSVlHaFozSnNNamU3Q1VISXpiWFZwZzhUM2Q0NGhzOG1zdTBIZS02VFBNMTE4b3JEZDlBcURrNS1xSTZBY0d1YlVRc3JpSThBN1JEUEhRNGJ5ZmhRNXFjTGZnaFNObVh1QWNsamNvMnFNb0RPb3JQMWVUdHZnM3pjMWdvS2d3a0xGb21Ud0Z3bms1X3pacC1Pb3p4RWxpQVVmb0hTOHBGTEdvUThzQW0yUm1SWHJWd19vZ9IBxwFBVV95cUxOLWZNb1EwUU55RVcxZENJaG1ZbHlFQjVDVEl2RjREeUg2VGVhWWNtU3FDcVFZN2ZxbWp2a0JJYzNTdkV2dEFEZl9qUnBFUm13ZklXNE9STVU3dGZ2R3M4bzdFQ2NTd1E3N1JYaG45ZE5wM2FoZWMyd0d0M1habWtVdUFvWm9DbVNTVzBidjJKdHZ1cEJtcDNJeXR1WF9WMnRlTW1RWnJwcmtRVXlwZ1ZCdmZvci1hSGFwN1lObi0wVnZDSDdkTGhJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">demencia</span>
+
+<span class="news-basis">Relación: “demencia” → indicación original</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVdWdDJLeEJrSVlHaFozSnNNamU3Q1VISXpiWFZwZzhUM2Q0NGhzOG1zdTBIZS02VFBNMTE4b3JEZDlBcURrNS1xSTZBY0d1YlVRc3JpSThBN1JEUEhRNGJ5ZmhRNXFjTGZnaFNObVh1QWNsamNvMnFNb0RPb3JQMWVUdHZnM3pjMWdvS2d3a0xGb21Ud0Z3bms1X3pacC1Pb3p4RWxpQVVmb0hTOHBGTEdvUThzQW0yUm1SWHJWd19vZ9IBxwFBVV95cUxOLWZNb1EwUU55RVcxZENJaG1ZbHlFQjVDVEl2RjREeUg2VGVhWWNtU3FDcVFZN2ZxbWp2a0JJYzNTdkV2dEFEZl9qUnBFUm13ZklXNE9STVU3dGZ2R3M4bzdFQ2NTd1E3N1JYaG45ZE5wM2FoZWMyd0d0M1habWtVdUFvWm9DbVNTVzBidjJKdHZ1cEJtcDNJeXR1WF9WMnRlTW1RWnJwcmtRVXlwZ1ZCdmZvci1hSGFwN1lObi0wVnZDSDdkTGhJ?oc=5)
+
+---
 
 ### [Los nueve estudios científicos que han marcado 2026: del café contra la demencia a los antibióticos para evitar una operación de apendicitis - El Economista](https://news.google.com/rss/articles/CBMitwJBVV95cUxOeV9NYWFKSUIzamdkUjhfb1djZ1dHTnN6LXZEdzdHSTVJVTlJX29CSkVNM2piTGhBRE1EN3ltWWdmYUtDZ3hSc3JuV3J0X3hxU1lnVHhzQ3hFV2pSX0lDQmtuZ0MxcmljX19ZeGh0aW1HbnU3Y3JDVlI3RVFOclJORzZHZkR5Q3lpdFhLU0hDU0ZjNE54bUM3VVROMEdkY1dGWUlpbkNXdmxRT0FQV3I1cURrZ1c0bk9WS21nbFpTWkxuSi1XUUFVM1JWRDY3ak9DRmRkc3NySl9lMGdBNjlYU1ZVRmIzc3pEN3NLV202LUdycTZkV3g5S01mRFYxUlN1aEZfV2UwS0hfU1BtdGxlUFk3WENGckotTURGTmYxMy1kNDRrN2pKSzRZMTkwMTlLU2ZfU2pCb9IBogJBVV95cUxQRXVLVzJLTG1FQTVCa1VmMUhpellkbzludHlTZi1zM1RpOEN4M25oMmpzWXRnMDliS0NZRlRLUDlWR0hMbHJJWGF1SXNUNUlaSHNES3NvZUVXV1ZxUmZRWUQtUWxGSkRsY0Nab0x5elFUNmxvc0hVMkRFWlhqUEtTZFNVenlncHNmZ1M0V1kyd0tiSE8xa3BEZE1NZ2NPRVF1a05fdjVnZFhwWWRyY1hlVXpuTGVmRl9xeHdzYUR5NEFiTnBWQVRlY0dRdWdTdTJPMHlXSFVRanNSRS1iNHdoOVEzN19TM1VDeW1CcUk0OVNaSWZkR1NBVlNLaHJkbTE5YUlXdjJBYVd3eVhZd1cwRllxRDRPRjJBbk1jczFnV1AtQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procyclidine. 10 indicaciones predichas."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Procyclidine
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Procyclidine con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+---
 
 ### [Nueva EPS reporta más de 15,5 millones de unidades de medicamentos entregadas mediante el Plan de Choque nacional](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd3pXb0swZ1FicUtEdTFLc1hoT2F1cjQ3NlR6UDVySldQNmNwRl9qaDBhdlpIcUk2alo3aFB3UXZHSmgtMUtoQm5PNmxmU2RDOUY1b3k4UHVzWkwtTHE2dEQzZFRlMjFTbi05RnFyX05UMjhBaWthSml4U1ZNbjF1eVBDcy0yU2pzSEFHeTIxR052ZGdMWENHRFFfVHRFcThobTl2eTF3a21zWk90eTl3bnY5aF83WFFsam5DUTZBcDJCbEdNOXVLNFNMQzkzU1M4TnhkVDdLM0pvVjNRem50ZXFTNlFWQmtaNW5nelZrVmduUHJxbU440gH8AUFVX3lxTE5SYjRpQldLREFfN1YtUm1menpQUmdYVGtid05PdGR2ajUwVlNlRnNpbXZidkZkQV9HUU1Vd0xNQWlzU2hMVjczalpMU1doVndZcE1SeHFXVFg4TEE4dTZTZGZiZlRtOHpKd2JIc2tYcnFMZDR6WUZveEdoamF1WEFNdV90UnVZczZISnlaZGtaVEtjNTQ1RUREbzR3TklxMFM0dHdWQU5KM1FtNEtldjZyNHY5VW1aNVplNXN4azJUOFJFampuaEdPbldfRWQwQUtIYnpMQ3FCWWwzcmtJbTFxbW9hWFRSaGRsMDV3N1c5OU4tTE40dTlpbnNaRg?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [VIGO PLAN](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ1pUdmV
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
-
----
-
-### [A Laracha aprueba una comisión de seguimiento sobre el plan general por el biogás pese al rechazo vecinal por la exclusión ciudadana - La Opinión A Coruña](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWVF1ZXh4UmxhUUZqaktYcWFjMkpocUtfWV9HdHRfZnA5Y3JqZHNSOWhUaXk1eFdxbHk4RlFzNkxhMDlsRS1KVmFtRDlBWFBhTkpoRl83VzQtcVNaTW1nSWtwdHBOdWR0dERPRkJCdDFJWGdEQ0RmcHd4alQ3clBnUEt5eVJLRU9FNmw1S0tyaGRJNHBOZlB6SkVUR3RwUGw5aVF5cFBvbmVXWEJCWjh6cy1KcmJKN2FHUFdNM1kzcXBtOTBXeG5QSTZ3aVk3NExsaGfSAdcBQVVfeXFMTU16N2RXaXFTRjlxRHd6TVhIaEpkUXh0NGtJdXdNOUIxd3UzWGRkQ3JWUFZrQWR6LUd6MmxELUNlWkpqaExqZlFtZWVoOFNYZWZhSk9lazRXSHFTWkQ5MXB1VTdXUnNfSktoX3YtLW9YNXlBd255Y3NYOW5FR1o0V1dUQ0lhTFV3QzdONFN1R2RSSmRoY2JIZmNUUXoxNWRVVkRxeURDVjRtSHdxMk5RdlZjdkUxNDNWN0s0RWJudTlsUHFrSHE3OHdLNXRSRXhNMzhNcTNzZDg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [La Opinión A Coruña](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWVF1ZXh4UmxhUUZqaktYcWFjMkpocUtfWV9HdHRfZnA5Y3JqZHNSOWhUaXk1eFdxbHk4RlFzNkxhMDlsRS1KVmFtRDlBWFBhTkpoRl83VzQtcVNaTW1nSWtwdHBOdWR0dERPRkJCdDFJWGdEQ0RmcHd4alQ3clBnUEt5eVJLRU9FNmw1S0tyaGRJNHBOZlB6SkVUR3RwUGw5aVF5cFBvbmVXWEJCWjh6cy1KcmJKN2FHUFdNM1kzcXBtOTBXeG5QSTZ3aVk3NExsaGfSAdcBQVVfeXFMTU16N2RXaXFTRjlxRHd6TVhIaEpkUXh0NGtJdXdNOUIxd3UzWGRkQ3JWUFZrQWR6LUd6MmxELUNlWkpqaExqZlFtZWVoOFNYZWZhSk9lazRXSHFTWkQ5MXB1VTdXUnNfSktoX3YtLW9YNXlBd255Y3NYOW5FR1o0V1dUQ0lhTFV3QzdONFN1R2RSSmRoY2JIZmNUUXoxNWRVVkRxeURDVjRtSHdxMk5RdlZjdkUxNDNWN0s0RWJudTlsUHFrSHE3OHdLNXRSRXhNMzhNcTNzZDg?oc=5)
 
 ---
 
