@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 39 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 41 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>39 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>41 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (41)
 
 ### [¿Tienes diabetes en Panamá? Estos son los cuidados que debes tener durante las fiestas de fin de año - La Estrella de Panamá](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdGVrWGM2YlFoUjZkS19DaWRLek1QTUQyMjN6eXZlcE9wcHoxZVpwUEk3Y1puVjQwRkQ4cDNHRjdvVGk0bmR1enIyZFkxZ3pPbllDRmUtRk1YWHo4OWl3MjNDcXQwaDNwa1hwT3NfS0NDWnZ1bmo4THZDaFlrSVRPeW90eS1RQm5qSHNNa19UTEpVU2Y1V0VhbEUxSlplNnVCOWdOVkQ4Rlo3ZHF2eHBISXRjdGJjakJlaWo2b0UySC14SjlPU24yMEFtdWtzVmJ0UTFkWkRoRFVrTHM3dmlzU0NLMWhyV2ROazFYb1dPLWh0UdIB9wFBVV95cUxOYV9najJmZ1ptNHFlMDFETGNJN2lONFRBZHhUTVFoWlduS1FPVjJxQ0ltNE1MRWU3NjVIVGUyRTBBRy0wNkIxWTlJQjdYZTRiWkhGOVljeExnTVdCUjRUYWZJUGZIdVp1MWtBVDBqNWlUM2pZWmV6SnpXRngwdTNUTFBUZVJQT1pxeXpDQVBLYWhCVHJwajhTVGdOUXFpWVZxa0hkbC05bDUwUUFGQnVVTFNGZ2JwYWtjME1jc0RyNEZvT0VGR09YNEpEMWc1YXB5WWVrZkwzTVNmMXhwVE5yb096TGRocUZKMmtXUEM5SU1takh0T044?oc=5)
 
@@ -72,6 +72,14 @@ Fuente: [Panama 24 Horas](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPR
 
 ---
 
+### [FDA amplía el uso de Foundayo para tratar la diabetes tipo 2](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSTJmcF9kY003RGw3UTJsYktLdjhGTVIwNlpDODBhcGR6WElMejJLRjBBRWhpNi1iTWE2WXN3S1R0NklRazlJYnhNYXZBVnh4dHYtSm5JMjBkWmxuc0p6RVpCQ0dMdGE3dldqaTIyd1ZOQlpxcW1pdUR6YXo3ZEVyZmVJYmhmc3ZjcGl4eEU5bGdFWGwtTDNlT28wZjV4bnhpNDRv0gGXAUFVX3lxTE9lMS1yMzJnUkJDZEN3cGpXa1M1bGxiM0k0T0RWTVl6Z3hfcnRwWFRCc09UREtJbUMxamIzTFZzQUtzdV9yVFRMSTNPcnItMUlnSlJCSjFha0MxdF9VQzEyTXNTamZuT3dNdzM3QzNlXzFHUnRBcUJjRFFrd3lzcDRqVXNRSHJZeHFmbThaRlpBTHVsOWRyMG8?oc=5)
+
+2026-12-16
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSTJmcF9kY003RGw3UTJsYktLdjhGTVIwNlpDODBhcGR6WElMejJLRjBBRWhpNi1iTWE2WXN3S1R0NklRazlJYnhNYXZBVnh4dHYtSm5JMjBkWmxuc0p6RVpCQ0dMdGE3dldqaTIyd1ZOQlpxcW1pdUR6YXo3ZEVyZmVJYmhmc3ZjcGl4eEU5bGdFWGwtTDNlT28wZjV4bnhpNDRv0gGXAUFVX3lxTE9lMS1yMzJnUkJDZEN3cGpXa1M1bGxiM0k0T0RWTVl6Z3hfcnRwWFRCc09UREtJbUMxamIzTFZzQUtzdV9yVFRMSTNPcnItMUlnSlJCSjFha0MxdF9VQzEyTXNTamZuT3dNdzM3QzNlXzFHUnRBcUJjRFFrd3lzcDRqVXNRSHJZeHFmbThaRlpBTHVsOWRyMG8?oc=5)
+
+---
+
 ### [La FDA aprueba Foundayo contra la diabetes tipo 2: una 2ª opción oral de GLP-1](https://news.google.com/rss/articles/CBMiugFBVV95cUxPam5VUXo4Z2JjeENKb240eHFFcFNGSXFZc0o5aGtsWFFEN20yNmZudlE1bkxLNzBvTW9jbEhWTGFnTVpVUnRISWhHN2xvampPMHFQZkZSeXR3eWhoZ1hUaEhJVUdjWkpObE44ZHRWdFEzLWpFd1dweUFMcjNjTWRjd09pTEtGcGt6Vkp5ZHVLUGNlQ0hWNmpwMnBja01aTXROZnk4ZVkydlY2aVlNRUo0WnNtM1BsaGxUZ1HSAdQBQVVfeXFMUFFUVWlJeFZ3bTA5aTZadUtUNGF1RDdKODRKVnpMbjdORWowcU9pOE9HZ1FZTUFfRDgzS0pyMnR4S3BGelk5ZkI0YVZmSWtSaHZOcFBySHZ3RTJCVGtHQXlfdDY4OXVaQ1dSVEpldHl6TjF2MzNDZWVTNnMxSV9sajFJZ29hclRXOFpOZEEzNXk1R0VLRUV6Q0tWMW02NVpjTjRHdHU5cTRwWk8xdDFuR2FxYzA1dkYydUw4VUcxenR3OE5tNlRkQTNOeGs1UmdHaDhBWUY?oc=5)
 
 2026-12-15
@@ -93,6 +101,14 @@ Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxN
 2026-12-14
 
 Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1l4emlTVHktTU8zc2dqaGZVQUFPdzUweVN4dFBzQTVjNHBsSWlZdHFmSFk0YkVIT3pydW5qWWJDRlNXUXBaYWxBcWFmRjRTYVJvN3d4dEFUblhVSS16SlhuTjFnM1R5VGhoNFVaVXRGSVJObGpxYmVXQUNmZVFOcWY2UHA1Z1dKWEFXQXY0Qmg3VHNFQmh4bWNEYXk?oc=5)
+
+---
+
+### [FDA aprueba a Lilly pastilla de GLP-1 de 1 toma diaria para la diabetes - Su Médico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcURET0hoTWpLM2F6YXE1TGRTNkpOQ3NiOXRyemxYaGt3T2wwSmEybVBSaDhna1FCRkhZRnJKWkxIYTBjcG5uU1FiMDdBMmFCNE1nQVZuZzJRYUN4OGVIUnRHN2FQUUhDenEtT2VqWUVTY2dpQzhITWF3Y1M0ZTkwejc0UTlEdTRUTWd6aGh0Y1BZVndMS0wwQ2JkZ3NaTGxubG5aWkFPcHhaSFZYVkRjVkk4UlNTYVJxX2lmaHNqcU1TSXI1XzNPSmJtSHhQR0VqTWZLZDN3?oc=5)
+
+2026-12-14
+
+Fuente: [Su Médico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcURET0hoTWpLM2F6YXE1TGRTNkpOQ3NiOXRyemxYaGt3T2wwSmEybVBSaDhna1FCRkhZRnJKWkxIYTBjcG5uU1FiMDdBMmFCNE1nQVZuZzJRYUN4OGVIUnRHN2FQUUhDenEtT2VqWUVTY2dpQzhITWF3Y1M0ZTkwejc0UTlEdTRUTWd6aGh0Y1BZVndMS0wwQ2JkZ3NaTGxubG5aWkFPcHhaSFZYVkRjVkk4UlNTYVJxX2lmaHNqcU1TSXI1XzNPSmJtSHhQR0VqTWZLZDN3?oc=5)
 
 ---
 

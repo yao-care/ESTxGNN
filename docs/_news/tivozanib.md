@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tivozanib?">
-<strong>Tivozanib</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
+<strong>Tivozanib</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Tivozanib con las ú
 <p><a href="{{ '/drugs/tivozanib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
 
 ### [Tamaño, participación y crecimiento del mercado de diagnóstico de cáncer de riñón [2034] - Fortune Business Insights](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUtCNUE1REJqZk5mdVBpUGhjcDVjdzM1ZE9QWC1UYUNSLUZyRmNPSl9CQm9HeHJnZVA4LUZNQ3hzM2U0aFh1amlEekp2eE1fODFFR2l5b2FudG1sSWJQNVRfYUJRM0FJc0IzNGNmbm1UUVgtNS0ya2NUS0VvQi1uR3hOZlZSc3JWeVE?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Tivozanib con las ú
 <span class="news-basis">Relación: “cáncer de riñón” → indicación original</span>
 
 Fuente: [Fortune Business Insights](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUtCNUE1REJqZk5mdVBpUGhjcDVjdzM1ZE9QWC1UYUNSLUZyRmNPSl9CQm9HeHJnZVA4LUZNQ3hzM2U0aFh1amlEekp2eE1fODFFR2l5b2FudG1sSWJQNVRfYUJRM0FJc0IzNGNmbm1UUVgtNS0ya2NUS0VvQi1uR3hOZlZSc3JWeVE?oc=5)
+
+---
+
+### [Una joven de 17 años acudió al médico por tener sangre en la orina y se sorprendió al descubrir que padecía una forma rara de cáncer de riñón.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNXJPVTl6T0FpQzFVZ2pyc0QxcG9haUg5Mlp4ZFp4T2t2eHp4b3NrZ3VhMDJNeXgwQlBXUWY3N2kycXpnb1ptUjY1aFlZTXZqc0NNSVRFbHVoSjhOZTBTd21Ebl9tckhLQ0RnaWNZUGM0RVVHQm90bUJlRVhvNldnMXYzQnhYS3MzYk5UNVlxZU9ZT09PSTAyXzJMRlFCbGltQVoxS1pJbzI2ZlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de riñón</span>
+
+<span class="news-basis">Relación: “cáncer de riñón” → indicación original</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNXJPVTl6T0FpQzFVZ2pyc0QxcG9haUg5Mlp4ZFp4T2t2eHp4b3NrZ3VhMDJNeXgwQlBXUWY3N2kycXpnb1ptUjY1aFlZTXZqc0NNSVRFbHVoSjhOZTBTd21Ebl9tckhLQ0RnaWNZUGM0RVVHQm90bUJlRVhvNldnMXYzQnhYS3MzYk5UNVlxZU9ZT09PSTAyXzJMRlFCbGltQVoxS1pJbzI2ZlE?oc=5)
 
 ---
 

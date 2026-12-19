@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metamizole?">
-<strong>Metamizole</strong> tiene actualmente <strong>27 noticias</strong> y 9 indicaciones predichas.
+<strong>Metamizole</strong> tiene actualmente <strong>39 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,127 @@ Esta página combina las indicaciones predichas por IA para Metamizole con las �
 <p><a href="{{ '/drugs/metamizole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (39)
+
+### [Presentaron en Mar del Plata avances científicos para el tratamiento del Parkinson y la migraña - El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
+
+---
+
+### [Ni una gota de alcohol al volante: Guadalajara premia a una treintena de conductores por dar 0,0 en los controles de alcoholemia de la Policía Local](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [infoCLM](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
+
+---
+
+### [Cae colombiano por operar préstamos gota a gota en Xicotepec - Diario Cambio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWVEOTVlb2xXcXptZHRJVkpuc0VZM0cwQTk3amljaGx4WEVIRTVpQmVxblR5Si1UbndHQnFaSkE0Y1FDelMyZlQwS1J6Z3VuT01SRE0wZm1KTEx6NjJnTjJVZXk0TVBZTDZjeXAzU3dMaWptTExGZldIOThWUG9uWFNzOUNhb2p1VjhTdzg5ZEZRT0JPN3ZiQW1FVEIyUGkyR3JfcDZGVV9WenJN?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Diario Cambio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWVEOTVlb2xXcXptZHRJVkpuc0VZM0cwQTk3amljaGx4WEVIRTVpQmVxblR5Si1UbndHQnFaSkE0Y1FDelMyZlQwS1J6Z3VuT01SRE0wZm1KTEx6NjJnTjJVZXk0TVBZTDZjeXAzU3dMaWptTExGZldIOThWUG9uWFNzOUNhb2p1VjhTdzg5ZEZRT0JPN3ZiQW1FVEIyUGkyR3JfcDZGVV9WenJN?oc=5)
+
+---
+
+### [Gastronomía y talleres creativos en La Gota de Leche por Navidad - Cadena SER](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY21jUUEtSHRybVVEM2VTaWJ6clpjNDROQl9DS1JVWDd6VHVhT1RxeW9CMG9JVnNnV2FJV1hDeXlVSHlfMnFUU3VIM1hyQXhVUl9xRTFPc2pDUmY1elJMdTg3UVBCbzQ0MF9Zb1RRajQwWDhOOVlwdXZfMG91OWs3ZmNBcWxXbTNZNllCVWVILUxaVjdnMHk3dVZqMkk1bTh6bU13Njg4WEx1TDZsSVdNYTQzaUdvSjjSAcsBQVVfeXFMT0hVZjRXTEphOU4tQUQ0c0NQNFpOcDIxUTc4eDk3a0lhZVhOVmswMExuS21WaHlEaDFvcVhicWUwLVJyci1wRmVhTHNiOUxMNldXMWdGN1FiV0hQNjc4QV9paF9Ib1J2djNUbjVaMXRGWFRGbTZLc1NlVjVYUmY2WndndzRrZUhpbnlJd2xkSG95UW42OGhiTWtNNlFZRlJGcHFSamVaaWxPOGQ1bk1NcnFPODE1Wm5CQ3A0c3FRbFp4R2Y5enhKVFpaa00?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY21jUUEtSHRybVVEM2VTaWJ6clpjNDROQl9DS1JVWDd6VHVhT1RxeW9CMG9JVnNnV2FJV1hDeXlVSHlfMnFUU3VIM1hyQXhVUl9xRTFPc2pDUmY1elJMdTg3UVBCbzQ0MF9Zb1RRajQwWDhOOVlwdXZfMG91OWs3ZmNBcWxXbTNZNllCVWVILUxaVjdnMHk3dVZqMkk1bTh6bU13Njg4WEx1TDZsSVdNYTQzaUdvSjjSAcsBQVVfeXFMT0hVZjRXTEphOU4tQUQ0c0NQNFpOcDIxUTc4eDk3a0lhZVhOVmswMExuS21WaHlEaDFvcVhicWUwLVJyci1wRmVhTHNiOUxMNldXMWdGN1FiV0hQNjc4QV9paF9Ib1J2djNUbjVaMXRGWFRGbTZLc1NlVjVYUmY2WndndzRrZUhpbnlJd2xkSG95UW42OGhiTWtNNlFZRlJGcHFSamVaaWxPOGQ1bk1NcnFPODE1Wm5CQ3A0c3FRbFp4R2Y5enhKVFpaa00?oc=5)
+
+---
+
+### [Gota a gota - Crónica del Quindio](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZEZ2dmcwM19CUTdvSGVhd1BWQW1kZUNnQ3RqZWtpajl1eGM4bjZnQ3JYLVFwNy02THNzMTdYZktISVk2dWFCRW9VNnBtWnJKR3l5RGNtSGtYb3pUMUhjQWgtT0VpT213NS1hWA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Crónica del Quindio](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZEZ2dmcwM19CUTdvSGVhd1BWQW1kZUNnQ3RqZWtpajl1eGM4bjZnQ3JYLVFwNy02THNzMTdYZktISVk2dWFCRW9VNnBtWnJKR3l5RGNtSGtYb3pUMUhjQWgtT0VpT213NS1hWA?oc=5)
+
+---
+
+### [Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
+
+---
+
+### [El premio Gota d’Oli 2026 reconoce a la Fundación Esment - Ultima Hora](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWdfTjBnT010WGgzTVJEdmEtNE9jV1RVTVBGRmI3YmJkNDhPcU91c3ZYOXVzNFJZZkpUNUpOaTh4dnpkU2M2WUlTSFVyQmgtTnUxbEd4LWlRX1FsUUxsWHFUUTAtdWtUY0VyTlEzcWRJMHRURWdEak9Gai1Rd0M1ZlQ5TXF1ZGJmZWs3djEzNEhhUXV6Q3R3bjZRNnpndXBOeTJ6WEN1elNwRG05QmZJ0gGvAUFVX3lxTE93ZjZXdEVYZ0RVWVVCcXhmNDNFVkI2Rm5uRFNCaXFQeTM1WkFvRlBOakRfWmEzSjk5akRUVlY1QVRiZURLOHotSXBHQjJHbEpoSzZvWl9YTndGdWkzd1BaYzNBN3ZEUUdabGNmMXhkNVN6SnI2eEduZ1JxSmZEZXpBTjFuLU1hbk4zMjB1ZGtEN0ZmUVBacW81RnV6SWNZcmFzbHhsSkRaRXhRdmlEamM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWdfTjBnT010WGgzTVJEdmEtNE9jV1RVTVBGRmI3YmJkNDhPcU91c3ZYOXVzNFJZZkpUNUpOaTh4dnpkU2M2WUlTSFVyQmgtTnUxbEd4LWlRX1FsUUxsWHFUUTAtdWtUY0VyTlEzcWRJMHRURWdEak9Gai1Rd0M1ZlQ5TXF1ZGJmZWs3djEzNEhhUXV6Q3R3bjZRNnpndXBOeTJ6WEN1elNwRG05QmZJ0gGvAUFVX3lxTE93ZjZXdEVYZ0RVWVVCcXhmNDNFVkI2Rm5uRFNCaXFQeTM1WkFvRlBOakRfWmEzSjk5akRUVlY1QVRiZURLOHotSXBHQjJHbEpoSzZvWl9YTndGdWkzd1BaYzNBN3ZEUUdabGNmMXhkNVN6SnI2eEduZ1JxSmZEZXpBTjFuLU1hbk4zMjB1ZGtEN0ZmUVBacW81RnV6SWNZcmFzbHhsSkRaRXhRdmlEamM?oc=5)
+
+---
+
+### [Asobancaria presenta Ruta de Rebancarización para combatir el gota a gota - Chica Noticias](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xTXgyX1BmNm82QjY3YUQyaHZQbFh6NG91am95azQ1VldzLWx2WnZOSHVQYUZidlo1N29JZ01XbFBENHpIa3V6TzBpVFhVTDY4TVYzbHVZRF9tY3RSNV95OEFfMWVHMkFVTFp4dHNJYWE1QWpoR1JZVXUzcF9HRjA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Chica Noticias](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xTXgyX1BmNm82QjY3YUQyaHZQbFh6NG91am95azQ1VldzLWx2WnZOSHVQYUZidlo1N29JZ01XbFBENHpIa3V6TzBpVFhVTDY4TVYzbHVZRF9tY3RSNV95OEFfMWVHMkFVTFp4dHNJYWE1QWpoR1JZVXUzcF9HRjA?oc=5)
+
+---
+
+### [“Gota a gota” en Tarapoto: intentan secuestrar a hombre por no pagar deuda](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVfbXZERFI1QXJNbnVMQVNzRkFHUENFc05ZeGFhYzFIUlJNYlgtZjFFTTFkRzFkaUlUWi1aWVJqblM2Q1hQQmpfVE1xQmdHZHFqYTh0UGJkN3d0d3B1VzJieU1ONXBoUmhabTgtQkRfSWo4MDRsZ1NYcmRtSzBiS2NIcy1zakh2cWhYb3M0TkpNTTlPMTJLZFd2aV9wdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [ATV.pe](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVfbXZERFI1QXJNbnVMQVNzRkFHUENFc05ZeGFhYzFIUlJNYlgtZjFFTTFkRzFkaUlUWi1aWVJqblM2Q1hQQmpfVE1xQmdHZHFqYTh0UGJkN3d0d3B1VzJieU1ONXBoUmhabTgtQkRfSWo4MDRsZ1NYcmRtSzBiS2NIcy1zakh2cWhYb3M0TkpNTTlPMTJLZFd2aV9wdw?oc=5) · [ATV.pe](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUgxWVhYd1RZaWdjT3djaExPWkFzWjAwOWNVaFVjaldvd2g2bHZoVFNVYkw3U193UzF0MjVxNlZJQkZtajYxaHh2WEQzSEhwNjRYUXZwUWxuM2M2czVPblFxUUFHNjF4S2JDMEhvWGs?oc=5)
+
+---
+
+### [Las amistades peligrosas, la magia de Gota y los conciertos navideños toman los escenarios de Guadalajara](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2dfbGVicUVCblBOTkFIb0tXdzU5UUlzY1ZzekZ4ZXpWc1BlSnNPTTFrbXJBUDN1VmRnNWE2VVdTV1VIR1BodGJQeldTekJQbzh3NmdfLUtzcF9IdTJpa3dXMFpERmExMFI3T1hMOU9HQkQ3bXhSYTdkRm14WTNnMlZiNWtPMDNwaTB1X1pJWkhuX0kwLVBfY1N5OHZYZ1R5aS1mbHZCR1Z0WGRBWXZmWGZqOHNMc0E2REV2b0lseC1sa0QtcVRJZkxGOGR3OUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [CLMPress](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2dfbGVicUVCblBOTkFIb0tXdzU5UUlzY1ZzekZ4ZXpWc1BlSnNPTTFrbXJBUDN1VmRnNWE2VVdTV1VIR1BodGJQeldTekJQbzh3NmdfLUtzcF9IdTJpa3dXMFpERmExMFI3T1hMOU9HQkQ3bXhSYTdkRm14WTNnMlZiNWtPMDNwaTB1X1pJWkhuX0kwLVBfY1N5OHZYZ1R5aS1mbHZCR1Z0WGRBWXZmWGZqOHNMc0E2REV2b0lseC1sa0QtcVRJZkxGOGR3OUE?oc=5)
+
+---
+
+### [«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
+
+---
+
+### [Presentaron avances en el tratamiento del Parkinson y la migraña durante el 63º Congreso Argentino de Neurología en Mar del Plata - Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
+
+---
 
 ### [La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
 

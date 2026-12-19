@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 
 ## Noticias relacionadas (50)
 
+### [Presentaron en Mar del Plata avances científicos para el tratamiento del Parkinson y la migraña - El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
+
+---
+
+### [Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
+
+---
+
 ### [Cómo se manifiesta la fibromialgia en mujeres y cómo se trata - Medios AZ](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWV9hUndlekFwQkVieHJZM19YXy0zZ25hMEZYMHNLVHhab2R1MVdHZmExQ2w0c0tvWTJhTXZ4dmR4VDViUl9uQzBSLVdJOWtaSWstZV8wcTBFQktNSkpfOUxFemNGYzNPOGVRSUFyZ01sT05NNi1qQmNPaXVpSHB2RVRURnJBcDd2ZENyUG1yemRzWXREMUEwamhCdw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">fibromialgia</span>
@@ -74,6 +94,16 @@ Fuente: [Universidad de Jaén](https://news.google.com/rss/articles/CBMixwFBVV95
 
 ---
 
+### [«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
+
+---
+
 ### [Dolor de cabeza e hinchazón: ¿qué tienen que ver con la histamina? - La Tercera](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWJyRlM4ODJpcXdYcmNFODdUOWNWVHFVSk82NTRBZzBnN01KemhMVGdPc3JvcHFoS0ExTzhzODloMkc2b3E4ZFFoNE93TXVzS2N6X09GNm5yZGM0amlSX3Jyak81YkZuN2VFX0MwN2Z0TmZicW5ESTFXMC12ZnhnTGJrOVBpbWNxc1pjX1NrVGJCLWR6OW90N19pQnJ0Qi15VU1SXy1Ea9IByAFBVV95cUxQYjUtS1VDdDFIV3RBZ2syOWtUdURhU2llMlF2NmVnYjhwNHNiZXNwRFdQaElGMkFpMHFxX0hPLUdnX0NQQkptYTBBWVU0RlA2eTk4N3ZrWlV3cnJUM0tTdktZRmVQUS16bU13N2V1OHNHVE5OU0FXYWYyWllkejdkSXo1LUZfOGJiaE9lc0VZOERERmlWODBKOXlKcWJDbjdLX1NZa3NTbG9DYWdyS0d2V0V6ckpqQm1sdkVOZ04tQksxUHZFV0RXcA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">dolor de cabeza</span>
@@ -91,6 +121,16 @@ Fuente: [La Tercera](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWJyRl
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
+
+---
+
+### [Presentaron avances en el tratamiento del Parkinson y la migraña durante el 63º Congreso Argentino de Neurología en Mar del Plata - Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Fuente: [Diario Uno Santa Fe](https://news.google.com/rss/articles/CBMixAFBVV95c
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [Málaga Hoy](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVdPTWtfOEVYNG5SNlRMaVVGSk0xM0ladC1rbUFXVWo5ZEozRURFRWZ2SXMtaHU4OUV6TFV6VXVNMEpXVnhVb3hZTUh6VVN6ZW5BVWlTcWhKQ3hGU1pac1ZoYkR2SUxUa1ZYZ0t3VkhDQ1ZWZlp4NFM4QXh3Y1RhM1ZuWUxlV3ZFeUF4aDY5bnNhTWFxalFOazU0amJ3T3Ro0gGmAUFVX3lxTE5Zd2tzMzk2dHlOd183bkdZdjltaXpTV2NPZDBUNlY5UUtNUmZjY3Fwc2xzNmZuUjFYRm5CMkd2UjVCSVVMNF9FaWxuQklkWUJIUHJNQkVCZWw5N1F4dXpkbl94T05PSXdQeXd3Q3dmZG5Bc3NkSnFxWnpDcTl6MTl4TWVRbGdwbWFGQ0xvdFhJZUFPcXlzS2JleFBtc1JheFA3akw1dHc?oc=5)
-
----
-
-### [“No hay dolor de cabeza normal”: Por qué ir al neurólogo debería ser algo más frecuente - Montevideo Portal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUdRSjlWLUkzTk4yaEZLZ0VXb1BPeWdybVd4alNndDVBVkhyVnpoeTB4N1dlS29lZWk4cVpOS1BmRzhhZ2p3VktUejBzSUJXX2xwTU5kSWduM2tZWWJXTmVZSmxTYmxxLUxnOEtDSy04LXhLemZMTmo5bV80d3VYWHdNejFOcWdyck9XX2FINzBzLWNEMnNDNE8wakUxSTRyblRhTWtpa0lwUGNyR1hsa2JqTVhaMjRmemYtbDlsTGNabHpnUnhNOEpZZUFyRDFENmF0YXNzRdIB-wFBVV95cUxQbHdjT0VBclVOaVdfLVkyQzFfRDhHdy1iQkhMS2VramhRdlJJa1NOTW43YmZPWVF0UGF3VGthMkVpTWhIc05ILWQ5c0VfdDlXNEJjRlFGN25HTW9TYVg3SVBnRnhnalZoak9ieDIteEtST1B0ejd6bm5lWWxQT3FzTGJfYWJicUNZMEFXeW83NTBuanZ5Vl9YUVN5elVILXl1UzdzSGJkQW5xeENCa0JIY0hBNmhIamdOWWpCRXFKdjdIaFItc1p5UGJtYnpITzdHRkYzTjV2NWVpc2NGa0xyVXdMV0VhaUVDdmVBeVEtMDBYNFhBMjBrbXBKOA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUdRSjlWLUkzTk4yaEZLZ0VXb1BPeWdybVd4alNndDVBVkhyVnpoeTB4N1dlS29lZWk4cVpOS1BmRzhhZ2p3VktUejBzSUJXX2xwTU5kSWduM2tZWWJXTmVZSmxTYmxxLUxnOEtDSy04LXhLemZMTmo5bV80d3VYWHdNejFOcWdyck9XX2FINzBzLWNEMnNDNE8wakUxSTRyblRhTWtpa0lwUGNyR1hsa2JqTVhaMjRmemYtbDlsTGNabHpnUnhNOEpZZUFyRDFENmF0YXNzRdIB-wFBVV95cUxQbHdjT0VBclVOaVdfLVkyQzFfRDhHdy1iQkhMS2VramhRdlJJa1NOTW43YmZPWVF0UGF3VGthMkVpTWhIc05ILWQ5c0VfdDlXNEJjRlFGN25HTW9TYVg3SVBnRnhnalZoak9ieDIteEtST1B0ejd6bm5lWWxQT3FzTGJfYWJicUNZMEFXeW83NTBuanZ5Vl9YUVN5elVILXl1UzdzSGJkQW5xeENCa0JIY0hBNmhIamdOWWpCRXFKdjdIaFItc1p5UGJtYnpITzdHRkYzTjV2NWVpc2NGa0xyVXdMV0VhaUVDdmVBeVEtMDBYNFhBMjBrbXBKOA?oc=5)
-
----
-
-### [¡Dolor de cabeza para Bustos! Pieza clave de Universitario descartado para vital duelo ante Alianza Lima - Perú 21](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWExVUmEyZktLR0JOTU1MNDN1WUUzUm5EQ0RSbkE5S04wT2ZPOXhUVXF5V3hNRHVIZTBQRjBfdWtJcXF6cGZVUjVlaEhnQlpVU1BHOGExVkE0aC1PeUdjaWpDZGxyQXJEQ1hsb0Y2Y2NrMWc2RDQyVGEtcGtyblEtQVNGLTZtcHVTeUlmcTV2aVB2R0NyUVZWXzlYOU1Sb1hmaXdhcQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Perú 21](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWExVUmEyZktLR0JOTU1MNDN1WUUzUm5EQ0RSbkE5S04wT2ZPOXhUVXF5V3hNRHVIZTBQRjBfdWtJcXF6cGZVUjVlaEhnQlpVU1BHOGExVkE0aC1PeUdjaWpDZGxyQXJEQ1hsb0Y2Y2NrMWc2RDQyVGEtcGtyblEtQVNGLTZtcHVTeUlmcTV2aVB2R0NyUVZWXzlYOU1Sb1hmaXdhcQ?oc=5)
-
----
-
-### [Otro dolor de cabeza para Independiente: Cedrés intimó por deudas - TyC Sports](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWhIT1FkTXE3SHFIU2Nsc2ZFQ2htWXUyZ1ZFNG92d2xXZTc5S0hzVy1Ba0hhN19yR2lrVXlQX3pWUEhpNmJ4OTBmWUd4SDJqdHpJNHpxZ2hUMWw3SnpoS0MtcWNnR3JWeUtXbUNHbkprbjFsbV80WHlGMXhkcXZYN3BQQXYtMzVsQ3ZlS0hOTGxZWkNlcGtsTThSQ1cxSWlHbTh1NkdOd1o5YXJ5X0ZuUEhoQTFPdkFRM2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [TyC Sports](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWhIT1FkTXE3SHFIU2Nsc2ZFQ2htWXUyZ1ZFNG92d2xXZTc5S0hzVy1Ba0hhN19yR2lrVXlQX3pWUEhpNmJ4OTBmWUd4SDJqdHpJNHpxZ2hUMWw3SnpoS0MtcWNnR3JWeUtXbUNHbkprbjFsbV80WHlGMXhkcXZYN3BQQXYtMzVsQ3ZlS0hOTGxZWkNlcGtsTThSQ1cxSWlHbTh1NkdOd1o5YXJ5X0ZuUEhoQTFPdkFRM2c?oc=5)
-
----
-
-### [Los médicos del Hospital Bach Mai advierten sobre síntomas peligrosos de dolor de cabeza.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnB4MUlKcGtueF92RTFfY0hKVjNDNlROQTRsSnJkY0VHUktwSC1zV05kVUU5aDVTYUN2X2I1X3ZvamFFcXVxSTlnZkFzLWpROE02ZG9PeTBmN2VMSFQ3ZDB2UVFPWVJ3ZG8wWTZfSm43cGRxUGswa0szS1N5TXJCZHZsYUxQaDB5LWtwajhHSkU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnB4MUlKcGtueF92RTFfY0hKVjNDNlROQTRsSnJkY0VHUktwSC1zV05kVUU5aDVTYUN2X2I1X3ZvamFFcXVxSTlnZkFzLWpROE02ZG9PeTBmN2VMSFQ3ZDB2UVFPWVJ3ZG8wWTZfSm43cGRxUGswa0szS1N5TXJCZHZsYUxQaDB5LWtwajhHSkU?oc=5)
 
 ---
 

@@ -64,6 +64,16 @@ Fuente: [de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d
 
 ---
 
+### [El éxito de los 300 bidones solidarios contra el cáncer de María Gómez: "Tu vida se para y entras en un paréntesis"](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2xzWUh6aXNGaVdBQlA2blFadjJZbTF0aGp1b3hPRXlONzNneHVFaDBGRjBCbHhybVVQdUFwRFVfTV9tTTFVelJCSlVvaDBTemJCMDNiZTJUZ1RjWC1OeFVwTHRmWC1xdlhJTWhqRmZMZHNoMGZ3OWtnYkE5dm5hTXFaX1B0YnRtUTYzdXNSdlJfS2xVQTQ3Mk5YYk54X0tTcWZFblRfNHhPWnVlMTU5WllDWUdVRFE5VDluSFcwa1VqUmNMRXdhSFV5TE96ZE50?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2xzWUh6aXNGaVdBQlA2blFadjJZbTF0aGp1b3hPRXlONzNneHVFaDBGRjBCbHhybVVQdUFwRFVfTV9tTTFVelJCSlVvaDBTemJCMDNiZTJUZ1RjWC1OeFVwTHRmWC1xdlhJTWhqRmZMZHNoMGZ3OWtnYkE5dm5hTXFaX1B0YnRtUTYzdXNSdlJfS2xVQTQ3Mk5YYk54X0tTcWZFblRfNHhPWnVlMTU5WllDWUdVRFE5VDluSFcwa1VqUmNMRXdhSFV5TE96ZE50?oc=5)
+
+---
+
 ### ["Me puse a llorar... me puse a vomitar": Basurean a Scarleth Cárdenas en un negocio y no les importó que tuviera cáncer - La Hora](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaDg5b0JhdWxiLTYxQUk5VmNnRVdFT09mQkF3bXZtY2dHUDE2Q3V5LUYzdWtVd2x5aGRweE5zTjk4NEh4b29lY1U4OUpBZ09tc1lMQmVFVENjemZDN0Y5aG0tR2NEb0hTR1RUWE1BY0RscFpfd3g0Q0Uxa0pvYmljTnJfV2ZLZUJYdjZGZ1kwSDZwOVhwX0NqTW1YWlRXalIweHhnLVdVWnduRUxRdXAtZU5sd1hkbm1sLWlxTjdjUVJpM3VKSm92QWxwZnBYcjNrTW85SnBzSXpUc3k3WWpoQXBXX1NaMnphcTZVVw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span>
@@ -181,6 +191,16 @@ Fuente: [Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMTVU2UUx
 <span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
 
 Fuente: [Diario Futrono](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOalF5N1ExT2dDV0xGbU9EWXkwUkNMdk9xbks3NUdtZnVITHBkc2tSdE5QOHRJWU5HZHZrMTZxUXR4MEFCR3lIS1hyc1p4TTNPS3Y1Q0ZGb1NWZ1lsQl9OOE1XMHhiLVVTWHdxRU4zY011YkhjLUNPSWZha2Zwa1JISmxvMWJHUGFwYUZEOWVIdDRaRWxzYk9jaDMwRV9oNU9lU2ozSWRLYWplSVp4SEhCa09hZXlWZlRsb3NSRDV5SzVrYlBiaVBRQ1BSWXJnbWhoWFBoSDgyRjVxWUl1NVBF?oc=5)
+
+---
+
+### [Consiguen mejorar la capacidad de un anticuerpo utilizado contra el cáncer para reconocer y destruir células tumorales - El Periódico](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdS1kUmdoNjhRZ19NVXRhUVo3Z3RoVVN4X1k1elMyc21JckZKa1FhcjRZTjJMQzhzeVZ6ejF5am1pTHBqVGN5QnladC04cUhXbXNXV1hLUTUtcW5qa01rcDRCbURleW5Eb3ltLWwzWEFJSXNRNXBkbFhYTjhfNjhySENlRXJQYUZBbmNmQm11UlJORnVJeF9GdWVRVjA2Q0g5NVRZ0gGjAUFVX3lxTE5taXFXaThDekZhTEdYeWtkYnVvQUl6WkhNVEVGWFBzS2FtbTlPRUlYblhILWFxM1NDejNkYzM2SlJ0eWtSamFtOEJIVjR6M0I2VlJpUEZRcjhuN2FVOU9aRnRZZVhqejJFWGcxWTlSSE5LdUlTTm83cmNtTUdST2VydTgtX1NJUzk4a0lfc1N0UlNCNEdQamotYkZ3eDBRNkZfYmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdS1kUmdoNjhRZ19NVXRhUVo3Z3RoVVN4X1k1elMyc21JckZKa1FhcjRZTjJMQzhzeVZ6ejF5am1pTHBqVGN5QnladC04cUhXbXNXV1hLUTUtcW5qa01rcDRCbURleW5Eb3ltLWwzWEFJSXNRNXBkbFhYTjhfNjhySENlRXJQYUZBbmNmQm11UlJORnVJeF9GdWVRVjA2Q0g5NVRZ0gGjAUFVX3lxTE5taXFXaThDekZhTEdYeWtkYnVvQUl6WkhNVEVGWFBzS2FtbTlPRUlYblhILWFxM1NDejNkYzM2SlJ0eWtSamFtOEJIVjR6M0I2VlJpUEZRcjhuN2FVOU9aRnRZZVhqejJFWGcxWTlSSE5LdUlTTm83cmNtTUdST2VydTgtX1NJUzk4a0lfc1N0UlNCNEdQamotYkZ3eDBRNkZfYmc?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
 
 Fuente: [Net tv | Aire Fresco](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMmZBRXptaTRqeDR1enZ6SDRfcHB3cjZ0amY5UV9rWE1hOVlmX3NWb2drRkphVHkyMWR4Tm9kMTc0TkhXWFJDdXFLaUt0M0NhYURmamlfUFpNejdFdUswbHV6N256T2JSa1FoN0hrQXRLVHVJNGhpbWI1QTlpaGppenF3ejBobGpnTll5QkxJcGQ0YkQ1MzAtU0tRdmRGQVp6U3NKMUwzaHBZOThHVXIxeXBQbVJNbndrTVNjcW11cnJuTUhIMDYzbTIwMy1heVo1V0J2MGdZVFE3NFdNVXZwR1pwd2l0NHViVkU0eFNsRy0zTEE?oc=5)
-
----
-
-### [Moderna llega a subir un 13% tras el avance de su vacuna contra el cáncer de vejiga](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWG9fWUwxQWRCbDdQZW5aeXBmZ2oxajhid295SHFCMS03WUd2V0JWV1FnbFY0QXF5OVQwcEJmVU1YNl8wTHZ1YXAzSEYtT0swNGhycHlZWlhXckN1YndsTWxqMTVSTk81WUVLUTJQSU43cEVsUTZFSjhiNUFTTnlGaGN6d1R2Vk5GR3Blc0V2VFFZUi1CX1BheElpYVFfVTBpNkZILV9zVmlvczNSUXg3S3NaTVl0LU9zNHUySmNWMHFwUVVHdFJHZFNHMC1ONXQ1RFJEWGo5OTlCTjR2V3NCbng1SEVhSXFlRmJyc3RiaU1JbEsw0gH6AUFVX3lxTE95OXVvWXhHQlFLV1paUFRGMU1kZTNrOWZOYXFVcEY3TFBzRmpldklRM3F5VmxBbDliQmVKcUV1TWJjYmlCMlI5MUs2bE1mc3dLS0Z5RGdMcjdQYlNSMzdPU1o3czdzV1d2U2tZOWxGdS1ULWFCN0doSDBEMGctNWF1R3FwTldPaTFZNGVnYTU4M0tBUkVIZHJuVW8yVkd0Rk10ZUY3a0pseXFiTHRXeXMwWkRLdUNlc2FaQVJoUXdHWGF0WVIwSVc3RlVtb2tiTkEtVS02SjFKMHdsa3JRUHI3aExQa2I5RUxNZTAzbWVtbFBWLW5adnFBNlE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fuente: [Bolsamania](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWG9fWUwxQWRCbDdQZW5aeXBmZ2oxajhid295SHFCMS03WUd2V0JWV1FnbFY0QXF5OVQwcEJmVU1YNl8wTHZ1YXAzSEYtT0swNGhycHlZWlhXckN1YndsTWxqMTVSTk81WUVLUTJQSU43cEVsUTZFSjhiNUFTTnlGaGN6d1R2Vk5GR3Blc0V2VFFZUi1CX1BheElpYVFfVTBpNkZILV9zVmlvczNSUXg3S3NaTVl0LU9zNHUySmNWMHFwUVVHdFJHZFNHMC1ONXQ1RFJEWGo5OTlCTjR2V3NCbng1SEVhSXFlRmJyc3RiaU1JbEsw0gH6AUFVX3lxTE95OXVvWXhHQlFLV1paUFRGMU1kZTNrOWZOYXFVcEY3TFBzRmpldklRM3F5VmxBbDliQmVKcUV1TWJjYmlCMlI5MUs2bE1mc3dLS0Z5RGdMcjdQYlNSMzdPU1o3czdzV1d2U2tZOWxGdS1ULWFCN0doSDBEMGctNWF1R3FwTldPaTFZNGVnYTU4M0tBUkVIZHJuVW8yVkd0Rk10ZUY3a0pseXFiTHRXeXMwWkRLdUNlc2FaQVJoUXdHWGF0WVIwSVc3RlVtb2tiTkEtVS02SjFKMHdsa3JRUHI3aExQa2I5RUxNZTAzbWVtbFBWLW5adnFBNlE?oc=5)
-
----
-
-### [Jefferies reitera su valoración de Moderna en medio de actualización del ensayo contra el cáncer de vejiga - Investing.com España](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaGtUZVhya0hSLWhXNWtkTTloYld2dlhiSEpsZG1IY0RsZU1IMVFEcEoybDdSamRxNGh3T1A0bWpFTWdHQzBpYWdJRjZnenpVRGw5bWdEaXlGU3BSSGwxVnNLWHNnRVo0V19fajlhS2w1cGVfNTVKc3Vyc2dTVVlZQXEwdzRleEZKTkVYTkhvSmNqaWNHWlAxUFlNUGZSZHBiS2tMRTVzT1lXSFk5SWVmTVAyNW1oZlJkZzdZRHNlb2R3enl2S2pXc0loWGFzanVWQ1NJdU5VZzNieDB3d3JDSm1ySGZVTFlhYUhHSkpWSktXREVRUFhuag?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaGtUZVhya0hSLWhXNWtkTTloYld2dlhiSEpsZG1IY0RsZU1IMVFEcEoybDdSamRxNGh3T1A0bWpFTWdHQzBpYWdJRjZnenpVRGw5bWdEaXlGU3BSSGwxVnNLWHNnRVo0V19fajlhS2w1cGVfNTVKc3Vyc2dTVVlZQXEwdzRleEZKTkVYTkhvSmNqaWNHWlAxUFlNUGZSZHBiS2tMRTVzT1lXSFk5SWVmTVAyNW1oZlJkZzdZRHNlb2R3enl2S2pXc0loWGFzanVWQ1NJdU5VZzNieDB3d3JDSm1ySGZVTFlhYUhHSkpWSktXREVRUFhuag?oc=5)
 
 ---
 

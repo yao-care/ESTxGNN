@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bosentan?">
-<strong>Bosentan</strong> tiene actualmente <strong>37 noticias</strong> y 8 indicaciones predichas.
+<strong>Bosentan</strong> tiene actualmente <strong>45 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Esta página combina las indicaciones predichas por IA para Bosentan con las úl
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (37)
+## Noticias relacionadas (45)
+
+### [Ni una gota de alcohol al volante: Guadalajara premia a una treintena de conductores por dar 0,0 en los controles de alcoholemia de la Policía Local](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [infoCLM](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
+
+---
+
+### [Cae colombiano por operar préstamos gota a gota en Xicotepec - Diario Cambio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWVEOTVlb2xXcXptZHRJVkpuc0VZM0cwQTk3amljaGx4WEVIRTVpQmVxblR5Si1UbndHQnFaSkE0Y1FDelMyZlQwS1J6Z3VuT01SRE0wZm1KTEx6NjJnTjJVZXk0TVBZTDZjeXAzU3dMaWptTExGZldIOThWUG9uWFNzOUNhb2p1VjhTdzg5ZEZRT0JPN3ZiQW1FVEIyUGkyR3JfcDZGVV9WenJN?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Diario Cambio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWVEOTVlb2xXcXptZHRJVkpuc0VZM0cwQTk3amljaGx4WEVIRTVpQmVxblR5Si1UbndHQnFaSkE0Y1FDelMyZlQwS1J6Z3VuT01SRE0wZm1KTEx6NjJnTjJVZXk0TVBZTDZjeXAzU3dMaWptTExGZldIOThWUG9uWFNzOUNhb2p1VjhTdzg5ZEZRT0JPN3ZiQW1FVEIyUGkyR3JfcDZGVV9WenJN?oc=5)
+
+---
+
+### [Gastronomía y talleres creativos en La Gota de Leche por Navidad - Cadena SER](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY21jUUEtSHRybVVEM2VTaWJ6clpjNDROQl9DS1JVWDd6VHVhT1RxeW9CMG9JVnNnV2FJV1hDeXlVSHlfMnFUU3VIM1hyQXhVUl9xRTFPc2pDUmY1elJMdTg3UVBCbzQ0MF9Zb1RRajQwWDhOOVlwdXZfMG91OWs3ZmNBcWxXbTNZNllCVWVILUxaVjdnMHk3dVZqMkk1bTh6bU13Njg4WEx1TDZsSVdNYTQzaUdvSjjSAcsBQVVfeXFMT0hVZjRXTEphOU4tQUQ0c0NQNFpOcDIxUTc4eDk3a0lhZVhOVmswMExuS21WaHlEaDFvcVhicWUwLVJyci1wRmVhTHNiOUxMNldXMWdGN1FiV0hQNjc4QV9paF9Ib1J2djNUbjVaMXRGWFRGbTZLc1NlVjVYUmY2WndndzRrZUhpbnlJd2xkSG95UW42OGhiTWtNNlFZRlJGcHFSamVaaWxPOGQ1bk1NcnFPODE1Wm5CQ3A0c3FRbFp4R2Y5enhKVFpaa00?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY21jUUEtSHRybVVEM2VTaWJ6clpjNDROQl9DS1JVWDd6VHVhT1RxeW9CMG9JVnNnV2FJV1hDeXlVSHlfMnFUU3VIM1hyQXhVUl9xRTFPc2pDUmY1elJMdTg3UVBCbzQ0MF9Zb1RRajQwWDhOOVlwdXZfMG91OWs3ZmNBcWxXbTNZNllCVWVILUxaVjdnMHk3dVZqMkk1bTh6bU13Njg4WEx1TDZsSVdNYTQzaUdvSjjSAcsBQVVfeXFMT0hVZjRXTEphOU4tQUQ0c0NQNFpOcDIxUTc4eDk3a0lhZVhOVmswMExuS21WaHlEaDFvcVhicWUwLVJyci1wRmVhTHNiOUxMNldXMWdGN1FiV0hQNjc4QV9paF9Ib1J2djNUbjVaMXRGWFRGbTZLc1NlVjVYUmY2WndndzRrZUhpbnlJd2xkSG95UW42OGhiTWtNNlFZRlJGcHFSamVaaWxPOGQ1bk1NcnFPODE1Wm5CQ3A0c3FRbFp4R2Y5enhKVFpaa00?oc=5)
+
+---
 
 ### [Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2xkYjh1U0FxRFhrV0YtUWJXRFJ2SFhSMVBnS1ZaZGdnZnRGOTExNUVyRV9xSkctU0I3bjlBTEtBZERrTUlqREIwSnpvVS1KN19KZlpyN09sck9kWVJLY05YOGQ2czI5dzZrRFJLUV9MTjBSNWRtS0ptWE90RnNHa1JoLTlnWGdZUmt2bERTM0p5WVo1MVhFVUYtVWtQdDB6NmRSMnhPT0tCTFNqQ1U4RkthaEhEVjlTdFdETjJsTVI3cWVVMXM4V05RYU9zWDNNZjdvLWJhQkRVdDlIVWVqS0NlamJmQ1ZzaWdjbE1DZ25MS3hGRVRudXpFQTNTTmFMMUt0eTN1d195bEowYVRaWFA5Z9IBmAJBVV95cUxQTGZVaDB2bTVWMmd3Y083b3c2ckdjc2dkZTFTVUZhdjltZm5vUmtfdW8zWHpCNFNhSzR0UWg5aFRCLWVZSXNxOUhYZzNQU0drdG9aR2J6T29VTE9CT19IMUk2QXY1X2JJMi01b2hLUUhIRkRiZmZqZDJNNk1KYmxGaVBoZ2MzbjhJd3lNUS0zZ3Uwel9lM0tvemM0OFo4T2F3c3VTQzIyQlg4em9oNWZxdXNlcTNtTlZ3bGFXcHRVc2dKSTI3NGJoSUdSdUlFLWlfdnU1MHItZXVCSFpyUnR1RFhGQVZ4ZkFPZS1oTDhPSFhSQzZiQWdNYkwtSjVYTEFqSHFjRWJ2WXk3SlM5ZVlYWDhkNlF4MG5a?oc=5)
 
@@ -49,6 +79,56 @@ Esta página combina las indicaciones predichas por IA para Bosentan con las úl
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2xkYjh1U0FxRFhrV0YtUWJXRFJ2SFhSMVBnS1ZaZGdnZnRGOTExNUVyRV9xSkctU0I3bjlBTEtBZERrTUlqREIwSnpvVS1KN19KZlpyN09sck9kWVJLY05YOGQ2czI5dzZrRFJLUV9MTjBSNWRtS0ptWE90RnNHa1JoLTlnWGdZUmt2bERTM0p5WVo1MVhFVUYtVWtQdDB6NmRSMnhPT0tCTFNqQ1U4RkthaEhEVjlTdFdETjJsTVI3cWVVMXM4V05RYU9zWDNNZjdvLWJhQkRVdDlIVWVqS0NlamJmQ1ZzaWdjbE1DZ25MS3hGRVRudXpFQTNTTmFMMUt0eTN1d195bEowYVRaWFA5Z9IBmAJBVV95cUxQTGZVaDB2bTVWMmd3Y083b3c2ckdjc2dkZTFTVUZhdjltZm5vUmtfdW8zWHpCNFNhSzR0UWg5aFRCLWVZSXNxOUhYZzNQU0drdG9aR2J6T29VTE9CT19IMUk2QXY1X2JJMi01b2hLUUhIRkRiZmZqZDJNNk1KYmxGaVBoZ2MzbjhJd3lNUS0zZ3Uwel9lM0tvemM0OFo4T2F3c3VTQzIyQlg4em9oNWZxdXNlcTNtTlZ3bGFXcHRVc2dKSTI3NGJoSUdSdUlFLWlfdnU1MHItZXVCSFpyUnR1RFhGQVZ4ZkFPZS1oTDhPSFhSQzZiQWdNYkwtSjVYTEFqSHFjRWJ2WXk3SlM5ZVlYWDhkNlF4MG5a?oc=5)
+
+---
+
+### [Gota a gota - Crónica del Quindio](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZEZ2dmcwM19CUTdvSGVhd1BWQW1kZUNnQ3RqZWtpajl1eGM4bjZnQ3JYLVFwNy02THNzMTdYZktISVk2dWFCRW9VNnBtWnJKR3l5RGNtSGtYb3pUMUhjQWgtT0VpT213NS1hWA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Crónica del Quindio](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZEZ2dmcwM19CUTdvSGVhd1BWQW1kZUNnQ3RqZWtpajl1eGM4bjZnQ3JYLVFwNy02THNzMTdYZktISVk2dWFCRW9VNnBtWnJKR3l5RGNtSGtYb3pUMUhjQWgtT0VpT213NS1hWA?oc=5)
+
+---
+
+### [El premio Gota d’Oli 2026 reconoce a la Fundación Esment - Ultima Hora](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWdfTjBnT010WGgzTVJEdmEtNE9jV1RVTVBGRmI3YmJkNDhPcU91c3ZYOXVzNFJZZkpUNUpOaTh4dnpkU2M2WUlTSFVyQmgtTnUxbEd4LWlRX1FsUUxsWHFUUTAtdWtUY0VyTlEzcWRJMHRURWdEak9Gai1Rd0M1ZlQ5TXF1ZGJmZWs3djEzNEhhUXV6Q3R3bjZRNnpndXBOeTJ6WEN1elNwRG05QmZJ0gGvAUFVX3lxTE93ZjZXdEVYZ0RVWVVCcXhmNDNFVkI2Rm5uRFNCaXFQeTM1WkFvRlBOakRfWmEzSjk5akRUVlY1QVRiZURLOHotSXBHQjJHbEpoSzZvWl9YTndGdWkzd1BaYzNBN3ZEUUdabGNmMXhkNVN6SnI2eEduZ1JxSmZEZXpBTjFuLU1hbk4zMjB1ZGtEN0ZmUVBacW81RnV6SWNZcmFzbHhsSkRaRXhRdmlEamM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWdfTjBnT010WGgzTVJEdmEtNE9jV1RVTVBGRmI3YmJkNDhPcU91c3ZYOXVzNFJZZkpUNUpOaTh4dnpkU2M2WUlTSFVyQmgtTnUxbEd4LWlRX1FsUUxsWHFUUTAtdWtUY0VyTlEzcWRJMHRURWdEak9Gai1Rd0M1ZlQ5TXF1ZGJmZWs3djEzNEhhUXV6Q3R3bjZRNnpndXBOeTJ6WEN1elNwRG05QmZJ0gGvAUFVX3lxTE93ZjZXdEVYZ0RVWVVCcXhmNDNFVkI2Rm5uRFNCaXFQeTM1WkFvRlBOakRfWmEzSjk5akRUVlY1QVRiZURLOHotSXBHQjJHbEpoSzZvWl9YTndGdWkzd1BaYzNBN3ZEUUdabGNmMXhkNVN6SnI2eEduZ1JxSmZEZXpBTjFuLU1hbk4zMjB1ZGtEN0ZmUVBacW81RnV6SWNZcmFzbHhsSkRaRXhRdmlEamM?oc=5)
+
+---
+
+### [Asobancaria presenta Ruta de Rebancarización para combatir el gota a gota - Chica Noticias](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xTXgyX1BmNm82QjY3YUQyaHZQbFh6NG91am95azQ1VldzLWx2WnZOSHVQYUZidlo1N29JZ01XbFBENHpIa3V6TzBpVFhVTDY4TVYzbHVZRF9tY3RSNV95OEFfMWVHMkFVTFp4dHNJYWE1QWpoR1JZVXUzcF9HRjA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Chica Noticias](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xTXgyX1BmNm82QjY3YUQyaHZQbFh6NG91am95azQ1VldzLWx2WnZOSHVQYUZidlo1N29JZ01XbFBENHpIa3V6TzBpVFhVTDY4TVYzbHVZRF9tY3RSNV95OEFfMWVHMkFVTFp4dHNJYWE1QWpoR1JZVXUzcF9HRjA?oc=5)
+
+---
+
+### [“Gota a gota” en Tarapoto: intentan secuestrar a hombre por no pagar deuda](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVfbXZERFI1QXJNbnVMQVNzRkFHUENFc05ZeGFhYzFIUlJNYlgtZjFFTTFkRzFkaUlUWi1aWVJqblM2Q1hQQmpfVE1xQmdHZHFqYTh0UGJkN3d0d3B1VzJieU1ONXBoUmhabTgtQkRfSWo4MDRsZ1NYcmRtSzBiS2NIcy1zakh2cWhYb3M0TkpNTTlPMTJLZFd2aV9wdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [ATV.pe](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVfbXZERFI1QXJNbnVMQVNzRkFHUENFc05ZeGFhYzFIUlJNYlgtZjFFTTFkRzFkaUlUWi1aWVJqblM2Q1hQQmpfVE1xQmdHZHFqYTh0UGJkN3d0d3B1VzJieU1ONXBoUmhabTgtQkRfSWo4MDRsZ1NYcmRtSzBiS2NIcy1zakh2cWhYb3M0TkpNTTlPMTJLZFd2aV9wdw?oc=5) · [ATV.pe](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUgxWVhYd1RZaWdjT3djaExPWkFzWjAwOWNVaFVjaldvd2g2bHZoVFNVYkw3U193UzF0MjVxNlZJQkZtajYxaHh2WEQzSEhwNjRYUXZwUWxuM2M2czVPblFxUUFHNjF4S2JDMEhvWGs?oc=5)
+
+---
+
+### [Las amistades peligrosas, la magia de Gota y los conciertos navideños toman los escenarios de Guadalajara](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2dfbGVicUVCblBOTkFIb0tXdzU5UUlzY1ZzekZ4ZXpWc1BlSnNPTTFrbXJBUDN1VmRnNWE2VVdTV1VIR1BodGJQeldTekJQbzh3NmdfLUtzcF9IdTJpa3dXMFpERmExMFI3T1hMOU9HQkQ3bXhSYTdkRm14WTNnMlZiNWtPMDNwaTB1X1pJWkhuX0kwLVBfY1N5OHZYZ1R5aS1mbHZCR1Z0WGRBWXZmWGZqOHNMc0E2REV2b0lseC1sa0QtcVRJZkxGOGR3OUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [CLMPress](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2dfbGVicUVCblBOTkFIb0tXdzU5UUlzY1ZzekZ4ZXpWc1BlSnNPTTFrbXJBUDN1VmRnNWE2VVdTV1VIR1BodGJQeldTekJQbzh3NmdfLUtzcF9IdTJpa3dXMFpERmExMFI3T1hMOU9HQkQ3bXhSYTdkRm14WTNnMlZiNWtPMDNwaTB1X1pJWkhuX0kwLVBfY1N5OHZYZ1R5aS1mbHZCR1Z0WGRBWXZmWGZqOHNMc0E2REV2b0lseC1sa0QtcVRJZkxGOGR3OUE?oc=5)
 
 ---
 

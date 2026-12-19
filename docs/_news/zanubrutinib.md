@@ -90,6 +90,16 @@ Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZG1XSkN
 
 ---
 
+### [Cansancio, fiebre y sangrados son señales de alerta de leucemia mieloide aguda - La Nación](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnF1aC1hSFZZUkJieVJMdjlTbEZkVFMtQk9tZzFOUTh6WmtXLXlOaGY3VUVVVTN3YlN3Uzl1SnhRRUpmUTZNR2Q3d3E1Z3AzUU00ZEo0RlFiR2k3YjJpUE9HSVBHMDNEYzNTb0ota0xPaFNMNEx1d2lnQ2hyVkVvY05tT3lRSUYyN0lSQjRINjhTZlgzb1Q5NkRXUDVkMWJJQ3FFOWFXbl95VlpqQ1JlNy1EaEpCZkEzTF9wSWpYNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnF1aC1hSFZZUkJieVJMdjlTbEZkVFMtQk9tZzFOUTh6WmtXLXlOaGY3VUVVVTN3YlN3Uzl1SnhRRUpmUTZNR2Q3d3E1Z3AzUU00ZEo0RlFiR2k3YjJpUE9HSVBHMDNEYzNTb0ota0xPaFNMNEx1d2lnQ2hyVkVvY05tT3lRSUYyN0lSQjRINjhTZlgzb1Q5NkRXUDVkMWJJQ3FFOWFXbl95VlpqQ1JlNy1EaEpCZkEzTF9wSWpYNA?oc=5)
+
+---
+
 ### [Un estudio logró reconstruir cómo la leucemia mieloide aguda se desarrolla durante décadas](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeW8zWF83aDFLNUp3WHdIenYwQVppUllqQVRUUEF6a2NLRmhSSGtqcWNvWmV5Zml0WUd2UDlXUnk2N2oyV1g1cFNDd3hGdzVCSjdEaFVfZXF1NC1oa2NxUlJoZ2FHVGUzbExSLTBkb29kRDVhMEMyRGZUOC1FVGhPSWQ3QW5hcktlTFhacEdqZ2Q0TlRSSTRjOEZ5OXY2WmlBZXAwY2tWa0ZOTC1JQk01akZBQ2FyOWM5RGxiekhmQjRtWEpnS3BocTdza1ctRlQ2c1JYRXFia9IB8gFBVV95cUxQVEhiYVNLRlZQRnljb1VMVk02SG5SOEVFeGY0RTViRGoyT2VhR2FWSUszX2pFSzRrZkpfSERjR2RPT0hXX2VkdndVN1dwTTQ3UkZ0UE1PVWctbVRyd283Tl9pYnRuazZpVFdUZ1VGZXRVOE5EUkZGUlFSaDU5bDVtRUNPNUo1QUUteDJoMWtYaG9DcU9XLUpaZVFIZkV3b19uUDF4YkV4UnBYX3dLV1lsX2Zad2VZVTQ0dElyM1kwVzlIc1NzMVJUajQtcDdENVp0RXNxcUhDTGVzSUFpdE54OG1RNVgwNGhhbE5RLTgwMUxhdw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">Leucemia mieloide</span>
@@ -97,16 +107,6 @@ Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZG1XSkN
 <span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeW8zWF83aDFLNUp3WHdIenYwQVppUllqQVRUUEF6a2NLRmhSSGtqcWNvWmV5Zml0WUd2UDlXUnk2N2oyV1g1cFNDd3hGdzVCSjdEaFVfZXF1NC1oa2NxUlJoZ2FHVGUzbExSLTBkb29kRDVhMEMyRGZUOC1FVGhPSWQ3QW5hcktlTFhacEdqZ2Q0TlRSSTRjOEZ5OXY2WmlBZXAwY2tWa0ZOTC1JQk01akZBQ2FyOWM5RGxiekhmQjRtWEpnS3BocTdza1ctRlQ2c1JYRXFia9IB8gFBVV95cUxQVEhiYVNLRlZQRnljb1VMVk02SG5SOEVFeGY0RTViRGoyT2VhR2FWSUszX2pFSzRrZkpfSERjR2RPT0hXX2VkdndVN1dwTTQ3UkZ0UE1PVWctbVRyd283Tl9pYnRuazZpVFdUZ1VGZXRVOE5EUkZGUlFSaDU5bDVtRUNPNUo1QUUteDJoMWtYaG9DcU9XLUpaZVFIZkV3b19uUDF4YkV4UnBYX3dLV1lsX2Zad2VZVTQ0dElyM1kwVzlIc1NzMVJUajQtcDdENVp0RXNxcUhDTGVzSUFpdE54OG1RNVgwNGhhbE5RLTgwMUxhdw?oc=5)
-
----
-
-### [Cansancio, fiebre y sangrados son señales de alerta de leucemia mieloide aguda - La Nación](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnF1aC1hSFZZUkJieVJMdjlTbEZkVFMtQk9tZzFOUTh6WmtXLXlOaGY3VUVVVTN3YlN3Uzl1SnhRRUpmUTZNR2Q3d3E1Z3AzUU00ZEo0RlFiR2k3YjJpUE9HSVBHMDNEYzNTb0ota0xPaFNMNEx1d2lnQ2hyVkVvY05tT3lRSUYyN0lSQjRINjhTZlgzb1Q5NkRXUDVkMWJJQ3FFOWFXbl95VlpqQ1JlNy1EaEpCZkEzTF9wSWpYNA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Leucemia mieloide</span>
-
-<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
-
-Fuente: [La Nación](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnF1aC1hSFZZUkJieVJMdjlTbEZkVFMtQk9tZzFOUTh6WmtXLXlOaGY3VUVVVTN3YlN3Uzl1SnhRRUpmUTZNR2Q3d3E1Z3AzUU00ZEo0RlFiR2k3YjJpUE9HSVBHMDNEYzNTb0ota0xPaFNMNEx1d2lnQ2hyVkVvY05tT3lRSUYyN0lSQjRINjhTZlgzb1Q5NkRXUDVkMWJJQ3FFOWFXbl95VlpqQ1JlNy1EaEpCZkEzTF9wSWpYNA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Linfoma de células del manto (mantle cell lymphoma). 5 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre Linfoma de células del manto (mantle cell lymphoma). 6 noticias, 3 medicamentos relacionados."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Linfoma de células del manto (mantle cell lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Linfoma de células del manto (mantle cell lymphoma)?">
-<strong>Linfoma de células del manto (mantle cell lymphoma)</strong> tiene actualmente <strong>5 noticias</strong> y 3 medicamentos relacionados.
+<strong>Linfoma de células del manto (mantle cell lymphoma)</strong> tiene actualmente <strong>6 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Esta página reúne las últimas noticias de salud sobre «Linfoma de células d
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
 
 ### [Zanubrutinib y rituximab reducen un 43% el riesgo de progresión o muerte en linfoma de células del manto - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenFjZUlBTHRGakRUa0R3dGwwWEZxbEt1MXRuUmhpRUx2MmthUmltVTNFejVQdVAxVDlyS2swdjNxR1ZjZWgxVnhpRnpSTE9RbVNkZmZvd3RCQXZUbGxzY2lDSVlZTi1UMkhCUVV0LVVyNGFKV2ZaZ1B6dDJqNW9mQXNxSHowZTk3WXVxQzNBTmVmU3EwU0ZaeHBjTWJfVURETnFEVUJqNEJsTkNjNVFmeW01NzA1NDhWaFpSTm9nQTDSAbsBQVVfeXFMUEMwSU9pQVpqTW1xRjloWGQxaWJXTl9uSTk0NWg4d2tLeDB5aUJDTGpicFRsQ0ZfLUJFemFFQnVRaDh0N3c2LTgwMUJ4Q29LMHhPbXNYUTYzZG4xWlBJVjdyNXZLLV93ZTR0bnhJUnRwLTFtZFBBcks3UnlzZzZpNHFka1hFODJUWFp3MWw1ZUlHVXY5cnBTbTBpOUxlV2laSEdydWplR2p6MXhSUWpoT3d0cHlvUGJqeTJpVQ?oc=5)
 
 2026-12-16
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenFjZUlBTHRGakRUa0R3dGwwWEZxbEt1MXRuUmhpRUx2MmthUmltVTNFejVQdVAxVDlyS2swdjNxR1ZjZWgxVnhpRnpSTE9RbVNkZmZvd3RCQXZUbGxzY2lDSVlZTi1UMkhCUVV0LVVyNGFKV2ZaZ1B6dDJqNW9mQXNxSHowZTk3WXVxQzNBTmVmU3EwU0ZaeHBjTWJfVURETnFEVUJqNEJsTkNjNVFmeW01NzA1NDhWaFpSTm9nQTDSAbsBQVVfeXFMUEMwSU9pQVpqTW1xRjloWGQxaWJXTl9uSTk0NWg4d2tLeDB5aUJDTGpicFRsQ0ZfLUJFemFFQnVRaDh0N3c2LTgwMUJ4Q29LMHhPbXNYUTYzZG4xWlBJVjdyNXZLLV93ZTR0bnhJUnRwLTFtZFBBcks3UnlzZzZpNHFka1hFODJUWFp3MWw1ZUlHVXY5cnBTbTBpOUxlV2laSEdydWplR2p6MXhSUWpoT3d0cHlvUGJqeTJpVQ?oc=5)
+
+---
+
+### [BeOne Medicines presenta nuevos resultados en linfoma de células del manto y leucemia linfocítica crónica](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZm1ZZDJ5UDlrbnFSQThEOGgteE53MHZ4SDlPd3BIU3B6RWY3UzFQRGhMQ2dzaGhxMk9VT0hFOHhPTzJMb014ek9OWDNrUnh3c0FwcnB6SUFUZzZ2Y2t1c0dBTV9CcVRGMVBCQkpRODVGWXJzYUEwUTM3S3BoTEhaSnl2bUJpWlI4V1NNUWRrcHY1MmJSLVowNlpPN3pweWtObDNDSzdSZjR1UWFNLUNoMHFUcjFGRTNQODF5bTl3WWR5Ujk3MmZuelNiRnl2eEh5N2RaYU5pb0VFTElQMVVfSnNaOTVYNU13YVpNV0J1V2ZSLTA?oc=5)
+
+2026-12-16
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZm1ZZDJ5UDlrbnFSQThEOGgteE53MHZ4SDlPd3BIU3B6RWY3UzFQRGhMQ2dzaGhxMk9VT0hFOHhPTzJMb014ek9OWDNrUnh3c0FwcnB6SUFUZzZ2Y2t1c0dBTV9CcVRGMVBCQkpRODVGWXJzYUEwUTM3S3BoTEhaSnl2bUJpWlI4V1NNUWRrcHY1MmJSLVowNlpPN3pweWtObDNDSzdSZjR1UWFNLUNoMHFUcjFGRTNQODF5bTl3WWR5Ujk3MmZuelNiRnl2eEh5N2RaYU5pb0VFTElQMVVfSnNaOTVYNU13YVpNV0J1V2ZSLTA?oc=5)
 
 ---
 
