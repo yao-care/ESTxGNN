@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre PLAN (pla2g6-associated neurodegeneration)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 45 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 46 noticias, 7 medicamentos relacionados."
 permalink: /news/pla2g6-associated-neurodegeneration/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>45 noticias</strong> y 7 medicamentos relacionados.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>46 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,21 @@ Esta página reúne las últimas noticias de salud sobre «PLAN» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (46)
 
 ### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
 
 2026-12-19
 
 Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+---
+
+### [El Principado avanza en su plan integral contra el cáncer y el refuerzo de la prevención - La Voz de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMlM5OU1mSEtJY00xMWxzbHdpd095SUJzdGtGSTB0SXI2Y0hjR0J5a25BWkdTQXRUbTVZZGNZQWZ5SVhnXzB5XzZwYk1tUGc1Y1JSSk00a3BIRVdWeXJMUldRLTh6Sl9NZjk2WmttXzJGNE02SDV4SXpPdnVSUjZ2Z0hjSkQ2X1NwU2VYRFRXTFVBVERkUlBwMElFdzB2UkQ2TkNLWUFWNWxfa0VPbDZfZy1qSTV2aGp2OE56MHZ1cDdIeFFoZmI4a2Eta21FdzE0QnpWMV81SEFwdVJpTFlsMzkyM1N4bm_SAYMCQVVfeXFMUE1vYWFVeUc0Um14YzFWRERMekozOElUakFjcVZmQkNZLXJmQnh6ZTd4ek5iaXo0V1JBcE05NE9sOUVQWkJHeng0TzZSTUtBUFF0S0VBbk00Y0ROa3FldVJhUDVMbzl5d0lFLUFGcWZDSi1kOEFBX1lsWHdaaTRCcVNXRl9yWFFNd21jam5hOF9zczQ3NWI1T3FpWWZFd2E3b0RJdERFT21xX1Z1RmRPaFB2YWpTNlh2YlI5UzZ6dl9oZUhTc0dOWi1tTXBReHlDWE1MLTVvN2tKM0hDRmFwZDNkdFE3Z19wYU5kekMwcldFajRlYzlVdFVPMXlzeGo2dHMzMA?oc=5)
+
+2026-12-18
+
+Fuente: [La Voz de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMlM5OU1mSEtJY00xMWxzbHdpd095SUJzdGtGSTB0SXI2Y0hjR0J5a25BWkdTQXRUbTVZZGNZQWZ5SVhnXzB5XzZwYk1tUGc1Y1JSSk00a3BIRVdWeXJMUldRLTh6Sl9NZjk2WmttXzJGNE02SDV4SXpPdnVSUjZ2Z0hjSkQ2X1NwU2VYRFRXTFVBVERkUlBwMElFdzB2UkQ2TkNLWUFWNWxfa0VPbDZfZy1qSTV2aGp2OE56MHZ1cDdIeFFoZmI4a2Eta21FdzE0QnpWMV81SEFwdVJpTFlsMzkyM1N4bm_SAYMCQVVfeXFMUE1vYWFVeUc0Um14YzFWRERMekozOElUakFjcVZmQkNZLXJmQnh6ZTd4ek5iaXo0V1JBcE05NE9sOUVQWkJHeng0TzZSTUtBUFF0S0VBbk00Y0ROa3FldVJhUDVMbzl5d0lFLUFGcWZDSi1kOEFBX1lsWHdaaTRCcVNXRl9yWFFNd21jam5hOF9zczQ3NWI1T3FpWWZFd2E3b0RJdERFT21xX1Z1RmRPaFB2YWpTNlh2YlI5UzZ6dl9oZUhTc0dOWi1tTXBReHlDWE1MLTVvN2tKM0hDRmFwZDNkdFE3Z19wYU5kekMwcldFajRlYzlVdFVPMXlzeGo2dHMzMA?oc=5)
 
 ---
 

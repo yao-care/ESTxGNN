@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>39 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>40 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (40)
+
+### [Las cepas de meningococo están desarrollando resistencia a varios tipos de antibióticos.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+---
 
 ### [Niño de 6 años supera anemia falciforme tras trasplante de médula y celebra la Navidad en el hospital](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTDJSRGQzc2JjcnFqdFJWdndCX242UzNvOWxmZ21CZndGaFRCa0dSVlVLUFZtQzZJZHZSZ1poMDZmY2hqNklYSVF6VHFkX2xaTllhdFByal9KTG5acFRCZ2tJTkY0LXVvQVRfV3c1MGtXS0pvaFFFaUYxWkNaX19hOUEzeWNzb01mSnhxTFpybTJjYV84RENEekd2MDQ5aGNEek5aTHA4RFpZUmRRQnZzYlNzX0xZLTZGR0pNUVFSUXFMcXdmQmtMYTZjaU1GdUllWTJvZ0JURXd0amZEZ2R2Y3d4c3VIeG0yX2s4?oc=5)
 

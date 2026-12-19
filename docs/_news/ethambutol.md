@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ethambutol. 5 indicaciones predichas."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ethambutol?">
-<strong>Ethambutol</strong> tiene actualmente <strong>25 noticias</strong> y 5 indicaciones predichas.
+<strong>Ethambutol</strong> tiene actualmente <strong>26 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
+
+### [Las cepas de meningococo están desarrollando resistencia a varios tipos de antibióticos.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+---
 
 ### [Tome medidas proactivas para prevenir y proteger a los niños de la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEVvN0x0ellqV0I1U1FnNEZtNU10MkJRQ3BwVHJ2UkVlZVlWUTlnVW5RbjZDeWRYYXpydllpd1hfZE5kbVY3bE5yYkJ4LWtNQ3dHQ01iVmRpVnVTRmJpSy15N2t6dTRhOEhNWEFHUGIyTmRGV0pGRG5fUFQ3RWQzc1NGekhGYkxYakN5dHBabWtyVWFsMFc3eDFWalZoY1U?oc=5)
 

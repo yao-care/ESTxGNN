@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre enfermedad meningocócica (meningococcal infection)"
+title: "Noticias sobre meningococo (meningococcal infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad meningocócica (meningococcal infection). 25 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre meningococo (meningococcal infection). 26 noticias, 3 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
-# Noticias sobre enfermedad meningocócica (meningococcal infection)
+# Noticias sobre meningococo (meningococcal infection)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad meningocócica (meningococcal infection)?">
-<strong>enfermedad meningocócica (meningococcal infection)</strong> tiene actualmente <strong>25 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre meningococo (meningococcal infection)?">
+<strong>meningococo (meningococcal infection)</strong> tiene actualmente <strong>26 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «enfermedad meningocócica» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «meningococo» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad meningocó
 </ul>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
+
+### [Las cepas de meningococo están desarrollando resistencia a varios tipos de antibióticos.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+2026-12-18
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+---
 
 ### [Tome medidas proactivas para prevenir y proteger a los niños de la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEVvN0x0ellqV0I1U1FnNEZtNU10MkJRQ3BwVHJ2UkVlZVlWUTlnVW5RbjZDeWRYYXpydllpd1hfZE5kbVY3bE5yYkJ4LWtNQ3dHQ01iVmRpVnVTRmJpSy15N2t6dTRhOEhNWEFHUGIyTmRGV0pGRG5fUFQ3RWQzc1NGekhGYkxYakN5dHBabWtyVWFsMFc3eDFWalZoY1U?oc=5)
 

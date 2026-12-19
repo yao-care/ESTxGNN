@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Capreomycin. 9 indicaciones predichas."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Capreomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Capreomycin?">
-<strong>Capreomycin</strong> tiene actualmente <strong>36 noticias</strong> y 9 indicaciones predichas.
+<strong>Capreomycin</strong> tiene actualmente <strong>37 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Capreomycin con las 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (37)
+
+### [Las cepas de meningococo están desarrollando resistencia a varios tipos de antibióticos.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+---
 
 ### [Un ‘gota a gota’ muerto y otro herido en Barranquilla: investigan guerra por las rutas de cobro - Revista Semana](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOGlkcW1USnZzSjZhZkp5NlA2TGlXZ3FpNUJoX2FzZXpnYjR3R3lRNDBLUTZiZXlRTGp3ZTJvQkhYQ1Z0M1I4WExteTA4SVh0NF9oMmxFOVI1cTJDbER4S1JDT0ZZVHpxWWFpei1zRGY5R0t4UmcwYlhiUUZxbXl5NTdpdWZSVVd4N2NGWXF1a012bE9VYkJBZ2FuZGF3RmdMWWdmcFFkcHppNDdTZ3ZwS3poTmtQZV9qSFFkcW1MbU50VjIxYUVLaHlYdThqWGlOWjdVLU45bzN6NkRXX3NiNUtodjBDbG8?oc=5)
 

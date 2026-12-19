@@ -3,17 +3,17 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Noticias sobre Acetazolamide",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -143,12 +143,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 45
+      "count": 46
     }
   ],
   "/drugs/ambrisentan/": [
@@ -368,14 +368,14 @@
       "count": 50
     },
     {
-      "url": "/news/mantle-cell-lymphoma/",
-      "title": "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)",
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
       "count": 5
     },
     {
-      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
-      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 4
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)",
+      "count": 5
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -450,7 +450,7 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -467,12 +467,12 @@
     {
       "url": "/news/bosentan/",
       "title": "Noticias sobre Bosentan",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/gout/",
@@ -684,7 +684,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/alopecia/",
@@ -718,12 +718,12 @@
     {
       "url": "/news/capreomycin/",
       "title": "Noticias sobre Capreomycin",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/meningococcal-infection/",
-      "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
-      "count": 25
+      "title": "Noticias sobre meningococo (meningococcal infection)",
+      "count": 26
     },
     {
       "url": "/news/gout/",
@@ -919,7 +919,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/clofazimine/": [
@@ -1521,12 +1521,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -1567,12 +1567,12 @@
     {
       "url": "/news/epirubicin/",
       "title": "Noticias sobre Epirubicin",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/erdafitinib/": [
@@ -1625,12 +1625,12 @@
     {
       "url": "/news/ethambutol/",
       "title": "Noticias sobre Ethambutol",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/meningococcal-infection/",
-      "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
-      "count": 25
+      "title": "Noticias sobre meningococo (meningococcal infection)",
+      "count": 26
     }
   ],
   "/drugs/etofenamate/": [
@@ -2151,17 +2151,17 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
+    },
+    {
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 5
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)",
       "count": 5
-    },
-    {
-      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
-      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 4
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -2190,12 +2190,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Noticias sobre Iloprost",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2364,12 +2364,12 @@
     {
       "url": "/news/ivosidenib/",
       "title": "Noticias sobre Ivosidenib",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/ketoconazole/": [
@@ -2407,17 +2407,17 @@
     {
       "url": "/news/lactulose/",
       "title": "Noticias sobre Lactulose",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/nephrolithiasis/",
+      "title": "Noticias sobre cálculos renales (nephrolithiasis)",
+      "count": 2
     },
     {
       "url": "/news/bile-duct-neoplasm/",
       "title": "Noticias sobre cáncer de vías biliares (bile duct neoplasm)",
       "count": 2
-    },
-    {
-      "url": "/news/nephrolithiasis/",
-      "title": "Noticias sobre piedras en el riñón (nephrolithiasis)",
-      "count": 1
     }
   ],
   "/drugs/lamotrigine/": [
@@ -2460,24 +2460,24 @@
     {
       "url": "/news/lapatinib/",
       "title": "Noticias sobre Lapatinib",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/her2-positive-breast-carcinoma/",
       "title": "Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/larotrectinib/": [
     {
       "url": "/news/her2-positive-breast-carcinoma/",
       "title": "Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/larotrectinib/",
       "title": "Noticias sobre Larotrectinib",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ledipasvir/": [
@@ -2521,7 +2521,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/lenvatinib/": [
@@ -2690,19 +2690,19 @@
   ],
   "/drugs/maraviroc/": [
     {
+      "url": "/news/her2-positive-breast-carcinoma/",
+      "title": "Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)",
+      "count": 4
+    },
+    {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
       "count": 4
     },
     {
-      "url": "/news/her2-positive-breast-carcinoma/",
-      "title": "Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)",
-      "count": 3
-    },
-    {
       "url": "/news/maraviroc/",
       "title": "Noticias sobre Maraviroc",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/mebendazole/": [
@@ -2774,7 +2774,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -2861,12 +2861,12 @@
     {
       "url": "/news/metronidazole/",
       "title": "Noticias sobre Metronidazole",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/myiasis/",
       "title": "Noticias sobre miasis (myiasis)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/mianserin/": [
@@ -2925,6 +2925,18 @@
       "url": "/news/hypotensive-disorder/",
       "title": "Noticias sobre hipotensión (hypotensive disorder)",
       "count": 3
+    }
+  ],
+  "/drugs/miglustat/": [
+    {
+      "url": "/news/miglustat/",
+      "title": "Noticias sobre Miglustat",
+      "count": 2
+    },
+    {
+      "url": "/news/metachromatic-leukodystrophy/",
+      "title": "Noticias sobre leucodistrofia metacromática (metachromatic leukodystrophy)",
+      "count": 2
     }
   ],
   "/drugs/milrinone/": [
@@ -3035,12 +3047,12 @@
     {
       "url": "/news/moxonidine/",
       "title": "Noticias sobre Moxonidine",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/alopecia/",
@@ -3127,17 +3139,17 @@
     {
       "url": "/news/nilotinib/",
       "title": "Noticias sobre Nilotinib",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/nintedanib/": [
@@ -3163,12 +3175,12 @@
     {
       "url": "/news/nitrendipine/",
       "title": "Noticias sobre Nitrendipine",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3228,12 +3240,12 @@
     {
       "url": "/news/her2-positive-breast-carcinoma/",
       "title": "Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/ocrelizumab/",
       "title": "Noticias sobre Ocrelizumab",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ofatumumab/": [
@@ -3250,7 +3262,7 @@
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Noticias sobre metástasis (metastatic neoplasm)",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/olanzapine/": [
@@ -3407,7 +3419,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/parecoxib/": [
@@ -3479,12 +3491,12 @@
     {
       "url": "/news/pemigatinib/",
       "title": "Noticias sobre Pemigatinib",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/her2-positive-breast-carcinoma/",
       "title": "Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -3631,29 +3643,29 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/ponatinib/": [
     {
       "url": "/news/ponatinib/",
       "title": "Noticias sobre Ponatinib",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/povidone/": [
@@ -3825,7 +3837,7 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3883,12 +3895,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 45
+      "count": 46
     }
   ],
   "/drugs/reboxetine/": [
@@ -3994,7 +4006,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -4165,12 +4177,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 45
+      "count": 46
     }
   ],
   "/drugs/salbutamol/": [
@@ -4315,7 +4327,7 @@
     {
       "url": "/news/sotatercept/",
       "title": "Noticias sobre Sotatercept",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -4325,7 +4337,7 @@
     {
       "url": "/news/her2-positive-breast-carcinoma/",
       "title": "Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/streptomycin/": [
@@ -4472,12 +4484,12 @@
     {
       "url": "/news/her2-positive-breast-carcinoma/",
       "title": "Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tasonermin/",
       "title": "Noticias sobre Tasonermin",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/telmisartan/": [
@@ -4740,12 +4752,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Noticias sobre Tolcapone",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -4839,12 +4851,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Noticias sobre Treprostinil",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -4972,17 +4984,17 @@
     {
       "url": "/news/venetoclax/",
       "title": "Noticias sobre Venetoclax",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Noticias sobre metástasis (metastatic neoplasm)",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -5035,12 +5047,12 @@
     {
       "url": "/news/volanesorsen/",
       "title": "Noticias sobre Volanesorsen",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/meningococcal-infection/",
-      "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
-      "count": 25
+      "title": "Noticias sobre meningococo (meningococcal infection)",
+      "count": 26
     },
     {
       "url": "/news/sickle-cell-disease-and-related-diseases/",
@@ -5103,12 +5115,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Noticias sobre Zanubrutinib",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/ziprasidone/": [
