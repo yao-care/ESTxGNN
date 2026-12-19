@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de riñón (renal carcinoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de riñón (renal carcinoma). 6 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de riñón (renal carcinoma). 7 noticias, 2 medicamentos relacionados."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre cáncer de riñón (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de riñón (renal carcinoma)?">
-<strong>cáncer de riñón (renal carcinoma)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
+<strong>cáncer de riñón (renal carcinoma)</strong> tiene actualmente <strong>7 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de riñón» 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Tamaño, participación y crecimiento del mercado de diagnóstico de cáncer de riñón [2034] - Fortune Business Insights](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUtCNUE1REJqZk5mdVBpUGhjcDVjdzM1ZE9QWC1UYUNSLUZyRmNPSl9CQm9HeHJnZVA4LUZNQ3hzM2U0aFh1amlEekp2eE1fODFFR2l5b2FudG1sSWJQNVRfYUJRM0FJc0IzNGNmbm1UUVgtNS0ya2NUS0VvQi1uR3hOZlZSc3JWeVE?oc=5)
+
+2026-12-18
+
+Fuente: [Fortune Business Insights](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUtCNUE1REJqZk5mdVBpUGhjcDVjdzM1ZE9QWC1UYUNSLUZyRmNPSl9CQm9HeHJnZVA4LUZNQ3hzM2U0aFh1amlEekp2eE1fODFFR2l5b2FudG1sSWJQNVRfYUJRM0FJc0IzNGNmbm1UUVgtNS0ya2NUS0VvQi1uR3hOZlZSc3JWeVE?oc=5)
+
+---
 
 ### [Una herramienta de IA detecta todos los casos confirmados de cáncer de riñón en un ensayo clínico real de detección en Reino Unido - Gaceta Médica](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdEtoYjJtMHNMX2hKWnlOV2NvdFBKV0plSlVobHY0aFdpN3BlYmpfVmlLZGtIMFRoNnJYLWZzM0UteVNBUUZXVGt6ZktlQWJIeGl1ZklITE42cnFTZmVWZFlpbDhINnJsRElsbFdhQ3dxcGlyblBfbU83a3pndXk1VFI2VjNYS1ZFcG4tclF4TGQ5UXBKSlBmLVYwOEtUYVlSNV9qQ3I3dmc0YmhKb19OSHVnT2pjY183RXFiVjVRV21tcW1nYnc?oc=5)
 

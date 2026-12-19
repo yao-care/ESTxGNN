@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Candesartan. 9 indicaciones predichas."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Candesartan
@@ -80,6 +80,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX0hpNjVEN
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [El Economista](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPZFFXM2lfVEZJb3RlWEpJSE1jNW4tcURkZFE0WE9HV1BqLUF4UldUZmV2WC1hc2t1RDVySk9MbHBlUlBTTzhFZjkwY3JYeDRxSTFVZ0JUYXRvOE9sVFpHQXVNM0VhMHpoNjRSSUFfMDBmQVlQVUItYUkxclgwVktWX1RadmpSZTdCU0NLQklWQWFoV1Z6ZnNqQzVOWV9LRGQ4RzhGQ1NwU0s0aXFNY0RDV3dxcWZGMUpWMGdvVGVKaFNfY3BJRHhjR2lPWE1USDVxcTFKUEUxVlRiX3dUVVRPR3FDT2dxZzRrcDNxUkhJNXhfa3dHZFpaWTVFUmJLVlhqcE5TTGZQMjBFTnVHVTFjVDlpNmRDNVZENWhFNzJqRGRSdzBFdVRuT0VaYlA4WlZGdlRaNVhRUllVek1mSUpFR1oyNA?oc=5)
+
+---
+
+### [La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
 
 ---
 
@@ -170,6 +180,36 @@ Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
 
 Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
+
+---
+
+### [Qué factores se vinculan con una recaída de alopecia, según dermatólogos](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
+
+---
+
+### [Veradermics, la biotech de la calvicie, vale US$5.300M - El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Fuente: [Caracol TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNazhleF
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Caracol TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNazhleFlNM2hXNmdwcFpacXNTeWZIOTV6b25zOUVLY1pJazZUMGdWeUNCYlNyM2tTSFp2WXB4SEwwUUx4VnpPU2laWDk0YzdzQkRzN0IzSHZhWUtkWmRqaUp0WVZIZUcxYm05V3FDQmNoWGFWanV1RDFUNzZ6dTdYSE9UTHNORk9PcDRQdG83MEZVT1NhRmcwY1NMR1V0U193MEZpUVRfMTBPYWJiZ0FxUldn?oc=5)
-
----
-
-### [Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
-
----
-
-### [¿Puede dañarte las arterias una tensión que todavía no es hipertensión?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcnZTSFg0SFBTU2VIdHlqQVl5RW5xclBHbDFEY1F1NnVFeGZXaXJJdTZKMXdoX1pGMS1Wc285ZGtxMFpBeE9QbktrZHZwSTdBRGMtNnA3VGkxdHZJbEhrVWNCUmI3aFpjV2ZGcV9lTXoxQUN6Z1JhN3RuZ1lRYlNwU2twcnE4aXhsbGlHc3BTeHcxbHU0VVZ1RmhNcWFXMXPSAZ8BQVVfeXFMTXJ2U0hYNEhQU1NlSHR5akFZeUVucXJQR2wxRGNRdTZ1RXhmV2lySXU2SjF3aF9aRjEtVnNvOWRrcTBaQXhPUG5La2R2cEk3QURjLTZwN1RpMXR2SWxIa1VjQlJiN2haY1dmRnFfZU16MUFDemdSYTd0bmdZUWJTcFNrcHJxOGl4bGxpR3NwU3h3MWx1NFVWdUZoTXFhVzFz?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcnZTSFg0SFBTU2VIdHlqQVl5RW5xclBHbDFEY1F1NnVFeGZXaXJJdTZKMXdoX1pGMS1Wc285ZGtxMFpBeE9QbktrZHZwSTdBRGMtNnA3VGkxdHZJbEhrVWNCUmI3aFpjV2ZGcV9lTXoxQUN6Z1JhN3RuZ1lRYlNwU2twcnE4aXhsbGlHc3BTeHcxbHU0VVZ1RmhNcWFXMXPSAZ8BQVVfeXFMTXJ2U0hYNEhQU1NlSHR5akFZeUVucXJQR2wxRGNRdTZ1RXhmV2lySXU2SjF3aF9aRjEtVnNvOWRrcTBaQXhPUG5La2R2cEk3QURjLTZwN1RpMXR2SWxIa1VjQlJiN2haY1dmRnFfZU16MUFDemdSYTd0bmdZUWJTcFNrcHJxOGl4bGxpR3NwU3h3MWx1NFVWdUZoTXFhVzFz?oc=5)
-
----
-
-### [Presión arterial elevada podría dañar las arterias antes de desarrollar hipertensión - Noticias SIN](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREpwNEZOcGRvUU9uNXNJZTJlVXo3REF2bVhvMTdRMERkWEtLNmJ0UDZFd0R3cmpGbnN5Q3VoLTNraXdWSldJNVlWYWI2YVFPSkkzRUI2MDdadzZoa1lSel9Val9kMFNud2tZWlBSTXVuMExubzJlVERYNWlBLUJDMFRqV0NqZXp1ZmVhSHNpUnFRaS1EQXRKaGMtWmExSGdSQTMwZHZoX2JDMGJpLVVodGQyWTc1T0ZwRVFCb0V5WjfSAcABQVVfeXFMT0RKcDRGTnBkb1FPbjVzSWUyZVV6N0RBdm1YbzE3UTBEZFhLSzZidFA2RXdEd3JqRm5zeUN1aC0za2l3VkpXSTVZVmFiNmFRT0pJM0VCNjA3Wnc2aGtZUnpfVWpfZDBTbndrWVpQUk11bjBMbm8yZVREWDVpQS1CQzBUaldDamV6dWZlYUhzaVJxUWktREF0SmhjLVphMUhnUkEzMGR2aF9iQzBiaS1VaHRkMlk3NU9GcEVRQm9FeVo3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREpwNEZOcGRvUU9uNXNJZTJlVXo3REF2bVhvMTdRMERkWEtLNmJ0UDZFd0R3cmpGbnN5Q3VoLTNraXdWSldJNVlWYWI2YVFPSkkzRUI2MDdadzZoa1lSel9Val9kMFNud2tZWlBSTXVuMExubzJlVERYNWlBLUJDMFRqV0NqZXp1ZmVhSHNpUnFRaS1EQXRKaGMtWmExSGdSQTMwZHZoX2JDMGJpLVVodGQyWTc1T0ZwRVFCb0V5WjfSAcABQVVfeXFMT0RKcDRGTnBkb1FPbjVzSWUyZVV6N0RBdm1YbzE3UTBEZFhLSzZidFA2RXdEd3JqRm5zeUN1aC0za2l3VkpXSTVZVmFiNmFRT0pJM0VCNjA3Wnc2aGtZUnpfVWpfZDBTbndrWVpQUk11bjBMbm8yZVREWDVpQS1CQzBUaldDamV6dWZlYUhzaVJxUWktREF0SmhjLVphMUhnUkEzMGR2aF9iQzBiaS1VaHRkMlk3NU9GcEVRQm9FeVo3?oc=5)
-
----
-
-### [Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
 
 ---
 

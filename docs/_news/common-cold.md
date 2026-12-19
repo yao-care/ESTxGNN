@@ -1,0 +1,56 @@
+---
+layout: default
+title: "Noticias sobre catarro (common cold)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre catarro (common cold). 2 noticias, 3 medicamentos relacionados."
+permalink: /news/common-cold/
+last_modified_at: 2026-12-19
+---
+
+# Noticias sobre catarro (common cold)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre catarro (common cold)?">
+<strong>catarro (common cold)</strong> tiene actualmente <strong>2 noticias</strong> y 3 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «catarro» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/droperidol/' | relative_url }}">Droperidol</a></li>
+<li><a href="{{ '/drugs/meclizine/' | relative_url }}">Meclizine</a></li>
+<li><a href="{{ '/drugs/salbutamol/' | relative_url }}">Salbutamol</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (2)
+
+### [“No es un catarro”: la llamada de atención de esta especialista ante el aumento de la gripe en Euskadi - Radio Nervión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFl3NVJTd2dacU9RQ1BrVFpaeXlnLXFZbER5Vk9QQk9kSUlJbUVVcFdBS2NINHVmQWhhZHkzaHB2cllHd0psNnNRclp0Z24wczN2SVprclV5OVo4Z3J1ckFGZU1CWkhVdVZvc09WUXY3SndydnhHaGpBVjh6OXdua0thb0dtNVI1ekgyVldfSl9zWTR4SlQ5NHBHMFN2cS14aFIyYlFKSzNIS2JaeE9ERGFYUFdVZ1Y2cWlwMnBnQTFwamExZnVYdG9POHlGUWhaQTlwdHVmUQ?oc=5)
+
+2026-12-18
+
+Fuente: [Radio Nervión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFl3NVJTd2dacU9RQ1BrVFpaeXlnLXFZbER5Vk9QQk9kSUlJbUVVcFdBS2NINHVmQWhhZHkzaHB2cllHd0psNnNRclp0Z24wczN2SVprclV5OVo4Z3J1ckFGZU1CWkhVdVZvc09WUXY3SndydnhHaGpBVjh6OXdua0thb0dtNVI1ekgyVldfSl9zWTR4SlQ5NHBHMFN2cS14aFIyYlFKSzNIS2JaeE9ERGFYUFdVZ1Y2cWlwMnBnQTFwamExZnVYdG9POHlGUWhaQTlwdHVmUQ?oc=5)
+
+---
+
+### [Felipe Orts, baja de última hora en Mol por culpa de un fuerte catarro](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGRBamVmYWNiQzRUd29JamgwTUREOUJjQmQ5b0RWZm9rV3ZqVzFCQ1JNVmllQjdneGNWc2hqUHU3MFk3TWxJZVF5ZjdUQnh0b2VnSl9Ba1E0RkFRMkZkXzY2cGlpNFpPd28wenA3YTFtbndEYklVWDQyODR3WktaMmJXMTdsaUdEQzQ5cV9zeGpvLTl4QkkwV0RPanY?oc=5)
+
+2026-12-17
+
+Fuente: [Zikloland](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGRBamVmYWNiQzRUd29JamgwTUREOUJjQmQ5b0RWZm9rV3ZqVzFCQ1JNVmllQjdneGNWc2hqUHU3MFk3TWxJZVF5ZjdUQnh0b2VnSl9Ba1E0RkFRMkZkXzY2cGlpNFpPd28wenA3YTFtbndEYklVWDQyODR3WktaMmJXMTdsaUdEQzQ5cV9zeGpvLTl4QkkwV0RPanY?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

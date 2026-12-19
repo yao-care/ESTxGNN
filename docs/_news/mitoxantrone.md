@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Mitoxantrone. 7 indicaciones predichas."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Mitoxantrone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mitoxantrone?">
-<strong>Mitoxantrone</strong> tiene actualmente <strong>4 noticias</strong> y 7 indicaciones predichas.
+<strong>Mitoxantrone</strong> tiene actualmente <strong>9 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Mitoxantrone con las
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (9)
+
+### [Identifican en Asturias bacterias en la saliva vinculadas al cáncer de cabeza y cuello - Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
+
+Fuente: [Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
+
+---
 
 ### [Identifican bacterias en la saliva asociadas con una peor evolución del cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVBDaEcwTlp4TTNJTUQzd0VfS3BCWHJPV1AxSEhvSE9wWW12YkdRcmRiS18yTWVxcHlORzB3YVhFdVE5ZGxxY3JmOFRyY1FaWElJMktlOFpfSWNFcjNKNzVYX0dLQlBuNFV5bDZyaUNrcUgyOXFrc0J2OVpvaGt1TzdSZWtYVGtDNUhzVEd2RzlydjZzekZ3UFBQZGdYR1JkRVR4ZTMwd05HV0hPUGRXM0hIVzNwQVBmS0RGNV8tSUkwWnBrdmFHaldiZkZHZnpLNGpjblUwUFFWWUM4WVlvVEJ3?oc=5)
 
@@ -48,6 +58,46 @@ Esta página combina las indicaciones predichas por IA para Mitoxantrone con las
 <span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
 
 Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVBDaEcwTlp4TTNJTUQzd0VfS3BCWHJPV1AxSEhvSE9wWW12YkdRcmRiS18yTWVxcHlORzB3YVhFdVE5ZGxxY3JmOFRyY1FaWElJMktlOFpfSWNFcjNKNzVYX0dLQlBuNFV5bDZyaUNrcUgyOXFrc0J2OVpvaGt1TzdSZWtYVGtDNUhzVEd2RzlydjZzekZ3UFBQZGdYR1JkRVR4ZTMwd05HV0hPUGRXM0hIVzNwQVBmS0RGNV8tSUkwWnBrdmFHaldiZkZHZnpLNGpjblUwUFFWWUM4WVlvVEJ3?oc=5)
+
+---
+
+### [Identifican bacterias en la saliva vinculadas al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSUlER0x4UzUzMVBoLS13U2NmZ00wOWNfVl83aGhuY2NpY3h0c21ZVHZlbjFudGtNN3hIVmZnNF94bElWckhtX05WOTltTFY2VXdnVV8xLTNRakNaQjZEYThYdzJvYXBqWU10NjNaQnBrZzV1UTFWZm5LMTR3Z0tvTHk0Q1R3ZmI1MDNZY3NUYWNpcC1hb0ZGNG1YMWg2dG9kZEdQV2dJcTYwTHpHSlB3U2tMbkFZNUJPY0xnSnRTeVlPUEg5WVVubDYxaFJhZ3VTN2lXY3ZvWmxSUUFZSFBQUjdibnXSAeQBQVVfeXFMT0pNLWU4QXRWUmNNU1lLRC13NEE2bmhvNVRRbXpscWtUeDFYWmx3ZGt4TzRmY296VUExcU1PNEtBRFZjQTdJbzdUVXpnekxaWlJJQXpiaFh3TzZCMkFXdU51TXhYQnhFcmF3OGRPVjB0WW5DWDJENXA5M0ZoYjRrQ2I5c0V3cWNnWk1MRzRhWUxlTHA3d0FVVm5mMllSbEdRa3BlWjZxLVlBb2xkN0JwNklBbVhOcHp5ZXhGZGs5YVVGVW1sN3E3Mm1McWJtR2t1UXh2RWVVU2E3ZnBsd1BTSDlPYklj?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
+
+Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSUlER0x4UzUzMVBoLS13U2NmZ00wOWNfVl83aGhuY2NpY3h0c21ZVHZlbjFudGtNN3hIVmZnNF94bElWckhtX05WOTltTFY2VXdnVV8xLTNRakNaQjZEYThYdzJvYXBqWU10NjNaQnBrZzV1UTFWZm5LMTR3Z0tvTHk0Q1R3ZmI1MDNZY3NUYWNpcC1hb0ZGNG1YMWg2dG9kZEdQV2dJcTYwTHpHSlB3U2tMbkFZNUJPY0xnSnRTeVlPUEg5WVVubDYxaFJhZ3VTN2lXY3ZvWmxSUUFZSFBQUjdibnXSAeQBQVVfeXFMT0pNLWU4QXRWUmNNU1lLRC13NEE2bmhvNVRRbXpscWtUeDFYWmx3ZGt4TzRmY296VUExcU1PNEtBRFZjQTdJbzdUVXpnekxaWlJJQXpiaFh3TzZCMkFXdU51TXhYQnhFcmF3OGRPVjB0WW5DWDJENXA5M0ZoYjRrQ2I5c0V3cWNnWk1MRzRhWUxlTHA3d0FVVm5mMllSbEdRa3BlWjZxLVlBb2xkN0JwNklBbVhOcHp5ZXhGZGs5YVVGVW1sN3E3Mm1McWJtR2t1UXh2RWVVU2E3ZnBsd1BTSDlPYklj?oc=5) · [Expansión](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTtIBvAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTg?oc=5)
+
+---
+
+### [Identifican en la saliva una firma bacteriana asociada a peor pronóstico en cáncer de cabeza y cuello - Europa Press](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVkpseTljcms4YWJLTWVIMDJVYkJZem02czdoWFlIdWZxYmdzNXRPQzNPazAwT1o3RGlPeVhZUTladkYtcUl4SW5wbWg2TnlrSkFObkQ2dG15THlMZno0em84T3lqRURUcGw4bHVCblVHb21rM3JDVmJ5RG5KLTJzOGF6RnlYZFNyM0gtcjdYZFJYSExzeWxBVVhPeTVTLWNoRU9aVUZSQzIwdzVkYUlrdXM1TFFxaWZhVWJsUUdSbjBmdlVnRGlmSURSS2NpYkpoeUttQkh2ZkE0NzJ5eUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVkpseTljcms4YWJLTWVIMDJVYkJZem02czdoWFlIdWZxYmdzNXRPQzNPazAwT1o3RGlPeVhZUTladkYtcUl4SW5wbWg2TnlrSkFObkQ2dG15THlMZno0em84T3lqRURUcGw4bHVCblVHb21rM3JDVmJ5RG5KLTJzOGF6RnlYZFNyM0gtcjdYZFJYSExzeWxBVVhPeTVTLWNoRU9aVUZSQzIwdzVkYUlrdXM1TFFxaWZhVWJsUUdSbjBmdlVnRGlmSURSS2NpYkpoeUttQkh2ZkE0NzJ5eUE?oc=5)
+
+---
+
+### [Siete genes ofrecen valor pronóstico en cáncer de cabeza y cuello - IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUVhQzM4SjMxX0xXYjRWUGJKUnZuaUMzd3pRcDhZYkpfWTRwN0RHckY1QWxsZ0xRZHhPTUotajQ2OU5oT3BxVmpRYXZYclVnVXhfN3MtOUttOXNhSDl3ZGNYSnF2dkp4bGdQTXFVNndwYW9nQkpNVGgydE5FRmNrczUzdkFxb2YyaFJNTkJmODhzTmx3TG1hMkJMZVJJNXZDOEh3dDZGOG9mUW5lbk41S1huUVpiVVRIM0Z6LdIBtwFBVV95cUxPNWM5YXhKemhuVGhOSUhyZkZNSTdfeUI4Nk8wV3BqQXBIRTh3bExBM3F6OVdtVllkbDdYOFF1a0FYVktOdGVHRU9YU01WYjF2QXEzOXpsMnZnSVFxZ2tIOF9NbWRnR2g4UFBVLWp0M2NxWkRmaktnSmU3NnBCb1F3b3ZqUklycnRuSjNnbEpyREFhaG9NVWtpY0lRYlItVnRnM2FPTnFIdnQ2UXpKNjBOSTlWaDI3N0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUVhQzM4SjMxX0xXYjRWUGJKUnZuaUMzd3pRcDhZYkpfWTRwN0RHckY1QWxsZ0xRZHhPTUotajQ2OU5oT3BxVmpRYXZYclVnVXhfN3MtOUttOXNhSDl3ZGNYSnF2dkp4bGdQTXFVNndwYW9nQkpNVGgydE5FRmNrczUzdkFxb2YyaFJNTkJmODhzTmx3TG1hMkJMZVJJNXZDOEh3dDZGOG9mUW5lbk41S1huUVpiVVRIM0Z6LdIBtwFBVV95cUxPNWM5YXhKemhuVGhOSUhyZkZNSTdfeUI4Nk8wV3BqQXBIRTh3bExBM3F6OVdtVllkbDdYOFF1a0FYVktOdGVHRU9YU01WYjF2QXEzOXpsMnZnSVFxZ2tIOF9NbWRnR2g4UFBVLWp0M2NxWkRmaktnSmU3NnBCb1F3b3ZqUklycnRuSjNnbEpyREFhaG9NVWtpY0lRYlItVnRnM2FPTnFIdnQ2UXpKNjBOSTlWaDI3N0E?oc=5)
+
+---
+
+### [Un patógeno periodontal favorece las metástasis en cáncer de cabeza y cuello - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFtU3piUjRmX19wOElTZHNyT2dwanQxMnp2Y00zcVFad1ZtSEU5RmN1YnN6S0EwZkF1bWtnaG5idEk1SHRnVnRONDBVbkdjM2RCYkxUYzZxajJYV3ZWS2l3Ym4wajdqUENuLWtaV0t3RVdCQUJpZzQ0Y3hOSXBZTkZWVzY2cENxczd0NUZZMEtzMjY3bVJOZW9aM0RRVDkwX3ktdUNIT3Q2aFI1UHhFdlhoc0tlb2xLNkhYMk9HWdIBugFBVV95cUxPV203U3ZzMEktU3NXeURCV0VQbHVjdEVpZ282cldONDdsMzZ1UlBUbEt2Z3hONWJkZDZhczc3MkVza1ZTc2EzUVZ4OGQ3UEN4MjZkUGJaWFMzSWpDeGQzUkNJWU13bFJGNFBGakNBWjhKODFlU0dMelJ4V1RRY21ySkxGX1FlenpmbEQ3Qnh5QWQ4ZnlQY09KLVNySVUzREdQWDNtekhXdjIwUFpEYVJxa1VqQ0pQNnloU2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFtU3piUjRmX19wOElTZHNyT2dwanQxMnp2Y00zcVFad1ZtSEU5RmN1YnN6S0EwZkF1bWtnaG5idEk1SHRnVnRONDBVbkdjM2RCYkxUYzZxajJYV3ZWS2l3Ym4wajdqUENuLWtaV0t3RVdCQUJpZzQ0Y3hOSXBZTkZWVzY2cENxczd0NUZZMEtzMjY3bVJOZW9aM0RRVDkwX3ktdUNIT3Q2aFI1UHhFdlhoc0tlb2xLNkhYMk9HWdIBugFBVV95cUxPV203U3ZzMEktU3NXeURCV0VQbHVjdEVpZ282cldONDdsMzZ1UlBUbEt2Z3hONWJkZDZhczc3MkVza1ZTc2EzUVZ4OGQ3UEN4MjZkUGJaWFMzSWpDeGQzUkNJWU13bFJGNFBGakNBWjhKODFlU0dMelJ4V1RRY21ySkxGX1FlenpmbEQ3Qnh5QWQ4ZnlQY09KLVNySVUzREdQWDNtekhXdjIwUFpEYVJxa1VqQ0pQNnloU2c?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre miocardiopatía (cardiomyopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre miocardiopatía (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miocardiopatía (cardiomyopathy)?">
-<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «miocardiopatía» y e
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
 
 ### [Nueva técnica de imagen para predecir arritmias en la miocardiopatía dilatada](https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2hnWTk3UW8wdm9qdjlRRHhPVFU3Z05OcXJGZ2djeVVNOVNxcm05R0t3RHhXVWFNa3J1RHZmMWQzZmdxQ2daelZhWmVDS0I3RGpkUjVJOWF5WUg5OW13dGEwWHY4WDBBSmVJd3I4RlJBNzBIX1VTWHQzaVY2NWkyZ3V5RVo5VnlqZGhKcEM3ZTNtNDRjdFlLWg?oc=5)
 
@@ -45,6 +45,14 @@ Fuente: [Univadis](https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2hnWTk3
 2026-12-14
 
 Fuente: [Univadis](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1VDN0gxSlNsU2Q4c3NzVDNGOWZuNFFFSjlHTWdpTDR5M01VQ3hXUmtBUHlTcUxwUEJQX0lLMnVmbldzQXJQcDNRRFN6NW9jSnlKY19vdWVtYldrNHRZUEZsVDBHa19XZEVpbWJoR0tWc3prejEyZmZZZTItR2hJYTA0bngzY2w4TVpYVmZmVnI3VHZEQnRJTXhRaElqdGNLY2FCUklPRDlZLVVyWllRSmxfUTdlV3Fqa0hXQnA4NXZMRlhmY3VwTXdnNi1uZ1BP?oc=5)
+
+---
+
+### [Miocardiopatía dilatada y no dilatada del ventrículo izquierdo](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTQ5a25pQ3o5MGhhS29lN1ZMaTI0bzhCX2ZmOGU2UTMyeDBVdnZDZnBLeTEtZkdIb0hGc25HTk04Vk1mdVB4UTJnMnpkMGVraUE0UUZoNE9FSU1RVnZ1Y1V3VXZHWEw1X0dxdmdBekEteVV0SXFqak80Y21MWWpGOGdOQjByWTU3Z1VhbzFqcHY4X0RiWjNJc1pRNFNaQUs5?oc=5)
+
+2026-12-13
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTQ5a25pQ3o5MGhhS29lN1ZMaTI0bzhCX2ZmOGU2UTMyeDBVdnZDZnBLeTEtZkdIb0hGc25HTk04Vk1mdVB4UTJnMnpkMGVraUE0UUZoNE9FSU1RVnZ1Y1V3VXZHWEw1X0dxdmdBekEteVV0SXFqak80Y21MWWpGOGdOQjByWTU3Z1VhbzFqcHY4X0RiWjNJc1pRNFNaQUs5?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre metástasis (metastatic neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre metástasis (metastatic neoplasm). 5 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre metástasis (metastatic neoplasm). 6 noticias, 2 medicamentos relacionados."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre metástasis (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre metástasis (metastatic neoplasm)?">
-<strong>metástasis (metastatic neoplasm)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
+<strong>metástasis (metastatic neoplasm)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «metástasis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Un patógeno periodontal favorece las metástasis en cáncer de cabeza y cuello - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFtU3piUjRmX19wOElTZHNyT2dwanQxMnp2Y00zcVFad1ZtSEU5RmN1YnN6S0EwZkF1bWtnaG5idEk1SHRnVnRONDBVbkdjM2RCYkxUYzZxajJYV3ZWS2l3Ym4wajdqUENuLWtaV0t3RVdCQUJpZzQ0Y3hOSXBZTkZWVzY2cENxczd0NUZZMEtzMjY3bVJOZW9aM0RRVDkwX3ktdUNIT3Q2aFI1UHhFdlhoc0tlb2xLNkhYMk9HWdIBugFBVV95cUxPV203U3ZzMEktU3NXeURCV0VQbHVjdEVpZ282cldONDdsMzZ1UlBUbEt2Z3hONWJkZDZhczc3MkVza1ZTc2EzUVZ4OGQ3UEN4MjZkUGJaWFMzSWpDeGQzUkNJWU13bFJGNFBGakNBWjhKODFlU0dMelJ4V1RRY21ySkxGX1FlenpmbEQ3Qnh5QWQ4ZnlQY09KLVNySVUzREdQWDNtekhXdjIwUFpEYVJxa1VqQ0pQNnloU2c?oc=5)
+
+2026-12-16
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFtU3piUjRmX19wOElTZHNyT2dwanQxMnp2Y00zcVFad1ZtSEU5RmN1YnN6S0EwZkF1bWtnaG5idEk1SHRnVnRONDBVbkdjM2RCYkxUYzZxajJYV3ZWS2l3Ym4wajdqUENuLWtaV0t3RVdCQUJpZzQ0Y3hOSXBZTkZWVzY2cENxczd0NUZZMEtzMjY3bVJOZW9aM0RRVDkwX3ktdUNIT3Q2aFI1UHhFdlhoc0tlb2xLNkhYMk9HWdIBugFBVV95cUxPV203U3ZzMEktU3NXeURCV0VQbHVjdEVpZ282cldONDdsMzZ1UlBUbEt2Z3hONWJkZDZhczc3MkVza1ZTc2EzUVZ4OGQ3UEN4MjZkUGJaWFMzSWpDeGQzUkNJWU13bFJGNFBGakNBWjhKODFlU0dMelJ4V1RRY21ySkxGX1FlenpmbEQ3Qnh5QWQ4ZnlQY09KLVNySVUzREdQWDNtekhXdjIwUFpEYVJxa1VqQ0pQNnloU2c?oc=5)
+
+---
 
 ### ['Antonio, con cáncer de próstata y metástasis, esperó diez meses y Moreno Bonilla sigue presumiendo: ¿De qué?' - El Independiente de Granada](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVFN5SWN6UkoyZGdLaVl4S2puZ2lWSG9Ya3Z3WG55M2VxaGJFYnJDOGVvS2RoZDAwNVRjTWxVUmRnWENkdV9pc080RFdfZUp6SDBJVy1HM25sa2R0a3YzNUdjZ0tzLWxXRnNDZ010N0xGS2JWeDEydk1wQ2xEbjBqelA2QkE5c19xMWJYc00wNlpQLUZOdkwwZDR3aTI0REpFYllUc0RrOHB6bHg3MUlaN3BJd2JXQl9GcDFMR2NhYmxJVUtEcU4xNmpEeGFSUURVMFFSUg?oc=5)
 

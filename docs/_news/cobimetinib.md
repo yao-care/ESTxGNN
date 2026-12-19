@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cobimetinib. 9 indicaciones predichas."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Cobimetinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cobimetinib?">
-<strong>Cobimetinib</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Cobimetinib</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Cobimetinib con las 
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [No solo el melanoma... Prueban vacuna personalizada contra el cáncer de vejiga](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVczeFh0RVBhVjdDUnhHZXdFUEFxTGduaEI5TFc0MV9odTFVemhwNHRDNW5uSW5VUTI4WERDTDhUMkRMcVE1ajlZNURBeHA3N0Jlc0JVYnBOdkRVZm0zamFPWkdGRlFESFNvYy1pZEZ3cW1JZ2haOFJrbFlzdzZPV2VRX1N4R09fSGI3NnpObFQtTlZhUVJtbWRuN1dkNERrUXhF0gGoAUFVX3lxTE5VcFprek9xbnYwREViZVV0N0dDSEZULXRxdS1nNjU1R1lFZ2FHRlpLM0NLd2E4R0NGc2U5eUVKT2lSQlhkXzE4MVlsSE1WcXZKcWpkcDUxSm5FZ21PVTZES0NWMkdZOGhoak1qLVRsVVpDNERYR0VfR0JDYVl2cWJNbW80Y0JzWGhYQ2N4aXZLRTEwOEU0aTgyMXZwWUZZcENzMGVxYW1XTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación original</span>
+
+Fuente: [Excélsior](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVczeFh0RVBhVjdDUnhHZXdFUEFxTGduaEI5TFc0MV9odTFVemhwNHRDNW5uSW5VUTI4WERDTDhUMkRMcVE1ajlZNURBeHA3N0Jlc0JVYnBOdkRVZm0zamFPWkdGRlFESFNvYy1pZEZ3cW1JZ2haOFJrbFlzdzZPV2VRX1N4R09fSGI3NnpObFQtTlZhUVJtbWRuN1dkNERrUXhF0gGoAUFVX3lxTE5VcFprek9xbnYwREViZVV0N0dDSEZULXRxdS1nNjU1R1lFZ2FHRlpLM0NLd2E4R0NGc2U5eUVKT2lSQlhkXzE4MVlsSE1WcXZKcWpkcDUxSm5FZ21PVTZES0NWMkdZOGhoak1qLVRsVVpDNERYR0VfR0JDYVl2cWJNbW80Y0JzWGhYQ2N4aXZLRTEwOEU0aTgyMXZwWUZZcENzMGVxYW1XTQ?oc=5)
+
+---
 
 ### [Esclerosis lateral amiotrófica y fútbol profesional: un estudio sugiere un vínculo inesperado que varía según el puesto](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOLUpvUkpFeUpHSUhtX1BDTnB1T3RjRkx5UEFtQTZ5RlZxaWM3a2hlWmVKRlc2N0FmQWZydmZwdDA5MGczaEhXd0Y4YUthcmVXWDNpQ0xHM2ZmMkpSX2h5bDlzd3NQMFExVkxDcGdLb0w4SG5zU1M0dVZXalE4X1Rjdm5HSzlYcGVLVVpKNEgxU1ZiWDMtTjFYQlI5YlFyUHA0a3l5dGVDdkxJbjdVN3lpaHgxcXB6WVRuc3E4ZXNmd0dDZG11RHlDTVA0anV0aHJhSVVDcmtJdFZ4czc5QkJrSUd2ck1KeFJVeGVOUGhSRkVhVTFma0VINl9lWE_SAZcCQVVfeXFMTk9WMThJcWs1eGdmSHJNOUQwbTBRY2FBWmJTOUNocUpUT0s5RkxRWVZTUFVnTFF6U3lPWEQ5X1M0V19vR2tzUzM5V2ZMbXVENUIyWnhIbDd4OEluang3MWhLajI4VHNZdklsVVpWM2tZN0RGMW93eEZRVE5ZYktPa090WVpPZkRKTXJtNU5sNmR3YmVMa2dobGNpS2RZQTljMWtyQUppNWVhSjh6VnRtX1U1QkVXQkNyM1BhMmdUakhjVkw4MERQQ3Jac29NSzV1ZmJQd0xSVnVNbnl6a01peWo1blA5NTFFMGVNYVdxQzBabG1wYUV2cnBQX0pTT0lna0lsMjBHcEJxNkhjX2VZdlpyajlKRTZr?oc=5)
 
