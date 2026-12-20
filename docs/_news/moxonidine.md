@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Moxonidine. 9 indicaciones predichas."
 permalink: /news/moxonidine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Moxonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Moxonidine?">
-<strong>Moxonidine</strong> tiene actualmente <strong>38 noticias</strong> y 9 indicaciones predichas.
+<strong>Moxonidine</strong> tiene actualmente <strong>49 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,117 @@ Esta página combina las indicaciones predichas por IA para Moxonidine con las �
 <p><a href="{{ '/drugs/moxonidine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (38)
+## Noticias relacionadas (49)
+
+### [Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2xkYjh1U0FxRFhrV0YtUWJXRFJ2SFhSMVBnS1ZaZGdnZnRGOTExNUVyRV9xSkctU0I3bjlBTEtBZERrTUlqREIwSnpvVS1KN19KZlpyN09sck9kWVJLY05YOGQ2czI5dzZrRFJLUV9MTjBSNWRtS0ptWE90RnNHa1JoLTlnWGdZUmt2bERTM0p5WVo1MVhFVUYtVWtQdDB6NmRSMnhPT0tCTFNqQ1U4RkthaEhEVjlTdFdETjJsTVI3cWVVMXM4V05RYU9zWDNNZjdvLWJhQkRVdDlIVWVqS0NlamJmQ1ZzaWdjbE1DZ25MS3hGRVRudXpFQTNTTmFMMUt0eTN1d195bEowYVRaWFA5Z9IBmAJBVV95cUxQTGZVaDB2bTVWMmd3Y083b3c2ckdjc2dkZTFTVUZhdjltZm5vUmtfdW8zWHpCNFNhSzR0UWg5aFRCLWVZSXNxOUhYZzNQU0drdG9aR2J6T29VTE9CT19IMUk2QXY1X2JJMi01b2hLUUhIRkRiZmZqZDJNNk1KYmxGaVBoZ2MzbjhJd3lNUS0zZ3Uwel9lM0tvemM0OFo4T2F3c3VTQzIyQlg4em9oNWZxdXNlcTNtTlZ3bGFXcHRVc2dKSTI3NGJoSUdSdUlFLWlfdnU1MHItZXVCSFpyUnR1RFhGQVZ4ZkFPZS1oTDhPSFhSQzZiQWdNYkwtSjVYTEFqSHFjRWJ2WXk3SlM5ZVlYWDhkNlF4MG5a?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2xkYjh1U0FxRFhrV0YtUWJXRFJ2SFhSMVBnS1ZaZGdnZnRGOTExNUVyRV9xSkctU0I3bjlBTEtBZERrTUlqREIwSnpvVS1KN19KZlpyN09sck9kWVJLY05YOGQ2czI5dzZrRFJLUV9MTjBSNWRtS0ptWE90RnNHa1JoLTlnWGdZUmt2bERTM0p5WVo1MVhFVUYtVWtQdDB6NmRSMnhPT0tCTFNqQ1U4RkthaEhEVjlTdFdETjJsTVI3cWVVMXM4V05RYU9zWDNNZjdvLWJhQkRVdDlIVWVqS0NlamJmQ1ZzaWdjbE1DZ25MS3hGRVRudXpFQTNTTmFMMUt0eTN1d195bEowYVRaWFA5Z9IBmAJBVV95cUxQTGZVaDB2bTVWMmd3Y083b3c2ckdjc2dkZTFTVUZhdjltZm5vUmtfdW8zWHpCNFNhSzR0UWg5aFRCLWVZSXNxOUhYZzNQU0drdG9aR2J6T29VTE9CT19IMUk2QXY1X2JJMi01b2hLUUhIRkRiZmZqZDJNNk1KYmxGaVBoZ2MzbjhJd3lNUS0zZ3Uwel9lM0tvemM0OFo4T2F3c3VTQzIyQlg4em9oNWZxdXNlcTNtTlZ3bGFXcHRVc2dKSTI3NGJoSUdSdUlFLWlfdnU1MHItZXVCSFpyUnR1RFhGQVZ4ZkFPZS1oTDhPSFhSQzZiQWdNYkwtSjVYTEFqSHFjRWJ2WXk3SlM5ZVlYWDhkNlF4MG5a?oc=5)
+
+---
+
+### [Sanidad alerta de desabastecimiento de uno de los medicamentos más utilizados contra la hipertensión - 20 Minutos](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5)
+
+---
+
+### [Oficial y confirmado: Sanidad Sanidad alerta de 6 meses de desabastecimiento para uno de los tratamientos más utilizados en hipertensión - El Economista](https://news.google.com/rss/articles/CBMixgJBVV95cUxPaC1zbUJJVndQTmhPcXFCUUI1RE5fbXVfejlveVFUZTJlUEFKSzFzQTUzR0VlSW56LXJoNHFmTXoyZk5WU2pxLV9xVUVvUGFsa3hjU1BRTmVEeVFOSUJwLXZoMXJKLWhFZkNSODJjYVc5cGd4MmJGNWw1T1RsckZCVXZKTHZaYkpiTC1HUlczUnNqNGZOYVhlRjBmSjN0aVRQczgxNjJZZmtJaWZOMEZud0p4eHVubWhrTkNXUFBORFRwZC1kMjhOMDZRWklKMTZMUF8wc20ydTJNOEdMQ0NuS2FDUUo0bm55ZDFkSnE5Ulcwckk3SHRabTh5RGhWTGlyaUpVQmh5MGFjb2dEVnZVVmQxeHFpNGRicC1tbHg4SWk4S1A0SElrNjdrSnBhY3lfVmtiajAzeEdpTS1vcjBoVVBHSXRfZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMixgJBVV95cUxPaC1zbUJJVndQTmhPcXFCUUI1RE5fbXVfejlveVFUZTJlUEFKSzFzQTUzR0VlSW56LXJoNHFmTXoyZk5WU2pxLV9xVUVvUGFsa3hjU1BRTmVEeVFOSUJwLXZoMXJKLWhFZkNSODJjYVc5cGd4MmJGNWw1T1RsckZCVXZKTHZaYkpiTC1HUlczUnNqNGZOYVhlRjBmSjN0aVRQczgxNjJZZmtJaWZOMEZud0p4eHVubWhrTkNXUFBORFRwZC1kMjhOMDZRWklKMTZMUF8wc20ydTJNOEdMQ0NuS2FDUUo0bm55ZDFkSnE5Ulcwckk3SHRabTh5RGhWTGlyaUpVQmh5MGFjb2dEVnZVVmQxeHFpNGRicC1tbHg4SWk4S1A0SElrNjdrSnBhY3lfVmtiajAzeEdpTS1vcjBoVVBHSXRfZw?oc=5)
+
+---
+
+### [Si tomas enalapril para la hipertensión, Sanidad alerta de un desabastecimiento de seis meses](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX0hpNjVEN21PU1N5V0NIaXR0UUtkTzJTWldhSHBKUUFpaUYyb2Q5dzFTUnVBYUpDdlU1UHp4enk4eVFodkJieXl3OWFxLXNGWlRWRHVVZlhpcW5TV1Q3WEZMSTU4VEZoRWNERWxGeHZtQ1hTQ1B0QktZUWdGTHJ3NlhBQktLZFdrVlFub3FvWVNsZXY5UkwtM1o1Z1NoNF9wSnRBTUstMktOdUxDNmhyeWoxb3ZfMHh2TnMxZ21oNUU0R0wzRTNZRjQycnJfeTNE0gHrAUFVX3lxTFBRN255T2lXMG5PWEZCR25yNDhBNWdWTk14SEMtOFdqR0dIWEFFQ1RpUmtQRG1FejZSN3ZZVng5TGxOTzZFM1VsSEpLcWJETm9HcWFCWFlUd2gyQzZud3dKSGNxVGVsUVZVblh6djB6dW4tZzlPQ1ZTNXUtZlJBQjU1VWtqQk4wQzVQRThOOVREMEVCbVk4Mk9fRTNjNDhjclJsX0JBWDJyMXFJajJsbTczV0lEdVhhMmpjYk51RE0zUjZRUnlMNk9ZSGl3YnQ4TTFHMlg5OXIwMG45WDhYUWNIQXZadHFtVU02VXM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX0hpNjVEN21PU1N5V0NIaXR0UUtkTzJTWldhSHBKUUFpaUYyb2Q5dzFTUnVBYUpDdlU1UHp4enk4eVFodkJieXl3OWFxLXNGWlRWRHVVZlhpcW5TV1Q3WEZMSTU4VEZoRWNERWxGeHZtQ1hTQ1B0QktZUWdGTHJ3NlhBQktLZFdrVlFub3FvWVNsZXY5UkwtM1o1Z1NoNF9wSnRBTUstMktOdUxDNmhyeWoxb3ZfMHh2TnMxZ21oNUU0R0wzRTNZRjQycnJfeTNE0gHrAUFVX3lxTFBRN255T2lXMG5PWEZCR25yNDhBNWdWTk14SEMtOFdqR0dIWEFFQ1RpUmtQRG1FejZSN3ZZVng5TGxOTzZFM1VsSEpLcWJETm9HcWFCWFlUd2gyQzZud3dKSGNxVGVsUVZVblh6djB6dW4tZzlPQ1ZTNXUtZlJBQjU1VWtqQk4wQzVQRThOOVREMEVCbVk4Mk9fRTNjNDhjclJsX0JBWDJyMXFJajJsbTczV0lEdVhhMmpjYk51RE0zUjZRUnlMNk9ZSGl3YnQ4TTFHMlg5OXIwMG45WDhYUWNIQXZadHFtVU02VXM?oc=5)
+
+---
+
+### [Oficial y confirmado: Sanidad Sanidad alerta de 6 meses de desabastecimiento para uno de los tratamientos más utilizados en hipertensión - El Economista](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPZFFXM2lfVEZJb3RlWEpJSE1jNW4tcURkZFE0WE9HV1BqLUF4UldUZmV2WC1hc2t1RDVySk9MbHBlUlBTTzhFZjkwY3JYeDRxSTFVZ0JUYXRvOE9sVFpHQXVNM0VhMHpoNjRSSUFfMDBmQVlQVUItYUkxclgwVktWX1RadmpSZTdCU0NLQklWQWFoV1Z6ZnNqQzVOWV9LRGQ4RzhGQ1NwU0s0aXFNY0RDV3dxcWZGMUpWMGdvVGVKaFNfY3BJRHhjR2lPWE1USDVxcTFKUEUxVlRiX3dUVVRPR3FDT2dxZzRrcDNxUkhJNXhfa3dHZFpaWTVFUmJLVlhqcE5TTGZQMjBFTnVHVTFjVDlpNmRDNVZENWhFNzJqRGRSdzBFdVRuT0VaYlA4WlZGdlRaNVhRUllVek1mSUpFR1oyNA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPZFFXM2lfVEZJb3RlWEpJSE1jNW4tcURkZFE0WE9HV1BqLUF4UldUZmV2WC1hc2t1RDVySk9MbHBlUlBTTzhFZjkwY3JYeDRxSTFVZ0JUYXRvOE9sVFpHQXVNM0VhMHpoNjRSSUFfMDBmQVlQVUItYUkxclgwVktWX1RadmpSZTdCU0NLQklWQWFoV1Z6ZnNqQzVOWV9LRGQ4RzhGQ1NwU0s0aXFNY0RDV3dxcWZGMUpWMGdvVGVKaFNfY3BJRHhjR2lPWE1USDVxcTFKUEUxVlRiX3dUVVRPR3FDT2dxZzRrcDNxUkhJNXhfa3dHZFpaWTVFUmJLVlhqcE5TTGZQMjBFTnVHVTFjVDlpNmRDNVZENWhFNzJqRGRSdzBFdVRuT0VaYlA4WlZGdlRaNVhRUllVek1mSUpFR1oyNA?oc=5)
+
+---
+
+### [Alerta de Sanidad en las farmacias: más de seis meses sin uno de los medicamentos más usados contra la hipertensión](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1pPbFhsaWxlWGZ2NE9jUml6VXlFYkpFakd4TG9fdkxiZG42UjUtQnNsUjV6d0gtQjZLRDVVZTh0Mk1ad0tVNFpUaTJmdHBEWXhiNGpYX2k4S3J1Qk1xRDl5MHAza3QxS0lJcEFIYjFRM3RmSmxqTkt0emVXWFc3SFphUTFXelM3T2cyTUhpSWxmYjdhSGRJREIyMlZFWHRibXV1WjQweF80ZXVP0gGyAUFVX3lxTE82MjEwbi10WElxZU9EdWxJZFRlUDg2bkljZVBjZXVsQXhDbnFoOVZ4cDFvOHZtZkFKRGRTR1I1dlk3V0NyOTFodFFVNE5JalFGSHJLZ1N4UFk2R2NBb19yNVlsbTlsOWNSTXVJOUlWdWNQWTV5dVNGOWg4Nkw5RHd5bWVMQnpDMGtNeEd0dzdRZ0E5dEc2QmF3VExxaXJtNGF3UWVqT29saDdVR2F2MVdKb3c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Ideal](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1pPbFhsaWxlWGZ2NE9jUml6VXlFYkpFakd4TG9fdkxiZG42UjUtQnNsUjV6d0gtQjZLRDVVZTh0Mk1ad0tVNFpUaTJmdHBEWXhiNGpYX2k4S3J1Qk1xRDl5MHAza3QxS0lJcEFIYjFRM3RmSmxqTkt0emVXWFc3SFphUTFXelM3T2cyTUhpSWxmYjdhSGRJREIyMlZFWHRibXV1WjQweF80ZXVP0gGyAUFVX3lxTE82MjEwbi10WElxZU9EdWxJZFRlUDg2bkljZVBjZXVsQXhDbnFoOVZ4cDFvOHZtZkFKRGRTR1I1dlk3V0NyOTFodFFVNE5JalFGSHJLZ1N4UFk2R2NBb19yNVlsbTlsOWNSTXVJOUlWdWNQWTV5dVNGOWg4Nkw5RHd5bWVMQnpDMGtNeEd0dzdRZ0E5dEc2QmF3VExxaXJtNGF3UWVqT29saDdVR2F2MVdKb3c?oc=5)
+
+---
+
+### [Los pacientes con hipertensión y diabetes en Can Tho serán atendidos en los centros de salud locales.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
+
+---
+
+### [Qué factores se vinculan con una recaída de alopecia, según dermatólogos](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
+
+---
+
+### [Veradermics, la biotech de la calvicie, vale US$5.300M - El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
+
+---
 
 ### [Esta empresa de 5.000 millones de dólares quiere revolucionar el negocio contra la calvicie - Forbes España](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVA5d080dGRVSmhsZWlxeUtqRnhwcWhELXA1V0U0cUFhLUlVZ1BSajdzSlFMbTQ4MUxyRk9HNXhsYU1BQnFFdGxOeWtTanlfYURmV3VSMTRxdkRiY1laRi1EUTdlazJZWklfeU5GdDZuNGtBd1NuUUJlTFdiWXRzeU4wd3RMNE1lTmgyQTNR?oc=5)
 

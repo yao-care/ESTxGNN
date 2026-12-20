@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sulthiame. 10 indicaciones predichas."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Sulthiame
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sulthiame?">
-<strong>Sulthiame</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
+<strong>Sulthiame</strong> tiene actualmente <strong>13 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina las indicaciones predichas por IA para Sulthiame con las ú
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (13)
+
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
+### [Un hombre de 91 años sufrió un shock anafiláctico a causa de la picadura de una abeja.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5)
+
+---
+
+### [Colon irritable y microbiota: la advertencia de una especialista sobre cómo comemos y el estrés diario - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFIza0VCZnU1QmxBRlZWcy1BblA5MHV2S0RKc0tjM0t0OEZxUllxMThXY0o3UU90SERvRktuZXdGTEJhaEMtX3dhOGVJTVFaVEJKOF9PbDlMWldDOVkxT1dzdXVmSTU4Ni0ybWhPMHFkOFpBMVlwQUZUUUNEem5YNS1YTmEtU0ctVnM2c2NoNkJQVEM4UXZaQ2NpTGV3eVNBTndfYXpkR29oTXgwejBub0h3T1pkQW8yYnRvWkJJVmRBcE5tVTRQaEMtcXAxODdrUk9IbGZjd2hRVDJLYjR5Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFIza0VCZnU1QmxBRlZWcy1BblA5MHV2S0RKc0tjM0t0OEZxUllxMThXY0o3UU90SERvRktuZXdGTEJhaEMtX3dhOGVJTVFaVEJKOF9PbDlMWldDOVkxT1dzdXVmSTU4Ni0ybWhPMHFkOFpBMVlwQUZUUUNEem5YNS1YTmEtU0ctVnM2c2NoNkJQVEM4UXZaQ2NpTGV3eVNBTndfYXpkR29oTXgwejBub0h3T1pkQW8yYnRvWkJJVmRBcE5tVTRQaEMtcXAxODdrUk9IbGZjd2hRVDJLYjR5Zw?oc=5)
+
+---
+
+### [Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+2026-12-15 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+---
+
+### [Dieta baja en FODMAP: el error de convertir en permanente una solución temporal para el colon irritable](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlp4RWJRMkVRUFZ2bE9VZHNoclZBTTg5UzFmMUNGdnhISkl3aDBJWlJDTkNOZVdPX3FIR3ZDbUtDNUNDY0t3VC1qek5XYVo2SUFqanJGa3RfYnZvWk1pNWUxdTZUcHBldHpGdGdPQkRIM0xSZ3NUZnZVQmlnTXZ1YnBHeEZHa2J2dGk5bXdxUkpCTEZNZU5DeEJWc2FoTUI5Skdya0gtWUxZR2FYMThSNVltVk3SAboBQVVfeXFMTWRBcXJndktaN3VaanhsQUxqNFlib25TOEZhV1gwX1lFU0hYUTczekQ1U2hIUFhGb1B5OU5FR3MyOU1wRDlweWNuN0ZhalpFWjltbW92R1Z6X042LTJYc2Jqb3VVTnRzS2xCbUplMks1a19pVHZpNExqa0Y4Nnk4TEdBWlE5b1NIOTJZS2NPUTc2MDdZQm5fNDF6WklDYkJQY1diRXZWejVnenRFWVFtQXJmYXhkdk5tMkJR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlp4RWJRMkVRUFZ2bE9VZHNoclZBTTg5UzFmMUNGdnhISkl3aDBJWlJDTkNOZVdPX3FIR3ZDbUtDNUNDY0t3VC1qek5XYVo2SUFqanJGa3RfYnZvWk1pNWUxdTZUcHBldHpGdGdPQkRIM0xSZ3NUZnZVQmlnTXZ1YnBHeEZHa2J2dGk5bXdxUkpCTEZNZU5DeEJWc2FoTUI5Skdya0gtWUxZR2FYMThSNVltVk3SAboBQVVfeXFMTWRBcXJndktaN3VaanhsQUxqNFlib25TOEZhV1gwX1lFU0hYUTczekQ1U2hIUFhGb1B5OU5FR3MyOU1wRDlweWNuN0ZhalpFWjltbW92R1Z6X042LTJYc2Jqb3VVTnRzS2xCbUplMks1a19pVHZpNExqa0Y4Nnk4TEdBWlE5b1NIOTJZS2NPUTc2MDdZQm5fNDF6WklDYkJQY1diRXZWejVnenRFWVFtQXJmYXhkdk5tMkJR?oc=5)
+
+---
 
 ### [Fani García, bioquímica, sobre el colon irritable y la microbiota: 'A veces es más importante el cómo comemos que el qué comemos para sentirnos bien' - El Tiempo](https://news.google.com/rss/articles/CBMimwJBVV95cUxPMGRaSnZfS05jZGgzU0IyUWx5LUNBNTZLRGFPWVhQb0cydWhYVDczYkpSZUtHeEpKeVg5N3pMYzVCbVVsQldFZVIyR183bEhXZEtudVRHQi1tMDVRQ2pIYU5YVENZTTFoM0R1SWpCb2dWRFd3LVBLOWc5QmFZZldYMVJGYmY4M0ZvNTVrdzhzVUhaM0J2SUVxbHl2MTNLeS0zYnJnSFFFd0RuUEpRZ1RrcUt3Q0pyakRnbWR0UzhRRlZfLVZTMlRURkVLZGhLUFpuMWNvZHltWm1zVnVleWt1LWxrall0VmhyeEdwck5sRHZqdU5wRGxILU11UGpxWkhzdF9oU1pueWsxUnBON21qZDFuYnRkdG9XaWdZ0gGgAkFVX3lxTE9EME5sa1I4VmQtalhYSnF2dHV2bi1VSVRRb3FhdlM5dG1kallqQm42a1BNeC1xakF4MmtUNnFpQkd4dzFqeWtrQ294YWlFRFgxQnIxazV0RFZDeHFsSm9BNFFyS3BEOFV0OGc4eE12UXQ4QklseHluWnZFM0FzRVctRlJxTUJudHhpUGo0RXpKVmIwRTBFbHNTNmlxSGhXRFljaC1TbW9lQXZDNTl0RHN4MTJwcExEc2RwcFFZVlJqUlY3dXRNYS1ObWJnZzJuZHJULVBLckM4c0VrWkh5d19iNHlwN1NaZmJnMk5obW1qcXZHWktTVDdPbVJPWUhkQnBkbG1kNFVYVmI2ZG94ZWFsaGpMbXFlWVlwT1g2MlhyOQ?oc=5)
 
@@ -71,6 +121,16 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUE5MT
 <span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
 
 Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakpyT0l2eWNuV3VFek5OSU5DU3N2b1JrQXUxeWgxUWhWaXVQa2RRNFFEb3F5V2pfdjhfcmFfNWFUOGljTlFzQWlCOGszU2sxNng3TlBWSnY4Nnl0YlBJS2doVkFac0M1S2wyWEg0MnZtT01qNHE3RG1hTVU1NDdxaWVkWnlwdEN6Z3lNYlIzVG4ySW5zX25kLXVBVGUzY241QWlFR0VpVVNUd19JOHkxajZrbHJObHpJcTlVRFUwTHpHbzg?oc=5)
+
+---
+
+### [Rafa Guerrero, psicólogo: "Una psoriasis, un herpes, un colon irritable o incluso las taquicardias pueden ser señales de que tu cuerpo se queja" - Mundo Deportivo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTWtMZ2M5aTZMWVVkb1hSQ0x4MjZpY2F6R1YwUWdqNG5HYjFCdFRXWGZONFR0cDFhVXlxZkdqUnhMamxBOXc5MFRrVjB3NTB6OVI4eGJScHlLVFgzQmJWcGtmaEQ0OXZTY2hJZWNxLVRJWUNPdnFVZUJBOHFHMk9BMFdqOGVXdV80Zy1BbmxqbFpxRDA3OVZNcmgtRVR6bGhZY0NYTFI2X2gyUngteVdlTDhIQmNTRnBBbEdtd0pveUwxR2tyOXFzUEo5MUVzdE80RDVPNVFLWG5iTEFIb3pwaG9BVm1GdDYwZHFnUUh5Q1JlUk5KcGFr0gGEAkFVX3lxTE9nc2tLbTBsNG5xN1JOOGdKbUxrQlRZZk8zNFpGM3hQSk45NkxUMkc3MVJKYlZIR3pHU3JXRnQ5UWNfcUIzMWxBSnlZYzVJRVhGX1FSUWJLeTZBb2pPa0FKMWtMd2ZzYTg1blpYS2d0OV81Qy1acDRxMFFmSUpTZVRkZ3M0TS1XcW4zNjZYTjczQkFpMy1ZdXBWLTB5X2ZZTkVsa0JzWkw4Y3pYMGItQWFMTkZ2bmc1UDhhRGlnd0FlSDBZc0R1R0R0RXR3MXpQOXV2UlRjUXBqZkQ5ZWVYbXdjR0VpRjR4OEt2dEVCeFRra0FGY21GdExzcXFGSVFSUncwWW5O?oc=5)
+
+2026-12-09 <span class="news-indication-tag">colon irritable</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [Mundo Deportivo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTWtMZ2M5aTZMWVVkb1hSQ0x4MjZpY2F6R1YwUWdqNG5HYjFCdFRXWGZONFR0cDFhVXlxZkdqUnhMamxBOXc5MFRrVjB3NTB6OVI4eGJScHlLVFgzQmJWcGtmaEQ0OXZTY2hJZWNxLVRJWUNPdnFVZUJBOHFHMk9BMFdqOGVXdV80Zy1BbmxqbFpxRDA3OVZNcmgtRVR6bGhZY0NYTFI2X2gyUngteVdlTDhIQmNTRnBBbEdtd0pveUwxR2tyOXFzUEo5MUVzdE80RDVPNVFLWG5iTEFIb3pwaG9BVm1GdDYwZHFnUUh5Q1JlUk5KcGFr0gGEAkFVX3lxTE9nc2tLbTBsNG5xN1JOOGdKbUxrQlRZZk8zNFpGM3hQSk45NkxUMkc3MVJKYlZIR3pHU3JXRnQ5UWNfcUIzMWxBSnlZYzVJRVhGX1FSUWJLeTZBb2pPa0FKMWtMd2ZzYTg1blpYS2d0OV81Qy1acDRxMFFmSUpTZVRkZ3M0TS1XcW4zNjZYTjczQkFpMy1ZdXBWLTB5X2ZZTkVsa0JzWkw4Y3pYMGItQWFMTkZ2bmc1UDhhRGlnd0FlSDBZc0R1R0R0RXR3MXpQOXV2UlRjUXBqZkQ5ZWVYbXdjR0VpRjR4OEt2dEVCeFRra0FGY21GdExzcXFGSVFSUncwWW5O?oc=5)
 
 ---
 

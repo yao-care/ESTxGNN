@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre anemia falciforme (sickle cell disease and related diseases)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre anemia falciforme (sickle cell disease and related diseases). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre anemia falciforme (sickle cell disease and related diseases). 13 noticias, 1 medicamentos relacionados."
 permalink: /news/sickle-cell-disease-and-related-diseases/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre anemia falciforme (sickle cell disease and related diseases)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre anemia falciforme (sickle cell disease and related diseases)?">
-<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ Esta página reúne las últimas noticias de salud sobre «anemia falciforme» y
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (13)
+
+### [Niño de 6 años supera anemia falciforme tras trasplante de médula y celebra la Navidad en el hospital](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTDJSRGQzc2JjcnFqdFJWdndCX242UzNvOWxmZ21CZndGaFRCa0dSVlVLUFZtQzZJZHZSZ1poMDZmY2hqNklYSVF6VHFkX2xaTllhdFByal9KTG5acFRCZ2tJTkY0LXVvQVRfV3c1MGtXS0pvaFFFaUYxWkNaX19hOUEzeWNzb01mSnhxTFpybTJjYV84RENEekd2MDQ5aGNEek5aTHA4RFpZUmRRQnZzYlNzX0xZLTZGR0pNUVFSUXFMcXdmQmtMYTZjaU1GdUllWTJvZ0JURXd0amZEZ2R2Y3d4c3VIeG0yX2s4?oc=5)
+
+2026-12-18
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTDJSRGQzc2JjcnFqdFJWdndCX242UzNvOWxmZ21CZndGaFRCa0dSVlVLUFZtQzZJZHZSZ1poMDZmY2hqNklYSVF6VHFkX2xaTllhdFByal9KTG5acFRCZ2tJTkY0LXVvQVRfV3c1MGtXS0pvaFFFaUYxWkNaX19hOUEzeWNzb01mSnhxTFpybTJjYV84RENEekd2MDQ5aGNEek5aTHA4RFpZUmRRQnZzYlNzX0xZLTZGR0pNUVFSUXFMcXdmQmtMYTZjaU1GdUllWTJvZ0JURXd0amZEZ2R2Y3d4c3VIeG0yX2s4?oc=5)
+
+---
+
+### [Fármaco experimental reduce en un 27 % las crisis dolorosas en pacientes con anemia falciforme - Diario de Salud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTY5WXNrMG16enlydXU1eUpXaThFU2RNSmEzcU45blJtMzc2NE9oalZGdWVxbk5Kek5zbnlmcjNCVE9oOVFNSlpReXA3dEJVbXdrM0tRYUg4UmJQeUNXbTUzTTZqUG81RjdJZU1Ha01SMXJkamw1UVNBRmhTWmpYTW5VTHlleTVsOXJ1UmxfRWJIUVBsQ19hOUxZYnRia0dYT0FSemxmY2lkWUxmRlpfV1AyVC1uSVFBV3RyVW80Y1BBNTBTVzhQREZZM1RsNnJNRFpr?oc=5)
+
+2026-12-16
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTY5WXNrMG16enlydXU1eUpXaThFU2RNSmEzcU45blJtMzc2NE9oalZGdWVxbk5Kek5zbnlmcjNCVE9oOVFNSlpReXA3dEJVbXdrM0tRYUg4UmJQeUNXbTUzTTZqUG81RjdJZU1Ha01SMXJkamw1UVNBRmhTWmpYTW5VTHlleTVsOXJ1UmxfRWJIUVBsQ19hOUxZYnRia0dYT0FSemxmY2lkWUxmRlpfV1AyVC1uSVFBV3RyVW80Y1BBNTBTVzhQREZZM1RsNnJNRFpr?oc=5)
+
+---
+
+### [El etavopivat de Novo Nordisk muestra mejoras significativas en tratamiento de anemia falciforme](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjU3Y2ZzdWstUmoyQW1HcWNCZUtIOEFzTGZ4S1FrZkwwR0N6NVpDSl9CVGl6MUFFc2NVUFRabm9abHA4bWY1V2ZVTEs3ejlINVdIRFpnOEYzci10ekJfSHJzVi1EUGVzeEZSaG82M0xpWWdlbU9xYUlTREpWQk1hSG4yM0JtMUk4Nlhlc2cxcDM?oc=5)
+
+2026-12-15
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjU3Y2ZzdWstUmoyQW1HcWNCZUtIOEFzTGZ4S1FrZkwwR0N6NVpDSl9CVGl6MUFFc2NVUFRabm9abHA4bWY1V2ZVTEs3ejlINVdIRFpnOEYzci10ekJfSHJzVi1EUGVzeEZSaG82M0xpWWdlbU9xYUlTREpWQk1hSG4yM0JtMUk4Nlhlc2cxcDM?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE16b0tNQU4ydi1nbm9malhnNTNyc1RCNFpmcURhcEVPWDRKakZCQmhxRG9XUHpUUmozQWxvS1VIRGJoaWpNVzhCWnQtZzBTeElYb3NFSmtGWnAzUzJwQmpzbGpQUVJBMU5ieGEwdU9LUlo3enI4V1NzSA?oc=5)
+
+---
+
+### [Éxito clínico de fase 3 para el etavopivat de Novo en la drepanocitosis - MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnZ1TzFYZFVFRzJlNkxDS3NPNDlFRXhHaGRxT3pIY2xrelB2d0VqNExNeEYtMG9QUDRDUUdTTW1wVTJBemVtT3Y3MC1hNlpwN1VYdTExejFybncwYXI3NWJxbFJJczhlS1EzenZWSVI4TlhQODNpZXA3d0RIRzNDV3ZDODZGUExBNVdUanEwaF84YVZDNkd5dTVsN1lWeE95RmlOb1g5RVVfYTlzbDNvZXpZM29aeDQ2ZjJkZjZpazJySEtJRFE?oc=5)
+
+2026-12-15
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnZ1TzFYZFVFRzJlNkxDS3NPNDlFRXhHaGRxT3pIY2xrelB2d0VqNExNeEYtMG9QUDRDUUdTTW1wVTJBemVtT3Y3MC1hNlpwN1VYdTExejFybncwYXI3NWJxbFJJczhlS1EzenZWSVI4TlhQODNpZXA3d0RIRzNDV3ZDODZGUExBNVdUanEwaF84YVZDNkd5dTVsN1lWeE95RmlOb1g5RVVfYTlzbDNvZXpZM29aeDQ2ZjJkZjZpazJySEtJRFE?oc=5)
+
+---
+
+### [El recambio de glóbulos rojos reduce eventos agudos en anemia falciforme de alto riesgo](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdVIyOU5OT3EwZVFqazBjOFc4aHlOdWJnV0hQVk1na2FXQmlqbkNnXzhHT3ZKQlotUVRZX3M4SFJCUVQxWGhxT2lHSHYzX3dTWllmY1FESGhuRzhtdGxsRWVUd08wMERoS2pKbWZQSQ?oc=5)
+
+2026-12-15
+
+Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdVIyOU5OT3EwZVFqazBjOFc4aHlOdWJnV0hQVk1na2FXQmlqbkNnXzhHT3ZKQlotUVRZX3M4SFJCUVQxWGhxT2lHSHYzX3dTWllmY1FESGhuRzhtdGxsRWVUd08wMERoS2pKbWZQSQ?oc=5)
+
+---
 
 ### [Terapia de Beam Therapeutics para anemia falciforme sin crisis graves - Investing.com España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0Q0Zk9ZbmdUWFYxbURmS0hiZkh4ck5qcVI1Uzd6dE5keUxXeXNFekRQZ1FiS2xsUmwySFAxb2JxcUwzS21NMFdWVXFGS2xmSlBfRTgxLUxtNmVZVzRMSVdNVkxfeE5CdHpnWk5wNGQxeFBFYzhjd2ZRQkRBNU1jN1BKWDREM0E2Vmd6ejF1eElaeER2V2J5UFR6VjFPVVh3Tm9KbThLQk9GeGNmQjFVVXdza205QjNUQ0luanFTSXR1MTg?oc=5)
 

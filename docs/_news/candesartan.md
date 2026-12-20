@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Candesartan. 9 indicaciones predichas."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Candesartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Candesartan?">
-<strong>Candesartan</strong> tiene actualmente <strong>47 noticias</strong> y 9 indicaciones predichas.
+<strong>Candesartan</strong> tiene actualmente <strong>50 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,237 @@ Esta página combina las indicaciones predichas por IA para Candesartan con las 
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (50)
+
+### [Presentaron en Mar del Plata avances científicos para el tratamiento del Parkinson y la migraña - El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
+
+---
+
+### [Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2xkYjh1U0FxRFhrV0YtUWJXRFJ2SFhSMVBnS1ZaZGdnZnRGOTExNUVyRV9xSkctU0I3bjlBTEtBZERrTUlqREIwSnpvVS1KN19KZlpyN09sck9kWVJLY05YOGQ2czI5dzZrRFJLUV9MTjBSNWRtS0ptWE90RnNHa1JoLTlnWGdZUmt2bERTM0p5WVo1MVhFVUYtVWtQdDB6NmRSMnhPT0tCTFNqQ1U4RkthaEhEVjlTdFdETjJsTVI3cWVVMXM4V05RYU9zWDNNZjdvLWJhQkRVdDlIVWVqS0NlamJmQ1ZzaWdjbE1DZ25MS3hGRVRudXpFQTNTTmFMMUt0eTN1d195bEowYVRaWFA5Z9IBmAJBVV95cUxQTGZVaDB2bTVWMmd3Y083b3c2ckdjc2dkZTFTVUZhdjltZm5vUmtfdW8zWHpCNFNhSzR0UWg5aFRCLWVZSXNxOUhYZzNQU0drdG9aR2J6T29VTE9CT19IMUk2QXY1X2JJMi01b2hLUUhIRkRiZmZqZDJNNk1KYmxGaVBoZ2MzbjhJd3lNUS0zZ3Uwel9lM0tvemM0OFo4T2F3c3VTQzIyQlg4em9oNWZxdXNlcTNtTlZ3bGFXcHRVc2dKSTI3NGJoSUdSdUlFLWlfdnU1MHItZXVCSFpyUnR1RFhGQVZ4ZkFPZS1oTDhPSFhSQzZiQWdNYkwtSjVYTEFqSHFjRWJ2WXk3SlM5ZVlYWDhkNlF4MG5a?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2xkYjh1U0FxRFhrV0YtUWJXRFJ2SFhSMVBnS1ZaZGdnZnRGOTExNUVyRV9xSkctU0I3bjlBTEtBZERrTUlqREIwSnpvVS1KN19KZlpyN09sck9kWVJLY05YOGQ2czI5dzZrRFJLUV9MTjBSNWRtS0ptWE90RnNHa1JoLTlnWGdZUmt2bERTM0p5WVo1MVhFVUYtVWtQdDB6NmRSMnhPT0tCTFNqQ1U4RkthaEhEVjlTdFdETjJsTVI3cWVVMXM4V05RYU9zWDNNZjdvLWJhQkRVdDlIVWVqS0NlamJmQ1ZzaWdjbE1DZ25MS3hGRVRudXpFQTNTTmFMMUt0eTN1d195bEowYVRaWFA5Z9IBmAJBVV95cUxQTGZVaDB2bTVWMmd3Y083b3c2ckdjc2dkZTFTVUZhdjltZm5vUmtfdW8zWHpCNFNhSzR0UWg5aFRCLWVZSXNxOUhYZzNQU0drdG9aR2J6T29VTE9CT19IMUk2QXY1X2JJMi01b2hLUUhIRkRiZmZqZDJNNk1KYmxGaVBoZ2MzbjhJd3lNUS0zZ3Uwel9lM0tvemM0OFo4T2F3c3VTQzIyQlg4em9oNWZxdXNlcTNtTlZ3bGFXcHRVc2dKSTI3NGJoSUdSdUlFLWlfdnU1MHItZXVCSFpyUnR1RFhGQVZ4ZkFPZS1oTDhPSFhSQzZiQWdNYkwtSjVYTEFqSHFjRWJ2WXk3SlM5ZVlYWDhkNlF4MG5a?oc=5)
+
+---
+
+### [Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
+
+---
+
+### [Sanidad alerta de desabastecimiento de uno de los medicamentos más utilizados contra la hipertensión - 20 Minutos](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5)
+
+---
+
+### [«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
+
+---
+
+### [Oficial y confirmado: Sanidad Sanidad alerta de 6 meses de desabastecimiento para uno de los tratamientos más utilizados en hipertensión - El Economista](https://news.google.com/rss/articles/CBMixgJBVV95cUxPaC1zbUJJVndQTmhPcXFCUUI1RE5fbXVfejlveVFUZTJlUEFKSzFzQTUzR0VlSW56LXJoNHFmTXoyZk5WU2pxLV9xVUVvUGFsa3hjU1BRTmVEeVFOSUJwLXZoMXJKLWhFZkNSODJjYVc5cGd4MmJGNWw1T1RsckZCVXZKTHZaYkpiTC1HUlczUnNqNGZOYVhlRjBmSjN0aVRQczgxNjJZZmtJaWZOMEZud0p4eHVubWhrTkNXUFBORFRwZC1kMjhOMDZRWklKMTZMUF8wc20ydTJNOEdMQ0NuS2FDUUo0bm55ZDFkSnE5Ulcwckk3SHRabTh5RGhWTGlyaUpVQmh5MGFjb2dEVnZVVmQxeHFpNGRicC1tbHg4SWk4S1A0SElrNjdrSnBhY3lfVmtiajAzeEdpTS1vcjBoVVBHSXRfZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMixgJBVV95cUxPaC1zbUJJVndQTmhPcXFCUUI1RE5fbXVfejlveVFUZTJlUEFKSzFzQTUzR0VlSW56LXJoNHFmTXoyZk5WU2pxLV9xVUVvUGFsa3hjU1BRTmVEeVFOSUJwLXZoMXJKLWhFZkNSODJjYVc5cGd4MmJGNWw1T1RsckZCVXZKTHZaYkpiTC1HUlczUnNqNGZOYVhlRjBmSjN0aVRQczgxNjJZZmtJaWZOMEZud0p4eHVubWhrTkNXUFBORFRwZC1kMjhOMDZRWklKMTZMUF8wc20ydTJNOEdMQ0NuS2FDUUo0bm55ZDFkSnE5Ulcwckk3SHRabTh5RGhWTGlyaUpVQmh5MGFjb2dEVnZVVmQxeHFpNGRicC1tbHg4SWk4S1A0SElrNjdrSnBhY3lfVmtiajAzeEdpTS1vcjBoVVBHSXRfZw?oc=5)
+
+---
+
+### [Si tomas enalapril para la hipertensión, Sanidad alerta de un desabastecimiento de seis meses](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX0hpNjVEN21PU1N5V0NIaXR0UUtkTzJTWldhSHBKUUFpaUYyb2Q5dzFTUnVBYUpDdlU1UHp4enk4eVFodkJieXl3OWFxLXNGWlRWRHVVZlhpcW5TV1Q3WEZMSTU4VEZoRWNERWxGeHZtQ1hTQ1B0QktZUWdGTHJ3NlhBQktLZFdrVlFub3FvWVNsZXY5UkwtM1o1Z1NoNF9wSnRBTUstMktOdUxDNmhyeWoxb3ZfMHh2TnMxZ21oNUU0R0wzRTNZRjQycnJfeTNE0gHrAUFVX3lxTFBRN255T2lXMG5PWEZCR25yNDhBNWdWTk14SEMtOFdqR0dIWEFFQ1RpUmtQRG1FejZSN3ZZVng5TGxOTzZFM1VsSEpLcWJETm9HcWFCWFlUd2gyQzZud3dKSGNxVGVsUVZVblh6djB6dW4tZzlPQ1ZTNXUtZlJBQjU1VWtqQk4wQzVQRThOOVREMEVCbVk4Mk9fRTNjNDhjclJsX0JBWDJyMXFJajJsbTczV0lEdVhhMmpjYk51RE0zUjZRUnlMNk9ZSGl3YnQ4TTFHMlg5OXIwMG45WDhYUWNIQXZadHFtVU02VXM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX0hpNjVEN21PU1N5V0NIaXR0UUtkTzJTWldhSHBKUUFpaUYyb2Q5dzFTUnVBYUpDdlU1UHp4enk4eVFodkJieXl3OWFxLXNGWlRWRHVVZlhpcW5TV1Q3WEZMSTU4VEZoRWNERWxGeHZtQ1hTQ1B0QktZUWdGTHJ3NlhBQktLZFdrVlFub3FvWVNsZXY5UkwtM1o1Z1NoNF9wSnRBTUstMktOdUxDNmhyeWoxb3ZfMHh2TnMxZ21oNUU0R0wzRTNZRjQycnJfeTNE0gHrAUFVX3lxTFBRN255T2lXMG5PWEZCR25yNDhBNWdWTk14SEMtOFdqR0dIWEFFQ1RpUmtQRG1FejZSN3ZZVng5TGxOTzZFM1VsSEpLcWJETm9HcWFCWFlUd2gyQzZud3dKSGNxVGVsUVZVblh6djB6dW4tZzlPQ1ZTNXUtZlJBQjU1VWtqQk4wQzVQRThOOVREMEVCbVk4Mk9fRTNjNDhjclJsX0JBWDJyMXFJajJsbTczV0lEdVhhMmpjYk51RE0zUjZRUnlMNk9ZSGl3YnQ4TTFHMlg5OXIwMG45WDhYUWNIQXZadHFtVU02VXM?oc=5)
+
+---
+
+### [Presentaron avances en el tratamiento del Parkinson y la migraña durante el 63º Congreso Argentino de Neurología en Mar del Plata - Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
+
+---
+
+### [Oficial y confirmado: Sanidad Sanidad alerta de 6 meses de desabastecimiento para uno de los tratamientos más utilizados en hipertensión - El Economista](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPZFFXM2lfVEZJb3RlWEpJSE1jNW4tcURkZFE0WE9HV1BqLUF4UldUZmV2WC1hc2t1RDVySk9MbHBlUlBTTzhFZjkwY3JYeDRxSTFVZ0JUYXRvOE9sVFpHQXVNM0VhMHpoNjRSSUFfMDBmQVlQVUItYUkxclgwVktWX1RadmpSZTdCU0NLQklWQWFoV1Z6ZnNqQzVOWV9LRGQ4RzhGQ1NwU0s0aXFNY0RDV3dxcWZGMUpWMGdvVGVKaFNfY3BJRHhjR2lPWE1USDVxcTFKUEUxVlRiX3dUVVRPR3FDT2dxZzRrcDNxUkhJNXhfa3dHZFpaWTVFUmJLVlhqcE5TTGZQMjBFTnVHVTFjVDlpNmRDNVZENWhFNzJqRGRSdzBFdVRuT0VaYlA4WlZGdlRaNVhRUllVek1mSUpFR1oyNA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPZFFXM2lfVEZJb3RlWEpJSE1jNW4tcURkZFE0WE9HV1BqLUF4UldUZmV2WC1hc2t1RDVySk9MbHBlUlBTTzhFZjkwY3JYeDRxSTFVZ0JUYXRvOE9sVFpHQXVNM0VhMHpoNjRSSUFfMDBmQVlQVUItYUkxclgwVktWX1RadmpSZTdCU0NLQklWQWFoV1Z6ZnNqQzVOWV9LRGQ4RzhGQ1NwU0s0aXFNY0RDV3dxcWZGMUpWMGdvVGVKaFNfY3BJRHhjR2lPWE1USDVxcTFKUEUxVlRiX3dUVVRPR3FDT2dxZzRrcDNxUkhJNXhfa3dHZFpaWTVFUmJLVlhqcE5TTGZQMjBFTnVHVTFjVDlpNmRDNVZENWhFNzJqRGRSdzBFdVRuT0VaYlA4WlZGdlRaNVhRUllVek1mSUpFR1oyNA?oc=5)
+
+---
+
+### [La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
+
+---
+
+### [Estiman que en Argentina, unos 4,3 millones de habitantes padecen migraña](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVhROWRjX195dllFcWYzZzBoSThzRjhoeHBraDh0M3hIY1JSbDhRa3l3RVBUUUV5RF82YTlVZ0hsTk9MaUFJS0lUREVieXdPWlZpTWpJSXNiRmI1cFpsWVVycEM5c2R1M2xWbEIyN3pSa0JjdkdiSkxBNE1rTHpoWUVTTW5SdFFweUFwVFNGd1FZNDhOcmZoM290Qkk1MGhIQk9QaXZRUHd0QllJeEHSAbMBQVVfeXFMTmVjWXVETTBhN2V0RkJ5UER2M1hfaU1ub3pTb3JJSTBSc0J4c2I5T2JPdGFTTXBOSnNpRFlYendKeUdxOXJhZzVsNTZ3bXhKYUxYcVpHNTlsNm1BR2ZsZlVnSmdzRldXSGd2cFlNYnNQYXdRdVg1VmNUUDhOTkRjeGNvaG5td2MtdEdnaDN2eW8xSEoxS0JHY1BVamQwbVJ3M0JDSlZCVHBuV1ZLcm1jdXh3SkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [puntal.com.ar](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVhROWRjX195dllFcWYzZzBoSThzRjhoeHBraDh0M3hIY1JSbDhRa3l3RVBUUUV5RF82YTlVZ0hsTk9MaUFJS0lUREVieXdPWlZpTWpJSXNiRmI1cFpsWVVycEM5c2R1M2xWbEIyN3pSa0JjdkdiSkxBNE1rTHpoWUVTTW5SdFFweUFwVFNGd1FZNDhOcmZoM290Qkk1MGhIQk9QaXZRUHd0QllJeEHSAbMBQVVfeXFMTmVjWXVETTBhN2V0RkJ5UER2M1hfaU1ub3pTb3JJSTBSc0J4c2I5T2JPdGFTTXBOSnNpRFlYendKeUdxOXJhZzVsNTZ3bXhKYUxYcVpHNTlsNm1BR2ZsZlVnSmdzRldXSGd2cFlNYnNQYXdRdVg1VmNUUDhOTkRjeGNvaG5td2MtdEdnaDN2eW8xSEoxS0JHY1BVamQwbVJ3M0JDSlZCVHBuV1ZLcm1jdXh3SkE?oc=5)
+
+---
+
+### [Alerta de Sanidad en las farmacias: más de seis meses sin uno de los medicamentos más usados contra la hipertensión](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1pPbFhsaWxlWGZ2NE9jUml6VXlFYkpFakd4TG9fdkxiZG42UjUtQnNsUjV6d0gtQjZLRDVVZTh0Mk1ad0tVNFpUaTJmdHBEWXhiNGpYX2k4S3J1Qk1xRDl5MHAza3QxS0lJcEFIYjFRM3RmSmxqTkt0emVXWFc3SFphUTFXelM3T2cyTUhpSWxmYjdhSGRJREIyMlZFWHRibXV1WjQweF80ZXVP0gGyAUFVX3lxTE82MjEwbi10WElxZU9EdWxJZFRlUDg2bkljZVBjZXVsQXhDbnFoOVZ4cDFvOHZtZkFKRGRTR1I1dlk3V0NyOTFodFFVNE5JalFGSHJLZ1N4UFk2R2NBb19yNVlsbTlsOWNSTXVJOUlWdWNQWTV5dVNGOWg4Nkw5RHd5bWVMQnpDMGtNeEd0dzdRZ0E5dEc2QmF3VExxaXJtNGF3UWVqT29saDdVR2F2MVdKb3c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Ideal](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1pPbFhsaWxlWGZ2NE9jUml6VXlFYkpFakd4TG9fdkxiZG42UjUtQnNsUjV6d0gtQjZLRDVVZTh0Mk1ad0tVNFpUaTJmdHBEWXhiNGpYX2k4S3J1Qk1xRDl5MHAza3QxS0lJcEFIYjFRM3RmSmxqTkt0emVXWFc3SFphUTFXelM3T2cyTUhpSWxmYjdhSGRJREIyMlZFWHRibXV1WjQweF80ZXVP0gGyAUFVX3lxTE82MjEwbi10WElxZU9EdWxJZFRlUDg2bkljZVBjZXVsQXhDbnFoOVZ4cDFvOHZtZkFKRGRTR1I1dlk3V0NyOTFodFFVNE5JalFGSHJLZ1N4UFk2R2NBb19yNVlsbTlsOWNSTXVJOUlWdWNQWTV5dVNGOWg4Nkw5RHd5bWVMQnpDMGtNeEd0dzdRZ0E5dEc2QmF3VExxaXJtNGF3UWVqT29saDdVR2F2MVdKb3c?oc=5)
+
+---
+
+### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+---
+
+### [En Argentina, 4,3 millones de personas viven con migraña - El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRmx6R0l1clJwaHFSM1FMZ0xLdlNMRlhUQ2N6TEN2YTYweXhtUWVwYWRGbzlsZnlkcVJOUm9fVlE0eVNIODRuVnFMRHJMdVBKQ0g3UnRuN3hGN0hrNFFQOEdVUmVWeE8wUHl2NW5HWmVZalhseG1pcVVKTnJXandkd1ZxSkxmbEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRmx6R0l1clJwaHFSM1FMZ0xLdlNMRlhUQ2N6TEN2YTYweXhtUWVwYWRGbzlsZnlkcVJOUm9fVlE0eVNIODRuVnFMRHJMdVBKQ0g3UnRuN3hGN0hrNFFQOEdVUmVWeE8wUHl2NW5HWmVZalhseG1pcVVKTnJXandkd1ZxSkxmbEE?oc=5)
+
+---
+
+### [AbobotulinumtoxinA muestra eficacia en la prevención de la migraña episódica y crónica - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1B1ZXduQlRmeGZyQS12NkZqbmg1WXdzUGJ5LUJqSkJhRFdQRUVKcnlfVlRJWEFQdDFrUmtIUlFTX0RINWJlUUNjbEpoUmlnLWNSbENJSjh4a2FEdHAwVHNmTm9sTDJ4Tnh1Z0g2cHZ6TDl2ekpjNENBNHR6SWtYVnJETnRMX3ZCT1RNODBCNTB5SnBRamNEZktrdFRRNVlaUktIVC1tSXR2T2x2RGJsbVNRYVpYYXRkTUFLdjFpM2HSAbsBQVVfeXFMT3pjaGFhSmxpT0F0YmpqUHFlNFdsYjlDYzhDVEI1VVJHdzFmRmNoOTVnUzlKT0xaLXgteGZEZ21LS0EzMkxwRUtWVHhkS3BYV0hpSjd2OGlZOE10c2FubFZFZFc2LVdvSmlwbkozcUxqeXNuSkRoc3BIVUx0dldFOVJqTWlQdWxsci1HUkp5Njg3R2JkRFJSNnVRcFhZZkFYUC1hcXAwTk8xc0pPYjdMMTlnNmhxcDd6akNsSQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1B1ZXduQlRmeGZyQS12NkZqbmg1WXdzUGJ5LUJqSkJhRFdQRUVKcnlfVlRJWEFQdDFrUmtIUlFTX0RINWJlUUNjbEpoUmlnLWNSbENJSjh4a2FEdHAwVHNmTm9sTDJ4Tnh1Z0g2cHZ6TDl2ekpjNENBNHR6SWtYVnJETnRMX3ZCT1RNODBCNTB5SnBRamNEZktrdFRRNVlaUktIVC1tSXR2T2x2RGJsbVNRYVpYYXRkTUFLdjFpM2HSAbsBQVVfeXFMT3pjaGFhSmxpT0F0YmpqUHFlNFdsYjlDYzhDVEI1VVJHdzFmRmNoOTVnUzlKT0xaLXgteGZEZ21LS0EzMkxwRUtWVHhkS3BYV0hpSjd2OGlZOE10c2FubFZFZFc2LVdvSmlwbkozcUxqeXNuSkRoc3BIVUx0dldFOVJqTWlQdWxsci1HUkp5Njg3R2JkRFJSNnVRcFhZZkFYUC1hcXAwTk8xc0pPYjdMMTlnNmhxcDd6akNsSQ?oc=5)
+
+---
+
+### [Los pacientes con hipertensión y diabetes en Can Tho serán atendidos en los centros de salud locales.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
+
+---
+
+### [Migraña: un test de 7 preguntas permite medir cuánto está afectando la vida cotidiana](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREZEMGtkUVpPVl91M21kUENDQjVMZ2U5bW8tR0Z0cmg5c05NOXpuYXNjYUFLYUs1anhpQUkxRmFRQXc5LXlEUHJtZmtRb2RCb1FTZmQ1TjJCSUp4VGhXYnVqeGcxd3hNcFBsTHBQLUVtcVVGNDM3QVYweHBVakQ4allZRVRpalNnLTRoWXdDNHVzcHgzQTU2cm1FUWRiXzk2Skw2cl9QVnludE9NTVNYU0RwWHBZNTlhM3dnUVoxRmZxdEVUbWxNcUdKM0k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREZEMGtkUVpPVl91M21kUENDQjVMZ2U5bW8tR0Z0cmg5c05NOXpuYXNjYUFLYUs1anhpQUkxRmFRQXc5LXlEUHJtZmtRb2RCb1FTZmQ1TjJCSUp4VGhXYnVqeGcxd3hNcFBsTHBQLUVtcVVGNDM3QVYweHBVakQ4allZRVRpalNnLTRoWXdDNHVzcHgzQTU2cm1FUWRiXzk2Skw2cl9QVnludE9NTVNYU0RwWHBZNTlhM3dnUVoxRmZxdEVUbWxNcUdKM0k?oc=5)
+
+---
+
+### [Migraña: el neurólogo Schubaroff explicó los síntomas, los alimentos desencadenantes y los tratamientos](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1dPWm9uSUxrbE5QR2FSQXZlTWZ5aDFvV0t5QkplYWJjUTdZeGpKNnFFbFpkYTBxdWQwRVc5NThMN3FRZWZ2OTBPUDdpalBKV3h0R2xkeDlpMzdYUDRZa3FLeGRobGRQZzhRSkctYVNMam1CX3UyQ1B0czREZ285ZWI1Ymt0Y09sbjVINVI4VHM3d1RCZWIwc25WbmlZOFFFV3JYRjNZYzRsckxUWVVWSEVNd2lWVnk0SHUxa0xYTE5mOFBrWU1mSi03a09QWldr0gHMAUFVX3lxTFBQWFNINF9kSERrcjlDYlY1dU1acUNBeEZ3Q3dsbW5hMkVoVXJfZHptZzdPZUVHTjMzQmFEeVBMZG9qa3VrN3NHX3ZVSnYwaDYxanlfc2owQjExU0NyUzJqX21YS2JoTjYzNUFoTm9IY1pkWFdqS2REZ0czUHpWaGRqRkZaYUNGLTZOYjlaSWcwX1c1WDU1Zm51ejQwd08tZkJHZUVrYjNmeDVtLTNFNEs1djdQaDRxZDVpSnpOUGNRU2IxcjFZemZwWFAtMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1dPWm9uSUxrbE5QR2FSQXZlTWZ5aDFvV0t5QkplYWJjUTdZeGpKNnFFbFpkYTBxdWQwRVc5NThMN3FRZWZ2OTBPUDdpalBKV3h0R2xkeDlpMzdYUDRZa3FLeGRobGRQZzhRSkctYVNMam1CX3UyQ1B0czREZ285ZWI1Ymt0Y09sbjVINVI4VHM3d1RCZWIwc25WbmlZOFFFV3JYRjNZYzRsckxUWVVWSEVNd2lWVnk0SHUxa0xYTE5mOFBrWU1mSi03a09QWldr0gHMAUFVX3lxTFBQWFNINF9kSERrcjlDYlY1dU1acUNBeEZ3Q3dsbW5hMkVoVXJfZHptZzdPZUVHTjMzQmFEeVBMZG9qa3VrN3NHX3ZVSnYwaDYxanlfc2owQjExU0NyUzJqX21YS2JoTjYzNUFoTm9IY1pkWFdqS2REZ0czUHpWaGRqRkZaYUNGLTZOYjlaSWcwX1c1WDU1Zm51ejQwd08tZkJHZUVrYjNmeDVtLTNFNEs1djdQaDRxZDVpSnpOUGNRU2IxcjFZemZwWFAtMA?oc=5)
+
+---
+
+### [Migraña: el rol de los pacientes en los avances de la ciencia - El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
+
+---
+
+### [Qué factores se vinculan con una recaída de alopecia, según dermatólogos](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
+
+---
+
+### [Veradermics, la biotech de la calvicie, vale US$5.300M - El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
+
+---
 
 ### [La SEFH presenta la adaptación del Modelo CMO a la atención del paciente con migraña para transformar el seguimiento farmacoterapéutico en la práctica asistencial](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5)
 
@@ -310,206 +540,6 @@ Fuente: [TN](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdy1pQml3a1hvSk
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
 
 Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
-
----
-
-### [Los expertos lo tienen claro: "No hay más calvicie que antes, pero ya no se asume la pérdida de cabello por la presión estética"](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
-
-2026-12-09 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Xataka](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
-
----
-
-### [Un joven de 15 años fue diagnosticado con hipertensión arterial durante un chequeo médico y ahora se encuentra en estado crítico debido a problemas cardíacos.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDV1OV80LWZudEhMdlp6ejlLcHpXMkF2ZTlWSUlhOEF5OHMxaUszeFVIZ3hCenY4QV9SYnp2Wl96T0xZUzFpZ0xORWVHcDNCSDc4aHNvTUVTendTQXRhV3hGYmlQbmxFQWo3MXY2ZnhsYWZmbjRtcGxxY2RTcUprZU9TUnllaUZ1TFVWcFB6SHdDUjFFNUFfUkExZ1Q0blVrQldZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDV1OV80LWZudEhMdlp6ejlLcHpXMkF2ZTlWSUlhOEF5OHMxaUszeFVIZ3hCenY4QV9SYnp2Wl96T0xZUzFpZ0xORWVHcDNCSDc4aHNvTUVTendTQXRhV3hGYmlQbmxFQWo3MXY2ZnhsYWZmbjRtcGxxY2RTcUprZU9TUnllaUZ1TFVWcFB6SHdDUjFFNUFfUkExZ1Q0blVrQldZ?oc=5)
-
----
-
-### [Un joven de 15 años se encuentra en estado crítico debido a la hipertensión.](https://news.google.com/rss/articles/CBMieEFVX3lxTE10UVBWemhUenZtNDJaT1YtUHdtWExfSkpoNjVpN3llS2dXME5ldXZjbTQyQ3p4SXppYThiYXFrYl9MM2NSRFNvOG1IT05hOFc3UWtYQnN1bElaajBLb1BaZTZEclJleGNVdXYwUlNJcUhvb0VjRTdQWg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE10UVBWemhUenZtNDJaT1YtUHdtWExfSkpoNjVpN3llS2dXME5ldXZjbTQyQ3p4SXppYThiYXFrYl9MM2NSRFNvOG1IT05hOFc3UWtYQnN1bElaajBLb1BaZTZEclJleGNVdXYwUlNJcUhvb0VjRTdQWg?oc=5)
-
----
-
-### [Alopecia: prevención y tratamientos de avanzada para recuperar calidad y densidad capilar - El Eco](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3N6NVJPRTYwNXpDMmJBWFlZT0czLVRwUl8tdXhuMVZHM3o0TDJYbGNGM2g0aTJmRE01YzhDM25qcnZLR0o4dXFVeVRoSVZFN24xdTZiWFZvd18xd3A3YVBmWnlrY0Y1MEtNelR0ZW1iaElPOVN2R1N3b2VQNWhTeE44NGNtNk8zcV81WVZIeUZRN3A3M1JGTllnMmxuY2gyR0RhdHMtVE9NQ3lJeUJSQU43ZmFkT3JJSWdn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [El Eco](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3N6NVJPRTYwNXpDMmJBWFlZT0czLVRwUl8tdXhuMVZHM3o0TDJYbGNGM2g0aTJmRE01YzhDM25qcnZLR0o4dXFVeVRoSVZFN24xdTZiWFZvd18xd3A3YVBmWnlrY0Y1MEtNelR0ZW1iaElPOVN2R1N3b2VQNWhTeE44NGNtNk8zcV81WVZIeUZRN3A3M1JGTllnMmxuY2gyR0RhdHMtVE9NQ3lJeUJSQU43ZmFkT3JJSWdn?oc=5)
-
----
-
-### [Martina la Peligrosa tiene alopecia: así se cuida para no perder su cabello - Caracol TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNazhleFlNM2hXNmdwcFpacXNTeWZIOTV6b25zOUVLY1pJazZUMGdWeUNCYlNyM2tTSFp2WXB4SEwwUUx4VnpPU2laWDk0YzdzQkRzN0IzSHZhWUtkWmRqaUp0WVZIZUcxYm05V3FDQmNoWGFWanV1RDFUNzZ6dTdYSE9UTHNORk9PcDRQdG83MEZVT1NhRmcwY1NMR1V0U193MEZpUVRfMTBPYWJiZ0FxUldn0gG_AUFVX3lxTFByd2lUWmhnQXpQYWtBZ29rS2RtdTZkVmk2N212QUlaOEZIZ1VpYjlEdkxlU25rZEFiSk5CcXV0T0pBeUtDZTM1ano3TDdnV3ZQY1hseGZGYVhWTjZLMGhraHVmVmpXNy1iYm1EWVNJMGNCeHBNZzJISWJFTFZoTGNwVXZDaU1GT1ZWc0dVcWJrbzhqQnpucmxZZlBMcnZ1MmJrV1NDUGdCOU5Va3VldFpiZjVlTllEY21OcVdhUzlV?oc=5)
-
-2026-12-06 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Caracol TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNazhleFlNM2hXNmdwcFpacXNTeWZIOTV6b25zOUVLY1pJazZUMGdWeUNCYlNyM2tTSFp2WXB4SEwwUUx4VnpPU2laWDk0YzdzQkRzN0IzSHZhWUtkWmRqaUp0WVZIZUcxYm05V3FDQmNoWGFWanV1RDFUNzZ6dTdYSE9UTHNORk9PcDRQdG83MEZVT1NhRmcwY1NMR1V0U193MEZpUVRfMTBPYWJiZ0FxUldn0gG_AUFVX3lxTFByd2lUWmhnQXpQYWtBZ29rS2RtdTZkVmk2N212QUlaOEZIZ1VpYjlEdkxlU25rZEFiSk5CcXV0T0pBeUtDZTM1ano3TDdnV3ZQY1hseGZGYVhWTjZLMGhraHVmVmpXNy1iYm1EWVNJMGNCeHBNZzJISWJFTFZoTGNwVXZDaU1GT1ZWc0dVcWJrbzhqQnpucmxZZlBMcnZ1MmJrV1NDUGdCOU5Va3VldFpiZjVlTllEY21OcVdhUzlV?oc=5)
-
----
-
-### [Martina la Peligrosa tiene alopecia: así se cuida para no perder su cabello - Caracol TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNazhleFlNM2hXNmdwcFpacXNTeWZIOTV6b25zOUVLY1pJazZUMGdWeUNCYlNyM2tTSFp2WXB4SEwwUUx4VnpPU2laWDk0YzdzQkRzN0IzSHZhWUtkWmRqaUp0WVZIZUcxYm05V3FDQmNoWGFWanV1RDFUNzZ6dTdYSE9UTHNORk9PcDRQdG83MEZVT1NhRmcwY1NMR1V0U193MEZpUVRfMTBPYWJiZ0FxUldn?oc=5)
-
-2026-12-06 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Caracol TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNazhleFlNM2hXNmdwcFpacXNTeWZIOTV6b25zOUVLY1pJazZUMGdWeUNCYlNyM2tTSFp2WXB4SEwwUUx4VnpPU2laWDk0YzdzQkRzN0IzSHZhWUtkWmRqaUp0WVZIZUcxYm05V3FDQmNoWGFWanV1RDFUNzZ6dTdYSE9UTHNORk9PcDRQdG83MEZVT1NhRmcwY1NMR1V0U193MEZpUVRfMTBPYWJiZ0FxUldn?oc=5)
-
----
-
-### [Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
-
----
-
-### [¿Puede dañarte las arterias una tensión que todavía no es hipertensión?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcnZTSFg0SFBTU2VIdHlqQVl5RW5xclBHbDFEY1F1NnVFeGZXaXJJdTZKMXdoX1pGMS1Wc285ZGtxMFpBeE9QbktrZHZwSTdBRGMtNnA3VGkxdHZJbEhrVWNCUmI3aFpjV2ZGcV9lTXoxQUN6Z1JhN3RuZ1lRYlNwU2twcnE4aXhsbGlHc3BTeHcxbHU0VVZ1RmhNcWFXMXPSAZ8BQVVfeXFMTXJ2U0hYNEhQU1NlSHR5akFZeUVucXJQR2wxRGNRdTZ1RXhmV2lySXU2SjF3aF9aRjEtVnNvOWRrcTBaQXhPUG5La2R2cEk3QURjLTZwN1RpMXR2SWxIa1VjQlJiN2haY1dmRnFfZU16MUFDemdSYTd0bmdZUWJTcFNrcHJxOGl4bGxpR3NwU3h3MWx1NFVWdUZoTXFhVzFz?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcnZTSFg0SFBTU2VIdHlqQVl5RW5xclBHbDFEY1F1NnVFeGZXaXJJdTZKMXdoX1pGMS1Wc285ZGtxMFpBeE9QbktrZHZwSTdBRGMtNnA3VGkxdHZJbEhrVWNCUmI3aFpjV2ZGcV9lTXoxQUN6Z1JhN3RuZ1lRYlNwU2twcnE4aXhsbGlHc3BTeHcxbHU0VVZ1RmhNcWFXMXPSAZ8BQVVfeXFMTXJ2U0hYNEhQU1NlSHR5akFZeUVucXJQR2wxRGNRdTZ1RXhmV2lySXU2SjF3aF9aRjEtVnNvOWRrcTBaQXhPUG5La2R2cEk3QURjLTZwN1RpMXR2SWxIa1VjQlJiN2haY1dmRnFfZU16MUFDemdSYTd0bmdZUWJTcFNrcHJxOGl4bGxpR3NwU3h3MWx1NFVWdUZoTXFhVzFz?oc=5)
-
----
-
-### [Presión arterial elevada podría dañar las arterias antes de desarrollar hipertensión - Noticias SIN](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREpwNEZOcGRvUU9uNXNJZTJlVXo3REF2bVhvMTdRMERkWEtLNmJ0UDZFd0R3cmpGbnN5Q3VoLTNraXdWSldJNVlWYWI2YVFPSkkzRUI2MDdadzZoa1lSel9Val9kMFNud2tZWlBSTXVuMExubzJlVERYNWlBLUJDMFRqV0NqZXp1ZmVhSHNpUnFRaS1EQXRKaGMtWmExSGdSQTMwZHZoX2JDMGJpLVVodGQyWTc1T0ZwRVFCb0V5WjfSAcABQVVfeXFMT0RKcDRGTnBkb1FPbjVzSWUyZVV6N0RBdm1YbzE3UTBEZFhLSzZidFA2RXdEd3JqRm5zeUN1aC0za2l3VkpXSTVZVmFiNmFRT0pJM0VCNjA3Wnc2aGtZUnpfVWpfZDBTbndrWVpQUk11bjBMbm8yZVREWDVpQS1CQzBUaldDamV6dWZlYUhzaVJxUWktREF0SmhjLVphMUhnUkEzMGR2aF9iQzBiaS1VaHRkMlk3NU9GcEVRQm9FeVo3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREpwNEZOcGRvUU9uNXNJZTJlVXo3REF2bVhvMTdRMERkWEtLNmJ0UDZFd0R3cmpGbnN5Q3VoLTNraXdWSldJNVlWYWI2YVFPSkkzRUI2MDdadzZoa1lSel9Val9kMFNud2tZWlBSTXVuMExubzJlVERYNWlBLUJDMFRqV0NqZXp1ZmVhSHNpUnFRaS1EQXRKaGMtWmExSGdSQTMwZHZoX2JDMGJpLVVodGQyWTc1T0ZwRVFCb0V5WjfSAcABQVVfeXFMT0RKcDRGTnBkb1FPbjVzSWUyZVV6N0RBdm1YbzE3UTBEZFhLSzZidFA2RXdEd3JqRm5zeUN1aC0za2l3VkpXSTVZVmFiNmFRT0pJM0VCNjA3Wnc2aGtZUnpfVWpfZDBTbndrWVpQUk11bjBMbm8yZVREWDVpQS1CQzBUaldDamV6dWZlYUhzaVJxUWktREF0SmhjLVphMUhnUkEzMGR2aF9iQzBiaS1VaHRkMlk3NU9GcEVRQm9FeVo3?oc=5)
-
----
-
-### [Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
-
----
-
-### [La hipertensión arterial en el embarazo es una alerta temprana de enfermedad cardiovascular - Diario Extra](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGJHODNPNW5pVlV2TmxacHRDMkdfWDdZTWhOOXNCM0JwaGFxVkZlcUZaVE5NLTYyV05aUHljZGpjMjRJQjBOTmxGX2t2RTljYU1EOHBkYTBsaFJzR0xsVW51eGIyOTdVanVxenlpSUVzS3d4ckIzVTk4MmZJZGNoMU9ybWlQR3pOYUZjQk5BMjBXU0FaNVRsTU14VVM2QzJXUTMyeHFkcS1mSHZxMGpDY3BqSjNqaDU3X1kwbjdDTEdHTkNLMy1R0gHHAUFVX3lxTFB4Ykc4M081bmlWVXZObFpwdEMyR19YN1lNaE45c0IzQnBoYXFWRmVxRlpUTk0tNjJXTlpQeWNkamMyNElCME5ObEZfa3ZFOWNhTUQ4cGRhMGxoUnNHTGxVbnV4YjI5N1VqdXF6eWlJRXNLd3hyQjNVOTgyZklkY2gxT3JtaVBHek5hRmNCTkEyMFdTQVo1VGxNTXhVUzZDMldRMzJ4cWRxLWZIdnEwakNjcGpKM2poNTdfWTBuN0NMR0dOQ0szLVE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Diario Extra](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGJHODNPNW5pVlV2TmxacHRDMkdfWDdZTWhOOXNCM0JwaGFxVkZlcUZaVE5NLTYyV05aUHljZGpjMjRJQjBOTmxGX2t2RTljYU1EOHBkYTBsaFJzR0xsVW51eGIyOTdVanVxenlpSUVzS3d4ckIzVTk4MmZJZGNoMU9ybWlQR3pOYUZjQk5BMjBXU0FaNVRsTU14VVM2QzJXUTMyeHFkcS1mSHZxMGpDY3BqSjNqaDU3X1kwbjdDTEdHTkNLMy1R0gHHAUFVX3lxTFB4Ykc4M081bmlWVXZObFpwdEMyR19YN1lNaE45c0IzQnBoYXFWRmVxRlpUTk0tNjJXTlpQeWNkamMyNElCME5ObEZfa3ZFOWNhTUQ4cGRhMGxoUnNHTGxVbnV4YjI5N1VqdXF6eWlJRXNLd3hyQjNVOTgyZklkY2gxT3JtaVBHek5hRmNCTkEyMFdTQVo1VGxNTXhVUzZDMldRMzJ4cWRxLWZIdnEwakNjcGpKM2poNTdfWTBuN0NMR0dOQ0szLVE?oc=5)
-
----
-
-### [Revolución en la salud capilar: la ciencia perfecciona la mesoterapia y el PRP de última generación para frenar la alopecia](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNndwdV9QNTgyS2xpazRUXy0xcWZTcFMxa0JvYWkxRVl1Vk1EZHNXMVlZZjBwU28zT1V0aGhGVXZnTHNjdDdrYkdheS1iVnJET0pBVkRnbmJ4Y2w2OEVhZExJWk5zMU0wTVdVSV9MNkctNml1RTJESzJHLUJxcVZIQ3VyZnRTR3lzeF8wN1ozakh5bC02N0N3WDBKdENadzRsY2dlLXNuaVNncjRhbm8xbXdZMGF5OEstdWRNRm5uSUFSTG5QNGpFNFJ2cVFMeVNlV2RXRk9IdmRQTVgwNVVIMUE4VzlBMmFhd3U5N2J5OGlEMlE0OUkyOGhIcw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNndwdV9QNTgyS2xpazRUXy0xcWZTcFMxa0JvYWkxRVl1Vk1EZHNXMVlZZjBwU28zT1V0aGhGVXZnTHNjdDdrYkdheS1iVnJET0pBVkRnbmJ4Y2w2OEVhZExJWk5zMU0wTVdVSV9MNkctNml1RTJESzJHLUJxcVZIQ3VyZnRTR3lzeF8wN1ozakh5bC02N0N3WDBKdENadzRsY2dlLXNuaVNncjRhbm8xbXdZMGF5OEstdWRNRm5uSUFSTG5QNGpFNFJ2cVFMeVNlV2RXRk9IdmRQTVgwNVVIMUE4VzlBMmFhd3U5N2J5OGlEMlE0OUkyOGhIcw?oc=5)
-
----
-
-### [La hipertensión arterial en el embarazo: una alerta temprana de enfermedad cardiovascular](https://news.google.com/rss/articles/CBMi-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYtIB-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYtIB-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYg?oc=5)
-
----
-
-### [¿Por qué se te cae el pelo realmente? Un experto revela los 6 tipos de alopecia más comunes](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZxa2NWTUlRa201ZkZGdGNKcGFzY2N0XzVwVVJ0U2xtSjlnUjdSWFZZLUNZZVZiTjZWQm1iSDNOME9XV09xeURtaHZNSVg0LVVJN2pCOF9jSTZ3TkJ2RnE3YzUzTFZ0M3QweGlWQmx2TDVueXNXX3JwanFCeGpOb0YwdEtuUUpwWTQ3Z1NvSUhHekRTSV9lU0FnTFhmaHVVdkFreTJjakF4R1VGYU1zX2pRMUlpVTJmUUY5eFlJUEVCRVdYeVVMYVRRQXFLMXNz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZxa2NWTUlRa201ZkZGdGNKcGFzY2N0XzVwVVJ0U2xtSjlnUjdSWFZZLUNZZVZiTjZWQm1iSDNOME9XV09xeURtaHZNSVg0LVVJN2pCOF9jSTZ3TkJ2RnE3YzUzTFZ0M3QweGlWQmx2TDVueXNXX3JwanFCeGpOb0YwdEtuUUpwWTQ3Z1NvSUhHekRTSV9lU0FnTFhmaHVVdkFreTJjakF4R1VGYU1zX2pRMUlpVTJmUUY5eFlJUEVCRVdYeVVMYVRRQXFLMXNz?oc=5)
-
----
-
-### [Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Sotatercept</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
-
----
-
-### [Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
-
----
-
-### [Hipertensión resistente: qué cuarto fármaco baja más la presión arterial según un metaanálisis en red](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
-
----
-
-### [La hipertensión arterial en el embarazo: una alerta temprana de enfermedad cardiovascular](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmNjWmZXWkVRbUp5bm1MRUR2Z0tJOHVqX1BySUh6Q0l0Qk5Pc2pPdFdsVGxEc1FNS19DbmFCT09LQTVaTjFZczZPdm8zdlp4NmhtR2hZbVNfSnlmUkxCTGphdmZCRjFkeERITWlmczU2RHR6YlNYbDBtNEtuTWpodWFkczNXSnAzcHNDd1V3aTZEQVpoXzdwWERmbW9sUmItN3o4VGQ0ZDVZSW9HZ2ZWUUlWSks4enVCSlNjV2xXdEZpM1pIdWRQcWFaTkYzaWttYW9LX3pUYzbSAfMBQVVfeXFMT0RNeU1sMmtkaUdvZ01CZnZUSHVEX2laeGRZS2tGcFdXQW1oZFFCYVY0NW93RmNTS1c1QUVodjdIZkNCN2hFWXdQZ1kzc3RHOWhoU19EbkJpMWxBLW5STkIyREszOEg2RU1DY29kMzQ0dHlWcE1PRjAzdHlhbXZTdHZpTS1fcWxSTm5qMnRsOFZ3bmh6SElheTA2eU12R2NYQUJHYVBQODhKTzY4TDRCZTVRdmJVR3BMa2hxaHlNQWdvTXNoYWpNT0I1bUJ0Q2d6SDB5SkJwV0FtSzdDNF9UME9xYlM3aWpXWnkyV1ViVmw3T29F?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmNjWmZXWkVRbUp5bm1MRUR2Z0tJOHVqX1BySUh6Q0l0Qk5Pc2pPdFdsVGxEc1FNS19DbmFCT09LQTVaTjFZczZPdm8zdlp4NmhtR2hZbVNfSnlmUkxCTGphdmZCRjFkeERITWlmczU2RHR6YlNYbDBtNEtuTWpodWFkczNXSnAzcHNDd1V3aTZEQVpoXzdwWERmbW9sUmItN3o4VGQ0ZDVZSW9HZ2ZWUUlWSks4enVCSlNjV2xXdEZpM1pIdWRQcWFaTkYzaWttYW9LX3pUYzbSAfMBQVVfeXFMT0RNeU1sMmtkaUdvZ01CZnZUSHVEX2laeGRZS2tGcFdXQW1oZFFCYVY0NW93RmNTS1c1QUVodjdIZkNCN2hFWXdQZ1kzc3RHOWhoU19EbkJpMWxBLW5STkIyREszOEg2RU1DY29kMzQ0dHlWcE1PRjAzdHlhbXZTdHZpTS1fcWxSTm5qMnRsOFZ3bmh6SElheTA2eU12R2NYQUJHYVBQODhKTzY4TDRCZTVRdmJVR3BMa2hxaHlNQWdvTXNoYWpNT0I1bUJ0Q2d6SDB5SkJwV0FtSzdDNF9UME9xYlM3aWpXWnkyV1ViVmw3T29F?oc=5)
-
----
-
-### [¿Un peine contra la calvicie?: científicos afirman haber creado uno que recupera el 97,85 % del cabello](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2NTcVJoS0ZyMDF0c194UWNMeVlqdHlUMlJaQTB2d0hqclR5aURhU3JmRF83U3dNZkN6My15Zlk2QWxheHREdDI5R01HN01HQWNjOHc3X2NWSUFhd3pjYzF0QnJPU3BSNF9GOVFjd24xY0VIakJad1dwRG5HNC1hZGZ3cVR1cnRCOTNIMWJlS0pYUWo4Qk9RSzNtWGdiWmNxRGNXd0VvenVkVDFaeEQ2YmlaRV85VmlSaDU2SmdrZm1LdnJZZThSS0tEcDAtVk9sUFViRzN1X1o5a2piMlpLaEtOcFpIQdIBgAJBVV95cUxNeXNCMXdpSGVyNXRZblZ0SFJWZEp5VFB2NDhqRXF5MkdmNy1kRFZrVkg0U1BqQVZsMnFxWk1OZ1FQNk55WEZqTnAzZVRCZWlJVGdXOE9vMEZQdEo4LXY1NkY2U0dTcWlwZ2xrZm1WNlRmNTFGY05IcE1qWlNfamZsMU9wSHZtZmNFbWtFOF84ZzBjWF93bUZEcmk1dXV1V19jNG9fWVpMUjNTV1Zid3YxWk5od2xudHRVazVvTGdQODlldzZ0MHY4UThueHRxa1NQbDlGeEVaMF9TMS1obHA4WjZsanM3UUE4S0ZQZDV0dFBVMU9LbDhkLUx3SnU5bDM2?oc=5)
-
-2026-12-01 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2NTcVJoS0ZyMDF0c194UWNMeVlqdHlUMlJaQTB2d0hqclR5aURhU3JmRF83U3dNZkN6My15Zlk2QWxheHREdDI5R01HN01HQWNjOHc3X2NWSUFhd3pjYzF0QnJPU3BSNF9GOVFjd24xY0VIakJad1dwRG5HNC1hZGZ3cVR1cnRCOTNIMWJlS0pYUWo4Qk9RSzNtWGdiWmNxRGNXd0VvenVkVDFaeEQ2YmlaRV85VmlSaDU2SmdrZm1LdnJZZThSS0tEcDAtVk9sUFViRzN1X1o5a2piMlpLaEtOcFpIQdIBgAJBVV95cUxNeXNCMXdpSGVyNXRZblZ0SFJWZEp5VFB2NDhqRXF5MkdmNy1kRFZrVkg0U1BqQVZsMnFxWk1OZ1FQNk55WEZqTnAzZVRCZWlJVGdXOE9vMEZQdEo4LXY1NkY2U0dTcWlwZ2xrZm1WNlRmNTFGY05IcE1qWlNfamZsMU9wSHZtZmNFbWtFOF84ZzBjWF93bUZEcmk1dXV1V19jNG9fWVpMUjNTV1Zid3YxWk5od2xudHRVazVvTGdQODlldzZ0MHY4UThueHRxa1NQbDlGeEVaMF9TMS1obHA4WjZsanM3UUE4S0ZQZDV0dFBVMU9LbDhkLUx3SnU5bDM2?oc=5)
-
----
-
-### [Sanidad alerta de problemas de suministro de medicamentos para el párkinson, la depresión y la hipertensión - El Digital de Albacete](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDVOalF6WmlVeUZUQ3dTQXppQ29HSGhiSU85Q1VYMF9keVp1QWEzaWpEVHdONG9vMGx1QWlDUlF0Zm9uMFNDdGF2Z2JYeVlvdWxtb3NVS1VIeHlMbUJxWUFFYjg0cVI2allXQ2NBaWRmTjdZSkh2WEZIWm1QM3E5WFcwNEpuSzVnNHRqb0szS0xfMnoyOEJvbWlGcTl6bXZJT2xpaVdMY1huUlFNcDhCR0prTi1fVFBGYkNvVDhhZnZYTGVoR245bjBSNDBreTlhOW1JRE5PM01VbnNOaFdzV1ZVLWNDVHYxZHc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDVOalF6WmlVeUZUQ3dTQXppQ29HSGhiSU85Q1VYMF9keVp1QWEzaWpEVHdONG9vMGx1QWlDUlF0Zm9uMFNDdGF2Z2JYeVlvdWxtb3NVS1VIeHlMbUJxWUFFYjg0cVI2allXQ2NBaWRmTjdZSkh2WEZIWm1QM3E5WFcwNEpuSzVnNHRqb0szS0xfMnoyOEJvbWlGcTl6bXZJT2xpaVdMY1huUlFNcDhCR0prTi1fVFBGYkNvVDhhZnZYTGVoR245bjBSNDBreTlhOW1JRE5PM01VbnNOaFdzV1ZVLWNDVHYxZHc?oc=5)
 
 ---
 

@@ -387,9 +387,9 @@
       "date": "2026-11-19"
     },
     "carbetocin": {
-      "tail": "En España, autorizaciones de la AEMPS: 4 (comercializadas: 2; autorizadas no comercializadas: 2)",
+      "tail": "En España, autorizaciones de la AEMPS: 4 (comercializadas: 3; autorizadas no comercializadas: 1)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-25"
+      "date": "2026-12-14"
     },
     "carboplatin": {
       "tail": "En España, autorizaciones de la AEMPS: 6 (comercializadas: 5)",
@@ -942,9 +942,9 @@
       "date": "2026-11-19"
     },
     "ethinylestradiol": {
-      "tail": "En España, autorizaciones de la AEMPS: 239 (comercializadas: 143; autorizadas no comercializadas: 25)",
+      "tail": "En España, autorizaciones de la AEMPS: 239 (comercializadas: 138; autorizadas no comercializadas: 25)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-12-01"
+      "date": "2026-12-14"
     },
     "etoposide": {
       "tail": "En España, autorizaciones de la AEMPS: 7 (comercializadas: 6)",
@@ -1282,9 +1282,9 @@
       "date": "2026-11-19"
     },
     "ivermectin": {
-      "tail": "En España, autorizaciones de la AEMPS: 10 (comercializadas: 7; autorizadas no comercializadas: 2)",
+      "tail": "En España, autorizaciones de la AEMPS: 10 (comercializadas: 6; autorizadas no comercializadas: 3)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-25"
+      "date": "2026-12-14"
     },
     "ketoconazole": {
       "tail": "En España, autorizaciones de la AEMPS: 15 (comercializadas: 8; autorizadas no comercializadas: 1)",
@@ -1972,9 +1972,9 @@
       "date": "2026-11-19"
     },
     "posaconazole": {
-      "tail": "En España, autorizaciones de la AEMPS: 18 (comercializadas: 13; autorizadas no comercializadas: 3)",
+      "tail": "En España, autorizaciones de la AEMPS: 19 (comercializadas: 13; autorizadas no comercializadas: 4)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "pramipexole": {
       "tail": "En España, autorizaciones de la AEMPS: al menos 20",
@@ -2272,9 +2272,9 @@
       "date": "2026-11-19"
     },
     "sorafenib": {
-      "tail": "En España, autorizaciones de la AEMPS: 12 (comercializadas: 6; autorizadas no comercializadas: 2)",
+      "tail": "En España, autorizaciones de la AEMPS: 12 (comercializadas: 5; autorizadas no comercializadas: 3)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "spironolactone": {
       "tail": "En España, autorizaciones de la AEMPS: 9 (comercializadas: 8; autorizadas no comercializadas: 1)",
@@ -7026,6 +7026,41 @@
       "date": "2026-12-07",
       "from": "\"Salmeterol: nueva indicación predicha, malformación respiratoria (respiratory malformation) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 5)\"",
       "to": "\"Salmeterol: nueva indicación predicha, malformación respiratoria (respiratory malformation) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/carbetocin.md",
+      "date": "2026-12-14",
+      "from": "\"Carbetocin: nueva indicación predicha, Síndrome similar a la isotretinoína (isotretinoin-like syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 2; autorizadas no comercializadas: 2)\"",
+      "to": "\"Carbetocin: nueva indicación predicha, Síndrome similar a la isotretinoína (isotretinoin-like syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 3; autorizadas no comercializadas: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ethinylestradiol.md",
+      "date": "2026-12-14",
+      "from": "\"Ethinylestradiol: nueva indicación predicha, Zinc plasmático elevado (zinc, elevated plasma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 239 (comercializadas: 143; autorizadas no comercializadas: 25)\"",
+      "to": "\"Ethinylestradiol: nueva indicación predicha, Zinc plasmático elevado (zinc, elevated plasma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 239 (comercializadas: 138; autorizadas no comercializadas: 25)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ivermectin.md",
+      "date": "2026-12-14",
+      "from": "\"Ivermectin: nueva indicación predicha, Candidiasis vulvovaginal (vulvovaginal candidiasis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 7; autorizadas no comercializadas: 2)\"",
+      "to": "\"Ivermectin: nueva indicación predicha, Candidiasis vulvovaginal (vulvovaginal candidiasis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 6; autorizadas no comercializadas: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/posaconazole.md",
+      "date": "2026-12-14",
+      "from": "\"Posaconazole: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 18 (comercializadas: 13; autorizadas no comercializadas: 3)\"",
+      "to": "\"Posaconazole: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 19 (comercializadas: 13; autorizadas no comercializadas: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sorafenib.md",
+      "date": "2026-12-14",
+      "from": "\"Sorafenib: nueva indicación predicha, Liposarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 6; autorizadas no comercializadas: 2)\"",
+      "to": "\"Sorafenib: nueva indicación predicha, Liposarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 5; autorizadas no comercializadas: 3)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

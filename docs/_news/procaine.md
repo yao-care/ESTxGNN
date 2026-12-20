@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procaine. 10 indicaciones predichas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Procaine?">
-<strong>Procaine</strong> tiene actualmente <strong>20 noticias</strong> y 10 indicaciones predichas.
+<strong>Procaine</strong> tiene actualmente <strong>34 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,137 @@ Esta página combina las indicaciones predichas por IA para Procaine con las úl
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (34)
+
+### [Cómo se manifiesta la fibromialgia en mujeres y cómo se trata - Medios AZ](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWV9hUndlekFwQkVieHJZM19YXy0zZ25hMEZYMHNLVHhab2R1MVdHZmExQ2w0c0tvWTJhTXZ4dmR4VDViUl9uQzBSLVdJOWtaSWstZV8wcTBFQktNSkpfOUxFemNGYzNPOGVRSUFyZ01sT05NNi1qQmNPaXVpSHB2RVRURnJBcDd2ZENyUG1yemRzWXREMUEwamhCdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Medios AZ](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWV9hUndlekFwQkVieHJZM19YXy0zZ25hMEZYMHNLVHhab2R1MVdHZmExQ2w0c0tvWTJhTXZ4dmR4VDViUl9uQzBSLVdJOWtaSWstZV8wcTBFQktNSkpfOUxFemNGYzNPOGVRSUFyZ01sT05NNi1qQmNPaXVpSHB2RVRURnJBcDd2ZENyUG1yemRzWXREMUEwamhCdw?oc=5)
+
+---
+
+### [Los enfermos de fibromialgia denuncian que ocultan su enfermedad por miedo a no encontrar trabajo o ser despedidos - Cadena SER](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5)
+
+---
+
+### [UniRadio Jaén inaugura su nuevo proyecto ‘Simplemente Solidario’, dando voz y visibilidad a AFIXA y a las personas afectadas por fibromialgia | Diario Digital de la UJA | Compromiso con la sociedad - Universidad de Jaén](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGVQNEtaTHZCV25MM0Iyc3huMFFBQ2pTRFh6djJqQ1Z6aXZMcUFQM3lFSkRjQ2hrQkE5dFJJTEJCeWNFcEhTZTlPWnRBVXBJOWFlOWNSS3FtLW1jV1c3VGllV1A0UDRZaV9VWHVkNjZ4R00xRU51UHNsZ0czUmRwc1RBZ012N3hQYTFjS2h3ajFNMzh2LVVSWGFaNGZFd3h1TmZJQ3BtS3hScTQ2bFVaT2ZDaVF4bGRzWml1cFFTazZUTVdiYkxZ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Universidad de Jaén](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGVQNEtaTHZCV25MM0Iyc3huMFFBQ2pTRFh6djJqQ1Z6aXZMcUFQM3lFSkRjQ2hrQkE5dFJJTEJCeWNFcEhTZTlPWnRBVXBJOWFlOWNSS3FtLW1jV1c3VGllV1A0UDRZaV9VWHVkNjZ4R00xRU51UHNsZ0czUmRwc1RBZ012N3hQYTFjS2h3ajFNMzh2LVVSWGFaNGZFd3h1TmZJQ3BtS3hScTQ2bFVaT2ZDaVF4bGRzWml1cFFTazZUTVdiYkxZ?oc=5)
+
+---
+
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
+### [La justicia niega la incapacidad permanente a una cuidadora de Córdoba con discapacidad, fibromialgia y depresión](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
+
+---
+
+### [Fibromialgia y trabajo: el dolor que también amenaza el empleo y la economía de las familias salmantinas - Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNW1xRlhtalRIYTU4Tm5Zdk9OZEhqb2R5dUZMeWhMaHEtREdnVGV6WFZTM3NHdGJzcnc4VnFrNTZhYjdnSG5PanJtUFNGZnB3Z3o0Yk5DOEdRS0JTb04zbTlBYWJnVE9xdkFhbHk5MWxmZ0VCdkxtVk1qN25tZmlMTkVDSk94bFB1cG9RMnlnd1F0REZkc25EOER4VG9vUVphRUY4V212X01Nbm5lS0JzRzNtU3YxNE9ocGNhalpONHV1OXpNRWRJblp0dWhoc25oVERRdGJSanpWWjlTRDFKQlBUUm5OU1k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNW1xRlhtalRIYTU4Tm5Zdk9OZEhqb2R5dUZMeWhMaHEtREdnVGV6WFZTM3NHdGJzcnc4VnFrNTZhYjdnSG5PanJtUFNGZnB3Z3o0Yk5DOEdRS0JTb04zbTlBYWJnVE9xdkFhbHk5MWxmZ0VCdkxtVk1qN25tZmlMTkVDSk94bFB1cG9RMnlnd1F0REZkc25EOER4VG9vUVphRUY4V212X01Nbm5lS0JzRzNtU3YxNE9ocGNhalpONHV1OXpNRWRJblp0dWhoc25oVERRdGJSanpWWjlTRDFKQlBUUm5OU1k?oc=5)
+
+---
+
+### [Un estudio de FFISCYL pone de manifiesto el importante impacto de la fibromialgia en el empleo y la economía familiar - Palencia en la Red](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeHhEMlg4ZF9xSEZGYi04d20tbDNvTVRiX2FtUXcxQ3BSZmNuVk1IUzM2NkxKb2poVnEzOVJFVVgwTjc1VEh6LS1ibmFiRFhPb0h4aXV5SnVSak1GOE1ER2VsX21mQlpjVWtVMXYwSUlLREZ4VlYyNWFERlA0NGlmdGpuSFlWaDUtQjd1bEtkMWoxSVc3UGZWRnNiMEllU3B0dXg5WjI4cEFBYkJ2WDc3NktvNlFjTngzQXZucFpHeEwyblQ5aTJvdi1Gako3M2JsMVVXYjk0NGQweDNXWkVZRGV0RQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Palencia en la Red](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeHhEMlg4ZF9xSEZGYi04d20tbDNvTVRiX2FtUXcxQ3BSZmNuVk1IUzM2NkxKb2poVnEzOVJFVVgwTjc1VEh6LS1ibmFiRFhPb0h4aXV5SnVSak1GOE1ER2VsX21mQlpjVWtVMXYwSUlLREZ4VlYyNWFERlA0NGlmdGpuSFlWaDUtQjd1bEtkMWoxSVc3UGZWRnNiMEllU3B0dXg5WjI4cEFBYkJ2WDc3NktvNlFjTngzQXZucFpHeEwyblQ5aTJvdi1Gako3M2JsMVVXYjk0NGQweDNXWkVZRGV0RQ?oc=5)
+
+---
+
+### [Un hombre de 91 años sufrió un shock anafiláctico a causa de la picadura de una abeja.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5)
+
+---
+
+### [Fibromialgia: las señales de alerta de una enfermedad que afecta más a las mujeres - La Nación](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5aYUVrWU5zTGNMOHBtOGhicEQ4TktYeUNIaXN1UzNRNGhEU19BYk1UZ3l4dFdYekdpdFBxSWJ2ay1UY0VuSFMyeS1kaGFCTVZoMEF2MmhXM2NuUlB4eG16RHhXM3kyWVVlTC1Xa25SeEUtZFBuNm5HX0NJalJNUHlLR0FUU21MZURtYWZyMFdqRW1LZVlTT0NrTlIxUWtwdmZ2UVloRTlKSVVuWnlueGxUMTdLUlVqUmhDQkY1WlhJSW1aZThKR0xsTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5aYUVrWU5zTGNMOHBtOGhicEQ4TktYeUNIaXN1UzNRNGhEU19BYk1UZ3l4dFdYekdpdFBxSWJ2ay1UY0VuSFMyeS1kaGFCTVZoMEF2MmhXM2NuUlB4eG16RHhXM3kyWVVlTC1Xa25SeEUtZFBuNm5HX0NJalJNUHlLR0FUU21MZURtYWZyMFdqRW1LZVlTT0NrTlIxUWtwdmZ2UVloRTlKSVVuWnlueGxUMTdLUlVqUmhDQkY1WlhJSW1aZThKR0xsTQ?oc=5)
+
+---
+
+### [UniRadio Jaén pone en marcha un proyecto solidario para apoyar a las personas con fibromialgia](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkh5MVNKVWdWLVVBT0psbW1HNThKS3poaTVXNlBfVzhJWDhLM3E3d1RndWRuM1dSU3ZwaEs3cHZGMDFsNFF4Z2lOQURRNk00THo0c0lyalptOS1iMGNSd3ZWUmpneHhlM0ppbjNuZWF5RGZLZE55QTVWeGxucnJRYlItb251cm1IZmhac1JSMWhTaU1nWUlFdC1MMGFRcWNvM29LQ2xfYUdvYkhERVdIMHNvQWI4ekF6a0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkh5MVNKVWdWLVVBT0psbW1HNThKS3poaTVXNlBfVzhJWDhLM3E3d1RndWRuM1dSU3ZwaEs3cHZGMDFsNFF4Z2lOQURRNk00THo0c0lyalptOS1iMGNSd3ZWUmpneHhlM0ppbjNuZWF5RGZLZE55QTVWeGxucnJRYlItb251cm1IZmhac1JSMWhTaU1nWUlFdC1MMGFRcWNvM29LQ2xfYUdvYkhERVdIMHNvQWI4ekF6a0E?oc=5)
+
+---
+
+### [UniRadio Jaén da voz a la fibromialgia con AFIXA - Hora Jaén](https://news.google.com/rss/articles/CBMijgFBVV95cUxOakVkZVgtMGVDaGhNeElab0E3ejE3eGlETktvZ2xURHBaWlhILWROMUlNV3JrWXo4YmVWUGIzckFLYVVGb3pLd0tTXzNyMmp3aUI0Yl93LW8xS2cwc1M1TE81Q3JUbXFtQ0hTdGJJalcwRXczMGtuRG1kRHYzSHdBeExYUWxhZ3Z6c3VZZy1R?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Hora Jaén](https://news.google.com/rss/articles/CBMijgFBVV95cUxOakVkZVgtMGVDaGhNeElab0E3ejE3eGlETktvZ2xURHBaWlhILWROMUlNV3JrWXo4YmVWUGIzckFLYVVGb3pLd0tTXzNyMmp3aUI0Yl93LW8xS2cwc1M1TE81Q3JUbXFtQ0hTdGJJalcwRXczMGtuRG1kRHYzSHdBeExYUWxhZ3Z6c3VZZy1R?oc=5)
+
+---
+
+### [Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+2026-12-15 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+---
+
+### [Novedoso método para calcular la dosis justa en el tratamiento del hipertiroidismo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekRMYTNTT0Z2a3JJbFl6Qnc3NFFMQWhhZFYzRmdmNWtTUkEyUnlnVDgyR01ieGNLREtmYVpSaUt4OTZNa2ZzZFZLZG82dk9wOW5aMGR1V3F0eVBEc0syNXlGVy1va0dTT0VxT212RG9xU1BqcjJwS0N0OGFLNlJoREhWSC1nWEdYTFI1YXFjU1JWWHc5YzlXa2V0am9qN0NudmluNmkyeTRpZG1kbzRxancwLWtScE5Qdm00U0RtQ0VHUkU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Hipertiroidismo</span>
+
+<span class="news-basis">Relación: “Hipertiroidismo” → indicación predicha «Hipertiroidismo (hyperthyroidism)» (L5)</span>
+
+Fuente: [Telégrafo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekRMYTNTT0Z2a3JJbFl6Qnc3NFFMQWhhZFYzRmdmNWtTUkEyUnlnVDgyR01ieGNLREtmYVpSaUt4OTZNa2ZzZFZLZG82dk9wOW5aMGR1V3F0eVBEc0syNXlGVy1va0dTT0VxT212RG9xU1BqcjJwS0N0OGFLNlJoREhWSC1nWEdYTFI1YXFjU1JWWHc5YzlXa2V0am9qN0NudmluNmkyeTRpZG1kbzRxancwLWtScE5Qdm00U0RtQ0VHUkU?oc=5)
+
+---
 
 ### [La Universidad de Jaén celebra su Concierto de Navidad a beneficio de la asociación de fibromialgia AFIXA](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWExMenhteXZPMEVYRU55NEI1cWQ1dXIydWgwaHplUVl2V1pDOExnUXhNdldKNWJZZTRSSUREQUJkM2JQTWMyXzZjRHlIYldnRy1sRHpMdGY1cDh1TGx2TDd2alNkd20tUjlVekZaZGc0ZWlxQkFmS1B0MHpZSllxQmdtT0V2MjRpc05OODI3WkptMW0zbEVmLWVXUUx1TTkwYjI2aEIyc2FBZFJpRjhtMkVaSjRGb3RGTXV4QkZvM2NoYlVMaXJiRw?oc=5)
 
@@ -61,6 +191,16 @@ Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWExMe
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [La Nación](https://news.google.com/rss/articles/CBMixwFBVV95cUxQY29GSThmNnRUX0pObDJGcUJKdC00UmREWjhpTVFaVHR5MG54UzNyQUtiUDl1RlZaMW9YVWNMbzZpX2t0bURYaklqY3hSWjZlYW5vUTM4TWFNWWRHOG5zS20xalljRVFobkVmQm41bm0wd1pDeHk5S0FfZnJmN1RBdXJRRTNhT3NqbEhtMEhkb3h4bGxXcWdLYUlLUUdXcXRwb2J3V2cyOUtGajVYNzdSajhxWWRtekNiMVFoaGZPUktleTFKWXFJ?oc=5)
+
+---
+
+### [Una profesora de Maristas de Málaga logra recuperar su incapacidad permanente por covid persistente y fibromialgia - El Español](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDljX3hiTEU5ODRjc3E0eGlncElMTzFjZUk4WVBUcjFGR25BN3FXZWJFdTBMN2pvcVJZZEJUZTJXWmt3U2VpRFdDaEpOTUYtcHlvOTd0ckp5OWpfckl1TDFuY21TWmJXdFRhUWUweTBQQVVuY0pfMHhZcU1UR3M3TmVKeFEyWHFUMWkyNlloOUZQRXRzTXNkSmRJbnVKTTFtMmNPQkNkNnQ0cldSRlJJeWNndlVqd1lOamk1YTF2UnJfdmpEcWk0MUtSZ2pyWnc4OThzOEdHUElMcjg1U181SlAxcVIxRXM3dFlDa0M4N1hFd0JUSjk3ZUUxVm5sbFhkTkVRZGkyMA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">covid persistente</span> <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDljX3hiTEU5ODRjc3E0eGlncElMTzFjZUk4WVBUcjFGR25BN3FXZWJFdTBMN2pvcVJZZEJUZTJXWmt3U2VpRFdDaEpOTUYtcHlvOTd0ckp5OWpfckl1TDFuY21TWmJXdFRhUWUweTBQQVVuY0pfMHhZcU1UR3M3TmVKeFEyWHFUMWkyNlloOUZQRXRzTXNkSmRJbnVKTTFtMmNPQkNkNnQ0cldSRlJJeWNndlVqd1lOamk1YTF2UnJfdmpEcWk0MUtSZ2pyWnc4OThzOEdHUElMcjg1U181SlAxcVIxRXM3dFlDa0M4N1hFd0JUSjk3ZUUxVm5sbFhkTkVRZGkyMA?oc=5)
 
 ---
 

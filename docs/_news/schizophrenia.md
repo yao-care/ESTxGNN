@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre esquizofrenia (schizophrenia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre esquizofrenia (schizophrenia). 11 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre esquizofrenia (schizophrenia). 14 noticias, 7 medicamentos relacionados."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre esquizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>11 noticias</strong> y 7 medicamentos relacionados.
+<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>14 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,31 @@ Esta página reúne las últimas noticias de salud sobre «esquizofrenia» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (14)
+
+### [Estudio FONIS busca generar recomendaciones con perspectiva de género en el tratamiento de la esquizofrenia - Universidad de Valparaíso](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTjZjamJNVGdTWDNWSF9pZW1GS0h0YWFoTG92MlZnNGozdGlXa2lSOUZoYlc0RDJZSkdsNzN1TDVnU3VpM3htbjFVWmI2N0t1anVqck5weXlzWFhobnBWTXdxTnRpRHpQOTBRYjY1ejA3RmxtdUlwWFlXeGptSF9yemhFTTlRUjNWZURadElTYXFhYzlrV1FGUjk0ZWpzc2JNOWgteWJJNkRwZFp4VDlYczRKYzd0ZzJZNDRtRF9FUVpjOEtyTFVjYjVuYVRFUV9nelN1dzhsNGlfcE14Qm1lNWtuV0pMUQ?oc=5)
+
+2026-12-16
+
+Fuente: [Universidad de Valparaíso](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTjZjamJNVGdTWDNWSF9pZW1GS0h0YWFoTG92MlZnNGozdGlXa2lSOUZoYlc0RDJZSkdsNzN1TDVnU3VpM3htbjFVWmI2N0t1anVqck5weXlzWFhobnBWTXdxTnRpRHpQOTBRYjY1ejA3RmxtdUlwWFlXeGptSF9yemhFTTlRUjNWZURadElTYXFhYzlrV1FGUjk0ZWpzc2JNOWgteWJJNkRwZFp4VDlYczRKYzd0ZzJZNDRtRF9FUVpjOEtyTFVjYjVuYVRFUV9nelN1dzhsNGlfcE14Qm1lNWtuV0pMUQ?oc=5)
+
+---
+
+### [El hallazgo de una variante genética neandertal revela una «sorprendente señal» de protección contra la esquizofrenia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObEtrSl9QRVRTTVQtMXBJZmk4cXQ4V0tzV2t4MDFfLVpyRk9uSWxic0pham1taTBEdFZzNVQ2RnBVYkJ6ZmRuNFRSWnFyWGNHLXVSRVo3Ry1ULU9RSmJTMWNiQWJLdldCS3V5MlN2czVHZm5fN0R4dk83V25xR18tNEk4YnhVaTJubU11aEN0anR3UFVRSjN0WGF2VFhtNWRRV3Q5aEM1dzRBczJmcGxabGtHN0hsRkUyNGdrWFQ3S2FJaDQ4QUdjZzY3b3FkZzlub0xaTVBCUjJuNU42YlVlM3puT1dXU2lhWFY4?oc=5)
+
+2026-12-16
+
+Fuente: [tvsantiago](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObEtrSl9QRVRTTVQtMXBJZmk4cXQ4V0tzV2t4MDFfLVpyRk9uSWxic0pham1taTBEdFZzNVQ2RnBVYkJ6ZmRuNFRSWnFyWGNHLXVSRVo3Ry1ULU9RSmJTMWNiQWJLdldCS3V5MlN2czVHZm5fN0R4dk83V25xR18tNEk4YnhVaTJubU11aEN0anR3UFVRSjN0WGF2VFhtNWRRV3Q5aEM1dzRBczJmcGxabGtHN0hsRkUyNGdrWFQ3S2FJaDQ4QUdjZzY3b3FkZzlub0xaTVBCUjJuNU42YlVlM3puT1dXU2lhWFY4?oc=5)
+
+---
+
+### [Un conductor con esquizofrenia logra en Palencia la incapacidad absoluta que le negaba la Seguridad Social - Cadena SER](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYmZOa012ZktLVFh5SUhPcEVSSlQ5Vk1VM1RHMk5lam1UOFJKaHMxV2NleUlRcm1ZUXVoZGV2cmtxN2VpellKa2lXOW9DNk4tTFloc2tSbkJFZHZFQUNRMDJZNUpURkVwMmUzMlVUSEJQdXBpRm16cThJbV9BWE9GbVVva1pVVXRWbXNCVFdheVZUSFhudzlnRFRRek9hRHVobDl6alpzdEQyZlJocThHTkhsWDJwZC1hM2cxMmZKMjdFbDZKTmIzMGxtcGlJbW5OamI1b2tIRGhjVFZWdFlmWmx6cnBxOWJlalRKU3I2T2dTWmQwdWhqblRraUFZUdIBkgJBVV95cUxPdFJDQmJaMjI3MFp1cEVldUpHWVVDdjlKMU9sc040NC1hZFhhSS1LN3c1Q0ZrajhrNWZMVlBRMkxmajNockFYdHh1Zk8xcjNvUlVoVDZlMnVRa09JWUxtc25zRWhlV3hqalE4MmtNdHZFb0puTDR6YktkaHFPN19aUHo1TmlSTENkRkFlZEJsa3UxSGV3S2pnS1k2MzhmRHJNN1dnZWJuenpHVmNBbE5qN2l3RW5WRHJzZ0RCY2kwTVJXSEQzQXcwTzg3N3BOZDZnX2I2bU1kTUplU25CZUo0b21UVTdTZFlRQU9WQnVNSjQtMEtQTjFtelA5QVpGUnFkOGxSM3E3N1pLRV9xTTM0eWxB?oc=5)
+
+2026-12-16
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYmZOa012ZktLVFh5SUhPcEVSSlQ5Vk1VM1RHMk5lam1UOFJKaHMxV2NleUlRcm1ZUXVoZGV2cmtxN2VpellKa2lXOW9DNk4tTFloc2tSbkJFZHZFQUNRMDJZNUpURkVwMmUzMlVUSEJQdXBpRm16cThJbV9BWE9GbVVva1pVVXRWbXNCVFdheVZUSFhudzlnRFRRek9hRHVobDl6alpzdEQyZlJocThHTkhsWDJwZC1hM2cxMmZKMjdFbDZKTmIzMGxtcGlJbW5OamI1b2tIRGhjVFZWdFlmWmx6cnBxOWJlalRKU3I2T2dTWmQwdWhqblRraUFZUdIBkgJBVV95cUxPdFJDQmJaMjI3MFp1cEVldUpHWVVDdjlKMU9sc040NC1hZFhhSS1LN3c1Q0ZrajhrNWZMVlBRMkxmajNockFYdHh1Zk8xcjNvUlVoVDZlMnVRa09JWUxtc25zRWhlV3hqalE4MmtNdHZFb0puTDR6YktkaHFPN19aUHo1TmlSTENkRkFlZEJsa3UxSGV3S2pnS1k2MzhmRHJNN1dnZWJuenpHVmNBbE5qN2l3RW5WRHJzZ0RCY2kwTVJXSEQzQXcwTzg3N3BOZDZnX2I2bU1kTUplU25CZUo0b21UVTdTZFlRQU9WQnVNSjQtMEtQTjFtelA5QVpGUnFkOGxSM3E3N1pLRV9xTTM0eWxB?oc=5)
+
+---
 
 ### [Paquet de troubles llega a Quebec con el retrato de un adolescente y la esquizofrenia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhKbWZheHVWZ1hLVUdKdlJGd1ZjVS0ya0t6anBCQVVESDZ5SGZWS24tc25qTDQ1VUhyRVVMOWNRcG9qTUVZSGFOX0lhSXNWajAzUUNoVDduYTRFLUVtd0ZXdGtpTjY3MjhZQ3h3cHJvU202djM2NGozS3psbDVQTXpkOVBfRU5QbGdCMzRqV3RULUF2cnJaTWJORWNyaVgyaHQ0ZGVOZlZHR085cHc?oc=5)
 

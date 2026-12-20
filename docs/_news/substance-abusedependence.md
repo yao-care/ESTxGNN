@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre adicción a las drogas (substance abuse/dependence)"
+title: "Noticias sobre abuso de sustancias (substance abuse/dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre adicción a las drogas (substance abuse/dependence). 5 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre abuso de sustancias (substance abuse/dependence). 7 noticias, 1 medicamentos relacionados."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
-# Noticias sobre adicción a las drogas (substance abuse/dependence)
+# Noticias sobre abuso de sustancias (substance abuse/dependence)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre adicción a las drogas (substance abuse/dependence)?">
-<strong>adicción a las drogas (substance abuse/dependence)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre abuso de sustancias (substance abuse/dependence)?">
+<strong>abuso de sustancias (substance abuse/dependence)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «adicción a las drogas» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «abuso de sustancias» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «adicción a las droga
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (7)
+
+### [El 80% de mujeres en tratamiento por abuso de sustancias ha sufrido violencia de género: "Hay que superar las intervenciones aisladas" - Diario de Navarra](https://news.google.com/rss/articles/CBMihAJBVV95cUxPcnNBcUZnbmZ5bmpNR2lRUVRETnFRMElGd3BJQ1FmMVdudGljVEp3QVBhV0tXalhQUEtYeTNUb19fendLMldxV3BlLXpnbjl6WGdXblJ1YmdSRnp5UzFTLWV6NEM3R2F3SG00N3BjLUFsUXh3NThtWG40U3l6VjhwTy1WOWVDdDF3bGNnN1hQazNQeF82ZGFNaWtBUWZneWZja1ZnWDFKY1pHaXpvbGQweE1EVzZFV240aXlhSHlJV1J1RXJ0Z0lqNVB0Q2pIYjU2cnlNZW1ZbkllWk9FeDI0ek9xVnRmSWxabEJRM21URDBGdVZtN3dRMkZ0QUhlV3BydTA2Vw?oc=5)
+
+2026-12-16
+
+Fuente: [Diario de Navarra](https://news.google.com/rss/articles/CBMihAJBVV95cUxPcnNBcUZnbmZ5bmpNR2lRUVRETnFRMElGd3BJQ1FmMVdudGljVEp3QVBhV0tXalhQUEtYeTNUb19fendLMldxV3BlLXpnbjl6WGdXblJ1YmdSRnp5UzFTLWV6NEM3R2F3SG00N3BjLUFsUXh3NThtWG40U3l6VjhwTy1WOWVDdDF3bGNnN1hQazNQeF82ZGFNaWtBUWZneWZja1ZnWDFKY1pHaXpvbGQweE1EVzZFV240aXlhSHlJV1J1RXJ0Z0lqNVB0Q2pIYjU2cnlNZW1ZbkllWk9FeDI0ek9xVnRmSWxabEJRM21URDBGdVZtN3dRMkZ0QUhlV3BydTA2Vw?oc=5)
+
+---
+
+### [Tay Ninh: Se han añadido 22 centros médicos más a la lista de aquellos cualificados para determinar el estado de adicción a las drogas.](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZldZU25PYjNISHpWZlVjcGdZd1JOOWZ3Wk5ZVnd1QllJQ1FoV3VIek4tS3JjQ1dEeTd1NlIwSW53dklHQWJQMDZwdFYtTVVCTEM1dXBaTUxzN3JPQmEzQjVvU2lFa2xHU0hOVUFIeVhISmwtTVJIMkd0OUJaQzlCVkppcUV0MW11cVBNaHZBQlZrOHgwZkZ0MmtON1hGWFQ5Z2Fld1J5Q2NBN1AzUzItNW5UWjYyMkpCNmc?oc=5)
+
+2026-12-16
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZldZU25PYjNISHpWZlVjcGdZd1JOOWZ3Wk5ZVnd1QllJQ1FoV3VIek4tS3JjQ1dEeTd1NlIwSW53dklHQWJQMDZwdFYtTVVCTEM1dXBaTUxzN3JPQmEzQjVvU2lFa2xHU0hOVUFIeVhISmwtTVJIMkd0OUJaQzlCVkppcUV0MW11cVBNaHZBQlZrOHgwZkZ0MmtON1hGWFQ5Z2Fld1J5Q2NBN1AzUzItNW5UWjYyMkpCNmc?oc=5)
+
+---
 
 ### ['El Día del Retorno': acompañamiento a quienes se recuperan de la adicción a las drogas.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQazZkcUpIclNPUW52aEJuQUg4MjJ0ZWZ3VWFKcVUySk8wMVJqdWJ6NnpXRnNMNlQtYjBfM0l5RG9PQVlJdkoydkplNV82Qk5IS3RIQjZocVJ4VTQxTHpTSnpPLUtXOXh5UGt6Z1JnWmNWNzJVRHl3Z2t6WE5uMGFZd0N2VGlSQmM?oc=5)
 

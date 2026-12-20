@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre depresión (depression)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre depresión (depression). 15 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre depresión (depression). 20 noticias, 1 medicamentos relacionados."
 permalink: /news/depression/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre depresión (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre depresión (depression)?">
-<strong>depresión (depression)</strong> tiene actualmente <strong>15 noticias</strong> y 1 medicamentos relacionados.
+<strong>depresión (depression)</strong> tiene actualmente <strong>20 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Esta página reúne las últimas noticias de salud sobre «depresión» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (20)
+
+### [Seis de cada 10 hospitalizados por ansiedad y depresión en Puebla tienen entre 10 y 29 años - El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkxTS0lPY0tVQzdodkdQN0xITFc0YlkxQTU5M0Vkc0JDblktNC1zR1JxUkZXR2tJQTNvUlZxSkR3dlIzdDdFSk1TT0U5dDBVeHlWMEZwb0hsejUzb1p4S0tHemoyRFlocUZqM1NETWtjZ3pGLXd0ZUhGYzY1WmMwbm4zQThJRGstbWlpTWIxTlllcURmdUw0cldnNl9GVnRGbjAzeDVrZUJTd1JKSmxhRjdfMC1CRFNKYlpnSUE3SzhPYl80c2FVZXhxd1J2cHRkODhxSEV3?oc=5)
+
+2026-12-18
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkxTS0lPY0tVQzdodkdQN0xITFc0YlkxQTU5M0Vkc0JDblktNC1zR1JxUkZXR2tJQTNvUlZxSkR3dlIzdDdFSk1TT0U5dDBVeHlWMEZwb0hsejUzb1p4S0tHemoyRFlocUZqM1NETWtjZ3pGLXd0ZUhGYzY1WmMwbm4zQThJRGstbWlpTWIxTlllcURmdUw0cldnNl9GVnRGbjAzeDVrZUJTd1JKSmxhRjdfMC1CRFNKYlpnSUE3SzhPYl80c2FVZXhxd1J2cHRkODhxSEV3?oc=5)
+
+---
+
+### [La justicia niega la incapacidad permanente a una cuidadora de Córdoba con discapacidad, fibromialgia y depresión](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
+
+2026-12-17
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
+
+---
+
+### [Alertan por mayor depresión durante fiestas decembrinas - Hora Cero Web](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hV0d3N1FlWlFJRC1PcjAwUUs0OVJSYWJzV05fd3RTNVhkVjUwdGwyWVhtQ2pSR1JnNllPR3lwUlYtS0l0VFIyNEtkMVpWWGlZOERSQ1lHM1ZEVkRZUU84M1hNUVFNZw?oc=5)
+
+2026-12-17
+
+Fuente: [Hora Cero Web](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hV0d3N1FlWlFJRC1PcjAwUUs0OVJSYWJzV05fd3RTNVhkVjUwdGwyWVhtQ2pSR1JnNllPR3lwUlYtS0l0VFIyNEtkMVpWWGlZOERSQ1lHM1ZEVkRZUU84M1hNUVFNZw?oc=5)
+
+---
+
+### [Los 9 estudios científicos que marcaron 2026: de un análisis de sangre para anticipar el Alzheimer a nuevas opciones para tratar la depresión](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdFRIcXN0NG1YQXN1ZXBaWWFNa3huTkdHblRmdEFod1Q1aVAxYnpock9BcHdqLVZhVktwSE5YVE9vMVNVYnNNUHhLRmozT0RzSUlEc193Ulo5N2V6VGtkZGFobjI1SXpPR1hlTlNNU0JBWTdnUGxlQmlLdjVHRzhyTDVnZFo0TzdnYWpCekRzOE5POFA4azdWY3hETV80TjZlMlA4OFFwVHNzaDRLOGJFanYxbHVaNGtNNkcxUk9XT1ZtLXlwc3ZIcEYwZzZzeWVfNFFsWmR5QTR5ZGFCVDdZUzBtNHJYU2ZyVm0wVXBfVjdBc2ZaVlRWSmZEY19hajY3eVBPenZRS003SVBvdU15TFNfeml1YmFrMVHSAbQCQVVfeXFMTmQ4MEY5UUFQdjRwUVpnR1BzRDhMV3IxLVFVUTF3ZG01dWRWd2FONF85U3RDZWQxdDZCWURsY2kzdjg5WHdFRWdsUXBMMlA3dXBNYWRKWjdqOHY3Y1JtOUJCendYTEVRNWtyRjBJMXFTX1VmSHhSbUpIQ3NIc2RGZmpoWkpwU002NTBRdkZqQkRoOEo1TmhieV90czdWbVRWRkJFdURSYmJOcGV4T3hMVEJ2TkVLWkJucmhrSTBqUHNCb0tpWUY0T0l1WkFyS1VDTXRsZXplQ1ZjeFJyWmpoc013RmdnREtIZHprZGs3aDR6N045MUtzNXRiV1gybjhrMGRHSERVdFZidVJRS0FvQmN5TURMdzdEVndZTjRIVGMwNVV6TEdYQlA3SmY1dVpDMWFOdDE?oc=5)
+
+2026-12-14
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdFRIcXN0NG1YQXN1ZXBaWWFNa3huTkdHblRmdEFod1Q1aVAxYnpock9BcHdqLVZhVktwSE5YVE9vMVNVYnNNUHhLRmozT0RzSUlEc193Ulo5N2V6VGtkZGFobjI1SXpPR1hlTlNNU0JBWTdnUGxlQmlLdjVHRzhyTDVnZFo0TzdnYWpCekRzOE5POFA4azdWY3hETV80TjZlMlA4OFFwVHNzaDRLOGJFanYxbHVaNGtNNkcxUk9XT1ZtLXlwc3ZIcEYwZzZzeWVfNFFsWmR5QTR5ZGFCVDdZUzBtNHJYU2ZyVm0wVXBfVjdBc2ZaVlRWSmZEY19hajY3eVBPenZRS003SVBvdU15TFNfeml1YmFrMVHSAbQCQVVfeXFMTmQ4MEY5UUFQdjRwUVpnR1BzRDhMV3IxLVFVUTF3ZG01dWRWd2FONF85U3RDZWQxdDZCWURsY2kzdjg5WHdFRWdsUXBMMlA3dXBNYWRKWjdqOHY3Y1JtOUJCendYTEVRNWtyRjBJMXFTX1VmSHhSbUpIQ3NIc2RGZmpoWkpwU002NTBRdkZqQkRoOEo1TmhieV90czdWbVRWRkJFdURSYmJOcGV4T3hMVEJ2TkVLWkJucmhrSTBqUHNCb0tpWUY0T0l1WkFyS1VDTXRsZXplQ1ZjeFJyWmpoc013RmdnREtIZHprZGs3aDR6N045MUtzNXRiV1gybjhrMGRHSERVdFZidVJRS0FvQmN5TURMdzdEVndZTjRIVGMwNVV6TEdYQlA3SmY1dVpDMWFOdDE?oc=5)
+
+---
 
 ### [Investigación revela la relación del acoso escolar con la ansiedad y la depresión - El Diario de Madryn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3JzaElLblhsWU5lMFNXakZzTENSUUQzNURmY0hqbFpyOHNzaXUtNHcwRVFXSTdYRkV2T05DYTlVNHBVcGYzTFl6LUxQZUIxTTZtczJoTE1qU19sVFJGUE9XSTRWQU5lbjhhZ09COWJOSWNGSFZsMDdZd19QT0ZYcmlqa0hvaVIzSEpHT01xajVvRHJGMFdEU3N3dktmbjdaQmFqb1VUamVzc0hLalBkRW5JMHNqMHF5cFE?oc=5)
 
@@ -53,6 +85,14 @@ Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Rb1ZDRVN
 2026-12-12
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwdi1JQ2VydGxWSVVCcTlEaTBBNlE2Wkt3UGZtdHZGbEFaWTY3TlR5bkJWTmk1M21TcHhiRnhTcmV6bGk4dEd2OUpWZjZiU2NRMWM4a04weWdqVjdBZE5KU0pKWmtNWVRDZW9mNXZuT094NE40dENSMGFvUEo?oc=5)
+
+---
+
+### [¿Es normal sentirse solo en las fiestas? 5 señales para identificar la depresión estacional - El Informador](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTU03YURVVTJQVlRCVko5VjBRWjZPaWdnQ3Y3cXJTZ0VGZHBSdnJlV0hiV0RRUzdNLVNWbmZOMi1XUW50SFFEVnNKUV9xNWdIQmFDWXRTcV85ek00cUthUXNjSDF5OV9ESUVUZmxQR2pzdF94Y2FIWldVc0FZMzRlTzVXOEhfT2VvT0xiUE1wZU5aQWFlV09ydlhvUjZzRXQzRmNqalFFbEtkY3Qxd0VnVm5Ga25uclNZYnk1aHlnYWRiM3J0VlFQajVPRkdWR3RNNzBpdVI2VkHSAd4BQVVfeXFMT3RkZzgwY2VQaEg2TDdOYk1QZURORG1KZGEwaklKSmwtTjRha3Rpb25naU80emJBY1NBN2MyTmRQekg2QWEwZnc5c0hkcGdVUTFfdlV4UlRpUGhVUEplRE5MSTZlVVctRmM0d0xNaURzR0JYc1BKTzNIdWVKZE1wX2ZEU0tMVk5tb0JTbnJ1SnBzUDljSVZQV2NpSU9OUmVncnpzN1lZR3JPX3d5VHV4UW4weHBvdF9TS1lNTWlEMl9fdHRheEhTY0ttRlpaa0pkYVB4ekdXZGZudlFEcGh3?oc=5)
+
+2026-12-12
+
+Fuente: [El Informador](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTU03YURVVTJQVlRCVko5VjBRWjZPaWdnQ3Y3cXJTZ0VGZHBSdnJlV0hiV0RRUzdNLVNWbmZOMi1XUW50SFFEVnNKUV9xNWdIQmFDWXRTcV85ek00cUthUXNjSDF5OV9ESUVUZmxQR2pzdF94Y2FIWldVc0FZMzRlTzVXOEhfT2VvT0xiUE1wZU5aQWFlV09ydlhvUjZzRXQzRmNqalFFbEtkY3Qxd0VnVm5Ga25uclNZYnk1aHlnYWRiM3J0VlFQajVPRkdWR3RNNzBpdVI2VkHSAd4BQVVfeXFMT3RkZzgwY2VQaEg2TDdOYk1QZURORG1KZGEwaklKSmwtTjRha3Rpb25naU80emJBY1NBN2MyTmRQekg2QWEwZnc5c0hkcGdVUTFfdlV4UlRpUGhVUEplRE5MSTZlVVctRmM0d0xNaURzR0JYc1BKTzNIdWVKZE1wX2ZEU0tMVk5tb0JTbnJ1SnBzUDljSVZQV2NpSU9OUmVncnpzN1lZR3JPX3d5VHV4UW4weHBvdF9TS1lNTWlEMl9fdHRheEhTY0ttRlpaa0pkYVB4ekdXZGZudlFEcGh3?oc=5)
 
 ---
 

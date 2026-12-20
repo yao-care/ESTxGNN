@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tranylcypromine. 7 indicaciones predichas."
 permalink: /news/tranylcypromine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Tranylcypromine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tranylcypromine?">
-<strong>Tranylcypromine</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
+<strong>Tranylcypromine</strong> tiene actualmente <strong>4 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Esta página combina las indicaciones predichas por IA para Tranylcypromine con 
 <p><a href="{{ '/drugs/tranylcypromine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
+
+### [Neurosis anuncia su inminente regreso al estudio con material inédito - El Cuartel del Metal](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «Trastorno neurótico (neurotic disorder)» (L5)</span>
+
+Fuente: [El Cuartel del Metal](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5)
+
+---
+
+### [How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0JfZlVPY0xhb3ZzUzlVQ2lPV0t2TVNfcDZzSzVNSENJbkh1OWxPX21oM0dYSXRCOXdhWEJTWGxvVFJlYW5QRHhpQ3RWUG1mZmxhNFNCOXgwaE9UYlhjVmVU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «Trastorno neurótico (neurotic disorder)» (L5)</span>
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0JfZlVPY0xhb3ZzUzlVQ2lPV0t2TVNfcDZzSzVNSENJbkh1OWxPX21oM0dYSXRCOXdhWEJTWGxvVFJlYW5QRHhpQ3RWUG1mZmxhNFNCOXgwaE9UYlhjVmVU?oc=5)
+
+---
 
 ### [Neurosis nuestra de cada día / Cuando te quitan el nombre, ¿qué te queda? - El Sol de México](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGtTX0hEY1pKR21hR2dYMEhiVTlkYkdJRXhVakpKMWxiUHRSdE5ZRlktLUl4SW9HNzdKb2xqSHFGVmEwdlFKUTA4T2JNUTJFcWt5em9XR2NEQkVwYXZpLVJOak5ILUxYT05Rb0FTZmJRYWdYc3R3NkRqamhxcGVjSnRqWUtmbklaWkNjZk9fX2xZYlB3TTljRmpJZlpwdDNuY0tqT1ByU1lMaG5vYXNRSkhTS0dDbVJrTm9r?oc=5)
 

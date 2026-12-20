@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 664
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Procaine: nueva indicación predicha, Metahemoglobinemia (nivel de evidencia L4). Indicación original: No disponible en las autorizaciones de la AEMPS (el texto de indicaci…"
 monitor_inn: "procaine"
 predicted_indications: ["methemoglobinemia", "methemoglobinemia, alpha type", "Tourette syndrome", "anaphylaxis", "methemoglobin reductase deficiency", "hyperthyroidism", "fibromyalgia", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis"]
@@ -55,8 +55,8 @@ El modelo TxGNN predice que podría ser efectiva para **metahemoglobinemia**, pe
 | Nueva Indicación Predicha | Metahemoglobinemia |
 | Puntaje de Predicción TxGNN | 0,9950 |
 | Nivel de Evidencia | L4 (solo estudios preclínicos, casos clínicos y de mecanismo; sin ensayos clínicos) |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 2 de 3; revocadas o suspendidas: 1) |
-| Número de Autorizaciones | 3 (comercializadas: 2) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 2 de 4; autorizadas no comercializadas: 1; revocadas o suspendidas: 1) |
+| Número de Autorizaciones | 4 (comercializadas: 2) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -91,9 +91,10 @@ Ninguna de estas publicaciones respalda un efecto terapéutico de la procaína e
 |---------|------|------|------|------|
 | 37923 | PROCAINA SERRA 10 MG/ML SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE | Laboratorios Serra Pamies S.A. | Comercializada |
 | 37925 | PROCAINA SERRA 20 MG/ML SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE | Laboratorios Serra Pamies S.A. | Comercializada |
+| 91841 | PROCASTESIC 10 MG/ML SOLUCIÓN INYECTABLE EFG | SOLUCIÓN INYECTABLE | Mesoestetic Pharma Group S.L. | Autorizada, no comercializada |
 | 38676 | BENZETACIL 6.3.3. | POLVO Y DISOLVENTE PARA SUSPENSIÓN INYECTABLE | Laboratorio Reig Jofre, S.A. | Revocada |
 
-Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
 

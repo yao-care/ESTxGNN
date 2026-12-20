@@ -1,0 +1,55 @@
+---
+layout: default
+title: "Noticias sobre melanoma"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre melanoma. 1 noticias, 3 medicamentos relacionados."
+permalink: /news/melanoma/
+last_modified_at: 2026-12-19
+---
+
+# Noticias sobre melanoma
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre melanoma?">
+<strong>melanoma</strong> tiene actualmente <strong>1 noticias</strong> y 3 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «melanoma» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Carfilzomib</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos cuya indicación original menciona esta enfermedad</strong>
+<p>El texto de la indicación original de los siguientes medicamentos menciona esta enfermedad. Es un uso existente, no una predicción:</p>
+<ul>
+<li><a href="{{ '/drugs/cobimetinib/' | relative_url }}">Cobimetinib</a></li>
+<li><a href="{{ '/drugs/ipilimumab/' | relative_url }}">Ipilimumab</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (1)
+
+### [No solo el melanoma... Prueban vacuna personalizada contra el cáncer de vejiga](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVczeFh0RVBhVjdDUnhHZXdFUEFxTGduaEI5TFc0MV9odTFVemhwNHRDNW5uSW5VUTI4WERDTDhUMkRMcVE1ajlZNURBeHA3N0Jlc0JVYnBOdkRVZm0zamFPWkdGRlFESFNvYy1pZEZ3cW1JZ2haOFJrbFlzdzZPV2VRX1N4R09fSGI3NnpObFQtTlZhUVJtbWRuN1dkNERrUXhF0gGoAUFVX3lxTE5VcFprek9xbnYwREViZVV0N0dDSEZULXRxdS1nNjU1R1lFZ2FHRlpLM0NLd2E4R0NGc2U5eUVKT2lSQlhkXzE4MVlsSE1WcXZKcWpkcDUxSm5FZ21PVTZES0NWMkdZOGhoak1qLVRsVVpDNERYR0VfR0JDYVl2cWJNbW80Y0JzWGhYQ2N4aXZLRTEwOEU0aTgyMXZwWUZZcENzMGVxYW1XTQ?oc=5)
+
+2026-12-18
+
+Fuente: [Excélsior](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVczeFh0RVBhVjdDUnhHZXdFUEFxTGduaEI5TFc0MV9odTFVemhwNHRDNW5uSW5VUTI4WERDTDhUMkRMcVE1ajlZNURBeHA3N0Jlc0JVYnBOdkRVZm0zamFPWkdGRlFESFNvYy1pZEZ3cW1JZ2haOFJrbFlzdzZPV2VRX1N4R09fSGI3NnpObFQtTlZhUVJtbWRuN1dkNERrUXhF0gGoAUFVX3lxTE5VcFprek9xbnYwREViZVV0N0dDSEZULXRxdS1nNjU1R1lFZ2FHRlpLM0NLd2E4R0NGc2U5eUVKT2lSQlhkXzE4MVlsSE1WcXZKcWpkcDUxSm5FZ21PVTZES0NWMkdZOGhoak1qLVRsVVpDNERYR0VfR0JDYVl2cWJNbW80Y0JzWGhYQ2N4aXZLRTEwOEU0aTgyMXZwWUZZcENzMGVxYW1XTQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

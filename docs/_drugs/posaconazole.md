@@ -5,10 +5,10 @@ parent: Solo predicción del modelo (L5)
 nav_order: 651
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "posaconazole"
 predicted_indications: ["pneumocystosis"]
-description: "Posaconazole: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 18 (comercializadas: 13; autorizadas no comercializadas: 3)"
+description: "Posaconazole: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 19 (comercializadas: 13; autorizadas no comercializadas: 4)"
 ---
 
 # Posaconazole
@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectivo para **neumocistosis**, pero la
 | Nueva Indicación Predicha | Neumocistosis (pneumocystosis) |
 | Puntaje de Predicción TxGNN | 0.9977 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 13 de 18; autorizadas no comercializadas: 3; revocadas o suspendidas: 2) |
-| Número de Autorizaciones | 18 (comercializadas: 13) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 13 de 19; autorizadas no comercializadas: 4; revocadas o suspendidas: 2) |
+| Número de Autorizaciones | 19 (comercializadas: 13) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -104,7 +104,7 @@ Cualquier beneficio sería especulativo, por ejemplo, por actividad frente a hon
 | 05320001 | NOXAFIL 40 MG/ML SUSPENSION ORAL | SUSPENSIÓN ORAL | Merck Sharp & Dohme B.V. | Comercializada |
 | 84010 | POSACONAZOL ACCORD 300 MG CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Accord Healthcare S.L.U. | Comercializada |
 
-Se muestran 10 de 18 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+Se muestran 10 de 19 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
 

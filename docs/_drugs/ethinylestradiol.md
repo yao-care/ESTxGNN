@@ -5,10 +5,10 @@ parent: Solo predicción del modelo (L5)
 nav_order: 314
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-15
 monitor_inn: "Ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
-description: "Ethinylestradiol: nueva indicación predicha, Zinc plasmático elevado (zinc, elevated plasma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 239 (comercializadas: 143; autorizadas no comercializadas: 25)"
+description: "Ethinylestradiol: nueva indicación predicha, Zinc plasmático elevado (zinc, elevated plasma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 239 (comercializadas: 138; autorizadas no comercializadas: 25)"
 ---
 
 # Ethinylestradiol
@@ -50,8 +50,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Zinc plasmático elevado (zinc, elevated plasma) |
 | Puntaje de Predicción TxGNN | 0.9963 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 143 de 239; autorizadas no comercializadas: 25; revocadas o suspendidas: 71) |
-| Número de Autorizaciones | 239 (comercializadas: 143) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 138 de 239; autorizadas no comercializadas: 25; revocadas o suspendidas: 76) |
+| Número de Autorizaciones | 239 (comercializadas: 138) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?

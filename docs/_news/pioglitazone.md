@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pioglitazone. 9 indicaciones predichas."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>29 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>42 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,127 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (42)
+
+### [La Candelaria investiga el impacto del Ozempic más allá del control de la diabetes - Diario de Avisos](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTUwYVVZU2F4U09NcVhSMnJ5c2lVdmhIX2FueV9jMGdCZmVscDhCbVVDaVp1UTcxTmJyVHlrVldyZUpPa0JkRV9XZjFQQ2xsb3ZWQ1F2N2RBdUxjTm9yMmNZMEx2dVBnRndSTVRuNGJaY1doR3NMZjk5TDlHMEtHWlZXNjZteWkxWXJZQ2k3SHVBZjllNmVv0gGcAUFVX3lxTFBSRG93YkNzV3pCWmVmSWlOQ3dlMkhuZmQ0RHpESzg4U1BZdXFRajF5elBvZUlsVWRPWkNRRVZtelpIN1NXcU5SQVRpUXM5aXloNVpZNE5kdGdjOVlNbk9FUk00TjkzM0V2WnFJWWtXSEVlbGJJYUJsTUxfYnZBZ2JkVGxnWUtOVXJla2loYXMwQ2ZzQndxay1wZTYzMg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Diario de Avisos](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTUwYVVZU2F4U09NcVhSMnJ5c2lVdmhIX2FueV9jMGdCZmVscDhCbVVDaVp1UTcxTmJyVHlrVldyZUpPa0JkRV9XZjFQQ2xsb3ZWQ1F2N2RBdUxjTm9yMmNZMEx2dVBnRndSTVRuNGJaY1doR3NMZjk5TDlHMEtHWlZXNjZteWkxWXJZQ2k3SHVBZjllNmVv0gGcAUFVX3lxTFBSRG93YkNzV3pCWmVmSWlOQ3dlMkhuZmQ0RHpESzg4U1BZdXFRajF5elBvZUlsVWRPWkNRRVZtelpIN1NXcU5SQVRpUXM5aXloNVpZNE5kdGdjOVlNbk9FUk00TjkzM0V2WnFJWWtXSEVlbGJJYUJsTUxfYnZBZ2JkVGxnWUtOVXJla2loYXMwQ2ZzQndxay1wZTYzMg?oc=5)
+
+---
+
+### [¿Tienes diabetes en Panamá? Estos son los cuidados que debes tener durante las fiestas de fin de año - La Estrella de Panamá](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdGVrWGM2YlFoUjZkS19DaWRLek1QTUQyMjN6eXZlcE9wcHoxZVpwUEk3Y1puVjQwRkQ4cDNHRjdvVGk0bmR1enIyZFkxZ3pPbllDRmUtRk1YWHo4OWl3MjNDcXQwaDNwa1hwT3NfS0NDWnZ1bmo4THZDaFlrSVRPeW90eS1RQm5qSHNNa19UTEpVU2Y1V0VhbEUxSlplNnVCOWdOVkQ4Rlo3ZHF2eHBISXRjdGJjakJlaWo2b0UySC14SjlPU24yMEFtdWtzVmJ0UTFkWkRoRFVrTHM3dmlzU0NLMWhyV2ROazFYb1dPLWh0UdIB9wFBVV95cUxOYV9najJmZ1ptNHFlMDFETGNJN2lONFRBZHhUTVFoWlduS1FPVjJxQ0ltNE1MRWU3NjVIVGUyRTBBRy0wNkIxWTlJQjdYZTRiWkhGOVljeExnTVdCUjRUYWZJUGZIdVp1MWtBVDBqNWlUM2pZWmV6SnpXRngwdTNUTFBUZVJQT1pxeXpDQVBLYWhCVHJwajhTVGdOUXFpWVZxa0hkbC05bDUwUUFGQnVVTFNGZ2JwYWtjME1jc0RyNEZvT0VGR09YNEpEMWc1YXB5WWVrZkwzTVNmMXhwVE5yb096TGRocUZKMmtXUEM5SU1takh0T044?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [La Estrella de Panamá](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdGVrWGM2YlFoUjZkS19DaWRLek1QTUQyMjN6eXZlcE9wcHoxZVpwUEk3Y1puVjQwRkQ4cDNHRjdvVGk0bmR1enIyZFkxZ3pPbllDRmUtRk1YWHo4OWl3MjNDcXQwaDNwa1hwT3NfS0NDWnZ1bmo4THZDaFlrSVRPeW90eS1RQm5qSHNNa19UTEpVU2Y1V0VhbEUxSlplNnVCOWdOVkQ4Rlo3ZHF2eHBISXRjdGJjakJlaWo2b0UySC14SjlPU24yMEFtdWtzVmJ0UTFkWkRoRFVrTHM3dmlzU0NLMWhyV2ROazFYb1dPLWh0UdIB9wFBVV95cUxOYV9najJmZ1ptNHFlMDFETGNJN2lONFRBZHhUTVFoWlduS1FPVjJxQ0ltNE1MRWU3NjVIVGUyRTBBRy0wNkIxWTlJQjdYZTRiWkhGOVljeExnTVdCUjRUYWZJUGZIdVp1MWtBVDBqNWlUM2pZWmV6SnpXRngwdTNUTFBUZVJQT1pxeXpDQVBLYWhCVHJwajhTVGdOUXFpWVZxa0hkbC05bDUwUUFGQnVVTFNGZ2JwYWtjME1jc0RyNEZvT0VGR09YNEpEMWc1YXB5WWVrZkwzTVNmMXhwVE5yb096TGRocUZKMmtXUEM5SU1takh0T044?oc=5)
+
+---
+
+### [La CE aprueba Foundayo (Lilly), el primer oral GLP-1 no peptídico para el control del peso y la diabetes tipo 2 en adultos - El Globalfarma](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDFZcHdwc1oxeHVvZ05Qd0FJc0ZyMDhENUpJMnlaVTc4Y1R2djdoVk5ralpfU2VRazRwU05sY2E3WXhtb1l1SzR6MmFvY0FXSEI4U2hGWVZhb0U4dFNnRDNVclhRaUp0OWhtMER1eTJfYndhV0J3bG9YT19YbTUzSFpia1A2elhNalZqR1FfWjk0MFNCbkF3UmsyX3YyTWtpbU9aY0QxUUNSZzRTM0FidkF1WTgzWUhtaHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDFZcHdwc1oxeHVvZ05Qd0FJc0ZyMDhENUpJMnlaVTc4Y1R2djdoVk5ralpfU2VRazRwU05sY2E3WXhtb1l1SzR6MmFvY0FXSEI4U2hGWVZhb0U4dFNnRDNVclhRaUp0OWhtMER1eTJfYndhV0J3bG9YT19YbTUzSFpia1A2elhNalZqR1FfWjk0MFNCbkF3UmsyX3YyTWtpbU9aY0QxUUNSZzRTM0FidkF1WTgzWUhtaHc?oc=5)
+
+---
+
+### [La FDA aprueba Foundayo contra la diabetes tipo 2 - Reporte Asia](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRV9vSzlwc1UwaUlXRHN6d05aSXVkaW5rbmtMVDJNa0dscEM3V3JJTDZURFJsb0FDNmJDeDE3SEhkTmQzLUNSeXJpdnFSVm5FNy1VQlZHY1F4SldLbjNZYzZsUG1kVFF1VUoyQ2N5UVJiRmJQdTlCeFZESGNyYUdoYnhzR2h4UUhpN2tHLXB0MEx1VDAyTV9COUZn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Reporte Asia](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRV9vSzlwc1UwaUlXRHN6d05aSXVkaW5rbmtMVDJNa0dscEM3V3JJTDZURFJsb0FDNmJDeDE3SEhkTmQzLUNSeXJpdnFSVm5FNy1VQlZHY1F4SldLbjNZYzZsUG1kVFF1VUoyQ2N5UVJiRmJQdTlCeFZESGNyYUdoYnhzR2h4UUhpN2tHLXB0MEx1VDAyTV9COUZn?oc=5)
+
+---
+
+### [Los pacientes con hipertensión y diabetes en Can Tho serán atendidos en los centros de salud locales.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
+
+---
+
+### [Las fiestas de fin de año representan un reto para las personas con diabetes: casi 4 de cada 10 casos en Panamá no están diagnosticados - Panama 24 Horas](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPRjN3SFdTbkJNTHBlODMtSV9SejlETV92ZzVpMGZDajl1a3h6TUE4RGJ2bWJWZHJlMjdNbmJVOUdfejdzTjRkdmowMjN4WnV4TjhmNnVIVjRMSENaY2dPcUZ5aE5LSDdBT0tJZjl4VEI0bHAtc19UMHNoWlFvU2xucWZZS1g3eFFla0FfM2NKT0dKZGJYcXBmYWM0SGV4QVNvTlNfbXo2elBoXzZhajdCM2wxR0FTNWNieS1aODRlOFlMXy1HNlFCeTVHLS1DcVJnQWp4MzA4UzBadVQyd2E1UmVBYWIwbUctYVU1aWl2aEtQMU1obXN5MjVVOEt2YmZtd19OVEJlX085SnUyenlwaXl6SVpDcGNzc2VYVENVLUZ4czJ1c3hKcFFlZk9CcVRzWHN2bnZueDV5eE00eGlnSlVn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Panama 24 Horas](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPRjN3SFdTbkJNTHBlODMtSV9SejlETV92ZzVpMGZDajl1a3h6TUE4RGJ2bWJWZHJlMjdNbmJVOUdfejdzTjRkdmowMjN4WnV4TjhmNnVIVjRMSENaY2dPcUZ5aE5LSDdBT0tJZjl4VEI0bHAtc19UMHNoWlFvU2xucWZZS1g3eFFla0FfM2NKT0dKZGJYcXBmYWM0SGV4QVNvTlNfbXo2elBoXzZhajdCM2wxR0FTNWNieS1aODRlOFlMXy1HNlFCeTVHLS1DcVJnQWp4MzA4UzBadVQyd2E1UmVBYWIwbUctYVU1aWl2aEtQMU1obXN5MjVVOEt2YmZtd19OVEJlX085SnUyenlwaXl6SVpDcGNzc2VYVENVLUZ4czJ1c3hKcFFlZk9CcVRzWHN2bnZueDV5eE00eGlnSlVn?oc=5)
+
+---
+
+### [FDA amplía el uso de Foundayo para tratar la diabetes tipo 2](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSTJmcF9kY003RGw3UTJsYktLdjhGTVIwNlpDODBhcGR6WElMejJLRjBBRWhpNi1iTWE2WXN3S1R0NklRazlJYnhNYXZBVnh4dHYtSm5JMjBkWmxuc0p6RVpCQ0dMdGE3dldqaTIyd1ZOQlpxcW1pdUR6YXo3ZEVyZmVJYmhmc3ZjcGl4eEU5bGdFWGwtTDNlT28wZjV4bnhpNDRv0gGXAUFVX3lxTE9lMS1yMzJnUkJDZEN3cGpXa1M1bGxiM0k0T0RWTVl6Z3hfcnRwWFRCc09UREtJbUMxamIzTFZzQUtzdV9yVFRMSTNPcnItMUlnSlJCSjFha0MxdF9VQzEyTXNTamZuT3dNdzM3QzNlXzFHUnRBcUJjRFFrd3lzcDRqVXNRSHJZeHFmbThaRlpBTHVsOWRyMG8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSTJmcF9kY003RGw3UTJsYktLdjhGTVIwNlpDODBhcGR6WElMejJLRjBBRWhpNi1iTWE2WXN3S1R0NklRazlJYnhNYXZBVnh4dHYtSm5JMjBkWmxuc0p6RVpCQ0dMdGE3dldqaTIyd1ZOQlpxcW1pdUR6YXo3ZEVyZmVJYmhmc3ZjcGl4eEU5bGdFWGwtTDNlT28wZjV4bnhpNDRv0gGXAUFVX3lxTE9lMS1yMzJnUkJDZEN3cGpXa1M1bGxiM0k0T0RWTVl6Z3hfcnRwWFRCc09UREtJbUMxamIzTFZzQUtzdV9yVFRMSTNPcnItMUlnSlJCSjFha0MxdF9VQzEyTXNTamZuT3dNdzM3QzNlXzFHUnRBcUJjRFFrd3lzcDRqVXNRSHJZeHFmbThaRlpBTHVsOWRyMG8?oc=5)
+
+---
+
+### [La FDA aprueba Foundayo contra la diabetes tipo 2: una 2ª opción oral de GLP-1](https://news.google.com/rss/articles/CBMiugFBVV95cUxPam5VUXo4Z2JjeENKb240eHFFcFNGSXFZc0o5aGtsWFFEN20yNmZudlE1bkxLNzBvTW9jbEhWTGFnTVpVUnRISWhHN2xvampPMHFQZkZSeXR3eWhoZ1hUaEhJVUdjWkpObE44ZHRWdFEzLWpFd1dweUFMcjNjTWRjd09pTEtGcGt6Vkp5ZHVLUGNlQ0hWNmpwMnBja01aTXROZnk4ZVkydlY2aVlNRUo0WnNtM1BsaGxUZ1HSAdQBQVVfeXFMUFFUVWlJeFZ3bTA5aTZadUtUNGF1RDdKODRKVnpMbjdORWowcU9pOE9HZ1FZTUFfRDgzS0pyMnR4S3BGelk5ZkI0YVZmSWtSaHZOcFBySHZ3RTJCVGtHQXlfdDY4OXVaQ1dSVEpldHl6TjF2MzNDZWVTNnMxSV9sajFJZ29hclRXOFpOZEEzNXk1R0VLRUV6Q0tWMW02NVpjTjRHdHU5cTRwWk8xdDFuR2FxYzA1dkYydUw4VUcxenR3OE5tNlRkQTNOeGs1UmdHaDhBWUY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiugFBVV95cUxPam5VUXo4Z2JjeENKb240eHFFcFNGSXFZc0o5aGtsWFFEN20yNmZudlE1bkxLNzBvTW9jbEhWTGFnTVpVUnRISWhHN2xvampPMHFQZkZSeXR3eWhoZ1hUaEhJVUdjWkpObE44ZHRWdFEzLWpFd1dweUFMcjNjTWRjd09pTEtGcGt6Vkp5ZHVLUGNlQ0hWNmpwMnBja01aTXROZnk4ZVkydlY2aVlNRUo0WnNtM1BsaGxUZ1HSAdQBQVVfeXFMUFFUVWlJeFZ3bTA5aTZadUtUNGF1RDdKODRKVnpMbjdORWowcU9pOE9HZ1FZTUFfRDgzS0pyMnR4S3BGelk5ZkI0YVZmSWtSaHZOcFBySHZ3RTJCVGtHQXlfdDY4OXVaQ1dSVEpldHl6TjF2MzNDZWVTNnMxSV9sajFJZ29hclRXOFpOZEEzNXk1R0VLRUV6Q0tWMW02NVpjTjRHdHU5cTRwWk8xdDFuR2FxYzA1dkYydUw4VUcxenR3OE5tNlRkQTNOeGs1UmdHaDhBWUY?oc=5)
+
+---
+
+### [Gatos y sed excesiva: la señal silenciosa que puede anticipar enfermedad renal, diabetes o tiroides - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmh6UWFYV0FrYkFsbHpQdkNaVUtnTzRYdXhDWTFHdDI5bm1pT09sVDV1aGpveFJyUzN5Zy1kZ0dValpYbm9iUWwycW8wWmp6N0dTV0NHaWw4VmVwSGYzcDU5SWthWERLZm5ZbkN5QnhYXzk4cFlWcmpvcWlWOXg3SUR2Mnc5ZDMxTzgtMXdtVEdxMzhUbTdJVFRBbFJNeDRiZjJFTWpKWG9WWnM4SC1yTTU2OEJZbDQ3bjlMX1ZWUXR6eThxM2tEU2diajl2c2JRWV9QLU9VRVdJd1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmh6UWFYV0FrYkFsbHpQdkNaVUtnTzRYdXhDWTFHdDI5bm1pT09sVDV1aGpveFJyUzN5Zy1kZ0dValpYbm9iUWwycW8wWmp6N0dTV0NHaWw4VmVwSGYzcDU5SWthWERLZm5ZbkN5QnhYXzk4cFlWcmpvcWlWOXg3SUR2Mnc5ZDMxTzgtMXdtVEdxMzhUbTdJVFRBbFJNeDRiZjJFTWpKWG9WWnM4SC1yTTU2OEJZbDQ3bjlMX1ZWUXR6eThxM2tEU2diajl2c2JRWV9QLU9VRVdJd1E?oc=5)
+
+---
+
+### [OMS precalifica la semaglutida inyectable de Novo Nordisk para la diabetes tipo 2](https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1l4emlTVHktTU8zc2dqaGZVQUFPdzUweVN4dFBzQTVjNHBsSWlZdHFmSFk0YkVIT3pydW5qWWJDRlNXUXBaYWxBcWFmRjRTYVJvN3d4dEFUblhVSS16SlhuTjFnM1R5VGhoNFVaVXRGSVJObGpxYmVXQUNmZVFOcWY2UHA1Z1dKWEFXQXY0Qmg3VHNFQmh4bWNEYXk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1l4emlTVHktTU8zc2dqaGZVQUFPdzUweVN4dFBzQTVjNHBsSWlZdHFmSFk0YkVIT3pydW5qWWJDRlNXUXBaYWxBcWFmRjRTYVJvN3d4dEFUblhVSS16SlhuTjFnM1R5VGhoNFVaVXRGSVJObGpxYmVXQUNmZVFOcWY2UHA1Z1dKWEFXQXY0Qmg3VHNFQmh4bWNEYXk?oc=5)
+
+---
+
+### [FDA aprueba a Lilly pastilla de GLP-1 de 1 toma diaria para la diabetes - Su Médico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcURET0hoTWpLM2F6YXE1TGRTNkpOQ3NiOXRyemxYaGt3T2wwSmEybVBSaDhna1FCRkhZRnJKWkxIYTBjcG5uU1FiMDdBMmFCNE1nQVZuZzJRYUN4OGVIUnRHN2FQUUhDenEtT2VqWUVTY2dpQzhITWF3Y1M0ZTkwejc0UTlEdTRUTWd6aGh0Y1BZVndMS0wwQ2JkZ3NaTGxubG5aWkFPcHhaSFZYVkRjVkk4UlNTYVJxX2lmaHNqcU1TSXI1XzNPSmJtSHhQR0VqTWZLZDN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Su Médico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcURET0hoTWpLM2F6YXE1TGRTNkpOQ3NiOXRyemxYaGt3T2wwSmEybVBSaDhna1FCRkhZRnJKWkxIYTBjcG5uU1FiMDdBMmFCNE1nQVZuZzJRYUN4OGVIUnRHN2FQUUhDenEtT2VqWUVTY2dpQzhITWF3Y1M0ZTkwejc0UTlEdTRUTWd6aGh0Y1BZVndMS0wwQ2JkZ3NaTGxubG5aWkFPcHhaSFZYVkRjVkk4UlNTYVJxX2lmaHNqcU1TSXI1XzNPSmJtSHhQR0VqTWZLZDN3?oc=5)
+
+---
+
+### [Un medicamento común para la diabetes reduce la inflamación cardíaca en solo dos semanas - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUtVdWRLRHY1Wng4VFNlX2hWZ0tSNlBYcHNTT0VpcE9IRWpSeUJpdmhSeEY2RlRiZ1E4U0FqSXNmT1k0a1hndUNUNFBsTjRXSUZVdHJGbHRmRTZobTJTZ3NrbnpOYXhPcGpYak1ZeW8xQ2RkS0lQbEhiWVFqR2FVMExiSUNIVFNWdmRjemFRMGt0b191R0JsRG95SUJZMnZxbzlzM2lWbmpXb1g0NG96aC04ZjhVQmZZLVVOY21FVGFiRklVZ2wyZC1sMWt1VzNF0gHWAUFVX3lxTE8yTzN0Q1NZV09ia3I1V2JQMTFqR21SRVV1QzNmc2E4WXFjbGdjYldsUC0zX3VaUDljTVVUUmVWLThUSGgzY0xIeVctNkhNbmtPV00wR2xSNDRYWUNXZXZCbG9zZFN2VTdwSXNvdkpCSmJGdU1rR290SnRkMlI5aWZiQUJkaDl0MHBZbXlGTnpIa0trNDRwMmhfQmVDVEZPaXdQZ1ZJdTdyU3d2dGU5a3hjYmJBYTFPWkRnTU9JZ2cxbUI5R1BLT1ZrdXVwZ09BSkd2X3EwVXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUtVdWRLRHY1Wng4VFNlX2hWZ0tSNlBYcHNTT0VpcE9IRWpSeUJpdmhSeEY2RlRiZ1E4U0FqSXNmT1k0a1hndUNUNFBsTjRXSUZVdHJGbHRmRTZobTJTZ3NrbnpOYXhPcGpYak1ZeW8xQ2RkS0lQbEhiWVFqR2FVMExiSUNIVFNWdmRjemFRMGt0b191R0JsRG95SUJZMnZxbzlzM2lWbmpXb1g0NG96aC04ZjhVQmZZLVVOY21FVGFiRklVZ2wyZC1sMWt1VzNF0gHWAUFVX3lxTE8yTzN0Q1NZV09ia3I1V2JQMTFqR21SRVV1QzNmc2E4WXFjbGdjYldsUC0zX3VaUDljTVVUUmVWLThUSGgzY0xIeVctNkhNbmtPV00wR2xSNDRYWUNXZXZCbG9zZFN2VTdwSXNvdkpCSmJGdU1rR290SnRkMlI5aWZiQUJkaDl0MHBZbXlGTnpIa0trNDRwMmhfQmVDVEZPaXdQZ1ZJdTdyU3d2dGU5a3hjYmJBYTFPWkRnTU9JZ2cxbUI5R1BLT1ZrdXVwZ09BSkd2X3EwVXc?oc=5)
+
+---
 
 ### [Alliana propone aplicar IVA del 5% a medicamentos contra la diabetes y la obesidad – Agenda Paraguay](https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tXzZDNUNQcTdTd0loRjFyRUZKbGtiMzlFZXl6OUltdzRPWHJJdk5renV3d1gyRzZmcXBN?oc=5)
 
@@ -50,6 +170,16 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <span class="news-basis">Relación: “diabetes” → indicación original</span>
 
 Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tXzZDNUNQcTdTd0loRjFyRUZKbGtiMzlFZXl6OUltdzRPWHJJdk5renV3d1gyRzZmcXBN?oc=5)
+
+---
+
+### [Conocer y controlar la diabetes es la mejor forma de prevenir sus complicaciones - Periódico Digital Centroamericano y del Caribe](https://news.google.com/rss/articles/CBMizAFBVV95cUxPd0w0VFhVRjl2Q1NfdzZJS0JCWFhkZWc3aklvSFd1eTBPaVRMckl4UDIybllSUUxUVzFRVGJMemRVeWFyMXUwZnVIajNqVWlyekhkbncyRlR4T2NFcE0xalB3aWhfV3Q4X3VXcmZMNTNrWHQzbUtLM2dtY202NFVMbzJ0MEkyX09NMVh5QkJSY1hVSnltRzJmSHZ3d2lhQXRLakdEdVRQdWZKTDVhT1hmU3ozNG9pWVNoaFlWYzlibWFkNElxNEhZRi1jdHo?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Periódico Digital Centroamericano y del Caribe](https://news.google.com/rss/articles/CBMizAFBVV95cUxPd0w0VFhVRjl2Q1NfdzZJS0JCWFhkZWc3aklvSFd1eTBPaVRMckl4UDIybllSUUxUVzFRVGJMemRVeWFyMXUwZnVIajNqVWlyekhkbncyRlR4T2NFcE0xalB3aWhfV3Q4X3VXcmZMNTNrWHQzbUtLM2dtY202NFVMbzJ0MEkyX09NMVh5QkJSY1hVSnltRzJmSHZ3d2lhQXRLakdEdVRQdWZKTDVhT1hmU3ozNG9pWVNoaFlWYzlibWFkNElxNEhZRi1jdHo?oc=5)
 
 ---
 

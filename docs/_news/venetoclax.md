@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>8 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>14 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (14)
+
+### [La leucemia mieloide crónica cambia de pronóstico: "El objetivo es que los pacientes puedan dejar el tratamiento" - El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxPY2ExSHd2VGN0OV9tM3QxSG1FblJ2VTJCVEFKQlRyaDdBN2R1YVdjRWlCeW50S0JtdThPV3pzdFpZMHd6b3hEbk5oRTBiSzFZOWpoSGV2TVhiazlfY0gzUjVsdlk0UkV4cDFoWjJWT0g2Q1ktYzg0ZFl5eWk3Zk9IMEh0aWItRmliMnZxc1BwVGJCcEJhZVVJM0VjVUMxVGg4cS0tZmdTM0swMEh0ZU1vRG5XblpuVzd4UXl6eTd0TUw0NGJYa0tsVWNvekJrUGtkTWkyRWJodER3NkdvY2J2bGkwQVlwWGRMMERkbjV6QUNENDRmRmI5UXY2QktKaWJkei0tejdxcTFDRTF5UEROVNIB-wFBVV95cUxOazg4and1TFdkTlk0ODVIUVJybHVzVzhrTkhoR1F1dFZwblZpREIzLS1tZ0o0LTA0MldXV1N4eWtJUjNpd3NfU1BXOURNMWl1VTFqUVc1WTZYTG1KTWdPVjFpMjlkM1BrTEdMSWw4TmVWeVR3RTYxZHRGeW8yTFBod0hhYmhleWV2TWFWSllibnB5dnRXS0JackJVRVRRZEhIQTVsUDQ2eUc2WUJmd0ZYMHpod1VQR0FkbVlieUJoeno1b1M1Q1pJdmNoX3lJOXl3eFJGRXFwVm1DZW9uM3U0ZTFEREg3QU9aRV90SmJkdGFDblVwWXJPd1ZxSQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxPY2ExSHd2VGN0OV9tM3QxSG1FblJ2VTJCVEFKQlRyaDdBN2R1YVdjRWlCeW50S0JtdThPV3pzdFpZMHd6b3hEbk5oRTBiSzFZOWpoSGV2TVhiazlfY0gzUjVsdlk0UkV4cDFoWjJWT0g2Q1ktYzg0ZFl5eWk3Zk9IMEh0aWItRmliMnZxc1BwVGJCcEJhZVVJM0VjVUMxVGg4cS0tZmdTM0swMEh0ZU1vRG5XblpuVzd4UXl6eTd0TUw0NGJYa0tsVWNvekJrUGtkTWkyRWJodER3NkdvY2J2bGkwQVlwWGRMMERkbjV6QUNENDRmRmI5UXY2QktKaWJkei0tejdxcTFDRTF5UEROVNIB-wFBVV95cUxOazg4and1TFdkTlk0ODVIUVJybHVzVzhrTkhoR1F1dFZwblZpREIzLS1tZ0o0LTA0MldXV1N4eWtJUjNpd3NfU1BXOURNMWl1VTFqUVc1WTZYTG1KTWdPVjFpMjlkM1BrTEdMSWw4TmVWeVR3RTYxZHRGeW8yTFBod0hhYmhleWV2TWFWSllibnB5dnRXS0JackJVRVRRZEhIQTVsUDQ2eUc2WUJmd0ZYMHpod1VQR0FkbVlieUJoeno1b1M1Q1pJdmNoX3lJOXl3eFJGRXFwVm1DZW9uM3U0ZTFEREg3QU9aRV90SmJkdGFDblVwWXJPd1ZxSQ?oc=5)
+
+---
+
+### [Identifican una interacción celular clave que favorece la metástasis hepática en modelos preclínicos - Las Provincias](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUlM5OE4ycHVIc2NnbUFfN2Jqb3RuVndHeTkwVEdJZFRwc0xrREdGSEp2WV94Sk1aN0Q5bzdBNTVhUEsyb0pWZC1zTk1HVnJEUVFZMkx0akNaQ2ZQbGp3Z1d1U1RoOUNBSlZEV3FzRzVXV0lmUlVCbEZkZDV4WEIyd21DUVdIekprVnFXMlZtWmZ3TWUwcFN3ZG1IR1FFd3l1LXNLOWt5ZVkyQdIBrwFBVV95cUxNMldpSWxSXzBtUi1OZXcxaVhlNHhwNEVrTVh1bUxOVW9weU5jYlVQdy04OTliMjE2QWNOVmF6SVpHZExldnppQW83dGZvVDBGS3FHTkpVbzRoNHUtN1hBdV9uSkhZYS1Hb1B3ZFpJRlhtZnd6TzY1UVdJSExmNmJOOXRSMGRYajBmaGltUnctODNBODNQLU5vNXpTcHFrY0UxUHdmRXg3RFBjZ3l0MnZv?oc=5)
+
+2026-12-17 <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [Las Provincias](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUlM5OE4ycHVIc2NnbUFfN2Jqb3RuVndHeTkwVEdJZFRwc0xrREdGSEp2WV94Sk1aN0Q5bzdBNTVhUEsyb0pWZC1zTk1HVnJEUVFZMkx0akNaQ2ZQbGp3Z1d1U1RoOUNBSlZEV3FzRzVXV0lmUlVCbEZkZDV4WEIyd21DUVdIekprVnFXMlZtWmZ3TWUwcFN3ZG1IR1FFd3l1LXNLOWt5ZVkyQdIBrwFBVV95cUxNMldpSWxSXzBtUi1OZXcxaVhlNHhwNEVrTVh1bUxOVW9weU5jYlVQdy04OTliMjE2QWNOVmF6SVpHZExldnppQW83dGZvVDBGS3FHTkpVbzRoNHUtN1hBdV9uSkhZYS1Hb1B3ZFpJRlhtZnd6TzY1UVdJSExmNmJOOXRSMGRYajBmaGltUnctODNBODNQLU5vNXpTcHFrY0UxUHdmRXg3RFBjZ3l0MnZv?oc=5)
+
+---
+
+### [Vacuna rusa contra el cáncer logró eliminar la metástasis en su primer paciente tratado: investigadores planean aplicarla a más personas - El Tiempo](https://news.google.com/rss/articles/CBMijwJBVV95cUxNZHVIWlZleVF4eGlneGVEVG9JNWVaSGJmYmo3bkRPNkdaZjRoa3g4dTl6Y2JLNmYybG1HQ2Q2bzNnQjNQY1FsbUstbk9pbTRQaThyTEhsaUxpSEVnb0JaQ0QzMnV3Z25BS1l1dEhFZndkZGlHR1R1T2daYkx1em9FRGxCMmVGaHdsODZvRldPTVRxQ0VKZWxOX25zaEo0R243SlZmRTdJal93Y2NQbVlUMWpoVi1yZjIxeU1yS011czEtUGJadTYteWVibk9DTTMzRWhGNjVXUjhvNEc0Wko0ZVdCZndjcUxzR2dvdHJrd1BfSXVvMS0yaDhEbHBYaUxzX2EwUFVCd2hia0FZV1pV0gGUAkFVX3lxTE5jQ0gycDdtWk04dERHXzZ6dW5GQkhhQmFBazFlV3otcjBKZjdvRHMwRW04UENDQ05yV0U1Y1FyRV82QTkyX0tWV04xSEloVUllWWFSWlJHNGc0VGFKZWNmZm5kQzJ2TXhhb3VTVmdJa3k4Y2Z3bWJMYnVaSnFTdjlTLS03a0RnNkVucEpfQWNZMjBTRndpQkVMWEQySkRmTE03Y1pCcjM4QjR2dXA4Rk9wY254TEU0RC0tM245M0hYOEY1NDdwT01OaHU2ZVZfZlhQX0tsTmU0WWFlT2xsZmRpbWp5N1d0N1pwVVVLb01JdlR3UEV1WTRfNHNCYjMyRkxUbk1qV0pYTDRTZ2ZxeFJLUGtPRQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMijwJBVV95cUxNZHVIWlZleVF4eGlneGVEVG9JNWVaSGJmYmo3bkRPNkdaZjRoa3g4dTl6Y2JLNmYybG1HQ2Q2bzNnQjNQY1FsbUstbk9pbTRQaThyTEhsaUxpSEVnb0JaQ0QzMnV3Z25BS1l1dEhFZndkZGlHR1R1T2daYkx1em9FRGxCMmVGaHdsODZvRldPTVRxQ0VKZWxOX25zaEo0R243SlZmRTdJal93Y2NQbVlUMWpoVi1yZjIxeU1yS011czEtUGJadTYteWVibk9DTTMzRWhGNjVXUjhvNEc0Wko0ZVdCZndjcUxzR2dvdHJrd1BfSXVvMS0yaDhEbHBYaUxzX2EwUFVCd2hia0FZV1pV0gGUAkFVX3lxTE5jQ0gycDdtWk04dERHXzZ6dW5GQkhhQmFBazFlV3otcjBKZjdvRHMwRW04UENDQ05yV0U1Y1FyRV82QTkyX0tWV04xSEloVUllWWFSWlJHNGc0VGFKZWNmZm5kQzJ2TXhhb3VTVmdJa3k4Y2Z3bWJMYnVaSnFTdjlTLS03a0RnNkVucEpfQWNZMjBTRndpQkVMWEQySkRmTE03Y1pCcjM4QjR2dXA4Rk9wY254TEU0RC0tM245M0hYOEY1NDdwT01OaHU2ZVZfZlhQX0tsTmU0WWFlT2xsZmRpbWp5N1d0N1pwVVVLb01JdlR3UEV1WTRfNHNCYjMyRkxUbk1qV0pYTDRTZ2ZxeFJLUGtPRQ?oc=5)
+
+---
+
+### [Un patógeno periodontal favorece las metástasis en cáncer de cabeza y cuello - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFtU3piUjRmX19wOElTZHNyT2dwanQxMnp2Y00zcVFad1ZtSEU5RmN1YnN6S0EwZkF1bWtnaG5idEk1SHRnVnRONDBVbkdjM2RCYkxUYzZxajJYV3ZWS2l3Ym4wajdqUENuLWtaV0t3RVdCQUJpZzQ0Y3hOSXBZTkZWVzY2cENxczd0NUZZMEtzMjY3bVJOZW9aM0RRVDkwX3ktdUNIT3Q2aFI1UHhFdlhoc0tlb2xLNkhYMk9HWdIBugFBVV95cUxPV203U3ZzMEktU3NXeURCV0VQbHVjdEVpZ282cldONDdsMzZ1UlBUbEt2Z3hONWJkZDZhczc3MkVza1ZTc2EzUVZ4OGQ3UEN4MjZkUGJaWFMzSWpDeGQzUkNJWU13bFJGNFBGakNBWjhKODFlU0dMelJ4V1RRY21ySkxGX1FlenpmbEQ3Qnh5QWQ4ZnlQY09KLVNySVUzREdQWDNtekhXdjIwUFpEYVJxa1VqQ0pQNnloU2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFtU3piUjRmX19wOElTZHNyT2dwanQxMnp2Y00zcVFad1ZtSEU5RmN1YnN6S0EwZkF1bWtnaG5idEk1SHRnVnRONDBVbkdjM2RCYkxUYzZxajJYV3ZWS2l3Ym4wajdqUENuLWtaV0t3RVdCQUJpZzQ0Y3hOSXBZTkZWVzY2cENxczd0NUZZMEtzMjY3bVJOZW9aM0RRVDkwX3ktdUNIT3Q2aFI1UHhFdlhoc0tlb2xLNkhYMk9HWdIBugFBVV95cUxPV203U3ZzMEktU3NXeURCV0VQbHVjdEVpZ282cldONDdsMzZ1UlBUbEt2Z3hONWJkZDZhczc3MkVza1ZTc2EzUVZ4OGQ3UEN4MjZkUGJaWFMzSWpDeGQzUkNJWU13bFJGNFBGakNBWjhKODFlU0dMelJ4V1RRY21ySkxGX1FlenpmbEQ3Qnh5QWQ4ZnlQY09KLVNySVUzREdQWDNtekhXdjIwUFpEYVJxa1VqQ0pQNnloU2c?oc=5)
+
+---
+
+### ['Antonio, con cáncer de próstata y metástasis, esperó diez meses y Moreno Bonilla sigue presumiendo: ¿De qué?' - El Independiente de Granada](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVFN5SWN6UkoyZGdLaVl4S2puZ2lWSG9Ya3Z3WG55M2VxaGJFYnJDOGVvS2RoZDAwNVRjTWxVUmRnWENkdV9pc080RFdfZUp6SDBJVy1HM25sa2R0a3YzNUdjZ0tzLWxXRnNDZ010N0xGS2JWeDEydk1wQ2xEbjBqelA2QkE5c19xMWJYc00wNlpQLUZOdkwwZDR3aTI0REpFYllUc0RrOHB6bHg3MUlaN3BJd2JXQl9GcDFMR2NhYmxJVUtEcU4xNmpEeGFSUURVMFFSUg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVFN5SWN6UkoyZGdLaVl4S2puZ2lWSG9Ya3Z3WG55M2VxaGJFYnJDOGVvS2RoZDAwNVRjTWxVUmRnWENkdV9pc080RFdfZUp6SDBJVy1HM25sa2R0a3YzNUdjZ0tzLWxXRnNDZ010N0xGS2JWeDEydk1wQ2xEbjBqelA2QkE5c19xMWJYc00wNlpQLUZOdkwwZDR3aTI0REpFYllUc0RrOHB6bHg3MUlaN3BJd2JXQl9GcDFMR2NhYmxJVUtEcU4xNmpEeGFSUURVMFFSUg?oc=5)
+
+---
 
 ### [La innovación terapéutica avanza en cáncer de mama precoz y leucemia mieloide crónica, pero persisten retos asistenciales](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
 
@@ -47,6 +97,17 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
+
+---
+
+### [Un biomarcador del cáncer de páncreas podría estar implicado en la expansión de la
+metástasis - IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1BITFF0dHlnRFVzSjVSTG04ZFZTS1NkWWtia3lJUU04MmpZbDFQWGxuUnJPNi14eUctWWdmelc2OEkzbjBMNU1pZEI0dnZ6R3pWemVqSklrYXZybXlzbF9qX3YxX0h6MTdWeWRISjZzS0NiM28tZFNpMUVpM0JwMURyM1VyVWxGTXdYMnA0eWNRUVZiMlotTlFKeGtCZFktalhaUWlWRFhzakwyWnFCQ3Q1M2ZQMENHSnfSAbQBQVVfeXFMT1RuUXg1MThhbm91bTY2dEY1b0E3dnJYVks2N2tOeXVZNTlqT24tekdybWMtdTBqLWc5MmhnTDl3QXpVY3U3T0xyWE4zTGlUMGV4Q09kTUxOaVRHUERQRWR6S0UzcnlyamEzaVp3NTdwb0p2NF9ISGQ1Zm1lS1NfZE5hUG5MNWpZbmRnd3lia2E1WVFqN3dxdjRqdncwd3gzMmdCZFNDVUZRanpNYWc0RlI1cDZq?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1BITFF0dHlnRFVzSjVSTG04ZFZTS1NkWWtia3lJUU04MmpZbDFQWGxuUnJPNi14eUctWWdmelc2OEkzbjBMNU1pZEI0dnZ6R3pWemVqSklrYXZybXlzbF9qX3YxX0h6MTdWeWRISjZzS0NiM28tZFNpMUVpM0JwMURyM1VyVWxGTXdYMnA0eWNRUVZiMlotTlFKeGtCZFktalhaUWlWRFhzakwyWnFCQ3Q1M2ZQMENHSnfSAbQBQVVfeXFMT1RuUXg1MThhbm91bTY2dEY1b0E3dnJYVks2N2tOeXVZNTlqT24tekdybWMtdTBqLWc5MmhnTDl3QXpVY3U3T0xyWE4zTGlUMGV4Q09kTUxOaVRHUERQRWR6S0UzcnlyamEzaVp3NTdwb0p2NF9ISGQ1Zm1lS1NfZE5hUG5MNWpZbmRnd3lia2E1WVFqN3dxdjRqdncwd3gzMmdCZFNDVUZRanpNYWc0RlI1cDZq?oc=5)
 
 ---
 

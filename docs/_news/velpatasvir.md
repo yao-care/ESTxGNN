@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Velpatasvir. 10 indicaciones predichas."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Velpatasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Velpatasvir?">
-<strong>Velpatasvir</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Velpatasvir</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Velpatasvir con las 
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (10)
+
+### [Muchas personas necesitan trasplantes de hígado porque subestiman los riesgos de la hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5)
+
+---
+
+### [Integración del manejo y tratamiento de la hepatitis B y C en la atención primaria de salud: De los proyectos piloto a la ampliación a gran escala.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnk5LUY3UnhLRk9tUWZ3aWVsc2dhb1RVMl9pNW5UOVVGQkxkQlhPYkFneFZEcENzRmlObXZGS2k0amNLaUNEMzV5bUs2djVHYnVDN1FBMEtnOVFkdUtJUXBydjFVdnBzZ0RleG5EUmVRMmdnOTNXVU45MkdZZzFRWnU1cEpJMkRnZVQ1eHI3OVR5ODZIRWdhOHk2elp0UVRhd0Y2c2FZMng1NWNOTVE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnk5LUY3UnhLRk9tUWZ3aWVsc2dhb1RVMl9pNW5UOVVGQkxkQlhPYkFneFZEcENzRmlObXZGS2k0amNLaUNEMzV5bUs2djVHYnVDN1FBMEtnOVFkdUtJUXBydjFVdnBzZ0RleG5EUmVRMmdnOTNXVU45MkdZZzFRWnU1cEpJMkRnZVQ1eHI3OVR5ODZIRWdhOHk2elp0UVRhd0Y2c2FZMng1NWNOTVE?oc=5)
+
+---
+
+### [El cáncer de hígado puede desarrollarse incluso sin cirrosis; no se confíe si es portador del virus de la hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5)
+
+---
+
+### [Guerrero registra 117 casos de hepatitis A y 17 de hepatitis B hasta la semana epidemiológica 46 de 2026 - Azteca Guerrero](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2QyWXFPcWQ0TG9mV1ptekxzS1BVbTlqb2pBSjY5elI5aDBYdkpEMTAwRTZNTmk4cl90YkR3ZGhVd25SMWR0WUVDdUt4dm5YdlhCWW1vaUZZcnpPUkFuMkNtd1NRZHo2cXNSOXJGZlE2U3VXdHNObWd1ZGhsMjB5Y2gyQXd5WWIyNWdOelFyZEJ4MXNlTnJFUU9OT3ZYUlNqanNfNkZuQnA2bkpadU1ra0NZWmFCc1BYcVFLUV9GcjNRS09paEFoeDY3QjVLNElCalQwRnVtTk9odGhYWVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hepatitis B</span> <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L3); “hepatitis A” → indicación predicha «hepatitis A virus infection» (L5)</span>
+
+Fuente: [Azteca Guerrero](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2QyWXFPcWQ0TG9mV1ptekxzS1BVbTlqb2pBSjY5elI5aDBYdkpEMTAwRTZNTmk4cl90YkR3ZGhVd25SMWR0WUVDdUt4dm5YdlhCWW1vaUZZcnpPUkFuMkNtd1NRZHo2cXNSOXJGZlE2U3VXdHNObWd1ZGhsMjB5Y2gyQXd5WWIyNWdOelFyZEJ4MXNlTnJFUU9OT3ZYUlNqanNfNkZuQnA2bkpadU1ra0NZWmFCc1BYcVFLUV9GcjNRS09paEFoeDY3QjVLNElCalQwRnVtTk9odGhYWVE?oc=5)
+
+---
 
 ### [Lluvias ad portas del verano: cómo prevenir virus respiratorios y hepatitis A - Portal Red Salud](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTl8tenk1Tm1Pbjd2MEtGenFPOFNEcnpmOHgwLU5KTmwyeTV1Z3B4NTN0N1pJT21VSk01NUZqZkFJcEZjZUs4SW5WVTBPNXdyUkczcDB2Q19VVloyYXhCU2NRenRJb0hOUDRuVzlXODNEcXlvOF9OQndhbmN4QVhnOVBfR09VVUdvY2tyTXNWWENMd20wX0NJUXhuVUpFNjY4eWtyMzdDRmlqNnBTc3Nma1M4NEY?oc=5)
 

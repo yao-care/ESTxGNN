@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Brodalumab. 10 indicaciones predichas."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Brodalumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Brodalumab?">
-<strong>Brodalumab</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
+<strong>Brodalumab</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Brodalumab con las �
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
 
 ### [La SEO pide revisiones oftalmológicas para detectar enfermedades oculares sin síntomas](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXFNZXd4SjdCdEpwZlRweFpTaDBHdzJhLXNoajRJZllkR1Vua1hLVkVPSzJYLUFWT1ppdExJWDlxX29HbjhQeVQ1cHdqbFRfdDlfMTlyVG9ZRkQzQUluLXYwN3E5d0dTQ1JGaGQ5MDJYUlRKZnpYSjhpeWpTTzRXd3pvN1NaRUp6dm94MUVEZkhxejRnNWpoWDVINGZkS0I4aGFRT0pJbmtPcjI0alVEcm1TNjRGa0pyNVFBTNIBwgFBVV95cUxPMlNWaVRlVklNRy1jUDNBVktsbVB2Z1lnN05Pb3NaYWpGLVJUYl9kUENWZkdweDZkRE5ZLTJOLVl0SWRZN0dtX1QxVXJwM0tVR0tWQjZuT0NBN3BscjBrLXJ2ZTlBZ0dwWDRfZE91R2s3UExjbmNMYW5BaXRfNzZEWHRveldwVVplSmI0X3hmTWEzQ3lGbm1fallrTklfeGZDdEliaHRNRlZ0Tm1ZZ0ltSGZ0Qzd0ei1LTU84azB0OUpHZw?oc=5)
 
@@ -71,6 +71,16 @@ Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY19EamZ
 <span class="news-basis">Relación: “Enfermedad ocular” → indicación predicha «Enfermedad ocular (categoría amplia) (eye disease)» (L5)</span>
 
 Fuente: [El Economista](https://news.google.com/rss/articles/CBMihgJBVV95cUxNSDF2N2FtNzd5NXAtX0hqQXVJb2dYaEt2MVVyX0gyMHA1S1NUc2tlTC1US0ZuRDJjbWF3eU85Y0hjdWhBLXRmQUl3dHlvMEtnQVYwMV9ISk9LMDFiN3EyNEFfZFNvZlhidUprcmlQWHlla0hxa0VoUTVESEtweGkxaDlMZlg2UFIzcjZGMmNkOGVZenYyTHp2MmxmZGxSeUtTVGUyRjJvVVlxbVc0b3BUNUNDZzlXcnNpbkpMZjhudkxnd0RlRzNHRUVUbXNGLUlyV1FYdzhwTUljcmJ5OUVRa2tkOF8wcndIN3o3WVRlbkFKbm1WM21HX2tUSzFWZFlxRWF3UHdR0gHwAUFVX3lxTE1qd0V2UWFzZ29uVGlfTm9WTmRpUDdZNVNTd1pqalZ4WUZQMWx1Vi1lN2EwSzl4b3VTd05xek1NZ09sOHV1VEFvSGZCTlNua2NKRkY0cVpNN1pHT1dZV0cyRG1tNEcwbTFWVlBaWFQ1OWtWU1JaV3djZnplaEpXNlNEQWcwTHJDaDJYRXExUjlLU2NIRmFJZm5jdkIxWU5qUUpZZHdMQ0steTRhUXFtQTRBMEdWcUdpTTlXRUQ0QUtNTWFaVF9DZzh3RGlEdDg5cHdRT0RSUUR4c1ZHZm5yTkNvTVowTUxWeTZDVFl4QUZJUg?oc=5)
+
+---
+
+### [El organismo sanitario británico NICE respalda Akantior de Faes Farma como tratamiento para una enfermedad ocular rara.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVYtM2d0c1lJQ1d4cUt3N3FVOGlmdWg5MmtFdGxlWHY2TFBuTTVmLVNhVF9nRFF1OVo2cmpscHJOdDVYeGUxbDdDRF9kOC1tT0M3a1F2Ry1zZnhIOUxGSjlnTVZiM1VlRUd1eHR3WkNoZ1dabFZqNVF0U1JpYm9nZjU1aUl2emI3STNxU0VNNWF2UVh4RmNIcERpUDFmbW9kVkpr?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Enfermedad ocular</span>
+
+<span class="news-basis">Relación: “Enfermedad ocular” → indicación predicha «Enfermedad ocular (categoría amplia) (eye disease)» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVYtM2d0c1lJQ1d4cUt3N3FVOGlmdWg5MmtFdGxlWHY2TFBuTTVmLVNhVF9nRFF1OVo2cmpscHJOdDVYeGUxbDdDRF9kOC1tT0M3a1F2Ry1zZnhIOUxGSjlnTVZiM1VlRUd1eHR3WkNoZ1dabFZqNVF0U1JpYm9nZjU1aUl2emI3STNxU0VNNWF2UVh4RmNIcERpUDFmbW9kVkpr?oc=5)
 
 ---
 

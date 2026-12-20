@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ivosidenib. 1 indicaciones predichas."
 permalink: /news/ivosidenib/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Ivosidenib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ivosidenib?">
-<strong>Ivosidenib</strong> tiene actualmente <strong>5 noticias</strong> y 1 indicaciones predichas.
+<strong>Ivosidenib</strong> tiene actualmente <strong>13 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,87 @@ Esta página combina las indicaciones predichas por IA para Ivosidenib con las �
 <p><a href="{{ '/drugs/ivosidenib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (13)
+
+### [La leucemia mieloide crónica cambia de pronóstico: "El objetivo es que los pacientes puedan dejar el tratamiento" - El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxPY2ExSHd2VGN0OV9tM3QxSG1FblJ2VTJCVEFKQlRyaDdBN2R1YVdjRWlCeW50S0JtdThPV3pzdFpZMHd6b3hEbk5oRTBiSzFZOWpoSGV2TVhiazlfY0gzUjVsdlk0UkV4cDFoWjJWT0g2Q1ktYzg0ZFl5eWk3Zk9IMEh0aWItRmliMnZxc1BwVGJCcEJhZVVJM0VjVUMxVGg4cS0tZmdTM0swMEh0ZU1vRG5XblpuVzd4UXl6eTd0TUw0NGJYa0tsVWNvekJrUGtkTWkyRWJodER3NkdvY2J2bGkwQVlwWGRMMERkbjV6QUNENDRmRmI5UXY2QktKaWJkei0tejdxcTFDRTF5UEROVNIB-wFBVV95cUxOazg4and1TFdkTlk0ODVIUVJybHVzVzhrTkhoR1F1dFZwblZpREIzLS1tZ0o0LTA0MldXV1N4eWtJUjNpd3NfU1BXOURNMWl1VTFqUVc1WTZYTG1KTWdPVjFpMjlkM1BrTEdMSWw4TmVWeVR3RTYxZHRGeW8yTFBod0hhYmhleWV2TWFWSllibnB5dnRXS0JackJVRVRRZEhIQTVsUDQ2eUc2WUJmd0ZYMHpod1VQR0FkbVlieUJoeno1b1M1Q1pJdmNoX3lJOXl3eFJGRXFwVm1DZW9uM3U0ZTFEREg3QU9aRV90SmJkdGFDblVwWXJPd1ZxSQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación original</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxPY2ExSHd2VGN0OV9tM3QxSG1FblJ2VTJCVEFKQlRyaDdBN2R1YVdjRWlCeW50S0JtdThPV3pzdFpZMHd6b3hEbk5oRTBiSzFZOWpoSGV2TVhiazlfY0gzUjVsdlk0UkV4cDFoWjJWT0g2Q1ktYzg0ZFl5eWk3Zk9IMEh0aWItRmliMnZxc1BwVGJCcEJhZVVJM0VjVUMxVGg4cS0tZmdTM0swMEh0ZU1vRG5XblpuVzd4UXl6eTd0TUw0NGJYa0tsVWNvekJrUGtkTWkyRWJodER3NkdvY2J2bGkwQVlwWGRMMERkbjV6QUNENDRmRmI5UXY2QktKaWJkei0tejdxcTFDRTF5UEROVNIB-wFBVV95cUxOazg4and1TFdkTlk0ODVIUVJybHVzVzhrTkhoR1F1dFZwblZpREIzLS1tZ0o0LTA0MldXV1N4eWtJUjNpd3NfU1BXOURNMWl1VTFqUVc1WTZYTG1KTWdPVjFpMjlkM1BrTEdMSWw4TmVWeVR3RTYxZHRGeW8yTFBod0hhYmhleWV2TWFWSllibnB5dnRXS0JackJVRVRRZEhIQTVsUDQ2eUc2WUJmd0ZYMHpod1VQR0FkbVlieUJoeno1b1M1Q1pJdmNoX3lJOXl3eFJGRXFwVm1DZW9uM3U0ZTFEREg3QU9aRV90SmJkdGFDblVwWXJPd1ZxSQ?oc=5)
+
+---
+
+### [Bleximenib muestra elevadas tasas de remisión en pacientes con leucemia mieloide aguda en recaída o refractaria - Gaceta Médica](https://news.google.com/rss/articles/CBMixwFBVV95cUxQV2ZFYXpoTTA3Rm1UZEdlQmNqSVJxMDZjb3pKQXNGbUlqb0dudmJ2THBpdG0xTFBHUWE1OHpacVJzeFBSRTROUGh6S2ZSa09RQnFDaGRkYUZqUEEyMDN3M3Fkb21UWU5mRURDY2ZDcVJtaUh6aDVIYlNDc2tpdFpldzgwYm15M1dvT190SFBQRWhTVm5UWHFCeVdCWTRVbFlSSklBTXBpWDZnRW9XakZ4a0Z1cGdQSy13a0IyeUEzLU96UC1hSHdF?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación original</span>
+
+Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMixwFBVV95cUxQV2ZFYXpoTTA3Rm1UZEdlQmNqSVJxMDZjb3pKQXNGbUlqb0dudmJ2THBpdG0xTFBHUWE1OHpacVJzeFBSRTROUGh6S2ZSa09RQnFDaGRkYUZqUEEyMDN3M3Fkb21UWU5mRURDY2ZDcVJtaUh6aDVIYlNDc2tpdFpldzgwYm15M1dvT190SFBQRWhTVm5UWHFCeVdCWTRVbFlSSklBTXBpWDZnRW9XakZ4a0Z1cGdQSy13a0IyeUEzLU96UC1hSHdF?oc=5)
+
+---
+
+### [Leucemia mieloide aguda: por qué es tan importante reconocer las señales a tiempo - Prensa Mercosur](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUd0eHFleHJ3cU5Uamp6M2ZFWUVId2txX3Zoal9qSnBiS19NclRjNXFSRUhaVkY0Tm5raHVsdkpsb3FJc2Z1SzVjSnd0OUpPWTdxMUI5NTRRUTB3amo5YmY2UmZzTDRIV2EwRVp5WFZtUE1ZV1A5cUtPdnBtS19TZU92Sk1fR3otUnRWNEgzZ3VuMWg4Z2d6MG5mY2ppOTZlTDdadDc3OVJEbnRLOWdDSDh3cVFKS09pbl93?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación original</span>
+
+Fuente: [Prensa Mercosur](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUd0eHFleHJ3cU5Uamp6M2ZFWUVId2txX3Zoal9qSnBiS19NclRjNXFSRUhaVkY0Tm5raHVsdkpsb3FJc2Z1SzVjSnd0OUpPWTdxMUI5NTRRUTB3amo5YmY2UmZzTDRIV2EwRVp5WFZtUE1ZV1A5cUtPdnBtS19TZU92Sk1fR3otUnRWNEgzZ3VuMWg4Z2d6MG5mY2ppOTZlTDdadDc3OVJEbnRLOWdDSDh3cVFKS09pbl93?oc=5)
+
+---
+
+### [Leucemia mieloide aguda: gilteritinib reduce las recaídas](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZG1XSkNjZDkyRVo3YW43c0Vfc0NOYlh2d3lwMzJWTkZIM2dKM1VxT2phTzVaMG1qS1BSeV9EMEtTN0pyVndLV1ZwZC1mMjJEanlYZVh3VV9iLXpTU3plaVQtdFRPVGhrUHFaM1Z6eU1CbDFqNjU4UUwtcU9zSkFkOEx5a3ppWTI5RDFDemFiWmQ5UFhIWVotLXBTNkRvMnNMSnVjLUF3MmEtX1ZBVkhmSHg0RnFlaXl6eUlmeWNqNDhxRGFmVEVUeDhB0gHPAUFVX3lxTE9RZ0hzMW5wTS1TemJkbEpEUVNuVDlwNlZNWk8tUHpZMFNyQ2ljN2lnUF9FTkR0TUgybVctZE9zQ201bmpLUHlBS3hNWjBVajFLRHJ3ejJHUWxQcEtSSmhhTWJjZVBOSExHc3BBcE9mWk9CVF9QdDNuTFVkS3RNYk1qQ2E2ZkNPRHo1Wk1jZ25KbkMxZ3ZPTXVkOEpTT1J6YVNtamZtVlR3MzJDdmJzM0I5TjFhWGw1ZFppenRRVmdvTmFoNFdOcVE1U0FXWGQ2NA?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Gilteritinib</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación original</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZG1XSkNjZDkyRVo3YW43c0Vfc0NOYlh2d3lwMzJWTkZIM2dKM1VxT2phTzVaMG1qS1BSeV9EMEtTN0pyVndLV1ZwZC1mMjJEanlYZVh3VV9iLXpTU3plaVQtdFRPVGhrUHFaM1Z6eU1CbDFqNjU4UUwtcU9zSkFkOEx5a3ppWTI5RDFDemFiWmQ5UFhIWVotLXBTNkRvMnNMSnVjLUF3MmEtX1ZBVkhmSHg0RnFlaXl6eUlmeWNqNDhxRGFmVEVUeDhB0gHPAUFVX3lxTE9RZ0hzMW5wTS1TemJkbEpEUVNuVDlwNlZNWk8tUHpZMFNyQ2ljN2lnUF9FTkR0TUgybVctZE9zQ201bmpLUHlBS3hNWjBVajFLRHJ3ejJHUWxQcEtSSmhhTWJjZVBOSExHc3BBcE9mWk9CVF9QdDNuTFVkS3RNYk1qQ2E2ZkNPRHo1Wk1jZ25KbkMxZ3ZPTXVkOEpTT1J6YVNtamZtVlR3MzJDdmJzM0I5TjFhWGw1ZFppenRRVmdvTmFoNFdOcVE1U0FXWGQ2NA?oc=5)
+
+---
+
+### [Cansancio, fiebre y sangrados son señales de alerta de leucemia mieloide aguda - La Nación](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnF1aC1hSFZZUkJieVJMdjlTbEZkVFMtQk9tZzFOUTh6WmtXLXlOaGY3VUVVVTN3YlN3Uzl1SnhRRUpmUTZNR2Q3d3E1Z3AzUU00ZEo0RlFiR2k3YjJpUE9HSVBHMDNEYzNTb0ota0xPaFNMNEx1d2lnQ2hyVkVvY05tT3lRSUYyN0lSQjRINjhTZlgzb1Q5NkRXUDVkMWJJQ3FFOWFXbl95VlpqQ1JlNy1EaEpCZkEzTF9wSWpYNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación original</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnF1aC1hSFZZUkJieVJMdjlTbEZkVFMtQk9tZzFOUTh6WmtXLXlOaGY3VUVVVTN3YlN3Uzl1SnhRRUpmUTZNR2Q3d3E1Z3AzUU00ZEo0RlFiR2k3YjJpUE9HSVBHMDNEYzNTb0ota0xPaFNMNEx1d2lnQ2hyVkVvY05tT3lRSUYyN0lSQjRINjhTZlgzb1Q5NkRXUDVkMWJJQ3FFOWFXbl95VlpqQ1JlNy1EaEpCZkEzTF9wSWpYNA?oc=5)
+
+---
+
+### [Un estudio logró reconstruir cómo la leucemia mieloide aguda se desarrolla durante décadas](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeW8zWF83aDFLNUp3WHdIenYwQVppUllqQVRUUEF6a2NLRmhSSGtqcWNvWmV5Zml0WUd2UDlXUnk2N2oyV1g1cFNDd3hGdzVCSjdEaFVfZXF1NC1oa2NxUlJoZ2FHVGUzbExSLTBkb29kRDVhMEMyRGZUOC1FVGhPSWQ3QW5hcktlTFhacEdqZ2Q0TlRSSTRjOEZ5OXY2WmlBZXAwY2tWa0ZOTC1JQk01akZBQ2FyOWM5RGxiekhmQjRtWEpnS3BocTdza1ctRlQ2c1JYRXFia9IB8gFBVV95cUxQVEhiYVNLRlZQRnljb1VMVk02SG5SOEVFeGY0RTViRGoyT2VhR2FWSUszX2pFSzRrZkpfSERjR2RPT0hXX2VkdndVN1dwTTQ3UkZ0UE1PVWctbVRyd283Tl9pYnRuazZpVFdUZ1VGZXRVOE5EUkZGUlFSaDU5bDVtRUNPNUo1QUUteDJoMWtYaG9DcU9XLUpaZVFIZkV3b19uUDF4YkV4UnBYX3dLV1lsX2Zad2VZVTQ0dElyM1kwVzlIc1NzMVJUajQtcDdENVp0RXNxcUhDTGVzSUFpdE54OG1RNVgwNGhhbE5RLTgwMUxhdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeW8zWF83aDFLNUp3WHdIenYwQVppUllqQVRUUEF6a2NLRmhSSGtqcWNvWmV5Zml0WUd2UDlXUnk2N2oyV1g1cFNDd3hGdzVCSjdEaFVfZXF1NC1oa2NxUlJoZ2FHVGUzbExSLTBkb29kRDVhMEMyRGZUOC1FVGhPSWQ3QW5hcktlTFhacEdqZ2Q0TlRSSTRjOEZ5OXY2WmlBZXAwY2tWa0ZOTC1JQk01akZBQ2FyOWM5RGxiekhmQjRtWEpnS3BocTdza1ctRlQ2c1JYRXFia9IB8gFBVV95cUxQVEhiYVNLRlZQRnljb1VMVk02SG5SOEVFeGY0RTViRGoyT2VhR2FWSUszX2pFSzRrZkpfSERjR2RPT0hXX2VkdndVN1dwTTQ3UkZ0UE1PVWctbVRyd283Tl9pYnRuazZpVFdUZ1VGZXRVOE5EUkZGUlFSaDU5bDVtRUNPNUo1QUUteDJoMWtYaG9DcU9XLUpaZVFIZkV3b19uUDF4YkV4UnBYX3dLV1lsX2Zad2VZVTQ0dElyM1kwVzlIc1NzMVJUajQtcDdENVp0RXNxcUhDTGVzSUFpdE54OG1RNVgwNGhhbE5RLTgwMUxhdw?oc=5)
+
+---
+
+### [Oryzon se dispara casi un 5% en Bolsa tras anunciar datos positivos de su fármaco para la leucemia mieloide - El Periódico](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUhYU3UtVkZNYzB2ZlVHLWx2QzlxTVhucW1GeDRVZ2oyWkhRUnk1LUw2aVNOUFkwWG1fYmFMc1UyTHduNVVnT1Z1bXRhZmlhM1pKTW91Q2ZWOHZieU5iX29oZ05RRkZyYUpZcEdrRFByY00zR3dXNURTR2FBWG5Nb0FpY1JZeFBKTDNXYWlBanA0bkhGSGfSAZYBQVVfeXFMTTFyWVNkRjBmLS1tMVUxYS1JYk1abzFGQU5NTGI2LWVtdElPRU1Bbi1taGhKVlBpYlVUTUlzMUE5WU9FX3BaTnNFRGVNYkc4MlZZRHdMM1hyaTVYQnRFZzN6R19hdFdhcHlFckdEb0s4a2pIVU92MWlDNHR4MUhETW5vTVQzbkMxbmZRQUVVR0JILWtMcWFR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación original</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUhYU3UtVkZNYzB2ZlVHLWx2QzlxTVhucW1GeDRVZ2oyWkhRUnk1LUw2aVNOUFkwWG1fYmFMc1UyTHduNVVnT1Z1bXRhZmlhM1pKTW91Q2ZWOHZieU5iX29oZ05RRkZyYUpZcEdrRFByY00zR3dXNURTR2FBWG5Nb0FpY1JZeFBKTDNXYWlBanA0bkhGSGfSAZYBQVVfeXFMTTFyWVNkRjBmLS1tMVUxYS1JYk1abzFGQU5NTGI2LWVtdElPRU1Bbi1taGhKVlBpYlVUTUlzMUE5WU9FX3BaTnNFRGVNYkc4MlZZRHdMM1hyaTVYQnRFZzN6R19hdFdhcHlFckdEb0s4a2pIVU92MWlDNHR4MUhETW5vTVQzbkMxbmZRQUVVR0JILWtMcWFR?oc=5)
+
+---
+
+### [Leucemia mieloide aguda: ivosidenib con quimioterapia frena la enfermedad a dos años - Estrella Digital](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN1FxR0NaX3RZaHlrX0RuTHRnZXpuQlh0MHZXOFdpX2hFd1JRM0JVT19TLXZoZXQxdDJJYUQ1b0dtYnZuWUlfRlA4UnJLbjIxdWRqU3VaSFBaQWdKc05zTzVkOW5jS0NmN1JXOVAyLUdLdTFZSXdYcElaSWFGRzJiYmw1bmpKb3RXcEE1dndEVVp1OHZJQkMtMFJZN0FIeHhhOVJUd0U5WjYxUk1fTjlSVVFGVF9kNm15Z3hNN213dnNBZ1lMTG9MbG5OTGloRXoyNlHSAdcBQVVfeXFMTmt2Mk9ITEdNalJMNzl6OUxrLWVPMERvemZCUnVpa0pLSHdaOElldDJpT3hBVWFDOXduTmVCX25VQVVOU2UwWnhreXZJYW1EUWs1UzU5YUpNRk1CNXNkb0swLVhrY0RzV2VfUWh0SmJfLVNKMURaYTE1N2g1T2dMQkJxRThHU1RJZUZHb0dIa19fYUh2UmVPY2M4cVNXbGxxNUdTcWpNcjNUTHJRNzBZX19WRmp1cURET0dyTEo3X3RWcnRaQUtpclYyT3ZmM2h0SVNqZTdvdms?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Ivosidenib</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “ivosidenib” → la noticia menciona este medicamento; “Leucemia mieloide” → indicación original</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN1FxR0NaX3RZaHlrX0RuTHRnZXpuQlh0MHZXOFdpX2hFd1JRM0JVT19TLXZoZXQxdDJJYUQ1b0dtYnZuWUlfRlA4UnJLbjIxdWRqU3VaSFBaQWdKc05zTzVkOW5jS0NmN1JXOVAyLUdLdTFZSXdYcElaSWFGRzJiYmw1bmpKb3RXcEE1dndEVVp1OHZJQkMtMFJZN0FIeHhhOVJUd0U5WjYxUk1fTjlSVVFGVF9kNm15Z3hNN213dnNBZ1lMTG9MbG5OTGloRXoyNlHSAdcBQVVfeXFMTmt2Mk9ITEdNalJMNzl6OUxrLWVPMERvemZCUnVpa0pLSHdaOElldDJpT3hBVWFDOXduTmVCX25VQVVOU2UwWnhreXZJYW1EUWs1UzU5YUpNRk1CNXNkb0swLVhrY0RzV2VfUWh0SmJfLVNKMURaYTE1N2g1T2dMQkJxRThHU1RJZUZHb0dIa19fYUh2UmVPY2M4cVNXbGxxNUdTcWpNcjNUTHJRNzBZX19WRmp1cURET0dyTEo3X3RWcnRaQUtpclYyT3ZmM2h0SVNqZTdvdms?oc=5)
+
+---
 
 ### [La innovación terapéutica avanza en cáncer de mama precoz y leucemia mieloide crónica, pero persisten retos asistenciales](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFQUUdqUGtFNVZjTVRZZl80QXIzLWxBTUlqN1ZDYlVkQmEzeUctTFFSVWdldjhFOWRUZlFLcFk0aXBVX0xKX3VwN0NfVnlRMkhGc21yUXlJSVNRWVJLeDhYajhBZEhTUnQyaVVheGxzYkhOcUtSUGtjNTBwaTRSb1ppZEFvOU40TDUwbzh6bW9rcU5iOFMwNFFVdmZLZ1k3Q2tDbEpsMUVpNGlibUsyTzAtNFJTZHFRQTZEZGNZN1ZHck9YWkpSWFFzU2o2Zw?oc=5)
 

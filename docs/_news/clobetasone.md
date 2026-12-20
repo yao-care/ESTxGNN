@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasone. 10 indicaciones predichas."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Clobetasone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobetasone?">
-<strong>Clobetasone</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobetasone</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Clobetasone con las 
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [TRAM dona 15.000 euros para investigar el síndrome nefrótico infantil](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV29nUVpFbHh3RzNLaDZFZkh6OWNUdkFfcDhMMFRHQXlYWXI5aU9KM2V0U1pkUWpacHdZd3VPNVJKVHVGWXItSVNrUmNHMWcxdDdDaXNmWXUzeEZNcEZfb3hlZXVNMnBVaG5qdHhFZk5rN3kxcl9kUWNvYnVYTU1FRjVKSFFWVHJWQ2NmRjdyUkhZTzhRejl6dHhxdlRyQlpSSExEeDlHcm5WWENTeWJXUlFsR3pkT1BOYk9GWkxza0RwLXdEZmNRYQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">síndrome nefrótico</span>
+
+<span class="news-basis">Relación: “síndrome nefrótico” → indicación predicha «nephrotic syndrome» (L5)</span>
+
+Fuente: [VilaPress](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV29nUVpFbHh3RzNLaDZFZkh6OWNUdkFfcDhMMFRHQXlYWXI5aU9KM2V0U1pkUWpacHdZd3VPNVJKVHVGWXItSVNrUmNHMWcxdDdDaXNmWXUzeEZNcEZfb3hlZXVNMnBVaG5qdHhFZk5rN3kxcl9kUWNvYnVYTU1FRjVKSFFWVHJWQ2NmRjdyUkhZTzhRejl6dHhxdlRyQlpSSExEeDlHcm5WWENTeWJXUlFsR3pkT1BOYk9GWkxza0RwLXdEZmNRYQ?oc=5)
+
+---
 
 ### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido a la automedicación.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
 

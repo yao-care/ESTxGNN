@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>40 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,117 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (40)
+
+### [Las cepas de meningococo están desarrollando resistencia a varios tipos de antibióticos.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+---
+
+### [Niño de 6 años supera anemia falciforme tras trasplante de médula y celebra la Navidad en el hospital](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTDJSRGQzc2JjcnFqdFJWdndCX242UzNvOWxmZ21CZndGaFRCa0dSVlVLUFZtQzZJZHZSZ1poMDZmY2hqNklYSVF6VHFkX2xaTllhdFByal9KTG5acFRCZ2tJTkY0LXVvQVRfV3c1MGtXS0pvaFFFaUYxWkNaX19hOUEzeWNzb01mSnhxTFpybTJjYV84RENEekd2MDQ5aGNEek5aTHA4RFpZUmRRQnZzYlNzX0xZLTZGR0pNUVFSUXFMcXdmQmtMYTZjaU1GdUllWTJvZ0JURXd0amZEZ2R2Y3d4c3VIeG0yX2s4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTDJSRGQzc2JjcnFqdFJWdndCX242UzNvOWxmZ21CZndGaFRCa0dSVlVLUFZtQzZJZHZSZ1poMDZmY2hqNklYSVF6VHFkX2xaTllhdFByal9KTG5acFRCZ2tJTkY0LXVvQVRfV3c1MGtXS0pvaFFFaUYxWkNaX19hOUEzeWNzb01mSnhxTFpybTJjYV84RENEekd2MDQ5aGNEek5aTHA4RFpZUmRRQnZzYlNzX0xZLTZGR0pNUVFSUXFMcXdmQmtMYTZjaU1GdUllWTJvZ0JURXd0amZEZ2R2Y3d4c3VIeG0yX2s4?oc=5)
+
+---
+
+### [Fármaco experimental reduce en un 27 % las crisis dolorosas en pacientes con anemia falciforme - Diario de Salud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTY5WXNrMG16enlydXU1eUpXaThFU2RNSmEzcU45blJtMzc2NE9oalZGdWVxbk5Kek5zbnlmcjNCVE9oOVFNSlpReXA3dEJVbXdrM0tRYUg4UmJQeUNXbTUzTTZqUG81RjdJZU1Ha01SMXJkamw1UVNBRmhTWmpYTW5VTHlleTVsOXJ1UmxfRWJIUVBsQ19hOUxZYnRia0dYT0FSemxmY2lkWUxmRlpfV1AyVC1uSVFBV3RyVW80Y1BBNTBTVzhQREZZM1RsNnJNRFpr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTY5WXNrMG16enlydXU1eUpXaThFU2RNSmEzcU45blJtMzc2NE9oalZGdWVxbk5Kek5zbnlmcjNCVE9oOVFNSlpReXA3dEJVbXdrM0tRYUg4UmJQeUNXbTUzTTZqUG81RjdJZU1Ha01SMXJkamw1UVNBRmhTWmpYTW5VTHlleTVsOXJ1UmxfRWJIUVBsQ19hOUxZYnRia0dYT0FSemxmY2lkWUxmRlpfV1AyVC1uSVFBV3RyVW80Y1BBNTBTVzhQREZZM1RsNnJNRFpr?oc=5)
+
+---
+
+### [El etavopivat de Novo Nordisk muestra mejoras significativas en tratamiento de anemia falciforme](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjU3Y2ZzdWstUmoyQW1HcWNCZUtIOEFzTGZ4S1FrZkwwR0N6NVpDSl9CVGl6MUFFc2NVUFRabm9abHA4bWY1V2ZVTEs3ejlINVdIRFpnOEYzci10ekJfSHJzVi1EUGVzeEZSaG82M0xpWWdlbU9xYUlTREpWQk1hSG4yM0JtMUk4Nlhlc2cxcDM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjU3Y2ZzdWstUmoyQW1HcWNCZUtIOEFzTGZ4S1FrZkwwR0N6NVpDSl9CVGl6MUFFc2NVUFRabm9abHA4bWY1V2ZVTEs3ejlINVdIRFpnOEYzci10ekJfSHJzVi1EUGVzeEZSaG82M0xpWWdlbU9xYUlTREpWQk1hSG4yM0JtMUk4Nlhlc2cxcDM?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE16b0tNQU4ydi1nbm9malhnNTNyc1RCNFpmcURhcEVPWDRKakZCQmhxRG9XUHpUUmozQWxvS1VIRGJoaWpNVzhCWnQtZzBTeElYb3NFSmtGWnAzUzJwQmpzbGpQUVJBMU5ieGEwdU9LUlo3enI4V1NzSA?oc=5)
+
+---
+
+### [Éxito clínico de fase 3 para el etavopivat de Novo en la drepanocitosis - MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnZ1TzFYZFVFRzJlNkxDS3NPNDlFRXhHaGRxT3pIY2xrelB2d0VqNExNeEYtMG9QUDRDUUdTTW1wVTJBemVtT3Y3MC1hNlpwN1VYdTExejFybncwYXI3NWJxbFJJczhlS1EzenZWSVI4TlhQODNpZXA3d0RIRzNDV3ZDODZGUExBNVdUanEwaF84YVZDNkd5dTVsN1lWeE95RmlOb1g5RVVfYTlzbDNvZXpZM29aeDQ2ZjJkZjZpazJySEtJRFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">drepanocitosis</span>
+
+<span class="news-basis">Relación: “drepanocitosis” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnZ1TzFYZFVFRzJlNkxDS3NPNDlFRXhHaGRxT3pIY2xrelB2d0VqNExNeEYtMG9QUDRDUUdTTW1wVTJBemVtT3Y3MC1hNlpwN1VYdTExejFybncwYXI3NWJxbFJJczhlS1EzenZWSVI4TlhQODNpZXA3d0RIRzNDV3ZDODZGUExBNVdUanEwaF84YVZDNkd5dTVsN1lWeE95RmlOb1g5RVVfYTlzbDNvZXpZM29aeDQ2ZjJkZjZpazJySEtJRFE?oc=5)
+
+---
+
+### [Tome medidas proactivas para prevenir y proteger a los niños de la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEVvN0x0ellqV0I1U1FnNEZtNU10MkJRQ3BwVHJ2UkVlZVlWUTlnVW5RbjZDeWRYYXpydllpd1hfZE5kbVY3bE5yYkJ4LWtNQ3dHQ01iVmRpVnVTRmJpSy15N2t6dTRhOEhNWEFHUGIyTmRGV0pGRG5fUFQ3RWQzc1NGekhGYkxYakN5dHBabWtyVWFsMFc3eDFWalZoY1U?oc=5)
+
+2026-12-15 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEVvN0x0ellqV0I1U1FnNEZtNU10MkJRQ3BwVHJ2UkVlZVlWUTlnVW5RbjZDeWRYYXpydllpd1hfZE5kbVY3bE5yYkJ4LWtNQ3dHQ01iVmRpVnVTRmJpSy15N2t6dTRhOEhNWEFHUGIyTmRGV0pGRG5fUFQ3RWQzc1NGekhGYkxYakN5dHBabWtyVWFsMFc3eDFWalZoY1U?oc=5)
+
+---
+
+### [¿Por qué advierten los expertos que "incluso un solo caso de enfermedad meningocócica es demasiado"?](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTVyZEdaMEhoSjc1bVF5TjNsbzd2OEVRZkh1MnlmY0dmRkpZdmFnaFFtWUdOQklkMXFwYkRYTHJoX1JSS0UyQ2dEVjMxUTJMWW11dTBzUWxWdVRSV2d1ZzVVOGF5TGtLbzRRNXl4TFVBTDN2aVZLUDVOVTQzSzNYMnNLR0c5YkZCSTNpQXIxVnkxVkQtNHEwUnJB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTVyZEdaMEhoSjc1bVF5TjNsbzd2OEVRZkh1MnlmY0dmRkpZdmFnaFFtWUdOQklkMXFwYkRYTHJoX1JSS0UyQ2dEVjMxUTJMWW11dTBzUWxWdVRSV2d1ZzVVOGF5TGtLbzRRNXl4TFVBTDN2aVZLUDVOVTQzSzNYMnNLR0c5YkZCSTNpQXIxVnkxVkQtNHEwUnJB?oc=5)
+
+---
+
+### [Enfermedad meningocócica: No subestime el riesgo de contraer esta enfermedad a cualquier edad.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTB2WHFZU3UzLV9oWHU3aG5rSGZoc3JRUWx6a1IwQWI4eE5SaFNybHNMcE5YbHBIT3dCS2ZPY000dGZwdzNaaVJmbDZaTDVNTTdoRmNOU0N4ME1yUDh4bU83MEt0c0MzbGxVNE50a2F4VXpWeTVhQ1pQaEZDbXd3cjV5T1lwbDI4M243S1RpeWVnbUk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTB2WHFZU3UzLV9oWHU3aG5rSGZoc3JRUWx6a1IwQWI4eE5SaFNybHNMcE5YbHBIT3dCS2ZPY000dGZwdzNaaVJmbDZaTDVNTTdoRmNOU0N4ME1yUDh4bU83MEt0c0MzbGxVNE50a2F4VXpWeTVhQ1pQaEZDbXd3cjV5T1lwbDI4M243S1RpeWVnbUk?oc=5)
+
+---
+
+### [El recambio de glóbulos rojos reduce eventos agudos en anemia falciforme de alto riesgo](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdVIyOU5OT3EwZVFqazBjOFc4aHlOdWJnV0hQVk1na2FXQmlqbkNnXzhHT3ZKQlotUVRZX3M4SFJCUVQxWGhxT2lHSHYzX3dTWllmY1FESGhuRzhtdGxsRWVUd08wMERoS2pKbWZQSQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
+
+Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdVIyOU5OT3EwZVFqazBjOFc4aHlOdWJnV0hQVk1na2FXQmlqbkNnXzhHT3ZKQlotUVRZX3M4SFJCUVQxWGhxT2lHSHYzX3dTWllmY1FESGhuRzhtdGxsRWVUd08wMERoS2pKbWZQSQ?oc=5)
+
+---
+
+### [EMA recomienda Yorlivi para colangitis esclerosante primaria de gran conducto](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Colangitis esclerosante</span>
+
+<span class="news-basis">Relación: “Colangitis esclerosante” → indicación predicha «Colangitis esclerosante (sclerosing cholangitis)» (L5)</span>
+
+Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+---
+
+### [La prevención proactiva de la enfermedad meningocócica ayuda a prevenir su propagación en la comunidad.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWVGNFA2MG9WQmdWam5yYlZVUk5nUjNBb1VYSXUzWkd2c1FTT21ZOU96OV9kQmRnM1hZNkFMZUhXNWlHbXcyWjVIM2dEWktpUVpuZ3BqcVVjWVkxSmdpRWRZOVd0c0Uyei1EczlkSHprZTBOZnR5QTd1NEFVZm9xLXFDc3hXeG45X2VmdGotSWZ6aUxmemlqZ3d6cXM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWVGNFA2MG9WQmdWam5yYlZVUk5nUjNBb1VYSXUzWkd2c1FTT21ZOU96OV9kQmRnM1hZNkFMZUhXNWlHbXcyWjVIM2dEWktpUVpuZ3BqcVVjWVkxSmdpRWRZOVd0c0Uyei1EczlkSHprZTBOZnR5QTd1NEFVZm9xLXFDc3hXeG45X2VmdGotSWZ6aUxmemlqZ3d6cXM?oc=5)
+
+---
 
 ### [Terapia de Beam Therapeutics para anemia falciforme sin crisis graves - Investing.com España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0Q0Zk9ZbmdUWFYxbURmS0hiZkh4ck5qcVI1Uzd6dE5keUxXeXNFekRQZ1FiS2xsUmwySFAxb2JxcUwzS21NMFdWVXFGS2xmSlBfRTgxLUxtNmVZVzRMSVdNVkxfeE5CdHpnWk5wNGQxeFBFYzhjd2ZRQkRBNU1jN1BKWDREM0E2Vmd6ejF1eElaeER2V2J5UFR6VjFPVVh3Tm9KbThLQk9GeGNmQjFVVXdza205QjNUQ0luanFTSXR1MTg?oc=5)
 
@@ -91,6 +201,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTBJck
 <span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1rV3BrYktsYXpobnVqWF9tZmJTamhwalRHNmRjYlhRaWNTVF9rU3Iza2xUVGhQb2dFVVEtaFlUZmhsZ0lQczIyNTY3cGtXRWU0N1JHNm9pT0EtaXFxM2JjUXlRd3VpWE45RE92dmpyU1RYYmhzaEV6UTBDRThXQQ?oc=5)
+
+---
+
+### [Sanidad compra 42.000 vacunas contra el meningococo B para incorporar a los niños de 12 años al calendario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXViRUNuT3h4cUNSckVoaGV3THczWVRCZUh6VzRGZUZBTTdfdnZqTkVYSGZ6RHF2LTlhU1lhZV9oQUFTazBVVlVZenNLVVFoSDZLcjJYSWNqWVRjT0VlTmM0R2ZVVUdpb0o3UElBM0lGQnU4dWpES2dPVlRVek9GZzltdDBfbk5xLWtTYV9RaVRpSlY1OElJby03YXJQaUU5RVpHeWRIT0NScGFnRU1B?oc=5)
+
+2026-12-11 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [todoalicante.es](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXViRUNuT3h4cUNSckVoaGV3THczWVRCZUh6VzRGZUZBTTdfdnZqTkVYSGZ6RHF2LTlhU1lhZV9oQUFTazBVVlVZenNLVVFoSDZLcjJYSWNqWVRjT0VlTmM0R2ZVVUdpb0o3UElBM0lGQnU4dWpES2dPVlRVek9GZzltdDBfbk5xLWtTYV9RaVRpSlY1OElJby03YXJQaUU5RVpHeWRIT0NScGFnRU1B?oc=5)
 
 ---
 
