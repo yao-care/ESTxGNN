@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Candesartan. 9 indicaciones predichas."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Candesartan
@@ -250,6 +250,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzO
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fuente: [TN](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdy1pQml3a1hvSk
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
 
 Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
-
----
-
-### [Los expertos lo tienen claro: "No hay más calvicie que antes, pero ya no se asume la pérdida de cabello por la presión estética"](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
-
-2026-12-09 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Xataka](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
 
 ---
 

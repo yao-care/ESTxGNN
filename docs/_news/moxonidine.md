@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Moxonidine. 9 indicaciones predichas."
 permalink: /news/moxonidine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Moxonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Moxonidine?">
-<strong>Moxonidine</strong> tiene actualmente <strong>48 noticias</strong> y 9 indicaciones predichas.
+<strong>Moxonidine</strong> tiene actualmente <strong>49 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Moxonidine con las �
 <p><a href="{{ '/drugs/moxonidine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
 
 ### [Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2xkYjh1U0FxRFhrV0YtUWJXRFJ2SFhSMVBnS1ZaZGdnZnRGOTExNUVyRV9xSkctU0I3bjlBTEtBZERrTUlqREIwSnpvVS1KN19KZlpyN09sck9kWVJLY05YOGQ2czI5dzZrRFJLUV9MTjBSNWRtS0ptWE90RnNHa1JoLTlnWGdZUmt2bERTM0p5WVo1MVhFVUYtVWtQdDB6NmRSMnhPT0tCTFNqQ1U4RkthaEhEVjlTdFdETjJsTVI3cWVVMXM4V05RYU9zWDNNZjdvLWJhQkRVdDlIVWVqS0NlamJmQ1ZzaWdjbE1DZ25MS3hGRVRudXpFQTNTTmFMMUt0eTN1d195bEowYVRaWFA5Z9IBmAJBVV95cUxQTGZVaDB2bTVWMmd3Y083b3c2ckdjc2dkZTFTVUZhdjltZm5vUmtfdW8zWHpCNFNhSzR0UWg5aFRCLWVZSXNxOUhYZzNQU0drdG9aR2J6T29VTE9CT19IMUk2QXY1X2JJMi01b2hLUUhIRkRiZmZqZDJNNk1KYmxGaVBoZ2MzbjhJd3lNUS0zZ3Uwel9lM0tvemM0OFo4T2F3c3VTQzIyQlg4em9oNWZxdXNlcTNtTlZ3bGFXcHRVc2dKSTI3NGJoSUdSdUlFLWlfdnU1MHItZXVCSFpyUnR1RFhGQVZ4ZkFPZS1oTDhPSFhSQzZiQWdNYkwtSjVYTEFqSHFjRWJ2WXk3SlM5ZVlYWDhkNlF4MG5a?oc=5)
 
@@ -130,6 +130,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzO
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
 
 ---
 

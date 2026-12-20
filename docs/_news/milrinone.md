@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Milrinone. 9 indicaciones predichas."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Milrinone
@@ -240,6 +240,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzO
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi1wFBVV95cUx
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Perú 21](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWExVUmEyZktLR0JOTU1MNDN1WUUzUm5EQ0RSbkE5S04wT2ZPOXhUVXF5V3hNRHVIZTBQRjBfdWtJcXF6cGZVUjVlaEhnQlpVU1BHOGExVkE0aC1PeUdjaWpDZGxyQXJEQ1hsb0Y2Y2NrMWc2RDQyVGEtcGtyblEtQVNGLTZtcHVTeUlmcTV2aVB2R0NyUVZWXzlYOU1Sb1hmaXdhcQ?oc=5)
-
----
-
-### [Otro dolor de cabeza para Independiente: Cedrés intimó por deudas - TyC Sports](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWhIT1FkTXE3SHFIU2Nsc2ZFQ2htWXUyZ1ZFNG92d2xXZTc5S0hzVy1Ba0hhN19yR2lrVXlQX3pWUEhpNmJ4OTBmWUd4SDJqdHpJNHpxZ2hUMWw3SnpoS0MtcWNnR3JWeUtXbUNHbkprbjFsbV80WHlGMXhkcXZYN3BQQXYtMzVsQ3ZlS0hOTGxZWkNlcGtsTThSQ1cxSWlHbTh1NkdOd1o5YXJ5X0ZuUEhoQTFPdkFRM2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [TyC Sports](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWhIT1FkTXE3SHFIU2Nsc2ZFQ2htWXUyZ1ZFNG92d2xXZTc5S0hzVy1Ba0hhN19yR2lrVXlQX3pWUEhpNmJ4OTBmWUd4SDJqdHpJNHpxZ2hUMWw3SnpoS0MtcWNnR3JWeUtXbUNHbkprbjFsbV80WHlGMXhkcXZYN3BQQXYtMzVsQ3ZlS0hOTGxZWkNlcGtsTThSQ1cxSWlHbTh1NkdOd1o5YXJ5X0ZuUEhoQTFPdkFRM2c?oc=5)
 
 ---
 
