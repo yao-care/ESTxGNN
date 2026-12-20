@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 42 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 44 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>42 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>44 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (44)
+
+### [Los medicamentos contra la diabetes se convierten también en aliados del corazón: especialistas destacan su potencial cardiovascular - Alcanzando el Conocimiento](https://news.google.com/rss/articles/CBMihgJBVV95cUxOaEkxSzA4RUlQbTZWSHRNR2h1LTkxU21NczctTnBSZXhkVDFuUHg4cXhjQ3MyNkY0VlBnQ2pjdVM5emRjRWNlNHo3QTR0WDZkYURTMnZSNmRyNGNXYUdXS092ajBPVjM1eW1hbUVjemYwME9uQ2tnTmFNLVF1bkwzOXhpSmFjU0NRWDZnNGtNZG41WExHeGhDX0l5bE13UkZXUmNkWEVTb2VQN0hwbUU4dU1jeWp6eW9aTDdodzRDVVJCQzItVmt0b1lZVWV4RjM2WlN2ZHN2OHVmYVdfQ2Q4anQ4RkxTb2dWLUpSM2x5aGRBMEJZdTI3UzVXTW16cV8zU2xNbXdR?oc=5)
+
+2026-12-20
+
+Fuente: [Alcanzando el Conocimiento](https://news.google.com/rss/articles/CBMihgJBVV95cUxOaEkxSzA4RUlQbTZWSHRNR2h1LTkxU21NczctTnBSZXhkVDFuUHg4cXhjQ3MyNkY0VlBnQ2pjdVM5emRjRWNlNHo3QTR0WDZkYURTMnZSNmRyNGNXYUdXS092ajBPVjM1eW1hbUVjemYwME9uQ2tnTmFNLVF1bkwzOXhpSmFjU0NRWDZnNGtNZG41WExHeGhDX0l5bE13UkZXUmNkWEVTb2VQN0hwbUU4dU1jeWp6eW9aTDdodzRDVVJCQzItVmt0b1lZVWV4RjM2WlN2ZHN2OHVmYVdfQ2Q4anQ4RkxTb2dWLUpSM2x5aGRBMEJZdTI3UzVXTW16cV8zU2xNbXdR?oc=5)
+
+---
 
 ### [La Candelaria investiga el impacto del Ozempic más allá del control de la diabetes - Diario de Avisos](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTUwYVVZU2F4U09NcVhSMnJ5c2lVdmhIX2FueV9jMGdCZmVscDhCbVVDaVp1UTcxTmJyVHlrVldyZUpPa0JkRV9XZjFQQ2xsb3ZWQ1F2N2RBdUxjTm9yMmNZMEx2dVBnRndSTVRuNGJaY1doR3NMZjk5TDlHMEtHWlZXNjZteWkxWXJZQ2k3SHVBZjllNmVv0gGcAUFVX3lxTFBSRG93YkNzV3pCWmVmSWlOQ3dlMkhuZmQ0RHpESzg4U1BZdXFRajF5elBvZUlsVWRPWkNRRVZtelpIN1NXcU5SQVRpUXM5aXloNVpZNE5kdGdjOVlNbk9FUk00TjkzM0V2WnFJWWtXSEVlbGJJYUJsTUxfYnZBZ2JkVGxnWUtOVXJla2loYXMwQ2ZzQndxay1wZTYzMg?oc=5)
 
 2026-12-20
 
 Fuente: [Diario de Avisos](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTUwYVVZU2F4U09NcVhSMnJ5c2lVdmhIX2FueV9jMGdCZmVscDhCbVVDaVp1UTcxTmJyVHlrVldyZUpPa0JkRV9XZjFQQ2xsb3ZWQ1F2N2RBdUxjTm9yMmNZMEx2dVBnRndSTVRuNGJaY1doR3NMZjk5TDlHMEtHWlZXNjZteWkxWXJZQ2k3SHVBZjllNmVv0gGcAUFVX3lxTFBSRG93YkNzV3pCWmVmSWlOQ3dlMkhuZmQ0RHpESzg4U1BZdXFRajF5elBvZUlsVWRPWkNRRVZtelpIN1NXcU5SQVRpUXM5aXloNVpZNE5kdGdjOVlNbk9FUk00TjkzM0V2WnFJWWtXSEVlbGJJYUJsTUxfYnZBZ2JkVGxnWUtOVXJla2loYXMwQ2ZzQndxay1wZTYzMg?oc=5)
+
+---
+
+### [El Hospital General Tam Minh Duc actualiza sus conocimientos sobre diagnóstico por imagen, enfermedades cardiovasculares y diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdDhTQml2QnZzbUJsanlkTUtyRzM1WlBwSURxQkFjZ0NYVXFsZUFRTUs2MThqcng2WVhZaHlaempuQlg0ZEtCQ0xOeFgyT0VpWDRGU0tDeXRMbXV6cVdVNXYyWlJvWDNReXp6N3dnaC01RFRfcEZuUTBjWENuZF95Mkt1T1JNTWlVcW4wc0R5NkdZaVUzWTdpZURjRDY4Q3FJa012OUpUZHZ2dzBvTzh6dGROdTBjcTlyRTY0QU5BdHNJS2F5WmNiVQ?oc=5)
+
+2026-12-19
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdDhTQml2QnZzbUJsanlkTUtyRzM1WlBwSURxQkFjZ0NYVXFsZUFRTUs2MThqcng2WVhZaHlaempuQlg0ZEtCQ0xOeFgyT0VpWDRGU0tDeXRMbXV6cVdVNXYyWlJvWDNReXp6N3dnaC01RFRfcEZuUTBjWENuZF95Mkt1T1JNTWlVcW4wc0R5NkdZaVUzWTdpZURjRDY4Q3FJa012OUpUZHZ2dzBvTzh6dGROdTBjcTlyRTY0QU5BdHNJS2F5WmNiVQ?oc=5)
 
 ---
 

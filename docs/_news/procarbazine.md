@@ -39,6 +39,26 @@ Esta página combina las indicaciones predichas por IA para Procarbazine con las
 
 ## Noticias relacionadas (50)
 
+### [Envían desde México medicamentos para niños enfermos de cáncer - Radio Reloj](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTm84V1QxMGxESEtXSmk3WDRwd0g1aEVUVmZrOUZrMW9QM05SdkVRM2VfcHdDRWF4QjZnLUFseVQ0RDJ1czBId3RrbmdFSzYyUVp4Unkxd2JmVERxcm1mc09HTzhWc1lxb0FNWUMteXFzdDlfdVNhM2pwbjM5b0dseE1uQVRyekhfUnh3M2V2c0g2aGt2RUIwRlVDVFg5QW9sakhVMkJhQldCTmZuTlhpWGpkZmdsVzA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L3)</span>
+
+Fuente: [Radio Reloj](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTm84V1QxMGxESEtXSmk3WDRwd0g1aEVUVmZrOUZrMW9QM05SdkVRM2VfcHdDRWF4QjZnLUFseVQ0RDJ1czBId3RrbmdFSzYyUVp4Unkxd2JmVERxcm1mc09HTzhWc1lxb0FNWUMteXFzdDlfdVNhM2pwbjM5b0dseE1uQVRyekhfUnh3M2V2c0g2aGt2RUIwRlVDVFg5QW9sakhVMkJhQldCTmZuTlhpWGpkZmdsVzA?oc=5)
+
+---
+
+### [Francia rechaza frenar la deportación de un cubano con cáncer y VIH que teme por la falta de medicamentos...](https://news.google.com/rss/articles/CBMixAFBVV95cUxOckl2NUY3TWQ4R0ktZW5wNzQtdHBMRjFveW9qTDFfQmFQVWRlZDBmOG5yOUN5WExjQ056ZUR5OEs2d1hNVDRvR2ptdVJEVEwtOEpWbklBSlE4dGtldThRQWNJSEFnTTBpQzFucTJhVEdOVTg3bjRlcjVmQU95ZWpxdGhtMEVKWUhwdldYY2hrXzBqZTlyRmhMRFY2dUFjenl6WWJ1UXR5T3NWN2daNkY1amRqbUpob2lxd0NsM0p4b2JBdTd00gHEAUFVX3lxTE5ySXY1RjdNZDhHSS1lbnA3NC10cExGMW95b2pMMV9CYVBVZGVkMGY4bnI5Q3lYTGNDTnplRHk4SzZ3WE1UNG9Ham11UkRUTC04SlZuSUFKUTh0a2V1OFFBY0lIQWdNMGlDMW5xMmFUR05VODduNGVyNWZBT3llanF0aG0wRUpZSHB2V1hjaGtfMGplOXJGaExEVjZ1QWN6eXpZYnVRdHlPc1Y3Z1o2RjVqZGptSmhvaXF3Q2wzSnhvYkF1N3Q?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L3)</span>
+
+Fuente: [CiberCuba](https://news.google.com/rss/articles/CBMixAFBVV95cUxOckl2NUY3TWQ4R0ktZW5wNzQtdHBMRjFveW9qTDFfQmFQVWRlZDBmOG5yOUN5WExjQ056ZUR5OEs2d1hNVDRvR2ptdVJEVEwtOEpWbklBSlE4dGtldThRQWNJSEFnTTBpQzFucTJhVEdOVTg3bjRlcjVmQU95ZWpxdGhtMEVKWUhwdldYY2hrXzBqZTlyRmhMRFY2dUFjenl6WWJ1UXR5T3NWN2daNkY1amRqbUpob2lxd0NsM0p4b2JBdTd00gHEAUFVX3lxTE5ySXY1RjdNZDhHSS1lbnA3NC10cExGMW95b2pMMV9CYVBVZGVkMGY4bnI5Q3lYTGNDTnplRHk4SzZ3WE1UNG9Ham11UkRUTC04SlZuSUFKUTh0a2V1OFFBY0lIQWdNMGlDMW5xMmFUR05VODduNGVyNWZBT3llanF0aG0wRUpZSHB2V1hjaGtfMGplOXJGaExEVjZ1QWN6eXpZYnVRdHlPc1Y3Z1o2RjVqZGptSmhvaXF3Q2wzSnhvYkF1N3Q?oc=5)
+
+---
+
 ### [Más de mil pacientes con cáncer están en riesgo por falta de medicamentos y servicios de radioterapia - Proceso Digital](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUpaNTlHNlRITVV5MkYwSU9TUGR1ZUlBU2RNY08wVW95bUNVNEJFYUVkWFA2MjZWNTJORnRyWDY3QUZKN1lRamhqbC1RRGluN1VvZzA4TjFsQWNxaFMwcnJDbWxXMHdDc3pVSmVpdG5fTTZBNDNxNFdSeUlsU3djdlJCWnU2MFMwSlU2LXZIRTRZS0RFcnRnRTJQYkhTWTJpb3NESXltM1NDdHE5SUFKTzhDX0VveUQ1cEhzaFdB?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cáncer</span>
@@ -516,26 +536,6 @@ Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIx
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L3)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWNfUTlaYjU5NUk3aDlxUHdBMFJBeDNJclJqZDN2cjIxMGs1S1JzZThFSllZRkhtU0VDWS1DZ084SXlHcGVJYlJKX1pNQkZMVWNURHFzbS1NSEUyRWtfSW1LYmRnUlBlSW9CU3BVZEJCQzhlSWlWZjVrRzRmWUp6ZE9kcWZpa1pvZ2lQYjVESGxibXc?oc=5)
-
----
-
-### [Siete genes ofrecen valor pronóstico en cáncer de cabeza y cuello - IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUVhQzM4SjMxX0xXYjRWUGJKUnZuaUMzd3pRcDhZYkpfWTRwN0RHckY1QWxsZ0xRZHhPTUotajQ2OU5oT3BxVmpRYXZYclVnVXhfN3MtOUttOXNhSDl3ZGNYSnF2dkp4bGdQTXFVNndwYW9nQkpNVGgydE5FRmNrczUzdkFxb2YyaFJNTkJmODhzTmx3TG1hMkJMZVJJNXZDOEh3dDZGOG9mUW5lbk41S1huUVpiVVRIM0Z6LdIBtwFBVV95cUxPNWM5YXhKemhuVGhOSUhyZkZNSTdfeUI4Nk8wV3BqQXBIRTh3bExBM3F6OVdtVllkbDdYOFF1a0FYVktOdGVHRU9YU01WYjF2QXEzOXpsMnZnSVFxZ2tIOF9NbWRnR2g4UFBVLWp0M2NxWkRmaktnSmU3NnBCb1F3b3ZqUklycnRuSjNnbEpyREFhaG9NVWtpY0lRYlItVnRnM2FPTnFIdnQ2UXpKNjBOSTlWaDI3N0E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L3)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUVhQzM4SjMxX0xXYjRWUGJKUnZuaUMzd3pRcDhZYkpfWTRwN0RHckY1QWxsZ0xRZHhPTUotajQ2OU5oT3BxVmpRYXZYclVnVXhfN3MtOUttOXNhSDl3ZGNYSnF2dkp4bGdQTXFVNndwYW9nQkpNVGgydE5FRmNrczUzdkFxb2YyaFJNTkJmODhzTmx3TG1hMkJMZVJJNXZDOEh3dDZGOG9mUW5lbk41S1huUVpiVVRIM0Z6LdIBtwFBVV95cUxPNWM5YXhKemhuVGhOSUhyZkZNSTdfeUI4Nk8wV3BqQXBIRTh3bExBM3F6OVdtVllkbDdYOFF1a0FYVktOdGVHRU9YU01WYjF2QXEzOXpsMnZnSVFxZ2tIOF9NbWRnR2g4UFBVLWp0M2NxWkRmaktnSmU3NnBCb1F3b3ZqUklycnRuSjNnbEpyREFhaG9NVWtpY0lRYlItVnRnM2FPTnFIdnQ2UXpKNjBOSTlWaDI3N0E?oc=5)
-
----
-
-### [Unión Europea registró 40 mil casos de cáncer ocupacional - Prensa Latina](https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2U5UzV6VHExb3JmSm1feFd4RkNULWc3aXNFclNuT21kYTgzZDBqU3VHQ1Y4TUpaVHduaUVtWnJCZHlnaEZYYVltRjl1b3R0bUstOHlyWHJNaEJGU2EyeHpYeXQ3cFdMVU0xdVdtbHRxbm00aG9qNEFTSFdySlNHbU9LekhicGlpWnFud2ZOTW1aTGdjMGxxNzl2T3ExQ0E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L3)</span>
-
-Fuente: [Prensa Latina](https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2U5UzV6VHExb3JmSm1feFd4RkNULWc3aXNFclNuT21kYTgzZDBqU3VHQ1Y4TUpaVHduaUVtWnJCZHlnaEZYYVltRjl1b3R0bUstOHlyWHJNaEJGU2EyeHpYeXQ3cFdMVU0xdVdtbHRxbm00aG9qNEFTSFdySlNHbU9LekhicGlpWnFud2ZOTW1aTGdjMGxxNzl2T3ExQ0E?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amantadine?">
-<strong>Amantadine</strong> tiene actualmente <strong>48 noticias</strong> y 4 indicaciones predichas.
+<strong>Amantadine</strong> tiene actualmente <strong>49 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina las indicaciones predichas por IA para Amantadine con las �
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
+
+### [Lugones convocó a sociedades científicas para reforzar el plan contra infartos y ACV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjlFQ0xLX3hMZDNMdFZGVnd2UXhoTHlSaXkxMk1Tc19qeXFSY1FST29oZ0ZxZHJtZU5kZ2I2Zm5Eb1hJU0hBXzF4SjVUcG1hSnNWX2dXeU1kZFV0NG5jekZXWGs5RXlHYTdVd1NFcTAxTUw2MUJWd1R0b3dVOVB6Y2JKakdYOE43UUY0VUtYODlSRFBmZXVuSEdLbVRtQ3pHdER0UE5DOUxqaHVScTVXRWZPMEdabTdZWWfSAb8BQVVfeXFMT1c2ZnNUNTg2VXNJN1M2ZmYyaXRsa2FwSm5ZN19nLUE2cTFRdXRQVWwyODFRem85M1AxY3p0X2UyQ3l5VzE3dlVmVkRPT2R4SVdyV0owRS13VmEzZkR1YV9Fdzl0ZjJkS2dQRlFQSEF5eklkNnBKMkFoeWw5aFVRdXdhX21mcTZyNHMxYk5Oc2NrcWpxcVdRczE2VjE5Rm1vMnZQLUpPdzRWM3FSbEtKcTVzTXRubERJRmZERmdDS3M?oc=5)
+
+2026-12-20 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Crónica](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjlFQ0xLX3hMZDNMdFZGVnd2UXhoTHlSaXkxMk1Tc19qeXFSY1FST29oZ0ZxZHJtZU5kZ2I2Zm5Eb1hJU0hBXzF4SjVUcG1hSnNWX2dXeU1kZFV0NG5jekZXWGs5RXlHYTdVd1NFcTAxTUw2MUJWd1R0b3dVOVB6Y2JKakdYOE43UUY0VUtYODlSRFBmZXVuSEdLbVRtQ3pHdER0UE5DOUxqaHVScTVXRWZPMEdabTdZWWfSAb8BQVVfeXFMT1c2ZnNUNTg2VXNJN1M2ZmYyaXRsa2FwSm5ZN19nLUE2cTFRdXRQVWwyODFRem85M1AxY3p0X2UyQ3l5VzE3dlVmVkRPT2R4SVdyV0owRS13VmEzZkR1YV9Fdzl0ZjJkS2dQRlFQSEF5eklkNnBKMkFoeWw5aFVRdXdhX21mcTZyNHMxYk5Oc2NrcWpxcVdRczE2VjE5Rm1vMnZQLUpPdzRWM3FSbEtKcTVzTXRubERJRmZERmdDS3M?oc=5)
+
+---
 
 ### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
 

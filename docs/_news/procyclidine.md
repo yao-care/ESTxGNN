@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Procyclidine con las
 
 ## Noticias relacionadas (50)
 
+### [Lugones convocó a sociedades científicas para reforzar el plan contra infartos y ACV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjlFQ0xLX3hMZDNMdFZGVnd2UXhoTHlSaXkxMk1Tc19qeXFSY1FST29oZ0ZxZHJtZU5kZ2I2Zm5Eb1hJU0hBXzF4SjVUcG1hSnNWX2dXeU1kZFV0NG5jekZXWGs5RXlHYTdVd1NFcTAxTUw2MUJWd1R0b3dVOVB6Y2JKakdYOE43UUY0VUtYODlSRFBmZXVuSEdLbVRtQ3pHdER0UE5DOUxqaHVScTVXRWZPMEdabTdZWWfSAb8BQVVfeXFMT1c2ZnNUNTg2VXNJN1M2ZmYyaXRsa2FwSm5ZN19nLUE2cTFRdXRQVWwyODFRem85M1AxY3p0X2UyQ3l5VzE3dlVmVkRPT2R4SVdyV0owRS13VmEzZkR1YV9Fdzl0ZjJkS2dQRlFQSEF5eklkNnBKMkFoeWw5aFVRdXdhX21mcTZyNHMxYk5Oc2NrcWpxcVdRczE2VjE5Rm1vMnZQLUpPdzRWM3FSbEtKcTVzTXRubERJRmZERmdDS3M?oc=5)
+
+2026-12-20 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Crónica](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjlFQ0xLX3hMZDNMdFZGVnd2UXhoTHlSaXkxMk1Tc19qeXFSY1FST29oZ0ZxZHJtZU5kZ2I2Zm5Eb1hJU0hBXzF4SjVUcG1hSnNWX2dXeU1kZFV0NG5jekZXWGs5RXlHYTdVd1NFcTAxTUw2MUJWd1R0b3dVOVB6Y2JKakdYOE43UUY0VUtYODlSRFBmZXVuSEdLbVRtQ3pHdER0UE5DOUxqaHVScTVXRWZPMEdabTdZWWfSAb8BQVVfeXFMT1c2ZnNUNTg2VXNJN1M2ZmYyaXRsa2FwSm5ZN19nLUE2cTFRdXRQVWwyODFRem85M1AxY3p0X2UyQ3l5VzE3dlVmVkRPT2R4SVdyV0owRS13VmEzZkR1YV9Fdzl0ZjJkS2dQRlFQSEF5eklkNnBKMkFoeWw5aFVRdXdhX21mcTZyNHMxYk5Oc2NrcWpxcVdRczE2VjE5Rm1vMnZQLUpPdzRWM3FSbEtKcTVzTXRubERJRmZERmdDS3M?oc=5)
+
+---
+
 ### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">PLAN</span>
@@ -531,16 +541,6 @@ Fuente: [El Quindiano](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdUpS
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFHSAfsBQVVfeXFMTjBSMk1uMlZfRmNEMjVVOHdFWGZvNnpEeE1mVGtvVUJHSU1FRTZYeFJZX0NYMERleHZQQnBNeFpmNFNacmdtb0M3UWdQZkpJRURpcm50OFR4TTh6M1BPamRiM2k0dGh5cEYzd0tqVDh6LTQ5U1BfN3ZVVGRhZ2hmeUZ6TzhiU0twLXQ0NEtCb3BGaV94Ym5KaDIxWFZ2ZmotNjBDU29fNmZmVkhhUFRhOHNSUXc3Q3RNZWNsOG9udTBXcmxWSkxNZGVvRVNxQ2pCR2oxWUozTWpFM3NjQVFBUXJPYUUxb0xkbUlOTXByc0JfUkxCcURJWHN1cXM?oc=5)
-
----
-
-### [El consumo de medicamentos para el TDAH en España se dispara tras la pandemia: cerca de duplicarse en sólo cinco años - El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFE?oc=5)
 
 ---
 

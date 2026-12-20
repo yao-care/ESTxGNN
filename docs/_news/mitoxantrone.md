@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mitoxantrone?">
-<strong>Mitoxantrone</strong> tiene actualmente <strong>11 noticias</strong> y 7 indicaciones predichas.
+<strong>Mitoxantrone</strong> tiene actualmente <strong>12 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,13 @@ Esta página combina las indicaciones predichas por IA para Mitoxantrone con las
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 <li>pulmonary blastoma</li>
 <li class="indication-matched">head and neck cancer<span class="indication-tag">📰 tumores de cabeza y cuello</span></li>
-<li>bladder exstrophy-epispadias-cloacal exstrophy complex</li>
+<li class="indication-matched">bladder exstrophy-epispadias-cloacal exstrophy complex<span class="indication-tag">📰 extrofia vesical</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
 
 ### [Identifican en Asturias bacterias en la saliva vinculadas al cáncer de cabeza y cuello - Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
 
@@ -48,6 +48,16 @@ Esta página combina las indicaciones predichas por IA para Mitoxantrone con las
 <span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
 
 Fuente: [Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
+
+---
+
+### [Encuentro de pacientes con extrofia vesical - Fundació Puigvert](https://news.google.com/rss/articles/CBMiggFBVV95cUxNekZwZXIyempxUWNfWkppcEpkQTZfVHBDUXM2RWcyS0JFdjUxREZYSVZXX0ZESU5xRzZBejJhRXZ2Y3NKVmxZdjhFY1FhQ0VLSGx1d1FLSGxLNzQybjZmaFU2UGlYV3QzRWo2aEM2UHBlUk5ZRXRCa1FkUktDMjI2SUR3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">extrofia vesical</span>
+
+<span class="news-basis">Relación: “extrofia vesical” → indicación predicha «bladder exstrophy-epispadias-cloacal exstrophy complex» (L5)</span>
+
+Fuente: [Fundació Puigvert](https://news.google.com/rss/articles/CBMiggFBVV95cUxNekZwZXIyempxUWNfWkppcEpkQTZfVHBDUXM2RWcyS0JFdjUxREZYSVZXX0ZESU5xRzZBejJhRXZ2Y3NKVmxZdjhFY1FhQ0VLSGx1d1FLSGxLNzQybjZmaFU2UGlYV3QzRWo2aEM2UHBlUk5ZRXRCa1FkUktDMjI2SUR3?oc=5)
 
 ---
 
