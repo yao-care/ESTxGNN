@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hidatidosis (echinococcus granulosus infectious disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hidatidosis (echinococcus granulosus infectious disease). 3 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hidatidosis (echinococcus granulosus infectious disease). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/echinococcus-granulosus-infectious-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre hidatidosis (echinococcus granulosus infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hidatidosis (echinococcus granulosus infectious disease)?">
-<strong>hidatidosis (echinococcus granulosus infectious disease)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+<strong>hidatidosis (echinococcus granulosus infectious disease)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «hidatidosis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Plan de vacunación ganadera contra la hidatidosis - La Capital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRPX3VrSXZORUJYSHJ2NURIbzVBMV9UM1BQemVWX2RvZGVyODFLcWUtbk1Jd0VqTnNuV1dRdU9WNTgxWGFhYV95aDNMVEZOYkdQR2JzNVhnU1hvNTk5SlZuZU1VX19xS0Z3S0RNY2Y4ak56Smx0V3VIcDRrc1RJOVRlbEtKZEVSV2VjeDh6NDVRM01VdW5LVHZXTQ?oc=5)
+
+2026-12-16
+
+Fuente: [La Capital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRPX3VrSXZORUJYSHJ2NURIbzVBMV9UM1BQemVWX2RvZGVyODFLcWUtbk1Jd0VqTnNuV1dRdU9WNTgxWGFhYV95aDNMVEZOYkdQR2JzNVhnU1hvNTk5SlZuZU1VX19xS0Z3S0RNY2Y4ak56Smx0V3VIcDRrc1RJOVRlbEtKZEVSV2VjeDh6NDVRM01VdW5LVHZXTQ?oc=5)
+
+---
 
 ### [Hidatidosis: la vacuna ganadera que Chile prueba y que es clave en Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEVtYzBqa21MdXlaM0xwNjktdE1zUnE1QWVTYVNIWmcxclptNWsyMUVhaTFwS0RCRUtyN3RMamItQTIxWEx0dUpaNkIyaXlxZjUyQ0FERnRNaXlNRHd6Ql9OVmR0TzY1S1dRTkJvcElsVmpvNE9rU2J1NjF1aWhYX2tXZ0p4SU9EaEtFWWVqVG5PMERuNDYxTHpoSVFLblVrdmY3WDI1RVlpMUQtNHExWnJGZHU3bWFod1RhVFRac1LSAcYBQVVfeXFMTVZEUnNMeUxBR0RIY001RVVidUxiSmotVGlIc0c2dHVNcjdKSlVxODdJaUd2TF9nREdLRkFnZUJUVWFsTTJTa1lfMDBPdjVDX3ZwWDVQMURrbFYxREJQTEo0UEF4UnMzcWM5Ujh5T3pzNGVTVVBMRGtMdEZOSVpYYkNwR0JaN1dNeUxqR1pKT0NNSllKM1UzSk9DWTRPaDZpaGMtLWlqVnYyel8wMFRUMnBsekhUdXhoMFZjVXI2dmxIQ2hNalpR?oc=5)
 

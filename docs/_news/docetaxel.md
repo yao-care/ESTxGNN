@@ -461,6 +461,16 @@ Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME
 
 ---
 
+### [El jefe de oncología del Hospital Bach Mai describe los grupos de personas que necesitan someterse a pruebas de detección de cáncer de hígado.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJyS015TEJ1aW9OSDZnNDRmSDgyVnUxWFFCOUtXeUVOaG5vaGFUNTB4Z21UWDB0Tl9RbXZLdkxEdndiUFNyaDJzWFBKOWpfMXVpbEJnd2NrMkpwcXY4clM5X3QzVEtNeVdpZllWR2R4THlxdV9FRjFmbHpTUjg4NDNqR0xBbjZSVnpMU05QTkRxMWNKdWJLSGd5Wl9qTjdPdkxUTVlRRlZXOE0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJyS015TEJ1aW9OSDZnNDRmSDgyVnUxWFFCOUtXeUVOaG5vaGFUNTB4Z21UWDB0Tl9RbXZLdkxEdndiUFNyaDJzWFBKOWpfMXVpbEJnd2NrMkpwcXY4clM5X3QzVEtNeVdpZllWR2R4THlxdV9FRjFmbHpTUjg4NDNqR0xBbjZSVnpMU05QTkRxMWNKdWJLSGd5Wl9qTjdPdkxUTVlRRlZXOE0?oc=5)
+
+---
+
 ### [Acciones de Moderna y Merck suben tras avances de vacuna personalizada contra el cáncer de vejiga - Valora Analitik](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMnhmS1pKR0NpdlpQMlNrR0ZEc1pGc1lrLXFzMXo2OGdIQ3RGeE80OHBSWmdlWm8zY3RfQUFDN1lJLU1zang4SHJGSmg5T0FiY0RKMlZoQm5nUTdQeUlxTVBGT2pGWXhZa2xYVDhsS3dYNEdFbEgtS1AzUWtJMlk1YU4yWUNHQkZhOXJNN2YwNUl0V25DLXNfNHZ0V3c4OVRHTnc0TVBqMkFxR2o2NFB0M1JnVzFHTFhyd1luX0U5SlUxVWJTdzlhOdIBzgFBVV95cUxNdGVLTmJaYjVpQkJZcFBUYXVxaVQxS0czZFlKUWV3LU9HaGdSeU54TlgtQnNJUS1oTWJhMTIybkQwLXk4S1RNaEp3SkJJMGZldDVEVEdhZTRCTmwxRHBwQ2h0RkY1WC1IY0FIVFNudy1vQWV0b2pERjZTdDN0dW5jX3QtczRSRUU5R0Z1MGhiVlBpZnVBMmdKWFd0R2I2ZjNwOGNNVlhRSnIzM1N3VU5fZjBsLXN6NUIzc1poUlpoTlY3VDlvdlNxbXljNERnUQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span>
@@ -528,16 +538,6 @@ Fuente: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMipA
 <span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [www.oigo.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPazNlaTl3MG1SdzhWRWRVNzNCVUVZMkhTUFhWQVlpeEdCYnpwVkwwRm1jSkxUZlBsTHl4N2Nsdi1SRFBnbEt5ZTY2X3pkMlliUnZRUldORFpETjJRSlVwS2xpaWpkc1RtTUpBakNUZjNIWXBPU3FCOTlJWk5WZ3lNeGN3R051WjY1VGFTSk5IZk1QT3ZOS3NfeWcwbnR5UFFDSHROUTRuNHhoTGx0dXl5SWw5bGt4UUxoOU5oSGNSVE82UHp5ZEpGcw?oc=5)
-
----
-
-### [Las acciones de Moderna se disparan un 27% tras avances positivos en el ensayo de fase 2 de su vacuna contra el cáncer de vejiga](https://news.google.com/rss/articles/CBMivgFBVV95cUxORFR2ektZNVlrTmxWZ3Z5QlRRa013bTE1RGlYUUtOMU9VbVZ3T3JVVnIySnJnMHdhbENBcDFWYlB3VmNIcmYycVhRMERmWGNNOFYyVTlzV293LW8tWlA0Vjh6TU1DN19YWGd2R1pRZ0tVVjllRnM0WXE1MVpqeDdrbnNCanUyOGNqOGhDTExxWG5ZcWpFd01fUk54R1psMGhjRzlFaEdCRHRZR1VVeDNrY2JZVE9tZng1Wnl0UUtn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [TradingKey](https://news.google.com/rss/articles/CBMivgFBVV95cUxORFR2ektZNVlrTmxWZ3Z5QlRRa013bTE1RGlYUUtOMU9VbVZ3T3JVVnIySnJnMHdhbENBcDFWYlB3VmNIcmYycVhRMERmWGNNOFYyVTlzV293LW8tWlA0Vjh6TU1DN19YWGd2R1pRZ0tVVjllRnM0WXE1MVpqeDdrbnNCanUyOGNqOGhDTExxWG5ZcWpFd01fUk54R1psMGhjRzlFaEdCRHRZR1VVeDNrY2JZVE9tZng1Wnl0UUtn?oc=5)
 
 ---
 

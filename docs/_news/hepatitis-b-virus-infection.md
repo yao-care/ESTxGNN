@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hepatitis B (hepatitis b virus infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 7 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 9 noticias, 9 medicamentos relacionados."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre hepatitis B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hepatitis B (hepatitis b virus infection)?">
-<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>7 noticias</strong> y 9 medicamentos relacionados.
+<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>9 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Esta página reúne las últimas noticias de salud sobre «hepatitis B» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (9)
+
+### [Muchas personas necesitan trasplantes de hígado porque subestiman los riesgos de la hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5)
+
+2026-12-19
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5)
+
+---
+
+### [Integración del manejo y tratamiento de la hepatitis B y C en la atención primaria de salud: De los proyectos piloto a la ampliación a gran escala.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnk5LUY3UnhLRk9tUWZ3aWVsc2dhb1RVMl9pNW5UOVVGQkxkQlhPYkFneFZEcENzRmlObXZGS2k0amNLaUNEMzV5bUs2djVHYnVDN1FBMEtnOVFkdUtJUXBydjFVdnBzZ0RleG5EUmVRMmdnOTNXVU45MkdZZzFRWnU1cEpJMkRnZVQ1eHI3OVR5ODZIRWdhOHk2elp0UVRhd0Y2c2FZMng1NWNOTVE?oc=5)
+
+2026-12-19
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnk5LUY3UnhLRk9tUWZ3aWVsc2dhb1RVMl9pNW5UOVVGQkxkQlhPYkFneFZEcENzRmlObXZGS2k0amNLaUNEMzV5bUs2djVHYnVDN1FBMEtnOVFkdUtJUXBydjFVdnBzZ0RleG5EUmVRMmdnOTNXVU45MkdZZzFRWnU1cEpJMkRnZVQ1eHI3OVR5ODZIRWdhOHk2elp0UVRhd0Y2c2FZMng1NWNOTVE?oc=5)
+
+---
 
 ### [El cáncer de hígado puede desarrollarse incluso sin cirrosis; no se confíe si es portador del virus de la hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5)
 

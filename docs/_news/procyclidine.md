@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procyclidine. 10 indicaciones predichas."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Procyclidine
@@ -164,6 +164,16 @@ Fuente: [López-Dóriga Digital](https://news.google.com/rss/articles/CBMingFBVV
 
 ---
 
+### [Plan de vacunación ganadera contra la hidatidosis - La Capital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRPX3VrSXZORUJYSHJ2NURIbzVBMV9UM1BQemVWX2RvZGVyODFLcWUtbk1Jd0VqTnNuV1dRdU9WNTgxWGFhYV95aDNMVEZOYkdQR2JzNVhnU1hvNTk5SlZuZU1VX19xS0Z3S0RNY2Y4ak56Smx0V3VIcDRrc1RJOVRlbEtKZEVSV2VjeDh6NDVRM01VdW5LVHZXTQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">PLAN</span> <span class="news-indication-tag">hidatidosis</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [La Capital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRPX3VrSXZORUJYSHJ2NURIbzVBMV9UM1BQemVWX2RvZGVyODFLcWUtbk1Jd0VqTnNuV1dRdU9WNTgxWGFhYV95aDNMVEZOYkdQR2JzNVhnU1hvNTk5SlZuZU1VX19xS0Z3S0RNY2Y4ak56Smx0V3VIcDRrc1RJOVRlbEtKZEVSV2VjeDh6NDVRM01VdW5LVHZXTQ?oc=5)
+
+---
+
 ### [Consolidar al farmacéutico y la red de farmacias como recurso estructural del sistema sanitario, eje del nuevo Plan Estratégico del COFM - Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5)
 
 2026-12-16 <span class="news-indication-tag">PLAN</span>
@@ -241,6 +251,16 @@ Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXJJR
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12amFTXzU3SkNGajlrZUF2cF9wdXNDbnpfMVRNRWxCVk56TlFQQzMzTlpraHhCalF0ZHJDVEVxQ1pWNWRTaU44bElScTNVUVp2enFtcC1sU3BTRFoyX1FJ?oc=5)
+
+---
+
+### [Con éxito culmina plan piloto educativo sobre tenencia responsable de mascotas - Radio Las Nieves](https://news.google.com/rss/articles/CBMitgFBVV95cUxQS1V5QVVKWnExdFoyZ3NSbnpwVXRHTjBwajltMXM2bldjdE1FTVRENXlpUFlmSWtXY2xEQzRjQ3IyTk9PaWxwMUpRWFZDX1dRYjR1Nl9NWmJWNmxqTFljRmstellHbkRRR3h2eU5JOV93LXE5d3l6T3VyOVpWVm9Ea0hhUWd3NWNMWURrOGZ0TnlkWm8ta2Q3NE9rdWtkWWVMZ1J1SEJHZkVTX3p4akcwX1d5MkJfQdIBvgFBVV95cUxPQ0dyUS1fRzlPTS1ua0ZFUlYxWi0tMnN3a1dzRUx5TlBHUU5oZEJZTjlFY2ZMcThWM0tydnlvdzk0enVnZ1JQdmJaaDNoejk2d2hYXzZHNTU4YUxjNUNjYzNDUWF5MjdXRzdzY2tMYjcxT1JtTkl5UEcwY3JSWWU0ZXU4ODA0UWo3eUhTZ1MzUlVQd0hoUUNabGxvUXJreTlpbHlpbkhVWDE3OHBpSnZia3BwakRWcVlhMUdEYW1n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Radio Las Nieves](https://news.google.com/rss/articles/CBMitgFBVV95cUxQS1V5QVVKWnExdFoyZ3NSbnpwVXRHTjBwajltMXM2bldjdE1FTVRENXlpUFlmSWtXY2xEQzRjQ3IyTk9PaWxwMUpRWFZDX1dRYjR1Nl9NWmJWNmxqTFljRmstellHbkRRR3h2eU5JOV93LXE5d3l6T3VyOVpWVm9Ea0hhUWd3NWNMWURrOGZ0TnlkWm8ta2Q3NE9rdWtkWWVMZ1J1SEJHZkVTX3p4akcwX1d5MkJfQdIBvgFBVV95cUxPQ0dyUS1fRzlPTS1ua0ZFUlYxWi0tMnN3a1dzRUx5TlBHUU5oZEJZTjlFY2ZMcThWM0tydnlvdzk0enVnZ1JQdmJaaDNoejk2d2hYXzZHNTU4YUxjNUNjYzNDUWF5MjdXRzdzY2tMYjcxT1JtTkl5UEcwY3JSWWU0ZXU4ODA0UWo3eUhTZ1MzUlVQd0hoUUNabGxvUXJreTlpbHlpbkhVWDE3OHBpSnZia3BwakRWcVlhMUdEYW1n?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYta
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFE?oc=5)
-
----
-
-### [Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5)
-
----
-
-### [Feira de Nadal 2026 | Covelo - VIGO PLAN](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ1pUdmVZaUtfUUpuWU1kdnRINHR3RFFSWlRyNDNIVUd6SzIxQkxmS0NzVGE5SUtjTE9zUDNOZnFQZ2JkWEMtNi1qa094NWdPaFQxcE01bDd6dFlTOWdsOU9ZT1MyVDg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [VIGO PLAN](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ1pUdmVZaUtfUUpuWU1kdnRINHR3RFFSWlRyNDNIVUd6SzIxQkxmS0NzVGE5SUtjTE9zUDNOZnFQZ2JkWEMtNi1qa094NWdPaFQxcE01bDd6dFlTOWdsOU9ZT1MyVDg?oc=5)
 
 ---
 

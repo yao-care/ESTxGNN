@@ -283,6 +283,16 @@ Fuente: [PMFarma](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRThVcl9ZW
 
 ---
 
+### [Ultrafiltración periférica en insuficiencia cardiaca congestiva: la elección del anticoagulante es clave](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWlp1NzdENDdYUUN5Nmp1cVozV2V0eEZFRWl3RmtIVXM4RzVURElZYkt6RnRtZmdaRE9jenBmLXNNQ1dUbXBSTWpadWJuVkpuRV9Qb2VHTS0wXzFjWXJtSVQxU295a09COFpaYzZXRUZMbUlkUnFaYTREX1dDYnVoWmN5QnYxcnZ5b3BUMjR2bzduLVlKMHlGN1A2NTRENWtoYk9fNC0zc0c1U3dXREItbkoza0t5WEZKSnUzdmJkTUM4MS05V1UyWEV2eWhrTDQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">insuficiencia cardiaca congestiva</span>
+
+<span class="news-basis">Relación: “insuficiencia cardiaca congestiva” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWlp1NzdENDdYUUN5Nmp1cVozV2V0eEZFRWl3RmtIVXM4RzVURElZYkt6RnRtZmdaRE9jenBmLXNNQ1dUbXBSTWpadWJuVkpuRV9Qb2VHTS0wXzFjWXJtSVQxU295a09COFpaYzZXRUZMbUlkUnFaYTREX1dDYnVoWmN5QnYxcnZ5b3BUMjR2bzduLVlKMHlGN1A2NTRENWtoYk9fNC0zc0c1U3dXREItbkoza0t5WEZKSnUzdmJkTUM4MS05V1UyWEV2eWhrTDQ?oc=5)
+
+---
+
 ### [¿Cómo actuar ante una migraña?](https://news.google.com/rss/articles/CBMidEFVX3lxTE1sV0hEblJaTHl0aGFoYkZudVMxeU1SV1l3UGxCa1N5VlY4Z3JuWEZzdHhjYXJOY0w4UzVOcUstSGhkX20tYUZjNFN0T2lCdENtbTEwVmdrN0drQ0N2dC1lN19YZkZWUW9ZSnA0V242RUJ5MFh40gF0QVVfeXFMTWxXSERuUlpMeXRoYWhiRm51UzF5TVJXWXdQbEJrU3lWVjhncm5YRnN0eGNhck5jTDhTNU5xSy1IaGRfbS1hRmM0U3RPaUJ0Q21tMTBWZ2s3R2tDQ3Z0LWU3X1hmRlZRb1lKcDRXbjZFQnkwWHg?oc=5)
 
 2026-12-13 <span class="news-indication-tag">Migraña</span>
@@ -530,16 +540,6 @@ Fuente: [Diario Uno Santa Fe](https://news.google.com/rss/articles/CBMixAFBVV95c
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUdRSjlWLUkzTk4yaEZLZ0VXb1BPeWdybVd4alNndDVBVkhyVnpoeTB4N1dlS29lZWk4cVpOS1BmRzhhZ2p3VktUejBzSUJXX2xwTU5kSWduM2tZWWJXTmVZSmxTYmxxLUxnOEtDSy04LXhLemZMTmo5bV80d3VYWHdNejFOcWdyck9XX2FINzBzLWNEMnNDNE8wakUxSTRyblRhTWtpa0lwUGNyR1hsa2JqTVhaMjRmemYtbDlsTGNabHpnUnhNOEpZZUFyRDFENmF0YXNzRdIB-wFBVV95cUxQbHdjT0VBclVOaVdfLVkyQzFfRDhHdy1iQkhMS2VramhRdlJJa1NOTW43YmZPWVF0UGF3VGthMkVpTWhIc05ILWQ5c0VfdDlXNEJjRlFGN25HTW9TYVg3SVBnRnhnalZoak9ieDIteEtST1B0ejd6bm5lWWxQT3FzTGJfYWJicUNZMEFXeW83NTBuanZ5Vl9YUVN5elVILXl1UzdzSGJkQW5xeENCa0JIY0hBNmhIamdOWWpCRXFKdjdIaFItc1p5UGJtYnpITzdHRkYzTjV2NWVpc2NGa0xyVXdMV0VhaUVDdmVBeVEtMDBYNFhBMjBrbXBKOA?oc=5)
-
----
-
-### [¡Dolor de cabeza para Bustos! Pieza clave de Universitario descartado para vital duelo ante Alianza Lima - Perú 21](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWExVUmEyZktLR0JOTU1MNDN1WUUzUm5EQ0RSbkE5S04wT2ZPOXhUVXF5V3hNRHVIZTBQRjBfdWtJcXF6cGZVUjVlaEhnQlpVU1BHOGExVkE0aC1PeUdjaWpDZGxyQXJEQ1hsb0Y2Y2NrMWc2RDQyVGEtcGtyblEtQVNGLTZtcHVTeUlmcTV2aVB2R0NyUVZWXzlYOU1Sb1hmaXdhcQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Perú 21](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWExVUmEyZktLR0JOTU1MNDN1WUUzUm5EQ0RSbkE5S04wT2ZPOXhUVXF5V3hNRHVIZTBQRjBfdWtJcXF6cGZVUjVlaEhnQlpVU1BHOGExVkE0aC1PeUdjaWpDZGxyQXJEQ1hsb0Y2Y2NrMWc2RDQyVGEtcGtyblEtQVNGLTZtcHVTeUlmcTV2aVB2R0NyUVZWXzlYOU1Sb1hmaXdhcQ?oc=5)
 
 ---
 

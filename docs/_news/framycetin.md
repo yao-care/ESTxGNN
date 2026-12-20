@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Framycetin. 7 indicaciones predichas."
 permalink: /news/framycetin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Framycetin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Framycetin?">
-<strong>Framycetin</strong> tiene actualmente <strong>7 noticias</strong> y 7 indicaciones predichas.
+<strong>Framycetin</strong> tiene actualmente <strong>17 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,107 @@ Esta página combina las indicaciones predichas por IA para Framycetin con las �
 <p><a href="{{ '/drugs/framycetin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (17)
+
+### [Internaron de urgencia a Carmen Barbieri por un cuadro de infección urinaria alta - Radio Rafaela](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTGdQczFnMVFieHpIaFJBVFNEVUw4aHFCRE5abFBmUkpfY3R5LXQ1QmdtVHprLXlXZXh2bGtJeDRjNmFqLTNDemVWS1VzOWxKR2RKX2F4aU11SHZDYmQ5b25OQ09TTTREVG9TVjV4ckg3elhVbjFhb3Mxc3VpQldPbjNWRFRFb3FjMUNCVFFrU190alUwZ2NOZGtPV2l0SjRDbWFudlp0emh2TlBqZVdRa2M3bVlvX2VsWjZnNXBFaw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">infección urinaria</span>
+
+<span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [Radio Rafaela](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTGdQczFnMVFieHpIaFJBVFNEVUw4aHFCRE5abFBmUkpfY3R5LXQ1QmdtVHprLXlXZXh2bGtJeDRjNmFqLTNDemVWS1VzOWxKR2RKX2F4aU11SHZDYmQ5b25OQ09TTTREVG9TVjV4ckg3elhVbjFhb3Mxc3VpQldPbjNWRFRFb3FjMUNCVFFrU190alUwZ2NOZGtPV2l0SjRDbWFudlp0emh2TlBqZVdRa2M3bVlvX2VsWjZnNXBFaw?oc=5)
+
+---
+
+### [Internaron otra vez a Carmen Barbieri por infección urinaria - Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRzJpdVdKaEVzSDdhRXVVdUdJSU81WUhENzlKZ3ZoSTAySkpPWkc3OEg5MUV1djItS0hHME04V01lLVBIOUhWQUJzMEwxUjBTWDVkQ3RXSzB5N0RPcVNrUmhnekxWVUQtdkZVR1Y4eUMxM24wRkxSYlJyZlBqVW4wVVJwV19ZZ0JWQlJOaERxNnB4dzVT?oc=5)
+
+2026-12-19 <span class="news-indication-tag">infección urinaria</span>
+
+<span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRzJpdVdKaEVzSDdhRXVVdUdJSU81WUhENzlKZ3ZoSTAySkpPWkc3OEg5MUV1djItS0hHME04V01lLVBIOUhWQUJzMEwxUjBTWDVkQ3RXSzB5N0RPcVNrUmhnekxWVUQtdkZVR1Y4eUMxM24wRkxSYlJyZlBqVW4wVVJwV19ZZ0JWQlJOaERxNnB4dzVT?oc=5)
+
+---
+
+### [Carmen Barbieri internada por infección urinaria en Buenos Aires - Novedades del Sur](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlpOeGRFYzJYMUhkdWIzUG5rcERqbEhmREhlV2xYUzNXRlU3QXczS2F3bmlrQ0RUSEV1OXlnLXR6U0dIWV9fNzVDMkdNV01VQzVJSERNaHJTN2p1UGpINkwyUjBmRWYwTnU3ZWl5d2RvLXREQkxDY2JvMEpTNXlhdllSOE0xRlZwcHdpT0g2SE9ub29xNHlqTDZqUWw2dHBhV0hZVGNEczBKUjJQdXV4SNIBqAFBVV95cUxPc282WEU2akItbE1qR2VUTFZwVURzZnVQdnE3SWw3UzdaUDdiMlpJRTk5TnEtVkJMaXJMRXpZQURraG9kWW03RTBDeGVyR3N0Z0c2b0dJalNsX2V0TEQ0OFZodnlUQS1SS0hFaVZOd25Qcm4yWTFVdkxYdV9WclFoUmJGeUhaZ2FQYkpXbHEwN19RMXRibV9OeTEwN3hCX3pIYWtmQ1pXYUs?oc=5)
+
+2026-12-19 <span class="news-indication-tag">infección urinaria</span>
+
+<span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [Novedades del Sur](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlpOeGRFYzJYMUhkdWIzUG5rcERqbEhmREhlV2xYUzNXRlU3QXczS2F3bmlrQ0RUSEV1OXlnLXR6U0dIWV9fNzVDMkdNV01VQzVJSERNaHJTN2p1UGpINkwyUjBmRWYwTnU3ZWl5d2RvLXREQkxDY2JvMEpTNXlhdllSOE0xRlZwcHdpT0g2SE9ub29xNHlqTDZqUWw2dHBhV0hZVGNEczBKUjJQdXV4SNIBqAFBVV95cUxPc282WEU2akItbE1qR2VUTFZwVURzZnVQdnE3SWw3UzdaUDdiMlpJRTk5TnEtVkJMaXJMRXpZQURraG9kWW03RTBDeGVyR3N0Z0c2b0dJalNsX2V0TEQ0OFZodnlUQS1SS0hFaVZOd25Qcm4yWTFVdkxYdV9WclFoUmJGeUhaZ2FQYkpXbHEwN19RMXRibV9OeTEwN3hCX3pIYWtmQ1pXYUs?oc=5)
+
+---
+
+### [Carmen Barbieri es Internada Nuevamente por Infección Urinaria - Radio El Condor](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUzFlOEFxQzhINy1POW5YM2VZU1A3RWJ5ZE5OaEZhdS1lSTJLdjhveUpZaFJadFBsZGx0ZVBDR2hDazVpdjBoRzV4cXNqMFA4TmhIYmRlc0RvR3VHTXhzSHlTdDBTVUwwMldVdGpqdUF0Z2R6bURMclFGdlpaaTRVemtRUDR5WXVJemxKSG1hdmgzU2RfMFEyNGJn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">infección urinaria</span>
+
+<span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [Radio El Condor](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUzFlOEFxQzhINy1POW5YM2VZU1A3RWJ5ZE5OaEZhdS1lSTJLdjhveUpZaFJadFBsZGx0ZVBDR2hDazVpdjBoRzV4cXNqMFA4TmhIYmRlc0RvR3VHTXhzSHlTdDBTVUwwMldVdGpqdUF0Z2R6bURMclFGdlpaaTRVemtRUDR5WXVJemxKSG1hdmgzU2RfMFEyNGJn?oc=5)
+
+---
+
+### [Carmen Barbieri fue internada nuevamente por una infección urinaria, pero se encuentra estable - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRzhSMTM1eGRPa3hodGNuUlhscl9uT09MYW55UVdIOGxYTE00UGM3Yk9LWDhtWFh1YUQtUm9rcENPNE83YW0tQndtbzI3NC1sWlFpR3dibTFJNEZmQVJwckNfOGNRbVJNSl9aN0ZYX1lDdVF5clRTRDEwNkFCSGhrUk5NRTdsY2lGUkVUQ1ROcE1GbnJLNS1SbkxrVE41ck1ESXl2eXRSWS12RzRHM3dMS0NSNFpOWGhmRkVXWDR3UU83c3hXYThnRkJIUWJ1TmY0Y2VsWnlNWkV5ci1DZGfSAeMBQVVfeXFMT2FyNWJLTi1Zc18yMmtoLWw3LUN4cmxOYjJPTllma1BsRmlMRXVZNXNxZ2NGZTg0NFFOVlVmb0t4MkZVZU9UMFRXZ1h1WFd2Q2tzQlo5YU43ZVdxbkNiSXpJTF84V0IwUjZmWXptM083Z2lmZFNrbVE4dkhTeDFzZmtWRW5zcG4xbUVmdWRDUEtUeENQLUFoazgzSHR2YWFWZnN0M2NNc2NrWUNXMks0TkZiSzd6TklLWGlaUkpCSzIwOElqcWlWWmZZRVFGS3lWelppbW5zZWNQRmZtbjVGREtfeXM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">infección urinaria</span>
+
+<span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRzhSMTM1eGRPa3hodGNuUlhscl9uT09MYW55UVdIOGxYTE00UGM3Yk9LWDhtWFh1YUQtUm9rcENPNE83YW0tQndtbzI3NC1sWlFpR3dibTFJNEZmQVJwckNfOGNRbVJNSl9aN0ZYX1lDdVF5clRTRDEwNkFCSGhrUk5NRTdsY2lGUkVUQ1ROcE1GbnJLNS1SbkxrVE41ck1ESXl2eXRSWS12RzRHM3dMS0NSNFpOWGhmRkVXWDR3UU83c3hXYThnRkJIUWJ1TmY0Y2VsWnlNWkV5ci1DZGfSAeMBQVVfeXFMT2FyNWJLTi1Zc18yMmtoLWw3LUN4cmxOYjJPTllma1BsRmlMRXVZNXNxZ2NGZTg0NFFOVlVmb0t4MkZVZU9UMFRXZ1h1WFd2Q2tzQlo5YU43ZVdxbkNiSXpJTF84V0IwUjZmWXptM083Z2lmZFNrbVE4dkhTeDFzZmtWRW5zcG4xbUVmdWRDUEtUeENQLUFoazgzSHR2YWFWZnN0M2NNc2NrWUNXMks0TkZiSzd6TklLWGlaUkpCSzIwOElqcWlWWmZZRVFGS3lWelppbW5zZWNQRmZtbjVGREtfeXM?oc=5)
+
+---
+
+### [Internaron nuevamente a Carmen Barbieri por una infección urinaria alta](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mRDdxeDVHOHFwR2g5UmwxWTJ0MDI3emJCRFlWbGlYT0ptc0xndlMzNEVPMzc1NEZ5djNzTnBQc1FRQTlLRVFMYVpCV1B5TjB5RHI3QmZIY2ZteWJ6YXc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">infección urinaria</span>
+
+<span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mRDdxeDVHOHFwR2g5UmwxWTJ0MDI3emJCRFlWbGlYT0ptc0xndlMzNEVPMzc1NEZ5djNzTnBQc1FRQTlLRVFMYVpCV1B5TjB5RHI3QmZIY2ZteWJ6YXc?oc=5) · [Agencia Noticias Argentinas](https://news.google.com/rss/articles/CBMi2AFBVV95cUxONmpxelRjcS1iVzVURDRsZDcwZTlpSWprU0YwVU5uX2lmOXRGWGpRaHJsSnpPSEdSckFZbmY5UWhNQkVURk5XblVHcjZrbjNtUXYwRDVJaXhucW5LNW02SlJHZmF4ZXB3aW5CQUdySTQwSFpmVHpfWW9ra1dVb1JaU1YzcnRkbGtPOElROWxvTjhqc1lhNFZWenVUc3dDdk1VVGtFMFBxdUdrUFdGWFUwaXQ0b1ZqLVlaeTM1eXFqMjV5aUxnYmdFUkI0OG1lbVhvc1lfWXozV1bSAecBQVVfeXFMTjBEaTVyWHJyS0hqcWZqMzQtRk5ZOXJWSHFQOW9idTY0VGd4bUZpZVV3eTdJd0tKdVlxZ2NBUC0zUEdZMFdrcExGT0MxcHVYRFJrZVlybjZxV1JmOWRXaF95QmxBWDNRRkZ6cjdCejhlck5vNE9IcTN4Smw1TlBTVGszVUgzbUs0a29iM0lqdXNmVWY4Vi0yZ2xqSEtWYXhzUHJZdVhGRzNhMXRCQ1VWZWFqNHl2LXVvX1E5Mzc3OTh2ZHc5R25FRjhFZWR4R1NZcm5vRllKRXk1Yk56ckpBWVFXTVJkdVhF?oc=5)
+
+---
+
+### [Infecciones urinarias crónicas: por qué pueden persistir durante meses aunque los análisis no detecten bacterias - Maya Comunicación](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTkNnNzRYNWNtVFhheTVhOHlhcHdXNHJ4QTd3ZFJEbVNjNFR4cWVVUDZJRlFQYlZERUN6RWdlS1dPYU90VXl3MjUxSnpic1dvejBweFBJYTQwZmxBWk96WjM1Q01kZlpGQ2p4d0s5Zlp5R1VUeDVmcEwtY0pQa1JaaTVLTkxUZFJ3dTJVYUE5UWZYeWhmWDV4OFFGTnZGeFctRmU4Q01JOGN0NG1tWlRsTjNYYVZiRVR1TUVwYno3UU02bThPNGwyTzFTcHRBZTRod3VvYWg3ZTh5VzJs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">infecciones urinarias</span>
+
+<span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [Maya Comunicación](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTkNnNzRYNWNtVFhheTVhOHlhcHdXNHJ4QTd3ZFJEbVNjNFR4cWVVUDZJRlFQYlZERUN6RWdlS1dPYU90VXl3MjUxSnpic1dvejBweFBJYTQwZmxBWk96WjM1Q01kZlpGQ2p4d0s5Zlp5R1VUeDVmcEwtY0pQa1JaaTVLTkxUZFJ3dTJVYUE5UWZYeWhmWDV4OFFGTnZGeFctRmU4Q01JOGN0NG1tWlRsTjNYYVZiRVR1TUVwYno3UU02bThPNGwyTzFTcHRBZTRod3VvYWg3ZTh5VzJs?oc=5)
+
+---
+
+### [Carmen Barbieri fue internada nuevamente en el Sanatorio Zabala por recaída de infección urinaria - Diario Vox](https://news.google.com/rss/articles/CBMizAFBVV95cUxPdTFDOGhUSUNtWHpQLWh4YWJnaWlIVExPSlFVN1B3d0w0VGlaRVZucFZTNndvbzhOWkFET01WcmcyS0FQdXRudzRDWUVOMUZTemFQTDdXLXE4Q2N1ckxpUlpzb1dLU09RaUhYWUcybndtY3MxMGpTS0F1WjkyZkFEMFdPV3U4TjJNTjlocnA3SGhzNWNQSjNZVEo0cDU2OUVkN3ZHZG5jMGFsMUZ5c25vclNfSG85c2F1cDVfWXdXQWw2alRxSkFkbXd5VVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">infección urinaria</span>
+
+<span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [Diario Vox](https://news.google.com/rss/articles/CBMizAFBVV95cUxPdTFDOGhUSUNtWHpQLWh4YWJnaWlIVExPSlFVN1B3d0w0VGlaRVZucFZTNndvbzhOWkFET01WcmcyS0FQdXRudzRDWUVOMUZTemFQTDdXLXE4Q2N1ckxpUlpzb1dLU09RaUhYWUcybndtY3MxMGpTS0F1WjkyZkFEMFdPV3U4TjJNTjlocnA3SGhzNWNQSjNZVEo0cDU2OUVkN3ZHZG5jMGFsMUZ5c25vclNfSG85c2F1cDVfWXdXQWw2alRxSkFkbXd5VVE?oc=5)
+
+---
+
+### [Infecciones urinarias: los síntomas persistentes que pueden pasar inadvertidos en los estudios convencionales](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUFVld19VYjZUaGRsbGpkRDRvTUZRVU9yWkhROF9TM2Z1U3ZfZkZFZFE0eUxkM0Fza2VscUtlS0xOZTQ1eDB4ajFmSHVUdXNycFZQVmhFa1dFaVVqakVhaFpHTnVvdV81ZGc4bUlmbVZ6NXVaUUg2VmhQWm81dEotczlDWml3Q1VwcHU1aDNuTGN2QkwyNHhadmJWSmV5bWpJaVZkbUZlNkNLeU5KdjllRndxRkl6VDNsNFV6WkRqcjF3WC1wZjJnbUw0NWVwUmtNRW5kYnRLLTJqYVNObGhLX05YaWjSAf8BQVVfeXFMTWJNVERFZjJveWtDNThiSG54UGtrTTQ3QWpqVkRnYzhvX0cwYkd3SXpKci1nZmgyd1ZRSTFLWXRtYXpyVF9iT29DMms2Q0o1TDZWSDhZbjNxVHFhcUNHWnlSS1dwNVJPRktCMVRlSzdRWVJ0MWozWHlHdUJjbmdua0Vka0xJcUR1RXI4QThWWGQ3UlQxWTRIa013Nmo4bks5ekhXUEMzYnF6dEFoZURXRjBoajE0QVhpMXRUbmNVbnRiYTlXM2lMcm0xekc2SzVfMGl4R2dsOFJaMU1tMlh2aFB3OWVydERkeHg2VExMV2FFS2Y0WGVPcHR4TUJCSGMw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">infecciones urinarias</span>
+
+<span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUFVld19VYjZUaGRsbGpkRDRvTUZRVU9yWkhROF9TM2Z1U3ZfZkZFZFE0eUxkM0Fza2VscUtlS0xOZTQ1eDB4ajFmSHVUdXNycFZQVmhFa1dFaVVqakVhaFpHTnVvdV81ZGc4bUlmbVZ6NXVaUUg2VmhQWm81dEotczlDWml3Q1VwcHU1aDNuTGN2QkwyNHhadmJWSmV5bWpJaVZkbUZlNkNLeU5KdjllRndxRkl6VDNsNFV6WkRqcjF3WC1wZjJnbUw0NWVwUmtNRW5kYnRLLTJqYVNObGhLX05YaWjSAf8BQVVfeXFMTWJNVERFZjJveWtDNThiSG54UGtrTTQ3QWpqVkRnYzhvX0cwYkd3SXpKci1nZmgyd1ZRSTFLWXRtYXpyVF9iT29DMms2Q0o1TDZWSDhZbjNxVHFhcUNHWnlSS1dwNVJPRktCMVRlSzdRWVJ0MWozWHlHdUJjbmdua0Vka0xJcUR1RXI4QThWWGQ3UlQxWTRIa013Nmo4bks5ekhXUEMzYnF6dEFoZURXRjBoajE0QVhpMXRUbmNVbnRiYTlXM2lMcm0xekc2SzVfMGl4R2dsOFJaMU1tMlh2aFB3OWVydERkeHg2VExMV2FFS2Y0WGVPcHR4TUJCSGMw?oc=5)
+
+---
+
+### [China aprueba VABOREM para infecciones urinarias; CRMD espera 5 millones de euros - Investing.com España](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMExOUHlLZG5zeGwwSWxkM1ZQZExKQTNQdDJBTk9Sak55Z18tSTFPRFNFODhFVnlIeHMwNS01MF9tcWFPb3NkaDc5MC1Bd1VGUk1QaDVKd1BwVVp2Z21RdHRXUjdLLVUtaV9OTkFWUjlWNFJsOUNVc2NsU2JaX0NXZ2taMy0xMFdjNk5uamFhcnVsTDlYdy1Gek9ENDBYbXNKRWtmVUtPXzN6NThyeW9kUXpxaXR3QklHMzItZFJuTmFPak1EVFR5aWNYSmg0US1FeXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">infecciones urinarias</span>
+
+<span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMExOUHlLZG5zeGwwSWxkM1ZQZExKQTNQdDJBTk9Sak55Z18tSTFPRFNFODhFVnlIeHMwNS01MF9tcWFPb3NkaDc5MC1Bd1VGUk1QaDVKd1BwVVp2Z21RdHRXUjdLLVUtaV9OTkFWUjlWNFJsOUNVc2NsU2JaX0NXZ2taMy0xMFdjNk5uamFhcnVsTDlYdy1Gek9ENDBYbXNKRWtmVUtPXzN6NThyeW9kUXpxaXR3QklHMzItZFJuTmFPak1EVFR5aWNYSmg0US1FeXc?oc=5)
+
+---
 
 ### [EMA recomienda Yorlivi para colangitis esclerosante primaria de gran conducto](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
 

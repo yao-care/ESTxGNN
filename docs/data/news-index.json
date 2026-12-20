@@ -1,7 +1,42 @@
 {
-  "generated": "2026-12-20T01:15:50.927160+00:00",
-  "count": 1067,
+  "generated": "2026-12-20T06:38:52.485197+00:00",
+  "count": 1102,
   "news": [
+    {
+      "id": "1a00dead985e",
+      "title": "Indemnizan a un paciente en Ferrol con 200.000 euros tras sufrir un ictus y no ser atendido a tiempo - La Voz de Galicia",
+      "published": "2026-12-20T04:13:28+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN1J3RzhPVVRwbEFNTUYtYlluT3U0WDNURGw5UWxvVXU0REsxeWZDMHk2bmRkUktmSlBmQVVtRDY2ajg1dkhOVFRXTkxEWUFVZUUzRzI0T0FEdUZ3d0E4RVp6d2pvcVJ2eTdqWE54dS1DdWZuV2h3SzBGclRoTnRndDd5U3hFNFl6b0ZTOGgxaWdOLUZ1NUloX3RFMHVLbVJPSDkxOW9uU3lLU09rcFJoTWNMVEctOUltRTF4YjJOTFpTWFR1RkdqRW4tdWh1a1ZXSlA5a0dubzBwYUxwVzBr0gH7AUFVX3lxTE5wd3o2R3p4ejAzaWV5N2c3dDNIZk05SGtpMEE3aHRNUWtzb2pHbDhHVVpCcmlOdHYwMVFPbDJuWXlPTVdhZ3p3MmtROUxjTzJPTDFfV2hfTjV3eDVFQ01md000a3dfZUNzR2NjejdpLVdyOHppQW5DclowY0FKemxZNVFGMHZucjFTemYtdXVSUlRCV0EyWUprUkxYaFR6Ql9pYkVuek9JNlNfNWh1RHhadWpWSEo3TnBId0dhQVJVTTZsei1PUkZpWnFGaHhGWHBhYTBFVWlPYjBEaHAySlpuaDJmRWMxbU1hVW9BVy1KV1hJckd0ZUZhYXhz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9eaae51dfa59",
       "title": "La Candelaria investiga el impacto del Ozempic más allá del control de la diabetes - Diario de Avisos",
@@ -22,6 +57,360 @@
       ]
     },
     {
+      "id": "f147062b05f6",
+      "title": "Niño de 10 años salva a su madre al detectar señales de ictus - Dosya Haber",
+      "published": "2026-12-19T21:47:17+00:00",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUp3MXREN2wyeW9zU2c3TE5QSWFuaF9YLWRaZlBvNHJqd3p1V2NQSEFkOXdrZ3dlMTQxanY1ZjM4UEZQNHlkT0p3cUtqbjdCQzU1R3Q3OHhDejRMQU9HZk1sdXg2czV0QksxWkx1QnZpNW8wRnhQaG92SFVnUUtKei0tN0dxa0FJSHV3ekdsWHNoOTI3cVE1TGdDWnQ4OWxOUXVLbGY2UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4489d442552",
+      "title": "La gripe multiplica el riesgo de desencadenar un infarto o un ictus: solo ocho de cada 10 españoles son conscientes - Cadena SER",
+      "published": "2026-12-19T17:06:12+00:00",
+      "sources": [
+        {
+          "name": "Cadena SER",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRlZrckpSbkI1alpZTndnOExKTXYtZ09tWENEVlN3UW5wMjdvRUxrRVJtRDhhQVh3OFlLQThJNEhqVUtwcTZhaDR5N1NGcmc3M1NZQ0JlYkN6VzMyUTEtSjg5ckFoa3pCdE5laE51MUlSUnh2eG9pT0tYUVI3cnJnX1UwUTA1WG95RHRVeVVxNU9JWjI4MTkxNUE2WHoxM2tUYW81TXdEQzhzWVZHUzVVOGE2b0pVUTYydG5HcEdPdTJoWUhUd0preUNuaGp3S2xraElwRDlueHFKekRPWUE2cVZ4RUlnTzRYVy1qaVJiOWJuTlQ4aURyN3NfZjXSAZACQVVfeXFMTTBOYlFDNVpLTGM1V0NFRUZvYUJIcTVHSE5KS3k1VU5VM0c2R0JRRElKaVlWQjFIc1o0aWhpRVlsVzFwVXRKS0dqYVplWjgtcE5XdHUyeFF2YlViVE1BNXdQTzk0VkFSZFlwei1qaVZFeC1aWjNwbEhuckFmVHBQcFdlR09SSmVFa1JSakw4c2ZKMHZGSkcwVTdLTWRfeWNZOVIxeFVEeHhkWl9wcXgyZ04ydjJUS2NIMHBfSEFqbEFKbDRHV09BV3dlbFEzTHpjSmd0TngtQUo2NHhjOEp6bzFoejRDUFIzNE5jcThodFpSUjh6a1VDY3VQMTdBYlM1TWhDTGZuWTA4VDM5dEZLdUI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "683c06c68f64",
+      "title": "Johnson & Johnson Is Up 22.6% in 2026 Despite Milvexian’s Stroke Miss: Take Profits, or Buy More?",
+      "published": "2026-12-19T16:31:41+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT2o4ckFDeHBJMEw4elB2WkxDNlFjaUxjX3l3MDkxb2VPbzZ4bGpuemhIREhTWWpsNlNJazdyLW9lV3dfT2tNVE9MZVVMME9Ncm1qLVUtYnZ6NHFOQ2xIVjM2NG96eS1QeU93QVlCV2RvV0x0SDRLeWozbUVZajloU0M0ZGptNGRvMXJHX2FzcFZHLTNqRWZoUEo5cEpiaExEQmZSS3hVS1BSMG14Y3J3MEhqRm9ObUpKSHY0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abf02ee9ed0e",
+      "title": "La plataforma sanitaria de Sayago resiste ante la lluvia y se concentra para exigir la creación de la unidad de ictus en Zamora - Enfoque Diario de Zamora",
+      "published": "2026-12-19T15:54:02+00:00",
+      "sources": [
+        {
+          "name": "Enfoque Diario de Zamora",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSWRRclV1TFMzZGZkdzRjSzlRU3ljTUdkUi1QX0NlSFJGMlN2Rk5LLVNWWFNPc1RQemJYY1FQWkFBQ0RnMlAwM0lJMGh4ckltejFmRndsb1ROZVlqZWdvT0hKZVhReF9NUnlRRUpmdUxQVjhVRDVTZUxTRF9aU0Fkemp5ODBkUEoyYUFuczZiRUhoZ2hmYTFLb3B4YVdtdzBrdkFnTWhFZllUODlkZWREc3Z4Slg0SWo0Qmp1N2c4NlZ3UklHcWJDeGdacVN6NVNrUkhLMkRMSWNHa1oteVZVazdXMl9LdmJjdXNyYUNERmgtLWwxb25lbQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e002d8389d7f",
+      "title": "Internaron nuevamente a Carmen Barbieri por una infección urinaria alta",
+      "published": "2026-12-19T10:41:08+00:00",
+      "sources": [
+        {
+          "name": "www.examedia.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mRDdxeDVHOHFwR2g5UmwxWTJ0MDI3emJCRFlWbGlYT0ptc0xndlMzNEVPMzc1NEZ5djNzTnBQc1FRQTlLRVFMYVpCV1B5TjB5RHI3QmZIY2ZteWJ6YXc?oc=5"
+        },
+        {
+          "name": "Agencia Noticias Argentinas",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONmpxelRjcS1iVzVURDRsZDcwZTlpSWprU0YwVU5uX2lmOXRGWGpRaHJsSnpPSEdSckFZbmY5UWhNQkVURk5XblVHcjZrbjNtUXYwRDVJaXhucW5LNW02SlJHZmF4ZXB3aW5CQUdySTQwSFpmVHpfWW9ra1dVb1JaU1YzcnRkbGtPOElROWxvTjhqc1lhNFZWenVUc3dDdk1VVGtFMFBxdUdrUFdGWFUwaXQ0b1ZqLVlaeTM1eXFqMjV5aUxnYmdFUkI0OG1lbVhvc1lfWXozV1bSAecBQVVfeXFMTjBEaTVyWHJyS0hqcWZqMzQtRk5ZOXJWSHFQOW9idTY0VGd4bUZpZVV3eTdJd0tKdVlxZ2NBUC0zUEdZMFdrcExGT0MxcHVYRFJrZVlybjZxV1JmOWRXaF95QmxBWDNRRkZ6cjdCejhlck5vNE9IcTN4Smw1TlBTVGszVUgzbUs0a29iM0lqdXNmVWY4Vi0yZ2xqSEtWYXhzUHJZdVhGRzNhMXRCQ1VWZWFqNHl2LXVvX1E5Mzc3OTh2ZHc5R25FRjhFZWR4R1NZcm5vRllKRXk1Yk56ckpBWVFXTVJkdVhF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infección urinaria",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1107a9685853",
+      "title": "El Hospital General Provincial de Thanh Hoa recibe el Premio Diamante de la Organización Mundial del Ictus.",
+      "published": "2026-12-19T14:21:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2JuSkVXQWFKRWM2ckM4SVI2VGFqS1V4akZoNFl4WWtEeEhmekhyV1dxSmtNYVRWVnFYSlBhbTJxckp4SG1lYUZVbmV2OGZneVdES0ZwdDNpNkJWLUFiNUVUNkxKVk5md1dxQVRTbzZCWWV5eHRMQ0FHVFVlcUpvWWY3cklpZ1dSM2pYcXowbDRHSC0wbjl6cEN5Y0RMT0hkdlpzdEJKblZQSEVybXdV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0437d303532a",
+      "title": "Internaron de urgencia a Carmen Barbieri por un cuadro de infección urinaria alta - Radio Rafaela",
+      "published": "2026-12-19T13:14:59+00:00",
+      "sources": [
+        {
+          "name": "Radio Rafaela",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTGdQczFnMVFieHpIaFJBVFNEVUw4aHFCRE5abFBmUkpfY3R5LXQ1QmdtVHprLXlXZXh2bGtJeDRjNmFqLTNDemVWS1VzOWxKR2RKX2F4aU11SHZDYmQ5b25OQ09TTTREVG9TVjV4ckg3elhVbjFhb3Mxc3VpQldPbjNWRFRFb3FjMUNCVFFrU190alUwZ2NOZGtPV2l0SjRDbWFudlp0emh2TlBqZVdRa2M3bVlvX2VsWjZnNXBFaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infección urinaria",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08c99a6e0cbd",
+      "title": "ZUMBig Band dedicó su concierto solidario de Navidad a dar visibilidad a la investigación sobre el ictus - El Diario Vasco",
+      "published": "2026-12-19T12:53:58+00:00",
+      "sources": [
+        {
+          "name": "El Diario Vasco",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0s1Vmp5blFLYklSc3NsMGx3cERmSWJrWEhzTGtZeF9fU0Nob3p1WmFJbmU2NllNaVVKcVJlOFpOMUVMWHpuM09CX3gydGRmTUMxS1p1MEVXMGVJVTZ3NGRoYWY3cWU2dXdvYkxEUjVpZXE1bmdRSlpSOXlZQWFvbDg5aWpNT1prTHZ6RXh5dW1qd2hlMWZFSUtLeGZFX0NrR1BLSXJsS1dWRWEtVl82ZTRSa0R1aFB3dUVHTw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c887c0cccd73",
+      "title": "Internaron otra vez a Carmen Barbieri por infección urinaria - Diario El Norte - San Nicolás",
+      "published": "2026-12-19T12:03:43+00:00",
+      "sources": [
+        {
+          "name": "Diario El Norte - San Nicolás",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRzJpdVdKaEVzSDdhRXVVdUdJSU81WUhENzlKZ3ZoSTAySkpPWkc3OEg5MUV1djItS0hHME04V01lLVBIOUhWQUJzMEwxUjBTWDVkQ3RXSzB5N0RPcVNrUmhnekxWVUQtdkZVR1Y4eUMxM24wRkxSYlJyZlBqVW4wVVJwV19ZZ0JWQlJOaERxNnB4dzVT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infección urinaria",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03d59ae9cacf",
+      "title": "Carmen Barbieri internada por infección urinaria en Buenos Aires - Novedades del Sur",
+      "published": "2026-12-19T12:02:00+00:00",
+      "sources": [
+        {
+          "name": "Novedades del Sur",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlpOeGRFYzJYMUhkdWIzUG5rcERqbEhmREhlV2xYUzNXRlU3QXczS2F3bmlrQ0RUSEV1OXlnLXR6U0dIWV9fNzVDMkdNV01VQzVJSERNaHJTN2p1UGpINkwyUjBmRWYwTnU3ZWl5d2RvLXREQkxDY2JvMEpTNXlhdllSOE0xRlZwcHdpT0g2SE9ub29xNHlqTDZqUWw2dHBhV0hZVGNEczBKUjJQdXV4SNIBqAFBVV95cUxPc282WEU2akItbE1qR2VUTFZwVURzZnVQdnE3SWw3UzdaUDdiMlpJRTk5TnEtVkJMaXJMRXpZQURraG9kWW03RTBDeGVyR3N0Z0c2b0dJalNsX2V0TEQ0OFZodnlUQS1SS0hFaVZOd25Qcm4yWTFVdkxYdV9WclFoUmJGeUhaZ2FQYkpXbHEwN19RMXRibV9OeTEwN3hCX3pIYWtmQ1pXYUs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infección urinaria",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "b09ff4e3e370",
       "title": "Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión - Redacción Médica",
       "published": "2026-12-19T11:43:18+00:00",
@@ -36,6 +425,1674 @@
           "type": "indication",
           "name": "hypertension",
           "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "39bfe76c987e",
+      "title": "Carmen Barbieri es Internada Nuevamente por Infección Urinaria - Radio El Condor",
+      "published": "2026-12-19T11:22:58+00:00",
+      "sources": [
+        {
+          "name": "Radio El Condor",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUzFlOEFxQzhINy1POW5YM2VZU1A3RWJ5ZE5OaEZhdS1lSTJLdjhveUpZaFJadFBsZGx0ZVBDR2hDazVpdjBoRzV4cXNqMFA4TmhIYmRlc0RvR3VHTXhzSHlTdDBTVUwwMldVdGpqdUF0Z2R6bURMclFGdlpaaTRVemtRUDR5WXVJemxKSG1hdmgzU2RfMFEyNGJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infección urinaria",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a41efe30330",
+      "title": "Carmen Barbieri fue internada nuevamente por una infección urinaria, pero se encuentra estable - Cadena 3 Argentina",
+      "published": "2026-12-19T11:15:53+00:00",
+      "sources": [
+        {
+          "name": "Cadena 3 Argentina",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRzhSMTM1eGRPa3hodGNuUlhscl9uT09MYW55UVdIOGxYTE00UGM3Yk9LWDhtWFh1YUQtUm9rcENPNE83YW0tQndtbzI3NC1sWlFpR3dibTFJNEZmQVJwckNfOGNRbVJNSl9aN0ZYX1lDdVF5clRTRDEwNkFCSGhrUk5NRTdsY2lGUkVUQ1ROcE1GbnJLNS1SbkxrVE41ck1ESXl2eXRSWS12RzRHM3dMS0NSNFpOWGhmRkVXWDR3UU83c3hXYThnRkJIUWJ1TmY0Y2VsWnlNWkV5ci1DZGfSAeMBQVVfeXFMT2FyNWJLTi1Zc18yMmtoLWw3LUN4cmxOYjJPTllma1BsRmlMRXVZNXNxZ2NGZTg0NFFOVlVmb0t4MkZVZU9UMFRXZ1h1WFd2Q2tzQlo5YU43ZVdxbkNiSXpJTF84V0IwUjZmWXptM083Z2lmZFNrbVE4dkhTeDFzZmtWRW5zcG4xbUVmdWRDUEtUeENQLUFoazgzSHR2YWFWZnN0M2NNc2NrWUNXMks0TkZiSzd6TklLWGlaUkpCSzIwOElqcWlWWmZZRVFGS3lWelppbW5zZWNQRmZtbjVGREtfeXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infección urinaria",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef9211206a07",
+      "title": "Sin seguimiento de tratamiento, 40.9% de pacientes con hepatitis C en Juárez - El Heraldo de Juárez - El Sol de México",
+      "published": "2026-12-19T11:06:06+00:00",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT0dIUkZKMXBXcmNtRC1NdGpYLUNWWklhUlZrOFllY1NES1U5OVFVSHQ0Rlg1QVIyRGFCTGg2aWUtd1REeGlpUWRLWVIzYVV6YU1PeDUtNVFvVkp6dDBFTC1VRERGZXpqVTBoQUtsTG40djJPXzE2S29oQmhOX0NMLUVVWlFpYkZTa2ZiT2NMYy1jOGZCNXU1WkowLXhMcmxWLWtUQ241ZlJJV0Nmci05enRveGhGaDZ6eVVCdWdJOVFERDhHZ09raXExV0YwWmZmcVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1770dd30a2ca",
+      "title": "¿Está el fracaso del ensayo clínico sobre el ictus alterando el perfil de inversión de Bristol Myers Squibb (BMY)? - Simply Wall St",
+      "published": "2026-12-19T10:12:49+00:00",
+      "sources": [
+        {
+          "name": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQmRhZDNCd2dDNHFob2trRHdVREJGakxsN1dpSmFVNGFxcjlmN2Zvb0JWMjJTdTdoMUlSZWJHbEczQTdQR3BoUVc0d2RPVHowRE9IcWEtMnV2OGpES01YSXZVeFJ1MlNocWNySmNFc2Y5NUMxbktWWm1pd1pVdkpjV1FsNVRIU1h5cGUzQmZ0amJqdTZxVU1FWGJXLW04cG15aU03d1Q2UVVqWGRfNmQwYjBFTnZsVWN1Y1BHd3FsU1lTcWlPMXV1RW5SUlZnTlFOY2VsQ3Ntb1ZXWXMtZ1ZVRjdMQjlVWE000gHuAUFVX3lxTE1UczhudVFRXzlBMGRxVzR3OUluYXMwWHhUVDlPM1NCSTRoRlFJQ0FDaktFd2FlQnRGVTBxbjBVQ1BTbnp6TTY1ZnM4bDFXSmhDQ0FMV2RscnVWN1RXN3hLeDg3RHhESDJTOFpUVWJ5dW9mSDhXYWlyTG9BQnJMZE9icFhVRXNHSlVPT3I0TmhYYWFjZlFWZ082UGx1X2Y1TTQ2RWRhMS1sSVdscWJ4My04dG9aRjJDeFpQanFYOEM0VnBjazF6c21lOHdQN1hJbzB5Wkg3YmFGZkFuR2RQajIybDZVN2QtcTJ4UHN4TVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f4ba7b13ea1",
+      "title": "Muchas personas necesitan trasplantes de hígado porque subestiman los riesgos de la hepatitis B.",
+      "published": "2026-12-19T08:41:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "dasabuvir",
+              "name": "Dasabuvir",
+              "url": "/drugs/dasabuvir/"
+            },
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e34513f3864c",
+      "title": "Integración del manejo y tratamiento de la hepatitis B y C en la atención primaria de salud: De los proyectos piloto a la ampliación a gran escala.",
+      "published": "2026-12-19T05:05:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnk5LUY3UnhLRk9tUWZ3aWVsc2dhb1RVMl9pNW5UOVVGQkxkQlhPYkFneFZEcENzRmlObXZGS2k0amNLaUNEMzV5bUs2djVHYnVDN1FBMEtnOVFkdUtJUXBydjFVdnBzZ0RleG5EUmVRMmdnOTNXVU45MkdZZzFRWnU1cEpJMkRnZVQ1eHI3OVR5ODZIRWdhOHk2elp0UVRhd0Y2c2FZMng1NWNOTVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "dasabuvir",
+              "name": "Dasabuvir",
+              "url": "/drugs/dasabuvir/"
+            },
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b033d5840a36",
+      "title": "Puebla refuerza detección y prevención del VIH y hepatitis C",
+      "published": "2026-12-19T02:39:29+00:00",
+      "sources": [
+        {
+          "name": "Tribunanoticias",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWi05TGg1dVYzLWlDaXk4Z2xTSnA3OV94eXlZNE81eVU0a082RS1IVGQxRXVMckFTUm5Pa1hOeEtTQldrb295cW5JcmFWbVRuaGs2SW1GZ0tpNWJCOUsyU1dUZndDRXk5UkJzd21yRFJVWGZiQUszR2F5RzJSVV9HNVgwbC1nalhyR1hUUHN2UWxmUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "170391eb87b2",
+      "title": "Infecciones urinarias crónicas: por qué pueden persistir durante meses aunque los análisis no detecten bacterias - Maya Comunicación",
+      "published": "2026-12-18T22:30:37+00:00",
+      "sources": [
+        {
+          "name": "Maya Comunicación",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTkNnNzRYNWNtVFhheTVhOHlhcHdXNHJ4QTd3ZFJEbVNjNFR4cWVVUDZJRlFQYlZERUN6RWdlS1dPYU90VXl3MjUxSnpic1dvejBweFBJYTQwZmxBWk96WjM1Q01kZlpGQ2p4d0s5Zlp5R1VUeDVmcEwtY0pQa1JaaTVLTkxUZFJ3dTJVYUE5UWZYeWhmWDV4OFFGTnZGeFctRmU4Q01JOGN0NG1tWlRsTjNYYVZiRVR1TUVwYno3UU02bThPNGwyTzFTcHRBZTRod3VvYWg3ZTh5VzJs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infecciones urinarias",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f923e7c28c5c",
+      "title": "Galardón para el Chuac por un decálogo sobre la eliminación de la hepatitis C - La Voz de Galicia",
+      "published": "2026-12-18T21:46:37+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFZrVzJUblNpSVhwdW5ZbzM5c2VyaGVQV3hKVTE2aDZhQnc3MHFSM0pXUUxPX1RCMFIwNXhVZ3VGdEc2U2FhVmRvb1ViVUZqa3NiSVdQcHR6dV9ST210a2UyaTh0dGtTZTdLSGx0REVHeGVSMTVFWGNieFBCY1VYaUNPSllvTFJfRHluenNFUE8xU2xHcW1kOWNhQzVrencxSThWdVNzRElyM0E2RnR6S3pjaXVNbTZpbnZ6OEh1Q2NxLU1PTTNBZVRsR1Q2UFNt0gHsAUFVX3lxTE9JQnFZM243R0dlUkNfSXo4Q3RsSTdhQl9MMDNGZW4yMWU4NEhRaFBCNHdtV3lyS0ptR3RsT3ZSSGp2cTFXLWxGck5rbUtHdHFIVHJ0LVd1V0VqZWhyRHdfMUlnaGVzT0lwVlNLc2VxOTdpdEQ4YVZ4SEZUUWV1UmpPb2Y4d0FZZXFHSXowc3RNV0tPRGNYWDdXU29kN1hvNGlfZmZvWnE4R0tUVklESjJySElycjNrcXp3WmxZeTY2YmxnbTQ5YWlMZEQ2YXFmdmRLVUNSY2hzQzAzS1hEaXM2Wm1pd1JXcDh4TWh4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a1a4b9dd99c",
+      "title": "Carmen Barbieri fue internada nuevamente en el Sanatorio Zabala por recaída de infección urinaria - Diario Vox",
+      "published": "2026-12-18T20:08:18+00:00",
+      "sources": [
+        {
+          "name": "Diario Vox",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdTFDOGhUSUNtWHpQLWh4YWJnaWlIVExPSlFVN1B3d0w0VGlaRVZucFZTNndvbzhOWkFET01WcmcyS0FQdXRudzRDWUVOMUZTemFQTDdXLXE4Q2N1ckxpUlpzb1dLU09RaUhYWUcybndtY3MxMGpTS0F1WjkyZkFEMFdPV3U4TjJNTjlocnA3SGhzNWNQSjNZVEo0cDU2OUVkN3ZHZG5jMGFsMUZ5c25vclNfSG85c2F1cDVfWXdXQWw2alRxSkFkbXd5VVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infección urinaria",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92cf22968a48",
+      "title": "El Hospital de A Coruña recibe el certificado de excelencia por su labor para la eliminación de la hepatitis C - La Opinión A Coruña",
+      "published": "2026-12-18T17:27:26+00:00",
+      "sources": [
+        {
+          "name": "La Opinión A Coruña",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHA3N05INVBxVFJ2VXdzMVJfUGQwb0otNXctSXFzV3BFdElHdUFWQWhYS3RzRVJ6MWF2dW9qenJMTU1DNzEyVkRqOWdNRDFyM181Ymd4dkxQUHpudFdWbGI3VmotNHpxR3p6OFVuc2FSWU0yOUxmQXhGeXV2MVM1M2E3c0pQTXV1QWxLS1BnaDA3R1dBSFViaDZyUlh4bXRHLURiN0g4azBMLU4zRFHSAbMBQVVfeXFMUE1VYmhlNHZNWnEzNUpkRjV6SDZLZnp1SmhkOVZ4MlZlQnBMVDVJVXJNLVRMUlRIaERPNWlMZ25zT2hyLWJUZkpXREM1ZkxJekE4UVlFbElYS01XUmp3SldFNHY4OEZhTDZGbjdGMWh2X2w4UXl1TUkyd1RwR0VXMFRlUHpOMUNFUThNMGRuSG9Kd1o5N1MxQlo0Mlg0YmRMc0dudjdoc2l3VlF4NXI1SURDak0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a39c9ba8fc33",
+      "title": "Secretaría de Salud refuerza estrategia para prevenir VIH y hepatitis C - Hoja de Ruta Digital",
+      "published": "2026-12-18T17:21:27+00:00",
+      "sources": [
+        {
+          "name": "Hoja de Ruta Digital",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Y5ZWVDSVVQZ2VFSmNfUEM4dWlvT1U4RF9pLUthVS1QYTRENkJXZm9CRXRfVmVzdjBVN0tSQ1N3cGlqYnhSX2ctUHRrOFFaUzdGdTQ0OWFKWEFwYXM3YmgwcjFBQkx0YllzQXJUSUhhWEIyNW9Bb3diQmdrS2dManJUbWhnd1ZrYVFYWGQ4VUlFUmw5dHJrTUF2b1pqVlVtNkkw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7eb98be55370",
+      "title": "El Complejo Hospitalario de A Coruña logra la certificación de excelencia por su labor para eliminar la hepatitis C - Cadena SER",
+      "published": "2026-12-18T16:24:02+00:00",
+      "sources": [
+        {
+          "name": "Cadena SER",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeDRpdzdOdnl4bnktQnh5bjgwVkVEYXFOWE9NRUZ4VlFFOTRmTkhiLU5GdHRvZkJjUDdRakZxaVRKdGZiNGx4NFJpU3M2dWpXaEQ4VU40c3VHRXN5dzQyX3JPcjZrSW5LZTU3X2JlUkw4T1FvX1N3aXJnZUx4cDhOQTlPU3llYUdldWM0dFIxeWdpVmZmeFEwelRoR2wxRWloVklYV3EyMXpjTzJvM1htRUlQUmRuT3ZMa2tIOE1Ra2huQ3NqUHZCVm1IS3lZTUNTOUxDLVlTTVVJVGp0ZzJIZEFrV2RURGN1SjduVk5HVWhSUTRRSENpZGphTXVoOFXSAZMCQVVfeXFMUFdSb2RxVTJWczM2YmNUZ0RMMG03YUNQcHNHdmdCa2U4cllhdUFndVpBQmRfQ1Q0dEpCMzdkWkJXM0ZFZnNGLXdZM0hfMjZnaXU2TkROSXItNVhmVnMwTjJkVGU2T1JKSWNnamZuQ2xKWjRLZFpPeGJfZHlUYlVJeXBOMFE0VUNRbDFqeXktU1VFS255T1A5aGhqTWVoSEZVbFhlSnVkSlNLaUt6SnhDdDNhVVFpLWM0YnZxS0lUWUppbTZuQm9zZ1lzMndpV2tHNU53WFA5NkMwMUhqSEkxMmhFWnZuaUxUT1hxMi1hRDI5N3REdVB0eG5KY0hqT044RUprdFRlY0FxQmpaSjBMTEFNZW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d2642bfba22",
+      "title": "El Chuac logra la certificación de excelencia por su trabajo para eliminar la hepatitis C - Diario de Santiago",
+      "published": "2026-12-18T15:47:53+00:00",
+      "sources": [
+        {
+          "name": "Diario de Santiago",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQmpLVDVOWGc4Zl9McVZjbGxScUFXZUFQbGViQlBRZXFhd2pzRDV0a3NSS19keGtfd2dxMlZjMmNBNFZRTlZ0a2xMZS16Vy1fN3hjTS0zRGZSWnFzTmlQZjlsY1ZlNkhFemxxa0tENDhRUUNkVjNMd1VGWmRTS0RRb2hhS0IyTWZZVDZKQzU3Q3pacXJSUXJHbFdpVThOZl9oMUYxQWhzY3B5Q0owWVcycm1QV0F1Q1Vyak5haWlQclNENkVrdFV6V2x3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef6ce6e79b52",
+      "title": "El CHUAC de A Coruña recibe el certificado de excelencia por su trabajo para eliminar la hepatitis C - El Español",
+      "published": "2026-12-18T14:57:35+00:00",
+      "sources": [
+        {
+          "name": "El Español",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaG14WFB5a29EaFUyc3NlZmM1ZWxGX0cxc0hsWDRWZlhfek1UUFNxRXhqVk1BY1NtTGpKUGYwYVd2YU1EN2QxbFB6TG9pUXB5UlktZ0FtZ2VvTzNVUDJJcmRRT282T3hISl9qZ1V2TGxJZy12cVdYcTJwNGpkQ3hMb1pwQ2VZd1BzX21OSTZBVzBJZG9TM0ZZaUMwNFFPTm00Ty1XLU5aR21IRkhxZTB6cjNVWXBlMjdkZFRUR1k3Q1lNaTRUUTROUlgyLW1BQ3hyS1BJZVpPbm51Y3JqYkhLcNIB5gFBVV95cUxQSEVQLVpuVjJLUFdjYlBoN0tkaGxFQlRfSmlISXBPc1JvQ3JPMDhjOUdsamVveEZvc1JFM1dUUm56cHpsQkdzUkszR2U3cng3YzVXZTE1VXJxZEJhWFNNNlJ5Qk5ITFpWTEREeElyeVRMQWJ1NkdpUmY3eXNIbm1zRC1iVEV2TnhycUpxbmRoTEhpaEZNMmNWdjM4LW0tUWhhcEw3SGo4bnlfQTF5MktMLVN5RG1ETk4yakpRQU55UHVpakgxV1pCN3M5b09oZldQV2xrRE0tVkZuZ0NER2FvYXZfV1lmUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8c211097266",
+      "title": "El convenio de Pafcan en Canarias asume las metas del Plan de Salud de 2026-2031",
+      "published": "2026-12-18T14:13:38+00:00",
+      "sources": [
+        {
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV8yU25CYUphYVBnSUZkUFNKMXN0R0c0MUZQdGx4LVJucXpMcm5waFFfOEREcXRVcnRKTUYwdjZhQk1IbHEtRzlDeHFZdlplY1RxOXZDbEN1NVg5WUhTOFNiUHN4NG9RcGdkWE9KbHMyWGRKYlp4cm01cF83YjhjaGVXb1NXVnhwUDlnRDc1ajRFZzQzRk1DQVVaN0I2Q0xHY3Z0bm1pa2RYdE40eURHRkxtY1lBUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a095f3a9229f",
+      "title": "Sanidad alerta de desabastecimiento de uno de los medicamentos más utilizados contra la hipertensión - 20 Minutos",
+      "published": "2026-12-18T09:22:44+00:00",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3f9ccf49a379",
+      "title": "Prevenir un infarto o un ictus: lo que dice la guía americana de 2026",
+      "published": "2026-12-18T02:24:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c146cae1a1b",
+      "title": "El jefe de oncología del Hospital Bach Mai describe los grupos de personas que necesitan someterse a pruebas de detección de cáncer de hígado.",
+      "published": "2026-12-18T02:08:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJyS015TEJ1aW9OSDZnNDRmSDgyVnUxWFFCOUtXeUVOaG5vaGFUNTB4Z21UWDB0Tl9RbXZLdkxEdndiUFNyaDJzWFBKOWpfMXVpbEJnd2NrMkpwcXY4clM5X3QzVEtNeVdpZllWR2R4THlxdV9FRjFmbHpTUjg4NDNqR0xBbjZSVnpMU05QTkRxMWNKdWJLSGd5Wl9qTjdPdkxUTVlRRlZXOE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20fde2bce0c2",
+      "title": "El cáncer de hígado puede desarrollarse incluso sin cirrosis; no se confíe si es portador del virus de la hepatitis B.",
+      "published": "2026-12-18T00:49:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "dasabuvir",
+              "name": "Dasabuvir",
+              "url": "/drugs/dasabuvir/"
+            },
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebee759b96e6",
+      "title": "Oficial y confirmado: Sanidad Sanidad alerta de 6 meses de desabastecimiento para uno de los tratamientos más utilizados en hipertensión - El Economista",
+      "published": "2026-12-17T20:51:45+00:00",
+      "sources": [
+        {
+          "name": "El Economista",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPaC1zbUJJVndQTmhPcXFCUUI1RE5fbXVfejlveVFUZTJlUEFKSzFzQTUzR0VlSW56LXJoNHFmTXoyZk5WU2pxLV9xVUVvUGFsa3hjU1BRTmVEeVFOSUJwLXZoMXJKLWhFZkNSODJjYVc5cGd4MmJGNWw1T1RsckZCVXZKTHZaYkpiTC1HUlczUnNqNGZOYVhlRjBmSjN0aVRQczgxNjJZZmtJaWZOMEZud0p4eHVubWhrTkNXUFBORFRwZC1kMjhOMDZRWklKMTZMUF8wc20ydTJNOEdMQ0NuS2FDUUo0bm55ZDFkSnE5Ulcwckk3SHRabTh5RGhWTGlyaUpVQmh5MGFjb2dEVnZVVmQxeHFpNGRicC1tbHg4SWk4S1A0SElrNjdrSnBhY3lfVmtiajAzeEdpTS1vcjBoVVBHSXRfZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d5c9c3ff5aee",
+      "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”",
+      "published": "2026-12-17T13:56:47+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "brotizolam",
+              "name": "Brotizolam",
+              "url": "/drugs/brotizolam/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b2913ea777a",
+      "title": "Infecciones urinarias: los síntomas persistentes que pueden pasar inadvertidos en los estudios convencionales",
+      "published": "2026-12-17T11:28:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUFVld19VYjZUaGRsbGpkRDRvTUZRVU9yWkhROF9TM2Z1U3ZfZkZFZFE0eUxkM0Fza2VscUtlS0xOZTQ1eDB4ajFmSHVUdXNycFZQVmhFa1dFaVVqakVhaFpHTnVvdV81ZGc4bUlmbVZ6NXVaUUg2VmhQWm81dEotczlDWml3Q1VwcHU1aDNuTGN2QkwyNHhadmJWSmV5bWpJaVZkbUZlNkNLeU5KdjllRndxRkl6VDNsNFV6WkRqcjF3WC1wZjJnbUw0NWVwUmtNRW5kYnRLLTJqYVNObGhLX05YaWjSAf8BQVVfeXFMTWJNVERFZjJveWtDNThiSG54UGtrTTQ3QWpqVkRnYzhvX0cwYkd3SXpKci1nZmgyd1ZRSTFLWXRtYXpyVF9iT29DMms2Q0o1TDZWSDhZbjNxVHFhcUNHWnlSS1dwNVJPRktCMVRlSzdRWVJ0MWozWHlHdUJjbmdua0Vka0xJcUR1RXI4QThWWGQ3UlQxWTRIa013Nmo4bks5ekhXUEMzYnF6dEFoZURXRjBoajE0QVhpMXRUbmNVbnRiYTlXM2lMcm0xekc2SzVfMGl4R2dsOFJaMU1tMlh2aFB3OWVydERkeHg2VExMV2FFS2Y0WGVPcHR4TUJCSGMw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infecciones urinarias",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b27bc379781d",
+      "title": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial - 20 Minutos",
+      "published": "2026-12-17T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODkxSS1wbGV6Mzh1bWhlZnFIclRmRl9UdXA0Q3FLbWNhTXFLLTZZcHd2enV6YkdBSE5Kd0k2b3BfSkU0VktvcGhfOGpJYlhSaEJhaEMxWXN2X2ZfNVhyMzlMOFpadTA5cWR5MXVlemtCMFFSZFRpTTh2Zng1NHBKelF5UkIxSVExWnJOS01mX0ZScjhCd2lwdjkySTNEajhhVVl6cVVCRVJHRnAxYnRTU1lVOFM5RFo1aFdJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
+    {
+      "id": "2ba198d6493b",
+      "title": "Guerrero registra 117 casos de hepatitis A y 17 de hepatitis B hasta la semana epidemiológica 46 de 2026 - Azteca Guerrero",
+      "published": "2026-12-16T21:16:51+00:00",
+      "sources": [
+        {
+          "name": "Azteca Guerrero",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2QyWXFPcWQ0TG9mV1ptekxzS1BVbTlqb2pBSjY5elI5aDBYdkpEMTAwRTZNTmk4cl90YkR3ZGhVd25SMWR0WUVDdUt4dm5YdlhCWW1vaUZZcnpPUkFuMkNtd1NRZHo2cXNSOXJGZlE2U3VXdHNObWd1ZGhsMjB5Y2gyQXd5WWIyNWdOelFyZEJ4MXNlTnJFUU9OT3ZYUlNqanNfNkZuQnA2bkpadU1ra0NZWmFCc1BYcVFLUV9GcjNRS09paEFoeDY3QjVLNElCalQwRnVtTk9odGhYWVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "dasabuvir",
+              "name": "Dasabuvir",
+              "url": "/drugs/dasabuvir/"
+            },
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis a virus infection",
+          "keyword": "hepatitis A",
+          "related_drugs": [
+            {
+              "slug": "dasabuvir",
+              "name": "Dasabuvir",
+              "url": "/drugs/dasabuvir/"
+            },
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af7fdd90f066",
+      "title": "Plan de vacunación ganadera contra la hidatidosis - La Capital",
+      "published": "2026-12-16T21:10:00+00:00",
+      "sources": [
+        {
+          "name": "La Capital",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRPX3VrSXZORUJYSHJ2NURIbzVBMV9UM1BQemVWX2RvZGVyODFLcWUtbk1Jd0VqTnNuV1dRdU9WNTgxWGFhYV95aDNMVEZOYkdQR2JzNVhnU1hvNTk5SlZuZU1VX19xS0Z3S0RNY2Y4ak56Smx0V3VIcDRrc1RJOVRlbEtKZEVSV2VjeDh6NDVRM01VdW5LVHZXTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "echinococcus granulosus infectious disease",
+          "keyword": "hidatidosis",
+          "related_drugs": [
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2d694c79032",
+      "title": "Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - Sexualidad - ABC Color",
+      "published": "2026-12-16T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "ABC Color",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "herpetic vulvovaginitis",
+          "keyword": "herpes genital",
+          "related_drugs": [
+            {
+              "slug": "fenticonazole",
+              "name": "Fenticonazole",
+              "url": "/drugs/fenticonazole/"
+            },
+            {
+              "slug": "idoxuridine",
+              "name": "Idoxuridine",
+              "url": "/drugs/idoxuridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3ff6dce4d1f",
+      "title": "Hidatidosis: la vacuna ganadera que Chile prueba y que es clave en Argentina",
+      "published": "2026-12-16T16:40:52+00:00",
+      "sources": [
+        {
+          "name": "Fortuna/Perfil",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEVtYzBqa21MdXlaM0xwNjktdE1zUnE1QWVTYVNIWmcxclptNWsyMUVhaTFwS0RCRUtyN3RMamItQTIxWEx0dUpaNkIyaXlxZjUyQ0FERnRNaXlNRHd6Ql9OVmR0TzY1S1dRTkJvcElsVmpvNE9rU2J1NjF1aWhYX2tXZ0p4SU9EaEtFWWVqVG5PMERuNDYxTHpoSVFLblVrdmY3WDI1RVlpMUQtNHExWnJGZHU3bWFod1RhVFRac1LSAcYBQVVfeXFMTVZEUnNMeUxBR0RIY001RVVidUxiSmotVGlIc0c2dHVNcjdKSlVxODdJaUd2TF9nREdLRkFnZUJUVWFsTTJTa1lfMDBPdjVDX3ZwWDVQMURrbFYxREJQTEo0UEF4UnMzcWM5Ujh5T3pzNGVTVVBMRGtMdEZOSVpYYkNwR0JaN1dNeUxqR1pKT0NNSllKM1UzSk9DWTRPaDZpaGMtLWlqVnYyel8wMFRUMnBsekhUdXhoMFZjVXI2dmxIQ2hNalpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "echinococcus granulosus infectious disease",
+          "keyword": "hidatidosis",
+          "related_drugs": [
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a419785c6c43",
+      "title": "Los pacientes con hipertensión y diabetes en Can Tho serán atendidos en los centros de salud locales.",
+      "published": "2026-12-16T08:46:37+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "579b6c93409b",
+      "title": "Un hombre de 91 años sufrió un shock anafiláctico a causa de la picadura de una abeja.",
+      "published": "2026-12-16T08:46:37+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c10d92a09af",
+      "title": "Hwang Jae-gyun, porcentaje de grasa corporal del 3,9%: asombro por la dieta... \"Me dio hipotensión ortostática\" [Radio Star]",
+      "published": "2026-12-16T04:52:41+00:00",
+      "sources": [
+        {
+          "name": "스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWZpdWx5eGtCRmVxbzd6N2xvTE5KbDQ1cWdWOTdad0ljRVZiREU5ZkJCNGtIZUVNQm5pQlRMZ1VZa0VDaXQyNXBqM0xWeFNtMVFxRFJoT0hUbUdJYlptbVNIY19abkxBcDdGQS1yZ0JsUTJEd3NMVUNZell2RlhITC1hZU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypotensive disorder",
+          "keyword": "hipotensión",
+          "related_drugs": [
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a400aea1e6f0",
+      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
+      "published": "2026-12-16T02:50:25+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a84f6a304e5d",
+      "title": "Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.",
+      "published": "2026-12-15T13:31:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f12cb4cc5c4",
+      "title": "China aprueba VABOREM para infecciones urinarias; CRMD espera 5 millones de euros - Investing.com España",
+      "published": "2026-12-15T13:14:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMExOUHlLZG5zeGwwSWxkM1ZQZExKQTNQdDJBTk9Sak55Z18tSTFPRFNFODhFVnlIeHMwNS01MF9tcWFPb3NkaDc5MC1Bd1VGUk1QaDVKd1BwVVp2Z21RdHRXUjdLLVUtaV9OTkFWUjlWNFJsOUNVc2NsU2JaX0NXZ2taMy0xMFdjNk5uamFhcnVsTDlYdy1Gek9ENDBYbXNKRWtmVUtPXzN6NThyeW9kUXpxaXR3QklHMzItZFJuTmFPak1EVFR5aWNYSmg0US1FeXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infecciones urinarias",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4307f6fb87d2",
+      "title": "Con éxito culmina plan piloto educativo sobre tenencia responsable de mascotas - Radio Las Nieves",
+      "published": "2026-12-15T13:06:03+00:00",
+      "sources": [
+        {
+          "name": "Radio Las Nieves",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS1V5QVVKWnExdFoyZ3NSbnpwVXRHTjBwajltMXM2bldjdE1FTVRENXlpUFlmSWtXY2xEQzRjQ3IyTk9PaWxwMUpRWFZDX1dRYjR1Nl9NWmJWNmxqTFljRmstellHbkRRR3h2eU5JOV93LXE5d3l6T3VyOVpWVm9Ea0hhUWd3NWNMWURrOGZ0TnlkWm8ta2Q3NE9rdWtkWWVMZ1J1SEJHZkVTX3p4akcwX1d5MkJfQdIBvgFBVV95cUxPQ0dyUS1fRzlPTS1ua0ZFUlYxWi0tMnN3a1dzRUx5TlBHUU5oZEJZTjlFY2ZMcThWM0tydnlvdzk0enVnZ1JQdmJaaDNoejk2d2hYXzZHNTU4YUxjNUNjYzNDUWF5MjdXRzdzY2tMYjcxT1JtTkl5UEcwY3JSWWU0ZXU4ODA0UWo3eUhTZ1MzUlVQd0hoUUNabGxvUXJreTlpbHlpbkhVWDE3OHBpSnZia3BwakRWcVlhMUdEYW1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca677e89fd52",
+      "title": "Ultrafiltración periférica en insuficiencia cardiaca congestiva: la elección del anticoagulante es clave",
+      "published": "2026-12-13T23:30:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWlp1NzdENDdYUUN5Nmp1cVozV2V0eEZFRWl3RmtIVXM4RzVURElZYkt6RnRtZmdaRE9jenBmLXNNQ1dUbXBSTWpadWJuVkpuRV9Qb2VHTS0wXzFjWXJtSVQxU295a09COFpaYzZXRUZMbUlkUnFaYTREX1dDYnVoWmN5QnYxcnZ5b3BUMjR2bzduLVlKMHlGN1A2NTRENWtoYk9fNC0zc0c1U3dXREItbkoza0t5WEZKSnUzdmJkTUM4MS05V1UyWEV2eWhrTDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "insuficiencia cardiaca congestiva",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b73f0fbb363",
+      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
+      "published": "2026-12-12T14:51:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
           "related_drugs": []
         }
       ]
@@ -367,61 +2424,6 @@
               "slug": "mitoxantrone",
               "name": "Mitoxantrone",
               "url": "/drugs/mitoxantrone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c8c211097266",
-      "title": "El convenio de Pafcan en Canarias asume las metas del Plan de Salud de 2026-2031",
-      "published": "2026-12-18T14:13:38+00:00",
-      "sources": [
-        {
-          "name": "Diariofarma",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV8yU25CYUphYVBnSUZkUFNKMXN0R0c0MUZQdGx4LVJucXpMcm5waFFfOEREcXRVcnRKTUYwdjZhQk1IbHEtRzlDeHFZdlplY1RxOXZDbEN1NVg5WUhTOFNiUHN4NG9RcGdkWE9KbHMyWGRKYlp4cm01cF83YjhjaGVXb1NXVnhwUDlnRDc1ajRFZzQzRk1DQVVaN0I2Q0xHY3Z0bm1pa2RYdE40eURHRkxtY1lBUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
             }
           ]
         }
@@ -1412,25 +3414,6 @@
       ]
     },
     {
-      "id": "a095f3a9229f",
-      "title": "Sanidad alerta de desabastecimiento de uno de los medicamentos más utilizados contra la hipertensión - 20 Minutos",
-      "published": "2026-12-18T09:22:44+00:00",
-      "sources": [
-        {
-          "name": "20 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "e52481547826",
       "title": "El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS",
       "published": "2026-12-18T09:15:19+00:00",
@@ -1955,41 +3938,6 @@
       ]
     },
     {
-      "id": "3f9ccf49a379",
-      "title": "Prevenir un infarto o un ictus: lo que dice la guía americana de 2026",
-      "published": "2026-12-18T02:24:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9fec3ce94de6",
       "title": "Acciones de Moderna y Merck suben tras avances de vacuna personalizada contra el cáncer de vejiga",
       "published": "2026-12-18T01:55:00+00:00",
@@ -2490,237 +4438,6 @@
               "url": "/drugs/carfilzomib/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "20fde2bce0c2",
-      "title": "El cáncer de hígado puede desarrollarse incluso sin cirrosis; no se confíe si es portador del virus de la hepatitis B.",
-      "published": "2026-12-18T00:49:29+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzBsN3pqbmhEenJxc0djakdKMThHUDU5UE1pY2xsVks1TktHcm5uZDBSU3RJTGFJME5TcE11UFROT2pmMHRNNGtkdUtkN0oyLVA0cHhCdWRVQnNwMVJYZEtaZkRrbUhVZXQtT3lRcEJVNmtqaFBoZ204ZG85UW1xZ2xfOHVzS1loN1p3SC1ablVkcUlpOHR5VHVOZURzRGM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatitis B",
-          "related_drugs": [
-            {
-              "slug": "dasabuvir",
-              "name": "Dasabuvir",
-              "url": "/drugs/dasabuvir/"
-            },
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ebee759b96e6",
-      "title": "Oficial y confirmado: Sanidad Sanidad alerta de 6 meses de desabastecimiento para uno de los tratamientos más utilizados en hipertensión - El Economista",
-      "published": "2026-12-17T20:51:45+00:00",
-      "sources": [
-        {
-          "name": "El Economista",
-          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPaC1zbUJJVndQTmhPcXFCUUI1RE5fbXVfejlveVFUZTJlUEFKSzFzQTUzR0VlSW56LXJoNHFmTXoyZk5WU2pxLV9xVUVvUGFsa3hjU1BRTmVEeVFOSUJwLXZoMXJKLWhFZkNSODJjYVc5cGd4MmJGNWw1T1RsckZCVXZKTHZaYkpiTC1HUlczUnNqNGZOYVhlRjBmSjN0aVRQczgxNjJZZmtJaWZOMEZud0p4eHVubWhrTkNXUFBORFRwZC1kMjhOMDZRWklKMTZMUF8wc20ydTJNOEdMQ0NuS2FDUUo0bm55ZDFkSnE5Ulcwckk3SHRabTh5RGhWTGlyaUpVQmh5MGFjb2dEVnZVVmQxeHFpNGRicC1tbHg4SWk4S1A0SElrNjdrSnBhY3lfVmtiajAzeEdpTS1vcjBoVVBHSXRfZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
         }
       ]
     },
@@ -3365,41 +5082,6 @@
       ]
     },
     {
-      "id": "d5c9c3ff5aee",
-      "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”",
-      "published": "2026-12-17T13:56:47+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "brotizolam",
-              "name": "Brotizolam",
-              "url": "/drugs/brotizolam/"
-            },
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3dde9476baef",
       "title": "Acciones de Moderna suben más de 31% tras alcanzar un umbral intermedio de eficacia en un ensayo de vacuna contra el cáncer de vejiga con Merck - Yahoo Finanzas",
       "published": "2026-12-17T13:13:01+00:00",
@@ -3589,81 +5271,6 @@
               "slug": "lormetazepam",
               "name": "Lormetazepam",
               "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b27bc379781d",
-      "title": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial - 20 Minutos",
-      "published": "2026-12-17T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "20 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODkxSS1wbGV6Mzh1bWhlZnFIclRmRl9UdXA0Q3FLbWNhTXFLLTZZcHd2enV6YkdBSE5Kd0k2b3BfSkU0VktvcGhfOGpJYlhSaEJhaEMxWXN2X2ZfNVhyMzlMOFpadTA5cWR5MXVlemtCMFFSZFRpTTh2Zng1NHBKelF5UkIxSVExWnJOS01mX0ZScjhCd2lwdjkySTNEajhhVVl6cVVCRVJHRnAxYnRTU1lVOFM5RFo1aFdJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "minoxidil",
-          "name": "Minoxidil",
-          "slug": "minoxidil",
-          "url": "/drugs/minoxidil/"
-        }
-      ]
-    },
-    {
-      "id": "a400aea1e6f0",
-      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
-      "published": "2026-12-16T02:50:25+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
             }
           ]
         }
@@ -5365,25 +6972,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "3b73f0fbb363",
-      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
-      "published": "2026-12-12T14:51:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -19657,158 +21245,6 @@
       ]
     },
     {
-      "id": "2ba198d6493b",
-      "title": "Guerrero registra 117 casos de hepatitis A y 17 de hepatitis B hasta la semana epidemiológica 46 de 2026 - Azteca Guerrero",
-      "published": "2026-12-16T21:16:51+00:00",
-      "sources": [
-        {
-          "name": "Azteca Guerrero",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2QyWXFPcWQ0TG9mV1ptekxzS1BVbTlqb2pBSjY5elI5aDBYdkpEMTAwRTZNTmk4cl90YkR3ZGhVd25SMWR0WUVDdUt4dm5YdlhCWW1vaUZZcnpPUkFuMkNtd1NRZHo2cXNSOXJGZlE2U3VXdHNObWd1ZGhsMjB5Y2gyQXd5WWIyNWdOelFyZEJ4MXNlTnJFUU9OT3ZYUlNqanNfNkZuQnA2bkpadU1ra0NZWmFCc1BYcVFLUV9GcjNRS09paEFoeDY3QjVLNElCalQwRnVtTk9odGhYWVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatitis B",
-          "related_drugs": [
-            {
-              "slug": "dasabuvir",
-              "name": "Dasabuvir",
-              "url": "/drugs/dasabuvir/"
-            },
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hepatitis a virus infection",
-          "keyword": "hepatitis A",
-          "related_drugs": [
-            {
-              "slug": "dasabuvir",
-              "name": "Dasabuvir",
-              "url": "/drugs/dasabuvir/"
-            },
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c2d694c79032",
-      "title": "Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - Sexualidad - ABC Color",
-      "published": "2026-12-16T18:30:00+00:00",
-      "sources": [
-        {
-          "name": "ABC Color",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "herpetic vulvovaginitis",
-          "keyword": "herpes genital",
-          "related_drugs": [
-            {
-              "slug": "fenticonazole",
-              "name": "Fenticonazole",
-              "url": "/drugs/fenticonazole/"
-            },
-            {
-              "slug": "idoxuridine",
-              "name": "Idoxuridine",
-              "url": "/drugs/idoxuridine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "33dde520b667",
       "title": "Un estudio de FFISCYL pone de manifiesto el importante impacto de la fibromialgia en el empleo y la economía familiar - Palencia en la Red",
       "published": "2026-12-16T17:44:53+00:00",
@@ -19840,56 +21276,6 @@
               "url": "/drugs/talc/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "b3ff6dce4d1f",
-      "title": "Hidatidosis: la vacuna ganadera que Chile prueba y que es clave en Argentina",
-      "published": "2026-12-16T16:40:52+00:00",
-      "sources": [
-        {
-          "name": "Fortuna/Perfil",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEVtYzBqa21MdXlaM0xwNjktdE1zUnE1QWVTYVNIWmcxclptNWsyMUVhaTFwS0RCRUtyN3RMamItQTIxWEx0dUpaNkIyaXlxZjUyQ0FERnRNaXlNRHd6Ql9OVmR0TzY1S1dRTkJvcElsVmpvNE9rU2J1NjF1aWhYX2tXZ0p4SU9EaEtFWWVqVG5PMERuNDYxTHpoSVFLblVrdmY3WDI1RVlpMUQtNHExWnJGZHU3bWFod1RhVFRac1LSAcYBQVVfeXFMTVZEUnNMeUxBR0RIY001RVVidUxiSmotVGlIc0c2dHVNcjdKSlVxODdJaUd2TF9nREdLRkFnZUJUVWFsTTJTa1lfMDBPdjVDX3ZwWDVQMURrbFYxREJQTEo0UEF4UnMzcWM5Ujh5T3pzNGVTVVBMRGtMdEZOSVpYYkNwR0JaN1dNeUxqR1pKT0NNSllKM1UzSk9DWTRPaDZpaGMtLWlqVnYyel8wMFRUMnBsekhUdXhoMFZjVXI2dmxIQ2hNalpR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "echinococcus granulosus infectious disease",
-          "keyword": "hidatidosis",
-          "related_drugs": [
-            {
-              "slug": "fosaprepitant",
-              "name": "Fosaprepitant",
-              "url": "/drugs/fosaprepitant/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a419785c6c43",
-      "title": "Los pacientes con hipertensión y diabetes en Can Tho serán atendidos en los centros de salud locales.",
-      "published": "2026-12-16T08:46:37+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
         }
       ]
     },

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fosaprepitant. 10 indicaciones predichas."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Fosaprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tiene actualmente <strong>18 noticias</strong> y 10 indicaciones predichas.
+<strong>Fosaprepitant</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
 
 ### [River se movió por el goleador de la Libertadores y habló con la Lepra: "Buen puerto" - Soy del Millo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPX3h4bXNWZ0lLTzdBSUZTQTZrR0luN0hJRDNCU1lDVVdDTzJSdUc1YTJPNHhpa0t0Y2J4Y1h0YktKbUJKQ0xyMWFfcnBDb0d0UW5pNnltZ2xwSWJobkN5UWoxZl95dDJPQnZWalhfel9SYmRuc2ZWdENzdlNCajNQcjdaLUs4OHJ1N2kyb2EtQ1dHODFDTG1XS2xmWTloX0g1UDk0ZkhyZ3l0ZzBEVENWZkk3X00?oc=5)
 
@@ -141,6 +141,16 @@ Fuente: [Diario UNO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMmRJYl
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWlNGNjBFVWpFZHBkUWtwX3dsZ2xjQkMyQy0xazktbF9uaDFIc2lhWmdqcnNRLWNGLVcxZGMtM2Fua2sycnVxWnFQMzRpdy1Wd0xIYUpqaWJSNVVFWHF6S3hpa0pzNkRXbUxVRHNpc0p0UFgxZkxrQXVJR21Qei10cmg3S3psaW5vUk9oR3lNODNkeVZzQkhpUlpwNk82dmFFWGUyUEktUnJXbWN2RDQwYmdmN0d1NlBKbE9RV1JLUERUR0hYcnhERnFSUkFDdU14WVhNeVVDV0xmaVZ1Q0HSAdcBQVVfeXFMT3VmWmRuVkQ3eWx3c3hHTF83Rm9KSzJyWlBlb1JIbjRXWXRwUGhYTTFpa0FTWUh5SVpZa2phdW00N05HRm9yWHBaS0VPaS1jSHJaYVZqUG40OWE1TjlTNzAwVWoxU0pqQ1R5aktjY25hWmhBNW13RHQzZThQbkJTSklWRW0xdDRZQ1BNdHpnUU83Vi1yUDJ0dFRyclNWRmV1QWk2RzIyTVVLX3JWRGxpZmZXbFBSc3Q1VGE3blA5dEQ2MkJoOUg4bVVzczlXRlFlVjlIbzNmVE0?oc=5)
+
+---
+
+### [Plan de vacunación ganadera contra la hidatidosis - La Capital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRPX3VrSXZORUJYSHJ2NURIbzVBMV9UM1BQemVWX2RvZGVyODFLcWUtbk1Jd0VqTnNuV1dRdU9WNTgxWGFhYV95aDNMVEZOYkdQR2JzNVhnU1hvNTk5SlZuZU1VX19xS0Z3S0RNY2Y4ak56Smx0V3VIcDRrc1RJOVRlbEtKZEVSV2VjeDh6NDVRM01VdW5LVHZXTQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">PLAN</span> <span class="news-indication-tag">hidatidosis</span>
+
+<span class="news-basis">Relación: “hidatidosis” → indicación predicha «echinococcus granulosus infectious disease» (L5)</span>
+
+Fuente: [La Capital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRPX3VrSXZORUJYSHJ2NURIbzVBMV9UM1BQemVWX2RvZGVyODFLcWUtbk1Jd0VqTnNuV1dRdU9WNTgxWGFhYV95aDNMVEZOYkdQR2JzNVhnU1hvNTk5SlZuZU1VX19xS0Z3S0RNY2Y4ak56Smx0V3VIcDRrc1RJOVRlbEtKZEVSV2VjeDh6NDVRM01VdW5LVHZXTQ?oc=5)
 
 ---
 

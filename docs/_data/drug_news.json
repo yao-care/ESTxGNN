@@ -143,12 +143,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/ambrisentan/": [
@@ -450,7 +450,7 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1085,12 +1085,12 @@
     {
       "url": "/news/dasabuvir/",
       "title": "Noticias sobre Dasabuvir",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1228,12 +1228,12 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Noticias sobre Dexrazoxane",
-      "count": 7
+      "count": 17
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Noticias sobre infecciones urinarias (urinary tract infection)",
-      "count": 6
+      "title": "Noticias sobre infección urinaria (urinary tract infection)",
+      "count": 16
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -1339,12 +1339,17 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Noticias sobre Dorzolamide",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
       "count": 23
+    },
+    {
+      "url": "/news/congestive-heart-failure/",
+      "title": "Noticias sobre insuficiencia cardiaca congestiva (congestive heart failure)",
+      "count": 1
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1407,12 +1412,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Noticias sobre Dronedarone",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
-      "count": 42
+      "count": 50
     }
   ],
   "/drugs/droperidol/": [
@@ -1504,12 +1509,12 @@
     {
       "url": "/news/elbasvir/",
       "title": "Noticias sobre Elbasvir",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1521,12 +1526,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -1538,12 +1543,12 @@
     {
       "url": "/news/entecavir/",
       "title": "Noticias sobre Entecavir",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
-      "count": 4
+      "count": 12
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1772,12 +1777,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Noticias sobre Flecainide",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
-      "count": 42
+      "count": 50
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -1849,7 +1854,7 @@
     {
       "url": "/news/fosaprepitant/",
       "title": "Noticias sobre Fosaprepitant",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/leprosy/",
@@ -1859,7 +1864,7 @@
     {
       "url": "/news/echinococcus-granulosus-infectious-disease/",
       "title": "Noticias sobre hidatidosis (echinococcus granulosus infectious disease)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/intracranial-abscess/",
@@ -1888,12 +1893,12 @@
     {
       "url": "/news/framycetin/",
       "title": "Noticias sobre Framycetin",
-      "count": 7
+      "count": 17
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Noticias sobre infecciones urinarias (urinary tract infection)",
-      "count": 6
+      "title": "Noticias sobre infección urinaria (urinary tract infection)",
+      "count": 16
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -1967,12 +1972,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Noticias sobre Glecaprevir",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -2049,17 +2054,17 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Noticias sobre Grazoprevir",
+      "count": 22
+    },
+    {
+      "url": "/news/hepatitis-c-virus-infection/",
+      "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
       "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 7
-    },
-    {
-      "url": "/news/hepatitis-c-virus-infection/",
-      "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -2270,7 +2275,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/headache-disorder/",
@@ -2280,7 +2285,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hypertrichosis/",
@@ -2484,17 +2489,17 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Noticias sobre Ledipasvir",
+      "count": 22
+    },
+    {
+      "url": "/news/hepatitis-c-virus-infection/",
+      "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
       "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 7
-    },
-    {
-      "url": "/news/hepatitis-c-virus-infection/",
-      "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -2890,12 +2895,12 @@
     {
       "url": "/news/micafungin/",
       "title": "Noticias sobre Micafungin",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Noticias sobre infecciones urinarias (urinary tract infection)",
-      "count": 6
+      "title": "Noticias sobre infección urinaria (urinary tract infection)",
+      "count": 16
     }
   ],
   "/drugs/miconazole/": [
@@ -2914,7 +2919,7 @@
     {
       "url": "/news/midodrine/",
       "title": "Noticias sobre Midodrine",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2924,7 +2929,7 @@
     {
       "url": "/news/hypotensive-disorder/",
       "title": "Noticias sobre hipotensión (hypotensive disorder)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/miglustat/": [
@@ -2959,6 +2964,11 @@
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 21
+    },
+    {
+      "url": "/news/congestive-heart-failure/",
+      "title": "Noticias sobre insuficiencia cardiaca congestiva (congestive heart failure)",
+      "count": 1
     }
   ],
   "/drugs/minoxidil/": [
@@ -3098,12 +3108,12 @@
     {
       "url": "/news/naftidrofuryl/",
       "title": "Noticias sobre Naftidrofuryl",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
-      "count": 42
+      "count": 50
     }
   ],
   "/drugs/naphazoline/": [
@@ -3549,12 +3559,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Noticias sobre Pibrentasvir",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -3793,7 +3803,7 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/fibromyalgia/",
@@ -3803,7 +3813,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -3837,7 +3847,7 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3895,12 +3905,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/reboxetine/": [
@@ -3924,12 +3934,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Noticias sobre Regadenoson",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/regorafenib/": [
@@ -4177,24 +4187,24 @@
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/salbutamol/": [
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/common-cold/",
@@ -4288,12 +4298,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Noticias sobre Sofosbuvir",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -4373,7 +4383,7 @@
     {
       "url": "/news/sulthiame/",
       "title": "Noticias sobre Sulthiame",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -4383,7 +4393,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/autonomic-nervous-system-disease/",
@@ -4752,12 +4762,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Noticias sobre Tolcapone",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -4967,12 +4977,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Noticias sobre Velpatasvir",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -5093,12 +5103,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Noticias sobre Voxilaprevir",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",

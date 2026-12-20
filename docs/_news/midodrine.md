@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Midodrine. 10 indicaciones predichas."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Midodrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Midodrine?">
-<strong>Midodrine</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
+<strong>Midodrine</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Midodrine con las ú
 <p><a href="{{ '/drugs/midodrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (32)
 
 ### [Estudiantes de Celaya crean copiloto con inteligencia artificial para apoyar a jóvenes con TDAH](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHlNWTJUdGtDSHlVTHNPM1lDaW5vRlNuNFhjeUJFUjI0XzdoeExfQTdUV24tUHJzMk1Gb0tXenhRV0xpaVB3SnN5MHZBZi1aWEppUlRsZG1HQWF2N3h4TVJQa2hYNUpZRUExQlV6T0hRWkVEVVAzSmQ3TkxqUE5QdVI5N3JZSHVQUExrZ0g5NnNXaTI4bVhPQnhMYTg0aHN4RHhEVGhWRllmUmVEc01JOU01am5YY3V1eFZCUXV1TzhJOWpGZDItek1RcE0?oc=5)
 
@@ -121,6 +121,16 @@ Fuente: [El Reportero de Iquique](https://news.google.com/rss/articles/CBMib0FVX
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [López-Dóriga Digital](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEw5ZWtLS3ZpWmo5RVJKWklvOVJSaGliTm5ZUXZRUzlIaXQ2VEUwZnpCM2JMRkktM2djSnZlYUR3c2FQR3U5SHlzc1JRN0drMVFFVElJMGtWc1k0dDhFajBmV0JzQWU3NjdfWWRldmhJaUJzX2dxaE01MXlRbkVpdjBlOHVVakpzLXBIR2hNaEdadmsyQWlUWUg4T3p5Zw?oc=5)
+
+---
+
+### [Hwang Jae-gyun, porcentaje de grasa corporal del 3,9%: asombro por la dieta... "Me dio hipotensión ortostática" [Radio Star]](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWZpdWx5eGtCRmVxbzd6N2xvTE5KbDQ1cWdWOTdad0ljRVZiREU5ZkJCNGtIZUVNQm5pQlRMZ1VZa0VDaXQyNXBqM0xWeFNtMVFxRFJoT0hUbUdJYlptbVNIY19abkxBcDdGQS1yZ0JsUTJEd3NMVUNZell2RlhITC1hZU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hipotensión</span>
+
+<span class="news-basis">Relación: “hipotensión” → indicación predicha «hypotensive disorder» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWZpdWx5eGtCRmVxbzd6N2xvTE5KbDQ1cWdWOTdad0ljRVZiREU5ZkJCNGtIZUVNQm5pQlRMZ1VZa0VDaXQyNXBqM0xWeFNtMVFxRFJoT0hUbUdJYlptbVNIY19abkxBcDdGQS1yZ0JsUTJEd3NMVUNZell2RlhITC1hZU0?oc=5)
 
 ---
 
