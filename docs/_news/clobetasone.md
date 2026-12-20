@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasone. 10 indicaciones predichas."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Clobetasone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobetasone?">
-<strong>Clobetasone</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobetasone</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Clobetasone con las 
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Pruebas genéticas podrían ayudar a personalizar monitoreo del síndrome nefrótico - Lab Medica en Español](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMU9Jd3ZmOU5veGRaVEJodHYyS3Z2RFNRZ1dCVU9oYjF0MDFvVGxmZng4b2VwREdoVlN6RVhicXBfYUpfMXRzMHlQQVUwQWlsYVpWTk82ZURxZG9IYTdlREZCVGk1SXdiZUxqWGViWXV4YjdBN2xSSXh0UmtUVURzNElqZkRuYTJReHBvbXhPMk8tbW45N1dfVGUyTlNNMDZQWlFYV0FpdER1aGdyS2pid3VSZUQ4c3oxTFFVUWFzUDV3NnRuck1vbGtuUnFhVkdpQ0kyNlkyTGxlZjdFXzA1eVZxbEg1Z9IB7wFBVV95cUxPdGkxWXp1VVZUdC1FOFBCU21qcXg1Qm9MdjlnemQ0N01wb2dnS1UyUTA1ZDVlQ3RhTHhUcExtb2R3NmNoM3ctX0s3WmtYdWNBZG0wUXdqTGlOWldvYmNadE5DenRjUm8yWURPdk5RYVF4cVVBa2pCN3F5d0hyRTQzQnRmbE1wLW85NmJudzJFb21EYmVIV092S3dUWHdVcVJzREY0b2pSNl9JRVRuSUVxc1Q4VFgzczlSalRpZHh4MWZQTEdxWFdOTnk3MUF1MUEwNmt2QVh4NkdEVmxIbFdVSDRhNzZZZTBkTThyR0FDVQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">síndrome nefrótico</span>
+
+<span class="news-basis">Relación: “síndrome nefrótico” → indicación predicha «nephrotic syndrome» (L5)</span>
+
+Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMU9Jd3ZmOU5veGRaVEJodHYyS3Z2RFNRZ1dCVU9oYjF0MDFvVGxmZng4b2VwREdoVlN6RVhicXBfYUpfMXRzMHlQQVUwQWlsYVpWTk82ZURxZG9IYTdlREZCVGk1SXdiZUxqWGViWXV4YjdBN2xSSXh0UmtUVURzNElqZkRuYTJReHBvbXhPMk8tbW45N1dfVGUyTlNNMDZQWlFYV0FpdER1aGdyS2pid3VSZUQ4c3oxTFFVUWFzUDV3NnRuck1vbGtuUnFhVkdpQ0kyNlkyTGxlZjdFXzA1eVZxbEg1Z9IB7wFBVV95cUxPdGkxWXp1VVZUdC1FOFBCU21qcXg1Qm9MdjlnemQ0N01wb2dnS1UyUTA1ZDVlQ3RhTHhUcExtb2R3NmNoM3ctX0s3WmtYdWNBZG0wUXdqTGlOWldvYmNadE5DenRjUm8yWURPdk5RYVF4cVVBa2pCN3F5d0hyRTQzQnRmbE1wLW85NmJudzJFb21EYmVIV092S3dUWHdVcVJzREY0b2pSNl9JRVRuSUVxc1Q4VFgzczlSalRpZHh4MWZQTEdxWFdOTnk3MUF1MUEwNmt2QVh4NkdEVmxIbFdVSDRhNzZZZTBkTThyR0FDVQ?oc=5)
+
+---
 
 ### [TRAM dona 15.000 euros para investigar el síndrome nefrótico infantil](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV29nUVpFbHh3RzNLaDZFZkh6OWNUdkFfcDhMMFRHQXlYWXI5aU9KM2V0U1pkUWpacHdZd3VPNVJKVHVGWXItSVNrUmNHMWcxdDdDaXNmWXUzeEZNcEZfb3hlZXVNMnBVaG5qdHhFZk5rN3kxcl9kUWNvYnVYTU1FRjVKSFFWVHJWQ2NmRjdyUkhZTzhRejl6dHhxdlRyQlpSSExEeDlHcm5WWENTeWJXUlFsR3pkT1BOYk9GWkxza0RwLXdEZmNRYQ?oc=5)
 
