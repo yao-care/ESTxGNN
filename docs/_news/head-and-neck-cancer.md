@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre cáncer de cabeza y cuello (head and neck cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de cabeza y cuello (head and neck cancer). 9 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de cabeza y cuello (head and neck cancer). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/head-and-neck-cancer/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de cabeza y cuello (head and neck cancer)?">
-<strong>cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de cabeza y c
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
 
 ### [Identifican en Asturias bacterias en la saliva vinculadas al cáncer de cabeza y cuello - Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
 
@@ -53,6 +53,14 @@ Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVBDaEc
 2026-12-18
 
 Fuente: [Expansión](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTtIBvAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTg?oc=5)
+
+---
+
+### [Investigadores asturianos identifican una firma bacteriana en saliva relacionada con el pronóstico del cáncer de cabeza y cuello - El Búscolu](https://news.google.com/rss/articles/CBMilAJBVV95cUxOWllWVldjcU5Cbk5pWUZ4Zjh5WThUd19KOFlfbTIzVlpYNlg1SVR4SkdWVzAyMTVpOEx5QUU5NDBZVlBUWHdVODg1MGVnYXkwbEdmelFBcGRxaVRiUGVDV3ktR3VxTnY0cl9mazZBV2hRNng2YnpKcldlcEpNNnVsNUZiYkVJSnM3UncwakZadXg3LU5NV3BNbFpRV18wYVQxOThuRVFsQWZwb2FxN19mUW5fOHluSUxvbnFmX09DV25nUTl6UHRnRzNjM1V3VFV0WVNxWTF6T3hOSDBGSm5xM3NLbmVkVzlDbTdLMzZsdkRCRE9UY25hNkRQWDNuMFNGRk5MWFVodFRib0VwZnVDeGNFYkY?oc=5)
+
+2026-12-18
+
+Fuente: [El Búscolu](https://news.google.com/rss/articles/CBMilAJBVV95cUxOWllWVldjcU5Cbk5pWUZ4Zjh5WThUd19KOFlfbTIzVlpYNlg1SVR4SkdWVzAyMTVpOEx5QUU5NDBZVlBUWHdVODg1MGVnYXkwbEdmelFBcGRxaVRiUGVDV3ktR3VxTnY0cl9mazZBV2hRNng2YnpKcldlcEpNNnVsNUZiYkVJSnM3UncwakZadXg3LU5NV3BNbFpRV18wYVQxOThuRVFsQWZwb2FxN19mUW5fOHluSUxvbnFmX09DV25nUTl6UHRnRzNjM1V3VFV0WVNxWTF6T3hOSDBGSm5xM3NLbmVkVzlDbTdLMzZsdkRCRE9UY25hNkRQWDNuMFNGRk5MWFVodFRib0VwZnVDeGNFYkY?oc=5)
 
 ---
 

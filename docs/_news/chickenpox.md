@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre varicela (chickenpox)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre varicela (chickenpox). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre varicela (chickenpox). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre varicela (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre varicela (chickenpox)?">
-<strong>varicela (chickenpox)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>varicela (chickenpox)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Esta página reúne las últimas noticias de salud sobre «varicela» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (10)
+
+### [Salta ya registra más de 500 casos de varicela en lo que va del año - Radio Profesional 89.9](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmtnbTZ6anJHRkZRMkdWX2lUZjN3SmlWa1gwcW1RQnlUX1BiLWR2TS1iQzB3bDRBWDhtcWNzcU0xZUViamxLMGtmUWNyYnZrM1FkMGx6OWgxZ3VfLTMxNWxVWkhJVTNqMjdQT25zdkxkWnBjc2I5SzdnYjZwSzE1cy1UVlF5R1llRFZZOTV1WDFXMDA?oc=5)
+
+2026-12-18
+
+Fuente: [Radio Profesional 89.9](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmtnbTZ6anJHRkZRMkdWX2lUZjN3SmlWa1gwcW1RQnlUX1BiLWR2TS1iQzB3bDRBWDhtcWNzcU0xZUViamxLMGtmUWNyYnZrM1FkMGx6OWgxZ3VfLTMxNWxVWkhJVTNqMjdQT25zdkxkWnBjc2I5SzdnYjZwSzE1cy1UVlF5R1llRFZZOTV1WDFXMDA?oc=5)
+
+---
+
+### [Salta superó los 500 casos de varicela en lo que va del año - El Vocero - El Vocero](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVVpMTBxMFJwWU5iMzZNblFldVJJSlBPS2lJdHZWNDhYLVpMMXd4al94bXg3bjJWX1gwTFE0OHFvUTVxYVN1cXJkYS1sRnhmanhFVWRFT0JhaUFvd2hUM0dSSm41RlRiZmota2tXZGZwUktKZjkyMUtnRVVUOFliTXpPSEs3OWRvUzhLcGFIS2huWHhxZVQ3LWdTR05UX1pf?oc=5)
+
+2026-12-18
+
+Fuente: [El Vocero - El Vocero](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVVpMTBxMFJwWU5iMzZNblFldVJJSlBPS2lJdHZWNDhYLVpMMXd4al94bXg3bjJWX1gwTFE0OHFvUTVxYVN1cXJkYS1sRnhmanhFVWRFT0JhaUFvd2hUM0dSSm41RlRiZmota2tXZGZwUktKZjkyMUtnRVVUOFliTXpPSEs3OWRvUzhLcGFIS2huWHhxZVQ3LWdTR05UX1pf?oc=5)
+
+---
+
+### [Varicela rebasa los 52 mil casos en México](https://news.google.com/rss/articles/CBMifkFVX3lxTE4tY3pMbVNPVEtCM3h1S0RETW8tMFpleW9BZzBMZFM2T3NPeEQ5MHNFSjh0THBITWF2azZ1Z1Bhd01tN05EZFhVZWVKdDFmMEpMdTg4a0JXdk9nSFRITm00Z3ItRE9BZGJyeS1VWEx1YWJZMV9UbDNlVW93X2oyUdIBgwFBVV95cUxQSHd1cU5rREdETnNOcDhtUUZNNXFCU3BZOHFpaTVJdzcyNTV4RkNRY1V0eld1d2NIakZJRVltd1VydlhkUzY0dG1NczlNUzRQUXlQbEFYclVmakdWZkZxWDl3d2RkT0JRNVYtZE93MnVNNU9qT05pOVZybkQ5bDFLRXFuWQ?oc=5)
+
+2026-12-15
+
+Fuente: [Excélsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE4tY3pMbVNPVEtCM3h1S0RETW8tMFpleW9BZzBMZFM2T3NPeEQ5MHNFSjh0THBITWF2azZ1Z1Bhd01tN05EZFhVZWVKdDFmMEpMdTg4a0JXdk9nSFRITm00Z3ItRE9BZGJyeS1VWEx1YWJZMV9UbDNlVW93X2oyUdIBgwFBVV95cUxQSHd1cU5rREdETnNOcDhtUUZNNXFCU3BZOHFpaTVJdzcyNTV4RkNRY1V0eld1d2NIakZJRVltd1VydlhkUzY0dG1NczlNUzRQUXlQbEFYclVmakdWZkZxWDl3d2RkT0JRNVYtZE93MnVNNU9qT05pOVZybkQ5bDFLRXFuWQ?oc=5)
+
+---
+
+### [Aguascalientes Acumula 919 Casos De Varicela, 15.4% Más Que En Todo 2025](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtMnE4LUhRc0NJX1h0aU40RHhSX2ZRUUV5M0RGZlFQU19zUS1TZ1JoQ0FzMWRqWEVGczZHLU5hREdqbkVBczV0VkJFVUxiSzVJdC1TS3pvNFIxbEpZSUQ0Nk9fVF92QUVuZ192TjJn?oc=5)
+
+2026-12-13
+
+Fuente: [JLMNoticias](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtMnE4LUhRc0NJX1h0aU40RHhSX2ZRUUV5M0RGZlFQU19zUS1TZ1JoQ0FzMWRqWEVGczZHLU5hREdqbkVBczV0VkJFVUxiSzVJdC1TS3pvNFIxbEpZSUQ0Nk9fVF92QUVuZ192TjJn?oc=5)
+
+---
 
 ### [Varicela en adultos: No se confíe.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA0dmdCRlBZSENtU1RfQmpHZHkzVk5qS0tIZ1pZZFhOQ2NPblpSTjV3R1ptMHoxUnBiYVVGWW4xUnlTR1o2dHppN1lZc25kZ1oyNGNYeDZ2Yms4c3diWTdhRElhMHljTXRZRnZEN3ZLdU1JaXc?oc=5)
 

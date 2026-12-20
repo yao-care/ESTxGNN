@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T12:52:10.945566+00:00",
+  "fetched_at": "2026-12-20T13:32:01.702213+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -224,6 +224,16 @@
       }
     },
     {
+      "id": "476e7e22cc26",
+      "title": "Qué comer después de un infarto: dieta, menú semanal y qué limitar - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmVibjZrSmNuaUY1QmtrT2gyT0xBOWNPTTMyT0FxbVJuUlJTMncxT3dUMHZScUs5d05GbUs1NEJLay1QSndEZzdLaTdZN1RHX3VJaUlNZGZRSXp3VC1Wb0RJZ2xhaF9FZ0hIWUNkV0tiaExSZnFkTXZyOEFHY1ZJWmY2Mml6dTFs?oc=5",
+      "published": "2026-12-20T06:26:00+00:00",
+      "source": {
+        "name": "CardioTeca",
+        "url": "https://www.cardioteca.com"
+      }
+    },
+    {
       "id": "d1f5bb4190b7",
       "title": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento - El Mundo",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83VFZvWjlpeGNLNzRhUEI3S3lmM1E0MHZzS0tRX2x3QUFyNFpnb201VXBDbDA2Rk1CaUlNN09wek1QRUFkS1ZTOVVIVnBfbmRoTmFHd3BMdFkzUTc2blp2TEJtaEZabkJYa01zbGpuQ3M1TmVMaHN0QtIBeEFVX3lxTFB3bzVjZk1tNU1iZTNGYngzOERrNXRrelZfeWEyM3p4WVdGVU9CNFJuUUFKdS1mWkpQd0hGbWRVX3N0QTA5YUMyZ2JCYzB6X09palBMSFpxdXBScjNldi1ZejlENER6WmQxSjhLLXFELXNSeTdKb1l3dg?oc=5",
@@ -231,26 +241,6 @@
       "source": {
         "name": "El Mundo",
         "url": "https://www.elmundo.es"
-      }
-    },
-    {
-      "id": "8aa144e0f032",
-      "title": "Por qué la elección de María Jesús Lamas al frente de la EMA es tan importante - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0U0UlZMbmQ1cEY5WEgtWlE5M1dEdGpULVhlZ0c0SFcwVklPWjVGc3hUUXNKalRYN0FhYnBzYVlyc1JLa0RuNzYwSkpDaGhwVmNKaDRlTDQtU0tHeGxSbDN2MHVNY0J1Ym5qQ0JVRURaRjJMVE01UUM1SDRZb29FZDdJNA?oc=5",
-      "published": "2026-12-17T10:00:45+00:00",
-      "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
-      }
-    },
-    {
-      "id": "534f48f2c0f3",
-      "title": "Cómo dejar de vapear: qué ayuda y qué medicamentos se han probado - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUFMYlc3SXNidnhsRV9aZ2dycVhhWm1lMDdiQUo3ZUJaT1JIYUFmNGd5TmVra2pDZ0F2d0hEcjVUVFltZUZUNzFXMWhZeXRJNE5JbmlsWDk2bnJzNHFSdmFUVGhkektWblVBUlFsR0VSb0FvcmdTUlpqTXFsSWdkM3JYTFRGRE9kTXRpU2NpYw?oc=5",
-      "published": "2026-12-12T21:12:00+00:00",
-      "source": {
-        "name": "CardioTeca",
-        "url": "https://www.cardioteca.com"
       }
     },
     {
@@ -264,13 +254,23 @@
       }
     },
     {
-      "id": "69ac07fc63f2",
-      "title": "Los medicamentos para adelgazar no son inocuos: la evidencia científica que lo demuestra - El Debate",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk5KV2lZZ3RfX0IxVTFPcjlBNENZajROZ3dQQU0tcUZYVE9ZclhDRmhWN1lWTzJnNWU5UFROQnBxVlBGVkdscFZuQmM4RGZKcV9rQW1weXlIWW53YjVuVXlteHNIYjBIYTh5WVNZTjRjYkVPWGJlc083SHFTOXYtRWVVckprc1BJd2UtSGlMdVlrc1lncG50RmV3dWloTVRlak5LZkVCOGRsSl81NF82SExkRVluS3hGRW1CcnJ0ZDXSAcYBQVVfeXFMTUd5cHZfTUVvVFA5QkZjWnRVNE9MMWh6eHVYQmU1NkRwWFdPYVg4azVjR19EYWR3dkJMQXZqXzFoVmd2TmhYaHlQWGlHOGMzeGl3a2wtY19kbXhpOTdmaG94NFZyUWJxRVRkWXhRMzNjbk5DZ0l0azdvSl81dkRpQVNlQjJxdzRJUlc4Y3pjd2RvTGRaUkVSMDdPU1JFQmdScDVRMkxHYTh2NjNwaUUyYlZ0Wlp3Y0RKWUpjRDNmRk9IVGJYUV9B?oc=5",
-      "published": "2026-12-20T03:30:00+00:00",
+      "id": "534f48f2c0f3",
+      "title": "Cómo dejar de vapear: qué ayuda y qué medicamentos se han probado - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUFMYlc3SXNidnhsRV9aZ2dycVhhWm1lMDdiQUo3ZUJaT1JIYUFmNGd5TmVra2pDZ0F2d0hEcjVUVFltZUZUNzFXMWhZeXRJNE5JbmlsWDk2bnJzNHFSdmFUVGhkektWblVBUlFsR0VSb0FvcmdTUlpqTXFsSWdkM3JYTFRGRE9kTXRpU2NpYw?oc=5",
+      "published": "2026-12-12T21:12:00+00:00",
       "source": {
-        "name": "El Debate",
-        "url": "https://www.eldebate.com"
+        "name": "CardioTeca",
+        "url": "https://www.cardioteca.com"
+      }
+    },
+    {
+      "id": "20228b4067c5",
+      "title": "El COF de Ciudad Real y Cáritas repiten su iniciativa navideña con la participación de 61 mayores - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZVdtX0JBaVFUTDZrb01aLUk5YmdpOTJxYTdPQ0VVTTIzTGdrOHpMQ1RUMk01S2xWM0NYVVlkZUZ2bUhPeXZGbm00S2hyVXl2S1FOaGlFQXR4UUp0V3I3TVA0eXpuYWIxVDkwaVpmSG5ocFU0U0w1SUIwQVl3cE5WVVhmRkVlX1FIODZlZDNFb20tLWd0cVdCaVRJdE5JbXFBRFBR?oc=5",
+      "published": "2026-12-17T10:02:46+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
       }
     },
     {
@@ -284,6 +284,16 @@
       }
     },
     {
+      "id": "69ac07fc63f2",
+      "title": "Los medicamentos para adelgazar no son inocuos: la evidencia científica que lo demuestra - El Debate",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk5KV2lZZ3RfX0IxVTFPcjlBNENZajROZ3dQQU0tcUZYVE9ZclhDRmhWN1lWTzJnNWU5UFROQnBxVlBGVkdscFZuQmM4RGZKcV9rQW1weXlIWW53YjVuVXlteHNIYjBIYTh5WVNZTjRjYkVPWGJlc083SHFTOXYtRWVVckprc1BJd2UtSGlMdVlrc1lncG50RmV3dWloTVRlak5LZkVCOGRsSl81NF82SExkRVluS3hGRW1CcnJ0ZDXSAcYBQVVfeXFMTUd5cHZfTUVvVFA5QkZjWnRVNE9MMWh6eHVYQmU1NkRwWFdPYVg4azVjR19EYWR3dkJMQXZqXzFoVmd2TmhYaHlQWGlHOGMzeGl3a2wtY19kbXhpOTdmaG94NFZyUWJxRVRkWXhRMzNjbk5DZ0l0azdvSl81dkRpQVNlQjJxdzRJUlc4Y3pjd2RvTGRaUkVSMDdPU1JFQmdScDVRMkxHYTh2NjNwaUUyYlZ0Wlp3Y0RKWUpjRDNmRk9IVGJYUV9B?oc=5",
+      "published": "2026-12-20T03:30:00+00:00",
+      "source": {
+        "name": "El Debate",
+        "url": "https://www.eldebate.com"
+      }
+    },
+    {
       "id": "9eaae51dfa59",
       "title": "La Candelaria investiga el impacto del Ozempic más allá del control de la diabetes - Diario de Avisos",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTUwYVVZU2F4U09NcVhSMnJ5c2lVdmhIX2FueV9jMGdCZmVscDhCbVVDaVp1UTcxTmJyVHlrVldyZUpPa0JkRV9XZjFQQ2xsb3ZWQ1F2N2RBdUxjTm9yMmNZMEx2dVBnRndSTVRuNGJaY1doR3NMZjk5TDlHMEtHWlZXNjZteWkxWXJZQ2k3SHVBZjllNmVv0gGcAUFVX3lxTFBSRG93YkNzV3pCWmVmSWlOQ3dlMkhuZmQ0RHpESzg4U1BZdXFRajF5elBvZUlsVWRPWkNRRVZtelpIN1NXcU5SQVRpUXM5aXloNVpZNE5kdGdjOVlNbk9FUk00TjkzM0V2WnFJWWtXSEVlbGJJYUJsTUxfYnZBZ2JkVGxnWUtOVXJla2loYXMwQ2ZzQndxay1wZTYzMg?oc=5",
@@ -291,16 +301,6 @@
       "source": {
         "name": "Diario de Avisos",
         "url": "https://diariodeavisos.elespanol.com"
-      }
-    },
-    {
-      "id": "b15e583dc3ee",
-      "title": "Sanidad incorpora un sistema robotizado de dispensación de medicamentos en la farmacia sociosanitaria del Departamento de Salud de la Plana - Comunica GVA",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nTjlaM2E4d0l5eVRDUm1fSUZaOEdMNTZnQlNWU0xLeF82VFJuVjZRWXZXaHhzd01tdUtab2txMGIzSEl1TFdnbmwyakRRQkpxcmhwdGh5aklIeEJTNzJpUEFUMHFWQU5SNnZaaDZKaw?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "source": {
-        "name": "Comunica GVA",
-        "url": "https://comunica.gva.es"
       }
     },
     {
@@ -334,40 +334,20 @@
       }
     },
     {
-      "id": "fd44a7a5ab58",
-      "title": "Medicamentos para la insuficiencia cardiaca: los cuatro que alargan la vida y por qué se combinan - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1B3SEw1NklnU1VGRFdIdm9NNmxkN3htWEw4Z0pjb0otbE9hZlRmMDgySmxGd3c4UkZmVk9mMnE4SDNKbi1qQTRkZ0RYeVhHN29aR2k4SnVVRE4xWXk5dGdkUGM0clp4b0hkcnQzRV9sNDdQeFFLQ1VLaDFldTJUX2lqVFVSN1lINnJ3TFNnOVM3UVE4VFRsdTlIWENCM2t6RGc?oc=5",
-      "published": "2026-12-05T08:00:00+00:00",
+      "id": "3f9ccf49a379",
+      "title": "Prevenir un infarto o un ictus: lo que dice la guía americana de 2026 - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5",
+      "published": "2026-12-18T02:24:00+00:00",
       "source": {
         "name": "CardioTeca",
         "url": "https://www.cardioteca.com"
       }
     },
     {
-      "id": "48df7d5a6157",
-      "title": "Más de 1.000 pacientes se han beneficiado ya de la entrega en proximidad de medicamentos de dispensación hospitalaria en zonas de intensa y extrema despoblación - Gobierno de Castilla-La Mancha",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeExpaWp1X2EzbE8xQ1ZLSWFkYjRXY0VKVVV3M2h2c2dZREVWZEtaMF84d2cwcDBQd2QtZDRtcDZNU1dkTFJiamM0LXJwaVB1V09TTHJRam8tRFJ6QXBjVHBSVzFLY09NSDlRalRoS21BZXBtWWl1NDV3a3NUUHhTOFE1dUFpRDQ5V3JjUUJyZnoxOU50ZUFMZGpTOU5ReUd4RE5id0kybFl5SVUtY0o3bDdqQklmM3pfN1VXNXR2Umd5LUpDRUN1ZmRNWUZSalhLZURjYklPeDhPWjctaFgwMg?oc=5",
-      "published": "2026-09-25T07:00:00+00:00",
-      "source": {
-        "name": "Gobierno de Castilla-La Mancha",
-        "url": "https://www.castillalamancha.es"
-      }
-    },
-    {
-      "id": "ac6038813706",
-      "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pQ21XZWY5b2ZBRlpfMnJndllJUW9aaDlpbE5HOV9NUmNaRXFMb2RXSHVmVk4tWGRsajJzUHU0QnNORk1Wd2JTcEQzUGxzemRGQ1dzclh4YTJ5X2VEa0NmRjhUbTFmV3BhYUE?oc=5",
-      "published": "2026-06-09T11:58:27+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "3f9ccf49a379",
-      "title": "Prevenir un infarto o un ictus: lo que dice la guía americana de 2026 - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5",
-      "published": "2026-12-18T02:24:00+00:00",
+      "id": "fd44a7a5ab58",
+      "title": "Medicamentos para la insuficiencia cardiaca: los cuatro que alargan la vida y por qué se combinan - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1B3SEw1NklnU1VGRFdIdm9NNmxkN3htWEw4Z0pjb0otbE9hZlRmMDgySmxGd3c4UkZmVk9mMnE4SDNKbi1qQTRkZ0RYeVhHN29aR2k4SnVVRE4xWXk5dGdkUGM0clp4b0hkcnQzRV9sNDdQeFFLQ1VLaDFldTJUX2lqVFVSN1lINnJ3TFNnOVM3UVE4VFRsdTlIWENCM2t6RGc?oc=5",
+      "published": "2026-12-05T08:00:00+00:00",
       "source": {
         "name": "CardioTeca",
         "url": "https://www.cardioteca.com"
@@ -394,16 +374,6 @@
       }
     },
     {
-      "id": "ec253ef89e81",
-      "title": "Hospitales y farmacias duplican el consumo de biosimilares en cinco años - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOUDRkNGNPejUza0N4cUMtXzdibWVWcHVTTmtzOTFnd2hGR1pfMVJBdXB5a0oyWUZRQlRTZndGQ3Y1X1lzZmw5VzJwczNNR2RGV2g1QlFpQ2xyYndvcWt6VVUzTUlGVC1vWkE?oc=5",
-      "published": "2026-07-02T09:06:15+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
       "id": "704259def326",
       "title": "Una puerta abierta en la EMA - El Globalfarma",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42cWk4dmJqWk42blM3SzhlMnpfbWJia1Z1VE1aZWN3blhkYTlNdUJYQ3hmbWhobjFOVElBRUdMV1VXV25DWlA1NTJSbTk3NmtmdW9nNTV0TFl2RlZVWDB3TEg0U0NCTFdwU3hjdHZ2d3o?oc=5",
@@ -411,16 +381,6 @@
       "source": {
         "name": "El Globalfarma",
         "url": "https://elglobalfarma.com"
-      }
-    },
-    {
-      "id": "686fd69d05ce",
-      "title": "La cascada terapéutica: el error de tratar con más medicamentos los efectos secundarios de los que ya se toman - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcmFOd094d0NkSjFKbVhpaGJkY0wzbFpSRWozT2FtOHNZZkwwYktJRHFNYjhlaUpBaVhVMDBkcUxuc2xyQ09fSXlEUFdRajJ3SG1tSWlaTUZINm1ZdDZINHpmbzVCR1lrYmpxVFhIQUl3T3Juc3EyRHI3SW5Cdl9WMC1HVl9xODZtSjFUNV92YXNyMXRSdnFJcklMaEpCSHlwdW9UeDRnSlRvU2Z5QWxfOURiOGdjTHhoTDVMZllqZFdzY0JfQXUwaVNpR29aNFQ1azBmRjRhQzFMY1kydjViNzVOUmJXZ3RPUUtGUGFCaFJtXzFj0gGIAkFVX3lxTE9UeU9Sd3RFazFzUldoMUdWOGRZODhWQUVDSl92ek5id2YxRmR4Yy1GRVBabWpHdzB1V3FmNHh1STFiTVhycHk1eGtxaDlmTDlLNkFJWTdDUzRlOFR5RlhNWWc2bE94YmtUMUlpNkJ6VnlYNDBCQk8tOGFxcDFiS1hhMzVYdVRMWGdJV1ZjR1poekRSUzg4cHIzem5SLWJseWlCaHltZ3lGNk9iWUVjZU5rQWJMaFJBNU4yV2JnaHlwWDc3S1dncXEyeVFiclNNNEFVendqLWJvMGczaFhaUHVEbFdtX3RpVzU2MVRJNmpXLVBIWG5mSVRzYmtVMWxRcUZJUC1EMUVuRg?oc=5",
-      "published": "2026-10-27T07:00:00+00:00",
-      "source": {
-        "name": "EL PAÍS",
-        "url": "https://elpais.com"
       }
     },
     {
@@ -434,26 +394,6 @@
       }
     },
     {
-      "id": "258beff3bdea",
-      "title": "Más de 108.000 sistemas personalizados de dosificación de medicamentos preparados en Euskadi gracias al Programa de mejora del uso de la medicación del Departamento de Salud del Gobierno Vasco - Gobierno Vasco - Euskadi.eus",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdEQycU9Vc3dSdC1yTHY2cE56bzV6aW9FcU1iZndTX01SeVIwX3ljWS1hcnRJWHZxM05JaUF4NnJNUXFXNWpQY1AxZExvNUJENFJwTEV4X2I4cm9XSjBxcGtOYUxGcDBlTFJxb0xpRUlWbng5OXVBbnhnQV9reHlXQXJsWnJhbFhWVGlvWWpMVzRhdVAwT1hJdFpiV2x4WnJCeXBkWTFOcVUtYXlmTm9yRWFJaThxdERBbElxTzBuYmtVaHpFLU83ODV1cV9EVndUQ3lINngySVlKRUJPbHpYMGctLTRsOV9MMm1xTmNyRW45RnA1RElFTHlQcGxSWnRtM2hBdFlxdWR0S3NMOFdkclNwWDVxX1N5TmJ0M2lpN3ZNYkZXZjY1QzJIbGYzOE5EXzFNbENEZG1UUjNGdGlqekpMdkNaQQ?oc=5",
-      "published": "2026-07-20T07:00:00+00:00",
-      "source": {
-        "name": "Euskadi.eus",
-        "url": "https://www.euskadi.eus"
-      }
-    },
-    {
-      "id": "53a46865a3b9",
-      "title": "Sanidad abre a audiencia pública el real decreto que culmina la reforma farmacéutica de la legislatura - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KdGdxUkQxMk1jOWl5OTN3Si1Gekt3M2xrajZCeEN3VXlORF9MQm9FcEZSVUJhVjU0b3dCREVneVhleDRRdHVadmdmVDc3ZHp5MTBsdzZHd0ZfZ2pPV0Z1eThpdkJ5S1lxM3c?oc=5",
-      "published": "2026-06-19T08:58:18+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
       "id": "9a4050634328",
       "title": "Un fármaco para una enfermedad rara, medicamento del año - Diario Sanitario",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3eG5UUXg5SW1UN1BKNG5HWmVkVTFiUDRQRW1SRm00R2Y2YWw1VFdOUzVHZ3lWb2lyMzJ4aDRnYUhrUV9vd3dmUGR6Snd4WHZpdzMzaW5DMmZ1TmNVWERvajlkRQ?oc=5",
@@ -461,16 +401,6 @@
       "source": {
         "name": "Diario Sanitario",
         "url": "https://diariosanitario.com"
-      }
-    },
-    {
-      "id": "faba45ffd370",
-      "title": "RDC | Cuatro áreas de salud de Beni reducen a menos de la mitad el desabastecimiento de medicamentos - Farmacéuticos Mundi",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQek1US0dNWXNaMUY5ellZR25EM3VLbkJsbTNDWEN3RkFnNWpfXy1ITXFXeUU2VWhSbzBtN25OdjNxUkdtYU5GbGNNanhnSnVUbHZjS0FpS3Npa2RkS3pvVHp0dU04TnNDS2FqNDhyTUFyY3UtNVpMZDc4SFM2NmtzNkpEckQ?oc=5",
-      "published": "2026-12-02T08:00:00+00:00",
-      "source": {
-        "name": "Farmacéuticos Mundi",
-        "url": "https://farmaceuticosmundi.org"
       }
     },
     {
@@ -484,36 +414,6 @@
       }
     },
     {
-      "id": "362ea75539ce",
-      "title": "Las farmacias gallegas dicen adiós a los precintos de cartón para digitalizarse - Galiciae",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWkxiQTlBMXU1dGg1TV9JakxNZVVGYUF4emZUY3JYT3NtN3RWWFhYR1VIdU1teHpnQ0hZOFA0YzN4SUZIWlFBbHYyUEU4cTlZZ1lmZHBoaXFNUUFrU0wya042X2c0N1QzY1hGa0RVa3dPNUdCV0JmY1A0MC1lbmpwRm5MZjV2ZlExYWQxUXR0UmRtY3AwZlc5cHJOSkhCeFIzQ3E2QXBWbkZZcGhWWWd4QldraU5BYUFxNjVfQtIBwgFBVV95cUxPdmEyN0QzeWFRb1ExTEVKc3R1RmJjVXZtUGJCTWFQSEp0Y2NpUWlFblV4Wnh1S3V5X3NtOC16bE9wdHRsNnZWOXY1dU5DcTV1RWJxTGt2c3MzVldwNUo2dVF1dVJLVWFQZE1jMkdNQzhIXzRxRFBHX0VvYWxpcG56UnRVZEVDWlVHVXBocThPSEFacmViWklmN2xMbnJtTjBvYV9nUEhwQ3dkX1lWYmpsdDFoV0F4S1p5QjNRc0YwdUM3Zw?oc=5",
-      "published": "2026-12-18T18:07:04+00:00",
-      "source": {
-        "name": "Galiciae",
-        "url": "https://www.galiciae.com"
-      }
-    },
-    {
-      "id": "9cc377fd7118",
-      "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMDI1cGlZSVJVNGpsTWN4QmlzYmlPbGpRcEdvUi02ME1SelFlajNVaUxlRFhVTWlsSVJ6UF81VzJsN2gwM1dvd1E5UHRQUndmRW5pUUpLdlVaU2JNOHNXRzgyRzEtbGpQdkE?oc=5",
-      "published": "2026-07-21T12:41:04+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "adb1b6437b06",
-      "title": "EL GOBIERNO VASCO VOTA A FAVOR DE FINANCIAR EL MEDICAMENTO PARA LA ENFERMEDAD DE MARIPOSA, TRAS EXIGIR AL MINISTERIO DE SANIDAD EN MAYO SU TRAMITACIÓN URGENTE - Gobierno Vasco - Euskadi.eus",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbjhHbG01SXJaNU51b015R043djhhVUNXcTFEa19EZjU0V0VNcGJqUVl0d2gzMUlsZjNib05WX19kWFpfSlJTOHEwb0xXdVBaX1ZZUjRaUnVpUEMtdGhqN0V4R1JENEE5Vk93THRnOXk3NzFPMmw5cUNYcFpOUjZSWElkckRYT3ZoU2JtazhiWTdDNlVxZEkxSlEwX2RzOWhTYzhEVUZaZnRqQkh4RlhkNmVHU0FmSkdNR2h0WldFaFpwY3V5bWV1Q3liZUhKYXZHcXFOWkhBX0ctSk54bXZtaTgwQVF1WnVKbjRGUXRrR21UMllZRUZWMW8zQzFYWWJxX2VjYWxpX3ZUbWZ1NUVz?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "source": {
-        "name": "Euskadi.eus",
-        "url": "https://www.euskadi.eus"
-      }
-    },
-    {
       "id": "94633ef0d473",
       "title": "Más de 22.000 dosis de fármacos, criptomonedas y un caimán: así cae una red que distribuía droga y medicamentos en lockers - ConSalud",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS0trT3hBLUg3ZE9pZ0NfcWJzNk5GN3BBZVFaNF91V1ZfQVl5Q1ZoSzMzWlVNaDExSE9TU3BYcUJ1M0dJMDBuZy13YWVGRDNHdk9yRTMyYWxlMVdXcl83TjVOUVBEUUs2RUZGc1FfMzNnNERDMURKRDhLQ2xjbGxPbUt5cmxhMlNzT3VDTzBHbEhiRzYwYnFXUFo1WnFKdWEweFRPQWpBZm15c2VabVBBWXFxeVo0cUJFWTU3am1xZXdQd1Bfb1ZXNUdQdzFRY2l2MlpTd1Bfb2xPNXd6UV9zV2lXamp0Qzg3WVVBVE45Yw?oc=5",
@@ -524,23 +424,13 @@
       }
     },
     {
-      "id": "41522172826f",
-      "title": "Los pacientes de la Región pueden retirar sus medicamentos en 12 países europeos - CARM.es",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNengtX08tYUFockNfSGJ0anl4ODN0ZEgxUXVGNGxtNEVUZkg4VGVSNWN0Nm9aczFhZEhGM1RhR2dNYjdraU80cjFKeHdHLWw5aDlXTk1CVDR3cjNJNWtDVHV3OGdnQ3k0Tm5NXzZfYTRUQ1Q2ZkJiRzh2UHpqdEJaMnpn?oc=5",
-      "published": "2026-10-10T07:00:00+00:00",
+      "id": "faba45ffd370",
+      "title": "RDC | Cuatro áreas de salud de Beni reducen a menos de la mitad el desabastecimiento de medicamentos - Farmacéuticos Mundi",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQek1US0dNWXNaMUY5ellZR25EM3VLbkJsbTNDWEN3RkFnNWpfXy1ITXFXeUU2VWhSbzBtN25OdjNxUkdtYU5GbGNNanhnSnVUbHZjS0FpS3Npa2RkS3pvVHp0dU04TnNDS2FqNDhyTUFyY3UtNVpMZDc4SFM2NmtzNkpEckQ?oc=5",
+      "published": "2026-12-02T08:00:00+00:00",
       "source": {
-        "name": "CARM.es",
-        "url": "https://www.carm.es"
-      }
-    },
-    {
-      "id": "913c0d783d63",
-      "title": "La carrera por ocultar el precio de los medicamentos - Salud por Derecho",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS0g5NXc0YzBKZmlXSTVRSV9YMjJuNlk2RzFHOU9HVHpwLV9jWDE4Ykd6RXFsTDdEQ0I1SjNPY2J2VjRLLXdnYmdieGtGT0ctWWlPZjBYMkNoZ1NsRk5yVUI4N0xVbGJUTlZhSWVLekktS0I4Z1dIZ04xek9hOFVUcXA4VW1jVVd3?oc=5",
-      "published": "2026-07-16T07:00:00+00:00",
-      "source": {
-        "name": "Salud por Derecho",
-        "url": "https://saludporderecho.org"
+        "name": "Farmacéuticos Mundi",
+        "url": "https://farmaceuticosmundi.org"
       }
     },
     {
@@ -554,13 +444,13 @@
       }
     },
     {
-      "id": "3bcebb8aacf4",
-      "title": "Se insta al Gobierno de Navarra a incorporar los medicamentos lecanemab y donanemab a la prestación farmacéutica del Sistema Nacional de Salud - Parlamento de Navarra |",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUGRuQVh0SmVyUUNDUWxjT25FN1JmemlEVExKZUFDMEVzVk1LTDRDbGM1cFhsM3oybkJ2ZExIek1jVjVzMHFlTUw2TDFaRTZBTEt6ZlFleTY0WjhtWm1WM255LVRuZXdLdWZoaHlIb2tJUmp2dTVkajhmMTVrNVVnVm11TDNPVVctM3liUDZraGYzY1JwYWNjTVRhX0FzNHUyQWtCYy11Tkl5dkxYbnZWRkJCaVZrQ3FlT0otVU83d0U0N0t3R3c?oc=5",
-      "published": "2026-11-17T09:37:31+00:00",
+      "id": "320a809502cd",
+      "title": "Bolivia traza una ruta de trabajo para ampliar el acceso a medicamentos de alto costo y tecnologías sanitarias a través de la OPS - Pan American Health Organization (PAHO)",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMGdKdjZZanBaV0xBb0RwNW03c3hCb2FtX2k3bFk2RV8tQmxCeDZseGJoNW5zSWhyUGVCUXBLQlRWcThKMWdtVTZCT0FibnZ1eUJGS3RFYmpMZE9nYUdIZlZPSE1TUDh2cE41X2d0YkJqNFhKQ3J2SjFTN2tYdGdnUm5IcDFnRjFoOGxhTjRLeTlDRko0MmIxOFR5cnRMd3BEN0JubDA2dUNVY2FGdG5pYXBlZHE?oc=5",
+      "published": "2026-12-14T18:30:11+00:00",
       "source": {
-        "name": "Parlamento de Navarra |",
-        "url": "https://parlamentodenavarra.es"
+        "name": "Pan American Health Organization (PAHO)",
+        "url": "https://www.paho.org"
       }
     },
     {
@@ -604,26 +494,6 @@
       }
     },
     {
-      "id": "762874471944",
-      "title": "El Gobierno reforma el sistema de copago farmacéutico para blindar la equidad y proteger a las rentas medias y bajas - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GeGNHdTJvcEFCejgyOUt5Qk5VNFpRREE3ZUlIMndGWWlKeUJWTk5JTGJnaUNIaGZOQnJmYlVneTNVOUhpTGFTOF9UeVQ5andLQndla1JsMU1RWG1UNXZ4WTdVcThzeXM2T1E?oc=5",
-      "published": "2026-05-12T13:12:45+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "41f2b80b2c09",
-      "title": "El valor social influirá en la financiación de medicamentos | Roche España - Roche España",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVNuX3ZXT05YWnR2d0w5RVV2YWdqOXNWUEhEN21pd21TdlFPR0xOX0R3WE9qMldTY1RCOHpSenU5SlVoeEtidHZ0TG81dzhPSHhFbXhhdUZsYWpyb1dpeldfS1NwcGNqZFNTRXFDdGFjU0ZpaXRMQlBNcEcxZ1hRZVkySDNnaFJ6YnZlcW4tbkotVVFDUjhOc2tPN1h0OWE4S2c?oc=5",
-      "published": "2026-07-02T07:00:00+00:00",
-      "source": {
-        "name": "Roche España",
-        "url": "https://www.roche.es"
-      }
-    },
-    {
       "id": "6ce889063b5b",
       "title": "Tomás Cobo, presidente de la Organización Médica Colegial, sobre 'Hi, Doctor': \"Hemos actuado desde que los pacientes han dicho que les han dado recetas sin mirarles\" - Telecinco",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa3NDeHBGdlpEX2F6dFpVUTIwa1BWRHdXRks5bURKMWVBcXdzWGx6Q2RySF9ka1B6QU5BQmlvM25oMWNfRTNLVGJsVy0zOUFXZGFpaTgyRXdDYl9vdHo1RldRVVpDOGQyX3NmcVUzODAxWlk4dXFZbFo0VXN1QllHNm1oWjdENGJDcUxtSEZpVFdWajZDVTFabkRmWHVBRnQxTmxYMnAtNVVQVVZXZ21MTmJnc3c2YnJadnJid2tYakR1dnFRRzBjY2sySVZBMWwtY2ZyYUlFRk1sSW4yM3I5WGFVSkpXNkk?oc=5",
@@ -631,16 +501,6 @@
       "source": {
         "name": "Telecinco",
         "url": "https://www.telecinco.es"
-      }
-    },
-    {
-      "id": "42912d214e74",
-      "title": "La nueva app Salud Más Fácil ya está disponible para consultar información sobre medicamentos en lectura fácil - Plena Inclusión Madrid",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWdQcXM1bmhKS1FLekEwNnFORzBCcHUtMmpTM3VMNlBqVFRQWUg4cWdLWnBYQTFOdkh4Z2Z0Z2sxVjY5NEZPUDFHZXNoa19XTnBIbGViZGVWQkgyS0ZWQnVIQmd5VUUza0swWGp5VW9yUFNwRTR4c1VPcFlOMmZIUXFBcWpzMHlKZGQ0QThibU5oTERIOVpxcDVwRE1BN2JOQkJYMGprSmpHanZkZVNSWVJQVVR2bWY1OFNoQkc2TURQM3REc2tfRnZEeVZ5X0tfWVFnbm44QWV4cTJn?oc=5",
-      "published": "2026-10-15T07:00:00+00:00",
-      "source": {
-        "name": "Plena Inclusión Madrid",
-        "url": "https://plenainclusionmadrid.org"
       }
     },
     {
@@ -654,26 +514,6 @@
       }
     },
     {
-      "id": "be2d364d6bc3",
-      "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZTjNCZGwzT0FIenFmZVptV3JYUGVZU2JaY2hBVE1fSGx6THFpcFYtd194U1hCbW9HQ0tKWF9xNi1EejdzY2pRejhHZUFzcVBaZjlTS1RwM2IyX1FWdUVuM3BDeURoaHBNYkE?oc=5",
-      "published": "2026-05-26T11:48:39+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "1c096c70d1cd",
-      "title": "Escasez de medicamentos en Europa: cómo está respondiendo la UE | Temas | Parlamento Europeo - European Parliament",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa2F5SllycVlQZmxTWGloeEMyOUdUZV81cXJyWkJkZWN3V2FOTk5QY19wODBNc19yMmExcmJtaWVERzBLazBQazE5R3E2dnBtSnNpWklpbTJ5VVBtQnFsRTFKOUxrQWI5UXExT2luTXZVdEVIZlhBSWZoTlhHWFAzcXY1SnRnVkhQSHA4am40QzVQOGFmclVXM1VVRjlHREJydXRrTEFPLVZpWkF4REFSTURyMkVFd1o3OFY3UUlUN00tUDJ0Zncw?oc=5",
-      "published": "2026-03-31T07:00:00+00:00",
-      "source": {
-        "name": "European Parliament",
-        "url": "https://www.europarl.europa.eu"
-      }
-    },
-    {
       "id": "2fb2f2228676",
       "title": "Paraguay inicia la evaluación de su sistema regulatorio de medicamentos con una herramienta de la OMS - Pan American Health Organization (PAHO)",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUhza2xVdlprTXdhLXZ6ejBZV2RSQkIyQ19EUEtoN3BpRUh1bG5RSktMVjlZd1Fqc3JCMFdEdUxzVjJyUnNPNzAyWUJ4RzdRMjNESWZLMHRBcUdTM2ItSlp0VzRrSktleERQQTZFM2dDV2pZRmRnYjZXWkM0N2FNbFpYMzVmdUVxcGM0eHVBOTJ5NlQ4WjM3Z0JPLWdCV3gzamcxNEVzLTFXc1FYT0tMN1psbkVvaURRS0w2SkdR?oc=5",
@@ -684,43 +524,13 @@
       }
     },
     {
-      "id": "32e67cc2333a",
-      "title": "FEDER traslada a Sanidad sus aportaciones para agilizar el acceso a medicamentos huérfanos - Diariofarma",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmZzSk5QZWZDZVBxOU56M2tKWG9HdFdjWGtZMV93Y2lHNW05ai1sVWl6djdWdVdLNF92YUZRQl93RS1JbHRYT2kwdFkyS2VkSUptZW5iNUF3ODF3WWFzTXR4VnVhTnZuSjRkM3lnblhIWHdQeVNVbzZIQWZ0aXVXYTdfcGV4YzRyQ0Q2QzkyWmVEU3I4bGdxRDE3Z0FZaTVqOG90WWQ3Qkp0bWxuTlREOG1MdkdYNEJDSVNrLUFFcFl3dHM?oc=5",
-      "published": "2026-09-09T07:00:00+00:00",
+      "id": "b15e583dc3ee",
+      "title": "Sanidad incorpora un sistema robotizado de dispensación de medicamentos en la farmacia sociosanitaria del Departamento de Salud de la Plana - Comunica GVA",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nTjlaM2E4d0l5eVRDUm1fSUZaOEdMNTZnQlNWU0xLeF82VFJuVjZRWXZXaHhzd01tdUtab2txMGIzSEl1TFdnbmwyakRRQkpxcmhwdGh5aklIeEJTNzJpUEFUMHFWQU5SNnZaaDZKaw?oc=5",
+      "published": "2026-11-10T08:00:00+00:00",
       "source": {
-        "name": "Diariofarma",
-        "url": "https://diariofarma.com"
-      }
-    },
-    {
-      "id": "04330462fd65",
-      "title": "Press and communication - Noticias - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54SkZmakFMY1FfQ1BWdG13b3g1c096ck1Yd29jc09OamtXeHhkcThLTGEtSlF3QXpUM2ZIanJTQklMdkVwQ3VYZVJyaHRNWU5QVzJwY0JTNXZMNkhLb0h5cFVPSzNQUjF4ODNwWE5B?oc=5",
-      "published": "2026-02-18T08:54:45+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
-      }
-    },
-    {
-      "id": "b0ee7c5a7587",
-      "title": "Medicamentos para adelgazar: cuáles hay en España, para quién son y cuáles paga la Seguridad Social - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlo5MTM1a1p4dlZ2dmNhcFpPUEpjZEt4TG9oN0h2ZmE5a1ozcWtiRmRRdWtoRFp6eC13VXdXUHJpNFRJdUhmczN0NVg3TDYwRGRteVFhaGg2Z1pyeXVfRF8xajNubWphNUd4enhVNklyd3dSeG5HUmlVU3RuaFJJdQ?oc=5",
-      "published": "2026-11-04T08:00:00+00:00",
-      "source": {
-        "name": "CardioTeca",
-        "url": "https://www.cardioteca.com"
-      }
-    },
-    {
-      "id": "35cfe10c8e7a",
-      "title": "Resistencia a los antibióticos: causas y cómo prevenirla - El Mostrador",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcWVZczI2MV9YSWtlX29tWXVaQWZmQXBfX00talV3c3RlYVBuUUYtRjVjZDdCdkhBV3ZtYm80ZVppWG1tanBDM1pRTUVRbGpXNDlmNnU1b24wOUN3ZElKcVJPdEJuby1MaG8zMk8yak9UZHUzeC1xR2lVWHNzWXdnZ0NUS1BDWmIzQ2tiY2VhWXR4dUpvWE9VRF9MUXV4azM4Skg2TUI0SEVRVGRlcjYtU0l4TGZYb1Bod2ZqNEVERTNUVzdTSXdKaS1iNjMyT1liaGlISmwyQjlsMk1iREI1djJwRTR0ZmRYemt4dlJBT3RUTWs?oc=5",
-      "published": "2026-12-20T03:40:30+00:00",
-      "source": {
-        "name": "El Mostrador",
-        "url": "https://www.elmostrador.cl"
+        "name": "Comunica GVA",
+        "url": "https://comunica.gva.es"
       }
     },
     {
@@ -734,13 +544,13 @@
       }
     },
     {
-      "id": "f555c3db3b4a",
-      "title": "Red de alertas de medicamentos - Comunidad de Madrid |",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmSnZSY0hhRXlHNmJLZmdGb051RmhyaXk5MjMtZ0NaRktiTzdqUENDNGlUQUN5QjBZQVBCT191b1JjanlOcF9sV1hud0tsZjFCTHo1dkh6VmppM3lRTU9DMFhDQ0hlWXJSajZz?oc=5",
-      "published": "2026-05-06T07:00:00+00:00",
+      "id": "35cfe10c8e7a",
+      "title": "Resistencia a los antibióticos: causas y cómo prevenirla - El Mostrador",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcWVZczI2MV9YSWtlX29tWXVaQWZmQXBfX00talV3c3RlYVBuUUYtRjVjZDdCdkhBV3ZtYm80ZVppWG1tanBDM1pRTUVRbGpXNDlmNnU1b24wOUN3ZElKcVJPdEJuby1MaG8zMk8yak9UZHUzeC1xR2lVWHNzWXdnZ0NUS1BDWmIzQ2tiY2VhWXR4dUpvWE9VRF9MUXV4azM4Skg2TUI0SEVRVGRlcjYtU0l4TGZYb1Bod2ZqNEVERTNUVzdTSXdKaS1iNjMyT1liaGlISmwyQjlsMk1iREI1djJwRTR0ZmRYemt4dlJBT3RUTWs?oc=5",
+      "published": "2026-12-20T03:40:30+00:00",
       "source": {
-        "name": "Comunidad de Madrid |",
-        "url": "https://www.comunidad.madrid"
+        "name": "El Mostrador",
+        "url": "https://www.elmostrador.cl"
       }
     },
     {
@@ -764,16 +574,6 @@
       }
     },
     {
-      "id": "fec1af0e524a",
-      "title": "Sanidad actualiza el sistema de precios de referencia de medicamentos con 26 nuevos conjuntos y suprime 21 - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2ZITnJINlV0VGhzRGJEX1FkbXEzYktrUTJyWmc3R2V0aXpnU1lwcDNVZmNVaHlRQUdCc0h2eDgyQjVJSmZidlBRLTFSbzA1SUtVUm5GMGltS3RYYkRuWmRnLWVoSGthdDBpOUxUWkVaYU5UTjRQYUMwcWlwMzEzVGh5MjBtQmpwZnhDLWJ5R1dBWXlIY2FISWxWNEptcElTckZrRVJFSi0?oc=5",
-      "published": "2026-10-07T07:00:00+00:00",
-      "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
-      }
-    },
-    {
       "id": "a400aea1e6f0",
       "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega - MinSalud",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5",
@@ -781,26 +581,6 @@
       "source": {
         "name": "MinSalud",
         "url": "https://www.minsalud.gov.co"
-      }
-    },
-    {
-      "id": "4ce22fcd80a8",
-      "title": "Medicamentos biosimilares - Comunidad de Madrid |",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BeTNHRXV0cVdnbU5XSEhRRUVwTmlnT1EzbWlEbDFGX2dUMG5FbzU2bW5xbWVadkRDVDJuOURLTkZQVmx5cG4tZ3dNU0Q2ODZCYTBNdjlKLS1KZzA2VkgtMDFyd3JvX2xaTVdVXw?oc=5",
-      "published": "2026-04-23T07:00:00+00:00",
-      "source": {
-        "name": "Comunidad de Madrid |",
-        "url": "https://www.comunidad.madrid"
-      }
-    },
-    {
-      "id": "8979a8af749b",
-      "title": "Este fin de semana se interrumpirá el uso de la tarjeta sanitaria para prescribir y obtener medicamentos debido a la transición al nuevo sistema de receta electrónica - www.caib.es",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRTJhc3doZU9Tbm1LQUEtTHJ4VlRHMkdfcjhrQ3o1UkxqY0ozRThMWWx0ejYtUFhRVnYtQ2dVcHozSVpPb2Y5YmxNRWZiZHJGdVJnbjhfZ3ZONGphZnc3MExhZ2J3RVpGQnBoeUdZaUZTZzJxTmVtSWJWc01kM0JwUHlveUhpU2JEZ1hZRy0yRW50TVFKMXFHXzdiUWdfakdOMVhiSGhIdmJaYldpdllxcE9XV01qMlY1VVplRFV1V0FMOENKTmRrXzF4TnplVFZYWkhfbkEtNFpOMGMzNGJRUTFMUEdkNnptcXpURHJ6ZmcyY1R0ejNkcWVTSTV3XzhtQzdNSHc1TzZrYkNtOGZCT3V5aHdVVjRNeWc?oc=5",
-      "published": "2026-02-18T08:00:00+00:00",
-      "source": {
-        "name": "www.caib.es",
-        "url": "https://www.caib.es"
       }
     },
     {
@@ -814,26 +594,6 @@
       }
     },
     {
-      "id": "a2687c4e4634",
-      "title": "Retatrutida, orforglipron y los medicamentos para adelgazar que vienen: qué se sabe - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2d6eXQ5UUF4dFRLOVpNVFkzNnR2ZGltM3V0YW5vbFppLThhU1lRamJQY1UteWVwX3ZrNThkU1p2RTFJWkg4N0M5Y25tN190Q2M4UThiUktGWW5DbFBwX3NMZkZzekVsVndxa1RxSERtRjVtOGxQZDNBTnFhVzhTZUJXVGlZWXhETjUyTS1RbThlN0kyeEFjdVYydk8?oc=5",
-      "published": "2026-11-07T17:04:04+00:00",
-      "source": {
-        "name": "CardioTeca",
-        "url": "https://www.cardioteca.com"
-      }
-    },
-    {
-      "id": "367f57d6035f",
-      "title": "Un estudio destapa nueve muertes por el uso de Nolotil en dos años en Alicante, siete de ellas de pacientes británicos - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUmJKaTRlSVp3SU04aEZLQmYtT0JmU1lyekhNc0hfVnRtWTZyWmhvQkZQekJxek5uSm9Ra2lybXdadWZ5cXVJem03aW16M1BGYXlhV294LVlZblQtMmtvY1hTaTlIc3UtS2RobTdIZjRmX0ZzeFllcE5IM1pIMHBLbjBfTjBUNGxWTjMtTFlmWnVzbzhOM1JnRXc5czc2RWlFaVZRSkdxVUpJbFl2LUx0emhSdE95eVNTbUJJbUNYcUw3UHZDcE1Wd2N6MGptbDBaNTQ4dkpyc2hIVzBsYmt0d0QxdFdUa1c3NE96S216OHQ4ellCVlprU21vcnF3YTTSAZMCQVVfeXFMT1JVM0pldjBPTGQyeTJYVV9mU1ExV3ppMzF6LS1MZlV2a3JRd3hiRDAxQVVtdlhpVS1IcmZtVlpCQWpVNktGTTYyWEsyTWtrZzFxdnNHdTF6UENlc2VpTzhob1RxX3g0ODBoRDZkSE4zbUhRSVhCSV9ObE1iSXRKc0ZIbGZxV1JTYnByemRkdXEzcmZzTjQ4UFF3RkNnR2NKVXBlVUExNlMtampUTzVnVEJRVk0tbXFXQzBELU41em82VzY5SEJHa2pQLU1TYnFQU1lTTzhxMGRXaTNCUkQycnVNQlF0SzBQQ0VwZV9pclZyMm5LSUtOWFZ6bmR1UjBUTGpYdW5xSFQ4dGVZUVc3NXNIdG8?oc=5",
-      "published": "2026-11-15T08:00:00+00:00",
-      "source": {
-        "name": "EL PAÍS",
-        "url": "https://elpais.com"
-      }
-    },
-    {
       "id": "99c96748c78b",
       "title": "Fracasa oootra vez Gobierno federal en el reparto de medicina - vanguardia.com.mx",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc010NlZGQXhFTTZqc0Q3emloeWMtb2tYc1VlQlJRdDRNaThpUHBQeE1jWFFoVWhjS2I1TmszYlprM08tYnU4YUNIYXB2Tk55Tzd3d29ram96OHlYODdRSVpKZmR3WUNFbG5DOUFub3EwNmFOQUxSOTBPbEdGSUZlSTNvcVJOLTlFQ0d0Q2JEVVFWdDB6MmIxZG94UmxxQTk0dEVYTzkyV0U5UWVzeURabXIxc0U?oc=5",
@@ -841,6 +601,36 @@
       "source": {
         "name": "vanguardia.com.mx",
         "url": "https://vanguardia.com.mx"
+      }
+    },
+    {
+      "id": "48df7d5a6157",
+      "title": "Más de 1.000 pacientes se han beneficiado ya de la entrega en proximidad de medicamentos de dispensación hospitalaria en zonas de intensa y extrema despoblación - Gobierno de Castilla-La Mancha",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeExpaWp1X2EzbE8xQ1ZLSWFkYjRXY0VKVVV3M2h2c2dZREVWZEtaMF84d2cwcDBQd2QtZDRtcDZNU1dkTFJiamM0LXJwaVB1V09TTHJRam8tRFJ6QXBjVHBSVzFLY09NSDlRalRoS21BZXBtWWl1NDV3a3NUUHhTOFE1dUFpRDQ5V3JjUUJyZnoxOU50ZUFMZGpTOU5ReUd4RE5id0kybFl5SVUtY0o3bDdqQklmM3pfN1VXNXR2Umd5LUpDRUN1ZmRNWUZSalhLZURjYklPeDhPWjctaFgwMg?oc=5",
+      "published": "2026-09-25T07:00:00+00:00",
+      "source": {
+        "name": "Gobierno de Castilla-La Mancha",
+        "url": "https://www.castillalamancha.es"
+      }
+    },
+    {
+      "id": "686fd69d05ce",
+      "title": "La cascada terapéutica: el error de tratar con más medicamentos los efectos secundarios de los que ya se toman - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcmFOd094d0NkSjFKbVhpaGJkY0wzbFpSRWozT2FtOHNZZkwwYktJRHFNYjhlaUpBaVhVMDBkcUxuc2xyQ09fSXlEUFdRajJ3SG1tSWlaTUZINm1ZdDZINHpmbzVCR1lrYmpxVFhIQUl3T3Juc3EyRHI3SW5Cdl9WMC1HVl9xODZtSjFUNV92YXNyMXRSdnFJcklMaEpCSHlwdW9UeDRnSlRvU2Z5QWxfOURiOGdjTHhoTDVMZllqZFdzY0JfQXUwaVNpR29aNFQ1azBmRjRhQzFMY1kydjViNzVOUmJXZ3RPUUtGUGFCaFJtXzFj0gGIAkFVX3lxTE9UeU9Sd3RFazFzUldoMUdWOGRZODhWQUVDSl92ek5id2YxRmR4Yy1GRVBabWpHdzB1V3FmNHh1STFiTVhycHk1eGtxaDlmTDlLNkFJWTdDUzRlOFR5RlhNWWc2bE94YmtUMUlpNkJ6VnlYNDBCQk8tOGFxcDFiS1hhMzVYdVRMWGdJV1ZjR1poekRSUzg4cHIzem5SLWJseWlCaHltZ3lGNk9iWUVjZU5rQWJMaFJBNU4yV2JnaHlwWDc3S1dncXEyeVFiclNNNEFVendqLWJvMGczaFhaUHVEbFdtX3RpVzU2MVRJNmpXLVBIWG5mSVRzYmtVMWxRcUZJUC1EMUVuRg?oc=5",
+      "published": "2026-10-27T07:00:00+00:00",
+      "source": {
+        "name": "EL PAÍS",
+        "url": "https://elpais.com"
+      }
+    },
+    {
+      "id": "adb1b6437b06",
+      "title": "EL GOBIERNO VASCO VOTA A FAVOR DE FINANCIAR EL MEDICAMENTO PARA LA ENFERMEDAD DE MARIPOSA, TRAS EXIGIR AL MINISTERIO DE SANIDAD EN MAYO SU TRAMITACIÓN URGENTE - Gobierno Vasco - Euskadi.eus",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbjhHbG01SXJaNU51b015R043djhhVUNXcTFEa19EZjU0V0VNcGJqUVl0d2gzMUlsZjNib05WX19kWFpfSlJTOHEwb0xXdVBaX1ZZUjRaUnVpUEMtdGhqN0V4R1JENEE5Vk93THRnOXk3NzFPMmw5cUNYcFpOUjZSWElkckRYT3ZoU2JtazhiWTdDNlVxZEkxSlEwX2RzOWhTYzhEVUZaZnRqQkh4RlhkNmVHU0FmSkdNR2h0WldFaFpwY3V5bWV1Q3liZUhKYXZHcXFOWkhBX0ctSk54bXZtaTgwQVF1WnVKbjRGUXRrR21UMllZRUZWMW8zQzFYWWJxX2VjYWxpX3ZUbWZ1NUVz?oc=5",
+      "published": "2026-11-18T08:00:00+00:00",
+      "source": {
+        "name": "Euskadi.eus",
+        "url": "https://www.euskadi.eus"
       }
     },
     {
@@ -854,13 +644,13 @@
       }
     },
     {
-      "id": "ba1797159092",
-      "title": "La OMS impulsa herramientas digitales para detectar medicamentos falsificados; México enfrenta alertas sanitarias - El Imparcial",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcmlPMjVnbjJvUThFZTItcGlZT2JUWElsOF9GVnhhRENYSUlkSkJkRkRsU2tnMXJ4ak8zQ3pXc3hTWlk2OVR3SHVzaFFPdzIzY1p5bHZRWE5DTFo3SUhOQmFDQWRYaTJQTUZLUkRvTk5BeUlhdlhSdV9hcU50UFMxUUpyYjNVSkQteFphTVVIdlNiRlpnZzFqUUZ1cU1xU1N2aTdVSXpHdmdTQmVCR3UtcXFtYWpJVElLa3dSRTlnOVBMS0IwX05fTlpnaG5hZUFaSG05Q1VqU1JZd3h4aVhDaDBkZC1fay1WRGp0OHlaV0NxZjA1T0HSAZACQVVfeXFMTVBUa1E2ZWl3R25zekhFNUdXSkF1RWNqeUQ4bDRTTlZyRktzZ05KZVNQclowMDdTaWEzbThfYWQyV1FfVWlqdzNBcmhmV2FMbi1iTlZ5cE9ZempWVkJVaGZoWnZBUXFUdV9hdTFfMG1nbE9CdkgwWjlRNFE0ZFJwTjJlY3JIQ0JlYVRXaTBQYWxfcFlqc21DdHpPek1MTEp2T0hXajdKUzFMd1pWcTdPYjB5REdkd0NrTzVCbEUzT1F1dEtCZEUtLTEwbWUySzhRcjd0eVBrT1JIS1U0QXJUTDZVbUFsS1JZTm8xNi1kMldRc3V4TVBWUjJGVUpkOTBHbmphLW1zYmlLM1JIZTFIT0s?oc=5",
-      "published": "2026-12-20T04:30:01+00:00",
+      "id": "3bcebb8aacf4",
+      "title": "Se insta al Gobierno de Navarra a incorporar los medicamentos lecanemab y donanemab a la prestación farmacéutica del Sistema Nacional de Salud - Parlamento de Navarra |",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUGRuQVh0SmVyUUNDUWxjT25FN1JmemlEVExKZUFDMEVzVk1LTDRDbGM1cFhsM3oybkJ2ZExIek1jVjVzMHFlTUw2TDFaRTZBTEt6ZlFleTY0WjhtWm1WM255LVRuZXdLdWZoaHlIb2tJUmp2dTVkajhmMTVrNVVnVm11TDNPVVctM3liUDZraGYzY1JwYWNjTVRhX0FzNHUyQWtCYy11Tkl5dkxYbnZWRkJCaVZrQ3FlT0otVU83d0U0N0t3R3c?oc=5",
+      "published": "2026-11-17T09:37:31+00:00",
       "source": {
-        "name": "El Imparcial",
-        "url": "https://www.elimparcial.com"
+        "name": "Parlamento de Navarra |",
+        "url": "https://parlamentodenavarra.es"
       }
     },
     {
@@ -874,33 +664,13 @@
       }
     },
     {
-      "id": "33c97a7d0e8d",
-      "title": "Salud y el Colegio de Farmacéuticos implantan un programa que facilita la dispensación de medicamentos a pacientes externos en los hospitales comarcales de Navarra - navarra.es",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPZXd6M0RTMF9ZUUkyS2J5UXVtMzU5TUZZRGcwTWk0RTEtdDNRVHBZekxRa2ZaZHVIVGJ5amI3M3p4eWpXWURhUVVUR2pCTFRueXV3NTM3RExScjZRM3FTMktLeUhReEwtQ3NDbm11VUJ0VEI1aUdZbkNvckhhRWNOay1ybEQzS3F3SVdadTdRMkJ1a3cwNUpJTU1jakZhYUN0NWhHV0kxSTNSekNiZVZnU0xNNkRmLU1ISVdNRThWc1VrU29jMWRrdnJkZVZHZ2txaVotV2VYaUxyZjVtU3hpUXJIci03b2JnSzhNNEQwOGJaU1ZWR3ZYUGJObjBCc2VCZ0RFYmJac0RtT0xBWUVVQmV1aGlyZ1ZmOE0xRVVRLWdjUWVqOXo2aVhqcWxnaEZlMXc?oc=5",
-      "published": "2026-03-09T07:00:00+00:00",
+      "id": "ba1797159092",
+      "title": "La OMS impulsa herramientas digitales para detectar medicamentos falsificados; México enfrenta alertas sanitarias - El Imparcial",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcmlPMjVnbjJvUThFZTItcGlZT2JUWElsOF9GVnhhRENYSUlkSkJkRkRsU2tnMXJ4ak8zQ3pXc3hTWlk2OVR3SHVzaFFPdzIzY1p5bHZRWE5DTFo3SUhOQmFDQWRYaTJQTUZLUkRvTk5BeUlhdlhSdV9hcU50UFMxUUpyYjNVSkQteFphTVVIdlNiRlpnZzFqUUZ1cU1xU1N2aTdVSXpHdmdTQmVCR3UtcXFtYWpJVElLa3dSRTlnOVBMS0IwX05fTlpnaG5hZUFaSG05Q1VqU1JZd3h4aVhDaDBkZC1fay1WRGp0OHlaV0NxZjA1T0HSAZACQVVfeXFMTVBUa1E2ZWl3R25zekhFNUdXSkF1RWNqeUQ4bDRTTlZyRktzZ05KZVNQclowMDdTaWEzbThfYWQyV1FfVWlqdzNBcmhmV2FMbi1iTlZ5cE9ZempWVkJVaGZoWnZBUXFUdV9hdTFfMG1nbE9CdkgwWjlRNFE0ZFJwTjJlY3JIQ0JlYVRXaTBQYWxfcFlqc21DdHpPek1MTEp2T0hXajdKUzFMd1pWcTdPYjB5REdkd0NrTzVCbEUzT1F1dEtCZEUtLTEwbWUySzhRcjd0eVBrT1JIS1U0QXJUTDZVbUFsS1JZTm8xNi1kMldRc3V4TVBWUjJGVUpkOTBHbmphLW1zYmlLM1JIZTFIT0s?oc=5",
+      "published": "2026-12-20T04:30:01+00:00",
       "source": {
-        "name": "navarra.es",
-        "url": "https://www.navarra.es"
-      }
-    },
-    {
-      "id": "844ba10d0ee5",
-      "title": "Sanidad permitirá que los fármacos genéricos compitan por precio y que el paciente pague más si quiere uno de marca más caro - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZl9KVV9OUnJoMTIyZGhlc0NPMVhnZUlKUmxyTDRHcnlWR0hoLWoyMVBCNTlsWGwzY2hrV1hqdVNIOHNHZnBCZlFqTlJISUJhb2VSTm54QVJPeFZ5aURBMTNMdUZIQV9Wa1FlNHFtMGdCUENmajZ6VW9Xa3lEcGpHNzhTNmtQZDYyRl9yQnI4OVFObFRaYjBkeWNscTNtWXdZajZXV3FuMGxnZXNUSEgxdmY1WWl2eksxY01RYTktdFB1blplTDRGMkI1c2U3c0cwUWdnSDVnRFNBQlpqZDJnR0JJcEs3UWVYVDA0a29zSkx6T0JDaFHSAYoCQVVfeXFMTVpYMEJ1dTRZXy1IRkk2M0Zpc3RScW5Zci1maVpLcExtdV9OQTZ2bnEzTEtBZnp6RmFJcFV5UUF0WlZJZklJUFlucDllaWREQXRRY1I2SXIwakU3Yk51Znc1djgwaUJUdjN4TVVaakp5MGlCbnFoZ0FkMHBHQVBmYkgzQmQ1RXJKRWNVbWJXUVlXRTk0ZmlWWkxVMjJxQ3V5RXNuVVBHQU5tMXhSQ0pMbjNjcDdYeUFpLVhFQngwREJCZG1xMFpzOHBWWllYX1p0QWJRNWRnRWpVMFZ1UE5nemdEZFlyQXNyTGFYLTFUREVHa0FaTmk0N1I0UFFKc0JLa0syN1J4UHVveGc?oc=5",
-      "published": "2026-07-21T07:00:00+00:00",
-      "source": {
-        "name": "EL PAÍS",
-        "url": "https://elpais.com"
-      }
-    },
-    {
-      "id": "901f042b7db1",
-      "title": "Sanidad digitaliza la retirada de medicamentos en las farmacias: \"Adiós al cúter y la burocracia\" - RTVE.es",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVBtSGhhMGh2SDRvZEQwWEJTTlpPdGg2RjFCNmtKOTBSS01TeHh3SnRZM2ZLRlhuWEpEQ0p2UVRMNk5fMzZpZ1RPczBLdWo3N2xVT2M2OGQ2MV9kZXRsZzhmTmYxeUdBR3JnNVhtcDR4T21XZmFfNG1pV2pYTUpETGxKd1NuaG1ia29LeWcxa3BHVmVDbTVsMU9DM2Y0S2N6M0tRbUJQLUdhQmc3MlhieHJKVjNoeWlx?oc=5",
-      "published": "2026-06-09T07:00:00+00:00",
-      "source": {
-        "name": "RTVE.es",
-        "url": "https://www.rtve.es"
+        "name": "El Imparcial",
+        "url": "https://www.elimparcial.com"
       }
     },
     {
@@ -924,13 +694,13 @@
       }
     },
     {
-      "id": "617930b3fe35",
-      "title": "Funcionarios de autoridades regulatorias comparten experiencias de formación presencial en medicamentos de origen biológico - Pan American Health Organization (PAHO)",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSnFHTnY4YjhQMm5VejlPSWc5OUo0YTM4ckNTdmROY2NfbHo0TU9ua2Rlb1lxYkNiOXVqb3hyeDExdllRYzBmb09sRnpwd0RabTJLSkJqOFZnR0VXS1JhX3pKRWRmRExBN1ByeDBhMmRmeXAyXzNWZGhoUTE1SU9na0l5d29HaWowTzJTRTA1OGUyWUtnaktQTnBBaThPVVdua2cwb1RNSjdZaVU0U0VQNTg4OA?oc=5",
-      "published": "2026-10-02T07:00:00+00:00",
+      "id": "41522172826f",
+      "title": "Los pacientes de la Región pueden retirar sus medicamentos en 12 países europeos - CARM.es",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNengtX08tYUFockNfSGJ0anl4ODN0ZEgxUXVGNGxtNEVUZkg4VGVSNWN0Nm9aczFhZEhGM1RhR2dNYjdraU80cjFKeHdHLWw5aDlXTk1CVDR3cjNJNWtDVHV3OGdnQ3k0Tm5NXzZfYTRUQ1Q2ZkJiRzh2UHpqdEJaMnpn?oc=5",
+      "published": "2026-10-10T07:00:00+00:00",
       "source": {
-        "name": "Pan American Health Organization (PAHO)",
-        "url": "https://www.paho.org"
+        "name": "CARM.es",
+        "url": "https://www.carm.es"
       }
     },
     {
@@ -954,13 +724,13 @@
       }
     },
     {
-      "id": "8cebee99294a",
-      "title": "IMSS-Bienestar: por disposición de la ley general de salud, suspenden los servicios médicos y de medicamentos a estos mexicanos - Ambito",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSEUzQ2c2SjhOUndzVXpZR1dhajRSZ1kxb3I0T09qaUJxWExOQkl6Z053WlBnSF8yMFdFOTI5TzVfX0JIZ2hWR191QnhSVlctTDU0OHVQem5CREROWnptX0tlRnhrYk05bHBVTERiUlVFZ2NzVGQxZmg3MVNBcHVLbTdmYlR2bzllMG94UU83Vm8ybWx4Ql9nMzNQcGVBdHhRc0ZjdW80dDh6SVpQWHFjLTEwT3NPNmU0MlhXd2Zza0V2SG1wSFVxSHRaMmY2enVqb1B6M0xzcE1oZ25mU2x2c1dZT0FodUowT25xQWRRSjgyUVRPR3NrZEIyMEVkd9IBgwJBVV95cUxPT3F0QmplYkhEellMQjBabFY5X21mRm5qQ1Jaa2E1UmZHRUliVXNSeVF5cW8xVXdsUGZXNWdhcENtUFpjajNnSjQyQ1QyYjVLSUZ3SHBoZndVMkJMUmdlc3dhajltb25ranUtd1N1Z0pBQVhDeFc4ZmoyRk81UFBjalNsTzJqLUxfLVhxU2VFT3l6RWxFbEZWM3NzbkN3dWJtWW04dlJfeVdmRDJIeExTNjlRMEZJZ3pfNTBIMUtFT3VoTnVBZHZiZ19SYXNjN0dnMkNIVHFvLXBtcFNkNGhOZTFaWUJWRGRKZFktdkJYSDZ5dlpYRVJQZGtab2lla0hIcnh3?oc=5",
-      "published": "2026-12-17T16:57:22+00:00",
+      "id": "d4f96c2b9556",
+      "title": "Acumula tropiezos compra de medicina - El Norte",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPYTMzS0UzSEFKQU9Kci12bm1zc1dmYkZOSTZDVzJlY2J2WGppb2xZNWVWMkk0MGxMSmktM3ZLaVVJZWxIbk9yQU1pSHA1eHFoNEtTalV0Mkd4dmYtb2dZNkdXeWZsa3dQbHZ0aTFUMjE1WWFQVVRnczN0TFh3dTRyS2R6ZzVIajgwNXg5R2psV1BPa2RDTWM4NmQta2ZmSmlHT0F1VUZOQjh0TEEwWExOdUh4Z1VpN25YMnEyOXpWOVNLcnZVaWtwSzdobmhPNGhCSTFtVUxuUVlxa3ladkg4ck8xS1NUYVFBeFBNZ1BXbm5sZkNOVHdxVENvVzN5T25wS1dxNWh6di1mTW1wTjdzQlVJUVUxLXJRd1ZSQWlDbi1FekduaU9hZUhR?oc=5",
+      "published": "2026-12-20T13:27:30+00:00",
       "source": {
-        "name": "Ambito",
-        "url": "https://www.ambito.com"
+        "name": "El Norte",
+        "url": "https://www.elnorte.com"
       }
     },
     {
@@ -974,16 +744,6 @@
       }
     },
     {
-      "id": "ec841d1af256",
-      "title": "Plan de choque en Salud: medicamentos y procedimientos - Defensores de la Patria",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNS2hMV2JfUnlVU0pIYTJRQXZYQjdhZGJPeUZmdVlWMG9IZllsUFVzYkNGcHhuN0tKd2FxR1dSUW81U3BnODRBT2VBX2lrVnRIWkNpWlZWeHRhWHNvSF81Q2RMLTZEWThPM2tyczNkS2tGRGVLeGtqTEFQdGpyeURpWHBBNG56VXRpNWp0aTQwYWhPaHFwMjdjWXQzSm1EUHJiX1FOV2pTMHBnRVBablJ2RFIxMi1PVTNTYy1QVWVKRzNUWEJIS2tXRUdUWE1lekJzNmhJLWFQQll4U05LenNtSlFrcDZtZXcwR3ZUS1cxdllWcWhpNXdteXpHQ3FsZmg2OXc?oc=5",
-      "published": "2026-10-09T07:00:00+00:00",
-      "source": {
-        "name": "Defensores de la Patria",
-        "url": "https://defensoresdelapatria.com"
-      }
-    },
-    {
       "id": "23aa5bd73d54",
       "title": "Falla la 4T oootra vez al repartir medicinas - El Norte",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb21sTk1fTW9mbWtQNy1UaGdETmJYbWFDOWNTMUlRc2FlZzE1cnNjMU9sYzU4ZEJpT2hWczU4MFp1RXNhLURRbWVHYlYwbUJjenY2MTZURkNZUTgxTGFlUk9jZzFJS2ZHcE5IQXozc2hYQWRuODY0d21MdVZNZnN3V1FHYUM?oc=5",
@@ -994,13 +754,253 @@
       }
     },
     {
-      "id": "4696e476ee65",
-      "title": "Salud y el Colegio de Farmacéuticos lanzan una nueva acción informativa para el uso seguro del medicamento risperidona solución oral, dentro de la campaña ‘Errores cero’ - navarra.es",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPQ2lTOXVhSE1ZbDFiNWVfVERlUzdwczNEM2EwZ2JGcHR4Z0oyaV9iSS1BaTdlQnN5NUhVQnFMeFRrWXFNSnI0anlUSWNlSDRUd1JHcTNONGFVOE5qUG1ETG9TZ05ON2F4RzJHT0pUWGtKSWNIU1BmLUZFcy1DVW9wTlR4bXJXRVltT1ZMVzd0SG84dTQ5UGlNTjI3RHN5Rmhrek8yYWxNRFBXbzVpWG5PRkpTdGRJSDB2bE1VN3RNc2tHZlBQLUx6eVJwNDZhWnBRZGQwRE0ycERKalRGYzNKamZqZ25nZG9rbVVvZmZ6c2V0NTQ0WEFsZHFoSUVWVTNJNHBiTTRGLVA4ZjlteU81XzU5SkNfNkNUazZud2VrejNvWEczR0NUa0hPNjBrSlhKSkE?oc=5",
-      "published": "2026-03-16T07:00:00+00:00",
+      "id": "a283e57a05ef",
+      "title": "Salud recuerda que los medicamentos solo pueden venderse en farmacias habilitadas - Gobierno de Río Negro",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlZqaUlBX2tKeC15U1hTcE4tazUxb2puU2pQZ3ZvRTZ3OHhOUV9LU3JmZDREV1J1YmVkdGxzaHdjUXNXeUV5dndjbEtaNloydmFQNHY5THktWlFTRDRfN3RKdFFXZ19wYmNoS0Q4Nl9aSHpWMUNlNksxUGhtUmtYTUFYdlYxWlFRWDNtSTBNSWswX0ZiVWpKQVhOdlBRZHg5QXNBRnl5cnllVWFsd3VVUDZuUEExZUVVcTRLU2dBMnlyQXEyUGc?oc=5",
+      "published": "2026-12-08T12:32:04+00:00",
       "source": {
-        "name": "navarra.es",
-        "url": "https://www.navarra.es"
+        "name": "Gobierno de Río Negro",
+        "url": "https://prensa.rionegro.gov.ar"
+      }
+    },
+    {
+      "id": "42912d214e74",
+      "title": "La nueva app Salud Más Fácil ya está disponible para consultar información sobre medicamentos en lectura fácil - Plena Inclusión Madrid",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWdQcXM1bmhKS1FLekEwNnFORzBCcHUtMmpTM3VMNlBqVFRQWUg4cWdLWnBYQTFOdkh4Z2Z0Z2sxVjY5NEZPUDFHZXNoa19XTnBIbGViZGVWQkgyS0ZWQnVIQmd5VUUza0swWGp5VW9yUFNwRTR4c1VPcFlOMmZIUXFBcWpzMHlKZGQ0QThibU5oTERIOVpxcDVwRE1BN2JOQkJYMGprSmpHanZkZVNSWVJQVVR2bWY1OFNoQkc2TURQM3REc2tfRnZEeVZ5X0tfWVFnbm44QWV4cTJn?oc=5",
+      "published": "2026-10-15T07:00:00+00:00",
+      "source": {
+        "name": "Plena Inclusión Madrid",
+        "url": "https://plenainclusionmadrid.org"
+      }
+    },
+    {
+      "id": "aceae44fe37d",
+      "title": "La FDA aprueba un nuevo medicamento para bajar de peso que combina el GLP-1 con otro ingrediente - Telemundo",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVzB6UkhEc20yeVJkRi1NdXZFWTdDSVJ1NnUyVHV0bUtPeWNSUFNFZEVXOW85QzRySGlHRUozdW1GMlhoUlJVX2VTdUhfcDlTTXVzMUotaHhOTFFQeGxBYXozby13aGNxMGFrWkpKQkVpYXFsUU90RFViWFg0Q2lGd0c1dGVBM3FYSVJuNWtmTUxCNWx4VEp4YTlLZjlYVHh5dUxnRUdfcTVZTW9QdFY3Y0VEU0w5U0E1bTVLLVdXSUE3OWR0Tl9aaDJVRmt2T1c2dVdMc2kzVk1pMEdSc3hmS0FwSlVaYzJDMWZTTFRwZG5pZGZQbjVKb2FuUDdtc1lFQ0JDRUZ3?oc=5",
+      "published": "2026-12-18T05:24:00+00:00",
+      "source": {
+        "name": "Telemundo",
+        "url": "https://www.telemundo.com"
+      }
+    },
+    {
+      "id": "441c2710f65d",
+      "title": "Alcohol y fármacos para adelgazar: un cóctel agridulce - Listín Diario",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMUtybzMwRlBEeFlXMExTYV9fUTZwMWlCUWJCa3RpM2JwLVA3SnlPNThLamx4Mkx4R0Y0S2RSa3VsR1NzOHRTcDVnbnFyWUtpd055bTJNOS1pNVlNWHN3NnZEVTZKQlN0dUE3Rzd0T19IWFN0QkQwb1BVbjRIXzZRWGcwQTFYTEZSWDdjT3RBNVR0Q1huemxqVlhNWTd5Z9IBowFBVV95cUxQNGRMSFVodHk0N1VkNUxtcVltLU1WRVdIMG5ESExicVRmQ1lJN1NGbUY5aXpJb0QtRDkzcXYtY1F6OTdodE1XTFJ4dkpPbWNLcXZMVktFNUVyLU1vQ0YzZEtqSTlHUkRYMXRaajdWejUzUEVDWDhCdG9BdS1KYml5UTM4RzRzWXVaSk5maVJiaGhOVlZzTXNVdEk1WGUtU2luVlBZ?oc=5",
+      "published": "2026-12-20T04:00:00+00:00",
+      "source": {
+        "name": "Listín Diario",
+        "url": "https://listindiario.com"
+      }
+    },
+    {
+      "id": "b0ee7c5a7587",
+      "title": "Medicamentos para adelgazar: cuáles hay en España, para quién son y cuáles paga la Seguridad Social - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlo5MTM1a1p4dlZ2dmNhcFpPUEpjZEt4TG9oN0h2ZmE5a1ozcWtiRmRRdWtoRFp6eC13VXdXUHJpNFRJdUhmczN0NVg3TDYwRGRteVFhaGg2Z1pyeXVfRF8xajNubWphNUd4enhVNklyd3dSeG5HUmlVU3RuaFJJdQ?oc=5",
+      "published": "2026-11-04T08:00:00+00:00",
+      "source": {
+        "name": "CardioTeca",
+        "url": "https://www.cardioteca.com"
+      }
+    },
+    {
+      "id": "290fa5c96a5c",
+      "title": "PROFARSE: muchos sectores y un mismo objetivo, que cada medicamento llegue a quien lo necesita - Prensa Río Negro",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQanpxaWRtaXpvOXRPcDVIVUFlVzdncnJ0LVMxNlUtRWx1Y3oxTE1yc1FKbXlSYnE3MzU2UUtvVlhoUFZVNGdiQXV3OTVNcGlLb3ZLVTM2QTNUYlBCdE1OdXhNV29OUGQ4bzBLZy00UVRuLU1SWkNnVmpULUFxdlpIaDJZbUZLVjY1VE91ZlBoTzRQU0RtU19KSElFOFRyaVlpM2g5cjhxN2w2dXhxQXhhRUpXWjh1VHEyTlAtQ0pXcHhmNUdwVVBmcUJ6Rk1PbDNEVnVJSUs4cEJHcnRH?oc=5",
+      "published": "2026-12-18T14:27:31+00:00",
+      "source": {
+        "name": "Prensa Río Negro",
+        "url": "https://prensa.rionegro.gov.ar"
+      }
+    },
+    {
+      "id": "fa71e7347321",
+      "title": "Un hospital de Nueva York presuntamente recetó medicamentos a 46 mujeres embarazadas sin su consentimiento informado, según ha constatado el Estado - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFkyeEpReG5uaXhtZ1JOQ201OUhvRV9UeXhJWlhPZjZPM251OWtGcGZpWFhMMFoyNEpxa0l3N255Z29ISUU3eWlIRmx5bl8yclNOZ1hXZ1ktY294V0VNcHN6RjFqMEdka3RkTmgyYWZPc2dWSmYwM3RrUnctREdldS10RUdzbXhGNU5BM194OWhtak1MbGRPMjlSQkRSWlUtMUE?oc=5",
+      "published": "2026-12-19T11:00:05+00:00",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://es-us.noticias.yahoo.com"
+      }
+    },
+    {
+      "id": "c4bad1d8360b",
+      "title": "Dengue en Lima Norte: el paracetamol escaseaba en dos hospitales públicos en medio de la emergencia por la enfermedad - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV3RPZnJoZzR0SDZfU1E3T1M1Z0pNb1BIcGJLbzBVZzRJM21OX2dQWUxTOEthZm54bFJGMGlCanc2dU1WZzFQU25oWm12VWVsWFhqYmdDVlVKUEFBU2F3LW5rZGJUaUM2cHV0anduMUQwOGNWWkE0aDBudUlsZnl1UEhKVUlTeWtFVU5HbU1FQ29OSlNoQzdhbkNQRU1VU3pMWHFVSDBtM0FaeUViczJjU21QVlhyWEZGYUxuMmcwS2VQUE9jdEUxa2VWNW1VRFdFZkVxaHdIZC1BbXlNLTF1RWx0cFA0bm8xUTAtR0JR0gGIAkFVX3lxTE1vLUMzNDJTNzcyM1lnRHlZVTJ5d3l4TnZIbjhhSGh2WUNmVDZkYjN5bGdqMkdiVkJzWTlOZ3NTQk9vS21uM2JEMEEzdTZjNW41c0l0TjgzeFF6bFRZb3NXdG94U2hBRU5aOUVqUDRfZkZ5RzBBeUVhMzRLdko5aU9oR2ZuMFlVOHZCRjUxdTJIOWs0SGJOY2NYU2s1aUozaUdoeVZqTkVMLXF6b01vUlE3RVk4eERrTzMzb1J0NV9JR1dIWkN6UVRiVG5HU2VHUEFwMHFFeUNzakNxeXlzU2YySDg1ME9aQnNYb2JZWHJMbHk0ZkZhQTRuUHBRMUl1aFgxTUMzRU9EQw?oc=5",
+      "published": "2026-12-19T12:40:00+00:00",
+      "source": {
+        "name": "Infobae",
+        "url": "https://www.infobae.com"
+      }
+    },
+    {
+      "id": "10b3dc4328ea",
+      "title": "¿Cómo se beneficiarán millones de pacientes con seguro médico al ahorrar 6 billones de VND en costos de medicamentos? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREM1VFdqNmV0Sks0eUNCWXJkYWNIQWJFMXFISUpfMVFlRVlhTmFlWmhWUEVWRTRrREEwQzFKMWtOYXA5VW1vbnpEVzdUMTJVZWFEcTRFbTZQY1h6UzB5X1FSSHhnbEJGemtLSmFsM0pmcGpEOEZYRGd4NHVINTBmV1FGRWVKcGRmYUgxUXgyMk42bkkxeVlNSkdCdnUzSXRIVjVBcUpkUW9YYXI0czF4Qy1DbDVXR2h2VDVr?oc=5",
+      "published": "2026-12-19T10:52:39+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
+      "id": "68c14a0095eb",
+      "title": "Tu farmacia, a un toque: Farmatouch llega a Mendoza para pedir medicamentos desde el celular - MDZ Online",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPckFsY3ExSmx1Z25PNzB2TW5NZFRhVWlqY3FEaTg1YWlscDZKOUs0YjZyckxsTDBhZnIweVQxU3ZmZnFSTzBaR1NvLU1zN28ydTk5cllwRUVZc1FLSXBQUW1vYm5XeHFaOXdfQkhxU2p0elVraHpuWlp3eUVVWDZScThZdWlCMkpLVmRzU0paMDE3Z3lMVlZNOXlKUEdQWkwzUl94eUFIY1RCMWR6UlZjWkp0QUxhVUY0c0dza2ZmaVBjTjJzYndWQlhCYzhtVzVNT0wzdEtzUUlqODR5MGc?oc=5",
+      "published": "2026-12-19T11:04:35+00:00",
+      "source": {
+        "name": "MDZ Online",
+        "url": "https://www.mdzol.com"
+      }
+    },
+    {
+      "id": "f740d08c6db0",
+      "title": "FDA autoriza medicamento de última generación contra la obesidad de Novo Nordisk - Forbes México",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWZIUmhlUnN1QWdGRVkwdndCaldvSlpxNzE0eEY0bnhuaDFHTHhiWmpNalhMa3U4a2tOc3pBY3dKdndjYzJKRWRCVnoxMzB3X2UwX0NsV2F3TWhua2ppOXJFLUU1cGtxUTFNbWlVMng3dmI0ZVFMZXN2c1lOdXVtLXRjTTZuTFJ2VUtQelBFNkpVbWxUZnZqclRUN2stazdGWmVIRXlR?oc=5",
+      "published": "2026-12-18T17:06:00+00:00",
+      "source": {
+        "name": "Forbes México",
+        "url": "https://forbes.com.mx"
+      }
+    },
+    {
+      "id": "53f1a4792c19",
+      "title": "Farmacias alertan por una crisis que amenaza el acceso a medicamentos - Diario Núcleo",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLUJfbEs3M0tRRzRWeFg4MXM0SjVJUDhWVlJFUWQxTTVwSXQ2QzBrdE1jYkdKNkdMQmxyT0dXWDM0aEN3b1VfWDBnXzB0a3FXV2I0X1BYZElMbEhfX2k4LWVoQXJIQ29zRG5FY2cxRFdwMzJHUHJLQTFqQjlVQXRSSFd6c1MxWUE4R2JKTzFBVXlFUXgyT2JpcUdB?oc=5",
+      "published": "2026-12-18T12:03:19+00:00",
+      "source": {
+        "name": "Diario Núcleo",
+        "url": "https://diarionucleo.com"
+      }
+    },
+    {
+      "id": "32e67cc2333a",
+      "title": "FEDER traslada a Sanidad sus aportaciones para agilizar el acceso a medicamentos huérfanos - Diariofarma",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmZzSk5QZWZDZVBxOU56M2tKWG9HdFdjWGtZMV93Y2lHNW05ai1sVWl6djdWdVdLNF92YUZRQl93RS1JbHRYT2kwdFkyS2VkSUptZW5iNUF3ODF3WWFzTXR4VnVhTnZuSjRkM3lnblhIWHdQeVNVbzZIQWZ0aXVXYTdfcGV4YzRyQ0Q2QzkyWmVEU3I4bGdxRDE3Z0FZaTVqOG90WWQ3Qkp0bWxuTlREOG1MdkdYNEJDSVNrLUFFcFl3dHM?oc=5",
+      "published": "2026-09-09T07:00:00+00:00",
+      "source": {
+        "name": "Diariofarma",
+        "url": "https://diariofarma.com"
+      }
+    },
+    {
+      "id": "fec1af0e524a",
+      "title": "Sanidad actualiza el sistema de precios de referencia de medicamentos con 26 nuevos conjuntos y suprime 21 - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2ZITnJINlV0VGhzRGJEX1FkbXEzYktrUTJyWmc3R2V0aXpnU1lwcDNVZmNVaHlRQUdCc0h2eDgyQjVJSmZidlBRLTFSbzA1SUtVUm5GMGltS3RYYkRuWmRnLWVoSGthdDBpOUxUWkVaYU5UTjRQYUMwcWlwMzEzVGh5MjBtQmpwZnhDLWJ5R1dBWXlIY2FISWxWNEptcElTckZrRVJFSi0?oc=5",
+      "published": "2026-10-07T07:00:00+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
+      "id": "52dd1a47a501",
+      "title": "La UNLP y la Provincia producirán mifepristona: el medicamento para la IVE costará un 94% menos - La Noticia 1",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNXzBxZ0xwQzR2aVlFQ3NzUDJmd0t1NDRPektCNEhjYi1NenBsTDJ5cURvalZvUjRiUDYwVHlSVW42alMwVUtUWFFyc0Fhejkta0RyQUROci1vTFVSbmcxQTlYZHNwOTdEcWlQalQzTnMtZGo1ZDhVbDU1LWRHV1JfT3BrSmN2eV82TDZKTC03NHQ3SEk3OHNodWFoVFptWTdTNE5fZWd5ZHFFS3l1RnQ2WTg2ZUFtTGI1LWRqZUZETWI2SjNvVm1J?oc=5",
+      "published": "2026-12-19T23:24:14+00:00",
+      "source": {
+        "name": "La Noticia 1",
+        "url": "https://www.lanoticia1.com"
+      }
+    },
+    {
+      "id": "9324d233506b",
+      "title": "Compras de medicamentos nacionales caen al 7,9% y la industria alerta crisis en 2027 - El Deber",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ040NnE2X19xZnZXb1kxUU96dGM4TzZKNzFkVWxXRGdURE93NFB6Y0NieGV2eXVoQ1pIRHZXRXR5MjVhTy1iN1FRdHpGZjlqVC1aTzFsYXg0Qm5jejdtYW8wSVVwdkoxNi1lVmptQS1iYnNVM2cwR0d0djBTMVdGSXIzdDEtMnpVYkhZa1Z6SGYtZC1KUXZzdFZEek9MVXZkLWo3b2lyQVJwOXhsSHRvMUFn?oc=5",
+      "published": "2026-12-20T09:03:00+00:00",
+      "source": {
+        "name": "El Deber",
+        "url": "https://eldeber.com.bo"
+      }
+    },
+    {
+      "id": "258beff3bdea",
+      "title": "Más de 108.000 sistemas personalizados de dosificación de medicamentos preparados en Euskadi gracias al Programa de mejora del uso de la medicación del Departamento de Salud del Gobierno Vasco - Gobierno Vasco - Euskadi.eus",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdEQycU9Vc3dSdC1yTHY2cE56bzV6aW9FcU1iZndTX01SeVIwX3ljWS1hcnRJWHZxM05JaUF4NnJNUXFXNWpQY1AxZExvNUJENFJwTEV4X2I4cm9XSjBxcGtOYUxGcDBlTFJxb0xpRUlWbng5OXVBbnhnQV9reHlXQXJsWnJhbFhWVGlvWWpMVzRhdVAwT1hJdFpiV2x4WnJCeXBkWTFOcVUtYXlmTm9yRWFJaThxdERBbElxTzBuYmtVaHpFLU83ODV1cV9EVndUQ3lINngySVlKRUJPbHpYMGctLTRsOV9MMm1xTmNyRW45RnA1RElFTHlQcGxSWnRtM2hBdFlxdWR0S3NMOFdkclNwWDVxX1N5TmJ0M2lpN3ZNYkZXZjY1QzJIbGYzOE5EXzFNbENEZG1UUjNGdGlqekpMdkNaQQ?oc=5",
+      "published": "2026-07-20T07:00:00+00:00",
+      "source": {
+        "name": "Euskadi.eus",
+        "url": "https://www.euskadi.eus"
+      }
+    },
+    {
+      "id": "2d432d3d34ba",
+      "title": "Estados Unidos aprobó un nuevo medicamento para bajar de peso: logró una reducción promedio del 22,7% - La Voz del Interior",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWJvNVVmTmFQTlVoTE5MZVhJcV9TekpJbXZvc2dUdy1PbXRDUGVKQzVPeDhPOFc2cGZiVlhJTkZ1Mk1aXzlNeHRGMUNjaWxUTjZRd2JVUGdkRVctRE9USXZqcGtlM3p6TXlMdjBCR2o5TkVrR25HdlE2dm1NUDBPUXY0cVBSaml0SDBETHBXMnFFNkxYWXpMLTlsNS01VUZEOUNCVzNfRFBLQUZKMG1YY2hWMnR0RjNfdXk5M0hoTHcxeWFlUlNz?oc=5",
+      "published": "2026-12-19T12:55:14+00:00",
+      "source": {
+        "name": "La Voz del Interior",
+        "url": "https://www.lavoz.com.ar"
+      }
+    },
+    {
+      "id": "a2687c4e4634",
+      "title": "Retatrutida, orforglipron y los medicamentos para adelgazar que vienen: qué se sabe - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2d6eXQ5UUF4dFRLOVpNVFkzNnR2ZGltM3V0YW5vbFppLThhU1lRamJQY1UteWVwX3ZrNThkU1p2RTFJWkg4N0M5Y25tN190Q2M4UThiUktGWW5DbFBwX3NMZkZzekVsVndxa1RxSERtRjVtOGxQZDNBTnFhVzhTZUJXVGlZWXhETjUyTS1RbThlN0kyeEFjdVYydk8?oc=5",
+      "published": "2026-11-07T17:04:04+00:00",
+      "source": {
+        "name": "CardioTeca",
+        "url": "https://www.cardioteca.com"
+      }
+    },
+    {
+      "id": "9cc377fd7118",
+      "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMDI1cGlZSVJVNGpsTWN4QmlzYmlPbGpRcEdvUi02ME1SelFlajNVaUxlRFhVTWlsSVJ6UF81VzJsN2gwM1dvd1E5UHRQUndmRW5pUUpLdlVaU2JNOHNXRzgyRzEtbGpQdkE?oc=5",
+      "published": "2026-07-21T12:41:04+00:00",
+      "source": {
+        "name": "Ministerio de Sanidad",
+        "url": "https://www.sanidad.gob.es"
+      }
+    },
+    {
+      "id": "367f57d6035f",
+      "title": "Un estudio destapa nueve muertes por el uso de Nolotil en dos años en Alicante, siete de ellas de pacientes británicos - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUmJKaTRlSVp3SU04aEZLQmYtT0JmU1lyekhNc0hfVnRtWTZyWmhvQkZQekJxek5uSm9Ra2lybXdadWZ5cXVJem03aW16M1BGYXlhV294LVlZblQtMmtvY1hTaTlIc3UtS2RobTdIZjRmX0ZzeFllcE5IM1pIMHBLbjBfTjBUNGxWTjMtTFlmWnVzbzhOM1JnRXc5czc2RWlFaVZRSkdxVUpJbFl2LUx0emhSdE95eVNTbUJJbUNYcUw3UHZDcE1Wd2N6MGptbDBaNTQ4dkpyc2hIVzBsYmt0d0QxdFdUa1c3NE96S216OHQ4ellCVlprU21vcnF3YTTSAZMCQVVfeXFMT1JVM0pldjBPTGQyeTJYVV9mU1ExV3ppMzF6LS1MZlV2a3JRd3hiRDAxQVVtdlhpVS1IcmZtVlpCQWpVNktGTTYyWEsyTWtrZzFxdnNHdTF6UENlc2VpTzhob1RxX3g0ODBoRDZkSE4zbUhRSVhCSV9ObE1iSXRKc0ZIbGZxV1JTYnByemRkdXEzcmZzTjQ4UFF3RkNnR2NKVXBlVUExNlMtampUTzVnVEJRVk0tbXFXQzBELU41em82VzY5SEJHa2pQLU1TYnFQU1lTTzhxMGRXaTNCUkQycnVNQlF0SzBQQ0VwZV9pclZyMm5LSUtOWFZ6bmR1UjBUTGpYdW5xSFQ4dGVZUVc3NXNIdG8?oc=5",
+      "published": "2026-11-15T08:00:00+00:00",
+      "source": {
+        "name": "EL PAÍS",
+        "url": "https://elpais.com"
+      }
+    },
+    {
+      "id": "650be5d5023c",
+      "title": "Nueva EPS reporta más de 15,5 millones de unidades de medicamentos entregadas mediante el Plan de Choque nacional - Portafolio.co",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd3pXb0swZ1FicUtEdTFLc1hoT2F1cjQ3NlR6UDVySldQNmNwRl9qaDBhdlpIcUk2alo3aFB3UXZHSmgtMUtoQm5PNmxmU2RDOUY1b3k4UHVzWkwtTHE2dEQzZFRlMjFTbi05RnFyX05UMjhBaWthSml4U1ZNbjF1eVBDcy0yU2pzSEFHeTIxR052ZGdMWENHRFFfVHRFcThobTl2eTF3a21zWk90eTl3bnY5aF83WFFsam5DUTZBcDJCbEdNOXVLNFNMQzkzU1M4TnhkVDdLM0pvVjNRem50ZXFTNlFWQmtaNW5nelZrVmduUHJxbU440gH8AUFVX3lxTE5SYjRpQldLREFfN1YtUm1menpQUmdYVGtid05PdGR2ajUwVlNlRnNpbXZidkZkQV9HUU1Vd0xNQWlzU2hMVjczalpMU1doVndZcE1SeHFXVFg4TEE4dTZTZGZiZlRtOHpKd2JIc2tYcnFMZDR6WUZveEdoamF1WEFNdV90UnVZczZISnlaZGtaVEtjNTQ1RUREbzR3TklxMFM0dHdWQU5KM1FtNEtldjZyNHY5VW1aNVplNXN4azJUOFJFampuaEdPbldfRWQwQUtIYnpMQ3FCWWwzcmtJbTFxbW9hWFRSaGRsMDV3N1c5OU4tTE40dTlpbnNaRg?oc=5",
+      "published": "2026-12-18T14:14:35+00:00",
+      "source": {
+        "name": "Portafolio.co",
+        "url": "https://www.portafolio.co"
+      }
+    },
+    {
+      "id": "dc69b35e9837",
+      "title": "Propone senadora Corona Nakamura sancionar robo y venta de medicamentos del sector salud - Hoja de Ruta Digital",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEtZWUVVMndDWlJGVWtBcHBWanUxWmxvSEdybHpraEE2R2VEUFNRTEpxcDRBc0toMHJUOC1Xb0szZWNDa3pRWi1jNHZCQ0dRNVQ3QURWN1Zpc1RLMWdlaDRqVWJBMmtOamprUzlrMHdjWVhpZVc3aDZ4MWhCQW5vamx0NGw1Rks2VjlmckNUR0ttUGdDUzNMX1hTajBuWHZseFJQN2JNM2d4bDRzNFVWVzBZY0lHY3lzbVE?oc=5",
+      "published": "2026-12-18T16:06:16+00:00",
+      "source": {
+        "name": "Hoja de Ruta Digital",
+        "url": "https://hojaderutadigital.mx"
+      }
+    },
+    {
+      "id": "d3effe62f109",
+      "title": "Farmacias del Ahorro y Benavides: cómo dos gigantes de la venta de medicamentos buscan unirse para vencer al Dr. Simi - El Sol de México",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNVMtZGd5dmNoajRTMHVPZTYtTG5SUldNVlFlUVcwY01BY3ZwcnhBdE56RzJEelhoTjVMcXRad0ZyclZQYy1zdzdPQm1NTXdJV2NfZ0t2Qi1uLVg4aTZRdFRPb2xMaG1IWWpjM1BqbzVkQWl4VFJ5cUo2VV9uUTNSVXVWb0xfX1ZGSVdva3hEVFZQcU5lbkJpZDN1QnRYZkNaNHFVTWw2cm5pQnc3R1RjM2lpTDVMdkVBNFN6aHVrTklkLTh3amdfTGJUNFZRS01PUFdNOGtUMTF3TnNQODJlRDJaa2xkNkJfcmxnTTNPMGlJdEc1LUxv?oc=5",
+      "published": "2026-12-19T23:07:37+00:00",
+      "source": {
+        "name": "El Sol de México",
+        "url": "https://oem.com.mx"
+      }
+    },
+    {
+      "id": "57d4f6b8a90b",
+      "title": "Buscan tlaxcaltecas atención médica en farmacias ante demoras en servicios públicos - El Sol de México",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVEY1dGFlcE1zZEQ5bTk5Tmc1dGVSQlpfcXgzN2M0NXBTeTgwajVuWlF0SGw5cWdJTG1Da3F4ZXRxQkpXRmYxRVItbWxPdEFfWmxXZm9Fc3hzOGFfOEFOM2pxMzlvWDdPTjhvYlJaQ0NzUG4waEEzSG9TN0twT3phalpHc19oYmRobm1RN0Fybjk2TkNCM0tsaDBHandiUEtkVGtPZkNiY05wc0p5QURQYXFqYjlMQ1c5SFliaVdrSG9Yb19uTWJ6VzBISE9OQQ?oc=5",
+      "published": "2026-12-20T06:25:00+00:00",
+      "source": {
+        "name": "El Sol de México",
+        "url": "https://oem.com.mx"
       }
     }
   ]

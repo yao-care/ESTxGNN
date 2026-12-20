@@ -1626,6 +1626,18 @@
       "count": 1
     }
   ],
+  "/drugs/etelcalcetide/": [
+    {
+      "url": "/news/etelcalcetide/",
+      "title": "Noticias sobre Etelcalcetide",
+      "count": 2
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "Noticias sobre varices (varicose disease)",
+      "count": 2
+    }
+  ],
   "/drugs/ethambutol/": [
     {
       "url": "/news/ethambutol/",
@@ -1700,12 +1712,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Noticias sobre Famciclovir",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/chickenpox/",
       "title": "Noticias sobre varicela (chickenpox)",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -2862,6 +2874,18 @@
       "count": 1
     }
   ],
+  "/drugs/metoclopramide/": [
+    {
+      "url": "/news/metoclopramide/",
+      "title": "Noticias sobre Metoclopramide",
+      "count": 1
+    },
+    {
+      "url": "/news/peptic-ulcer-perforation/",
+      "title": "Noticias sobre úlcera perforada (peptic ulcer perforation)",
+      "count": 1
+    }
+  ],
   "/drugs/metronidazole/": [
     {
       "url": "/news/metronidazole/",
@@ -2999,12 +3023,12 @@
     {
       "url": "/news/mitoxantrone/",
       "title": "Noticias sobre Mitoxantrone",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/head-and-neck-cancer/",
       "title": "Noticias sobre cáncer de cabeza y cuello (head and neck cancer)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/moclobemide/": [
@@ -3901,6 +3925,18 @@
       "count": 5
     }
   ],
+  "/drugs/ranitidine/": [
+    {
+      "url": "/news/ranitidine/",
+      "title": "Noticias sobre Ranitidine",
+      "count": 1
+    },
+    {
+      "url": "/news/peptic-ulcer-perforation/",
+      "title": "Noticias sobre úlcera perforada (peptic ulcer perforation)",
+      "count": 1
+    }
+  ],
   "/drugs/rasagiline/": [
     {
       "url": "/news/rasagiline/",
@@ -4559,7 +4595,12 @@
     {
       "url": "/news/teprotumumab/",
       "title": "Noticias sobre Teprotumumab",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "Noticias sobre varices (varicose disease)",
+      "count": 2
     },
     {
       "url": "/news/monosomy-x/",
