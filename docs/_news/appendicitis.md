@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre apendicitis (appendicitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre apendicitis (appendicitis). 12 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre apendicitis (appendicitis). 13 noticias, 1 medicamentos relacionados."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre apendicitis (appendicitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre apendicitis (appendicitis)?">
-<strong>apendicitis (appendicitis)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
+<strong>apendicitis (appendicitis)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «apendicitis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [Casadei, de baja dos meses por apendicitis con el Annecy - Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUNMUHVyNF9VbEtZaEtlSkdGZDRtbnBONjhJYWNfaFc0WTJjaHY3aFFDdkNWbmx4RHREN2swdnVXRlBoeUZydGZNWTdYQy1WdWUtUzJfangyM2tpV05hOGdRcFF6SlZvZGEySFRWRXhTUDE1aENLSDRsUDNUUW5LanpoOHJJU3dyMzhfRXdwZXZKZHlxdTVHMGVFTjN1NnJubkE?oc=5)
+
+2026-12-20
+
+Fuente: [Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUNMUHVyNF9VbEtZaEtlSkdGZDRtbnBONjhJYWNfaFc0WTJjaHY3aFFDdkNWbmx4RHREN2swdnVXRlBoeUZydGZNWTdYQy1WdWUtUzJfangyM2tpV05hOGdRcFF6SlZvZGEySFRWRXhTUDE1aENLSDRsUDNUUW5LanpoOHJJU3dyMzhfRXdwZXZKZHlxdTVHMGVFTjN1NnJubkE?oc=5)
+
+---
 
 ### [Abordan en la Facultad de Medicina de la UAS la relevancia de los hallazgos radiológicos para detectar apendicitis en niñas y niños, dentro de la Jornada Internacional de Radiología e Imagen 2026 - UNIVERSIDAD AUTÓNOMA DE SINALOA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOOTFlcTBhbXdySG5DeWRTUV9Ma29ldFRMLXdFakcwUHlTWmVFY2tOYk96Xy04Vkc4ZC0tVzFBX09lYlpmdnNzaGhSZmkzM3pBN1pkU0R3QkNsMl92OF9aZGxkVTdQSm5DY0FpLVM4MUxzenphMjhFTGJwY25IenJUSFJqd01yRUQyQXpuYUlTRHpFRm1SMDAyd1A2emxQZ2NXelpmS0hrVkdDY1A2a3ZkTHJPd3pXdEpKSGF4VUVpcmpYMVNQN3RPdGNNSDFIdXNzX1VvNTVVQWFGak1oTTZ4OFBsRy1NQXhTSHA1MjcxVlpYUnRaUjRfTUVhYWh3azdCVlFQYWwtMUx1TzBEQzRsTlRuamFicnBxaXA1bDJ2eHdrYmpjWEx2QVNhZUpGWEUzQlVOYm5xSFBUZUZBQTVYZFhtSFpYREk1ZGprVVhQZXJydw?oc=5)
 
