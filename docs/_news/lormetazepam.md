@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lormetazepam. 8 indicaciones predichas."
 permalink: /news/lormetazepam/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Lormetazepam
@@ -41,6 +41,16 @@ Esta página combina las indicaciones predichas por IA para Lormetazepam con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [¿Por Qué Estar en Calma Puede Generar Ansiedad? la Ciencia Explica Esta Reacción - Diario CAMBIO22](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPek0tZUxZY3ZoT056ZlZPYzFCQVZsU21fUlNQbTNBVXd3U2VrTGQxQW4tdjlGQW8wUkFnOFJxR2NCYzBrZVRtbldRdlRUTWl2bFR2NG54UFNWcXowQjU4RGJmeGpxZUd6QTB5R0ZtVXIxVDNFUFA4eW90aGIxcEt3Y2JySmp3Z0Ewbkt6LVJXWXhLY1RsdkdUSldIZW1KMnZPdnJESnhjRGo?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Diario CAMBIO22](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPek0tZUxZY3ZoT056ZlZPYzFCQVZsU21fUlNQbTNBVXd3U2VrTGQxQW4tdjlGQW8wUkFnOFJxR2NCYzBrZVRtbldRdlRUTWl2bFR2NG54UFNWcXowQjU4RGJmeGpxZUd6QTB5R0ZtVXIxVDNFUFA4eW90aGIxcEt3Y2JySmp3Z0Ewbkt6LVJXWXhLY1RsdkdUSldIZW1KMnZPdnJESnhjRGo?oc=5)
+
+---
 
 ### [Los psicólogos expertos lo explican: "Las personas con ansiedad suelen compartir tres rasgos de personalidad" - Bebés y Más](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjlOUnpEa1I1NEtSekVHOEZRNXFrMXhnZk84dERHQ0lNRjI0bjc3RUdDWkhFMzJ0Q0ZDMklOY3AtN2JmbzBrbWs4eVIybW1lUUxmWlNLSFFFRWxNTlNwMEJYcUdFTllPXzNla0FVV3FsTzIxck5COE9mZGFKcno5NXlMSEMxVFBySXlxX3JIelhBSm5Sb3h5QXp2MXQxQTVMSjhmRkNyTGlWOHZYYWRtQko0R2ZvOVFKejR6UXFJSDbSAcYBQVVfeXFMTVJaaXVSS2RYSFNfNlE3RE9hMWZCTTFhZUc1OHAyQ3VhMjZ0bWVGN19kcWhQVFJoSl9UTE9LLUt6ZEZVNEFXckZnR1YtVW1SUDZUcnBoSVlIdDZRTEJuT3Zsd0tUN1ZkQVl1MVR4Nmd6c1VHcEplZVBRd0ZPLWJPcjBJUDNzSHg5REx6WWg2a2c4cktjOVJ4VUMtdnRrbFQtcU5BZFk4ZWlLTm9McHlLVFVpMmVCa3Q5WkFQVzZyMzFLY05UNmVR?oc=5)
 
@@ -239,6 +249,26 @@ Fuente: [Imagen Radio](https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUh6
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU0hsWjdWM2JLNEIwRXNVbFNta3hQZ1Vad3hVNzBWSDJnTkx6VnlEdGFMRWpxZDFZWGNuQmYtc3p2el9HM0wwZllEMUN0dnJzQzZYYk02WDdUdGh1S0FCdEtWT3dNVnNGQ3ZJUjlpaUxhWDlzcWhTclB6QndJeTNBLXRPMXpGakZzSFVUTzlXdUlWWFpNNFIxWFpIeHdaSEIyOUF6V0FMaU9mQS1GY3RKNmxtNE5LTWdFUll3cHVnRTdRRVpaOHB3SE1MUFFZXzVmNmo0TG1CUzBEYzhza0RKMjd6UFRhS0ZVb0NuNVVsSDRvMHRZUjJxdFBqdUpDRHBEb0VR0gGeAkFVX3lxTE51RU81VEc0d2c1VHlSdFNWVF9ZWGlVMWt4U3M2bXljWEFJc21uRV9TQzFZSkF5S2tPTkJPLUw2bVhXelhPcDFJMF90UHFZOHI5Ujg1ekdaRldQb0h1dUI2QTdlQnR4cGlQVU0tSGZDdl9JYWtha3BJMDk1eTE3RmgzWmRwNFJrdE9IWkRheU5iMFZSUk5JR3dtZ21WUTh6V0JkYXg5dVRtaW1JN0gxd0JXQjlOdnBrMENkMWJrdkxjeDgwUGJSNXpHcm8tVkk1MWdXRHFvMUk0cF9MX2JCRjUxYWxlaTJoT0hCa1VyUXh5T3NHUVlyV2Jhdm13dEpxcEVTM3R1emxMVU9ZTUdGeU5rTGliLVpWVWotWDlMeFE?oc=5)
+
+---
+
+### [Ni meditación ni ejercicios de respiración: tocar el césped podría ayudarnos a reducir la ansiedad, según un estudio - La Razón](https://news.google.com/rss/articles/CBMihwJBVV95cUxOdTBEVGZtcTFuV0NkRWhoYWdWZ3Y0X2xVQldhOWdMdjdnSUw1a1BPaFN6cU9IRVJRblZSMEh6ZkJnYmFFVUZ2R2JESUJEV09sRFFwSjg3eEVFbmZyQU1CeDd5bVZ6endCckZXOUc0VmxwVnJpX2pQT0FtQ3l2NmE5UmNsNm9tMW9xZU5nSVd3OUh3alFoQUcza2ZzVGNVMXR0QW1tbnNXUnpSOVEwbTNIOXN3aU00cUpPSm9ucmhvYThkeHg0d3Bkd2J1X2JBeDJpUG45bVREMkR3b0QyTm1ka2J2ekZVTUhja2VrN00wTGIxdk1tcjBiTmFEWmxqaWhKNHhmWU5Ucw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMihwJBVV95cUxOdTBEVGZtcTFuV0NkRWhoYWdWZ3Y0X2xVQldhOWdMdjdnSUw1a1BPaFN6cU9IRVJRblZSMEh6ZkJnYmFFVUZ2R2JESUJEV09sRFFwSjg3eEVFbmZyQU1CeDd5bVZ6endCckZXOUc0VmxwVnJpX2pQT0FtQ3l2NmE5UmNsNm9tMW9xZU5nSVd3OUh3alFoQUcza2ZzVGNVMXR0QW1tbnNXUnpSOVEwbTNIOXN3aU00cUpPSm9ucmhvYThkeHg0d3Bkd2J1X2JBeDJpUG45bVREMkR3b0QyTm1ka2J2ekZVTUhja2VrN00wTGIxdk1tcjBiTmFEWmxqaWhKNHhmWU5Ucw?oc=5)
+
+---
+
+### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social - Europa Press](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMWRDaUlheXZkbzlpT3I5bXd5dUpMVUwyQTlmMnpHR1IwbDZRTlg3bTFXQW1VR3ZQQU5PVWlhM3lkem9YOWpkRzIxbTIxaVB5UThfcGlsY2oxR3ZLUGNOS1lXbGFRelJrLXJkMm9ZSFpnbDBQSldTNE1Za3NsRWVqY0JkWDVoUThJNU04ZDYwUF9ZeEhVYXlKcEo3UnZmd2lnZE1tOEZnbFNENWthUlpIMjRMamtiOVZ0MmR3NlBuR2RlUl85SFZtb3hoTm5sbUtNd1M5Y0p1cFRURHNERXRrT3lWQ1BDWFQzemUydDBXVkFKMlo2U2V6LWVINVYtdlJkT3dwbWs3VHZGVG8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ansiedad</span> <span class="news-indication-tag">Trastorno de ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5); “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMWRDaUlheXZkbzlpT3I5bXd5dUpMVUwyQTlmMnpHR1IwbDZRTlg3bTFXQW1VR3ZQQU5PVWlhM3lkem9YOWpkRzIxbTIxaVB5UThfcGlsY2oxR3ZLUGNOS1lXbGFRelJrLXJkMm9ZSFpnbDBQSldTNE1Za3NsRWVqY0JkWDVoUThJNU04ZDYwUF9ZeEhVYXlKcEo3UnZmd2lnZE1tOEZnbFNENWthUlpIMjRMamtiOVZ0MmR3NlBuR2RlUl85SFZtb3hoTm5sbUtNd1M5Y0p1cFRURHNERXRrT3lWQ1BDWFQzemUydDBXVkFKMlo2U2V6LWVINVYtdlJkT3dwbWs3VHZGVG8?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbjdpdnBFS
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [El Coahuilense](https://news.google.com/rss/articles/CBMidkFVX3lxTFB4X3M2czZINGxTWE9VckUySzN3TWlxMXRoWl8zS1JfemlobnFydlR2Q0lIMFFjRV9VcXF0UjY5Q2tYQTdvOVBsVVBkWWJjcEVjT0xULWZzNnoyc3ZyYnBJS1ZUSjlnY01Cd0lxZG4tZ0hmLWJoTGc?oc=5)
-
----
-
-### [Yoga oncológico: una herramienta para manejar la ansiedad en pacientes de cáncer - Telemundo Puerto Rico](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUFIbjhEUU5zdDlReVZBNHYyYXVUS0xYRUFWNl85NEh4SlB3emdpUWJGLXFyRDF5RkMtNWxqdHFLYlFWTy0yalJpVGxMWU02N0lubWdaMnEybkcxS0YyNm1WcnJXTVU2VFIwQ09uVXRKXzYzYnpFc193UmpPUUZTQ1lmcXZUaWk0Wk5SbkwyUlNoUVpxNUlrdkhkRG1qVFlsbWxhQVVwdHBJdEd1OFdUTVNZMWtTZEFwc1gteWdHdW5xc2ZIMURqdS1QdF8wUDVJdkg4ZVpFLTExdHR60gHkAUFVX3lxTE55alZXa2Uzby1qcGVJcnhBcUc0b3FhXzVMSEtPSjhLbXJuQ1VocmIwRWRtNzhyNXVzMTh2a1l2Tm9IZ3hYYW56czE4T0M3SS0zbFkzdUV1WlVSdzJjaVFpVDRMZDAxdkV4dnRWSF9aeTRBR3E0ZXVPdExlVHFaa2dFR2dwS0FnTE5vS0o0NHplSUR1Rmo3bm83T0dldHdoQzBYdUVFN2tRNnN5TklNOWZtNjRpUUJmdkNlTUJOOXNFcF9QbG1jcjRiQm1KMTJHa0tURnROMDVMSkhUQm5mS3VubFREWQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Telemundo Puerto Rico](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUFIbjhEUU5zdDlReVZBNHYyYXVUS0xYRUFWNl85NEh4SlB3emdpUWJGLXFyRDF5RkMtNWxqdHFLYlFWTy0yalJpVGxMWU02N0lubWdaMnEybkcxS0YyNm1WcnJXTVU2VFIwQ09uVXRKXzYzYnpFc193UmpPUUZTQ1lmcXZUaWk0Wk5SbkwyUlNoUVpxNUlrdkhkRG1qVFlsbWxhQVVwdHBJdEd1OFdUTVNZMWtTZEFwc1gteWdHdW5xc2ZIMURqdS1QdF8wUDVJdkg4ZVpFLTExdHR60gHkAUFVX3lxTE55alZXa2Uzby1qcGVJcnhBcUc0b3FhXzVMSEtPSjhLbXJuQ1VocmIwRWRtNzhyNXVzMTh2a1l2Tm9IZ3hYYW56czE4T0M3SS0zbFkzdUV1WlVSdzJjaVFpVDRMZDAxdkV4dnRWSF9aeTRBR3E0ZXVPdExlVHFaa2dFR2dwS0FnTE5vS0o0NHplSUR1Rmo3bm83T0dldHdoQzBYdUVFN2tRNnN5TklNOWZtNjRpUUJmdkNlTUJOOXNFcF9QbG1jcjRiQm1KMTJHa0tURnROMDVMSkhUQm5mS3VubFREWQ?oc=5)
-
----
-
-### [Cuestión de peso: Marcelo sufre ataques de pánico y ansiedad cuando juega Boca - Ciudad Magazine](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYWlUaXVybmFSdVk2WjZlVTVYWmFvN2w2X0JPNTBZT1JwUmUybXRYaU1pYWdFSEx4ZWlEWk5hb21uUlpieDM4NURUSjJZY2Ztdm91bXNTMXd6b08zelNMdnVZeWg5dWdtLTdfNXMxdEcwdThYdmtjYmJDOXVqa3NXRnNJZno0UThYRjNsS3kxYnVURDdTY2R4TVdqMDJxaWxoZWhIU0dtWTdNYW5rcFBGSDBVc21mUE5SUU5HMVJTU3Q1Q0pzMnhRcTJhXzE1cTlZZTI5eFA2ZDQ2VnRkRzlpeGZwbGxXbDFEdmRBNDVBempkQ0dPQnE2NFRSdHVld9IBkgJBVV95cUxQd0Y2UDdOeWhvN25QTUVkM2RTRlhvd2pxR19zeWNUTnVheUNpU2hQNE5VYkxyaWZQMjdsMlFIdzFrWHZuNHhicm9aU3JOaDBCVVpYejVIY1IxcXRuUkxZM0NEd0gxOEl5R3J4WjJMRlJrUGZMeWU1VW9DWDZMbTlVa0NvcUZ0YWNXQmZSSm1MMWhqMU5OSjZpSExzUFNzNGUwaUo1akVKSW5KMjdwcFo4SE9qN244RFN5cUVvTXhWcG5QX3Fic01kTDE2cVgya3BsTmxtQnhaNXpfVlVhUEpTQWJrRXhhZzgteWdiTWJXaHJmaHFzSkZJWUc1WlN4eE5QbU15cnVmNUI0QnlvbDNJSU5R?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Ciudad Magazine](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYWlUaXVybmFSdVk2WjZlVTVYWmFvN2w2X0JPNTBZT1JwUmUybXRYaU1pYWdFSEx4ZWlEWk5hb21uUlpieDM4NURUSjJZY2Ztdm91bXNTMXd6b08zelNMdnVZeWg5dWdtLTdfNXMxdEcwdThYdmtjYmJDOXVqa3NXRnNJZno0UThYRjNsS3kxYnVURDdTY2R4TVdqMDJxaWxoZWhIU0dtWTdNYW5rcFBGSDBVc21mUE5SUU5HMVJTU3Q1Q0pzMnhRcTJhXzE1cTlZZTI5eFA2ZDQ2VnRkRzlpeGZwbGxXbDFEdmRBNDVBempkQ0dPQnE2NFRSdHVld9IBkgJBVV95cUxQd0Y2UDdOeWhvN25QTUVkM2RTRlhvd2pxR19zeWNUTnVheUNpU2hQNE5VYkxyaWZQMjdsMlFIdzFrWHZuNHhicm9aU3JOaDBCVVpYejVIY1IxcXRuUkxZM0NEd0gxOEl5R3J4WjJMRlJrUGZMeWU1VW9DWDZMbTlVa0NvcUZ0YWNXQmZSSm1MMWhqMU5OSjZpSExzUFNzNGUwaUo1akVKSW5KMjdwcFo4SE9qN244RFN5cUVvTXhWcG5QX3Fic01kTDE2cVgya3BsTmxtQnhaNXpfVlVhUEpTQWJrRXhhZzgteWdiTWJXaHJmaHFzSkZJWUc1WlN4eE5QbU15cnVmNUI0QnlvbDNJSU5R?oc=5)
-
----
-
-### [Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ansiedad</span> <span class="news-indication-tag">trastornos de ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5); “trastornos de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
-
-Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
 
 ---
 

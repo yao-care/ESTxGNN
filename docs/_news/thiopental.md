@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thiopental. 8 indicaciones predichas."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thiopental?">
-<strong>Thiopental</strong> tiene actualmente <strong>29 noticias</strong> y 8 indicaciones predichas.
+<strong>Thiopental</strong> tiene actualmente <strong>31 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (31)
+
+### [Marcos tiene síndrome de Tourette: «Pagaría todo el oro del mundo por estarme quieto y no enterarme de nada» - La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5)
+
+---
+
+### [Memo Valencia compara los apoyos sociales con una adicción a las drogas y ofrece "rehabilitar" a sus beneficiarios](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaC1VM09WT2tXbXRSVTBicDVOMzV2UWdKLTJJME13SjZVRVR5X1BOSzJmZ1BsRDhNdHFPc0ZfZkhlN0c2RVBwbkdtVEFvS2FkYjBIOTlHaV9PeUFRRG4xSDFtaXFEMkhSblJ0U1FubVpnYjEza0VzbHpxU1RReVB5cUExOWZyMmpCYUpLN3I3aU53Zk5pMGxpT3JKTjBjS0lmOWkxMHJvUV81MGd0M04tNGRqbVIwd3k3T09HZWc1UW5sRUhzSEtWbjdYalN2QzlydXYtRVpVeDMyMkNY0gHiAUFVX3lxTE9BZWFkZHpFb0FrZzB3T0JGd0ozWXNjWm85VWp1MjkyeW9iRllCeE1naWxnMlJpclgzLS1JRll2VUg2TlQyLTJBMzdoTFpjcC1mX29hcnRUQjNRejNKSVg5b0dCd2F3TXNqcEZ2bGVoYzdXNUNjZHZNVlYxWHZqbVBCRjdrek8yejlERzNodTNYb19mNEVlMkxEYndURElvR3B0MFhQRkVPZ01fUEk0Q05CVFVsanZZd3BzTVRydHAzZHpqaGxWS1QxTXY3Zkd1S2JOOFVFbnZJYzlaOGcwaXBDaWc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">adicción a las drogas</span>
+
+<span class="news-basis">Relación: “adicción a las drogas” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [MiMorelia.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaC1VM09WT2tXbXRSVTBicDVOMzV2UWdKLTJJME13SjZVRVR5X1BOSzJmZ1BsRDhNdHFPc0ZfZkhlN0c2RVBwbkdtVEFvS2FkYjBIOTlHaV9PeUFRRG4xSDFtaXFEMkhSblJ0U1FubVpnYjEza0VzbHpxU1RReVB5cUExOWZyMmpCYUpLN3I3aU53Zk5pMGxpT3JKTjBjS0lmOWkxMHJvUV81MGd0M04tNGRqbVIwd3k3T09HZWc1UW5sRUhzSEtWbjdYalN2QzlydXYtRVpVeDMyMkNY0gHiAUFVX3lxTE9BZWFkZHpFb0FrZzB3T0JGd0ozWXNjWm85VWp1MjkyeW9iRllCeE1naWxnMlJpclgzLS1JRll2VUg2TlQyLTJBMzdoTFpjcC1mX29hcnRUQjNRejNKSVg5b0dCd2F3TXNqcEZ2bGVoYzdXNUNjZHZNVlYxWHZqbVBCRjdrek8yejlERzNodTNYb19mNEVlMkxEYndURElvR3B0MFhQRkVPZ01fUEk0Q05CVFVsanZZd3BzTVRydHAzZHpqaGxWS1QxTXY3Zkd1S2JOOFVFbnZJYzlaOGcwaXBDaWc?oc=5)
+
+---
 
 ### [Presentaron en Mar del Plata avances científicos para el tratamiento del Parkinson y la migraña - El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
 

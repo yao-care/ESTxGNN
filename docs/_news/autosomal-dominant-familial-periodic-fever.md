@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre TRAPS (autosomal dominant familial periodic fever)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre TRAPS (autosomal dominant familial periodic fever). 3 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre TRAPS (autosomal dominant familial periodic fever). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre TRAPS (autosomal dominant familial periodic fever)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «TRAPS» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWDdXUmZGV0dseE5JS3BIc1hCUDhWb19BeUdaX19LVlpWSWlKM1U3N3dpZm1ZWm90b0R0V0R4OFVnUzROYWx4UjVHNUF4SXhHcWdqTzJJOGlTazNPbkxRc09tZm5tcXpwSmNfOGFDaHZscXp6UTZSN0EwNy0wc0daQnZwRS1PRWp1QTZncFFJOGtraG9hZG55a0ZOUDB5VHNfM0NuVlZEaWdHeVRNTnpwR25Ec1k5WkNXTjdFMjVWQV9lX3lyXzBnMHJJM0pGendBVXJ2d2dWTFBhcVNERFE?oc=5)
+
+2026-12-18
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWDdXUmZGV0dseE5JS3BIc1hCUDhWb19BeUdaX19LVlpWSWlKM1U3N3dpZm1ZWm90b0R0V0R4OFVnUzROYWx4UjVHNUF4SXhHcWdqTzJJOGlTazNPbkxRc09tZm5tcXpwSmNfOGFDaHZscXp6UTZSN0EwNy0wc0daQnZwRS1PRWp1QTZncFFJOGtraG9hZG55a0ZOUDB5VHNfM0NuVlZEaWdHeVRNTnpwR25Ec1k5WkNXTjdFMjVWQV9lX3lyXzBnMHJJM0pGendBVXJ2d2dWTFBhcVNERFE?oc=5)
+
+---
 
 ### [In a Holidaze on Netflix Traps Mae in One Christmas After a Kiss With the Wrong Brother](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sa2NEWEhBMDVhWDBicXFsZ21JUmZOVHV4YU00N1ZESGdVYktHN3JyZWg0ZHFiRW1fUVJuN2xzUmVEQnZSTzhIckRzUTRRRGdhY2l4Q1ln?oc=5)
 
