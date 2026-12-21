@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prasugrel?">
-<strong>Prasugrel</strong> tiene actualmente <strong>36 noticias</strong> y 9 indicaciones predichas.
+<strong>Prasugrel</strong> tiene actualmente <strong>37 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (37)
+
+### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+---
 
 ### [Presentaron en Mar del Plata avances científicos para el tratamiento del Parkinson y la migraña - El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
 

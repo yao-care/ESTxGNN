@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clomipramine?">
-<strong>Clomipramine</strong> tiene actualmente <strong>42 noticias</strong> y 8 indicaciones predichas.
+<strong>Clomipramine</strong> tiene actualmente <strong>43 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Clomipramine con las
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (43)
+
+### [TDAH entre los diagnósticos más atendidos, pero su medicamento es el que más escasea - El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
+
+---
 
 ### [TDAH en la infancia: la historia de una mamá que aprendió a acompañar a su hijo - MDZ Online](https://news.google.com/rss/articles/CBMizgFBVV95cUxNS0NhQ3pySmNVLUFMcUs3dXBiTVhvMjFzeGlEazA1LUtsRWpfTGY1TlFKMzRYVVM0c1A3UjFjaTFad2x1S3lvd0w2bHBRWmVOOERJODVoMl9HbDRCVGFLOUYzeTY4M0E0SjBGbUZRVTNjOGR2OE84WDNMUVJ2ZS1CS2dzTGdqSjVZU0Y0SGJOVGJDR3g2d2x5Nk9WV3FQQXdTRUM5Tzc3NDJTQ1NkeEtHT2p4ODl0MFQ2YmloVUxnY25TXzZMZThIWEJrMFZ3Zw?oc=5)
 

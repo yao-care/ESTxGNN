@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Milrinone. 9 indicaciones predichas."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Milrinone
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Milrinone con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+---
 
 ### [Presentaron en Mar del Plata avances científicos para el tratamiento del Parkinson y la migraña - El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
 
@@ -530,16 +540,6 @@ Fuente: [El Intransigente](https://news.google.com/rss/articles/CBMiqgFBVV95cUxO
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Diario Uno Santa Fe](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkF3bldYUTZDSWJPczZQamNVa3V3UDRMRWJDUE5Lc0d0RFBneDlQaDRvQ1pnd0lwOC1wa3JJRDlPWHZYbUttR1lOS2VaT3ZuU2t0YktlUm5COHBBNzVIa05UekIwUFUzWVNRVGJtNVQwT0o2b0drYWZZRF8zeW81QU1YMGVfaGhNcjl5WlY1eTRRUE9rc3VQV25hY0N3NlJsdkFtWVNCMjFLemZfc0ZsaXp5dEpGaExjR1llWUdlSkxEYWdp0gHEAUFVX3lxTE9GQXduV1hRNkNJYk9zNlBqY1VrdXdQNExFYkNQTktzR3REUGd4OVBoNG9DWmd3SXA4LXBrcklEOU9YdlhtS21HWU5LZVpPdm5Ta3RiS2VSbkI4cEE3NUhrTlR6QjBQVTNZU1FUYm01VDBPSjZvR2thZllEXzN5bzVBTVgwZV9oaE1yOXlaVjV5NFFQT2tzdVBXbmFjQ3c2Umx2QW1ZU0IyMUt6Zl9zRmxpenl0SkZoTGNHWWVZR2VKTERhZ2k?oc=5)
-
----
-
-### [“No hay dolor de cabeza normal”: Por qué ir al neurólogo debería ser algo más frecuente - Montevideo Portal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUdRSjlWLUkzTk4yaEZLZ0VXb1BPeWdybVd4alNndDVBVkhyVnpoeTB4N1dlS29lZWk4cVpOS1BmRzhhZ2p3VktUejBzSUJXX2xwTU5kSWduM2tZWWJXTmVZSmxTYmxxLUxnOEtDSy04LXhLemZMTmo5bV80d3VYWHdNejFOcWdyck9XX2FINzBzLWNEMnNDNE8wakUxSTRyblRhTWtpa0lwUGNyR1hsa2JqTVhaMjRmemYtbDlsTGNabHpnUnhNOEpZZUFyRDFENmF0YXNzRdIB-wFBVV95cUxQbHdjT0VBclVOaVdfLVkyQzFfRDhHdy1iQkhMS2VramhRdlJJa1NOTW43YmZPWVF0UGF3VGthMkVpTWhIc05ILWQ5c0VfdDlXNEJjRlFGN25HTW9TYVg3SVBnRnhnalZoak9ieDIteEtST1B0ejd6bm5lWWxQT3FzTGJfYWJicUNZMEFXeW83NTBuanZ5Vl9YUVN5elVILXl1UzdzSGJkQW5xeENCa0JIY0hBNmhIamdOWWpCRXFKdjdIaFItc1p5UGJtYnpITzdHRkYzTjV2NWVpc2NGa0xyVXdMV0VhaUVDdmVBeVEtMDBYNFhBMjBrbXBKOA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUdRSjlWLUkzTk4yaEZLZ0VXb1BPeWdybVd4alNndDVBVkhyVnpoeTB4N1dlS29lZWk4cVpOS1BmRzhhZ2p3VktUejBzSUJXX2xwTU5kSWduM2tZWWJXTmVZSmxTYmxxLUxnOEtDSy04LXhLemZMTmo5bV80d3VYWHdNejFOcWdyck9XX2FINzBzLWNEMnNDNE8wakUxSTRyblRhTWtpa0lwUGNyR1hsa2JqTVhaMjRmemYtbDlsTGNabHpnUnhNOEpZZUFyRDFENmF0YXNzRdIB-wFBVV95cUxQbHdjT0VBclVOaVdfLVkyQzFfRDhHdy1iQkhMS2VramhRdlJJa1NOTW43YmZPWVF0UGF3VGthMkVpTWhIc05ILWQ5c0VfdDlXNEJjRlFGN25HTW9TYVg3SVBnRnhnalZoak9ieDIteEtST1B0ejd6bm5lWWxQT3FzTGJfYWJicUNZMEFXeW83NTBuanZ5Vl9YUVN5elVILXl1UzdzSGJkQW5xeENCa0JIY0hBNmhIamdOWWpCRXFKdjdIaFItc1p5UGJtYnpITzdHRkYzTjV2NWVpc2NGa0xyVXdMV0VhaUVDdmVBeVEtMDBYNFhBMjBrbXBKOA?oc=5)
 
 ---
 

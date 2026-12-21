@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre cáncer (cancer)"
+title: "Noticias sobre tumor (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer (cancer). 50 noticias, 29 medicamentos relacionados."
+description: "Noticias de salud sobre tumor (cancer). 50 noticias, 29 medicamentos relacionados."
 permalink: /news/cancer/
 last_modified_at: 2026-12-21
 ---
 
-# Noticias sobre cáncer (cancer)
+# Noticias sobre tumor (cancer)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
-<strong>cáncer (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 29 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre tumor (cancer)?">
+<strong>tumor (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 29 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «tumor» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -58,6 +58,14 @@ Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera p
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Descubren que un medicamento aprobado para trastornos digestivos debilita células de un tumor cerebral agresivo](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1MnhfaE9yUUZydmxQR3JJVlZVN2ljdXVGamM5LVFqZ3dPTUM3S2ZTczNqVkVtS3ZOaWctenY0ZW1UNFJ2VGhaaFlKOXdpVHRSUVRTYjNacjJiLXdIYS1oLWt3RU9seS0zX0RnSXJsMnl3UFVJNWlmcTdQenV3bUlYRTl2UWJVZnJfeUFDT0hpSzFGalIycXZxTENBak5zRjA4NkM4Y2ZRSXZWYnVORVhXcHVKeGNfRDNZYnJ1elkzM0tTR0hrZUEteTVhbmJzVzBlTml3?oc=5)
+
+2026-12-21
+
+Fuente: [CONICET](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1MnhfaE9yUUZydmxQR3JJVlZVN2ljdXVGamM5LVFqZ3dPTUM3S2ZTczNqVkVtS3ZOaWctenY0ZW1UNFJ2VGhaaFlKOXdpVHRSUVRTYjNacjJiLXdIYS1oLWt3RU9seS0zX0RnSXJsMnl3UFVJNWlmcTdQenV3bUlYRTl2UWJVZnJfeUFDT0hpSzFGalIycXZxTENBak5zRjA4NkM4Y2ZRSXZWYnVORVhXcHVKeGNfRDNZYnJ1elkzM0tTR0hrZUEteTVhbmJzVzBlTml3?oc=5)
+
+---
 
 ### [La terapia bimodal, en estudio como nueva estrategia para preservar la vejiga en cáncer vesical](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnZGRE16OXdVaTlPc0hyOVhkd0tCQk1tRnVEN2FMNVctQkN0c2hXQmcxV29RM2Vxb1dNS2JHRmdGUzdqZkRVeC1VZTd0b25NUFpjOU83dUlyNENzWXZ3X0d6b0UtVzBGSjZmenlDUGl2VUNxTHdubUxNWGFJejNRMzZIazJ0czR2cjE3el9EWVZHYmRfZVJMX1ljQTBnWTBfRWJOUUh5UjdiZUtUaVkzeHIxM29Ma29PX0xPVQ?oc=5)
 
@@ -448,14 +456,6 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWG1QeTRQ
 2026-12-18
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOUEzMjFldHdTMGl0MUx5VmE4VThwZkk2TUY2MXR4bW9yQzQxZmMyazFWM0o0TDZveElic1hGVWhaQ0ZBeGRycmo1VlVEYi1jd0RNNlRnN3dmSjA3M2treS1SVG1RTzZHZ2lvWjVQTHo2X1lDUnVRMHctcFV0cTE2WmZBM1ZJYXdhZjJrNml0LTVzamRUTERPRkt6dl9FR0lkNVdsWUVJRVdlY0hHejByUGxreWs5WWlXckoyZG1RLTlxM3RRWVhnZUFBaVp1YTZNc1JiStIB7wFBVV95cUxNTFlBaGUwWk40LUxRZzlRbG92aXNrZ2JsUENRZkVseHJkZk5EdEx3cU5XVGRqX1VmRDdUYmU5X1FrbF9SNFppNTBVYXFjaWR6Z0p6TEp1ejVYTmlLaC1nQzNMcXE0V2hWTWFDeXpEX0o5dlJ1NFJiZUhzUXFWTG44cFFLN3VxNXYxYTlKWjBDNHdadS1sRUxiaXN3UE1jN2JWNE82UUJRekM3M013bGNHS0pRVGN5UXVPcHNCVXF0dVNaLXJWZXBnNV9qT0NqSVF6WWtVMXg4ckhkQVB0dkdaVllfZ1BPUldNUklDU2dsbw?oc=5)
-
----
-
-### [Identifican bacterias en la saliva vinculadas al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTtIBvAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTg?oc=5)
-
-2026-12-18
-
-Fuente: [Expansión](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTtIBvAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexketoprofen. 10 indicaciones predichas."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Dexketoprofen
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 </div>
 
 ## Noticias relacionadas (50)
+
+### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+---
 
 ### [Se realizó en nuestra ciudad la charla de concientización sobre fibromialgia - La Dorrego](https://news.google.com/rss/articles/CBMiswFBVV95cUxPb21mb0VqWmZBM1hLeUFvdjFiTXRaMmJONnZ2T2FObF9vZWwtZjBuc2I3VHBpbHhZcmFJOUMwZ3VGcXFuX1RFenVrTGZVTTcyUEJCb1hTc2lCT1lJYlc3R2FoYUJWZlMxS1BOMThLN0JxYnk3TTB2LWZScW9wQV9xcXF3NVpkMnlIZnl2bnBhS3dta05sZVk1cVc1djdlOHdiempTNDZ1Rm4wbGk0NzNmb2x4MA?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Noticias Trabajo](https://news.google.com/rss/articles/CBMipwJBVV95cUxP
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [Noticias Trabajo](https://news.google.com/rss/articles/CBMirAJBVV95cUxPa2Qxa0wzNERqZENYR0owdTVQeFhjdGdYeHRGeXp3OGdnZkxmV2VEa1h2S2NTZkVqM3kwdWZ2clRMOW5OTmY3ZF9GQXFjSDctT2ZvbkFwY0lfQllwd0hDM2I2Qmt6VHRmMVd4b0VPUGdRNTNzV3pEUmJERFM3RWJGSXdXWlFXZ1g0TnFMQXdxSnpVckwtQ1JaNnRpN1kwLWh1ekJTc0lBcTAtcGNpUE4tdEloamFmN081MS1oclQ4MVBJamhocDdLbWhHV2ItQVRPcnJ4Z1FoT3R2NjFMcTh5NjlYNHl3ekhucl9id0dXUHRvZE9UaXhoZldFcjgxY0JUWGJyTzRrOEJFUVFLNkFRX0laaTBiVkhaLThfa21Sc2paSlNUT0VUZVd1bXjSAawCQVVfeXFMT2tkMWtMMzREamRDWEdKMHU1UHhYY3RnWHh0Rnl6dzhnZ2ZMZldlRGtYdktjU2ZFajN5MHVmdnJUTDluTk5mN2RfRkFxY0g3LU9mb25BcGNJX0JZcHdIQzNiNkJrelR0ZjFXeG9FT1BnUTUzc1d6RFJiRERTN0ViRkl3V1pRV2dYNE5xTEF3cUp6VXJMLUNSWjZ0aTdZMC1odXpCU3NJQXEwLXBjaVBOLXRJaGphZjdPNTEtaHJUODFQSWpoaHA3S21oR1diLUFUT3JyeGdRaE90djYxTHE4eTY5WDR5d3pIbnJfYndHV1B0b2RPVGl4aGZXRXI4MWNCVFhick80azhCRVFRSzZBUV9JWmkwYlZIWi04X2ttUnNqWkpTVE9FVGVXdW14?oc=5)
-
----
-
-### [Profesora del colegio maristas de málaga logra revocar una resolución que anulaba su incapacidad permanente por COVID persistente y fibromialgia - Law & Trends](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1h1ZG80VmwwM2Z0U3ZWeDFSNWtUdlRVMjJnMDFXVnJ3eXc3TmdaWVV4TzNlNnJuRWh1LXN4OXBHNHpUWDZFVlpoajYzVXJESGp1anZVMlk0UjB5WlR6UzlqSjBqS21SQTJEQm9uUGpnUzdEU3JOeWlZZnJwSy1YckZjTk5jWVdtVmpoUFVuaDdManRUeEZ6eGxoNTBMVTZTeVlBbjdNTlhqZE83UWd4dUVvdXh1NVhUaWxrQ2lHRDQ0aV8wR01WdnA1X2FENGVybEdKdWZOUGc2SWZ6bzV2bUJLR3B4NzZZZDA3OVo0MWZ6anktcmhVQ0VDcmdCemc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">covid persistente</span> <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [Law & Trends](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1h1ZG80VmwwM2Z0U3ZWeDFSNWtUdlRVMjJnMDFXVnJ3eXc3TmdaWVV4TzNlNnJuRWh1LXN4OXBHNHpUWDZFVlpoajYzVXJESGp1anZVMlk0UjB5WlR6UzlqSjBqS21SQTJEQm9uUGpnUzdEU3JOeWlZZnJwSy1YckZjTk5jWVdtVmpoUFVuaDdManRUeEZ6eGxoNTBMVTZTeVlBbjdNTlhqZE83UWd4dUVvdXh1NVhUaWxrQ2lHRDQ0aV8wR01WdnA1X2FENGVybEdKdWZOUGc2SWZ6bzV2bUJLR3B4NzZZZDA3OVo0MWZ6anktcmhVQ0VDcmdCemc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre anemia falciforme (sickle cell disease and related diseases)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre anemia falciforme (sickle cell disease and related diseases). 13 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre anemia falciforme (sickle cell disease and related diseases). 14 noticias, 1 medicamentos relacionados."
 permalink: /news/sickle-cell-disease-and-related-diseases/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre anemia falciforme (sickle cell disease and related diseases)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre anemia falciforme (sickle cell disease and related diseases)?">
-<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
+<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «anemia falciforme» y
 </ul>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
+
+### [Un ensayo clínico con 385 pacientes de 17 países abre una nueva vía para tratar la anemia falciforme y reducir sus crisis de dolor - El Confidencial](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHMxX3lpa3hJUTBvWjAxZGpDNTAxMHdVenRfVktwd3FFTGxPaGtNaVNyY3pGall2VHBlZC1nZWpRQTFLZXh4QVpldDFGWF8xWUNkY0w2N0hGZTNQZ3JEZGx3M2V2VG5ZUk41cGZEeGVvLXBLMEtDWS01YzBsWWI0MkpINDJsSllRTjBWZnBnNkc2UU9Z?oc=5)
+
+2026-12-21
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHMxX3lpa3hJUTBvWjAxZGpDNTAxMHdVenRfVktwd3FFTGxPaGtNaVNyY3pGall2VHBlZC1nZWpRQTFLZXh4QVpldDFGWF8xWUNkY0w2N0hGZTNQZ3JEZGx3M2V2VG5ZUk41cGZEeGVvLXBLMEtDWS01YzBsWWI0MkpINDJsSllRTjBWZnBnNkc2UU9Z?oc=5)
+
+---
 
 ### [Niño de 6 años supera anemia falciforme tras trasplante de médula y celebra la Navidad en el hospital](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTDJSRGQzc2JjcnFqdFJWdndCX242UzNvOWxmZ21CZndGaFRCa0dSVlVLUFZtQzZJZHZSZ1poMDZmY2hqNklYSVF6VHFkX2xaTllhdFByal9KTG5acFRCZ2tJTkY0LXVvQVRfV3c1MGtXS0pvaFFFaUYxWkNaX19hOUEzeWNzb01mSnhxTFpybTJjYV84RENEekd2MDQ5aGNEek5aTHA4RFpZUmRRQnZzYlNzX0xZLTZGR0pNUVFSUXFMcXdmQmtMYTZjaU1GdUllWTJvZ0JURXd0amZEZ2R2Y3d4c3VIeG0yX2s4?oc=5)
 
