@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Benzocaine"
 predicted_indications: ["papillary conjunctivitis"]
-last_modified_at: 2026-11-24
-description: "Benzocaine: nueva indicación predicha, conjuntivitis papilar (papillary conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 6)"
+last_modified_at: 2026-12-21
+description: "Benzocaine: nueva indicación predicha, conjuntivitis papilar (papillary conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 5)"
 ---
 
 # Benzocaine
@@ -50,8 +50,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | conjuntivitis papilar (papillary conjunctivitis) |
 | Puntaje de Predicción TxGNN | 0,9938 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 6 de 8; revocadas o suspendidas: 2) |
-| Número de Autorizaciones | 8 (comercializadas: 6) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 5 de 8; revocadas o suspendidas: 3) |
+| Número de Autorizaciones | 8 (comercializadas: 5) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -79,9 +79,9 @@ Actualmente no hay literatura relacionada disponible.
 | 69069 | TOPIGEL 200 MG/G GEL BUCAL | GEL BUCAL | Laboratorios Clarben S.A. | Comercializada |
 | 58609 | DENTISPRAY 50 mg/ml SOLUCION DENTAL | SOLUCIÓN DENTAL | Laboratorios Vinas S.A. | Comercializada |
 | 59360 | HURRICAINE 200 mg/g GEL BUCAL | GEL BUCAL | Laboratorios Clarben S.A. | Comercializada |
-| 59359 | HURRICAINE SPRAY 200 mg/ml SOLUCION PARA PULVERIZACION BUCAL | SOLUCIÓN DENTAL | Laboratorios Clarben S.A. | Comercializada |
 | 47137 | NANI PREDENTAL | GEL GINGIVAL | Laboratorios Alter S.A. | Comercializada |
 | 83169 | NORMOBUCAL 200 MG/ML SOLUCION PARA PULVERIZACION BUCAL | SOLUCIÓN PARA PULVERIZACIÓN BUCAL | Laboratorios Normon S.A. | Comercializada |
+| 59359 | HURRICAINE SPRAY 200 mg/ml SOLUCION PARA PULVERIZACION BUCAL | SOLUCIÓN DENTAL | Laboratorios Clarben S.A. | Suspendida |
 | 65866 | TOPISPRAY 200mg/ml SOLUCION PARA PULVERIZACION BUCAL | SOLUCIÓN DENTAL | Laboratorios Clarben S.A. | Revocada |
 | 82851 | BENZOCAINA GOBENS 200 MG/ML SOLUCION PARA PULVERIZACION BUCAL | SOLUCIÓN PARA PULVERIZACIÓN BUCAL | Laboratorios Normon S.A. | Revocada |
 

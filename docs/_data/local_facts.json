@@ -12,13 +12,13 @@
  "public_pages": 859,
  "licence_snapshot": "es_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 675,
-  "drugs_with_current": 599,
+  "drugs_with_data": 674,
+  "drugs_with_current": 598,
   "drugs_none_current": 76,
-  "drugs_without_data": 184,
+  "drugs_without_data": 185,
   "drugs_partial": 0,
-  "items_total": 3756,
-  "items_current": 2385
+  "items_total": 3740,
+  "items_current": 2374
  },
  "reviews": {
   "records": 1222,

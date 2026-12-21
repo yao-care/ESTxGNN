@@ -5,10 +5,10 @@ parent: Solo predicción del modelo (L5)
 nav_order: 420
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 monitor_inn: "Insulin glargine"
 predicted_indications: ["autoimmune oophoritis", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy"]
-description: "Insulin Glargine: nueva indicación predicha, Ooforitis autoinmune (autoimmune oophoritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 8; autorizadas no comercializadas: 7)"
+description: "Insulin Glargine: nueva indicación predicha, Ooforitis autoinmune (autoimmune oophoritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 9; autorizadas no comercializadas: 6)"
 ---
 
 # Insulin Glargine
@@ -50,8 +50,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Ooforitis autoinmune (autoimmune oophoritis) |
 | Puntaje de Predicción TxGNN | 0.9988 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 8 de 16; autorizadas no comercializadas: 7; revocadas o suspendidas: 1) |
-| Número de Autorizaciones | 16 (comercializadas: 8) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 9 de 16; autorizadas no comercializadas: 6; revocadas o suspendidas: 1) |
+| Número de Autorizaciones | 16 (comercializadas: 9) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -86,6 +86,7 @@ El texto de indicación aprobada no figura en los datos compilados.
 |---------|------|------|------|------|
 | 1181270003 | SEMGLEE 100 UNIDADES/ML SOLUCION INYECTABLE EN PLUMA PRECARGADA | SOLUCIÓN INYECTABLE | Biosimilar Collaborations Ireland Limited | Comercializada |
 | 100133034 | TOUJEO 300 UNIDADES/ML SOLOSTAR SOLUCION INYECTABLE EN PLUMA PRECARGADA | SOLUCIÓN INYECTABLE EN PLUMA PRECARGADA | Sanofi-Aventis Deutschland Gmbh | Comercializada |
+| 1252000002 | ONDIBTA 100 UNIDADES/ML SOLUCION INYECTABLE EN PLUMA PRECARGADA | SOLUCIÓN INYECTABLE EN PLUMA PRECARGADA | Gan & Lee Pharmaceuticals Europe Gmbh | Comercializada |
 | 00134006 | LANTUS 100 UNIDADES/ML SOLUCION INYECTABLE EN UN CARTUCHO | SOLUCIÓN INYECTABLE EN CARTUCHO | Sanofi-Aventis Deutschland Gmbh | Comercializada |
 | 00134033 | LANTUS SOLOSTAR 100 UNIDADES/ML SOLUCION INYECTABLE EN PLUMA PRECARGADA | SOLUCIÓN INYECTABLE EN PLUMA PRECARGADA | Sanofi-Aventis Deutschland Gmbh | Comercializada |
 | 114944012 | ABASAGLAR 100 UNIDADES/ML KWIKPEN SOLUCION INYECTABLE EN PLUMA PRECARGADA | SOLUCIÓN INYECTABLE EN PLUMA PRECARGADA | Eli Lilly Nederland B.V. | Comercializada |
@@ -93,7 +94,6 @@ El texto de indicación aprobada no figura en los datos compilados.
 | 1000133038 | TOUJEO 300 UNIDADES/ML DOUBLESTAR SOLUCION INYECTABLE EN PLUMA PRECARGADA | SOLUCIÓN INYECTABLE | Sanofi-Aventis Deutschland Gmbh | Comercializada |
 | 00134012 | LANTUS 100 UNIDADES/ML SOLUCION INYECTABLE EN UN VIAL | SOLUCIÓN INYECTABLE | Sanofi-Aventis Deutschland Gmbh | Comercializada |
 | 00134007 | LANTUS 100 UNIDADES/ML SOLUCION INYECTABLE EN UN CARTUCHO | SOLUCIÓN INYECTABLE EN CARTUCHO | Sanofi-Aventis Deutschland Gmbh | Autorizada, no comercializada |
-| 00134002 | LANTUS 100 UNIDADES/ML SOLUCION INYECTABLE EN UN VIAL | SOLUCIÓN INYECTABLE | Sanofi-Aventis Deutschland Gmbh | Autorizada, no comercializada |
 
 Se muestran 10 de 16 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

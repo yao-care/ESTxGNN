@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Cefazolin"
 predicted_indications: ["infectious otitis media", "bronchitis", "middle ear disease", "chronic otitis media", "suppurative otitis media", "otosalpingitis", "non-suppurative otitis media", "allergic otitis media"]
-last_modified_at: 2026-11-24
-description: "Cefazolin: nueva indicación predicha, Otitis media infecciosa (infectious otitis media) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 12)"
+last_modified_at: 2026-12-21
+description: "Cefazolin: nueva indicación predicha, Otitis media infecciosa (infectious otitis media) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 14 (comercializadas: 12; autorizadas no comercializadas: 1)"
 ---
 
 # Cefazolin
@@ -50,8 +50,8 @@ pero actualmente **no hay ensayos clínicos** registrados y la evidencia publica
 | Nueva Indicación Predicha | Otitis media infecciosa (infectious otitis media) |
 | Puntaje de Predicción TxGNN | 0,9944 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 12 de 13; revocadas o suspendidas: 1) |
-| Número de Autorizaciones | 13 (comercializadas: 12) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 12 de 14; autorizadas no comercializadas: 1; revocadas o suspendidas: 1) |
+| Número de Autorizaciones | 14 (comercializadas: 12) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -90,7 +90,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | 53915 | INTRAZOLINA 500 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION | POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN | Ldp Laboratorios Torlan S.A. | Comercializada |
 | 53914 | INTRAZOLINA 1000 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION | POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN | Ldp Laboratorios Torlan S.A. | Comercializada |
 
-Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+Se muestran 10 de 14 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
 

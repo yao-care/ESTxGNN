@@ -262,9 +262,9 @@
       "date": "2026-11-19"
     },
     "benzocaine": {
-      "tail": "En España, autorizaciones de la AEMPS: 8 (comercializadas: 6)",
+      "tail": "En España, autorizaciones de la AEMPS: 8 (comercializadas: 5)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-21"
     },
     "betamethasone": {
       "tail": "En España, autorizaciones de la AEMPS: 10 (comercializadas: 9)",
@@ -412,9 +412,9 @@
       "date": "2026-11-19"
     },
     "cefazolin": {
-      "tail": "En España, autorizaciones de la AEMPS: 13 (comercializadas: 12)",
+      "tail": "En España, autorizaciones de la AEMPS: 14 (comercializadas: 12; autorizadas no comercializadas: 1)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-21"
     },
     "cefoxitin": {
       "tail": "En España, autorizaciones de la AEMPS: 4 (comercializadas: 3)",
@@ -532,9 +532,9 @@
       "date": "2026-11-19"
     },
     "cladribine": {
-      "tail": "En España, autorizaciones de la AEMPS: 10 (comercializadas: 4; autorizadas no comercializadas: 6)",
+      "tail": "En España, autorizaciones de la AEMPS: 11 (comercializadas: 4; autorizadas no comercializadas: 7)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-12-07"
+      "date": "2026-12-21"
     },
     "clindamycin": {
       "tail": "En España, autorizaciones de la AEMPS: 16 (comercializadas: 12)",
@@ -1227,9 +1227,9 @@
       "date": "2026-11-19"
     },
     "insulin_glargine": {
-      "tail": "En España, autorizaciones de la AEMPS: 16 (comercializadas: 8; autorizadas no comercializadas: 7)",
+      "tail": "En España, autorizaciones de la AEMPS: 16 (comercializadas: 9; autorizadas no comercializadas: 6)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-21"
     },
     "insulin_glulisine": {
       "tail": "En España, autorizaciones de la AEMPS: 6 (comercializadas: 3; autorizadas no comercializadas: 2)",
@@ -1972,9 +1972,9 @@
       "date": "2026-11-19"
     },
     "posaconazole": {
-      "tail": "En España, autorizaciones de la AEMPS: 19 (comercializadas: 13; autorizadas no comercializadas: 4)",
+      "tail": "En España, autorizaciones de la AEMPS: al menos 20",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-12-14"
+      "date": "2026-12-21"
     },
     "pramipexole": {
       "tail": "En España, autorizaciones de la AEMPS: al menos 20",
@@ -2397,9 +2397,9 @@
       "date": "2026-11-19"
     },
     "teriparatide": {
-      "tail": "En España, autorizaciones de la AEMPS: 18 (comercializadas: 10; autorizadas no comercializadas: 7)",
+      "tail": "En España, autorizaciones de la AEMPS: 19 (comercializadas: 10; autorizadas no comercializadas: 8)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-25"
+      "date": "2026-12-21"
     },
     "terlipressin": {
       "tail": "En España, autorizaciones de la AEMPS: 8 (comercializadas: 5)",
@@ -2452,9 +2452,9 @@
       "date": "2026-11-19"
     },
     "tocilizumab": {
-      "tail": "En España, autorizaciones de la AEMPS: 14 (comercializadas: 10; autorizadas no comercializadas: 4)",
+      "tail": "En España, autorizaciones de la AEMPS: 14 (comercializadas: 13; autorizadas no comercializadas: 1)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-25"
+      "date": "2026-12-21"
     },
     "tolcapone": {
       "tail": "En España, autorizaciones de la AEMPS: 2 (comercializadas: 1; autorizadas no comercializadas: 1)",
@@ -7061,6 +7061,55 @@
       "date": "2026-12-14",
       "from": "\"Sorafenib: nueva indicación predicha, Liposarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 6; autorizadas no comercializadas: 2)\"",
       "to": "\"Sorafenib: nueva indicación predicha, Liposarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 5; autorizadas no comercializadas: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/benzocaine.md",
+      "date": "2026-12-21",
+      "from": "\"Benzocaine: nueva indicación predicha, conjuntivitis papilar (papillary conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 6)\"",
+      "to": "\"Benzocaine: nueva indicación predicha, conjuntivitis papilar (papillary conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cefazolin.md",
+      "date": "2026-12-21",
+      "from": "\"Cefazolin: nueva indicación predicha, Otitis media infecciosa (infectious otitis media) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 12)\"",
+      "to": "\"Cefazolin: nueva indicación predicha, Otitis media infecciosa (infectious otitis media) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 14 (comercializadas: 12; autorizadas no comercializadas: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cladribine.md",
+      "date": "2026-12-21",
+      "from": "\"Cladribine: nueva indicación predicha, Parameningeal embryonal rhabdomyosarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 4; autorizadas no comercializadas: 6)\"",
+      "to": "\"Cladribine: nueva indicación predicha, Parameningeal embryonal rhabdomyosarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 11 (comercializadas: 4; autorizadas no comercializadas: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/insulin_glargine.md",
+      "date": "2026-12-21",
+      "from": "\"Insulin Glargine: nueva indicación predicha, Ooforitis autoinmune (autoimmune oophoritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 8; autorizadas no comercializadas: 7)\"",
+      "to": "\"Insulin Glargine: nueva indicación predicha, Ooforitis autoinmune (autoimmune oophoritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 9; autorizadas no comercializadas: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/posaconazole.md",
+      "date": "2026-12-21",
+      "from": "\"Posaconazole: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 19 (comercializadas: 13; autorizadas no comercializadas: 4)\"",
+      "to": "\"Posaconazole: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/teriparatide.md",
+      "date": "2026-12-21",
+      "from": "\"Teriparatide: nueva indicación predicha, Úlcera duodenal (duodenal ulcer (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 18 (comercializadas: 10; autorizadas no comercializadas: 7)\"",
+      "to": "\"Teriparatide: nueva indicación predicha, Úlcera duodenal (duodenal ulcer (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 19 (comercializadas: 10; autorizadas no comercializadas: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tocilizumab.md",
+      "date": "2026-12-21",
+      "from": "\"Tocilizumab: nueva indicación predicha, Espondilitis anquilosante (ankylosing spondylitis) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 14 (comercializadas: 10; autorizadas no comercializadas: 4)\"",
+      "to": "\"Tocilizumab: nueva indicación predicha, Espondilitis anquilosante (ankylosing spondylitis) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 14 (comercializadas: 13; autorizadas no comercializadas: 1)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

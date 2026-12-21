@@ -5,10 +5,10 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 801
 evidence_level: L3
 indication_count: 5
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-21
 monitor_inn: "TOCILIZUMAB"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease"]
-description: "Tocilizumab: nueva indicación predicha, Espondilitis anquilosante (ankylosing spondylitis) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 14 (comercializadas: 10; autorizadas no comercializadas: 4)"
+description: "Tocilizumab: nueva indicación predicha, Espondilitis anquilosante (ankylosing spondylitis) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 14 (comercializadas: 13; autorizadas no comercializadas: 1)"
 ---
 
 # Tocilizumab
@@ -49,8 +49,8 @@ El modelo TxGNN predice que podría ser efectivo para **espondilitis anquilosant
 | Nueva Indicación Predicha | Espondilitis anquilosante (ankylosing spondylitis) |
 | Puntaje de Predicción TxGNN | 0.9999 |
 | Nivel de Evidencia | L3 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 10 de 14; autorizadas no comercializadas: 4) |
-| Número de Autorizaciones | 14 (comercializadas: 10) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 13 de 14; autorizadas no comercializadas: 1) |
+| Número de Autorizaciones | 14 (comercializadas: 13) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
