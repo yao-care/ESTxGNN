@@ -1,6 +1,6 @@
 {
   "total": 1106,
-  "generated_at": "2026-12-22T06:20:42.947018",
+  "generated_at": "2026-12-22T19:02:24.645927",
   "drugs": [
     {
       "name": "Abacavir",
@@ -2148,7 +2148,7 @@
         "dyspepsia",
         "gastroparesis (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "No consta en los datos locales"
     },
     {
       "name": "Biperiden",
@@ -4023,7 +4023,7 @@
     {
       "name": "Clomipramina",
       "file": "clomipramina.md",
-      "evidence_level": "L5",
+      "evidence_level": "L3",
       "indication_count": 8,
       "predicted_indication": "",
       "inn": "Clomipramine",
@@ -4037,7 +4037,7 @@
         "agoraphobia",
         "attention deficit-hyperactivity disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "No consta en los datos locales"
     },
     {
       "name": "Clomipramine",
@@ -4155,7 +4155,7 @@
         "acne (disease)",
         "postmenopausal atrophic vaginitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "No consta en los datos locales"
     },
     {
       "name": "Clotrimazole",
@@ -7484,7 +7484,7 @@
         "dependent personality disorder",
         "narcissistic personality disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "No consta en los datos locales"
     },
     {
       "name": "Fluvoxamine",
@@ -8311,7 +8311,7 @@
       "predicted_indications": [
         "bronchitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "No consta en los datos locales"
     },
     {
       "name": "Hexetidine",
@@ -11614,7 +11614,7 @@
         "agoraphobia",
         "benign paroxysmal torticollis of infancy"
       ],
-      "approved_indication": ""
+      "approved_indication": "No consta en los datos locales"
     },
     {
       "name": "Moclobemide",
@@ -12654,7 +12654,7 @@
       "predicted_indications": [
         "duodenal obstruction"
       ],
-      "approved_indication": ""
+      "approved_indication": "No consta en los datos locales"
     },
     {
       "name": "Omeprazole",
@@ -15596,7 +15596,7 @@
         "dependent personality disorder",
         "narcissistic personality disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "No consta en los datos locales"
     },
     {
       "name": "Sertraline",
@@ -17561,7 +17561,7 @@
       "predicted_indications": [
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "No consta en los datos locales"
     },
     {
       "name": "Tripelennamine",
