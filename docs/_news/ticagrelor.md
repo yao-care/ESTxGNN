@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ticagrelor. 9 indicaciones predichas."
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Ticagrelor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ticagrelor?">
-<strong>Ticagrelor</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Ticagrelor</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (7)
+
+### [Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR19CeEttUU0xT1NiczFOVUNFZlpiVkpwUTh2Q3FqN0c5N29LRHlwY1d2SnE4S0U1MEhDTTJrSmZ1X3ZTb0ZLOXB6RjdvNlZReTN5ejNxUFE0S1hTVG1ieExyQi1DYXhuQ0tMTVFYQTJmaVN2aHhpdWxsbXFyeHZJT2I4SDB1YnVIbXhHYVY4b0pVb1lpZkZ6a1REZ0gyeDBOYnFuLVBvc2R2a0dSdEcxRTNJdlBseGhnQWc3X0wxdTNHZW1HTXNPbzdzUHJGQ1JrZmFjZ1h3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">isquemia</span>
+
+<span class="news-basis">Relación: “isquemia” → indicación predicha «ischemic disease» (L5)</span>
+
+Fuente: [Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR19CeEttUU0xT1NiczFOVUNFZlpiVkpwUTh2Q3FqN0c5N29LRHlwY1d2SnE4S0U1MEhDTTJrSmZ1X3ZTb0ZLOXB6RjdvNlZReTN5ejNxUFE0S1hTVG1ieExyQi1DYXhuQ0tMTVFYQTJmaVN2aHhpdWxsbXFyeHZJT2I4SDB1YnVIbXhHYVY4b0pVb1lpZkZ6a1REZ0gyeDBOYnFuLVBvc2R2a0dSdEcxRTNJdlBseGhnQWc3X0wxdTNHZW1HTXNPbzdzUHJGQ1JrZmFjZ1h3?oc=5)
+
+---
+
+### [Isquemia mesentérica aguda 2027: jornada en Barcelona - Noticias Endovasculares](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXRpWXJzRnRRb1hKM05sOTB0cm5jLUd0b0R2SENkZTZ6aXh1Ny1IdlRYaG1UUWRILUVyOWNyUTFwSk5mZjNZYkg5QWJMb2RtTW9uWVNzZGJzTThEczVGY01ra3FFVldodFRJcERoMXU0Q0h6MDF5bG4yUlVfeDJoUDlURGNKSE1iYmh5Qnk0RmlUUU0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">isquemia</span>
+
+<span class="news-basis">Relación: “isquemia” → indicación predicha «ischemic disease» (L5)</span>
+
+Fuente: [Noticias Endovasculares](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXRpWXJzRnRRb1hKM05sOTB0cm5jLUd0b0R2SENkZTZ6aXh1Ny1IdlRYaG1UUWRILUVyOWNyUTFwSk5mZjNZYkg5QWJMb2RtTW9uWVNzZGJzTThEczVGY01ra3FFVldodFRJcERoMXU0Q0h6MDF5bG4yUlVfeDJoUDlURGNKSE1iYmh5Qnk0RmlUUU0?oc=5)
+
+---
 
 ### [El estadio del cáncer colorrectal influye sobre el riesgo de tromboembolismo venoso postoperatorio - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekQzcEhHYUh0b251OG5IaktnaUpld3FLWm1oRUpZSHdHREZHZjNYdnNXZHFVQzVFNTB5b2cwQ2U4cmVLbG1vX3RaVDRubUpyVGNock9EanlVbm1DSHVaRWRkRXpSTlhqYUQzOEZuclowZjBNazgzVXFWM1ZaV1d0RG9ib1pheEdLb2Y5bUpXQ0I5NF9fWnpweTNvaF9BZkttdTBZTXdjb3BKQjVrV3FBN2pUVmlZa0M2Wmgtb3k5ZDJmUdIBvAFBVV95cUxQVG5hbUlrWnNRN3pMelNXVGE0V1BJRFdiNHZ2QW5fQVRtUHd0QUx4cWQtNzFtOWdyUDBCZEpSbHFucFZvQkFXN0ZVTmFpWnEtN0JZYUt2Sk9NVXB1d1loR0RORDhqRGx6M0tiR1Qwcm5ocENhUnJKei1vQm1IUnRKd3BMWU1Vd0tnNml5eUlkbzIyNXROZFZDMWhJRFcxOEhtc0hJNzNjeDluNl9xVlVLd3hwYnlxYmliMkpZbA?oc=5)
 

@@ -64,6 +64,16 @@ Fuente: [CONICET](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1Mnhfa
 
 ---
 
+### [Avances notables en el tratamiento del cáncer para 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVVyWWdSNE5jV2ZQd19UdkRPNHN6R1pCZGFOTngyQUxTWFFtX0JqMnR4aTFOZ0VLRlQxaG1xdlFkbVQwSXpGOS1hclktOFlEelp5d2lYcjI2VmxUcVRjck9nRjlHZE9vdjFXYzJCYWFaTWlYTzlUUVIwT1lzMDBQUFk2ZGI1clUxNkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVVyWWdSNE5jV2ZQd19UdkRPNHN6R1pCZGFOTngyQUxTWFFtX0JqMnR4aTFOZ0VLRlQxaG1xdlFkbVQwSXpGOS1hclktOFlEelp5d2lYcjI2VmxUcVRjck9nRjlHZE9vdjFXYzJCYWFaTWlYTzlUUVIwT1lzMDBQUFk2ZGI1clUxNkE?oc=5)
+
+---
+
 ### [La terapia bimodal, en estudio como nueva estrategia para preservar la vejiga en cáncer vesical](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnZGRE16OXdVaTlPc0hyOVhkd0tCQk1tRnVEN2FMNVctQkN0c2hXQmcxV29RM2Vxb1dNS2JHRmdGUzdqZkRVeC1VZTd0b25NUFpjOU83dUlyNENzWXZ3X0d6b0UtVzBGSjZmenlDUGl2VUNxTHdubUxNWGFJejNRMzZIazJ0czR2cjE3el9EWVZHYmRfZVJMX1ljQTBnWTBfRWJOUUh5UjdiZUtUaVkzeHIxM29Ma29PX0xPVQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cáncer</span>
@@ -164,6 +174,26 @@ Fuente: [El Tribuno](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGFUTm
 
 ---
 
+### [Los expertos afirman que el cáncer gastrointestinal en etapa temprana se puede curar por completo.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkFzbXdzMWl4em1DdDhfZVBCY3d6a1d5QUktdWtabks2STQyQ0M5dTZJRjJseVJ1bUJ3T1hRTnlLVmM0QkNnRjhFaWUwdnpfUzUya2R6R2R0LXNicjhkMEQyeHB6VVpGeldBR00yVFJHWWx3dXUzSGROVFVlQkdUcy1UT0p3NWxTSVFheXByY0x0Q09NWVRrM1BnZmtJbVZRTWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkFzbXdzMWl4em1DdDhfZVBCY3d6a1d5QUktdWtabks2STQyQ0M5dTZJRjJseVJ1bUJ3T1hRTnlLVmM0QkNnRjhFaWUwdnpfUzUya2R6R2R0LXNicjhkMEQyeHB6VVpGeldBR00yVFJHWWx3dXUzSGROVFVlQkdUcy1UT0p3NWxTSVFheXByY0x0Q09NWVRrM1BnZmtJbVZRTWc?oc=5)
+
+---
+
+### [Más de 2.000 mujeres de escasos recursos recibieron exámenes de detección de cáncer gratuitos.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWo4V1ZhZXpkUHJtVm0yOXI0WWVQeW9LSjZDWkpFdVZIcVdud1R5RHB4RHVBbkkzRlBxR3lWZGFYaXhTTDBDMzdJQk02MGxpem1GdENCdHpkNjQxZjB0NTU2bjdtaUFDRGk2SHVSSXAxMndRbW9ud0dOYnFEcVRQRTVtM0l6VTRSVEE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWo4V1ZhZXpkUHJtVm0yOXI0WWVQeW9LSjZDWkpFdVZIcVdud1R5RHB4RHVBbkkzRlBxR3lWZGFYaXhTTDBDMzdJQk02MGxpem1GdENCdHpkNjQxZjB0NTU2bjdtaUFDRGk2SHVSSXAxMndRbW9ud0dOYnFEcVRQRTVtM0l6VTRSVEE?oc=5)
+
+---
+
 ### [Cuarenta años impulsando la investigación del cáncer digestivo - La Razón](https://news.google.com/rss/articles/CBMivwFBVV95cUxNME13dmE0TVktZUVBTzRwSE0xbGZfT1luVVkzZTBJMklfNnhrSWFnenJVckNnT0h2RHF6YXZnT0hHX0x0SkpSZi05c2hDekJuS2NQbEZoZlZKQU5zTlFNdkZYUXE5cDFtdTBMa1FIMjhPemxpa2RFUmN4S0RJcGFITDR1RVMwOVVrV1dTZnYyT0twd0xZdWNWTXBxcF9INUdsZ1hONDlFaEhCVG1BX09MejNEWjJGTFk1ZWVmazBlUdIB0wFBVV95cUxOZWJfeUV1Z3k3emFFWHplX012amx5TmxnaWdnQjRMUjJMc2hDS2VaR19oMFljRzJYZ2JTUmQwalJCV0RONXF2LWUySVIxN0RKMHp1amlSU2hYVmw3NWxzMERHbTlHLUlxc0tUcFJGZ0NXeHpXZEhLV1ZVQXZDLVpRRS1MNUZEWGRtclJUVkFjakZMSkdSVUpockZmdmlBZF9TRjJBSm1Pb3dYWk9BWlE3TXZxZ2NUZFdEQ1VMT1FTaXIyUlRrcmhEc2kyY1R6M3ZjT1p3?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cáncer</span>
@@ -231,6 +261,16 @@ Fuente: [Heraldo de Aragón](https://news.google.com/rss/articles/CBMi9gFBVV95cU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L3)</span>
 
 Fuente: [de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
+
+---
+
+### [Un nuevo análisis de sangre ayuda a detectar el 89% de los casos de cáncer colorrectal.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOVZYSE5NY0tFV1phUEVEY2xJM3I3WUNFampOQ3RIOUhaTXVpSTZkVW00NjVFS2dqa21GaE9wR2l4Rjh1UkZxWVZZOFRVbWNqWjFJM0NTYmtvNHQ2V0Zzcm51MnRmeUZFUHNiNnlqWTVxcmRYcGlDOHNyaTlfcTNUOVJkUXFhUnBDNFMzdkd3RHB4aDhSS2lsSGZzWEc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOVZYSE5NY0tFV1phUEVEY2xJM3I3WUNFampOQ3RIOUhaTXVpSTZkVW00NjVFS2dqa21GaE9wR2l4Rjh1UkZxWVZZOFRVbWNqWjFJM0NTYmtvNHQ2V0Zzcm51MnRmeUZFUHNiNnlqWTVxcmRYcGlDOHNyaTlfcTNUOVJkUXFhUnBDNFMzdkd3RHB4aDhSS2lsSGZzWEc?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Fuente: [El Mundo](https://news.google.com/rss/articles/CBMifEFVX3lxTE14WXBPV191
 <span class="news-basis">Relación: “oncología” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L3)</span>
 
 Fuente: [ABC](https://news.google.com/rss/articles/CBMivwFBVV95cUxNb25jRnBsSHdnZGwtX2ZyLU5yRE9wUnZneUhVTjJoaGdMSnBKYjlRSGMtcHItemF4cGRob1JDM0RydnZsOWlYLTVuWTBaT1VUd3FNM2FQMjdTeGpBc3dlZ2NoTUNweWMxd3ZIWEdRN3dsbXhqenlPd3RXVno3bWwzZC1sZ3BsWjNoVk1pVjhKZ1RKT1JIWTlKNXJuMTB2anFNTmxoS2xvQTFrX3drZkwwVmotUHFQUHVNXzE0ZTF6ONIBxAFBVV95cUxOZkJCdTA4cnZmTEwza2JUVTIwdmcxd19acTBJUVAyZTcxbmJrVENMM0RieVNKRnQ4OEpMNDZyOTAtRG9hZGNQcm5xLUxVVzF0Q1hwa0ZKbUlJR3Q4d2lXTGpMLXNTVHc3RWp0aTZhdDFRbnpBMF84aVAyZ00ycE1sQWFORGVNTDlDclVhdURHaHoyTFJvNER3aHVmYlg1UlUxQmZiTEZSQ1h5X3h0S2ZoQU8xb090S1NTMzk3aks5TE4tLW55?oc=5)
-
----
-
-### [Desarrollan nanofármacos magnéticos multifuncionales que abren nuevas posibilidades frente al cáncer de colon](https://news.google.com/rss/articles/CBMigwJBVV95cUxQLVlzUjhuR3JsQUY5Qlk2ZFl0NElpZ3gzR01rdHVXYUVFS2JQMTJXS2c2Z0UwcFZjVzNDd19ZWU9mY0JHZDByZ3IyZjM3bi10MVFmclIzU1RLVndWSHlFY0NnOWZGQjRMeDlyWE45YnplajlnQm92WlV6aHdrd2Ntbm1kTm12MUxCUWtidW9CSVhpWmdMOXdTSmFzR000UFQ3YmFiSjd6M0VaN1lhWkYxcEdXT2pkb3RPSzNvNlZ1ZGRJVF9PX3N6Z1JhMHNCRzZPMjJuaVdpdkU2WmlZTEE4Q1ZON29SYk9zZ2F0UXlmalAzblVubjVJaWZUdXFmemNoX2Fv?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L3)</span>
-
-Fuente: [Infosalus](https://news.google.com/rss/articles/CBMigwJBVV95cUxQLVlzUjhuR3JsQUY5Qlk2ZFl0NElpZ3gzR01rdHVXYUVFS2JQMTJXS2c2Z0UwcFZjVzNDd19ZWU9mY0JHZDByZ3IyZjM3bi10MVFmclIzU1RLVndWSHlFY0NnOWZGQjRMeDlyWE45YnplajlnQm92WlV6aHdrd2Ntbm1kTm12MUxCUWtidW9CSVhpWmdMOXdTSmFzR000UFQ3YmFiSjd6M0VaN1lhWkYxcEdXT2pkb3RPSzNvNlZ1ZGRJVF9PX3N6Z1JhMHNCRzZPMjJuaVdpdkU2WmlZTEE4Q1ZON29SYk9zZ2F0UXlmalAzblVubjVJaWZUdXFmemNoX2Fv?oc=5)
-
----
-
-### ["Descubren tumor del tamaño de un puño"... Kim Jung-nan, tras su lucha contra el cáncer de tiroides, también ve cómo sus gatos de compañía se someten a cirugías sucesivas](https://news.google.com/rss/articles/CBMid0FVX3lxTE1HcG1MMEVRSnZRQjNVWTdRN2xIUV9SdnFxREdLa1BRZ1d5TjEzYkhjNTZueC1hUGpZR1paTGVtT1ZCZC1aRWpRRnl5RzY1SzJYMUxCelhXNmNNNkFUQmV4ZF8wWnlpV0ZPX3V1ZFZBZnZLYUh0a240?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L3)</span>
-
-Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1HcG1MMEVRSnZRQjNVWTdRN2xIUV9SdnFxREdLa1BRZ1d5TjEzYkhjNTZueC1hUGpZR1paTGVtT1ZCZC1aRWpRRnl5RzY1SzJYMUxCelhXNmNNNkFUQmV4ZF8wWnlpV0ZPX3V1ZFZBZnZLYUh0a240?oc=5)
-
----
-
-### [Identifican bacterias en la saliva vinculadas al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSUlER0x4UzUzMVBoLS13U2NmZ00wOWNfVl83aGhuY2NpY3h0c21ZVHZlbjFudGtNN3hIVmZnNF94bElWckhtX05WOTltTFY2VXdnVV8xLTNRakNaQjZEYThYdzJvYXBqWU10NjNaQnBrZzV1UTFWZm5LMTR3Z0tvTHk0Q1R3ZmI1MDNZY3NUYWNpcC1hb0ZGNG1YMWg2dG9kZEdQV2dJcTYwTHpHSlB3U2tMbkFZNUJPY0xnSnRTeVlPUEg5WVVubDYxaFJhZ3VTN2lXY3ZvWmxSUUFZSFBQUjdibnXSAeQBQVVfeXFMT0pNLWU4QXRWUmNNU1lLRC13NEE2bmhvNVRRbXpscWtUeDFYWmx3ZGt4TzRmY296VUExcU1PNEtBRFZjQTdJbzdUVXpnekxaWlJJQXpiaFh3TzZCMkFXdU51TXhYQnhFcmF3OGRPVjB0WW5DWDJENXA5M0ZoYjRrQ2I5c0V3cWNnWk1MRzRhWUxlTHA3d0FVVm5mMllSbEdRa3BlWjZxLVlBb2xkN0JwNklBbVhOcHp5ZXhGZGs5YVVGVW1sN3E3Mm1McWJtR2t1UXh2RWVVU2E3ZnBsd1BTSDlPYklj?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L3)</span>
-
-Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSUlER0x4UzUzMVBoLS13U2NmZ00wOWNfVl83aGhuY2NpY3h0c21ZVHZlbjFudGtNN3hIVmZnNF94bElWckhtX05WOTltTFY2VXdnVV8xLTNRakNaQjZEYThYdzJvYXBqWU10NjNaQnBrZzV1UTFWZm5LMTR3Z0tvTHk0Q1R3ZmI1MDNZY3NUYWNpcC1hb0ZGNG1YMWg2dG9kZEdQV2dJcTYwTHpHSlB3U2tMbkFZNUJPY0xnSnRTeVlPUEg5WVVubDYxaFJhZ3VTN2lXY3ZvWmxSUUFZSFBQUjdibnXSAeQBQVVfeXFMT0pNLWU4QXRWUmNNU1lLRC13NEE2bmhvNVRRbXpscWtUeDFYWmx3ZGt4TzRmY296VUExcU1PNEtBRFZjQTdJbzdUVXpnekxaWlJJQXpiaFh3TzZCMkFXdU51TXhYQnhFcmF3OGRPVjB0WW5DWDJENXA5M0ZoYjRrQ2I5c0V3cWNnWk1MRzRhWUxlTHA3d0FVVm5mMllSbEdRa3BlWjZxLVlBb2xkN0JwNklBbVhOcHp5ZXhGZGs5YVVGVW1sN3E3Mm1McWJtR2t1UXh2RWVVU2E3ZnBsd1BTSDlPYklj?oc=5)
-
----
-
-### [Las bacterias de la boca pueden frenar o favorecer la infección oral por VPH, clave en el riesgo de cáncer de garganta](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWG1QeTRQaHB5MUpZWTAwNGdkaFh4Z1NVNlhZaGFTNnBvQWVWN3VUMWV1VzVHZnVOdkRBTXBDLWFHXzBxRFI0Qm0xaTQtblM0ZWpFaHBsT2pZVXVOcmRZaG94UjNLeWdVczZqSE1HbTRUMU12YVFhbUFWQk9RLWpZdFFIWExIdkhUa2ZhX185NUFfazVmVUp2MkxfdUF5SkU2TnM3bmhFLWJBWTc2Z0ZIZ05OM1BQbUk4blZyblRRNjlPMEpiQmVSd1VMODh6SEZkSUEyYnNLZzZJVUMwZzNpRktzeUtjTDljNmhLQw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L3)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWG1QeTRQaHB5MUpZWTAwNGdkaFh4Z1NVNlhZaGFTNnBvQWVWN3VUMWV1VzVHZnVOdkRBTXBDLWFHXzBxRFI0Qm0xaTQtblM0ZWpFaHBsT2pZVXVOcmRZaG94UjNLeWdVczZqSE1HbTRUMU12YVFhbUFWQk9RLWpZdFFIWExIdkhUa2ZhX185NUFfazVmVUp2MkxfdUF5SkU2TnM3bmhFLWJBWTc2Z0ZIZ05OM1BQbUk4blZyblRRNjlPMEpiQmVSd1VMODh6SEZkSUEyYnNLZzZJVUMwZzNpRktzeUtjTDljNmhLQw?oc=5)
 
 ---
 

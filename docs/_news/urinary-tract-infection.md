@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre infección urinaria (urinary tract infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre infección urinaria (urinary tract infection). 16 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre infección urinaria (urinary tract infection). 23 noticias, 4 medicamentos relacionados."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre infección urinaria (urinary tract infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre infección urinaria (urinary tract infection)?">
-<strong>infección urinaria (urinary tract infection)</strong> tiene actualmente <strong>16 noticias</strong> y 4 medicamentos relacionados.
+<strong>infección urinaria (urinary tract infection)</strong> tiene actualmente <strong>23 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,63 @@ Esta página reúne las últimas noticias de salud sobre «infección urinaria»
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (23)
+
+### [Carmen Barbieri recibió el alta médica tras estar internada por una infección urinaria](https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUdIBywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUQ?oc=5)
+
+2026-12-22
+
+Fuente: [Telebajocero](https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUdIBywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUQ?oc=5)
+
+---
+
+### [¿Una infección urinaria puede provocar confusión mental? La señal que muchos ignoran en adultos mayores - Radio Montecarlo](https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVlWa1NUVndmTFhHcWlVVlNUSE92aFdBVzczZXF4ejkzNzJySlhQRkRHSk5mMGhTRGdWSEFpSndUNWFxX3cydTdMNjNBaHpFWFhiNGVqM0tlRnJRWUVKOWhrd3FoZ2FKTDFLM1NqWmdjOUp1MkRYMTZOR0dtUHM4N2U4R05OcHE3RUFzSTBJTGNQdHUzYlpPbEZhb3BTRTR5M3cyclBFdWdObEZvclVCdms1dlR6bG0xazhGTUt4WkU5dnRMME9sdld2a05UUQ?oc=5)
+
+2026-12-22
+
+Fuente: [Radio Montecarlo](https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVlWa1NUVndmTFhHcWlVVlNUSE92aFdBVzczZXF4ejkzNzJySlhQRkRHSk5mMGhTRGdWSEFpSndUNWFxX3cydTdMNjNBaHpFWFhiNGVqM0tlRnJRWUVKOWhrd3FoZ2FKTDFLM1NqWmdjOUp1MkRYMTZOR0dtUHM4N2U4R05OcHE3RUFzSTBJTGNQdHUzYlpPbEZhb3BTRTR5M3cyclBFdWdObEZvclVCdms1dlR6bG0xazhGTUt4WkU5dnRMME9sdld2a05UUQ?oc=5)
+
+---
+
+### [Carmen Barbieri recibió el alta tras cinco días internada por una infección urinaria: “Estoy feliz” - Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNHpzSlA3NjhrMUFWSWYtMFFEMkVYdlU0RzJyTmd5SVl0S0wySkRkSkJvdHhzSUoyZ1JSeEdWdU5uVzg4TDFEU3RmNXFhUWd4eDdTMk9ZelBjcHNtVTlSVWZGS1hnaUtlZFBfMTVLX2NpRVNzbUZLeG1RaVVDaDh6WTdEenh1cF8yOXoySUFEdUs5eHJVOHMydnFPekRDVDA3a0s2WHFfRUFZOEFpcnhWU1ptSzhNZEhUQjZpVW1jdWNDN2g1Z09TcU8yOWxqVkRIckhCQl9rNnIxa0NQMUEtVEdtQzJYVWluNTNZ?oc=5)
+
+2026-12-21
+
+Fuente: [Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNHpzSlA3NjhrMUFWSWYtMFFEMkVYdlU0RzJyTmd5SVl0S0wySkRkSkJvdHhzSUoyZ1JSeEdWdU5uVzg4TDFEU3RmNXFhUWd4eDdTMk9ZelBjcHNtVTlSVWZGS1hnaUtlZFBfMTVLX2NpRVNzbUZLeG1RaVVDaDh6WTdEenh1cF8yOXoySUFEdUs5eHJVOHMydnFPekRDVDA3a0s2WHFfRUFZOEFpcnhWU1ptSzhNZEhUQjZpVW1jdWNDN2g1Z09TcU8yOWxqVkRIckhCQl9rNnIxa0NQMUEtVEdtQzJYVWluNTNZ?oc=5)
+
+---
+
+### [Cómo sigue la salud de Carmen Barbieri tras quedar internada por una infección urinaria alta](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hYzNsdG1EM044NzR6ekdyWlJvSDU1aGM5Tnl6VDl5c1UwQTlNN21tM1NteFZRNkVVb2s3R2N0UVBJSkkyYjlzX2FNYTQtREZIYWZOaTNMRDJBQWlSTnc?oc=5)
+
+2026-12-21
+
+Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hYzNsdG1EM044NzR6ekdyWlJvSDU1aGM5Tnl6VDl5c1UwQTlNN21tM1NteFZRNkVVb2s3R2N0UVBJSkkyYjlzX2FNYTQtREZIYWZOaTNMRDJBQWlSTnc?oc=5)
+
+---
+
+### [Carmen Barbieri sigue internada: cómo evoluciona de la infección urinaria](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbjBIYzF3V1Z2aEhpY09nc05xZkR1ZngycmNuXzF4R2ZfeUV0R1FkVHg3TEt1WThsRTI0eFZlcVlpdjVINHhJTG1tS1ZqRUZrYndpRDdmTXlTdkJyQklGc3l4U0JHYzhWUFRBRU9LNU52eFlwblh3QXgwTVJxeW9sRlZmcV9YNGxWRFlXWGw0TmhiU0dDZzRoRjgxc3E0TFdMNHZEMmR0UGdsTXB5N3RWQWM3c2V3Sm1ZTXdHN3VVWndsdHM?oc=5)
+
+2026-12-21
+
+Fuente: [Telefe](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbjBIYzF3V1Z2aEhpY09nc05xZkR1ZngycmNuXzF4R2ZfeUV0R1FkVHg3TEt1WThsRTI0eFZlcVlpdjVINHhJTG1tS1ZqRUZrYndpRDdmTXlTdkJyQklGc3l4U0JHYzhWUFRBRU9LNU52eFlwblh3QXgwTVJxeW9sRlZmcV9YNGxWRFlXWGw0TmhiU0dDZzRoRjgxc3E0TFdMNHZEMmR0UGdsTXB5N3RWQWM3c2V3Sm1ZTXdHN3VVWndsdHM?oc=5)
+
+---
+
+### [Carmen Barbieri fue internada tras sufrir una infección urinaria: cómo se encuentra - Sitio Andino](https://news.google.com/rss/articles/CBMixgFBVV95cUxOREZtUEkwZkRNNk53ZTJPVVl2ZXJGSGxXVGxrYWRsNXdERkx4emRlTUNfODI3dFZWOHRDeVMtT1laZ0JtTkNJRjFuRzlDVXJyNk92dFpxWGEyWEx0amQzY3d4ckxWTE9CakhRRGhkVko4ZUpHUHlDX3ZETHpPYjRnbFN3Z0ktQm56T0g5YS1nNndYZ2o0a3JjNUJvNUJMSTlUb0FkT1YxX3BEVkNMMXAwbG9nY2wtWlJYdTlrY3poZGxkM0FZcWfSAcsBQVVfeXFMUHhucm11aVg1UUxFdmRnUU9WWmluQTdobkRyRC1rQ0R2OGV4YzlEZk9paEZsWGhtWnF5QnVtd0Y2RkJtTjY3WF9xY05aNTBoYWpERWUyNldHcENqZFU5ZTVMS255ZVdmZnRFanM3c1paeWprQl9jMTFpV1cxWE1oTGpRN3h3R09VVzc3QlpYaFU5OE9BTjZseXdWV2JCdzB3M01yQXpReDNoVHJNdzk5S2dUNElucURYbFE2a2wtQWtUajVkX1pTSm9NRWM?oc=5)
+
+2026-12-21
+
+Fuente: [Sitio Andino](https://news.google.com/rss/articles/CBMixgFBVV95cUxOREZtUEkwZkRNNk53ZTJPVVl2ZXJGSGxXVGxrYWRsNXdERkx4emRlTUNfODI3dFZWOHRDeVMtT1laZ0JtTkNJRjFuRzlDVXJyNk92dFpxWGEyWEx0amQzY3d4ckxWTE9CakhRRGhkVko4ZUpHUHlDX3ZETHpPYjRnbFN3Z0ktQm56T0g5YS1nNndYZ2o0a3JjNUJvNUJMSTlUb0FkT1YxX3BEVkNMMXAwbG9nY2wtWlJYdTlrY3poZGxkM0FZcWfSAcsBQVVfeXFMUHhucm11aVg1UUxFdmRnUU9WWmluQTdobkRyRC1rQ0R2OGV4YzlEZk9paEZsWGhtWnF5QnVtd0Y2RkJtTjY3WF9xY05aNTBoYWpERWUyNldHcENqZFU5ZTVMS255ZVdmZnRFanM3c1paeWprQl9jMTFpV1cxWE1oTGpRN3h3R09VVzc3QlpYaFU5OE9BTjZseXdWV2JCdzB3M01yQXpReDNoVHJNdzk5S2dUNElucURYbFE2a2wtQWtUajVkX1pTSm9NRWM?oc=5)
+
+---
+
+### [Infecciones urinarias en adultos mayores: advierten que pueden provocar confusión mental y desorientación repentina - Radio Agricultura](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMmZ4UXBfSHdISFptaXdBY21Ea0VGV0tjQ0pWeTFUYUV2Smwxdm0yM1F3a1MyaWxEaVlObFBZeE8xeG5STGthWWpTSnBJZG9PTGZjUHpBZjdMV3hMWXh5UHlyNlVNR1ZNaGdLOTBwcnhHS3RBYUl6MF9uLVhkVldXaldQc2JxQ0t0a1V2elZwLTYtWjE0T2xESXRmbTJ6WkxpaGotbDZmaE0xWTRnUHV1Sk1mTEwzTmtzTGRvVWRpaTAzZEdnVXd6eE9ZNTNhVVduMWhiS2pwVlFHN0ZuY2o2TkRBNVlEdEF5bFdsUWRmVVprZWVRQlFyeXFrWUpTQWpHVHRhVmxMeWk4Unc?oc=5)
+
+2026-12-21
+
+Fuente: [Radio Agricultura](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMmZ4UXBfSHdISFptaXdBY21Ea0VGV0tjQ0pWeTFUYUV2Smwxdm0yM1F3a1MyaWxEaVlObFBZeE8xeG5STGthWWpTSnBJZG9PTGZjUHpBZjdMV3hMWXh5UHlyNlVNR1ZNaGdLOTBwcnhHS3RBYUl6MF9uLVhkVldXaldQc2JxQ0t0a1V2elZwLTYtWjE0T2xESXRmbTJ6WkxpaGotbDZmaE0xWTRnUHV1Sk1mTEwzTmtzTGRvVWRpaTAzZEdnVXd6eE9ZNTNhVVduMWhiS2pwVlFHN0ZuY2o2TkRBNVlEdEF5bFdsUWRmVVprZWVRQlFyeXFrWUpTQWpHVHRhVmxMeWk4Unc?oc=5)
+
+---
 
 ### [Internaron de urgencia a Carmen Barbieri por un cuadro de infección urinaria alta - Radio Rafaela](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTGdQczFnMVFieHpIaFJBVFNEVUw4aHFCRE5abFBmUkpfY3R5LXQ1QmdtVHprLXlXZXh2bGtJeDRjNmFqLTNDemVWS1VzOWxKR2RKX2F4aU11SHZDYmQ5b25OQ09TTTREVG9TVjV4ckg3elhVbjFhb3Mxc3VpQldPbjNWRFRFb3FjMUNCVFFrU190alUwZ2NOZGtPV2l0SjRDbWFudlp0emh2TlBqZVdRa2M3bVlvX2VsWjZnNXBFaw?oc=5)
 

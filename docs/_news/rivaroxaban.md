@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rivaroxaban. 4 indicaciones predichas."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rivaroxaban?">
-<strong>Rivaroxaban</strong> tiene actualmente <strong>18 noticias</strong> y 4 indicaciones predichas.
+<strong>Rivaroxaban</strong> tiene actualmente <strong>19 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina las indicaciones predichas por IA para Rivaroxaban con las 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
 
 ### [Ni una gota de alcohol al volante: Guadalajara premia a una treintena de conductores por dar 0,0 en los controles de alcoholemia de la Policía Local](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
 
@@ -115,6 +115,16 @@ Fuente: [ATV.pe](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVfbXZERF
 <span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
 
 Fuente: [CLMPress](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2dfbGVicUVCblBOTkFIb0tXdzU5UUlzY1ZzekZ4ZXpWc1BlSnNPTTFrbXJBUDN1VmRnNWE2VVdTV1VIR1BodGJQeldTekJQbzh3NmdfLUtzcF9IdTJpa3dXMFpERmExMFI3T1hMOU9HQkQ3bXhSYTdkRm14WTNnMlZiNWtPMDNwaTB1X1pJWkhuX0kwLVBfY1N5OHZYZ1R5aS1mbHZCR1Z0WGRBWXZmWGZqOHNMc0E2REV2b0lseC1sa0QtcVRJZkxGOGR3OUE?oc=5)
+
+---
+
+### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido al uso de medicamentos no regulados.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Gota</span> <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5)
 
 ---
 

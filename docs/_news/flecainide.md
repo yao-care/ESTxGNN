@@ -43,6 +43,56 @@ Esta página combina las indicaciones predichas por IA para Flecainide con las �
 
 ## Noticias relacionadas (50)
 
+### [Advierten que los síntomas de un ictus pueden confundirse con el cansancio o el alcohol en Navidad - Diario El Mundo](https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTU4cmxuQjdmdFZpdDMtdUxUVW9BNWh4N2dHX2pTak9tR1dkOUNLbjBvMEZ1eVNIS3VpaVBVb3VWWS1IS3VUYmJlc0plUTdzY3cwT1VOXzZxaU1CUHNVbzJLUTRrTDVGMHN6d2V2MUpvbFE1TWh4T3JlSkh6T3JTbXMxSS1ndlFSd1gyeTVCQ2pIM1BjN0xlb3ZvYTRPR1FVTzhBNHhlcmEtMVdaRE5STWFBYk9lVmxrdXViR0NCVzZDMHdRSEhwT0Rn0gHYAUFVX3lxTE5xVXlycGNON2UwZmtna3gzeV9KbEs5YjE1YnNjMDNQbjJCeDlsVmx4RVBTSFcwbWFKdnlUeTRQQmtBeVplM3B6VVp4bkI5dlBJVzVvV25rMzQ2U2xRY0VLelNQQUl6S05xRDh0Qkg1ZGtuaVprNXBONXJBMFljelJTS21ocnBvY19NRHA1eFljSTV3NTgyVWNPbXE4RDlKWW04NU50SUQ4a3Rhb0RQdWtGbzVIRUxYUzFsVnZLbFg0am80cHo5dWFuYS1vV0lrZ3pRLXRvc05aUA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Diario El Mundo](https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTU4cmxuQjdmdFZpdDMtdUxUVW9BNWh4N2dHX2pTak9tR1dkOUNLbjBvMEZ1eVNIS3VpaVBVb3VWWS1IS3VUYmJlc0plUTdzY3cwT1VOXzZxaU1CUHNVbzJLUTRrTDVGMHN6d2V2MUpvbFE1TWh4T3JlSkh6T3JTbXMxSS1ndlFSd1gyeTVCQ2pIM1BjN0xlb3ZvYTRPR1FVTzhBNHhlcmEtMVdaRE5STWFBYk9lVmxrdXViR0NCVzZDMHdRSEhwT0Rn0gHYAUFVX3lxTE5xVXlycGNON2UwZmtna3gzeV9KbEs5YjE1YnNjMDNQbjJCeDlsVmx4RVBTSFcwbWFKdnlUeTRQQmtBeVplM3B6VVp4bkI5dlBJVzVvV25rMzQ2U2xRY0VLelNQQUl6S05xRDh0Qkg1ZGtuaVprNXBONXJBMFljelJTS21ocnBvY19NRHA1eFljSTV3NTgyVWNPbXE4RDlKWW04NU50SUQ4a3Rhb0RQdWtGbzVIRUxYUzFsVnZLbFg0am80cHo5dWFuYS1vV0lrZ3pRLXRvc05aUA?oc=5)
+
+---
+
+### [El Hospital Universitario Fundación Jiménez Díaz recibe el aval europeo a la calidad asistencial de su Unidad de Ictus](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcG1GcEhsQmZIbTJSUl9lZ0ZWbGtjdjZlcUdCb1U5UUFKWnk0NWRkVXRMc2JvUnBYZkpKbG5rczVZNzlLc28wUkdGTjV5cG9oYV9qd3JYQlBMZGNXZndNTnh5M2ZONXE3RTQ0VkVCZnRVc2kzV2M3YTZVOURwOV9BenlKdEZmOHYtXzBMQlpTYjVnTDQ5b2wya3UwZENIQThVZS10S2NMUjl6dEdvWUZmVzlNbUU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Quirónsalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcG1GcEhsQmZIbTJSUl9lZ0ZWbGtjdjZlcUdCb1U5UUFKWnk0NWRkVXRMc2JvUnBYZkpKbG5rczVZNzlLc28wUkdGTjV5cG9oYV9qd3JYQlBMZGNXZndNTnh5M2ZONXE3RTQ0VkVCZnRVc2kzV2M3YTZVOURwOV9BenlKdEZmOHYtXzBMQlpTYjVnTDQ5b2wya3UwZENIQThVZS10S2NMUjl6dEdvWUZmVzlNbUU?oc=5) · [ConSalud](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMXM2UkYzTWhOQ0RBaDdYa2JxSTA1WVo0UDRSaTVJSk9DZ0p0NTF0SHY2MzVOVGhpQnNfeURjUDFZejlxTTVDYXNpRkROeTdwRkpMRWJmbFh3VjItcnk5UzR3b3h5VWplSnA5aHM4bFZ3ZWFKT1pqalNudW9NSDIycVpCU1lCUWdESzNLZUtoVTR2VldGeWMtbUVUa0Znci1NV3dnalk2cTFqVEM3eEkwQ2xKd3lQMzN3TFNyeE02b1A5QzdoYUlDZ0xhUnVINU1SajAydVNzSzYwUWFQdk1heFlDS3VNTTZXQ1FDSXI2RTlFYms4dVYyMg?oc=5)
+
+---
+
+### [En climas muy fríos, aumenta el riesgo de sufrir un derrame cerebral.](https://news.google.com/rss/articles/CBMickFVX3lxTE01NGZrQ0Fqb0l5cHVhV0dvX3ZGQ3JHU3NiTW1lYjU4UmtTWkJCVkxXcUMzelE3cnExTGVtWUJMNm1VNm1Md21IVnpfOUptcTkzeG01cDVnb09paUVrTkE5Q19pMGZWUXBlRjBHcHVyRUx3Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE01NGZrQ0Fqb0l5cHVhV0dvX3ZGQ3JHU3NiTW1lYjU4UmtTWkJCVkxXcUMzelE3cnExTGVtWUJMNm1VNm1Md21IVnpfOUptcTkzeG01cDVnb09paUVrTkE5Q19pMGZWUXBlRjBHcHVyRUx3Zw?oc=5)
+
+---
+
+### [Los síntomas de un ictus se pueden confundir con el cansancio o el alcohol](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHFudjZiSG9sQUppX19PYzEzMzFZU2hGQlZXTXJYYU1LVzk0WWtORHU1c2U2VDlaVFRoVW9pR2pTamI0a0ZOdV9uaTdQZnJlU3pLd1lBTWpCckdVTXRrOW9PblljaG8xdnJJRjA2TnVQektvM2NiNGU5eXlNemRDeTRMZ2VKMm01bDdFWElnYkNCbFVZcXk2T0wtbFYzajZIVUNaRWJ1OVRKSE9lb0pZTEplaUdBcnE1RlA4eGNPV1dYQ3AwZFVpVkRsUWthMUJTMXgtenRBR29GUTk4T1VrS05vd1Vpc292QkZ6WUprQTBERGJONU53?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHFudjZiSG9sQUppX19PYzEzMzFZU2hGQlZXTXJYYU1LVzk0WWtORHU1c2U2VDlaVFRoVW9pR2pTamI0a0ZOdV9uaTdQZnJlU3pLd1lBTWpCckdVTXRrOW9PblljaG8xdnJJRjA2TnVQektvM2NiNGU5eXlNemRDeTRMZ2VKMm01bDdFWElnYkNCbFVZcXk2T0wtbFYzajZIVUNaRWJ1OVRKSE9lb0pZTEplaUdBcnE1RlA4eGNPV1dYQ3AwZFVpVkRsUWthMUJTMXgtenRBR29GUTk4T1VrS05vd1Vpc292QkZ6WUprQTBERGJONU53?oc=5)
+
+---
+
+### [49 profesionales de Gerosol Asistencia se forman para detectar y atender posibles casos de ictus](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXo1NERMZmNHbzk5NU01WnVzT2JPZWVtVXA0QmtFTTZYV2NVSEs0aVE1VW0wa2Z6N1NMYkNmY29WZ1hCaWh5ZXdwUjFFbF9wLThPaE1wWGhRNnRCVGItbkpHRE1SX1Z1S0FTNnFFY3hkckVwTEZNaUh0OTRNcmtjV0VRcngtamlPU29ZZTlwVS1RWmFqS3RRdEtvaUpHS0lnSTRGRg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [Corresponsables](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXo1NERMZmNHbzk5NU01WnVzT2JPZWVtVXA0QmtFTTZYV2NVSEs0aVE1VW0wa2Z6N1NMYkNmY29WZ1hCaWh5ZXdwUjFFbF9wLThPaE1wWGhRNnRCVGItbkpHRE1SX1Z1S0FTNnFFY3hkckVwTEZNaUh0OTRNcmtjV0VRcngtamlPU29ZZTlwVS1RWmFqS3RRdEtvaUpHS0lnSTRGRg?oc=5)
+
+---
+
 ### [Espasticidad después de un ictus: qué es, tratamiento y dolor de hombro](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZVRpa3N3dlFld2VDVmxSRWNaQlVyeG5fcU8wOEdwVnJRN3dEUlJBdzdnSGRyQTVMVGJWVkpJbmlwbWVpYmROel8yeWx4VHd3Q0YtU09meFE1cE5tOXZGU0ZDYTYzVk5GZTl4c0xlSkRTclhraFAwTXk4Z0hCRUEtQVZSMGN6dHlpMEZWZVlmejRNMWc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ictus</span>
@@ -53,6 +103,26 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZV
 
 ---
 
+### [Ictus en jóvenes: causas frecuentes, pruebas y qué cambia después](https://news.google.com/rss/articles/CBMifkFVX3lxTE5KUEFuNTB3ZHFJbWNqR2VwSnZ2ZHdsOHZkTGhZQXY0QWl2bkY1cVVDTm8wSE5GUWRFUEZCV0ZCcmtFYTUzcng2Y1psS3laYVBSVkNJWHpXdGI5Q2xHbEEyQ1RSVnVxS3VhVy1LenhOTkRNdGJLWmQxeElJdEpPUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMifkFVX3lxTE5KUEFuNTB3ZHFJbWNqR2VwSnZ2ZHdsOHZkTGhZQXY0QWl2bkY1cVVDTm8wSE5GUWRFUEZCV0ZCcmtFYTUzcng2Y1psS3laYVBSVkNJWHpXdGI5Q2xHbEEyQ1RSVnVxS3VhVy1LenhOTkRNdGJLWmQxeElJdEpPUQ?oc=5)
+
+---
+
+### [Ictus por fibrilación auricular: cómo se busca la arritmia y cuándo se empieza el anticoagulante](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXhnb0VXS0x4M0xfSVVpQXNFQ194Zm0taGtIQlNxQno2VUR1eGRMR05MUzc1TVMxT2RkSUZzVFJVZE9CLWM5M3pIbnhjNGxKZl9HTkxfTnNLR2lfT3RpMXVxXzNBMGZOMm9ZV1dULXdhUlZ3RElpTDZmM0hHdTkxVFg2MjYwT2lXTlphZVQtZ3pwdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXhnb0VXS0x4M0xfSVVpQXNFQ194Zm0taGtIQlNxQno2VUR1eGRMR05MUzc1TVMxT2RkSUZzVFJVZE9CLWM5M3pIbnhjNGxKZl9HTkxfTnNLR2lfT3RpMXVxXzNBMGZOMm9ZV1dULXdhUlZ3RElpTDZmM0hHdTkxVFg2MjYwT2lXTlphZVQtZ3pwdw?oc=5)
+
+---
+
 ### [Depresión y cansancio después de un ictus: cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ictus</span>
@@ -60,6 +130,16 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZV
 <span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
+
+---
+
+### [Adaptar la casa después de un ictus: baño, escaleras y caídas](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS3QwZXVKMXgwaHk5dzlZaFFRTi1sMVhJNm5IMzdfM3JGS2hDQWFFakc1ank2M0dONFdNWEtGOTRLNFpVSXVyeTJhVllLcFZZZ1hSSGZ6dlc0Z2k1S2ZCeGJxVmQtVEVkbEcxU2c1ZFJLOHU1NWpVMUtSelJfTUxTMkF3QmN2LW9RSzV1ZmQ5M0FmQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS3QwZXVKMXgwaHk5dzlZaFFRTi1sMVhJNm5IMzdfM3JGS2hDQWFFakc1ank2M0dONFdNWEtGOTRLNFpVSXVyeTJhVllLcFZZZ1hSSGZ6dlc0Z2k1S2ZCeGJxVmQtVEVkbEcxU2c1ZFJLOHU1NWpVMUtSelJfTUxTMkF3QmN2LW9RSzV1ZmQ5M0FmQQ?oc=5)
 
 ---
 
@@ -460,86 +540,6 @@ Fuente: [El Periódico de Aquí](https://news.google.com/rss/articles/CBMi5gFBVV
 <span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L3)</span>
 
 Fuente: [elsalvador.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSm5vcG92dWoxeWRMU2R4Nk4zY2JDamI5RGJfRVljOVNyeVZnU2EzbUxMVENKNGZzVFM5c1N0Um9sZDJtbmxvZmNEWkJXUUF5dmZDMlp2bzhzYjZKTEJDQjhWWG5Vb0M5WnFyckdsajVVRnd5UGFHbnRMeDFleEg4Z0t3YnByUVExaXdfdVduNVIwbW93dXZnVlFn?oc=5)
-
----
-
-### [Chris Murphy anuncia que saldrá de rehabilitación tras un accidente cerebrovascular](https://news.google.com/rss/articles/CBMiekFVX3lxTE9NelFXeGtlSk5EcDNUMVdmQVoteUNsTi1NUjlPLUExQW90MmdIbzZ4dVViR2NZcDFqVXpmcWhITWt5Q09mNEp1dHMtVHJJUlAtODFOOUZ4dmRlakRnTG41bTRXM2JUcFd2bnZISW4xek5EV2IxRUJuSEZn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">accidente cerebrovascular</span>
-
-<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «ictus (stroke disorder)» (L3)</span>
-
-Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiekFVX3lxTE9NelFXeGtlSk5EcDNUMVdmQVoteUNsTi1NUjlPLUExQW90MmdIbzZ4dVViR2NZcDFqVXpmcWhITWt5Q09mNEp1dHMtVHJJUlAtODFOOUZ4dmRlakRnTG41bTRXM2JUcFd2bnZISW4xek5EV2IxRUJuSEZn?oc=5)
-
----
-
-### [El hombre sufrió un derrame cerebral mientras nadaba en el mar en Nha Trang.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWVvMlM4a3lGZ3U3N2dXWGRMbmM5X3Y1VmdRc0RQTDNHNGFLSkZTYVRjZzJpY0dvUUJfVnFEMHZ1MzFjSXgydzd5STNPcGlGZThEOXdjSmlSdzlpU1NhQ2xDeU5JdHlsaUZfanlDNElJdzNXbmFwRmVlSnpQUFpqUw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">derrame cerebral</span>
-
-<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L3)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWVvMlM4a3lGZ3U3N2dXWGRMbmM5X3Y1VmdRc0RQTDNHNGFLSkZTYVRjZzJpY0dvUUJfVnFEMHZ1MzFjSXgydzd5STNPcGlGZThEOXdjSmlSdzlpU1NhQ2xDeU5JdHlsaUZfanlDNElJdzNXbmFwRmVlSnpQUFpqUw?oc=5)
-
----
-
-### [Un turista fue rescatado a tiempo tras sufrir un derrame cerebral mientras vadeaba en el mar en Hon Chong.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQd0tUekdsRnNxdVM5ck8tTFZtYWFXZHRNWFZWb25fNXVkU3Zoamd0OS1LelVLUWZfOTVxZUY0cVdhZDlwaEQtelZrZ1Q3alBkYWVtc0hqbjJCX004REZMT0NTU0NVTHNWMVFvYmtOUWdxdm9hUDVlUXd6X3BUTC1uT1ZOUzk?oc=5)
-
-2026-12-08 <span class="news-indication-tag">derrame cerebral</span>
-
-<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L3)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQd0tUekdsRnNxdVM5ck8tTFZtYWFXZHRNWFZWb25fNXVkU3Zoamd0OS1LelVLUWZfOTVxZUY0cVdhZDlwaEQtelZrZ1Q3alBkYWVtc0hqbjJCX004REZMT0NTU0NVTHNWMVFvYmtOUWdxdm9hUDVlUXd6X3BUTC1uT1ZOUzk?oc=5)
-
----
-
-### [Muere querido cantante de regional mexicano tras semanas hospitalizado por un derrame cerebral - Revista Fama](https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0FBQ1ZXMV9fSHI4Vzc0MElwaDNtc0N2UG9ZUE9iV18xRS1KQ1lxeUpUMWpndXlRYzZWLVQyT0h2Snc1aGVMVlNoNlBxOUplM2JSQ3ZBY1JhclFTN1R6NlpWUVdDdDNwbURZQWp1WHRGOUxkRWZiUzQ2MHVNRFc4Q0J1d245TmNQcGMxbHV3TGd3X0xvYnlod0R1RWh4R2tQYm5BbHVMS0pLLVhRazA4T2UxNA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">derrame cerebral</span>
-
-<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L3)</span>
-
-Fuente: [Revista Fama](https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0FBQ1ZXMV9fSHI4Vzc0MElwaDNtc0N2UG9ZUE9iV18xRS1KQ1lxeUpUMWpndXlRYzZWLVQyT0h2Snc1aGVMVlNoNlBxOUplM2JSQ3ZBY1JhclFTN1R6NlpWUVdDdDNwbURZQWp1WHRGOUxkRWZiUzQ2MHVNRFc4Q0J1d245TmNQcGMxbHV3TGd3X0xvYnlod0R1RWh4R2tQYm5BbHVMS0pLLVhRazA4T2UxNA?oc=5)
-
----
-
-### [¿Puede el ARN mensajero reducir el daño cerebral tras un ictus? - La Vanguardia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTIxNWJoQnVGa1lmWUJKWmQ5aUFzT25LblkxZ284YU1kWEYtTlY1ajZsT2FVUWhCVHZMdUwwQS1RZlAzT0JfSldZaHdZSEZwNDB5Ml92SURnNHV3N3lXaTZfUGk0bzgtY3hKbmpBT0ZRQ2RCLW54TmlXdzFXcHc4eVdBeWJwVHV4ZDQtZ0djUmt3ZVFIcU5nVmozdWowYnVtRXJv0gGoAUFVX3lxTFBNM0FKRG9wUDYybjhOTHdwLUNkbl9pM3JuazcyZlgyNDBDMXNqdXlpaERydmRIbGlHYUdtbTFCNmRqS0MyU2xBa2l2dkpwTk4xZm1Za1BoakdDU1ZWcjdVc2V2Ynk2TXp5ckRfU0JldTRUNXk5WFNEd1VJQy0tUWRHVlZVdmpfMng1cDZTbjhJTnN4WnpsZHFqNnV3c0Z2TzUzdFFHUnpsRg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
-
-Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTIxNWJoQnVGa1lmWUJKWmQ5aUFzT25LblkxZ284YU1kWEYtTlY1ajZsT2FVUWhCVHZMdUwwQS1RZlAzT0JfSldZaHdZSEZwNDB5Ml92SURnNHV3N3lXaTZfUGk0bzgtY3hKbmpBT0ZRQ2RCLW54TmlXdzFXcHc4eVdBeWJwVHV4ZDQtZ0djUmt3ZVFIcU5nVmozdWowYnVtRXJv0gGoAUFVX3lxTFBNM0FKRG9wUDYybjhOTHdwLUNkbl9pM3JuazcyZlgyNDBDMXNqdXlpaERydmRIbGlHYUdtbTFCNmRqS0MyU2xBa2l2dkpwTk4xZm1Za1BoakdDU1ZWcjdVc2V2Ynk2TXp5ckRfU0JldTRUNXk5WFNEd1VJQy0tUWRHVlZVdmpfMng1cDZTbjhJTnN4WnpsZHFqNnV3c0Z2TzUzdFFHUnpsRg?oc=5)
-
----
-
-### [Trasladar de inmediato a las personas que presenten síntomas de ictus a los centros médicos de urgencias.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMzE2RFVtTUZjVTZaT2xDYXAyMXRvc1A4UEYzNlF6MTQxQjczby1tY3hxQWhlRjVPc0F1SWZlN3BzRVhfWXJOelpuZXJLMTlSRDRucU4teG5veHZoeFA0NmVpcUdWRk9hVVpWUUd2MEdna1BjTUlrZ001eWlKTDFtTWREamNtSmlzZ203em9sbkVhX1g3SVE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMzE2RFVtTUZjVTZaT2xDYXAyMXRvc1A4UEYzNlF6MTQxQjczby1tY3hxQWhlRjVPc0F1SWZlN3BzRVhfWXJOelpuZXJLMTlSRDRucU4teG5veHZoeFA0NmVpcUdWRk9hVVpWUUd2MEdna1BjTUlrZ001eWlKTDFtTWREamNtSmlzZ203em9sbkVhX1g3SVE?oc=5) · [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxcUw4U3pScnY5MHN6bE5MdVhVX2ZEengwLVg3ZkRCRmdSX0VQdnpqbU1fbmEzZWZUSjRYM3YxUG0wOXppd2JhOGZwT3NOQVgwNTFj?oc=5)
-
----
-
-### [Son Llàtzer realiza simulacros de 'código ictus' para reducir el tiempo de atención - Ultima Hora](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenZScHlnd1g4dHpKelZZUC03Rkg5WmtRbVlFNnM3OFBhNjV3UUxpWmtFWU5RT29GeUhjUnc3RjhsU3RvR1IxMk1Ydnhfb2hDejFpQ2dPSi01a1JkY3AxVkdOakpJRFNNVndpWUR1UDNjbmVrMnNsbzRZWFdEd016TGlnZzItQTcxT3lXenpTV0hFc3VtVU5qR1JFN09fek5leDJFUnQyWGdLd1VwRHZiUjhXTlRfYloyYVpyakE3bUdUZmlSeDFhcW9hdmJDeS1tRVBj0gHTAUFVX3lxTE5Ga29WdTZ3OG8tVmdSc3VXeEs0Yy1DcjVId0ZfbkdxTkplM1FuQ3cwaEQ4Y1ViaXN2dkg0VzM0QUkzMVBkNTNIQkxqWkhmNTVOV1Y3Y2ptTnNjY3BCcERzaEhSaDVjdnk5dUkzYnAtNGhKUmdUVS1XTXg1Zmp3LU0tSUdNUzdCVjduZjFqb1hoMzdCeHFrNFhtNFBnMTdRQS1IRkhrR2ZsbXRTOXNRaDM2dWRVWXFuei1RWkdVWG1ObjUxN2EwdFVHbF94NGMwLTdUV2s?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
-
-Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenZScHlnd1g4dHpKelZZUC03Rkg5WmtRbVlFNnM3OFBhNjV3UUxpWmtFWU5RT29GeUhjUnc3RjhsU3RvR1IxMk1Ydnhfb2hDejFpQ2dPSi01a1JkY3AxVkdOakpJRFNNVndpWUR1UDNjbmVrMnNsbzRZWFdEd016TGlnZzItQTcxT3lXenpTV0hFc3VtVU5qR1JFN09fek5leDJFUnQyWGdLd1VwRHZiUjhXTlRfYloyYVpyakE3bUdUZmlSeDFhcW9hdmJDeS1tRVBj0gHTAUFVX3lxTE5Ga29WdTZ3OG8tVmdSc3VXeEs0Yy1DcjVId0ZfbkdxTkplM1FuQ3cwaEQ4Y1ViaXN2dkg0VzM0QUkzMVBkNTNIQkxqWkhmNTVOV1Y3Y2ptTnNjY3BCcERzaEhSaDVjdnk5dUkzYnAtNGhKUmdUVS1XTXg1Zmp3LU0tSUdNUzdCVjduZjFqb1hoMzdCeHFrNFhtNFBnMTdRQS1IRkhrR2ZsbXRTOXNRaDM2dWRVWXFuei1RWkdVWG1ObjUxN2EwdFVHbF94NGMwLTdUV2s?oc=5)
-
----
-
-### [Son Llàtzer logra reducir a 16 minutos el tiempo de respuesta en un simulacro de Código Ictus - Canal 4 Diario](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNW50YlgyejI3NUI3UjRNanpnNHN3SjlBMWt0YWgyeWxaaXhVbkx0LU5zVDdneXN6cDRGOUJ6TXdaVkRVWFp5V1NPZzlDNlFVeGsxemNFcGdkTUdYdndnQm8yak5XbTJjTkZXZnIxMUFncGFZSGFEdEwxbXVTWFVJdmlVT1NSZHlQX0tmZkdkczZGSGZfYzRoMWx3Y253RkxpaldTc1RrTUxFVWI3WGp1M1ByaEFUVWc5WEpTR1BPbVhJc3k2MzNWLU9vWnBXSW1PMzgxdi1B?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
-
-Fuente: [Canal 4 Diario](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNW50YlgyejI3NUI3UjRNanpnNHN3SjlBMWt0YWgyeWxaaXhVbkx0LU5zVDdneXN6cDRGOUJ6TXdaVkRVWFp5V1NPZzlDNlFVeGsxemNFcGdkTUdYdndnQm8yak5XbTJjTkZXZnIxMUFncGFZSGFEdEwxbXVTWFVJdmlVT1NSZHlQX0tmZkdkczZGSGZfYzRoMWx3Y253RkxpaldTc1RrTUxFVWI3WGp1M1ByaEFUVWc5WEpTR1BPbVhJc3k2MzNWLU9vWnBXSW1PMzgxdi1B?oc=5)
 
 ---
 

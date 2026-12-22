@@ -254,24 +254,24 @@
     {
       "url": "/news/amiodarona/",
       "title": "Noticias sobre Amiodarona",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/amiodarone/": [
     {
       "url": "/news/amiodarone/",
       "title": "Noticias sobre Amiodarone",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/amlodipine/": [
@@ -343,12 +343,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Noticias sobre Amylmetacresol",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/apixaban/": [
@@ -425,12 +425,12 @@
     {
       "url": "/news/articaine/",
       "title": "Noticias sobre Articaine",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/allergic-asthma/",
@@ -726,7 +726,7 @@
     {
       "url": "/news/bosentan/",
       "title": "Noticias sobre Bosentan",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/hypertension/",
@@ -736,7 +736,7 @@
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -1030,7 +1030,7 @@
     {
       "url": "/news/capreomycin/",
       "title": "Noticias sobre Capreomycin",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/meningococcal-infection/",
@@ -1040,7 +1040,7 @@
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -1081,12 +1081,12 @@
     {
       "url": "/news/carbocisteína/",
       "title": "Noticias sobre Carbocisteína",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/carfilzomib/": [
@@ -1286,17 +1286,17 @@
     {
       "url": "/news/clobetasone/",
       "title": "Noticias sobre Clobetasone",
-      "count": 5
+      "count": 7
+    },
+    {
+      "url": "/news/adrenocortical-insufficiency/",
+      "title": "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)",
+      "count": 4
     },
     {
       "url": "/news/nephrotic-syndrome/",
       "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
       "count": 3
-    },
-    {
-      "url": "/news/adrenocortical-insufficiency/",
-      "title": "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)",
-      "count": 2
     }
   ],
   "/drugs/clofarabina/": [
@@ -1509,12 +1509,12 @@
     {
       "url": "/news/cyclopentolate/",
       "title": "Noticias sobre Cyclopentolate",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/cyclosporine/": [
@@ -1581,12 +1581,12 @@
     {
       "url": "/news/daptomicina/",
       "title": "Noticias sobre Daptomicina",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/dasabuvir/": [
@@ -1765,12 +1765,12 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Noticias sobre Dexrazoxane",
-      "count": 19
+      "count": 26
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Noticias sobre infección urinaria (urinary tract infection)",
-      "count": 16
+      "count": 23
     },
     {
       "url": "/news/bronchitis/",
@@ -1915,7 +1915,7 @@
     {
       "url": "/news/dorzolamida/",
       "title": "Noticias sobre Dorzolamida",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/alopecia/",
@@ -1923,13 +1923,13 @@
       "count": 25
     },
     {
-      "url": "/news/congestive-heart-failure/",
-      "title": "Noticias sobre insuficiencia cardiaca congestiva (congestive heart failure)",
-      "count": 1
-    },
-    {
       "url": "/news/respiratory-failure/",
       "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
+      "count": 2
+    },
+    {
+      "url": "/news/congestive-heart-failure/",
+      "title": "Noticias sobre insuficiencia cardiaca congestiva (congestive heart failure)",
       "count": 1
     }
   ],
@@ -1937,7 +1937,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Noticias sobre Dorzolamide",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/alopecia/",
@@ -1945,13 +1945,13 @@
       "count": 25
     },
     {
-      "url": "/news/congestive-heart-failure/",
-      "title": "Noticias sobre insuficiencia cardiaca congestiva (congestive heart failure)",
-      "count": 1
-    },
-    {
       "url": "/news/respiratory-failure/",
       "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
+      "count": 2
+    },
+    {
+      "url": "/news/congestive-heart-failure/",
+      "title": "Noticias sobre insuficiencia cardiaca congestiva (congestive heart failure)",
       "count": 1
     }
   ],
@@ -2517,7 +2517,7 @@
     {
       "url": "/news/flavoxato/",
       "title": "Noticias sobre Flavoxato",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2527,7 +2527,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/peptic-ulcer-disease/",
@@ -2730,12 +2730,12 @@
     {
       "url": "/news/framycetin/",
       "title": "Noticias sobre Framycetin",
-      "count": 17
+      "count": 24
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Noticias sobre infección urinaria (urinary tract infection)",
-      "count": 16
+      "count": 23
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -2826,12 +2826,12 @@
     {
       "url": "/news/glucagon/",
       "title": "Noticias sobre Glucagon",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/glucarpidase/": [
@@ -3199,7 +3199,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/headache-disorder/",
@@ -3209,7 +3209,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hypertrichosis/",
@@ -3956,7 +3956,7 @@
     {
       "url": "/news/metamizole/",
       "title": "Noticias sobre Metamizole",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3966,7 +3966,7 @@
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/methionine/": [
@@ -4111,12 +4111,12 @@
     {
       "url": "/news/micafungin/",
       "title": "Noticias sobre Micafungin",
-      "count": 16
+      "count": 23
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Noticias sobre infección urinaria (urinary tract infection)",
-      "count": 16
+      "count": 23
     }
   ],
   "/drugs/miconazol/": [
@@ -4599,12 +4599,12 @@
     {
       "url": "/news/nitrofurantoína/",
       "title": "Noticias sobre Nitrofurantoína",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -5432,7 +5432,7 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/fibromyalgia/",
@@ -5442,7 +5442,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -5628,12 +5628,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Noticias sobre Regadenoson",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/regorafenib/": [
@@ -5799,12 +5799,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Noticias sobre Rivaroxaban",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/rivastigmina/": [
@@ -5980,12 +5980,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/common-cold/",
@@ -6227,17 +6227,17 @@
     {
       "url": "/news/sulthiame/",
       "title": "Noticias sobre Sulthiame",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/autonomic-nervous-system-disease/",
@@ -6471,12 +6471,12 @@
     {
       "url": "/news/tetracaine/",
       "title": "Noticias sobre Tetracaine",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/bronchitis/",
@@ -6488,12 +6488,12 @@
     {
       "url": "/news/tetracaína/",
       "title": "Noticias sobre Tetracaína",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/bronchitis/",
@@ -6592,12 +6592,12 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Noticias sobre Ticagrelor",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/ischemic-disease/",
       "title": "Noticias sobre isquemia (ischemic disease)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/venous-thromboembolism/",
@@ -6911,24 +6911,24 @@
     {
       "url": "/news/tropicamida/",
       "title": "Noticias sobre Tropicamida",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/tropicamide/": [
     {
       "url": "/news/tropicamide/",
       "title": "Noticias sobre Tropicamide",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/upadacitinib/": [

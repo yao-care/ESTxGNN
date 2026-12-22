@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre insuficiencia respiratoria (respiratory failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 1 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 2 noticias, 2 medicamentos relacionados."
 permalink: /news/respiratory-failure/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia respiratoria (respiratory failure)?">
-<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
+<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia respira
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Frankie Valli falleció de neumonía debido a insuficiencia respiratoria: Informe](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFBYUFZueXhfZmpqa1ZITWVyb09xaV9mczNPOXJ5OUZLSk02SFVnSFVGYlJHMVVHWFZjMG9fTkNaSTVJcE1QRnBHM0lEZ2NCbTZMMnhuRGY4OWVLeHZRdGRFNHdXa2Z1X3Y2eGtXamtuOXVJdXJrY2hRQ0dEelJPeVZ6ZXJVN002NXNTY3NzdDRMYkwyUkdGQXNudFQ4eU1sX0diSlFXOERpbWhzdUd0b0hBRzJPOUZuU3BZ0gHAAUFVX3lxTE9tSGhUQWNISEJqdEdzakVKVUFlTzBxSnRZdzhUYXZVQkh2TlNuTDFnQWpMU25uU1dBaGJmQ0VlcmlCTF9penRnZTJYcE9DS3ZmYkZUWkRrODFQRndwQTlkTEd6WFVMVlc3WmxKZm94U1B3cEo2ZmhSV1hTSFdjVUtOOXNoR3Rma01KaHdhNFBsZUJYMUdoQWRJeG1uMkU5bnlPSDVSRXJ0Nk9fUUFLZ0xtLXc1bnNVUGdzQndBMHNGNw?oc=5)
+
+2026-12-22
+
+Fuente: [WFLA](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFBYUFZueXhfZmpqa1ZITWVyb09xaV9mczNPOXJ5OUZLSk02SFVnSFVGYlJHMVVHWFZjMG9fTkNaSTVJcE1QRnBHM0lEZ2NCbTZMMnhuRGY4OWVLeHZRdGRFNHdXa2Z1X3Y2eGtXamtuOXVJdXJrY2hRQ0dEelJPeVZ6ZXJVN002NXNTY3NzdDRMYkwyUkdGQXNudFQ4eU1sX0diSlFXOERpbWhzdUd0b0hBRzJPOUZuU3BZ0gHAAUFVX3lxTE9tSGhUQWNISEJqdEdzakVKVUFlTzBxSnRZdzhUYXZVQkh2TlNuTDFnQWpMU25uU1dBaGJmQ0VlcmlCTF9penRnZTJYcE9DS3ZmYkZUWkRrODFQRndwQTlkTEd6WFVMVlc3WmxKZm94U1B3cEo2ZmhSV1hTSFdjVUtOOXNoR3Rma01KaHdhNFBsZUJYMUdoQWRJeG1uMkU5bnlPSDVSRXJ0Nk9fUUFLZ0xtLXc1bnNVUGdzQndBMHNGNw?oc=5)
+
+---
 
 ### [Bebé recién nacida es trasladada de emergencia a Durango por insuficiencia respiratoria](https://news.google.com/rss/articles/CBMihgFBVV95cUxONm1vRENpLVVNbVppSVg3bkJIU0hXNFkyb0VGMS0yLWZpNE9WbzVUYjl4TkNxZWxLSVFkSVNWd1ljNldPbEdKUUdmalh0YjJodWFXQXFwR0k1Y1RlTVNnQmExYnF3cmV1d3ZzNzJNTjNJSFpNSlQxcDNwVTh0cHJIV2JnNVdUZ9IBhgFBVV95cUxNN3M2Rzk2bGRXamZ4Q2tqYkhmN191RVYteFdUN04yVGJSY053QnNka2N2eEpwN0hUQVlya3lzcE9vTFNBRk1aQUNDdDlTQ0FHazJCbW5jSzFiMURNWl9CaDlOUHQ1d1JCWjlzOThWT3UtYWRkdENLLXRBRUZ2TmxYVHhnbUNYdw?oc=5)
 
