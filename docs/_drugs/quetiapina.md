@@ -39,7 +39,7 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 <!-- review:begin es-fix-20261222-quetiapina-1 -->
 
-> **Corrección de revisión (2026-12-22)**: Texto original: "## Quetiapina: distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies) / {: .text-alpha } / Nota de coherencia: la primera predicción de la lista es la distrofia retiniana, por lo que es la predicción principal de este informe." 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Fuente: [TxGNN 藥師報告產線（本站頁面）](https://etxgnn.yao.care/drugs/quetiapina/).
+> **Corrección de revisión (2026-12-22)**: Texto original: "## Quetiapina: distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies) / {: .text-alpha } / Nota de coherencia: la primera predicción de la lista es la distrofia retiniana, por lo que es la predicción principal de este informe." Eliminado: título de informe duplicado con su nota, resultado de una autocorrección de la generación; el título correcto se mantiene más abajo. Las predicciones del modelo no se modifican. Fuente: [Generación de informes de TxGNN (página de este sitio)](https://estxgnn.yao.care/drugs/quetiapina/).
 
 <!-- review:end es-fix-20261222-quetiapina-1 -->
 
@@ -126,7 +126,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
-| 2026-12-22 | 刪除重複的報告標題 | Corregido | [TxGNN 藥師報告產線（本站頁面）](https://etxgnn.yao.care/drugs/quetiapina/) |
+| 2026-12-22 | Título de informe duplicado eliminado | Corregido | [Generación de informes de TxGNN (página de este sitio)](https://estxgnn.yao.care/drugs/quetiapina/) |
 
 <!-- review:end log -->
 

@@ -44117,17 +44117,17 @@
       "action": "correct",
       "claim": "## Quetiapina: distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies)\n{: .text-alpha }\n\nNota de coherencia: la primera predicción de la lista es la distrofia retiniana, por lo que es la predicción principal de este informe.",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Eliminado: título de informe duplicado con su nota, resultado de una autocorrección de la generación; el título correcto se mantiene más abajo. Las predicciones del modelo no se modifican.",
+      "finding": "Dos títulos de informe en una página (D1)",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
-          "url": "https://etxgnn.yao.care/drugs/quetiapina/",
+          "title": "Generación de informes de TxGNN (página de este sitio)",
+          "url": "https://estxgnn.yao.care/drugs/quetiapina/",
           "accessed": "2026-12-22"
         }
       ],
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題",
+      "summary": "Título de informe duplicado eliminado",
       "anchor": "## Quetiapina: antipsicótico atípico → distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies)"
     },
     {
@@ -44137,13 +44137,13 @@
       "action": "correct",
       "claim": "## Midodrina: Prionopatía variablemente sensible a proteasas (variably protease-sensitive prionopathy)\n{: .text-alpha }\n\n## Resumen en Una Frase\n\nMidodrina es un agonista alfa-1 adrenérgico periférico (profármaco de la desglimidodrina) que actualmente cuenta con una autorización vigente en España.\nEl modelo TxGNN predice que podría ser efectivo para **trastorno hipotensivo (hypotensive disorder)**; sin embargo, la primera predicción de la lista es otra (ver nota más abajo), por lo que este informe sigue estrictamente el orden de las predicciones.\n\n> **Nota importante sobre la predicción principal:** la predicción principal de los datos compilados para este informe es **trastorno prionopático variablemente sensible a proteasas (variably protease-sensitive prionopathy)**, con un puntaje TxGNN de 0.9999. No hay ensayos clínicos ni publicaciones que la respalden, y no existe un vínculo mecanístico plausible. Por las reglas de este informe, esa es la predicción principal y se presenta a continuación; el trastorno hipotensivo se trata como predicción secundaria (rango 4).\n\n---\n\n**Corrección de la estructura del informe conforme a las reglas:**",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的第一個報告標題、說明與「依規則修正報告結構」一行；正確的報告標題與內容保留在下方。模型預測、等級與結論不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Eliminado: título de informe duplicado con su nota, resultado de una autocorrección de la generación; el título correcto se mantiene más abajo. Las predicciones del modelo no se modifican.",
+      "finding": "Dos títulos de informe en una página (D1)",
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題與自我更正說明",
+      "summary": "Título de informe duplicado eliminado",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
+          "title": "Generación de informes de TxGNN (página de este sitio)",
           "url": "https://estxgnn.yao.care/drugs/midodrina/",
           "accessed": "2026-12-22"
         }
