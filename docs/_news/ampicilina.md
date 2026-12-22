@@ -1,0 +1,100 @@
+---
+layout: default
+title: "Noticias sobre Ampicilina"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud relacionadas con Ampicilina. 9 indicaciones predichas."
+permalink: /news/ampicilina/
+last_modified_at: 2026-12-22
+---
+
+# Noticias sobre Ampicilina
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Ampicilina?">
+<strong>Ampicilina</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Ampicilina con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (9)</strong>:<ul>
+<li>laryngitis</li>
+<li>Ureaplasma urethritis</li>
+<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 sinusitis crónica</span></li>
+<li>chronic ethmoidal sinusitis</li>
+<li>gingivitis</li>
+<li>paranasal sinus neoplasm (disease)</li>
+<li>bacterial arthritis</li>
+<li>conjunctivitis</li>
+<li>pericoronitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ampicilina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (1)
+
+### [Nuevos tratamientos buscan mejorar el control del asma grave y la sinusitis crónica - El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTRQMVdUNzFNWFoxVFBpb2xwcFo0Zi1nMWZCejA0bFdiaC10YV95ZkNBc1NVaXBGUGtfTjdlb2lkZndMb3h0emY2VzA0Sms4WWIxU0pIdm5XV09tVm9DbmJzYlBtcnlHMERjd2QwQ01WUV9zRnhLVXh0aUFHcjVvTVZRNEw5Q1QtQW02b0g0emdBaWd5M0JZaFJkZ0hBT05XQUM5NE9pU2ZVYjFiNzVqU0R4RzN0d9IBuwFBVV95cUxQcG04OFlZTzhtVEhWZHBEU09qYU9INzk3dGNYZ045VHhuVGx5bVByLWJOdFduOXU4LWpYSXBmT01PMWxlaHFRLU41TlNsc3JzQ01wT1RhUWdfaXhXOEZlamNwYVdkSnFUVjhYT3M3Mmp6MTlON190UUFQTkdNYUpzY19OUXZYYlhqNDBNeDR5MzRsek8yMHRkUEhjdW9NRlk3dTBRRl9oZGFCa0FuMkF5bzVZRmJoNTdyeUgw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">asma</span> <span class="news-indication-tag">sinusitis crónica</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis crónica” → indicación predicha «chronic rhinosinusitis» (L5)</span>
+
+Fuente: [El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTRQMVdUNzFNWFoxVFBpb2xwcFo0Zi1nMWZCejA0bFdiaC10YV95ZkNBc1NVaXBGUGtfTjdlb2lkZndMb3h0emY2VzA0Sms4WWIxU0pIdm5XV09tVm9DbmJzYlBtcnlHMERjd2QwQ01WUV9zRnhLVXh0aUFHcjVvTVZRNEw5Q1QtQW02b0g0emdBaWd5M0JZaFJkZ0hBT05XQUM5NE9pU2ZVYjFiNzVqU0R4RzN0d9IBuwFBVV95cUxQcG04OFlZTzhtVEhWZHBEU09qYU9INzk3dGNYZ045VHhuVGx5bVByLWJOdFduOXU4LWpYSXBmT01PMWxlaHFRLU41TlNsc3JzQ01wT1RhUWdfaXhXOEZlamNwYVdkSnFUVjhYT3M3Mmp6MTlON190UUFQTkdNYUpzY19OUXZYYlhqNDBNeDR5MzRsek8yMHRkUEhjdW9NRlk3dTBRRl9oZGFCa0FuMkF5bzVZRmJoNTdyeUgw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

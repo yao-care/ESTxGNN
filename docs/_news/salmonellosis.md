@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre salmonelosis (salmonellosis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre salmonelosis (salmonellosis). 2 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre salmonelosis (salmonellosis). 2 noticias, 5 medicamentos relacionados."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre salmonelosis (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre salmonelosis (salmonellosis)?">
-<strong>salmonelosis (salmonellosis)</strong> tiene actualmente <strong>2 noticias</strong> y 4 medicamentos relacionados.
+<strong>salmonelosis (salmonellosis)</strong> tiene actualmente <strong>2 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -29,6 +29,7 @@ Esta página reúne las últimas noticias de salud sobre «salmonelosis» y enum
 <li><a href="{{ '/drugs/amikacin/' | relative_url }}">Amikacin</a></li>
 <li><a href="{{ '/drugs/cilastatin/' | relative_url }}">Cilastatin</a></li>
 <li><a href="{{ '/drugs/imipenem/' | relative_url }}">Imipenem</a></li>
+<li><a href="{{ '/drugs/vancomicina/' | relative_url }}">Vancomicina</a></li>
 <li><a href="{{ '/drugs/vancomycin/' | relative_url }}">Vancomycin</a></li>
 </ul>
 </div>

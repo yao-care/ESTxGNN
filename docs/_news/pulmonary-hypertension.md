@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 2 noticias, 17 medicamentos relacionados."
+description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 2 noticias, 22 medicamentos relacionados."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Hipertensión pulmonar (pulmonary hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hipertensión pulmonar (pulmonary hypertension)?">
-<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>2 noticias</strong> y 17 medicamentos relacionados.
+<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>2 noticias</strong> y 22 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,17 @@ Esta página reúne las últimas noticias de salud sobre «Hipertensión pulmona
 <ul>
 <li><a href="{{ '/drugs/alpelisib/' | relative_url }}">Alpelisib</a></li>
 <li><a href="{{ '/drugs/aprepitant/' | relative_url }}">Aprepitant</a></li>
+<li><a href="{{ '/drugs/bicalutamida/' | relative_url }}">Bicalutamida</a></li>
 <li><a href="{{ '/drugs/candesartan/' | relative_url }}">Candesartan</a></li>
 <li><a href="{{ '/drugs/dronabinol/' | relative_url }}">Dronabinol</a></li>
 <li><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Erdafitinib</a></li>
 <li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
 <li><a href="{{ '/drugs/manidipine/' | relative_url }}">Manidipine</a></li>
+<li><a href="{{ '/drugs/memantina/' | relative_url }}">Memantina</a></li>
 <li><a href="{{ '/drugs/methylergometrine/' | relative_url }}">Methylergometrine</a></li>
+<li><a href="{{ '/drugs/mexiletina/' | relative_url }}">Mexiletina</a></li>
 <li><a href="{{ '/drugs/nitrendipine/' | relative_url }}">Nitrendipine</a></li>
+<li><a href="{{ '/drugs/nitroglicerina/' | relative_url }}">Nitroglicerina</a></li>
 <li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
 <li><a href="{{ '/drugs/parecoxib/' | relative_url }}">Parecoxib</a></li>
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
@@ -42,6 +46,7 @@ Esta página reúne las últimas noticias de salud sobre «Hipertensión pulmona
 <li><a href="{{ '/drugs/selpercatinib/' | relative_url }}">Selpercatinib</a></li>
 <li><a href="{{ '/drugs/siponimod/' | relative_url }}">Siponimod</a></li>
 <li><a href="{{ '/drugs/terlipressin/' | relative_url }}">Terlipressin</a></li>
+<li><a href="{{ '/drugs/vareniclina/' | relative_url }}">Vareniclina</a></li>
 </ul>
 </div>
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sinusitis crónica (chronic rhinosinusitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sinusitis crónica (chronic rhinosinusitis). 1 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre sinusitis crónica (chronic rhinosinusitis). 1 noticias, 6 medicamentos relacionados."
 permalink: /news/chronic-rhinosinusitis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre sinusitis crónica (chronic rhinosinusitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sinusitis crónica (chronic rhinosinusitis)?">
-<strong>sinusitis crónica (chronic rhinosinusitis)</strong> tiene actualmente <strong>1 noticias</strong> y 5 medicamentos relacionados.
+<strong>sinusitis crónica (chronic rhinosinusitis)</strong> tiene actualmente <strong>1 noticias</strong> y 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «sinusitis crónica» 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/ampicilina/' | relative_url }}">Ampicilina</a></li>
 <li><a href="{{ '/drugs/ampicillin/' | relative_url }}">Ampicillin</a></li>
 <li><a href="{{ '/drugs/cilastatin/' | relative_url }}">Cilastatin</a></li>
 <li><a href="{{ '/drugs/imipenem/' | relative_url }}">Imipenem</a></li>

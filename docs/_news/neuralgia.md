@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre neuralgia"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre neuralgia. 1 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre neuralgia. 1 noticias, 2 medicamentos relacionados."
 permalink: /news/neuralgia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre neuralgia
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre neuralgia?">
-<strong>neuralgia</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
+<strong>neuralgia</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Esta página reúne las últimas noticias de salud sobre «neuralgia» y enumera
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/prilocaine/' | relative_url }}">Prilocaine</a></li>
+<li><a href="{{ '/drugs/prilocaína/' | relative_url }}">Prilocaína</a></li>
 </ul>
 </div>
 

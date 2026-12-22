@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre dolor de cabeza (headache disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre dolor de cabeza (headache disorder). 21 noticias, 17 medicamentos relacionados."
+description: "Noticias de salud sobre dolor de cabeza (headache disorder). 21 noticias, 24 medicamentos relacionados."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre dolor de cabeza (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre dolor de cabeza (headache disorder)?">
-<strong>dolor de cabeza (headache disorder)</strong> tiene actualmente <strong>21 noticias</strong> y 17 medicamentos relacionados.
+<strong>dolor de cabeza (headache disorder)</strong> tiene actualmente <strong>21 noticias</strong> y 24 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,20 +27,27 @@ Esta página reúne las últimas noticias de salud sobre «dolor de cabeza» y e
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Dexketoprofen</a></li>
+<li><a href="{{ '/drugs/dexmedetomidina/' | relative_url }}">Dexmedetomidina</a></li>
 <li><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">Dihydrocodeine</a></li>
+<li><a href="{{ '/drugs/dobutamina/' | relative_url }}">Dobutamina</a></li>
 <li><a href="{{ '/drugs/dronabinol/' | relative_url }}">Dronabinol</a></li>
 <li><a href="{{ '/drugs/droperidol/' | relative_url }}">Droperidol</a></li>
 <li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
 <li><a href="{{ '/drugs/hydromorphone/' | relative_url }}">Hydromorphone</a></li>
 <li><a href="{{ '/drugs/indacaterol/' | relative_url }}">Indacaterol</a></li>
+<li><a href="{{ '/drugs/isoprenalina/' | relative_url }}">Isoprenalina</a></li>
 <li><a href="{{ '/drugs/isoprenaline/' | relative_url }}">Isoprenaline</a></li>
+<li><a href="{{ '/drugs/ketamina/' | relative_url }}">Ketamina</a></li>
 <li><a href="{{ '/drugs/ketorolac/' | relative_url }}">Ketorolac</a></li>
 <li><a href="{{ '/drugs/lornoxicam/' | relative_url }}">Lornoxicam</a></li>
+<li><a href="{{ '/drugs/mexiletina/' | relative_url }}">Mexiletina</a></li>
 <li><a href="{{ '/drugs/milrinone/' | relative_url }}">Milrinone</a></li>
 <li><a href="{{ '/drugs/oxymetazoline/' | relative_url }}">Oxymetazoline</a></li>
 <li><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Tenoxicam</a></li>
 <li><a href="{{ '/drugs/terlipressin/' | relative_url }}">Terlipressin</a></li>
+<li><a href="{{ '/drugs/tramazolina/' | relative_url }}">Tramazolina</a></li>
 <li><a href="{{ '/drugs/tramazoline/' | relative_url }}">Tramazoline</a></li>
+<li><a href="{{ '/drugs/vareniclina/' | relative_url }}">Vareniclina</a></li>
 </ul>
 </div>
 

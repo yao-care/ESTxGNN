@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hipotensión (hypotensive disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipotensión (hypotensive disorder). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hipotensión (hypotensive disorder). 4 noticias, 2 medicamentos relacionados."
 permalink: /news/hypotensive-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre hipotensión (hypotensive disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipotensión (hypotensive disorder)?">
-<strong>hipotensión (hypotensive disorder)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>hipotensión (hypotensive disorder)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «hipotensión» y enum
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/midodrina/' | relative_url }}">Midodrina</a></li>
 <li><a href="{{ '/drugs/midodrine/' | relative_url }}">Midodrine</a></li>
 </ul>
 </div>

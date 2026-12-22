@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre esquizofrenia (schizophrenia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre esquizofrenia (schizophrenia). 17 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre esquizofrenia (schizophrenia). 17 noticias, 13 medicamentos relacionados."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre esquizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>17 noticias</strong> y 7 medicamentos relacionados.
+<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>17 noticias</strong> y 13 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,11 +26,17 @@ Esta página reúne las últimas noticias de salud sobre «esquizofrenia» y enu
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/apomorfina/' | relative_url }}">Apomorfina</a></li>
 <li><a href="{{ '/drugs/apomorphine/' | relative_url }}">Apomorphine</a></li>
+<li><a href="{{ '/drugs/bromocriptina/' | relative_url }}">Bromocriptina</a></li>
 <li><a href="{{ '/drugs/bromocriptine/' | relative_url }}">Bromocriptine</a></li>
+<li><a href="{{ '/drugs/pramipexol/' | relative_url }}">Pramipexol</a></li>
 <li><a href="{{ '/drugs/pramipexole/' | relative_url }}">Pramipexole</a></li>
+<li><a href="{{ '/drugs/ropinirol/' | relative_url }}">Ropinirol</a></li>
 <li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+<li><a href="{{ '/drugs/rotigotina/' | relative_url }}">Rotigotina</a></li>
 <li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
+<li><a href="{{ '/drugs/selegilina/' | relative_url }}">Selegilina</a></li>
 <li><a href="{{ '/drugs/selegiline/' | relative_url }}">Selegiline</a></li>
 </ul>
 </div>

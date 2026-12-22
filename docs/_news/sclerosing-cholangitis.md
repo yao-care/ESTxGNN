@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Colangitis esclerosante (sclerosing cholangitis). 1 noticias, 11 medicamentos relacionados."
+description: "Noticias de salud sobre Colangitis esclerosante (sclerosing cholangitis). 1 noticias, 12 medicamentos relacionados."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Colangitis esclerosante (sclerosing cholangitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Colangitis esclerosante (sclerosing cholangitis)?">
-<strong>Colangitis esclerosante (sclerosing cholangitis)</strong> tiene actualmente <strong>1 noticias</strong> y 11 medicamentos relacionados.
+<strong>Colangitis esclerosante (sclerosing cholangitis)</strong> tiene actualmente <strong>1 noticias</strong> y 12 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,6 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «Colangitis esclerosan
 <li><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">Dexrazoxane</a></li>
 <li><a href="{{ '/drugs/framycetin/' | relative_url }}">Framycetin</a></li>
 <li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
+<li><a href="{{ '/drugs/nitrofurantoína/' | relative_url }}">Nitrofurantoína</a></li>
 <li><a href="{{ '/drugs/phenylbutazone/' | relative_url }}">Phenylbutazone</a></li>
 <li><a href="{{ '/drugs/piperacillin/' | relative_url }}">Piperacillin</a></li>
 <li><a href="{{ '/drugs/raltitrexed/' | relative_url }}">Raltitrexed</a></li>

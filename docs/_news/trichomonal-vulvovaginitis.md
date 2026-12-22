@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tricomoniasis (trichomonal vulvovaginitis). 3 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre tricomoniasis (trichomonal vulvovaginitis). 3 noticias, 5 medicamentos relacionados."
 permalink: /news/trichomonal-vulvovaginitis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre tricomoniasis (trichomonal vulvovaginitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tricomoniasis (trichomonal vulvovaginitis)?">
-<strong>tricomoniasis (trichomonal vulvovaginitis)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
+<strong>tricomoniasis (trichomonal vulvovaginitis)</strong> tiene actualmente <strong>3 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,9 @@ Esta página reúne las últimas noticias de salud sobre «tricomoniasis» y enu
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/fenticonazole/' | relative_url }}">Fenticonazole</a></li>
+<li><a href="{{ '/drugs/idoxuridina/' | relative_url }}">Idoxuridina</a></li>
 <li><a href="{{ '/drugs/idoxuridine/' | relative_url }}">Idoxuridine</a></li>
+<li><a href="{{ '/drugs/sulfanilamida/' | relative_url }}">Sulfanilamida</a></li>
 <li><a href="{{ '/drugs/sulfanilamide/' | relative_url }}">Sulfanilamide</a></li>
 </ul>
 </div>

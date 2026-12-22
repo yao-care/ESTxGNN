@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre úlcera péptica (peptic ulcer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre úlcera péptica (peptic ulcer disease). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre úlcera péptica (peptic ulcer disease). 2 noticias, 3 medicamentos relacionados."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre úlcera péptica (peptic ulcer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre úlcera péptica (peptic ulcer disease)?">
-<strong>úlcera péptica (peptic ulcer disease)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>úlcera péptica (peptic ulcer disease)</strong> tiene actualmente <strong>2 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,8 @@ Esta página reúne las últimas noticias de salud sobre «úlcera péptica» y 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/flavoxato/' | relative_url }}">Flavoxato</a></li>
+<li><a href="{{ '/drugs/mepivacaína/' | relative_url }}">Mepivacaína</a></li>
 <li><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Oxybutynin</a></li>
 </ul>
 </div>

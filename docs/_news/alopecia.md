@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre calvicie (alopecia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre calvicie (alopecia). 23 noticias, 13 medicamentos relacionados."
+description: "Noticias de salud sobre calvicie (alopecia). 23 noticias, 20 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre calvicie (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre calvicie (alopecia)?">
-<strong>calvicie (alopecia)</strong> tiene actualmente <strong>23 noticias</strong> y 13 medicamentos relacionados.
+<strong>calvicie (alopecia)</strong> tiene actualmente <strong>23 noticias</strong> y 20 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,18 +26,25 @@ Esta página reúne las últimas noticias de salud sobre «calvicie» y enumera 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/amifostina/' | relative_url }}">Amifostina</a></li>
 <li><a href="{{ '/drugs/atosiban/' | relative_url }}">Atosiban</a></li>
 <li><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Bimatoprost</a></li>
 <li><a href="{{ '/drugs/candesartan/' | relative_url }}">Candesartan</a></li>
+<li><a href="{{ '/drugs/dobutamina/' | relative_url }}">Dobutamina</a></li>
+<li><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Dorzolamida</a></li>
 <li><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Dorzolamide</a></li>
+<li><a href="{{ '/drugs/iopromida/' | relative_url }}">Iopromida</a></li>
 <li><a href="{{ '/drugs/ioversol/' | relative_url }}">Ioversol</a></li>
 <li><a href="{{ '/drugs/milrinone/' | relative_url }}">Milrinone</a></li>
+<li><a href="{{ '/drugs/molsidomina/' | relative_url }}">Molsidomina</a></li>
+<li><a href="{{ '/drugs/moxonidina/' | relative_url }}">Moxonidina</a></li>
 <li><a href="{{ '/drugs/moxonidine/' | relative_url }}">Moxonidine</a></li>
 <li><a href="{{ '/drugs/naphazoline/' | relative_url }}">Naphazoline</a></li>
 <li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
 <li><a href="{{ '/drugs/tamsulosin/' | relative_url }}">Tamsulosin</a></li>
 <li><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Tenoxicam</a></li>
 <li><a href="{{ '/drugs/terazosin/' | relative_url }}">Terazosin</a></li>
+<li><a href="{{ '/drugs/vareniclina/' | relative_url }}">Vareniclina</a></li>
 </ul>
 </div>
 

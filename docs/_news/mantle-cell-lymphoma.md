@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Linfoma de células del manto (mantle cell lymphoma). 6 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre Linfoma de células del manto (mantle cell lymphoma). 6 noticias, 4 medicamentos relacionados."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Linfoma de células del manto (mantle cell lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Linfoma de células del manto (mantle cell lymphoma)?">
-<strong>Linfoma de células del manto (mantle cell lymphoma)</strong> tiene actualmente <strong>6 noticias</strong> y 3 medicamentos relacionados.
+<strong>Linfoma de células del manto (mantle cell lymphoma)</strong> tiene actualmente <strong>6 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «Linfoma de células d
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/bendamustina/' | relative_url }}">Bendamustina</a></li>
 <li><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bendamustine</a></li>
 <li><a href="{{ '/drugs/idelalisib/' | relative_url }}">Idelalisib</a></li>
 </ul>

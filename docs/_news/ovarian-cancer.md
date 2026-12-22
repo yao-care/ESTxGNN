@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de ovario (ovarian cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de ovario (ovarian cancer). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de ovario (ovarian cancer). 4 noticias, 3 medicamentos relacionados."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre cáncer de ovario (ovarian cancer)
@@ -15,11 +15,19 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de ovario (ovarian cancer)?">
-<strong>cáncer de ovario (ovarian cancer)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>cáncer de ovario (ovarian cancer)</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
 Esta página reúne las últimas noticias de salud sobre «cáncer de ovario» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/megestrol/' | relative_url }}">Megestrol</a></li>
+</ul>
 </div>
 
 <div class="related-drugs-card">

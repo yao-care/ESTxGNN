@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 5 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 5 noticias, 4 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre hemorragia cerebral (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemorragia cerebral (intracerebral hemorrhage)?">
-<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>5 noticias</strong> y 3 medicamentos relacionados.
+<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>5 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Esta página reúne las últimas noticias de salud sobre «hemorragia cerebral»
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/amlodipine/' | relative_url }}">Amlodipine</a></li>
+<li><a href="{{ '/drugs/amlodipino/' | relative_url }}">Amlodipino</a></li>
 <li><a href="{{ '/drugs/ramipril/' | relative_url }}">Ramipril</a></li>
 <li><a href="{{ '/drugs/telmisartan/' | relative_url }}">Telmisartan</a></li>
 </ul>

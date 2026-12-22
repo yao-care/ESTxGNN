@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fibromialgia (fibromyalgia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fibromialgia (fibromyalgia). 31 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre fibromialgia (fibromyalgia). 31 noticias, 5 medicamentos relacionados."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre fibromialgia (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> tiene actualmente <strong>31 noticias</strong> y 3 medicamentos relacionados.
+<strong>fibromialgia (fibromyalgia)</strong> tiene actualmente <strong>31 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,9 @@ Esta página reúne las últimas noticias de salud sobre «fibromialgia» y enum
 <ul>
 <li><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Dexketoprofen</a></li>
 <li><a href="{{ '/drugs/procaine/' | relative_url }}">Procaine</a></li>
+<li><a href="{{ '/drugs/sevoflurano/' | relative_url }}">Sevoflurano</a></li>
 <li><a href="{{ '/drugs/talc/' | relative_url }}">Talc</a></li>
+<li><a href="{{ '/drugs/zonisamida/' | relative_url }}">Zonisamida</a></li>
 </ul>
 </div>
 

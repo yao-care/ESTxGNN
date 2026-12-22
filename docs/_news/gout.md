@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Gota (gout)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Gota (gout). 18 noticias, 6 medicamentos relacionados."
+description: "Noticias de salud sobre Gota (gout). 18 noticias, 10 medicamentos relacionados."
 permalink: /news/gout/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Gota (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Gota (gout)?">
-<strong>Gota (gout)</strong> tiene actualmente <strong>18 noticias</strong> y 6 medicamentos relacionados.
+<strong>Gota (gout)</strong> tiene actualmente <strong>18 noticias</strong> y 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,11 +26,15 @@ Esta página reúne las últimas noticias de salud sobre «Gota» y enumera por 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/amiodarona/' | relative_url }}">Amiodarona</a></li>
 <li><a href="{{ '/drugs/amiodarone/' | relative_url }}">Amiodarone</a></li>
 <li><a href="{{ '/drugs/articaine/' | relative_url }}">Articaine</a></li>
 <li><a href="{{ '/drugs/bosentan/' | relative_url }}">Bosentan</a></li>
 <li><a href="{{ '/drugs/capreomycin/' | relative_url }}">Capreomycin</a></li>
+<li><a href="{{ '/drugs/carbocisteína/' | relative_url }}">Carbocisteína</a></li>
+<li><a href="{{ '/drugs/daptomicina/' | relative_url }}">Daptomicina</a></li>
 <li><a href="{{ '/drugs/metamizole/' | relative_url }}">Metamizole</a></li>
+<li><a href="{{ '/drugs/nitrofurantoína/' | relative_url }}">Nitrofurantoína</a></li>
 <li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
 </ul>
 </div>

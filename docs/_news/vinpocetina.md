@@ -1,0 +1,138 @@
+---
+layout: default
+title: "Noticias sobre Vinpocetina"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud relacionadas con Vinpocetina. 7 indicaciones predichas."
+permalink: /news/vinpocetina/
+last_modified_at: 2026-12-22
+---
+
+# Noticias sobre Vinpocetina
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Vinpocetina?">
+<strong>Vinpocetina</strong> tiene actualmente <strong>5 noticias</strong> y 7 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Vinpocetina con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (7)</strong>:<ul>
+<li>Enfermedad de la arteria coronaria (coronary artery disease)</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 isquemia miocárdica</span></li>
+<li>anomalous left coronary artery from the pulmonary artery</li>
+<li>lissencephaly</li>
+<li>alexia</li>
+<li>respiratory malformation</li>
+<li>Rienhoff syndrome</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/vinpocetina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (5)
+
+### [Cómo ayuda el TAC coronario a detectar la enfermedad coronaria y prevenir el infarto](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0pFRDY0VFNXT2l0RXRicmdPVjlMUGJWNFlSeUZiTnhXRktUR0lpV1Jway1pVUtvVVV1T1R5UG9HTG16ZDd3MGtrOHQ1UHNub1A4RmRKZmFVdXptNGxkV1Byc2Z4UzE2TVZYejZjMC05QnRiYlI0UU1YYjZmeXZGM2VDMndxekF1VXo2MkFjaEpMclRjOXNoOTUta2JZYUdqRGtmMG9JdGxPd29QOHc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">enfermedad coronaria</span>
+
+<span class="news-basis">Relación: “enfermedad coronaria” → indicación predicha «Enfermedad de la arteria coronaria (coronary artery disease)» (L5)</span>
+
+Fuente: [Quirónsalud](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0pFRDY0VFNXT2l0RXRicmdPVjlMUGJWNFlSeUZiTnhXRktUR0lpV1Jway1pVUtvVVV1T1R5UG9HTG16ZDd3MGtrOHQ1UHNub1A4RmRKZmFVdXptNGxkV1Byc2Z4UzE2TVZYejZjMC05QnRiYlI0UU1YYjZmeXZGM2VDMndxekF1VXo2MkFjaEpMclRjOXNoOTUta2JZYUdqRGtmMG9JdGxPd29QOHc?oc=5)
+
+---
+
+### [José Ramón Rumoroso, cardiólogo, sobre cómo el riesgo de infarto aumenta un 37% en Nochebuena: "afecta especialmente a pacientes mayores de 75 años y a pacientes de una enfermedad coronaria previa"](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQV0pqUDF4ZDF2d0NwZnhERU1fN2xhTGJQLXdGcW1XTDl2aUNESXF6Tk5NT1JXNnc3T3p5bWdwOGpac1d5VWQ1dFdIQXNYZXJwN1JtTzVNOEhfTFZzeVF2Z3VQRGZIT2VQUTlfNEZuQ1pKMlY5NWx6LWE0TnRfcmF1MmwyYURBX2VFbElYYkNpSHQwVGhmWl82OUlLTVdWb0J3dHEycXFWQms5eGNHZ1RseGZkeUdFRS1rSGFhR1ZrZjlLOFo2MnpyZWNKc0NUbnR4V3lXU0NRSjRETDRtVEN0TVZTRlgwOGVaWHdWRVZ1a1Jqa3ZMeGlRdU5ZLVJYS2JGWU9sUmY5eC0xRGwzQjA1dFZEald4bGt0YUgtQ0tSUlNvOUNpeFJvUDVvS3RQUkFqalNMWkVyRE82WE1Qd2NtdndZYkVKUE10U3FUdlROUVNUTm_SAdgCQVVfeXFMTk91TjYxWmthSGU4clhoRjZwcV9Ea05Lb1o1ZkMtTVEtOHhmbWtteGhpZFFtZ294bllNb3ExZVhwcVpaaVlyWXB6TV9oMjBNUTVtOTF4X1pTXzBmbTNoTUc5LWdKUkdGaGpOZFhtdmhJSjhJWVJUSzBhMWkwUnhFZ0tCbFhSS1RyYTFNRlJxY3E0X2FJYmFnTXpoa0dTUzd6V21RRkU2eVlaM3J0d3FvX3FZbHdzYkh6bjF4U3lkZERhLUJ4UEtYMGM5cm44V05qZHdFSTVUdllfd1VnYm1UQkp5UVZoTFlqelpieXMzSHRFa1ZiRWZpekNFaEU3YkkwdlgxMENHcndFUVV0clJaMGJKc21QelJoSzI2WEh0eEpNRk8zX3hTNTJ2OEdtSXQwVG9VQUk5QkJMdTZnbmFkSWE4dW1hbXhCejY2VG9qd1gzcVhMUVFqNVk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">enfermedad coronaria</span>
+
+<span class="news-basis">Relación: “enfermedad coronaria” → indicación predicha «Enfermedad de la arteria coronaria (coronary artery disease)» (L5)</span>
+
+Fuente: [COPE](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQV0pqUDF4ZDF2d0NwZnhERU1fN2xhTGJQLXdGcW1XTDl2aUNESXF6Tk5NT1JXNnc3T3p5bWdwOGpac1d5VWQ1dFdIQXNYZXJwN1JtTzVNOEhfTFZzeVF2Z3VQRGZIT2VQUTlfNEZuQ1pKMlY5NWx6LWE0TnRfcmF1MmwyYURBX2VFbElYYkNpSHQwVGhmWl82OUlLTVdWb0J3dHEycXFWQms5eGNHZ1RseGZkeUdFRS1rSGFhR1ZrZjlLOFo2MnpyZWNKc0NUbnR4V3lXU0NRSjRETDRtVEN0TVZTRlgwOGVaWHdWRVZ1a1Jqa3ZMeGlRdU5ZLVJYS2JGWU9sUmY5eC0xRGwzQjA1dFZEald4bGt0YUgtQ0tSUlNvOUNpeFJvUDVvS3RQUkFqalNMWkVyRE82WE1Qd2NtdndZYkVKUE10U3FUdlROUVNUTm_SAdgCQVVfeXFMTk91TjYxWmthSGU4clhoRjZwcV9Ea05Lb1o1ZkMtTVEtOHhmbWtteGhpZFFtZ294bllNb3ExZVhwcVpaaVlyWXB6TV9oMjBNUTVtOTF4X1pTXzBmbTNoTUc5LWdKUkdGaGpOZFhtdmhJSjhJWVJUSzBhMWkwUnhFZ0tCbFhSS1RyYTFNRlJxY3E0X2FJYmFnTXpoa0dTUzd6V21RRkU2eVlaM3J0d3FvX3FZbHdzYkh6bjF4U3lkZERhLUJ4UEtYMGM5cm44V05qZHdFSTVUdllfd1VnYm1UQkp5UVZoTFlqelpieXMzSHRFa1ZiRWZpekNFaEU3YkkwdlgxMENHcndFUVV0clJaMGJKc21QelJoSzI2WEh0eEpNRk8zX3hTNTJ2OEdtSXQwVG9VQUk5QkJMdTZnbmFkSWE4dW1hbXhCejY2VG9qd1gzcVhMUVFqNVk?oc=5)
+
+---
+
+### ["La enfermedad coronaria es muy traicionera”](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWktxVlljNE02RkJsR3RqOVdMZFlSOWl6TTBhT05Rb0VpemFQNlZFUXQwSWp1OXRTT1d0MFRyNTFuUUg5cDFPSnY3eFN2Y1YxQ3ZmMzZHQkZmZ2xYMWF2UXV4TUtpejRwNU84NHJRcFZSakhVNjlSbnhVMGdkQ0kwaFFSeGtUdlNL?oc=5)
+
+2026-12-05 <span class="news-indication-tag">enfermedad coronaria</span>
+
+<span class="news-basis">Relación: “enfermedad coronaria” → indicación predicha «Enfermedad de la arteria coronaria (coronary artery disease)» (L5)</span>
+
+Fuente: [LV16.com.ar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWktxVlljNE02RkJsR3RqOVdMZFlSOWl6TTBhT05Rb0VpemFQNlZFUXQwSWp1OXRTT1d0MFRyNTFuUUg5cDFPSnY3eFN2Y1YxQ3ZmMzZHQkZmZ2xYMWF2UXV4TUtpejRwNU84NHJRcFZSakhVNjlSbnhVMGdkQ0kwaFFSeGtUdlNL?oc=5)
+
+---
+
+### [Los médicos del Instituto del Corazón de Ciudad Ho Chi Minh han descubierto que muchas personas corren el riesgo de desarrollar enfermedad de las arterias coronarias.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmVyem5EMXZ5Z1BLbXFxZnlSNnpKeWNKZlpPRGxhUzNwZ2RZYUhkY3JiQ0VHQ05iSnhGQ2pSLWlSTm0xblNzUFFpeElXQUZ2S3N4M21qUktIMndBX2prSEhKV19XaEEyUnROeElKb3l4WjlDOFFQZnR2ZE1FUXJJdHBCQlpteDltNTQ2QVp6WnE2Q1BaUlBvYTUxa1doTXdqOUE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Enfermedad de las arterias coronarias</span>
+
+<span class="news-basis">Relación: “Enfermedad de las arterias coronarias” → indicación predicha «Enfermedad de la arteria coronaria (coronary artery disease)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmVyem5EMXZ5Z1BLbXFxZnlSNnpKeWNKZlpPRGxhUzNwZ2RZYUhkY3JiQ0VHQ05iSnhGQ2pSLWlSTm0xblNzUFFpeElXQUZ2S3N4M21qUktIMndBX2prSEhKV19XaEEyUnROeElKb3l4WjlDOFFQZnR2ZE1FUXJJdHBCQlpteDltNTQ2QVp6WnE2Q1BaUlBvYTUxa1doTXdqOUE?oc=5)
+
+---
+
+### [Dos paros cardíacos debidos a fibrilación ventricular, con riesgo tardío de isquemia miocárdica extensa.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPakFKdFRfTnY3UWtrTExDMHhjeHU2N0s1X3hHY2lfZlpCMmd2aEwwNzU2STNUbWVPVjg2ak1kc3c1T0dZR2kxR2QydHhWZFFHNW5haDY2ZS05RjdPNGtvanFNTC1BbnJFeVlTYTJHc2hvQ1BQTXAydHMyRm9ROXZmUEROVWJhenFCTlQ0VWZMeDNIWTRuYkE1RVVaUG9NVVZELUE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">isquemia miocárdica</span> <span class="news-indication-tag">isquemia</span>
+
+<span class="news-basis">Relación: “isquemia miocárdica” → indicación predicha «myocardial ischemia» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPakFKdFRfTnY3UWtrTExDMHhjeHU2N0s1X3hHY2lfZlpCMmd2aEwwNzU2STNUbWVPVjg2ak1kc3c1T0dZR2kxR2QydHhWZFFHNW5haDY2ZS05RjdPNGtvanFNTC1BbnJFeVlTYTJHc2hvQ1BQTXAydHMyRm9ROXZmUEROVWJhenFCTlQ0VWZMeDNIWTRuYkE1RVVaUG9NVVZELUE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

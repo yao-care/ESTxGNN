@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre trastornos de ansiedad (anxiety disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre trastornos de ansiedad (anxiety disorder). 6 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre trastornos de ansiedad (anxiety disorder). 6 noticias, 5 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre trastornos de ansiedad (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre trastornos de ansiedad (anxiety disorder)?">
-<strong>trastornos de ansiedad (anxiety disorder)</strong> tiene actualmente <strong>6 noticias</strong> y 3 medicamentos relacionados.
+<strong>trastornos de ansiedad (anxiety disorder)</strong> tiene actualmente <strong>6 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ Esta página reúne las últimas noticias de salud sobre «trastornos de ansieda
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/clomipramina/' | relative_url }}">Clomipramina</a></li>
 <li><a href="{{ '/drugs/clomipramine/' | relative_url }}">Clomipramine</a></li>
+<li><a href="{{ '/drugs/fluvoxamina/' | relative_url }}">Fluvoxamina</a></li>
 <li><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Fluvoxamine</a></li>
 <li><a href="{{ '/drugs/lormetazepam/' | relative_url }}">Lormetazepam</a></li>
 </ul>
