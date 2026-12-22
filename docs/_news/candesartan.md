@@ -35,13 +35,23 @@ Esta página combina las indicaciones predichas por IA para Candesartan con las 
 <li>Atrofodermia vermiculada (atrophoderma vermiculata)</li>
 <li>ulerythema ophryogenesis</li>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 calvicie</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Sanidad confirma problemas de suministro de 35 medicamentos para el asma, la hipertensión y otras enfermedades: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPSnJBOG1GbXhRcjAtVTJHcV80d3l1eG9MWENDYVhlZUdDLW5DRlI4Rm1JYmVlaldJbU1NZXJHUndLRjJyX3kteEhTdzF1ekdCWkdWczRER3FOaHJwajhXQkdLSzBHY1l5Qks2ajJpZXoyR2NKRjRqZm15WVYyclJYSXNEeHl5dkFON2Q3NmZhekZkT1liSi1ta2dndjhidFpncXYtb0dwcnJPSmkxdnhDZVJIcUhmUVlQNTFEUnVkVjdDNUY4M2oxT2NSMVNqMGpVdklyOFFIaVN5RDQ4MlpSNjhwT0szTGRiZmktVGNBeld4bDQzdUwxVnN1aTF4Y0Y4VTducw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPSnJBOG1GbXhRcjAtVTJHcV80d3l1eG9MWENDYVhlZUdDLW5DRlI4Rm1JYmVlaldJbU1NZXJHUndLRjJyX3kteEhTdzF1ekdCWkdWczRER3FOaHJwajhXQkdLSzBHY1l5Qks2ajJpZXoyR2NKRjRqZm15WVYyclJYSXNEeHl5dkFON2Q3NmZhekZkT1liSi1ta2dndjhidFpncXYtb0dwcnJPSmkxdnhDZVJIcUhmUVlQNTFEUnVkVjdDNUY4M2oxT2NSMVNqMGpVdklyOFFIaVN5RDQ4MlpSNjhwT0szTGRiZmktVGNBeld4bDQzdUwxVnN1aTF4Y0Y4VTducw?oc=5)
+
+---
 
 ### [La FDA aprueba el medicamento contra la hipertensión arterial no controlada de Mineralys](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTzU4ZzJjTnNQWWpXdW5zTHRrZnJLMXVKdUJtU29RZ3c0b0c1a1J4MUFUa0J2VEx3bW1RLVM0RjVfY1RMZXhKOUZJN0VhUGI1MFZuVzhiZ19nUHRTTGFHaVh0QUlYUnczdHd2TnluT09FSWh3bTJ3dzJxNlUyLTR1MUtpQUd5QkNWaUVadEs3MzNLUjFfak5Xd21kbEVkWjZvQ3hrNWdoNWlzQ2FncGItTUpSbUgyVlpPUHhrOF9hS0Zua2MzQ3NhQlpnRTkwM0RuT0lhbGxR?oc=5)
 
@@ -530,16 +540,6 @@ Fuente: [Revista Aló](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVJ5
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yZ29RNHRNeUZEZnBWSE11Yy1UcWQzTFI2VGJ0a0g2a2Nua3l5dExieHNuMmZWR04yT0RuMTQ3Qjc0Y1JXeWtYSF9oNzhwVDBIeW82TWtVa3FlQ2V6bUE?oc=5)
-
----
-
-### [Martina La Peligrosa relata su experiencia con alopecia androgenética y cuestiona estereotipos sobre el cabello](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcm5ZcVllb0Q5N3NEN0RjS0R6eUtZeENEWkg5U3Q3YXhOQXFZdk1uTEZKNFFpcHdMUzJHWFd6LUVNdXFsRVBIbVVJX3ZQYTB5VXE1NE04X2EtRlFHMzc3cTkyRmdvSFJ3TFdDZzlBNDhjVnBMeEtObmZNd0U3RURqOFA0aXdVQUpnY2pvY2pWcmZGSHBhTUZxTnJWLWlBbi1LTXhjcS1KU0VVS1dqTFFRSUFxS2JXZ1BOVFljTVkwYXp3UGFnbTBlQ3laVHgzcEpEc0hiUDN6YUxPNGNtOGd2cXZDdUJGVDU2QWVUMmx4RHlnNjdUTlloSnJCMA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia androgenética</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [ELHERALDO.CO](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcm5ZcVllb0Q5N3NEN0RjS0R6eUtZeENEWkg5U3Q3YXhOQXFZdk1uTEZKNFFpcHdMUzJHWFd6LUVNdXFsRVBIbVVJX3ZQYTB5VXE1NE04X2EtRlFHMzc3cTkyRmdvSFJ3TFdDZzlBNDhjVnBMeEtObmZNd0U3RURqOFA0aXdVQUpnY2pvY2pWcmZGSHBhTUZxTnJWLWlBbi1LTXhjcS1KU0VVS1dqTFFRSUFxS2JXZ1BOVFljTVkwYXp3UGFnbTBlQ3laVHgzcEpEc0hiUDN6YUxPNGNtOGd2cXZDdUJGVDU2QWVUMmx4RHlnNjdUTlloSnJCMA?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trastuzumab?">
-<strong>Trastuzumab</strong> tiene actualmente <strong>1 noticias</strong> y 6 indicaciones predichas.
+<strong>Trastuzumab</strong> tiene actualmente <strong>2 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Trastuzumab con las 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Los linfocitos tumorales ayudan a hallar a las pacientes más beneficiadas con pertuzumab y trastuzumab en cáncer de mama - Diario Estrategia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLUJ2NTBha1ptOUsxd01YSXF6MU9hckxZbG5ualN6Y2YyNlhaUmNTSDk4Y1hpZVNEX3Nib0ljRkVwRnQtb2M3cDRoeUlOUkRhQUxuMWhCQWJTbEtFZVJqOEVqUE13TWo0d2t6WnRUbHRKQWlpcEJ4TkRHX0NLdG1ZOHhoYW1uVUxqN2xUeExyWXdtWUxCR1ZJdWRTdTYySzR6NkVQaDVsQ3dNUjl4VC1ELTlyVElBX3ZQMnd2TlJKVlhNY2YwbXI5UUdnU19pcjJxQWVHOXR2bjdtdlVrd2lZUzhpYXJFdXk5?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Pertuzumab</span> <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “trastuzumab” → la noticia menciona este medicamento</span>
+
+Fuente: [Diario Estrategia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLUJ2NTBha1ptOUsxd01YSXF6MU9hckxZbG5ualN6Y2YyNlhaUmNTSDk4Y1hpZVNEX3Nib0ljRkVwRnQtb2M3cDRoeUlOUkRhQUxuMWhCQWJTbEtFZVJqOEVqUE13TWo0d2t6WnRUbHRKQWlpcEJ4TkRHX0NLdG1ZOHhoYW1uVUxqN2xUeExyWXdtWUxCR1ZJdWRTdTYySzR6NkVQaDVsQ3dNUjl4VC1ELTlyVElBX3ZQMnd2TlJKVlhNY2YwbXI5UUdnU19pcjJxQWVHOXR2bjdtdlVrd2lZUzhpYXJFdXk5?oc=5)
+
+---
 
 ### [Los linfocitos tumorales ayudan a hallar a las pacientes más beneficiadas con pertuzumab y trastuzumab en cáncer de mama](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPS1RvSEpZU3Ewc1BtV050T0pwbnNBbXZtcGt4Z2NxS0hJN0VaU19pV2lMOE1nV2dPS1V4TENRc1l6MGNHaFJlZVdIaDh2QzE1Y1ZPVVpBMjhUQml4czNqYUxVa3hCejZLakN5aHJDRHR2VDM0djB4Q1BYTF95ZXlrQVl3TkNlNFczMGtWczFxS2hkaGZIa3JCWG4yOU84dDdkcHluOHhJMmdkQ1k1d2lIcnR4X3dHLVo2Z0wtV1dJYVJlbmY2ZHVnMUc5eDBOQ29zSkc0N284a2tMYmxXM1o0WGxBTW9UOVBZTFpSalBETTNvSDA?oc=5)
 

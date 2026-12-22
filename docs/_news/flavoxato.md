@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flavoxato?">
-<strong>Flavoxato</strong> tiene actualmente <strong>47 noticias</strong> y 8 indicaciones predichas.
+<strong>Flavoxato</strong> tiene actualmente <strong>48 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Flavoxato con las ú
 <p><a href="{{ '/drugs/flavoxato/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (48)
+
+### [Kenny Avilés recibe el alta médica tras una exitosa y compleja cirugía por úlcera péptica perforada - El Diario de Sonora](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdUJTYTkwNnp5VU9vUEd1Wm5WY0U3eHV3UWZ6VTFRYUNEaVVQaDAycGVWOXQ1N29mYS1jNWpxZzlPaTlNX19SRjg1bG5zNlVuT0NubkJxdkFpLTZqLXA1SjlVYmlxaXlCNFh3a1dBTjdNTjdRcDZ0YjY1d1lURUMyam5HLUczWDhUMVZEVFZpNWdNdTJSeXludk14d3BTb2dmZF9jYzVZdGtOcnRncEs4UC10TndiX1RuNVVnTC16YmhkdGJvTURfQWdjbW5hZ0RQdUhwcS1iS2lqQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">úlcera péptica</span>
+
+<span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
+
+Fuente: [El Diario de Sonora](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdUJTYTkwNnp5VU9vUEd1Wm5WY0U3eHV3UWZ6VTFRYUNEaVVQaDAycGVWOXQ1N29mYS1jNWpxZzlPaTlNX19SRjg1bG5zNlVuT0NubkJxdkFpLTZqLXA1SjlVYmlxaXlCNFh3a1dBTjdNTjdRcDZ0YjY1d1lURUMyam5HLUczWDhUMVZEVFZpNWdNdTJSeXludk14d3BTb2dmZF9jYzVZdGtOcnRncEs4UC10TndiX1RuNVVnTC16YmhkdGJvTURfQWdjbW5hZ0RQdUhwcS1iS2lqQQ?oc=5)
+
+---
 
 ### [TDAH entre los diagnósticos más atendidos, pero su medicamento es el que más escasea - El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
 

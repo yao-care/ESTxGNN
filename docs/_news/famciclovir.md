@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Famciclovir. 9 indicaciones predichas."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Famciclovir?">
-<strong>Famciclovir</strong> tiene actualmente <strong>15 noticias</strong> y 9 indicaciones predichas.
+<strong>Famciclovir</strong> tiene actualmente <strong>23 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ Esta página combina las indicaciones predichas por IA para Famciclovir con las 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (23)
+
+### [Aumentan los casos de varicela en Florida, mientras reducen los requisitos de vacunación - Telemundo Miami (51)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMV82Y0stZG5QdVFWdUJkVVl2a3lIbkhVRGtBRHZ4aGdVeVdsVmtlaWxvOEJpMjduc2xOM2VZbk5uNF9yaS1ramliVFdkeXJGaUpTdXhrNHNidVFHaEFzTzk3aWhmOGs5aktBMXVFSnJveHRGb1pxLXBtRnV6OGhKUUhTU3gwamFxQVlxbTRHZmFoalY2OVRWbXRZTkd4RDhMbzlLbmdKUUtDdWJHR05RM2VWUV9iTGV4MWlwcEg4MERNUGRBMXQwRkVJTzlNN2FURVNUaXVR0gHeAUFVX3lxTE9xSHdvbGYycjI0Znp2RFJQeVRfaWI1N3ZuQXV2cjJGNHJwSl9pUVRKTTU3dmU1N2JGc2FvY1FtY0YtV1ZzellDVUQ0UXpRWE5TNnc4OG9XLURzbDluU2NiSFFHdmlPSzVjVlBEMEN2OTZldjdVeW1MWU0zWTRmeFhFaVlzRGhHZVB3N3R0VC1FaUhJZnMzdmZLdF8yLWN1RU5ER215UE9mYjZsaUFzMVVGMFJYbDBRSlJBMmJORHZMMENiSS1hR0IyOWRTM0F1dFJCMDFMWVZvSWU0VFN4UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [Telemundo Miami (51)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMV82Y0stZG5QdVFWdUJkVVl2a3lIbkhVRGtBRHZ4aGdVeVdsVmtlaWxvOEJpMjduc2xOM2VZbk5uNF9yaS1ramliVFdkeXJGaUpTdXhrNHNidVFHaEFzTzk3aWhmOGs5aktBMXVFSnJveHRGb1pxLXBtRnV6OGhKUUhTU3gwamFxQVlxbTRHZmFoalY2OVRWbXRZTkd4RDhMbzlLbmdKUUtDdWJHR05RM2VWUV9iTGV4MWlwcEg4MERNUGRBMXQwRkVJTzlNN2FURVNUaXVR0gHeAUFVX3lxTE9xSHdvbGYycjI0Znp2RFJQeVRfaWI1N3ZuQXV2cjJGNHJwSl9pUVRKTTU3dmU1N2JGc2FvY1FtY0YtV1ZzellDVUQ0UXpRWE5TNnc4OG9XLURzbDluU2NiSFFHdmlPSzVjVlBEMEN2OTZldjdVeW1MWU0zWTRmeFhFaVlzRGhHZVB3N3R0VC1FaUhJZnMzdmZLdF8yLWN1RU5ER215UE9mYjZsaUFzMVVGMFJYbDBRSlJBMmJORHZMMENiSS1hR0IyOWRTM0F1dFJCMDFMWVZvSWU0VFN4UQ?oc=5)
+
+---
+
+### [Varicela en Salta: "Hoy vemos brotes aislados", aseguró el director de Epidemiología - El 10 TV](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlZadzZHNVJIWlBRbnMzMEI3YnJBUjNEMVZYR2JxcmxBNjdPVHhhMHFYVE5PcGNkQk43OG5zeGF2UGFpeDBkRnpNLWtlc3l3MnZXTTNWbHhreUhDOUZrMlZodklKcXlLbndyODVuQ24wT0N1cTRoUVQ5a2tsRlZxVWU0RVU2RndQeDhCODBWbmtPS1ZjTzZjUDh2OFZXVXRITXpkRzBRYUFUb0l5MzZ4Y1ZfYUVRaXhYZklIcUx3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [El 10 TV](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlZadzZHNVJIWlBRbnMzMEI3YnJBUjNEMVZYR2JxcmxBNjdPVHhhMHFYVE5PcGNkQk43OG5zeGF2UGFpeDBkRnpNLWtlc3l3MnZXTTNWbHhreUhDOUZrMlZodklKcXlLbndyODVuQ24wT0N1cTRoUVQ5a2tsRlZxVWU0RVU2RndQeDhCODBWbmtPS1ZjTzZjUDh2OFZXVXRITXpkRzBRYUFUb0l5MzZ4Y1ZfYUVRaXhYZklIcUx3?oc=5)
+
+---
+
+### [¡Alerta, varicela! ¿Cuándo vacunarse y qué cuidados debo tener? - Informate Salta](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZS1kRkRtYjVMdk1iZ0o2S3ZzRHZIVjJOT0dlMVlyelpsMi16V3FaeXdLZUVQOTlSS1FxaXNnWlhXT2txUkkyWUtsZW5TcUZ5WjRmNFF5WUZPRWx2X1RqQURPWHczTnZ0Nkd6V2RlSGUwYklXWUdOaUhZR0x1NTV1alo5Z2RXZHllZm4zYUR2Y0xPZlFyY0Fxd0RVN0hlTmtuMXdyd291SVZHVVZhWFBvTXpHX1RiUndEanFMbnlFdUZXZFnSAdIBQVVfeXFMTnFQQ0hQTk1yRVl4ekNoVUluYkVaR0ptSENCN0RGV3VocWxmWWxnUHRWSF9mQUtjemxCOGxNMXh5SEVmTWpsUVR4a1AtemItVUVVMXdtdUZMWTJRa0RiaU9Cc2pMa09LX0RGdV8xZ2JjWkk0QVdCQ2ZxMW9xMXFtbGNoeDQzLXFWWjdDem53bDJfRUhIT2hFdlhCc09GemhQdkhIenR4RWU5WmVENWNFbzBjaEFWNzJXdjZUSERySmotV2c2bVdLcVMtYWtOa1B5ZVFn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [Informate Salta](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZS1kRkRtYjVMdk1iZ0o2S3ZzRHZIVjJOT0dlMVlyelpsMi16V3FaeXdLZUVQOTlSS1FxaXNnWlhXT2txUkkyWUtsZW5TcUZ5WjRmNFF5WUZPRWx2X1RqQURPWHczTnZ0Nkd6V2RlSGUwYklXWUdOaUhZR0x1NTV1alo5Z2RXZHllZm4zYUR2Y0xPZlFyY0Fxd0RVN0hlTmtuMXdyd291SVZHVVZhWFBvTXpHX1RiUndEanFMbnlFdUZXZFnSAdIBQVVfeXFMTnFQQ0hQTk1yRVl4ekNoVUluYkVaR0ptSENCN0RGV3VocWxmWWxnUHRWSF9mQUtjemxCOGxNMXh5SEVmTWpsUVR4a1AtemItVUVVMXdtdUZMWTJRa0RiaU9Cc2pMa09LX0RGdV8xZ2JjWkk0QVdCQ2ZxMW9xMXFtbGNoeDQzLXFWWjdDem53bDJfRUhIT2hFdlhCc09GemhQdkhIenR4RWU5WmVENWNFbzBjaEFWNzJXdjZUSERySmotV2c2bVdLcVMtYWtOa1B5ZVFn?oc=5)
+
+---
+
+### [Varicela: Salta superó los 500 casos y advierten sobre la falta de vacunación - Aries On Line](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVUduck43ZDdNU3czNDBVRWZOQWpMQTFxblNiNnF1M1JQdTYwaGVxa0lpdUp1dDRpbUFnbXNybUJLM25xeUNwMGJQbVkwOGZqcW1XT0tqUEVfRVNrNGVXTWV6OVpLcG5CQ0lDY2stNUdYV192dnJyUU9DZGNrUllaQ1NLZlFfZlhMY210M2ZTeE12OUttY21lc0VhcDF4T3h6cUdwc3FrT0NSaVhOTU1EbW9XRTNzXzZzSVdMM9IBtAFBVV95cUxQbklCT3dfanpKbndLVnR6ckZTdGZ6MUpVRGFXa01GYnhtRHdINDlJMGwtWWhOTU9PYUx2aS1rejBvMVN1blhPNmR2NEZpcXJuWlFkQ2RvMFpVakx3bHc2YUMxZjhVdF9wX1h1bEltMkRfQmxCNTBYRTdJeDFaSG5VMUtSTTdMN0tTdFV4NmtFalc0YjFWLXFUZi15VjFueE01UUM5S25lRTMxUVhvaFR2LS1VWmg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [Aries On Line](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVUduck43ZDdNU3czNDBVRWZOQWpMQTFxblNiNnF1M1JQdTYwaGVxa0lpdUp1dDRpbUFnbXNybUJLM25xeUNwMGJQbVkwOGZqcW1XT0tqUEVfRVNrNGVXTWV6OVpLcG5CQ0lDY2stNUdYV192dnJyUU9DZGNrUllaQ1NLZlFfZlhMY210M2ZTeE12OUttY21lc0VhcDF4T3h6cUdwc3FrT0NSaVhOTU1EbW9XRTNzXzZzSVdMM9IBtAFBVV95cUxQbklCT3dfanpKbndLVnR6ckZTdGZ6MUpVRGFXa01GYnhtRHdINDlJMGwtWWhOTU9PYUx2aS1rejBvMVN1blhPNmR2NEZpcXJuWlFkQ2RvMFpVakx3bHc2YUMxZjhVdF9wX1h1bEltMkRfQmxCNTBYRTdJeDFaSG5VMUtSTTdMN0tTdFV4NmtFalc0YjFWLXFUZi15VjFueE01UUM5S25lRTMxUVhvaFR2LS1VWmg?oc=5)
+
+---
+
+### [Varicela encabezó los contagios reportados en Tamaulipas durante 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUGpvWHgzRUZjOTg3LUJfT2V5c2kyUW1rN2xfbVZacXpHYXdVR2tOc1dQMmlMMHlkQUhCWGlwZm5RY1FHYndfd0JkX0hFS3RvTXlfRjA2TEVpX0JFaUNmeWFlVmJaNUxycDgxN0pvZ1BCdEhMYk1KSEQ1UXU5b29ydnBybXlUYXZSZmg2bUxaeTdoeF9SNkFoQXdWTTdxUVB3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [TAMPICO](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUGpvWHgzRUZjOTg3LUJfT2V5c2kyUW1rN2xfbVZacXpHYXdVR2tOc1dQMmlMMHlkQUhCWGlwZm5RY1FHYndfd0JkX0hFS3RvTXlfRjA2TEVpX0JFaUNmeWFlVmJaNUxycDgxN0pvZ1BCdEhMYk1KSEQ1UXU5b29ydnBybXlUYXZSZmg2bUxaeTdoeF9SNkFoQXdWTTdxUVB3?oc=5)
+
+---
+
+### [Tamaulipas registra más de mil casos de varicela durante 2026 - Vox Populi](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWh0QTRsUEswMXczS2x1aGFBLXROdW1vWGU4Q1ZPRkREVmNtUE5NM3p2c1YyQTcyZDRLWG9zeUNOZzNfdHN1dF9Hcjc5X3ZKbzFGTGlHcThJTndfQ2ZHVHFaNzFwZHliYnd3aVVYemNhOHhGVGFDcWhnako5d1oySENZRzl2NGxjbmNOTjVWUkFNZ1luUS1nOGpCQ3dYRWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [Vox Populi](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWh0QTRsUEswMXczS2x1aGFBLXROdW1vWGU4Q1ZPRkREVmNtUE5NM3p2c1YyQTcyZDRLWG9zeUNOZzNfdHN1dF9Hcjc5X3ZKbzFGTGlHcThJTndfQ2ZHVHFaNzFwZHliYnd3aVVYemNhOHhGVGFDcWhnako5d1oySENZRzl2NGxjbmNOTjVWUkFNZ1luUS1nOGpCQ3dYRWs?oc=5)
+
+---
+
+### [Año 2026 | Se registraron 506 casos de varicela en la provincia de Salta - Cuarto: Salta a diario](https://news.google.com/rss/articles/CBMingFBVV95cUxQc3NyQnRzNUdGRkVrVnVMR0FUODlPdThYQnc2WElYZFExcy05VVFVWUQ2YWpnM29LVl96cUtuR0hZUUdUUlBxMjhsZ3dzVGMwc29IVmlqakRaakYzUXdJdGdfOEdBbG85d25kMWVpRnQ5b0RGZkxma3I0VUVmOGpaRTNNcU1sWXJqZk0zd3dTQWU4RjhSOVAweG41aklhdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [Cuarto: Salta a diario](https://news.google.com/rss/articles/CBMingFBVV95cUxQc3NyQnRzNUdGRkVrVnVMR0FUODlPdThYQnc2WElYZFExcy05VVFVWUQ2YWpnM29LVl96cUtuR0hZUUdUUlBxMjhsZ3dzVGMwc29IVmlqakRaakYzUXdJdGdfOEdBbG85d25kMWVpRnQ5b0RGZkxma3I0VUVmOGpaRTNNcU1sWXJqZk0zd3dTQWU4RjhSOVAweG41aklhdw?oc=5)
+
+---
+
+### [Salud reportó 506 casos de varicela en Salta durante 2026 - El Tintero de Salta](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWpWdEtkZ0l0MnNBeDFIYzRWaFpBaGVucDNRcDMzekRKandScHlxalZRSHc1VE4ybWdGaWtFVHpCWUdqZkhKVU9ZVlF5R2xILUVBOGxaT0pmLWsxVGtSSWZxWmgtUi1WVTFTYkhOcnlINU1Ud2gwdGtVeUJUZzRtYUNkOUktZ0hVU2hsUXcwanc0M2F6T0RCWWhlZnpyNWFPV3VpcA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [El Tintero de Salta](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWpWdEtkZ0l0MnNBeDFIYzRWaFpBaGVucDNRcDMzekRKandScHlxalZRSHc1VE4ybWdGaWtFVHpCWUdqZkhKVU9ZVlF5R2xILUVBOGxaT0pmLWsxVGtSSWZxWmgtUi1WVTFTYkhOcnlINU1Ud2gwdGtVeUJUZzRtYUNkOUktZ0hVU2hsUXcwanc0M2F6T0RCWWhlZnpyNWFPV3VpcA?oc=5)
+
+---
 
 ### [Salta ya registra más de 500 casos de varicela en lo que va del año - Radio Profesional 89.9](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmtnbTZ6anJHRkZRMkdWX2lUZjN3SmlWa1gwcW1RQnlUX1BiLWR2TS1iQzB3bDRBWDhtcWNzcU0xZUViamxLMGtmUWNyYnZrM1FkMGx6OWgxZ3VfLTMxNWxVWkhJVTNqMjdQT25zdkxkWnBjc2I5SzdnYjZwSzE1cy1UVlF5R1llRFZZOTV1WDFXMDA?oc=5)
 

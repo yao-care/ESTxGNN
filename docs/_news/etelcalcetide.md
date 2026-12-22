@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Etelcalcetide. 4 indicaciones predichas."
 permalink: /news/etelcalcetide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Etelcalcetide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Etelcalcetide?">
-<strong>Etelcalcetide</strong> tiene actualmente <strong>2 noticias</strong> y 4 indicaciones predichas.
+<strong>Etelcalcetide</strong> tiene actualmente <strong>5 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,11 +36,41 @@ Esta página combina las indicaciones predichas por IA para Etelcalcetide con la
 <p><a href="{{ '/drugs/etelcalcetide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (5)
+
+### [El Hospital Universitari Dexeus incorpora una nueva técnica de ultrasonidos que permite tratar las varices](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbGNEaWdlU3o0b29aV0JBdFY4aGhNZnlDS2xnTzhUNnprMlQ0V19tYURzT1dUYjhfVnV5NmJhRzc4ZlgzODF2Y0duR3pqTWltWTZqTERpMWRVRE1sRDJHZkktbC1GU1kwVWVGX1pKRFFJN2J6NlY2VEY1Ql9ldTk1OHI0d2s4Smk1VWVMR1NnYUd5cU5Xc0Mxc3dvNUJtTk5va2U3cEVGUThMa0VkS2JWOWlaWnVwWGJpeFktblE1ZWl2LUJpbmxiN3A4anFnWVhEVWpvclotSEluT3pSYVYwOHVfZzRMeWlfTkHSAe8BQVVfeXFMUDhDQzVrUGNDRXYwWTlPazE3aFhza2xtbGNHMmR4aG5CVkJ6X3FlTVFhT1ByRE5BcnZDMHpXMlc0dzRERlpMWXdiYnJhR0drVmQ1T2N3OUNIU25hTkozelZMejRKeXFvZFZTdFRnNURfOUQwYU5aWUhiSkJuZzJpX21nQXIzaHlmb2ZOUWsxMG5HVXFFblY0UEduRkk4VkFSWWNCbXZ4YVE0RGtmVEtKcDhpaGVOeTZOY0Flc0djUGNqeE5CcmQ1NzU0c2FSVVMyYTBmWEpzWlJmSm1kR1VfZnhELV9FTHJYU3YzUzczcE0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">varices</span>
+
+<span class="news-basis">Relación: “varices” → indicación predicha «varicose disease» (L5)</span>
+
+Fuente: [Alimarket.es](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbGNEaWdlU3o0b29aV0JBdFY4aGhNZnlDS2xnTzhUNnprMlQ0V19tYURzT1dUYjhfVnV5NmJhRzc4ZlgzODF2Y0duR3pqTWltWTZqTERpMWRVRE1sRDJHZkktbC1GU1kwVWVGX1pKRFFJN2J6NlY2VEY1Ql9ldTk1OHI0d2s4Smk1VWVMR1NnYUd5cU5Xc0Mxc3dvNUJtTk5va2U3cEVGUThMa0VkS2JWOWlaWnVwWGJpeFktblE1ZWl2LUJpbmxiN3A4anFnWVhEVWpvclotSEluT3pSYVYwOHVfZzRMeWlfTkHSAe8BQVVfeXFMUDhDQzVrUGNDRXYwWTlPazE3aFhza2xtbGNHMmR4aG5CVkJ6X3FlTVFhT1ByRE5BcnZDMHpXMlc0dzRERlpMWXdiYnJhR0drVmQ1T2N3OUNIU25hTkozelZMejRKeXFvZFZTdFRnNURfOUQwYU5aWUhiSkJuZzJpX21nQXIzaHlmb2ZOUWsxMG5HVXFFblY0UEduRkk4VkFSWWNCbXZ4YVE0RGtmVEtKcDhpaGVOeTZOY0Flc0djUGNqeE5CcmQ1NzU0c2FSVVMyYTBmWEpzWlJmSm1kR1VfZnhELV9FTHJYU3YzUzczcE0?oc=5)
+
+---
+
+### [Santa Clotilde operará las varices con láser y sin ingreso a pacientes derivados desde la sanidad pública - El Diario Montañés](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFk2eXFTZ0VHRW5mbkdVeGVEWUNBM0tyM3ZQT2Q1blN4V21XM3ZyWDdzSFlMQlp2ckF3UkpzbGY5VnVkOHZWQ3RNc2RXLTRRWEZZMWVjeTgzNEwwV0RzVzlyeGJibGVOaXJBY0hlcHNFcVhjanpRbnF3MXZTcER6U1pKa2E0aFN1a3U5Q1M2X3dBcVY1VWNXdXppX0VOZEZCeXRZZW1US3pkYUhkdkNmWUswSldjUWdyUUlJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">varices</span>
+
+<span class="news-basis">Relación: “varices” → indicación predicha «varicose disease» (L5)</span>
+
+Fuente: [El Diario Montañés](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFk2eXFTZ0VHRW5mbkdVeGVEWUNBM0tyM3ZQT2Q1blN4V21XM3ZyWDdzSFlMQlp2ckF3UkpzbGY5VnVkOHZWQ3RNc2RXLTRRWEZZMWVjeTgzNEwwV0RzVzlyeGJibGVOaXJBY0hlcHNFcVhjanpRbnF3MXZTcER6U1pKa2E0aFN1a3U5Q1M2X3dBcVY1VWNXdXppX0VOZEZCeXRZZW1US3pkYUhkdkNmWUswSldjUWdyUUlJ?oc=5)
+
+---
+
+### [Santa Clotilde trata varices con termoablación a pacientes del SCS - Ifomo Noticias 24h](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdUc4YS1kWmNwWWNoYVFRYnFpUHZSTksyLWo4eElpcWdYaldKaWQ4Y3dCYUhob281MHNvOUxBcGVrdjNMRGlMejJyVTNpT2lrVm9SbVI2WXJobjRWQ0Q1RjFCam1mclBIZmR3cmVQVzFpYjlab0pKY0tsazFlaHhnWjliWUpDM1dyaGFxYXd2cy1ZRjNhTkJBZ2pMMjRXdURmSm8wUjNfYjZZb0F3dm51cVE5Q2VFT1VLNnk0anl1NU9MTWVERkQ5LThrX3Y2R1RSN2ZwS2R1OENud9IB3wFBVV95cUxOTTZuVHFzbXdjNksyVnRsMlZfZDRtTER4QUFoWnVaWDFLTmRiMzk2VWtrYVBLVllDYXlBanFPSTF0dy1ZZENQWlh3ZXBTcXZsbWlIYm0wd3RhcWQ4TVVEQTdyLWF3R1pyaC1tTVR4eDl6eVhwcVVLSERJZDc4SFdrREFKdlJ5b1owR2lVZUJ3RlJoR1Y4S2QzcVgtMFZDUDRBQTVUOVhsX3NvcUUtOVlPcVE1b0JuNWJwcFRoUnZBM1F4SGhPSFBuMzhEaDBNaWtsSTI0N0tQdGtNSU45Tkdz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">varices</span>
+
+<span class="news-basis">Relación: “varices” → indicación predicha «varicose disease» (L5)</span>
+
+Fuente: [Ifomo Noticias 24h](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdUc4YS1kWmNwWWNoYVFRYnFpUHZSTksyLWo4eElpcWdYaldKaWQ4Y3dCYUhob281MHNvOUxBcGVrdjNMRGlMejJyVTNpT2lrVm9SbVI2WXJobjRWQ0Q1RjFCam1mclBIZmR3cmVQVzFpYjlab0pKY0tsazFlaHhnWjliWUpDM1dyaGFxYXd2cy1ZRjNhTkJBZ2pMMjRXdURmSm8wUjNfYjZZb0F3dm51cVE5Q2VFT1VLNnk0anl1NU9MTWVERkQ5LThrX3Y2R1RSN2ZwS2R1OENud9IB3wFBVV95cUxOTTZuVHFzbXdjNksyVnRsMlZfZDRtTER4QUFoWnVaWDFLTmRiMzk2VWtrYVBLVllDYXlBanFPSTF0dy1ZZENQWlh3ZXBTcXZsbWlIYm0wd3RhcWQ4TVVEQTdyLWF3R1pyaC1tTVR4eDl6eVhwcVVLSERJZDc4SFdrREFKdlJ5b1owR2lVZUJ3RlJoR1Y4S2QzcVgtMFZDUDRBQTVUOVhsX3NvcUUtOVlPcVE1b0JuNWJwcFRoUnZBM1F4SGhPSFBuMzhEaDBNaWtsSTI0N0tQdGtNSU45Tkdz?oc=5)
+
+---
 
 ### [Dr. Fernando Longo: "Las varices son ingratas". - Cadena del Mar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYy1Ec3REa2V3SGJVMEJULS1mZ0F5dWlqVTlqNF94N1ZMLTFURGQ5dXdsa1NNbmluMXY2VFRfYWZrbE9RY29kZTFtVF9UQ1F6MzM5MW9zeklfVGMtQ1Atc1FqRFlLT1hlQktoY0NRVS1aT2VmM1hFWWIxQUVhZWNOTU1jczJfa04x?oc=5)
 
-2026-12-17 <span class="news-indication-tag">varices</span>
+2026-12-21 <span class="news-indication-tag">varices</span>
 
 <span class="news-basis">Relación: “varices” → indicación predicha «varicose disease» (L5)</span>
 
