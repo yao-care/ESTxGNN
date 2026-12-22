@@ -1,0 +1,6 @@
+{
+  "_note": "證據包的 DL 預測對到別的藥，check_dl_coverage 不檢查（每筆附理由）",
+  "exclusions": {
+    "trastuzumab_emtansina": "證據包 drugbank_id 是母藥（trastuzumab），但本頁是抗體藥物複合體（另一個成分），DL 預測不屬於本藥；2026-12-21"
+  }
+}

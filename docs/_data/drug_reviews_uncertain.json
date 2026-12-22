@@ -1956,6 +1956,227 @@
    ],
    "resolved": "2026-11-24",
    "resolution": "依 CIMA 全量清單（Release data-20261123 的 data/raw/cima_medicamentos_raw.json，依 vtm）確認實際張數比證據包多，正文張數不成立；以查核紀錄改成不寫數字的寫法（實際張數記在紀錄 finding）"
+  },
+  {
+   "file": "aceclofenaco.md",
+   "drug": "aceclofenaco",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'aceclofenac' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'aceclofenac'"
+  },
+  {
+   "file": "alimemazina.md",
+   "drug": "alimemazina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'alimemazine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'alimemazine'"
+  },
+  {
+   "file": "almasilato.md",
+   "drug": "almasilato",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'almasilate' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'almasilate'"
+  },
+  {
+   "file": "amorolfina.md",
+   "drug": "amorolfina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'amorolfine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL489411 has no mechanism entry"
+  },
+  {
+   "file": "carbocisteína.md",
+   "drug": "carbocisteína",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'carbocisteine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'carbocisteine'"
+  },
+  {
+   "file": "dapoxetina.md",
+   "drug": "dapoxetina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'dapoxetine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'dapoxetine'"
+  },
+  {
+   "file": "etofenamato.md",
+   "drug": "etofenamato",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'etofenamate' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'etofenamate'"
+  },
+  {
+   "file": "itoprida.md",
+   "drug": "itoprida",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'itopride' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'itopride'"
+  },
+  {
+   "file": "molsidomina.md",
+   "drug": "molsidomina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'molsidomine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1329455 has no mechanism entry"
+  },
+  {
+   "file": "nicergolina.md",
+   "drug": "nicergolina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'nicergoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1372950 has no mechanism entry"
+  },
+  {
+   "file": "periciazina.md",
+   "drug": "periciazina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'periciazine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL251940 has no mechanism entry"
+  },
+  {
+   "file": "sulodexida.md",
+   "drug": "sulodexida",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'sulodexide' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'sulodexide'"
+  },
+  {
+   "file": "tiaprida.md",
+   "drug": "tiaprida",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tiapride' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tiapride'"
+  },
+  {
+   "file": "tramazolina.md",
+   "drug": "tramazolina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tramazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tramazoline'"
+  },
+  {
+   "file": "vinburnina.md",
+   "drug": "vinburnina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vinburnine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'vinburnine'"
+  },
+  {
+   "file": "vindesina.md",
+   "drug": "vindesina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vindesine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL238071 has no mechanism entry"
+  },
+  {
+   "file": "vinpocetina.md",
+   "drug": "vinpocetina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vinpocetine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL71752 has no mechanism entry"
   }
  ]
 }

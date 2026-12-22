@@ -51,7 +51,7 @@ El modelo TxGNN predice que podria ser efectivo para **torticolis paroxistica be
 | Nueva Indicacion Predicha | Torticolis paroxistica benigna de la infancia (benign paroxysmal torticollis of infancy) |
 | Puntaje de Prediccion TxGNN | 0.9954 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 16; autorizadas no comercializadas: 1; revocadas o suspendidas: 3) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 15; autorizadas no comercializadas: 1; revocadas o suspendidas: 4) |
 | Número de Autorizaciones | al menos 20 |
 | Decision Recomendada | Hold |
 
@@ -93,7 +93,6 @@ Los textos de indicacion aprobada no estan disponibles en los datos compilados.
 
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
-| 72155 | OLANZAPINA SUN 5 mg COMPRIMIDOS EFG | COMPRIMIDO | Sun Pharmaceutical Industries (Europe) B.V. | Comercializada |
 | 71751 | OLANZAPINA SANDOZ 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Sandoz Farmaceutica S.A. | Comercializada |
 | 109592001 | OLAZAX DISPERZI 5 MG COMPRIMIDOS BUCODISPERSABLES EFG | COMPRIMIDO BUCODISPERSABLE | Glenmark Pharmaceuticals S.R.O. | Comercializada |
 | 74752 | ZOLAFREN 5 mg CAPSULAS DURAS EFG | CÁPSULA DURA | Adamed Laboratorios S.L.U. | Comercializada |
@@ -103,6 +102,7 @@ Los textos de indicacion aprobada no estan disponibles en los datos compilados.
 | 99125001IP2 | ZYPREXA VELOTAB 5 MG COMPRIMIDOS BUCODISPERSABLES | COMPRIMIDO BUCODISPERSABLE | Eli Lilly Nederland B.V. | Comercializada |
 | 08475019 | OLANZAPINA VIATRIS 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Viatris Limited | Comercializada |
 | 96022004IP1 | ZYPREXA 5 mg comprimidos recubiertos | COMPRIMIDO RECUBIERTO | Eli Lilly Nederland B.V. | Comercializada |
+| 71333 | OLANZAPINA MABO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Mabo Farma S.A. | Comercializada |
 
 Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 

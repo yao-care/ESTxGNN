@@ -49,8 +49,8 @@ El modelo TxGNN predice que podría ser efectivo para **gota**, pero no existen 
 | Nueva Indicación Predicha | Gota |
 | Puntaje de Predicción TxGNN | 0.9958 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 12 de 12) |
-| Número de Autorizaciones | 12 (comercializadas: 12) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 10 de 12; revocadas o suspendidas: 2) |
+| Número de Autorizaciones | 12 (comercializadas: 10) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -82,15 +82,15 @@ Actualmente no hay literatura relacionada disponible para gota.
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
 | 68104 | ARTICAINA / EPINEFRINA DERMOGEN 40 MG/ML + 5 MICROGRAMOS/ML SOLUCION INYECTABLE EFG | SOLUCIÓN INYECTABLE | Farmalider S.A. | Comercializada |
-| 61194 | MEGANEST 40 MG/ML + 10 MICROGRAMOS/ML SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE | Laboratorios Clarben S.A. | Comercializada |
 | 59942 | SEPTANEST CON ADRENALINA 40 MG/ML + 10 MICROGRAMOS/ML SOLUCION INYECTABLE. | SOLUCIÓN INYECTABLE EN CARTUCHO | Septodont | Comercializada |
 | 68103 | ARTICAINA / EPINEFRINA DERMOGEN 40 MG/ML + 10 MICROGRAMOS/ML SOLUCION INYECTABLE EFG | SOLUCIÓN INYECTABLE | Farmalider S.A. | Comercializada |
 | 89153 | ARTICAINA/EPINEFRINA NORMON 40 MG/ML + 5 MICROGRAMOS/ML SOLUCIÓN INYECTABLE EFG | SOLUCIÓN INYECTABLE | Laboratorios Normon S.A. | Comercializada |
 | 61480 | ARTINIBSA 40 MG/ML + 5 MICROGRAMOS/ML SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE EN CARTUCHO | Laboratorios Inibsa S.A. | Comercializada |
-| 61195 | MEGANEST 40 MG/ML + 5 MICROGRAMOS/ML SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE | Laboratorios Clarben S.A. | Comercializada |
 | 55034 | ULTRACAIN CON ADRENALINA 40 MG/ML + 5 MICROGRAMOS/ML SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE EN CARTUCHO | Laboratorios Normon S.A. | Comercializada |
 | 89154 | ARTICAINA/EPINEFRINA NORMON 40 MG/ML + 10 MICROGRAMOS/ML SOLUCIÓN INYECTABLE EFG | SOLUCIÓN INYECTABLE | Laboratorios Normon S.A. | Comercializada |
 | 61479 | ARTINIBSA 40 MG/ML + 10 MICROGRAMOS/ML SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE EN CARTUCHO | Laboratorios Inibsa S.A. | Comercializada |
+| 55033 | ULTRACAIN CON ADRENALINA 40 MG/ML + 10 MICROGRAMOS/ML SOLUCION INYECTABLE | SOLUCIÓN INYECTABLE EN CARTUCHO | Laboratorios Normon S.A. | Comercializada |
+| 59941 | SEPTANEST CON ADRENALINA 40 MG/ML + 5 MICROGRAMOS/ML SOLUCIÓN INYECTABLE | SOLUCIÓN INYECTABLE EN CARTUCHO | Septodont | Comercializada |
 
 Se muestran 10 de 12 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "abdominal ectopic pregnancy": {
       "terms": [
@@ -129,11 +129,13 @@
     "acute pulmonary heart disease": {
       "terms": [
         "Cardiopatía pulmonar aguda",
-        "cor pulmonale agudo"
+        "cor pulmonale agudo",
+        "enfermedad cardíaca pulmonar aguda"
       ],
       "sources": {
         "Cardiopatía pulmonar aguda": "page",
-        "cor pulmonale agudo": "llm"
+        "cor pulmonale agudo": "llm",
+        "enfermedad cardíaca pulmonar aguda": "page"
       }
     },
     "acute urate nephropathy": {
@@ -508,6 +510,14 @@
         "Coartación atípica de la aorta": "page"
       }
     },
+    "autoimmune disease of peripheral nervous system": {
+      "terms": [
+        "enfermedad autoinmune del sistema nervioso periférico"
+      ],
+      "sources": {
+        "enfermedad autoinmune del sistema nervioso periférico": "page"
+      }
+    },
     "autoimmune oophoritis": {
       "terms": [
         "Ooforitis autoinmune"
@@ -716,6 +726,20 @@
       "sources": {
         "Enfermedad metabólica de la biotina": "page",
         "déficit de biotinidasa": "llm"
+      }
+    },
+    "bipolar disorder": {
+      "terms": [
+        "trastorno bipolar",
+        "bipolaridad",
+        "enfermedad bipolar",
+        "trastorno afectivo bipolar"
+      ],
+      "sources": {
+        "trastorno bipolar": "llm",
+        "bipolaridad": "llm",
+        "enfermedad bipolar": "llm",
+        "trastorno afectivo bipolar": "llm"
       }
     },
     "bladder exstrophy-epispadias-cloacal exstrophy complex": {
@@ -1295,11 +1319,15 @@
     "classic stiff person syndrome": {
       "terms": [
         "síndrome de la persona rígida",
-        "síndrome del hombre rígido"
+        "síndrome del hombre rígido",
+        "Síndrome de la persona rígida clásico",
+        "Síndrome de la persona rígida clásica"
       ],
       "sources": {
         "síndrome de la persona rígida": "llm",
-        "síndrome del hombre rígido": "llm"
+        "síndrome del hombre rígido": "llm",
+        "Síndrome de la persona rígida clásico": "page",
+        "Síndrome de la persona rígida clásica": "page"
       }
     },
     "coenurosis": {
@@ -1458,12 +1486,14 @@
       "terms": [
         "Enfermedad de las arterias coronarias",
         "enfermedad coronaria",
-        "arteriopatía coronaria"
+        "arteriopatía coronaria",
+        "Enfermedad de la arteria coronaria"
       ],
       "sources": {
         "Enfermedad de las arterias coronarias": "page",
         "enfermedad coronaria": "llm",
-        "arteriopatía coronaria": "llm"
+        "arteriopatía coronaria": "llm",
+        "Enfermedad de la arteria coronaria": "page"
       }
     },
     "coronary stenosis": {
@@ -1647,7 +1677,14 @@
         "mitral valve prolapse",
         "vulvar melanoma",
         "histrionic personality disorder",
-        "Kaposi's sarcoma"
+        "Kaposi's sarcoma",
+        "gastroparesis",
+        "rhabdomyosarcoma",
+        "duodenal ulcer",
+        "amenorrhea",
+        "insomnia",
+        "hypertrichosis",
+        "acne"
       ],
       "sources": {
         "xanthomatosis": "page",
@@ -1673,7 +1710,14 @@
         "mitral valve prolapse": "page",
         "vulvar melanoma": "page",
         "histrionic personality disorder": "page",
-        "Kaposi's sarcoma": "page"
+        "Kaposi's sarcoma": "page",
+        "gastroparesis": "page",
+        "rhabdomyosarcoma": "page",
+        "duodenal ulcer": "page",
+        "amenorrhea": "page",
+        "insomnia": "page",
+        "hypertrichosis": "page",
+        "acne": "page"
       }
     },
     "disease of orbital region": {
@@ -1850,6 +1894,16 @@
         "adenocarcinoma endocervical": "llm"
       }
     },
+    "endolymphatic hydrops": {
+      "terms": [
+        "hidrops endolinfático",
+        "hydrops endolinfático"
+      ],
+      "sources": {
+        "hidrops endolinfático": "llm",
+        "hydrops endolinfático": "llm"
+      }
+    },
     "endometrial mucinous adenocarcinoma": {
       "terms": [
         "adenocarcinoma mucinoso de endometrio"
@@ -2020,10 +2074,12 @@
     },
     "faciodigitogenital syndrome": {
       "terms": [
-        "síndrome de Aarskog"
+        "síndrome de Aarskog",
+        "Síndrome faciodigitogenital"
       ],
       "sources": {
-        "síndrome de Aarskog": "llm"
+        "síndrome de Aarskog": "llm",
+        "Síndrome faciodigitogenital": "page"
       }
     },
     "familial apolipoprotein c-ii deficiency": {
@@ -2136,6 +2192,14 @@
       "sources": {
         "pólipo fibroepitelial": "llm",
         "acrocordón": "llm"
+      }
+    },
+    "fibroma of prostate": {
+      "terms": [
+        "fibroma de próstata"
+      ],
+      "sources": {
+        "fibroma de próstata": "page"
       }
     },
     "fibromatosis, gingival": {
@@ -2608,10 +2672,12 @@
     },
     "hiv infectious disease": {
       "terms": [
-        "Infección por VIH"
+        "Infección por VIH",
+        "Enfermedad infecciosa por VIH"
       ],
       "sources": {
-        "Infección por VIH": "page"
+        "Infección por VIH": "page",
+        "Enfermedad infecciosa por VIH": "page"
       }
     },
     "hodgkins lymphoma": {
@@ -2692,6 +2758,16 @@
       ],
       "sources": {
         "Hiperfosfatemia": "page"
+      }
+    },
+    "hypertensive disorder": {
+      "terms": [
+        "Trastorno hipertensivo",
+        "tensión arterial alta"
+      ],
+      "sources": {
+        "Trastorno hipertensivo": "page",
+        "tensión arterial alta": "llm"
       }
     },
     "hyperthyroidism": {
@@ -2855,11 +2931,13 @@
     "ige responsiveness, atopic": {
       "terms": [
         "respuesta de IgE atópica",
-        "atopia"
+        "atopia",
+        "Reactividad atópica de IgE"
       ],
       "sources": {
         "respuesta de IgE atópica": "page",
-        "atopia": "llm"
+        "atopia": "llm",
+        "Reactividad atópica de IgE": "page"
       }
     },
     "igg4-related aortitis": {
@@ -2950,6 +3028,20 @@
       ],
       "sources": {
         "miositis por cuerpos de inclusión": "llm"
+      }
+    },
+    "indolent plasma cell myeloma": {
+      "terms": [
+        "mieloma quiescente",
+        "mieloma múltiple quiescente",
+        "mieloma indolente",
+        "mieloma múltiple asintomático"
+      ],
+      "sources": {
+        "mieloma quiescente": "llm",
+        "mieloma múltiple quiescente": "llm",
+        "mieloma indolente": "llm",
+        "mieloma múltiple asintomático": "llm"
       }
     },
     "infection-related hemolytic uremic syndrome": {
@@ -3505,11 +3597,13 @@
     "malignant hypertensive renal disease": {
       "terms": [
         "hipertensión renal maligna",
-        "nefroesclerosis maligna"
+        "nefroesclerosis maligna",
+        "enfermedad renal hipertensiva maligna"
       ],
       "sources": {
         "hipertensión renal maligna": "page",
-        "nefroesclerosis maligna": "llm"
+        "nefroesclerosis maligna": "llm",
+        "enfermedad renal hipertensiva maligna": "page"
       }
     },
     "malignant hyperthermia of anesthesia": {
@@ -3547,19 +3641,23 @@
     "mammary paget disease": {
       "terms": [
         "enfermedad de Paget de la mama",
-        "enfermedad de Paget del pezón"
+        "enfermedad de Paget del pezón",
+        "Enfermedad de Paget mamaria"
       ],
       "sources": {
         "enfermedad de Paget de la mama": "llm",
-        "enfermedad de Paget del pezón": "llm"
+        "enfermedad de Paget del pezón": "llm",
+        "Enfermedad de Paget mamaria": "page"
       }
     },
     "manic bipolar affective disorder": {
       "terms": [
-        "Trastorno bipolar maníaco"
+        "Trastorno bipolar maníaco",
+        "Trastorno afectivo bipolar maníaco"
       ],
       "sources": {
-        "Trastorno bipolar maníaco": "page"
+        "Trastorno bipolar maníaco": "page",
+        "Trastorno afectivo bipolar maníaco": "page"
       }
     },
     "mantle cell lymphoma": {
@@ -3675,11 +3773,13 @@
     "migraine disorder": {
       "terms": [
         "Migraña",
-        "jaqueca"
+        "jaqueca",
+        "trastorno de migraña"
       ],
       "sources": {
         "Migraña": "page",
-        "jaqueca": "llm"
+        "jaqueca": "llm",
+        "trastorno de migraña": "page"
       }
     },
     "migraine with brainstem aura": {
@@ -3958,10 +4058,12 @@
     },
     "nephrogenic syndrome of inappropriate antidiuresis": {
       "terms": [
-        "Síndrome nefrogénico de antidiuresis inapropiada"
+        "Síndrome nefrogénico de antidiuresis inapropiada",
+        "Síndrome nefrogénico de antidiuresis inadecuada"
       ],
       "sources": {
-        "Síndrome nefrogénico de antidiuresis inapropiada": "page"
+        "Síndrome nefrogénico de antidiuresis inapropiada": "page",
+        "Síndrome nefrogénico de antidiuresis inadecuada": "page"
       }
     },
     "nephrolithiasis": {
@@ -4038,6 +4140,30 @@
         "nevus de Ito": "llm"
       }
     },
+    "nicotine dependence": {
+      "terms": [
+        "tabaquismo",
+        "adicción a la nicotina",
+        "dependencia de la nicotina",
+        "adicción al tabaco"
+      ],
+      "sources": {
+        "tabaquismo": "llm",
+        "adicción a la nicotina": "llm",
+        "dependencia de la nicotina": "llm",
+        "adicción al tabaco": "llm"
+      }
+    },
+    "nipple carcinoma": {
+      "terms": [
+        "carcinoma del pezón",
+        "cáncer de pezón"
+      ],
+      "sources": {
+        "carcinoma del pezón": "page",
+        "cáncer de pezón": "llm"
+      }
+    },
     "nodular episcleritis": {
       "terms": [
         "epiescleritis nodular"
@@ -4104,10 +4230,12 @@
     },
     "obsolete bundle branch block": {
       "terms": [
-        "bloqueo de rama"
+        "bloqueo de rama",
+        "bloqueo de rama obsoleto"
       ],
       "sources": {
-        "bloqueo de rama": "page"
+        "bloqueo de rama": "page",
+        "bloqueo de rama obsoleto": "page"
       }
     },
     "obsolete familial combined hyperlipidemia": {
@@ -4308,6 +4436,14 @@
         "urticaria papular": "llm"
       }
     },
+    "parameningeal embryonal rhabdomyosarcoma": {
+      "terms": [
+        "Rabdomiosarcoma embrionario parameníngeo"
+      ],
+      "sources": {
+        "Rabdomiosarcoma embrionario parameníngeo": "page"
+      }
+    },
     "paranoid personality disorder": {
       "terms": [
         "trastorno paranoide de la personalidad"
@@ -4414,6 +4550,14 @@
         "pericoronaritis": "llm"
       }
     },
+    "perioral myoclonia with absences": {
+      "terms": [
+        "Mioclonía perioral con ausencias"
+      ],
+      "sources": {
+        "Mioclonía perioral con ausencias": "page"
+      }
+    },
     "persistent fetal circulation syndrome": {
       "terms": [
         "hipertensión pulmonar persistente del recién nacido"
@@ -4492,6 +4636,16 @@
       ],
       "sources": {
         "coriocarcinoma placentario": "llm"
+      }
+    },
+    "plasma cell myeloma": {
+      "terms": [
+        "Mieloma de células plasmáticas",
+        "mieloma múltiple"
+      ],
+      "sources": {
+        "Mieloma de células plasmáticas": "page",
+        "mieloma múltiple": "llm"
       }
     },
     "plasmodium falciparum malaria": {
@@ -4818,6 +4972,14 @@
         "prolapso de la glándula lagrimal": "llm"
       }
     },
+    "prostate leiomyoma": {
+      "terms": [
+        "leiomioma de próstata"
+      ],
+      "sources": {
+        "leiomioma de próstata": "page"
+      }
+    },
     "prostatic urethra urothelial carcinoma": {
       "terms": [
         "Carcinoma urotelial de la uretra prostática"
@@ -4897,11 +5059,13 @@
     "psychogenic movement disorders": {
       "terms": [
         "Trastornos psicógenos del movimiento",
-        "trastornos funcionales del movimiento"
+        "trastornos funcionales del movimiento",
+        "Trastornos del movimiento psicógenos"
       ],
       "sources": {
         "Trastornos psicógenos del movimiento": "page",
-        "trastornos funcionales del movimiento": "llm"
+        "trastornos funcionales del movimiento": "llm",
+        "Trastornos del movimiento psicógenos": "page"
       }
     },
     "pulmonary arterial hypertension": {
@@ -5262,10 +5426,12 @@
     },
     "rheumatoid nodulosis": {
       "terms": [
-        "Nodulosis reumatoide"
+        "Nodulosis reumatoide",
+        "Nódulos reumatoides"
       ],
       "sources": {
-        "Nodulosis reumatoide": "page"
+        "Nodulosis reumatoide": "page",
+        "Nódulos reumatoides": "page"
       }
     },
     "rheumatoid vasculitis": {
@@ -5298,6 +5464,16 @@
       ],
       "sources": {
         "Conjuntivitis rosácea": "page"
+      }
+    },
+    "sacrum chordoma": {
+      "terms": [
+        "cordoma sacro",
+        "cordoma de sacro"
+      ],
+      "sources": {
+        "cordoma sacro": "llm",
+        "cordoma de sacro": "llm"
       }
     },
     "salmonellosis": {
@@ -5356,6 +5532,14 @@
       ],
       "sources": {
         "esquizofrenia": "llm"
+      }
+    },
+    "schizophreniform disorder": {
+      "terms": [
+        "trastorno esquizofreniforme"
+      ],
+      "sources": {
+        "trastorno esquizofreniforme": "llm"
       }
     },
     "schizotypal personality disorder": {
@@ -5674,6 +5858,14 @@
         "tendinopatía": "llm"
       }
     },
+    "thiamine-responsive dysfunction syndrome": {
+      "terms": [
+        "Síndrome de disfunción sensible a tiamina"
+      ],
+      "sources": {
+        "Síndrome de disfunción sensible a tiamina": "page"
+      }
+    },
     "thrombocytopenia": {
       "terms": [
         "trombocitopenia",
@@ -5954,10 +6146,12 @@
     },
     "upper aerodigestive tract neoplasm": {
       "terms": [
-        "Neoplasia del tracto aerodigestivo superior"
+        "Neoplasia del tracto aerodigestivo superior",
+        "Neoplasia de las vías aerodigestivas superiores"
       ],
       "sources": {
-        "Neoplasia del tracto aerodigestivo superior": "page"
+        "Neoplasia del tracto aerodigestivo superior": "page",
+        "Neoplasia de las vías aerodigestivas superiores": "page"
       }
     },
     "urea cycle disorder": {
@@ -6070,6 +6264,14 @@
         "leucorrea": "llm"
       }
     },
+    "variably protease-sensitive prionopathy": {
+      "terms": [
+        "Prionopatía variablemente sensible a proteasas"
+      ],
+      "sources": {
+        "Prionopatía variablemente sensible a proteasas": "page"
+      }
+    },
     "varicose disease": {
       "terms": [
         "varices",
@@ -6114,6 +6316,20 @@
       ],
       "sources": {
         "avitaminosis": "llm"
+      }
+    },
+    "vitreous detachment": {
+      "terms": [
+        "desprendimiento de vítreo",
+        "desprendimiento del vítreo",
+        "desprendimiento vítreo",
+        "desprendimiento posterior de vítreo"
+      ],
+      "sources": {
+        "desprendimiento de vítreo": "llm",
+        "desprendimiento del vítreo": "llm",
+        "desprendimiento vítreo": "llm",
+        "desprendimiento posterior de vítreo": "llm"
       }
     },
     "vulvar inverted follicular keratosis": {
@@ -6238,7 +6454,8 @@
       "dermatitis atópica": "同一個詞指到 2 個預測病名（['atopic eczema', 'dermatitis, atopic']）"
     },
     "attention deficit hyperactivity disorder, inattentive type": {
-      "TDA": "長度不在 4～60 字或超過 6 個詞"
+      "TDA": "長度不在 4～60 字或超過 6 個詞",
+      "Trastorno por déficit de atención e hiperactividad, tipo inatento": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
     "attention deficit-hyperactivity disorder": {
       "trastorno por déficit de atención con hiperactividad": "長度不在 4～60 字或超過 6 個詞",
@@ -6284,7 +6501,8 @@
       "enfermedad por depósito de ésteres de colesterol": "長度不在 4～60 字或超過 6 個詞"
     },
     "chronic hepatitis b virus infection": {
-      "Infección crónica por virus de la hepatitis B": "長度不在 4～60 字或超過 6 個詞"
+      "Infección crónica por virus de la hepatitis B": "長度不在 4～60 字或超過 6 個詞",
+      "Infección crónica por el virus de la hepatitis B": "長度不在 4～60 字或超過 6 個詞"
     },
     "chronic hepatitis c virus infection": {
       "Infección crónica por el virus de la hepatitis C": "長度不在 4～60 字或超過 6 個詞"
@@ -6303,7 +6521,8 @@
       "Síndrome de microftalmia colobomatosa con displasia rizomélica": "長度不在 4～60 字或超過 6 個詞"
     },
     "congenital disorder of glycosylation with defective fucosylation": {
-      "Defecto congénito de glicosilación con fucosilación defectuosa": "長度不在 4～60 字或超過 6 個詞"
+      "Defecto congénito de glicosilación con fucosilación defectuosa": "長度不在 4～60 字或超過 6 個詞",
+      "trastorno congénito de la glicosilación con fucosilación defectuosa": "長度不在 4～60 字或超過 6 個詞"
     },
     "congenital factor xi deficiency": {
       "déficit de factor XI": "同一個詞指到 2 個預測病名（['congenital factor xi deficiency', 'factor xi deficiency']）",
@@ -6324,6 +6543,9 @@
     },
     "dermatofibrosarcoma protuberans": {
       "dermatofibrosarcoma protuberans": "跟英文標準名相同（已是比對鍵）"
+    },
+    "disease": {
+      "ganglioneuroblastoma": "同一個詞指到 2 個預測病名（['disease', 'ganglioneuroblastoma']）"
     },
     "endocarditis": {
       "endocarditis": "跟英文標準名相同（已是比對鍵）"
@@ -6357,13 +6579,17 @@
       "galactosemia": "跟英文標準名相同（已是比對鍵）"
     },
     "ganglioneuroblastoma": {
-      "ganglioneuroblastoma": "跟英文標準名相同（已是比對鍵）"
+      "ganglioneuroblastoma": "跟英文標準名相同（已是比對鍵）；同一個詞指到 2 個預測病名（['disease', 'ganglioneuroblastoma']）"
+    },
+    "gastric adenocarcinoma and proximal polyposis of the stomach": {
+      "Adenocarcinoma gástrico y poliposis proximal del estómago": "長度不在 4～60 字或超過 6 個詞"
     },
     "gastroduodenitis": {
       "gastroduodenitis": "跟英文標準名相同（已是比對鍵）"
     },
     "gaze palsy, familial horizontal, with progressive scoliosis": {
-      "Parálisis de la mirada horizontal familiar con escoliosis progresiva": "長度不在 4～60 字或超過 6 個詞"
+      "Parálisis de la mirada horizontal familiar con escoliosis progresiva": "長度不在 4～60 字或超過 6 個詞",
+      "Parálisis de la mirada, familiar horizontal, con escoliosis progresiva": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
     "gingivitis": {
       "gingivitis": "跟英文標準名相同（已是比對鍵）"
@@ -6401,6 +6627,11 @@
     },
     "human herpesvirus 8-related tumor": {
       "tumor relacionado con el herpesvirus humano 8": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "hypertensive disorder": {
+      "hipertensión arterial": "人工同義詞表已把這個詞給「hypertension」",
+      "hipertensión": "人工同義詞表已把這個詞給「hypertension」",
+      "presión arterial alta": "人工同義詞表已把這個詞給「hypertension」"
     },
     "ichthyosis, x-linked, without steroid sulfatase deficiency": {
       "ictiosis ligada al cromosoma X, sin deficiencia de esteroide sulfatasa": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
@@ -6447,6 +6678,9 @@
     },
     "mitochondrial oxidative phosphorylation disorder due to nuclear dna anomalies": {
       "Trastorno de la fosforilación oxidativa mitocondrial por anomalías del ADN nuclear": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "moderate multiminicore disease with hand involvement": {
+      "Enfermedad de multiminicore moderada con afectación de la mano": "長度不在 4～60 字或超過 6 個詞"
     },
     "multiple endocrine neoplasia": {
       "MEN": "長度不在 4～60 字或超過 6 個詞"
@@ -6502,6 +6736,9 @@
     "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis": {
       "Polimicrogiria perisilviana con hipoplasia cerebelosa y artrogriposis": "長度不在 4～60 字或超過 6 個詞"
     },
+    "preeclampsia": {
+      "preeclampsia": "跟英文標準名相同（已是比對鍵）"
+    },
     "primary cutaneous t-cell lymphoma": {
       "linfoma cutáneo de células T": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）"
     },
@@ -6512,7 +6749,8 @@
       "proctitis": "跟英文標準名相同（已是比對鍵）"
     },
     "progeria-short stature-pigmented nevi syndrome": {
-      "Síndrome de progeria, talla baja y nevus pigmentados": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
+      "Síndrome de progeria, talla baja y nevus pigmentados": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）",
+      "Síndrome de progeria con talla baja y nevus pigmentados": "長度不在 4～60 字或超過 6 個詞"
     },
     "progesterone-receptor negative breast cancer": {
       "Cáncer de mama con receptor de progesterona negativo": "長度不在 4～60 字或超過 6 個詞"
@@ -6561,7 +6799,9 @@
     },
     "simian immunodeficiency virus infection": {
       "Infección por el virus de la inmunodeficiencia simia": "長度不在 4～60 字或超過 6 個詞",
-      "VIS": "長度不在 4～60 字或超過 6 個詞"
+      "VIS": "長度不在 4～60 字或超過 6 個詞",
+      "Infección por el virus de la inmunodeficiencia de los simios": "長度不在 4～60 字或超過 6 個詞",
+      "infección por virus de inmunodeficiencia de simios": "長度不在 4～60 字或超過 6 個詞"
     },
     "sinusitis": {
       "sinusitis": "跟英文標準名相同（已是比對鍵）"
@@ -6602,7 +6842,8 @@
     },
     "vertebral anomalies and variable endocrine and t-cell dysfunction": {
       "Anomalías vertebrales con disfunción endocrina y de células T variable": "長度不在 4～60 字或超過 6 個詞",
-      "Anomalías vertebrales con disfunción endocrina y de linfocitos T variable": "長度不在 4～60 字或超過 6 個詞"
+      "Anomalías vertebrales con disfunción endocrina y de linfocitos T variable": "長度不在 4～60 字或超過 6 個詞",
+      "anomalías vertebrales y disfunción endocrina y de linfocitos T variable": "長度不在 4～60 字或超過 6 個詞"
     },
     "vulvitis": {
       "vulvitis": "跟英文標準名相同（已是比對鍵）"
@@ -7762,6 +8003,24 @@
     "x-linked severe congenital neutropenia": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
     "xeroderma pigmentosum": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "active cochlear meniere disease": "2026-12-21",
+    "active cochleovestibular meniere disease": "2026-12-21",
+    "active vestibular meniere disease": "2026-12-21",
+    "bipolar disorder": "2026-12-21",
+    "disease of retroperitoneum": "2026-12-21",
+    "endolymphatic hydrops": "2026-12-21",
+    "hypertensive disorder": "2026-12-21",
+    "indolent plasma cell myeloma": "2026-12-21",
+    "malignant renovascular hypertension": "2026-12-21",
+    "nicotine dependence": "2026-12-21",
+    "nipple carcinoma": "2026-12-21",
+    "plasma cell myeloma": "2026-12-21",
+    "preeclampsia": "2026-12-21",
+    "sacrum chordoma": "2026-12-21",
+    "schizophreniform disorder": "2026-12-21",
+    "urethral disease": "2026-12-21",
+    "vertigo, benign recurrent, 2": "2026-12-21",
+    "vitreous detachment": "2026-12-21"
   }
 }

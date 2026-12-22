@@ -1,0 +1,23 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "db01143-pulmonary-hypertension-owing-to-lung-disease-and-or-hypoxia",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/db01143"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "pulmonary hypertension owing to lung disease and/or hypoxia"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://estxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}

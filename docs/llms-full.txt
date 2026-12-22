@@ -14,17 +14,17 @@ Los niveles de evidencia van de L1 (evidencia clínica más sólida) a L5 (solo 
 ## Datos del sitio
 
 - Conjunto de datos de medicamentos: AEMPS, CIMA: listado de medicamentos (API REST pública) — https://cima.aemps.es/cima/rest/medicamentos
-- Niveles de evidencia de los 859 informes de medicamentos: L1 12 · L2 33 · L3 29 · L4 48 · L5 708 · N/A 29 (N/A = Solo usos conocidos (sin nuevas predicciones))
+- Niveles de evidencia de los 1143 informes de medicamentos: L1 18 · L2 42 · L3 43 · L4 55 · L5 948 · N/A 37 (N/A = Solo usos conocidos (sin nuevas predicciones))
 <!-- site-data:end -->
 
 ## Contenido principal
 
 - `/` Predicciones de Reposicionamiento de Medicamentos — Predicciones de reposicionamiento de medicamentos impulsadas por IA para España. Análisis basado en evidencia de medicamentos aprobados para posibles nuevas indicaciones terapéuticas.
 - `/drugs/` Todos los medicamentos — Todos los informes de validación de medicamentos y las estadísticas de niveles de evidencia de ESTxGNN.
-- `/evidence-high/` Evidencia alta (L1-L2) — Candidatos a reposicionamiento de medicamentos L1-L2 en ESTxGNN, respaldados por ensayos clínicos o revisiones sistemáticas.
+- `/evidence-high/` Evidencia alta (L1-L2) — 60 medicamentos con nivel de evidencia L1–L2 en este sitio (España), p. ej. Atorvastatina, Bendamustina, Bendamustine, con la nueva indicación principal predicha, los autorizaciones de la AEMPS (CIMA) y las revisiones de cada uno.
 - `/clinical-trial-evidence/` Medicamentos en España con ensayos para nueva indicación — Medicamentos de la AEMPS (CIMA) cuya nueva indicación predicha por TxGNN tiene evidencia de ensayos clínicos (L1-L2): indicación, nivel y ensayos.
-- `/evidence-medium/` Evidencia moderada (L3-L4) — Candidatos a reposicionamiento de medicamentos L3-L4 en ESTxGNN, respaldados por evidencia observacional o preclínica.
-- `/evidence-low/` Solo predicción del modelo (L5) — Candidatos L5 en ESTxGNN: solo predicción del modelo, todavía sin evidencia clínica ni bibliográfica.
+- `/evidence-medium/` Evidencia moderada (L3-L4) — 98 medicamentos con nivel de evidencia L3–L4 en este sitio (España), p. ej. Abatacept, Acitretin, Alprazolam, con la nueva indicación principal predicha, los autorizaciones de la AEMPS (CIMA) y las revisiones de cada uno.
+- `/evidence-low/` Solo predicción del modelo (L5) — 948 medicamentos con nivel de evidencia L5 en este sitio (España), p. ej. Ethinylestradiol, Methionine, Lamotrigina, con la nueva indicación principal predicha, los autorizaciones de la AEMPS (CIMA) y las revisiones de cada uno.
 - `/methodology/` Metodología — Cómo genera y valida ESTxGNN sus predicciones: predicción con el modelo TxGNN (aprendizaje profundo), recopilación de evidencia, gradación L1-L5 y recomendaciones de decisión.
 - `/guide/` Guía de uso — Guía de uso de ESTxGNN: cómo buscar medicamentos, leer los niveles de evidencia e interpretar las recomendaciones.
 - `/sources/` Fuentes de datos — Fuentes de datos en las que se basa ESTxGNN: datos de registro de la AEMPS, TxGNN, ClinicalTrials.gov, PubMed y DrugBank.

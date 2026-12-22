@@ -1,0 +1,132 @@
+---
+layout: default
+title: Amoxicilina
+parent: Solo predicción del modelo (L5)
+nav_order: 68
+evidence_level: L5
+indication_count: 8
+drugbank_id: DB01060
+monitor_inn: "Amoxicillin"
+predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague"]
+last_modified_at: 2026-12-22
+description: "Amoxicilina: nueva indicación predicha, Síndrome de hiperviscosidad policlonal (polyclonal hyperviscosity syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
+---
+
+# Amoxicilina
+{: .fs-9 }
+
+Nivel de evidencia: **L5** | Indicaciones predichas: **8** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Informe de evaluación farmacéutica
+
+</div>
+
+## Amoxicilina: Síndrome de hiperviscosidad policlonal (polyclonal hyperviscosity syndrome)
+{: .text-alpha }
+
+## Resumen en Una Frase
+
+Amoxicilina es un antibiótico betalactámico de uso común en infecciones bacterianas.
+El modelo TxGNN predice que podría ser efectivo para el **síndrome de hiperviscosidad policlonal (polyclonal hyperviscosity syndrome)**,
+pero **no se ha encontrado ningún ensayo clínico ni publicación** que respalde esta dirección; se trata solo de una predicción del modelo.
+
+## Resumen Rápido
+
+| Item | Contenido |
+|------|------|
+| Indicación Original | No consta en los datos locales |
+| Nueva Indicación Predicha | Síndrome de hiperviscosidad policlonal (polyclonal hyperviscosity syndrome) |
+| Puntaje de Predicción TxGNN | 0.9963 |
+| Nivel de Evidencia | L5 |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 13; autorizadas no comercializadas: 4; revocadas o suspendidas: 3) |
+| Número de Autorizaciones | al menos 20 |
+| Decisión Recomendada | Hold |
+
+## ¿Por qué es Razonable esta Predicción?
+
+Según las secciones «Mechanism of Action» y «Microbiology» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Amoxicilina (traducción no oficial): «La amoxicilina es un fármaco antibacteriano. […] La amoxicilina es similar a la penicilina en su acción bactericida contra las bacterias sensibles durante la fase de multiplicación activa. Actúa mediante la inhibición de la biosíntesis de la pared celular, lo que provoca la muerte de las bacterias.» Texto original en inglés: "Amoxicillin is an antibacterial drug. […] Amoxicillin is similar to penicillin in its bactericidal action against susceptible bacteria during the stage of active multiplication. It acts through the inhibition of cell wall biosynthesis that leads to the death of the bacteria." ([DailyMed: amoxicillin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=156ef8e9-b6e4-4512-865f-7139c90c8f9b), versión del 2026-11-26; consultado el 2026-12-21). Según la información conocida, la amoxicilina es un betalactámico que inhibe la síntesis de la pared celular bacteriana y es eficaz frente a infecciones bacterianas sensibles.
+
+El síndrome de hiperviscosidad policlonal se debe a un exceso de inmunoglobulinas policlonales, que aumenta la viscosidad de la sangre. No es un proceso infeccioso, por lo que no se identifica un vínculo mecanístico plausible con un antibacteriano. El puntaje alto del modelo (0,9963) es una predicción basada en redes y no está respaldado por ensayos ni literatura.
+
+La similitud entre la indicación original y la nueva indicación está pendiente de evaluar. Con los datos actuales, la predicción debe considerarse especulativa.
+
+## Evidencia de Ensayos Clínicos
+
+Actualmente no hay ensayos clínicos relacionados registrados.
+
+## Evidencia de Literatura
+
+Actualmente no hay literatura relacionada disponible.
+
+## Información de Mercado en España
+
+La amoxicilina está comercializada en España. Los datos compilados no incluyen texto de indicación aprobada para estas autorizaciones.
+
+<!-- licenses:begin -->
+
+| Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
+|---------|------|------|------|------|
+| 64117 | AMOXICILINA CINFA 1000 MG POLVO PARA SUSPENSIÓN ORAL EN SOBRES EFG | POLVO PARA SUSPENSIÓN ORAL | Laboratorios Cinfa S.A. | Comercializada |
+| 50239 | CLAMOXYL 500 mg CAPSULAS DURAS | CÁPSULA DURA | Glaxosmithkline S.A. | Comercializada |
+| 64390 | AMOXICILINA NORMON 1000 MG COMPRIMIDOS EFG | COMPRIMIDO | Laboratorios Normon S.A. | Comercializada |
+| 62437 | AMOXICILINA NORMON 500 MG CÁPSULAS DURAS EFG | CÁPSULA DURA | Laboratorios Normon S.A. | Comercializada |
+| 64388 | AMOXICILINA NORMON 500 MG COMPRIMIDOS EFG | COMPRIMIDO | Laboratorios Normon S.A. | Comercializada |
+| 84016 | AMOXICILINA COMBIX 1000 MG COMPRIMIDOS DISPERSABLES EFG | COMPRIMIDO DISPERSABLE | Laboratorios Combix S.L.U. | Comercializada |
+| 83825 | AMOXICILINA ALTER 500 MG CAPSULAS DURAS EFG | CÁPSULA DURA | Laboratorios Alter S.A. | Comercializada |
+| 52371 | AMOXICILINA ARDINE 500 mg POLVO PARA SUSPENSION ORAL EN SOBRES EFG | POLVO PARA SUSPENSIÓN ORAL | Laboratorio Reig Jofre, S.A. | Comercializada |
+| 83136 | AMOXICILINA ALMUS 500 MG CAPSULAS DURAS EFG | CÁPSULA DURA | Almus Farmaceutica S.A.U. | Comercializada |
+| 53623 | AMOXICILINA ARDINE 500 mg COMPRIMIDOS EFG | COMPRIMIDO | Laboratorio Reig Jofre, S.A. | Comercializada |
+
+Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
+
+<!-- licenses:end -->
+
+## Consideraciones de Seguridad
+
+Consultar el prospecto para información de seguridad.
+
+## Conclusión y Próximos Pasos
+
+**Decisión: Hold**
+
+**Justificación:**
+La predicción carece de ensayos clínicos y de literatura, no tiene un mecanismo plausible (un antibiótico para un trastorno no infeccioso por exceso de inmunoglobulinas) y el nivel de evidencia es L5.
+
+**Para avanzar se necesita:**
+- Datos del mecanismo de acción y una hipótesis biológica que justifique el efecto sobre la hiperviscosidad
+- Estudios preclínicos o clínicos que evalúen directamente esta enfermedad
+- Información de seguridad del prospecto de la AEMPS (advertencias y contraindicaciones)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: amoxicillin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=156ef8e9-b6e4-4512-865f-7139c90c8f9b) |
+| 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: amoxicillin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=156ef8e9-b6e4-4512-865f-7139c90c8f9b) |
+
+<!-- review:end log -->
+
+## Descargo de responsabilidad
+
+Este contenido es solo con fines de investigación y no constituye asesoramiento médico.
+Se requiere validación clínica antes de cualquier aplicación clínica.
+
+---
+

@@ -52,7 +52,7 @@ La única base es el puntaje del modelo.
 | Nueva Indicación Predicha | Malignant hypertensive renal disease |
 | Puntaje de Predicción TxGNN | 0.9901 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 16; autorizadas no comercializadas: 3; revocadas o suspendidas: 1) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 15; autorizadas no comercializadas: 3; revocadas o suspendidas: 2) |
 | Número de Autorizaciones | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -96,12 +96,12 @@ Actualmente no hay literatura relacionada disponible.
 | 67878 | DERCUTANE 40 mg CAPSULAS BLANDAS | CÁPSULA BLANDA | Industrial Farmaceutica Cantabria S.A. | Comercializada |
 | 86649 | ISOTIORGA 40 MG CAPSULAS BLANDAS | CÁPSULA BLANDA | Laboratoires Bailleul S.A. | Comercializada |
 | 78326 | DERCUTANE 30 MG CAPSULAS BLANDAS | CÁPSULA BLANDA | Industrial Farmaceutica Cantabria S.A. | Comercializada |
-| 82566 | ACNEMIN 10 MG CAPSULAS BLANDAS EFG | CÁPSULA BLANDA | Laboratorios Vinas S.A. | Comercializada |
 | 69572 | MAYESTA 20 mg CAPSULAS BLANDAS | CÁPSULA BLANDA | Alfasigma Espana S.L. | Comercializada |
 | 69742 | DERCUTANE 5 mg CAPSULAS BLANDAS | CÁPSULA BLANDA | Industrial Farmaceutica Cantabria S.A. | Comercializada |
 | 69927 | ISOACNE 40 mg CAPSULAS BLANDAS | CÁPSULA BLANDA | Pierre Fabre Iberica S.A. | Comercializada |
 | 66160 | FLEXRESAN 10 mg CAPSULAS BLANDAS | CÁPSULA BLANDA | Especialidades Farmaceuticas Centrum S.A. | Comercializada |
 | 66121 | ISDIBEN 10 mg CAPSULAS BLANDAS EFG | CÁPSULA BLANDA | Isdin S.A. | Comercializada |
+| 86648 | ISOTIORGA 20 MG CAPSULAS BLANDAS EFG | CÁPSULA BLANDA | Laboratoires Bailleul S.A. | Comercializada |
 
 Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 

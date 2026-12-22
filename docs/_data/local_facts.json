@@ -1,37 +1,37 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 859,
+ "drugs_total": 1143,
  "level_counts": {
-  "L1": 12,
-  "L2": 33,
-  "L3": 29,
-  "L4": 48,
-  "L5": 708
+  "L1": 18,
+  "L2": 42,
+  "L3": 43,
+  "L4": 55,
+  "L5": 948
  },
- "level_na": 29,
- "public_pages": 859,
+ "level_na": 37,
+ "public_pages": 1143,
  "licence_snapshot": "es_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 675,
-  "drugs_with_current": 599,
-  "drugs_none_current": 76,
-  "drugs_without_data": 184,
+  "drugs_with_data": 861,
+  "drugs_with_current": 765,
+  "drugs_none_current": 96,
+  "drugs_without_data": 282,
   "drugs_partial": 0,
-  "items_total": 3756,
-  "items_current": 2385
+  "items_total": 4746,
+  "items_current": 3016
  },
  "reviews": {
-  "records": 1222,
-  "pages": 752,
-  "public_pages_with_records": 752,
+  "records": 1562,
+  "pages": 938,
+  "public_pages_with_records": 938,
   "by_action": {
    "correct": 575,
-   "mechanism": 647
+   "mechanism": 987
   }
  },
  "fhir": {
-  "medication_knowledge": 859,
-  "clinical_use_definition": 4799
+  "medication_knowledge": 913,
+  "clinical_use_definition": 5112
  },
  "top_licensed": [
   {
@@ -71,6 +71,24 @@
    "i": "pulmonary arteriovenous malformation (disease)"
   },
   {
+   "t": "Levobupivacaína",
+   "u": "/drugs/levobupivacaína/",
+   "l": "L5",
+   "lt": 20,
+   "lv": 15,
+   "r": 2,
+   "i": "gastroduodenitis"
+  },
+  {
+   "t": "Desvenlafaxina",
+   "u": "/drugs/desvenlafaxina/",
+   "l": "L5",
+   "lt": 16,
+   "lv": 14,
+   "r": 0,
+   "i": "Trastorno obsesivo-compulsivo"
+  },
+  {
    "t": "Desvenlafaxine",
    "u": "/drugs/desvenlafaxine/",
    "l": "L4",
@@ -87,24 +105,6 @@
    "lv": 14,
    "r": 1,
    "i": "Deficiencia de la proteína de transferencia de ésteres de colesterol"
-  },
-  {
-   "t": "Etanercept",
-   "u": "/drugs/etanercept/",
-   "l": "L5",
-   "lt": 13,
-   "lv": 13,
-   "r": 2,
-   "i": "hypermobility of coccyx"
-  },
-  {
-   "t": "Oxcarbazepine",
-   "u": "/drugs/oxcarbazepine/",
-   "l": "L4",
-   "lt": 15,
-   "lv": 13,
-   "r": 2,
-   "i": "restless legs syndrome"
   }
  ],
  "no_current": [
@@ -125,6 +125,33 @@
    "lv": 0,
    "r": 2,
    "i": "gastroduodenitis"
+  },
+  {
+   "t": "Almasilato",
+   "u": "/drugs/almasilato/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 0,
+   "r": 0,
+   "i": "gastroduodenitis"
+  },
+  {
+   "t": "Amifostina",
+   "u": "/drugs/amifostina/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 0,
+   "r": 1,
+   "i": "Trastorno hipertensivo"
+  },
+  {
+   "t": "Amsacrina",
+   "u": "/drugs/amsacrina/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 0,
+   "r": 1,
+   "i": "hipertiroidismo"
   },
   {
    "t": "Andexanet Alfa",
@@ -188,36 +215,9 @@
    "lv": 0,
    "r": 0,
    "i": "peritonitis pélvica aguda femenina"
-  },
-  {
-   "t": "Capreomycin",
-   "u": "/drugs/capreomycin/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 0,
-   "r": 1,
-   "i": "Gota"
-  },
-  {
-   "t": "Carbenoxolone",
-   "u": "/drugs/carbenoxolone/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 0,
-   "r": 3,
-   "i": "Malformación esofágica no sindrómica"
-  },
-  {
-   "t": "Catumaxomab",
-   "u": "/drugs/catumaxomab/",
-   "l": "L5",
-   "lt": 4,
-   "lv": 0,
-   "r": 3,
-   "i": "Retinopatía diabética no proliferativa grave"
   }
  ],
- "no_current_more": 64,
+ "no_current_more": 84,
  "most_reviewed": [
   {
    "t": "Lomustine",
@@ -275,13 +275,13 @@
   }
  ],
  "example": {
-  "t": "Bendamustine",
-  "u": "/drugs/bendamustine/",
+  "t": "Bendamustina",
+  "u": "/drugs/bendamustina/",
   "l": "L1",
   "lt": 14,
   "lv": 9,
-  "r": 1,
-  "i": "Linfoma de células del manto"
+  "r": 0,
+  "i": "linfoma de células del manto"
  },
  "recent_reviews": [
   {
@@ -480,29 +480,29 @@
   }
  ],
  "files": {
-  "search_index": 859,
-  "drugs_json": 859
+  "search_index": 1143,
+  "drugs_json": 1143
  },
  "by_level": {
   "L1": {
-   "n": 12,
-   "current": 9
+   "n": 18,
+   "current": 14
   },
   "L2": {
-   "n": 33,
-   "current": 32
+   "n": 42,
+   "current": 41
   },
   "L3": {
-   "n": 29,
-   "current": 29
+   "n": 43,
+   "current": 42
   },
   "L4": {
-   "n": 48,
-   "current": 46
+   "n": 55,
+   "current": 53
   },
   "L5": {
-   "n": 708,
-   "current": 638
+   "n": 948,
+   "current": 859
   }
  },
  "cross": {

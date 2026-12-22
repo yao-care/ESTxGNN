@@ -1,0 +1,118 @@
+---
+layout: default
+title: Fexofenadina
+parent: Solo predicción del modelo (L5)
+nav_order: 439
+evidence_level: L5
+indication_count: 1
+drugbank_id: DB00950
+monitor_inn: "Fexofenadine"
+predicted_indications: ["rosacea conjunctivitis"]
+last_modified_at: 2026-12-22
+description: "Fexofenadina: nueva indicación predicha, Conjuntivitis rosácea (rosacea conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 5)"
+---
+
+# Fexofenadina
+{: .fs-9 }
+
+Nivel de evidencia: **L5** | Indicaciones predichas: **1** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Informe de evaluación farmacéutica
+
+</div>
+
+## Fexofenadina: Conjuntivitis rosácea (rosacea conjunctivitis)
+{: .text-alpha }
+
+## Resumen en Una Frase
+
+Fexofenadina es un antihistamínico, comercializado en España en comprimidos recubiertos con película.
+El modelo TxGNN predice que podría ser efectivo para **conjuntivitis rosácea (rosacea conjunctivitis)**,
+pero actualmente **no hay ensayos clínicos ni publicaciones** en los datos compilados que respalden esta dirección.
+
+## Resumen Rápido
+
+| Item | Contenido |
+|------|------|
+| Indicación Original | No consta en los datos locales |
+| Nueva Indicación Predicha | Conjuntivitis rosácea (rosacea conjunctivitis) |
+| Puntaje de Predicción TxGNN | 0.9985 |
+| Nivel de Evidencia | L5 |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 5 de 5) |
+| Número de Autorizaciones | 5 (comercializadas: 5) |
+| Decisión Recomendada | Hold |
+
+## ¿Por qué es Razonable esta Predicción?
+
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Fexofenadina es (traducción no oficial): «Antagonista del receptor H1 de histamina». Texto original en inglés: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; consultado el 2026-12-21). Según la información conocida, fexofenadina es un antihistamínico de segunda generación que bloquea el receptor H1 de histamina, y mecanísticamente podría ser aplicable a procesos inflamatorios oculares en los que participa la histamina.
+
+La conjuntivitis rosácea es una inflamación de la superficie ocular asociada a la rosácea. No se ha establecido un vínculo mecanístico específico en los datos compilados: la justificación del reposicionamiento y la similitud con la indicación original figuran como pendientes. Por ello, la predicción debe considerarse una hipótesis inicial del modelo y no una conclusión respaldada por estudios.
+
+Hay que tener en cuenta además que las formas farmacéuticas registradas en España son orales (comprimidos), mientras que una indicación ocular suele requerir valorar la vía de administración. La compatibilidad de vías no ha sido evaluada.
+
+## Información de Mercado en España
+
+<!-- licenses:begin -->
+
+| Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
+|---------|------|------|------|------|
+| 61911 | FEXOFENADINA OPELLA 180 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Opella Healthcare Spain S.L. | Comercializada |
+| 61910 | TELFAST 120 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Opella Healthcare Spain S.L. | Comercializada |
+| 79718 | FEXOFENADINA CIPLA 180 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Cipla Europe N.V. | Comercializada |
+| 79726 | FEXOFENADINA CIPLA 120 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Cipla Europe N.V. | Comercializada |
+| 89656 | RINIWEL 120 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Aurovitas Spain, S.A.U. | Comercializada |
+
+Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+
+<!-- licenses:end -->
+
+## Consideraciones de Seguridad
+
+Consultar el prospecto para información de seguridad.
+
+## Conclusión y Próximos Pasos
+
+**Decisión: Hold**
+
+**Justificación:**
+La predicción se basa únicamente en el modelo (puntaje 0,9985), sin ensayos clínicos ni literatura que estudien directamente la conjuntivitis rosácea, por lo que el nivel de evidencia es L5. Además, faltan datos de seguridad y de mecanismo de acción.
+
+**Para avanzar se necesita:**
+- Obtener advertencias y contraindicaciones del prospecto de la AEMPS
+- Completar los datos del mecanismo de acción (por ejemplo, desde DrugBank)
+- Realizar una búsqueda de literatura y ensayos clínicos sobre antihistamínicos en conjuntivitis rosácea u oculorrosácea
+- Evaluar la compatibilidad de la vía de administración (oral frente a tópica ocular)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
+| 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
+
+<!-- review:end log -->
+
+## Descargo de responsabilidad
+
+Este contenido es solo con fines de investigación y no constituye asesoramiento médico.
+Se requiere validación clínica antes de cualquier aplicación clínica.
+
+---
+

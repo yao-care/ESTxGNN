@@ -3,7 +3,7 @@ layout: default
 title: Evidencia alta (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "45 medicamentos con nivel de evidencia L1–L2 en este sitio (España), p. ej. Bendamustine, Bromfenac, Bupropion, con la nueva indicación principal predicha, los autorizaciones de la AEMPS (CIMA) y las revisiones de cada uno."
+description: "60 medicamentos con nivel de evidencia L1–L2 en este sitio (España), p. ej. Atorvastatina, Bendamustina, Bendamustine, con la nueva indicación principal predicha, los autorizaciones de la AEMPS (CIMA) y las revisiones de cada uno."
 ---
 
 # Evidencia alta (L1-L2)

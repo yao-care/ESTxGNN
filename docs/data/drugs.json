@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-06",
-  "total_count": 859,
+  "generated": "2026-12-21",
+  "total_count": 1143,
   "source": "ESTxGNN",
   "drugs": [
     {
@@ -12,6 +12,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/abacavir/"
+    },
+    {
+      "slug": "abaloparatida",
+      "name": "Abaloparatida",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/abaloparatida/"
     },
     {
       "slug": "abatacept",
@@ -44,6 +54,16 @@
       "url": "/drugs/aceclofenac/"
     },
     {
+      "slug": "aceclofenaco",
+      "name": "Aceclofenaco",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/aceclofenaco/"
+    },
+    {
       "slug": "acenocoumarol",
       "name": "Acenocoumarol",
       "evidence_level": "L5",
@@ -62,6 +82,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/acetaminophen/"
+    },
+    {
+      "slug": "acetazolamida",
+      "name": "Acetazolamida",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/acetazolamida/"
     },
     {
       "slug": "acetazolamide",
@@ -144,6 +174,26 @@
       "url": "/drugs/adapalene/"
     },
     {
+      "slug": "adapaleno",
+      "name": "Adapaleno",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/adapaleno/"
+    },
+    {
+      "slug": "adenosina",
+      "name": "Adenosina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/adenosina/"
+    },
+    {
       "slug": "adenosine",
       "name": "Adenosine",
       "evidence_level": "L5",
@@ -164,6 +214,16 @@
       "url": "/drugs/aflibercept/"
     },
     {
+      "slug": "agomelatina",
+      "name": "Agomelatina",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/agomelatina/"
+    },
+    {
       "slug": "agomelatine",
       "name": "Agomelatine",
       "evidence_level": "L5",
@@ -182,6 +242,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/alanine/"
+    },
+    {
+      "slug": "albendazol",
+      "name": "Albendazol",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/albendazol/"
     },
     {
       "slug": "albendazole",
@@ -244,6 +314,26 @@
       "url": "/drugs/alfuzosin/"
     },
     {
+      "slug": "alfuzosina",
+      "name": "Alfuzosina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/alfuzosina/"
+    },
+    {
+      "slug": "alimemazina",
+      "name": "Alimemazina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/alimemazina/"
+    },
+    {
       "slug": "alimemazine",
       "name": "Alimemazine",
       "evidence_level": "L5",
@@ -304,6 +394,16 @@
       "url": "/drugs/almasilate/"
     },
     {
+      "slug": "almasilato",
+      "name": "Almasilato",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/almasilato/"
+    },
+    {
       "slug": "almotriptan",
       "name": "Almotriptan",
       "evidence_level": "L5",
@@ -354,6 +454,16 @@
       "url": "/drugs/alteplase/"
     },
     {
+      "slug": "amantadina",
+      "name": "Amantadina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/amantadina/"
+    },
+    {
       "slug": "amantadine",
       "name": "Amantadine",
       "evidence_level": "L5",
@@ -384,6 +494,16 @@
       "url": "/drugs/ambroxol/"
     },
     {
+      "slug": "amifostina",
+      "name": "Amifostina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/amifostina/"
+    },
+    {
       "slug": "amikacin",
       "name": "Amikacin",
       "evidence_level": "L5",
@@ -402,6 +522,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/amiloride/"
+    },
+    {
+      "slug": "amiodarona",
+      "name": "Amiodarona",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/amiodarona/"
     },
     {
       "slug": "amiodarone",
@@ -424,6 +554,36 @@
       "url": "/drugs/amlodipine/"
     },
     {
+      "slug": "amlodipino",
+      "name": "Amlodipino",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/amlodipino/"
+    },
+    {
+      "slug": "amorolfina",
+      "name": "Amorolfina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/amorolfina/"
+    },
+    {
+      "slug": "amoxicilina",
+      "name": "Amoxicilina",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/amoxicilina/"
+    },
+    {
       "slug": "amoxicillin",
       "name": "Amoxicillin",
       "evidence_level": "L5",
@@ -432,6 +592,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/amoxicillin/"
+    },
+    {
+      "slug": "ampicilina",
+      "name": "Ampicilina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ampicilina/"
     },
     {
       "slug": "ampicillin",
@@ -444,6 +614,16 @@
       "url": "/drugs/ampicillin/"
     },
     {
+      "slug": "amsacrina",
+      "name": "Amsacrina",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/amsacrina/"
+    },
+    {
       "slug": "amylmetacresol",
       "name": "Amylmetacresol",
       "evidence_level": "L5",
@@ -452,6 +632,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/amylmetacresol/"
+    },
+    {
+      "slug": "anagrelida",
+      "name": "Anagrelida",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/anagrelida/"
     },
     {
       "slug": "anagrelide",
@@ -472,6 +662,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/anakinra/"
+    },
+    {
+      "slug": "anastrozol",
+      "name": "Anastrozol",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/anastrozol/"
     },
     {
       "slug": "andexanet-alfa",
@@ -504,6 +704,16 @@
       "url": "/drugs/apixaban/"
     },
     {
+      "slug": "apomorfina",
+      "name": "Apomorfina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/apomorfina/"
+    },
+    {
       "slug": "apomorphine",
       "name": "Apomorphine",
       "evidence_level": "L5",
@@ -512,6 +722,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/apomorphine/"
+    },
+    {
+      "slug": "apraclonidina",
+      "name": "Apraclonidina",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/apraclonidina/"
     },
     {
       "slug": "apraclonidine",
@@ -532,6 +752,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/aprepitant/"
+    },
+    {
+      "slug": "aripiprazol",
+      "name": "Aripiprazol",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/aripiprazol/"
     },
     {
       "slug": "aripiprazole",
@@ -582,6 +812,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ascorbic-acid/"
+    },
+    {
+      "slug": "asenapina",
+      "name": "Asenapina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/asenapina/"
     },
     {
       "slug": "asenapine",
@@ -644,6 +884,16 @@
       "url": "/drugs/atezolizumab/"
     },
     {
+      "slug": "atomoxetina",
+      "name": "Atomoxetina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/atomoxetina/"
+    },
+    {
       "slug": "atomoxetine",
       "name": "Atomoxetine",
       "evidence_level": "L5",
@@ -664,6 +914,16 @@
       "url": "/drugs/atorvastatin/"
     },
     {
+      "slug": "atorvastatina",
+      "name": "Atorvastatina",
+      "evidence_level": "L1",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/atorvastatina/"
+    },
+    {
       "slug": "atosiban",
       "name": "Atosiban",
       "evidence_level": "L5",
@@ -672,6 +932,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/atosiban/"
+    },
+    {
+      "slug": "atropina-sulfato",
+      "name": "Atropina Sulfato",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/atropina-sulfato/"
     },
     {
       "slug": "avapritinib",
@@ -764,6 +1034,16 @@
       "url": "/drugs/bacitracin/"
     },
     {
+      "slug": "baclofeno",
+      "name": "Baclofeno",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/baclofeno/"
+    },
+    {
       "slug": "baricitinib",
       "name": "Baricitinib",
       "evidence_level": "L5",
@@ -774,6 +1054,16 @@
       "url": "/drugs/baricitinib/"
     },
     {
+      "slug": "beclometasona",
+      "name": "Beclometasona",
+      "evidence_level": "L3",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/beclometasona/"
+    },
+    {
       "slug": "beclomethasone-dipropionate",
       "name": "Beclomethasone Dipropionate",
       "evidence_level": "L5",
@@ -782,6 +1072,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/beclomethasone-dipropionate/"
+    },
+    {
+      "slug": "bedaquilina",
+      "name": "Bedaquilina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bedaquilina/"
     },
     {
       "slug": "bedaquiline",
@@ -822,6 +1122,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/benazepril/"
+    },
+    {
+      "slug": "bendamustina",
+      "name": "Bendamustina",
+      "evidence_level": "L1",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bendamustina/"
     },
     {
       "slug": "bendamustine",
@@ -884,6 +1194,26 @@
       "url": "/drugs/benzocaine/"
     },
     {
+      "slug": "benzocaína",
+      "name": "Benzocaína",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/benzocaína/"
+    },
+    {
+      "slug": "betametasona",
+      "name": "Betametasona",
+      "evidence_level": "L4",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/betametasona/"
+    },
+    {
       "slug": "betamethasone",
       "name": "Betamethasone",
       "evidence_level": "L4",
@@ -934,6 +1264,16 @@
       "url": "/drugs/bezlotoxumab/"
     },
     {
+      "slug": "bicalutamida",
+      "name": "Bicalutamida",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bicalutamida/"
+    },
+    {
       "slug": "bictegravir",
       "name": "Bictegravir",
       "evidence_level": "L5",
@@ -964,6 +1304,16 @@
       "url": "/drugs/biotin/"
     },
     {
+      "slug": "biotina",
+      "name": "Biotina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/biotina/"
+    },
+    {
       "slug": "biperiden",
       "name": "Biperiden",
       "evidence_level": "L5",
@@ -972,6 +1322,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/biperiden/"
+    },
+    {
+      "slug": "biperideno",
+      "name": "Biperideno",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/biperideno/"
     },
     {
       "slug": "bisoprolol",
@@ -1022,6 +1382,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/brigatinib/"
+    },
+    {
+      "slug": "brinzolamida",
+      "name": "Brinzolamida",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/brinzolamida/"
     },
     {
       "slug": "brinzolamide",
@@ -1084,6 +1454,16 @@
       "url": "/drugs/bromfenac/"
     },
     {
+      "slug": "bromocriptina",
+      "name": "Bromocriptina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bromocriptina/"
+    },
+    {
       "slug": "bromocriptine",
       "name": "Bromocriptine",
       "evidence_level": "L5",
@@ -1114,6 +1494,16 @@
       "url": "/drugs/brotizolam/"
     },
     {
+      "slug": "budesonida",
+      "name": "Budesonida",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/budesonida/"
+    },
+    {
       "slug": "budesonide",
       "name": "Budesonide",
       "evidence_level": "L5",
@@ -1122,6 +1512,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/budesonide/"
+    },
+    {
+      "slug": "bumetanida",
+      "name": "Bumetanida",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bumetanida/"
     },
     {
       "slug": "bumetanide",
@@ -1142,6 +1542,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/bupivacaine/"
+    },
+    {
+      "slug": "bupivacaína",
+      "name": "Bupivacaína",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bupivacaína/"
+    },
+    {
+      "slug": "buprenorfina",
+      "name": "Buprenorfina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/buprenorfina/"
     },
     {
       "slug": "buprenorphine",
@@ -1192,6 +1612,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/cabazitaxel/"
+    },
+    {
+      "slug": "cabergolina",
+      "name": "Cabergolina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cabergolina/"
     },
     {
       "slug": "cabergoline",
@@ -1274,6 +1704,16 @@
       "url": "/drugs/candesartan/"
     },
     {
+      "slug": "capecitabina",
+      "name": "Capecitabina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/capecitabina/"
+    },
+    {
       "slug": "capecitabine",
       "name": "Capecitabine",
       "evidence_level": "L5",
@@ -1324,6 +1764,16 @@
       "url": "/drugs/captopril/"
     },
     {
+      "slug": "carbamazepina",
+      "name": "Carbamazepina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/carbamazepina/"
+    },
+    {
       "slug": "carbamazepine",
       "name": "Carbamazepine",
       "evidence_level": "L4",
@@ -1354,6 +1804,16 @@
       "url": "/drugs/carbetocin/"
     },
     {
+      "slug": "carbimazol",
+      "name": "Carbimazol",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/carbimazol/"
+    },
+    {
       "slug": "carbimazole",
       "name": "Carbimazole",
       "evidence_level": "L5",
@@ -1362,6 +1822,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/carbimazole/"
+    },
+    {
+      "slug": "carbocisteína",
+      "name": "Carbocisteína",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/carbocisteína/"
     },
     {
       "slug": "carboplatin",
@@ -1444,6 +1914,16 @@
       "url": "/drugs/cefazolin/"
     },
     {
+      "slug": "cefazolina",
+      "name": "Cefazolina",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cefazolina/"
+    },
+    {
       "slug": "cefditoren",
       "name": "Cefditoren",
       "evidence_level": "L5",
@@ -1462,6 +1942,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/cefoxitin/"
+    },
+    {
+      "slug": "ceftazidima",
+      "name": "Ceftazidima",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ceftazidima/"
     },
     {
       "slug": "ceftazidime",
@@ -1484,6 +1974,16 @@
       "url": "/drugs/ceftolozane/"
     },
     {
+      "slug": "ceftriaxona",
+      "name": "Ceftriaxona",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ceftriaxona/"
+    },
+    {
       "slug": "ceftriaxone",
       "name": "Ceftriaxone",
       "evidence_level": "L5",
@@ -1492,6 +1992,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ceftriaxone/"
+    },
+    {
+      "slug": "cefuroxima",
+      "name": "Cefuroxima",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cefuroxima/"
     },
     {
       "slug": "cefuroxime",
@@ -1552,6 +2062,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/certolizumab-pegol/"
+    },
+    {
+      "slug": "cetirizina",
+      "name": "Cetirizina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cetirizina/"
     },
     {
       "slug": "cetirizine",
@@ -1674,6 +2194,16 @@
       "url": "/drugs/cholecalciferol/"
     },
     {
+      "slug": "ciclesonida",
+      "name": "Ciclesonida",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ciclesonida/"
+    },
+    {
       "slug": "ciclesonide",
       "name": "Ciclesonide",
       "evidence_level": "L5",
@@ -1734,6 +2264,16 @@
       "url": "/drugs/ciprofloxacin/"
     },
     {
+      "slug": "ciprofloxacino",
+      "name": "Ciprofloxacino",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ciprofloxacino/"
+    },
+    {
       "slug": "citalopram",
       "name": "Citalopram",
       "evidence_level": "L2",
@@ -1752,6 +2292,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/citric-acid/"
+    },
+    {
+      "slug": "cladribina",
+      "name": "Cladribina",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cladribina/"
     },
     {
       "slug": "cladribine",
@@ -1774,6 +2324,16 @@
       "url": "/drugs/clarithromycin/"
     },
     {
+      "slug": "claritromicina",
+      "name": "Claritromicina",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/claritromicina/"
+    },
+    {
       "slug": "clavulanic-acid",
       "name": "Clavulanic Acid",
       "evidence_level": "L5",
@@ -1782,6 +2342,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/clavulanic-acid/"
+    },
+    {
+      "slug": "clindamicina",
+      "name": "Clindamicina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clindamicina/"
     },
     {
       "slug": "clindamycin",
@@ -1834,6 +2404,16 @@
       "url": "/drugs/clobetasone/"
     },
     {
+      "slug": "clofarabina",
+      "name": "Clofarabina",
+      "evidence_level": "L1",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clofarabina/"
+    },
+    {
       "slug": "clofarabine",
       "name": "Clofarabine",
       "evidence_level": "L1",
@@ -1842,6 +2422,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/clofarabine/"
+    },
+    {
+      "slug": "clofazimina",
+      "name": "Clofazimina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clofazimina/"
     },
     {
       "slug": "clofazimine",
@@ -1864,6 +2454,16 @@
       "url": "/drugs/clomifene/"
     },
     {
+      "slug": "clomipramina",
+      "name": "Clomipramina",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clomipramina/"
+    },
+    {
       "slug": "clomipramine",
       "name": "Clomipramine",
       "evidence_level": "L2",
@@ -1882,6 +2482,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/clonazepam/"
+    },
+    {
+      "slug": "clonidina",
+      "name": "Clonidina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clonidina/"
     },
     {
       "slug": "clonidine",
@@ -1914,6 +2524,16 @@
       "url": "/drugs/clothiapine/"
     },
     {
+      "slug": "clotrimazol",
+      "name": "Clotrimazol",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clotrimazol/"
+    },
+    {
       "slug": "clotrimazole",
       "name": "Clotrimazole",
       "evidence_level": "L5",
@@ -1922,6 +2542,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/clotrimazole/"
+    },
+    {
+      "slug": "clozapina",
+      "name": "Clozapina",
+      "evidence_level": "L2",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clozapina/"
     },
     {
       "slug": "cobicistat",
@@ -1952,6 +2582,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/codeine/"
+    },
+    {
+      "slug": "colchicina",
+      "name": "Colchicina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/colchicina/"
     },
     {
       "slug": "colchicine",
@@ -2044,6 +2684,16 @@
       "url": "/drugs/cytarabine/"
     },
     {
+      "slug": "dacarbazina",
+      "name": "Dacarbazina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dacarbazina/"
+    },
+    {
       "slug": "dacarbazine",
       "name": "Dacarbazine",
       "evidence_level": "L5",
@@ -2104,6 +2754,26 @@
       "url": "/drugs/dantrolene/"
     },
     {
+      "slug": "dantroleno",
+      "name": "Dantroleno",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dantroleno/"
+    },
+    {
+      "slug": "dapoxetina",
+      "name": "Dapoxetina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dapoxetina/"
+    },
+    {
       "slug": "dapoxetine",
       "name": "Dapoxetine",
       "evidence_level": "L5",
@@ -2114,6 +2784,16 @@
       "url": "/drugs/dapoxetine/"
     },
     {
+      "slug": "dapsona",
+      "name": "Dapsona",
+      "evidence_level": "L1",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dapsona/"
+    },
+    {
       "slug": "dapsone",
       "name": "Dapsone",
       "evidence_level": "L1",
@@ -2122,6 +2802,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/dapsone/"
+    },
+    {
+      "slug": "daptomicina",
+      "name": "Daptomicina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/daptomicina/"
+    },
+    {
+      "slug": "darolutamida",
+      "name": "Darolutamida",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/darolutamida/"
     },
     {
       "slug": "darunavir",
@@ -2174,6 +2874,16 @@
       "url": "/drugs/deanol/"
     },
     {
+      "slug": "decitabina",
+      "name": "Decitabina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/decitabina/"
+    },
+    {
       "slug": "decitabine",
       "name": "Decitabine",
       "evidence_level": "L5",
@@ -2192,6 +2902,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/deferasirox/"
+    },
+    {
+      "slug": "deferiprona",
+      "name": "Deferiprona",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/deferiprona/"
     },
     {
       "slug": "deferiprone",
@@ -2234,6 +2954,16 @@
       "url": "/drugs/denosumab/"
     },
     {
+      "slug": "desloratadina",
+      "name": "Desloratadina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/desloratadina/"
+    },
+    {
       "slug": "desloratadine",
       "name": "Desloratadine",
       "evidence_level": "L5",
@@ -2264,6 +2994,16 @@
       "url": "/drugs/desogestrel/"
     },
     {
+      "slug": "desvenlafaxina",
+      "name": "Desvenlafaxina",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/desvenlafaxina/"
+    },
+    {
       "slug": "desvenlafaxine",
       "name": "Desvenlafaxine",
       "evidence_level": "L4",
@@ -2272,6 +3012,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/desvenlafaxine/"
+    },
+    {
+      "slug": "dexametasona",
+      "name": "Dexametasona",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dexametasona/"
     },
     {
       "slug": "dexamethasone",
@@ -2314,6 +3064,16 @@
       "url": "/drugs/dexketoprofen/"
     },
     {
+      "slug": "dexmedetomidina",
+      "name": "Dexmedetomidina",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dexmedetomidina/"
+    },
+    {
       "slug": "dexpanthenol",
       "name": "Dexpanthenol",
       "evidence_level": "L5",
@@ -2342,6 +3102,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/dextromethorphan/"
+    },
+    {
+      "slug": "dextrometorfano",
+      "name": "Dextrometorfano",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dextrometorfano/"
     },
     {
       "slug": "diazepam",
@@ -2374,6 +3144,16 @@
       "url": "/drugs/diclofenac/"
     },
     {
+      "slug": "diclofenaco",
+      "name": "Diclofenaco",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/diclofenaco/"
+    },
+    {
       "slug": "dienogest",
       "name": "Dienogest",
       "evidence_level": "L5",
@@ -2402,6 +3182,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/digoxin/"
+    },
+    {
+      "slug": "digoxina",
+      "name": "Digoxina",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/digoxina/"
     },
     {
       "slug": "dihydrocodeine",
@@ -2474,6 +3264,16 @@
       "url": "/drugs/disopyramide/"
     },
     {
+      "slug": "dobutamina",
+      "name": "Dobutamina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dobutamina/"
+    },
+    {
       "slug": "docetaxel",
       "name": "Docetaxel",
       "evidence_level": "L2",
@@ -2494,6 +3294,16 @@
       "url": "/drugs/dolutegravir/"
     },
     {
+      "slug": "domperidona",
+      "name": "Domperidona",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/domperidona/"
+    },
+    {
       "slug": "donepezil",
       "name": "Donepezil",
       "evidence_level": "L5",
@@ -2504,6 +3314,16 @@
       "url": "/drugs/donepezil/"
     },
     {
+      "slug": "doravirina",
+      "name": "Doravirina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/doravirina/"
+    },
+    {
       "slug": "doravirine",
       "name": "Doravirine",
       "evidence_level": "L5",
@@ -2512,6 +3332,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/doravirine/"
+    },
+    {
+      "slug": "dorzolamida",
+      "name": "Dorzolamida",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dorzolamida/"
     },
     {
       "slug": "dorzolamide",
@@ -2532,6 +3362,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/doxazosin/"
+    },
+    {
+      "slug": "doxazosina",
+      "name": "Doxazosina",
+      "evidence_level": "L4",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/doxazosina/"
     },
     {
       "slug": "doxorubicin",
@@ -2594,6 +3434,16 @@
       "url": "/drugs/droperidol/"
     },
     {
+      "slug": "duloxetina",
+      "name": "Duloxetina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/duloxetina/"
+    },
+    {
       "slug": "duloxetine",
       "name": "Duloxetine",
       "evidence_level": "L5",
@@ -2624,6 +3474,16 @@
       "url": "/drugs/durvalumab/"
     },
     {
+      "slug": "dutasterida",
+      "name": "Dutasterida",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dutasterida/"
+    },
+    {
       "slug": "dutasteride",
       "name": "Dutasteride",
       "evidence_level": "L5",
@@ -2632,6 +3492,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/dutasteride/"
+    },
+    {
+      "slug": "ebastina",
+      "name": "Ebastina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ebastina/"
     },
     {
       "slug": "ebastine",
@@ -2744,6 +3614,16 @@
       "url": "/drugs/elvitegravir/"
     },
     {
+      "slug": "emedastina",
+      "name": "Emedastina",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/emedastina/"
+    },
+    {
       "slug": "emedastine",
       "name": "Emedastine",
       "evidence_level": "N/A",
@@ -2772,6 +3652,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/empagliflozin/"
+    },
+    {
+      "slug": "empagliflozina",
+      "name": "Empagliflozina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/empagliflozina/"
+    },
+    {
+      "slug": "emtricitabina",
+      "name": "Emtricitabina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/emtricitabina/"
     },
     {
       "slug": "emtricitabine",
@@ -2804,6 +3704,16 @@
       "url": "/drugs/enoxaparin/"
     },
     {
+      "slug": "entacapona",
+      "name": "Entacapona",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/entacapona/"
+    },
+    {
       "slug": "entacapone",
       "name": "Entacapone",
       "evidence_level": "L5",
@@ -2824,6 +3734,16 @@
       "url": "/drugs/entecavir/"
     },
     {
+      "slug": "enzalutamida",
+      "name": "Enzalutamida",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/enzalutamida/"
+    },
+    {
       "slug": "enzalutamide",
       "name": "Enzalutamide",
       "evidence_level": "L5",
@@ -2842,6 +3762,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ephedrine/"
+    },
+    {
+      "slug": "epinastina",
+      "name": "Epinastina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/epinastina/"
     },
     {
       "slug": "epinastine",
@@ -2882,6 +3812,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/eplerenone/"
+    },
+    {
+      "slug": "eptifibatida",
+      "name": "Eptifibatida",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/eptifibatida/"
     },
     {
       "slug": "eptifibatide",
@@ -2964,6 +3904,16 @@
       "url": "/drugs/erythromycin/"
     },
     {
+      "slug": "esketamina",
+      "name": "Esketamina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/esketamina/"
+    },
+    {
       "slug": "esketamine",
       "name": "Esketamine",
       "evidence_level": "L5",
@@ -2974,6 +3924,26 @@
       "url": "/drugs/esketamine/"
     },
     {
+      "slug": "eslicarbazepina",
+      "name": "Eslicarbazepina",
+      "evidence_level": "L2",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/eslicarbazepina/"
+    },
+    {
+      "slug": "esomeprazol",
+      "name": "Esomeprazol",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/esomeprazol/"
+    },
+    {
       "slug": "esomeprazole",
       "name": "Esomeprazole",
       "evidence_level": "L5",
@@ -2982,6 +3952,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/esomeprazole/"
+    },
+    {
+      "slug": "estramustina",
+      "name": "Estramustina",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/estramustina/"
     },
     {
       "slug": "estramustine",
@@ -3012,6 +3992,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/etanercept/"
+    },
+    {
+      "slug": "etelcalcetida",
+      "name": "Etelcalcetida",
+      "evidence_level": "L4",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/etelcalcetida/"
     },
     {
       "slug": "etelcalcetide",
@@ -3064,6 +4054,16 @@
       "url": "/drugs/etofenamate/"
     },
     {
+      "slug": "etofenamato",
+      "name": "Etofenamato",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/etofenamato/"
+    },
+    {
       "slug": "etonogestrel",
       "name": "Etonogestrel",
       "evidence_level": "L5",
@@ -3092,6 +4092,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/etoricoxib/"
+    },
+    {
+      "slug": "etravirina",
+      "name": "Etravirina",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/etravirina/"
     },
     {
       "slug": "etravirine",
@@ -3124,6 +4134,26 @@
       "url": "/drugs/evolocumab/"
     },
     {
+      "slug": "exemestano",
+      "name": "Exemestano",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/exemestano/"
+    },
+    {
+      "slug": "ezetimiba",
+      "name": "Ezetimiba",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ezetimiba/"
+    },
+    {
       "slug": "ezetimibe",
       "name": "Ezetimibe",
       "evidence_level": "L5",
@@ -3142,6 +4172,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/famciclovir/"
+    },
+    {
+      "slug": "famotidina",
+      "name": "Famotidina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/famotidina/"
     },
     {
       "slug": "famotidine",
@@ -3184,6 +4224,16 @@
       "url": "/drugs/felodipine/"
     },
     {
+      "slug": "fenfluramina",
+      "name": "Fenfluramina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fenfluramina/"
+    },
+    {
       "slug": "fenfluramine",
       "name": "Fenfluramine",
       "evidence_level": "L5",
@@ -3204,6 +4254,16 @@
       "url": "/drugs/fenofibrate/"
     },
     {
+      "slug": "fenofibrato",
+      "name": "Fenofibrato",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fenofibrato/"
+    },
+    {
       "slug": "fentanyl",
       "name": "Fentanyl",
       "evidence_level": "L5",
@@ -3222,6 +4282,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fenticonazole/"
+    },
+    {
+      "slug": "fexofenadina",
+      "name": "Fexofenadina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fexofenadina/"
     },
     {
       "slug": "fexofenadine",
@@ -3264,6 +4334,16 @@
       "url": "/drugs/filgrastim/"
     },
     {
+      "slug": "finasterida",
+      "name": "Finasterida",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/finasterida/"
+    },
+    {
       "slug": "finasteride",
       "name": "Finasteride",
       "evidence_level": "L5",
@@ -3272,6 +4352,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/finasteride/"
+    },
+    {
+      "slug": "flavoxato",
+      "name": "Flavoxato",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/flavoxato/"
+    },
+    {
+      "slug": "flecainida",
+      "name": "Flecainida",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/flecainida/"
     },
     {
       "slug": "flecainide",
@@ -3284,6 +4384,16 @@
       "url": "/drugs/flecainide/"
     },
     {
+      "slug": "fluconazol",
+      "name": "Fluconazol",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fluconazol/"
+    },
+    {
       "slug": "fluconazole",
       "name": "Fluconazole",
       "evidence_level": "L5",
@@ -3292,6 +4402,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fluconazole/"
+    },
+    {
+      "slug": "fludarabina",
+      "name": "Fludarabina",
+      "evidence_level": "L3",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fludarabina/"
     },
     {
       "slug": "fludrocortisone",
@@ -3304,6 +4424,16 @@
       "url": "/drugs/fludrocortisone/"
     },
     {
+      "slug": "flunarizina",
+      "name": "Flunarizina",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/flunarizina/"
+    },
+    {
       "slug": "fluocinolone-acetonide",
       "name": "Fluocinolone Acetonide",
       "evidence_level": "L5",
@@ -3312,6 +4442,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fluocinolone-acetonide/"
+    },
+    {
+      "slug": "fluocinonida",
+      "name": "Fluocinonida",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fluocinonida/"
     },
     {
       "slug": "fluocinonide",
@@ -3352,6 +4492,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fluorouracil/"
+    },
+    {
+      "slug": "fluoxetina",
+      "name": "Fluoxetina",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fluoxetina/"
     },
     {
       "slug": "fluoxetine",
@@ -3404,6 +4554,16 @@
       "url": "/drugs/flurbiprofen/"
     },
     {
+      "slug": "flutamida",
+      "name": "Flutamida",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/flutamida/"
+    },
+    {
       "slug": "flutamide",
       "name": "Flutamide",
       "evidence_level": "L5",
@@ -3414,6 +4574,16 @@
       "url": "/drugs/flutamide/"
     },
     {
+      "slug": "fluticasona",
+      "name": "Fluticasona",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fluticasona/"
+    },
+    {
       "slug": "fluvastatin",
       "name": "Fluvastatin",
       "evidence_level": "L5",
@@ -3422,6 +4592,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fluvastatin/"
+    },
+    {
+      "slug": "fluvastatina",
+      "name": "Fluvastatina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fluvastatina/"
+    },
+    {
+      "slug": "fluvoxamina",
+      "name": "Fluvoxamina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fluvoxamina/"
     },
     {
       "slug": "fluvoxamine",
@@ -3574,6 +4764,26 @@
       "url": "/drugs/gadobenic-acid/"
     },
     {
+      "slug": "gadodiamida",
+      "name": "Gadodiamida",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/gadodiamida/"
+    },
+    {
+      "slug": "galantamina",
+      "name": "Galantamina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/galantamina/"
+    },
+    {
       "slug": "galantamine",
       "name": "Galantamine",
       "evidence_level": "L5",
@@ -3612,6 +4822,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/gefitinib/"
+    },
+    {
+      "slug": "gemcitabina",
+      "name": "Gemcitabina",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/gemcitabina/"
     },
     {
       "slug": "gemcitabine",
@@ -3682,6 +4902,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/glecaprevir/"
+    },
+    {
+      "slug": "glimepirida",
+      "name": "Glimepirida",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/glimepirida/"
     },
     {
       "slug": "glimepiride",
@@ -3774,6 +5004,26 @@
       "url": "/drugs/guaifenesin/"
     },
     {
+      "slug": "guaifenesina",
+      "name": "Guaifenesina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/guaifenesina/"
+    },
+    {
+      "slug": "guanfacina",
+      "name": "Guanfacina",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/guanfacina/"
+    },
+    {
       "slug": "guanfacine",
       "name": "Guanfacine",
       "evidence_level": "L5",
@@ -3824,6 +5074,16 @@
       "url": "/drugs/heparin/"
     },
     {
+      "slug": "heparina",
+      "name": "Heparina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/heparina/"
+    },
+    {
       "slug": "hesperidin",
       "name": "Hesperidin",
       "evidence_level": "L5",
@@ -3832,6 +5092,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/hesperidin/"
+    },
+    {
+      "slug": "hexaminolevulinato",
+      "name": "Hexaminolevulinato",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/hexaminolevulinato/"
     },
     {
       "slug": "hexetidine",
@@ -3904,6 +5174,16 @@
       "url": "/drugs/ibuprofen/"
     },
     {
+      "slug": "ibuprofeno",
+      "name": "Ibuprofeno",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ibuprofeno/"
+    },
+    {
       "slug": "icatibant",
       "name": "Icatibant",
       "evidence_level": "L5",
@@ -3934,6 +5214,16 @@
       "url": "/drugs/idelalisib/"
     },
     {
+      "slug": "idoxuridina",
+      "name": "Idoxuridina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/idoxuridina/"
+    },
+    {
       "slug": "idoxuridine",
       "name": "Idoxuridine",
       "evidence_level": "L5",
@@ -3942,6 +5232,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/idoxuridine/"
+    },
+    {
+      "slug": "ifosfamida",
+      "name": "Ifosfamida",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ifosfamida/"
     },
     {
       "slug": "iloprost",
@@ -3994,6 +5294,16 @@
       "url": "/drugs/imipenem/"
     },
     {
+      "slug": "imipramina",
+      "name": "Imipramina",
+      "evidence_level": "L3",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/imipramina/"
+    },
+    {
       "slug": "imipramine",
       "name": "Imipramine",
       "evidence_level": "L3",
@@ -4042,6 +5352,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/indinavir/"
+    },
+    {
+      "slug": "indometacina",
+      "name": "Indometacina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/indometacina/"
     },
     {
       "slug": "indomethacin",
@@ -4124,6 +5444,46 @@
       "url": "/drugs/insulin-lispro/"
     },
     {
+      "slug": "insulina-detemir",
+      "name": "Insulina Detemir",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/insulina-detemir/"
+    },
+    {
+      "slug": "insulina-glargina",
+      "name": "Insulina Glargina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/insulina-glargina/"
+    },
+    {
+      "slug": "insulina-glulisina",
+      "name": "Insulina Glulisina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/insulina-glulisina/"
+    },
+    {
+      "slug": "insulina-lispro",
+      "name": "Insulina Lispro",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/insulina-lispro/"
+    },
+    {
       "slug": "interferon-alfa-2b",
       "name": "Interferon Alfa-2B",
       "evidence_level": "L5",
@@ -4174,6 +5534,16 @@
       "url": "/drugs/iohexol/"
     },
     {
+      "slug": "iopromida",
+      "name": "Iopromida",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/iopromida/"
+    },
+    {
       "slug": "ioversol",
       "name": "Ioversol",
       "evidence_level": "L5",
@@ -4214,6 +5584,16 @@
       "url": "/drugs/irinotecan/"
     },
     {
+      "slug": "isoflurano",
+      "name": "Isoflurano",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/isoflurano/"
+    },
+    {
       "slug": "isoniazid",
       "name": "Isoniazid",
       "evidence_level": "L5",
@@ -4222,6 +5602,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/isoniazid/"
+    },
+    {
+      "slug": "isoprenalina",
+      "name": "Isoprenalina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/isoprenalina/"
     },
     {
       "slug": "isoprenaline",
@@ -4254,6 +5644,26 @@
       "url": "/drugs/isotretinoin/"
     },
     {
+      "slug": "isotretinoína",
+      "name": "Isotretinoína",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/isotretinoína/"
+    },
+    {
+      "slug": "itoprida",
+      "name": "Itoprida",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/itoprida/"
+    },
+    {
       "slug": "itopride",
       "name": "Itopride",
       "evidence_level": "L5",
@@ -4262,6 +5672,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/itopride/"
+    },
+    {
+      "slug": "itraconazol",
+      "name": "Itraconazol",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/itraconazol/"
     },
     {
       "slug": "itraconazole",
@@ -4274,6 +5694,16 @@
       "url": "/drugs/itraconazole/"
     },
     {
+      "slug": "ivabradina",
+      "name": "Ivabradina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ivabradina/"
+    },
+    {
       "slug": "ivermectin",
       "name": "Ivermectin",
       "evidence_level": "L5",
@@ -4284,6 +5714,16 @@
       "url": "/drugs/ivermectin/"
     },
     {
+      "slug": "ivermectina",
+      "name": "Ivermectina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ivermectina/"
+    },
+    {
       "slug": "ivosidenib",
       "name": "Ivosidenib",
       "evidence_level": "L5",
@@ -4292,6 +5732,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ivosidenib/"
+    },
+    {
+      "slug": "ketamina",
+      "name": "Ketamina",
+      "evidence_level": "L2",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ketamina/"
     },
     {
       "slug": "ketoconazole",
@@ -4334,6 +5784,16 @@
       "url": "/drugs/labetalol/"
     },
     {
+      "slug": "lacosamida",
+      "name": "Lacosamida",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lacosamida/"
+    },
+    {
       "slug": "lactic-acid",
       "name": "Lactic Acid",
       "evidence_level": "L5",
@@ -4354,6 +5814,16 @@
       "url": "/drugs/lactulose/"
     },
     {
+      "slug": "lamivudina",
+      "name": "Lamivudina",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lamivudina/"
+    },
+    {
       "slug": "lamivudine",
       "name": "Lamivudine",
       "evidence_level": "L5",
@@ -4362,6 +5832,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/lamivudine/"
+    },
+    {
+      "slug": "lamotrigina",
+      "name": "Lamotrigina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lamotrigina/"
     },
     {
       "slug": "lamotrigine",
@@ -4394,6 +5874,16 @@
       "url": "/drugs/landiolol/"
     },
     {
+      "slug": "lanreotida",
+      "name": "Lanreotida",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lanreotida/"
+    },
+    {
       "slug": "lanreotide",
       "name": "Lanreotide",
       "evidence_level": "L5",
@@ -4402,6 +5892,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/lanreotide/"
+    },
+    {
+      "slug": "lansoprazol",
+      "name": "Lansoprazol",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lansoprazol/"
     },
     {
       "slug": "lansoprazole",
@@ -4474,6 +5974,16 @@
       "url": "/drugs/ledipasvir/"
     },
     {
+      "slug": "leflunomida",
+      "name": "Leflunomida",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/leflunomida/"
+    },
+    {
       "slug": "leflunomide",
       "name": "Leflunomide",
       "evidence_level": "L5",
@@ -4482,6 +5992,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/leflunomide/"
+    },
+    {
+      "slug": "lenalidomida",
+      "name": "Lenalidomida",
+      "evidence_level": "L2",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lenalidomida/"
     },
     {
       "slug": "lenalidomide",
@@ -4524,6 +6044,16 @@
       "url": "/drugs/letermovir/"
     },
     {
+      "slug": "letrozol",
+      "name": "Letrozol",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/letrozol/"
+    },
+    {
       "slug": "levetiracetam",
       "name": "Levetiracetam",
       "evidence_level": "L5",
@@ -4534,6 +6064,26 @@
       "url": "/drugs/levetiracetam/"
     },
     {
+      "slug": "levobupivacaína",
+      "name": "Levobupivacaína",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/levobupivacaína/"
+    },
+    {
+      "slug": "levocabastina",
+      "name": "Levocabastina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/levocabastina/"
+    },
+    {
       "slug": "levocabastine",
       "name": "Levocabastine",
       "evidence_level": "L5",
@@ -4542,6 +6092,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/levocabastine/"
+    },
+    {
+      "slug": "levocetirizina",
+      "name": "Levocetirizina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/levocetirizina/"
     },
     {
       "slug": "levocetirizine",
@@ -4574,6 +6134,16 @@
       "url": "/drugs/levofloxacin/"
     },
     {
+      "slug": "levofloxacino",
+      "name": "Levofloxacino",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/levofloxacino/"
+    },
+    {
       "slug": "levonorgestrel",
       "name": "Levonorgestrel",
       "evidence_level": "L2",
@@ -4602,6 +6172,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/lidocaine/"
+    },
+    {
+      "slug": "lidocaína",
+      "name": "Lidocaína",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lidocaína/"
+    },
+    {
+      "slug": "linaclotida",
+      "name": "Linaclotida",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/linaclotida/"
     },
     {
       "slug": "linaclotide",
@@ -4664,6 +6254,16 @@
       "url": "/drugs/lisinopril/"
     },
     {
+      "slug": "lomitapida",
+      "name": "Lomitapida",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lomitapida/"
+    },
+    {
       "slug": "lomitapide",
       "name": "Lomitapide",
       "evidence_level": "L5",
@@ -4672,6 +6272,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/lomitapide/"
+    },
+    {
+      "slug": "lomustina",
+      "name": "Lomustina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lomustina/"
     },
     {
       "slug": "lomustine",
@@ -4692,6 +6302,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/lonoctocog-alfa/"
+    },
+    {
+      "slug": "loperamida",
+      "name": "Loperamida",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/loperamida/"
     },
     {
       "slug": "loperamide",
@@ -4784,6 +6404,26 @@
       "url": "/drugs/lovastatin/"
     },
     {
+      "slug": "lovastatina",
+      "name": "Lovastatina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lovastatina/"
+    },
+    {
+      "slug": "loxapina",
+      "name": "Loxapina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/loxapina/"
+    },
+    {
       "slug": "loxapine",
       "name": "Loxapine",
       "evidence_level": "L5",
@@ -4844,6 +6484,16 @@
       "url": "/drugs/maraviroc/"
     },
     {
+      "slug": "mebendazol",
+      "name": "Mebendazol",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mebendazol/"
+    },
+    {
       "slug": "mebendazole",
       "name": "Mebendazole",
       "evidence_level": "L5",
@@ -4884,6 +6534,16 @@
       "url": "/drugs/medazepam/"
     },
     {
+      "slug": "medroxiprogesterona",
+      "name": "Medroxiprogesterona",
+      "evidence_level": "L3",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/medroxiprogesterona/"
+    },
+    {
       "slug": "medroxyprogesterone-acetate",
       "name": "Medroxyprogesterone Acetate",
       "evidence_level": "L3",
@@ -4902,6 +6562,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/mefenamic-acid/"
+    },
+    {
+      "slug": "megestrol",
+      "name": "Megestrol",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/megestrol/"
     },
     {
       "slug": "megestrol-acetate",
@@ -4934,6 +6604,26 @@
       "url": "/drugs/melphalan/"
     },
     {
+      "slug": "memantina",
+      "name": "Memantina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/memantina/"
+    },
+    {
+      "slug": "mepivacaína",
+      "name": "Mepivacaína",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mepivacaína/"
+    },
+    {
       "slug": "mepolizumab",
       "name": "Mepolizumab",
       "evidence_level": "L5",
@@ -4954,6 +6644,16 @@
       "url": "/drugs/mepyramine/"
     },
     {
+      "slug": "mercaptopurina",
+      "name": "Mercaptopurina",
+      "evidence_level": "L3",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mercaptopurina/"
+    },
+    {
       "slug": "mercaptopurine",
       "name": "Mercaptopurine",
       "evidence_level": "L3",
@@ -4972,6 +6672,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/meropenem/"
+    },
+    {
+      "slug": "mesalazina",
+      "name": "Mesalazina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mesalazina/"
     },
     {
       "slug": "mesalazine",
@@ -5002,6 +6712,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/metformin/"
+    },
+    {
+      "slug": "metformina",
+      "name": "Metformina",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/metformina/"
     },
     {
       "slug": "methionine",
@@ -5064,6 +6784,16 @@
       "url": "/drugs/methylprednisolone/"
     },
     {
+      "slug": "metoclopramida",
+      "name": "Metoclopramida",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/metoclopramida/"
+    },
+    {
       "slug": "metoclopramide",
       "name": "Metoclopramide",
       "evidence_level": "L5",
@@ -5094,6 +6824,16 @@
       "url": "/drugs/metreleptin/"
     },
     {
+      "slug": "metronidazol",
+      "name": "Metronidazol",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/metronidazol/"
+    },
+    {
       "slug": "metronidazole",
       "name": "Metronidazole",
       "evidence_level": "L5",
@@ -5114,6 +6854,16 @@
       "url": "/drugs/metyrapone/"
     },
     {
+      "slug": "mexiletina",
+      "name": "Mexiletina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mexiletina/"
+    },
+    {
       "slug": "mianserin",
       "name": "Mianserin",
       "evidence_level": "L5",
@@ -5132,6 +6882,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/micafungin/"
+    },
+    {
+      "slug": "miconazol",
+      "name": "Miconazol",
+      "evidence_level": "L4",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/miconazol/"
     },
     {
       "slug": "miconazole",
@@ -5162,6 +6922,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/midecamycin/"
+    },
+    {
+      "slug": "midodrina",
+      "name": "Midodrina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/midodrina/"
     },
     {
       "slug": "midodrine",
@@ -5224,6 +6994,16 @@
       "url": "/drugs/minoxidil/"
     },
     {
+      "slug": "mirtazapina",
+      "name": "Mirtazapina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mirtazapina/"
+    },
+    {
       "slug": "mirtazapine",
       "name": "Mirtazapine",
       "evidence_level": "L5",
@@ -5254,6 +7034,16 @@
       "url": "/drugs/mitomycin/"
     },
     {
+      "slug": "mitoxantrona",
+      "name": "Mitoxantrona",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mitoxantrona/"
+    },
+    {
       "slug": "mitoxantrone",
       "name": "Mitoxantrone",
       "evidence_level": "L5",
@@ -5264,6 +7054,16 @@
       "url": "/drugs/mitoxantrone/"
     },
     {
+      "slug": "mizolastina",
+      "name": "Mizolastina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mizolastina/"
+    },
+    {
       "slug": "mizolastine",
       "name": "Mizolastine",
       "evidence_level": "L5",
@@ -5272,6 +7072,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/mizolastine/"
+    },
+    {
+      "slug": "moclobemida",
+      "name": "Moclobemida",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/moclobemida/"
     },
     {
       "slug": "moclobemide",
@@ -5302,6 +7112,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/mogamulizumab/"
+    },
+    {
+      "slug": "molsidomina",
+      "name": "Molsidomina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/molsidomina/"
+    },
+    {
+      "slug": "mometasona",
+      "name": "Mometasona",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mometasona/"
     },
     {
       "slug": "montelukast",
@@ -5342,6 +7172,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/moxifloxacin/"
+    },
+    {
+      "slug": "moxifloxacino",
+      "name": "Moxifloxacino",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/moxifloxacino/"
+    },
+    {
+      "slug": "moxonidina",
+      "name": "Moxonidina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/moxonidina/"
     },
     {
       "slug": "moxonidine",
@@ -5424,6 +7274,16 @@
       "url": "/drugs/naproxen/"
     },
     {
+      "slug": "naproxeno",
+      "name": "Naproxeno",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/naproxeno/"
+    },
+    {
       "slug": "naratriptan",
       "name": "Naratriptan",
       "evidence_level": "L5",
@@ -5474,6 +7334,16 @@
       "url": "/drugs/nefopam/"
     },
     {
+      "slug": "nelarabina",
+      "name": "Nelarabina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nelarabina/"
+    },
+    {
       "slug": "nelarabine",
       "name": "Nelarabine",
       "evidence_level": "L5",
@@ -5484,6 +7354,16 @@
       "url": "/drugs/nelarabine/"
     },
     {
+      "slug": "neostigmina",
+      "name": "Neostigmina",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/neostigmina/"
+    },
+    {
       "slug": "neostigmine",
       "name": "Neostigmine",
       "evidence_level": "L5",
@@ -5492,6 +7372,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/neostigmine/"
+    },
+    {
+      "slug": "nepafenaco",
+      "name": "Nepafenaco",
+      "evidence_level": "L1",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nepafenaco/"
     },
     {
       "slug": "neratinib",
@@ -5514,6 +7404,16 @@
       "url": "/drugs/netarsudil/"
     },
     {
+      "slug": "nevirapina",
+      "name": "Nevirapina",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nevirapina/"
+    },
+    {
       "slug": "nevirapine",
       "name": "Nevirapine",
       "evidence_level": "L4",
@@ -5532,6 +7432,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/nicardipine/"
+    },
+    {
+      "slug": "nicergolina",
+      "name": "Nicergolina",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nicergolina/"
     },
     {
       "slug": "niflumic-acid",
@@ -5614,6 +7524,26 @@
       "url": "/drugs/nitrendipine/"
     },
     {
+      "slug": "nitrofurantoína",
+      "name": "Nitrofurantoína",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nitrofurantoína/"
+    },
+    {
+      "slug": "nitroglicerina",
+      "name": "Nitroglicerina",
+      "evidence_level": "L3",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nitroglicerina/"
+    },
+    {
       "slug": "norelgestromin",
       "name": "Norelgestromin",
       "evidence_level": "L5",
@@ -5654,6 +7584,16 @@
       "url": "/drugs/norfloxacin/"
     },
     {
+      "slug": "norfloxacino",
+      "name": "Norfloxacino",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/norfloxacino/"
+    },
+    {
       "slug": "norgestimate",
       "name": "Norgestimate",
       "evidence_level": "L5",
@@ -5662,6 +7602,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/norgestimate/"
+    },
+    {
+      "slug": "nortriptilina",
+      "name": "Nortriptilina",
+      "evidence_level": "L2",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nortriptilina/"
     },
     {
       "slug": "nortriptyline",
@@ -5704,6 +7654,16 @@
       "url": "/drugs/ocrelizumab/"
     },
     {
+      "slug": "octreotida",
+      "name": "Octreotida",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/octreotida/"
+    },
+    {
       "slug": "octreotide",
       "name": "Octreotide",
       "evidence_level": "L5",
@@ -5732,6 +7692,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ofloxacin/"
+    },
+    {
+      "slug": "olanzapina",
+      "name": "Olanzapina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/olanzapina/"
     },
     {
       "slug": "olanzapine",
@@ -5774,6 +7744,16 @@
       "url": "/drugs/olodaterol/"
     },
     {
+      "slug": "olopatadina",
+      "name": "Olopatadina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/olopatadina/"
+    },
+    {
       "slug": "olopatadine",
       "name": "Olopatadine",
       "evidence_level": "L5",
@@ -5792,6 +7772,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/omalizumab/"
+    },
+    {
+      "slug": "omeprazol",
+      "name": "Omeprazol",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/omeprazol/"
     },
     {
       "slug": "omeprazole",
@@ -5842,6 +7832,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/oxaliplatin/"
+    },
+    {
+      "slug": "oxcarbazepina",
+      "name": "Oxcarbazepina",
+      "evidence_level": "L4",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/oxcarbazepina/"
     },
     {
       "slug": "oxcarbazepine",
@@ -5934,6 +7934,16 @@
       "url": "/drugs/palbociclib/"
     },
     {
+      "slug": "paliperidona",
+      "name": "Paliperidona",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/paliperidona/"
+    },
+    {
       "slug": "paliperidone",
       "name": "Paliperidone",
       "evidence_level": "L5",
@@ -5994,6 +8004,16 @@
       "url": "/drugs/panobinostat/"
     },
     {
+      "slug": "pantoprazol",
+      "name": "Pantoprazol",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pantoprazol/"
+    },
+    {
       "slug": "pantoprazole",
       "name": "Pantoprazole",
       "evidence_level": "L5",
@@ -6022,6 +8042,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/paromomycin/"
+    },
+    {
+      "slug": "paroxetina",
+      "name": "Paroxetina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/paroxetina/"
     },
     {
       "slug": "paroxetine",
@@ -6114,6 +8144,16 @@
       "url": "/drugs/penciclovir/"
     },
     {
+      "slug": "pentamidina",
+      "name": "Pentamidina",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pentamidina/"
+    },
+    {
       "slug": "pentamidine",
       "name": "Pentamidine",
       "evidence_level": "L5",
@@ -6162,6 +8202,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/perampanel/"
+    },
+    {
+      "slug": "periciazina",
+      "name": "Periciazina",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/periciazina/"
     },
     {
       "slug": "perindopril",
@@ -6254,6 +8304,16 @@
       "url": "/drugs/pibrentasvir/"
     },
     {
+      "slug": "pilocarpina",
+      "name": "Pilocarpina",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pilocarpina/"
+    },
+    {
       "slug": "pilocarpine",
       "name": "Pilocarpine",
       "evidence_level": "N/A",
@@ -6274,6 +8334,16 @@
       "url": "/drugs/pimecrolimus/"
     },
     {
+      "slug": "pimozida",
+      "name": "Pimozida",
+      "evidence_level": "L3",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pimozida/"
+    },
+    {
       "slug": "pimozide",
       "name": "Pimozide",
       "evidence_level": "L3",
@@ -6292,6 +8362,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/pinazepam/"
+    },
+    {
+      "slug": "pioglitazona",
+      "name": "Pioglitazona",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pioglitazona/"
     },
     {
       "slug": "pioglitazone",
@@ -6424,6 +8504,16 @@
       "url": "/drugs/povidone/"
     },
     {
+      "slug": "pramipexol",
+      "name": "Pramipexol",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pramipexol/"
+    },
+    {
       "slug": "pramipexole",
       "name": "Pramipexole",
       "evidence_level": "L4",
@@ -6464,6 +8554,16 @@
       "url": "/drugs/pravastatin/"
     },
     {
+      "slug": "pravastatina",
+      "name": "Pravastatina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pravastatina/"
+    },
+    {
       "slug": "prednicarbate",
       "name": "Prednicarbate",
       "evidence_level": "L5",
@@ -6474,6 +8574,26 @@
       "url": "/drugs/prednicarbate/"
     },
     {
+      "slug": "prednicarbato",
+      "name": "Prednicarbato",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/prednicarbato/"
+    },
+    {
+      "slug": "prednisolona",
+      "name": "Prednisolona",
+      "evidence_level": "L2",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/prednisolona/"
+    },
+    {
       "slug": "prednisolone",
       "name": "Prednisolone",
       "evidence_level": "L2",
@@ -6482,6 +8602,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/prednisolone/"
+    },
+    {
+      "slug": "prednisona",
+      "name": "Prednisona",
+      "evidence_level": "L3",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/prednisona/"
     },
     {
       "slug": "prednisone",
@@ -6504,6 +8634,16 @@
       "url": "/drugs/pregabalin/"
     },
     {
+      "slug": "pregabalina",
+      "name": "Pregabalina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pregabalina/"
+    },
+    {
       "slug": "pridinol",
       "name": "Pridinol",
       "evidence_level": "L5",
@@ -6524,6 +8664,16 @@
       "url": "/drugs/prilocaine/"
     },
     {
+      "slug": "prilocaína",
+      "name": "Prilocaína",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/prilocaína/"
+    },
+    {
       "slug": "primidone",
       "name": "Primidone",
       "evidence_level": "L5",
@@ -6534,6 +8684,16 @@
       "url": "/drugs/primidone/"
     },
     {
+      "slug": "procainamida",
+      "name": "Procainamida",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/procainamida/"
+    },
+    {
       "slug": "procaine",
       "name": "Procaine",
       "evidence_level": "L4",
@@ -6542,6 +8702,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/procaine/"
+    },
+    {
+      "slug": "procarbazina",
+      "name": "Procarbazina",
+      "evidence_level": "L3",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/procarbazina/"
     },
     {
       "slug": "procarbazine",
@@ -6564,6 +8734,16 @@
       "url": "/drugs/procyclidine/"
     },
     {
+      "slug": "progesterona",
+      "name": "Progesterona",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/progesterona/"
+    },
+    {
       "slug": "progesterone",
       "name": "Progesterone",
       "evidence_level": "L4",
@@ -6572,6 +8752,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/progesterone/"
+    },
+    {
+      "slug": "propafenona",
+      "name": "Propafenona",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/propafenona/"
     },
     {
       "slug": "propafenone",
@@ -6604,6 +8794,16 @@
       "url": "/drugs/propranolol/"
     },
     {
+      "slug": "prucaloprida",
+      "name": "Prucaloprida",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/prucaloprida/"
+    },
+    {
       "slug": "prucalopride",
       "name": "Prucalopride",
       "evidence_level": "L5",
@@ -6634,6 +8834,16 @@
       "url": "/drugs/pyridostigmine/"
     },
     {
+      "slug": "quetiapina",
+      "name": "Quetiapina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/quetiapina/"
+    },
+    {
       "slug": "quetiapine",
       "name": "Quetiapine",
       "evidence_level": "L5",
@@ -6654,6 +8864,16 @@
       "url": "/drugs/quinapril/"
     },
     {
+      "slug": "rabeprazol",
+      "name": "Rabeprazol",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rabeprazol/"
+    },
+    {
       "slug": "rabeprazole",
       "name": "Rabeprazole",
       "evidence_level": "N/A",
@@ -6672,6 +8892,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/raloxifene/"
+    },
+    {
+      "slug": "raloxifeno",
+      "name": "Raloxifeno",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/raloxifeno/"
     },
     {
       "slug": "raltegravir",
@@ -6724,6 +8954,16 @@
       "url": "/drugs/ranibizumab/"
     },
     {
+      "slug": "ranitidina",
+      "name": "Ranitidina",
+      "evidence_level": "L3",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ranitidina/"
+    },
+    {
       "slug": "ranitidine",
       "name": "Ranitidine",
       "evidence_level": "L5",
@@ -6732,6 +8972,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ranitidine/"
+    },
+    {
+      "slug": "ranolazina",
+      "name": "Ranolazina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ranolazina/"
+    },
+    {
+      "slug": "rasagilina",
+      "name": "Rasagilina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rasagilina/"
     },
     {
       "slug": "rasagiline",
@@ -6762,6 +9022,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ravulizumab/"
+    },
+    {
+      "slug": "reboxetina",
+      "name": "Reboxetina",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/reboxetina/"
     },
     {
       "slug": "reboxetine",
@@ -6864,6 +9134,16 @@
       "url": "/drugs/ribavirin/"
     },
     {
+      "slug": "ribavirina",
+      "name": "Ribavirina",
+      "evidence_level": "L2",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ribavirina/"
+    },
+    {
       "slug": "ribociclib",
       "name": "Ribociclib",
       "evidence_level": "L4",
@@ -6902,6 +9182,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/rifaximin/"
+    },
+    {
+      "slug": "rilpivirina",
+      "name": "Rilpivirina",
+      "evidence_level": "L4",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rilpivirina/"
     },
     {
       "slug": "rilpivirine",
@@ -6954,6 +9244,16 @@
       "url": "/drugs/risdiplam/"
     },
     {
+      "slug": "risperidona",
+      "name": "Risperidona",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/risperidona/"
+    },
+    {
       "slug": "risperidone",
       "name": "Risperidone",
       "evidence_level": "L5",
@@ -6982,6 +9282,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/rivaroxaban/"
+    },
+    {
+      "slug": "rivastigmina",
+      "name": "Rivastigmina",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rivastigmina/"
     },
     {
       "slug": "rivastigmine",
@@ -7014,6 +9324,16 @@
       "url": "/drugs/romiplostim/"
     },
     {
+      "slug": "ropinirol",
+      "name": "Ropinirol",
+      "evidence_level": "L2",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ropinirol/"
+    },
+    {
       "slug": "ropinirole",
       "name": "Ropinirole",
       "evidence_level": "L3",
@@ -7024,6 +9344,16 @@
       "url": "/drugs/ropinirole/"
     },
     {
+      "slug": "ropivacaína",
+      "name": "Ropivacaína",
+      "evidence_level": "L3",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ropivacaína/"
+    },
+    {
       "slug": "rosuvastatin",
       "name": "Rosuvastatin",
       "evidence_level": "L5",
@@ -7032,6 +9362,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/rosuvastatin/"
+    },
+    {
+      "slug": "rosuvastatina",
+      "name": "Rosuvastatina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rosuvastatina/"
+    },
+    {
+      "slug": "rotigotina",
+      "name": "Rotigotina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rotigotina/"
     },
     {
       "slug": "rotigotine",
@@ -7062,6 +9412,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/roxithromycin/"
+    },
+    {
+      "slug": "rufinamida",
+      "name": "Rufinamida",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rufinamida/"
     },
     {
       "slug": "rufinamide",
@@ -7102,6 +9462,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/sacubitril/"
+    },
+    {
+      "slug": "safinamida",
+      "name": "Safinamida",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/safinamida/"
     },
     {
       "slug": "safinamide",
@@ -7164,6 +9534,16 @@
       "url": "/drugs/saquinavir/"
     },
     {
+      "slug": "secnidazol",
+      "name": "Secnidazol",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/secnidazol/"
+    },
+    {
       "slug": "secnidazole",
       "name": "Secnidazole",
       "evidence_level": "L5",
@@ -7172,6 +9552,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/secnidazole/"
+    },
+    {
+      "slug": "selegilina",
+      "name": "Selegilina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/selegilina/"
     },
     {
       "slug": "selegiline",
@@ -7224,6 +9614,16 @@
       "url": "/drugs/sertaconazole/"
     },
     {
+      "slug": "sertralina",
+      "name": "Sertralina",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sertralina/"
+    },
+    {
       "slug": "sertraline",
       "name": "Sertraline",
       "evidence_level": "L5",
@@ -7232,6 +9632,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/sertraline/"
+    },
+    {
+      "slug": "sevoflurano",
+      "name": "Sevoflurano",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sevoflurano/"
     },
     {
       "slug": "silibinin",
@@ -7252,6 +9662,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/silodosin/"
+    },
+    {
+      "slug": "silodosina",
+      "name": "Silodosina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/silodosina/"
     },
     {
       "slug": "siltuximab",
@@ -7394,6 +9814,16 @@
       "url": "/drugs/sulbactam/"
     },
     {
+      "slug": "sulfadiazina",
+      "name": "Sulfadiazina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sulfadiazina/"
+    },
+    {
       "slug": "sulfadiazine",
       "name": "Sulfadiazine",
       "evidence_level": "L5",
@@ -7414,6 +9844,16 @@
       "url": "/drugs/sulfamethoxazole/"
     },
     {
+      "slug": "sulfanilamida",
+      "name": "Sulfanilamida",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sulfanilamida/"
+    },
+    {
       "slug": "sulfanilamide",
       "name": "Sulfanilamide",
       "evidence_level": "L5",
@@ -7424,6 +9864,16 @@
       "url": "/drugs/sulfanilamide/"
     },
     {
+      "slug": "sulfasalazina",
+      "name": "Sulfasalazina",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sulfasalazina/"
+    },
+    {
       "slug": "sulfasalazine",
       "name": "Sulfasalazine",
       "evidence_level": "L5",
@@ -7432,6 +9882,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/sulfasalazine/"
+    },
+    {
+      "slug": "sulodexida",
+      "name": "Sulodexida",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sulodexida/"
+    },
+    {
+      "slug": "sulpirida",
+      "name": "Sulpirida",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sulpirida/"
     },
     {
       "slug": "sulpiride",
@@ -7524,6 +9994,16 @@
       "url": "/drugs/tamoxifen/"
     },
     {
+      "slug": "tamoxifeno",
+      "name": "Tamoxifeno",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tamoxifeno/"
+    },
+    {
       "slug": "tamsulosin",
       "name": "Tamsulosin",
       "evidence_level": "L5",
@@ -7562,6 +10042,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tazarotene/"
+    },
+    {
+      "slug": "tazaroteno",
+      "name": "Tazaroteno",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tazaroteno/"
     },
     {
       "slug": "tazobactam",
@@ -7614,6 +10104,16 @@
       "url": "/drugs/temoporfin/"
     },
     {
+      "slug": "temozolomida",
+      "name": "Temozolomida",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/temozolomida/"
+    },
+    {
       "slug": "temozolomide",
       "name": "Temozolomide",
       "evidence_level": "L5",
@@ -7652,6 +10152,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tenofovir/"
+    },
+    {
+      "slug": "tenofovir-alafenamida",
+      "name": "Tenofovir Alafenamida",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tenofovir-alafenamida/"
     },
     {
       "slug": "tenofovir-alafenamide",
@@ -7694,6 +10204,16 @@
       "url": "/drugs/terazosin/"
     },
     {
+      "slug": "terbutalina",
+      "name": "Terbutalina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/terbutalina/"
+    },
+    {
       "slug": "terbutaline",
       "name": "Terbutaline",
       "evidence_level": "L5",
@@ -7704,6 +10224,16 @@
       "url": "/drugs/terbutaline/"
     },
     {
+      "slug": "teriflunomida",
+      "name": "Teriflunomida",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/teriflunomida/"
+    },
+    {
       "slug": "teriflunomide",
       "name": "Teriflunomide",
       "evidence_level": "N/A",
@@ -7712,6 +10242,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/teriflunomide/"
+    },
+    {
+      "slug": "teriparatida",
+      "name": "Teriparatida",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/teriparatida/"
     },
     {
       "slug": "teriparatide",
@@ -7734,6 +10274,16 @@
       "url": "/drugs/terlipressin/"
     },
     {
+      "slug": "tetrabenazina",
+      "name": "Tetrabenazina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tetrabenazina/"
+    },
+    {
       "slug": "tetrabenazine",
       "name": "Tetrabenazine",
       "evidence_level": "L5",
@@ -7752,6 +10302,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tetracaine/"
+    },
+    {
+      "slug": "tetracaína",
+      "name": "Tetracaína",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tetracaína/"
     },
     {
       "slug": "tetracycline",
@@ -7814,6 +10374,16 @@
       "url": "/drugs/thiopental/"
     },
     {
+      "slug": "tiagabina",
+      "name": "Tiagabina",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tiagabina/"
+    },
+    {
       "slug": "tiagabine",
       "name": "Tiagabine",
       "evidence_level": "N/A",
@@ -7822,6 +10392,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tiagabine/"
+    },
+    {
+      "slug": "tiaprida",
+      "name": "Tiaprida",
+      "evidence_level": "L3",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tiaprida/"
     },
     {
       "slug": "ticagrelor",
@@ -7842,6 +10422,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tildrakizumab/"
+    },
+    {
+      "slug": "tinidazol",
+      "name": "Tinidazol",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tinidazol/"
     },
     {
       "slug": "tinidazole",
@@ -7894,6 +10484,26 @@
       "url": "/drugs/tivozanib/"
     },
     {
+      "slug": "tizanidina",
+      "name": "Tizanidina",
+      "evidence_level": "L1",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tizanidina/"
+    },
+    {
+      "slug": "tobramicina",
+      "name": "Tobramicina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tobramicina/"
+    },
+    {
       "slug": "tobramycin",
       "name": "Tobramycin",
       "evidence_level": "L4",
@@ -7924,6 +10534,16 @@
       "url": "/drugs/tocofersolan/"
     },
     {
+      "slug": "tolcapona",
+      "name": "Tolcapona",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tolcapona/"
+    },
+    {
       "slug": "tolcapone",
       "name": "Tolcapone",
       "evidence_level": "L5",
@@ -7952,6 +10572,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/topiramate/"
+    },
+    {
+      "slug": "topiramato",
+      "name": "Topiramato",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/topiramato/"
     },
     {
       "slug": "topotecan",
@@ -7992,6 +10622,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tramadol/"
+    },
+    {
+      "slug": "tramazolina",
+      "name": "Tramazolina",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tramazolina/"
     },
     {
       "slug": "tramazoline",
@@ -8084,6 +10724,16 @@
       "url": "/drugs/travoprost/"
     },
     {
+      "slug": "trazodona",
+      "name": "Trazodona",
+      "evidence_level": "L3",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/trazodona/"
+    },
+    {
       "slug": "trazodone",
       "name": "Trazodone",
       "evidence_level": "L3",
@@ -8122,6 +10772,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tretinoin/"
+    },
+    {
+      "slug": "tretinoína",
+      "name": "Tretinoína",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tretinoína/"
     },
     {
       "slug": "triamcinolone",
@@ -8174,6 +10834,16 @@
       "url": "/drugs/triflusal/"
     },
     {
+      "slug": "trimebutina",
+      "name": "Trimebutina",
+      "evidence_level": "L2",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/trimebutina/"
+    },
+    {
       "slug": "trimethoprim",
       "name": "Trimethoprim",
       "evidence_level": "L5",
@@ -8182,6 +10852,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/trimethoprim/"
+    },
+    {
+      "slug": "trimetoprima",
+      "name": "Trimetoprima",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/trimetoprima/"
     },
     {
       "slug": "tripelennamine",
@@ -8202,6 +10882,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/triprolidine/"
+    },
+    {
+      "slug": "triptorelina",
+      "name": "Triptorelina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/triptorelina/"
+    },
+    {
+      "slug": "tropicamida",
+      "name": "Tropicamida",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tropicamida/"
     },
     {
       "slug": "tropicamide",
@@ -8284,6 +10984,16 @@
       "url": "/drugs/valsartan/"
     },
     {
+      "slug": "vancomicina",
+      "name": "Vancomicina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vancomicina/"
+    },
+    {
       "slug": "vancomycin",
       "name": "Vancomycin",
       "evidence_level": "L5",
@@ -8302,6 +11012,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/vandetanib/"
+    },
+    {
+      "slug": "vareniclina",
+      "name": "Vareniclina",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vareniclina/"
     },
     {
       "slug": "velpatasvir",
@@ -8374,6 +11094,26 @@
       "url": "/drugs/vildagliptin/"
     },
     {
+      "slug": "vildagliptina",
+      "name": "Vildagliptina",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vildagliptina/"
+    },
+    {
+      "slug": "vinblastina",
+      "name": "Vinblastina",
+      "evidence_level": "L3",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vinblastina/"
+    },
+    {
       "slug": "vinblastine",
       "name": "Vinblastine",
       "evidence_level": "L4",
@@ -8382,6 +11122,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/vinblastine/"
+    },
+    {
+      "slug": "vinburnina",
+      "name": "Vinburnina",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vinburnina/"
     },
     {
       "slug": "vincamine",
@@ -8394,6 +11144,16 @@
       "url": "/drugs/vincamine/"
     },
     {
+      "slug": "vincristina",
+      "name": "Vincristina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vincristina/"
+    },
+    {
       "slug": "vincristine",
       "name": "Vincristine",
       "evidence_level": "L5",
@@ -8402,6 +11162,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/vincristine/"
+    },
+    {
+      "slug": "vindesina",
+      "name": "Vindesina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vindesina/"
     },
     {
       "slug": "vindesine",
@@ -8414,6 +11184,16 @@
       "url": "/drugs/vindesine/"
     },
     {
+      "slug": "vinorelbina",
+      "name": "Vinorelbina",
+      "evidence_level": "L4",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vinorelbina/"
+    },
+    {
       "slug": "vinorelbine",
       "name": "Vinorelbine",
       "evidence_level": "L2",
@@ -8422,6 +11202,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/vinorelbine/"
+    },
+    {
+      "slug": "vinpocetina",
+      "name": "Vinpocetina",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vinpocetina/"
     },
     {
       "slug": "vinpocetine",
@@ -8472,6 +11262,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/volanesorsen/"
+    },
+    {
+      "slug": "vortioxetina",
+      "name": "Vortioxetina",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vortioxetina/"
     },
     {
       "slug": "vortioxetine",
@@ -8544,6 +11344,26 @@
       "url": "/drugs/zanubrutinib/"
     },
     {
+      "slug": "ziconotida",
+      "name": "Ziconotida",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ziconotida/"
+    },
+    {
+      "slug": "zidovudina",
+      "name": "Zidovudina",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/zidovudina/"
+    },
+    {
       "slug": "zidovudine",
       "name": "Zidovudine",
       "evidence_level": "L5",
@@ -8552,6 +11372,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/zidovudine/"
+    },
+    {
+      "slug": "ziprasidona",
+      "name": "Ziprasidona",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ziprasidona/"
     },
     {
       "slug": "ziprasidone",
@@ -8582,6 +11412,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/zolpidem/"
+    },
+    {
+      "slug": "zonisamida",
+      "name": "Zonisamida",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/zonisamida/"
     },
     {
       "slug": "zuclopenthixol",

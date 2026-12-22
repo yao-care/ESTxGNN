@@ -1,0 +1,31 @@
+{
+  "resourceType": "MedicationKnowledge",
+  "id": "db13793",
+  "status": "active",
+  "code": {
+    "coding": [
+      {
+        "system": "https://estxgnn.yao.care/drugs",
+        "code": "db13793",
+        "display": "VINBURNINA"
+      }
+    ]
+  },
+  "intendedJurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "ES",
+          "display": "Spain"
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "https://estxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}
