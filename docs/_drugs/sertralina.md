@@ -9,6 +9,7 @@ drugbank_id: DB01104
 monitor_inn: "Sertraline"
 predicted_indications: ["schizoid personality disorder", "paranoid personality disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "benign paroxysmal torticollis of infancy", "dependent personality disorder", "narcissistic personality disorder"]
 last_modified_at: 2026-12-23
+description: "Sertralina: nueva indicación predicha, Trastorno esquizoide de la personalidad (schizoid personality disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
 # Sertralina
@@ -33,13 +34,50 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **7**
 
 </div>
 
-我剛才的回覆被安全分類器中斷，後面的部分沒有送出。這不是工具或 API 錯誤。我不會重新產生或改寫那份內容，因此這次無法交付完整報告，已顯示的部分也請視為未完成、不要直接發布。
-
-我仍可協助不涉及重寫該內容的工作，例如整理報告流程的檢查清單，像是欄位是否齊全、資料缺口是否已標記、連結格式是否正確。發布前的內容審閱，建議交由具藥學或臨床背景的人員處理。
-## Sertralina: Schizoid personality disorder
+## Sertralina: Trastorno esquizoide de la personalidad (schizoid personality disorder)
 {: .text-alpha }
 
+## Resumen en Una Frase
+
+La sertralina es un inhibidor selectivo de la recaptación de serotonina (ISRS) comercializado en España.
+El modelo TxGNN predice que podría ser eficaz para el **trastorno esquizoide de la personalidad (schizoid personality disorder)**.
+Entre los datos recopilados **no hay ensayos clínicos ni publicaciones que estudien directamente este trastorno**, por lo que la predicción se apoya solo en el modelo.
+
+## Resumen Rápido
+
+| Item | Contenido |
+|------|------|
+| Indicación Original | No consta en los datos locales |
+| Nueva Indicación Predicha | Trastorno esquizoide de la personalidad (schizoid personality disorder) |
+| Puntaje de Predicción TxGNN | 0.9993 |
+| Nivel de Evidencia | L5 (solo predicción del modelo) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 16; revocadas o suspendidas: 4) |
+| Número de Autorizaciones | al menos 20 |
+| Decisión Recomendada | Hold |
+
+## ¿Por qué es Razonable esta Predicción?
+
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Sertralina (traducción no oficial): «La sertralina potencia la actividad serotoninérgica en el sistema nervioso central mediante la inhibición de la recaptación neuronal de serotonina (5-HT).» Texto original en inglés: "Sertraline potentiates serotonergic activity in the central nervous system through inhibition of neuronal reuptake of serotonin (5-HT)." ([DailyMed: sertraline hydrochloride prescribing information, Accord Healthcare, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=205ecf52-8138-44a7-ad9a-b3aa7f4fa11a), versión del 2026-12-07; consultado el 2026-12-22). Según la información farmacológica conocida, la sertralina es un ISRS: aumenta la disponibilidad de serotonina en las sinapsis.
+
+La serotonina participa en la regulación del ánimo, la ansiedad y la impulsividad, lo que da una relación general con los trastornos psiquiátricos. Sin embargo, el trastorno esquizoide de la personalidad se caracteriza sobre todo por el desapego social y una expresión emocional restringida. Los datos disponibles no muestran que actuar sobre la serotonina modifique esos rasgos.
+
+Por tanto, la plausibilidad mecanística es débil y debe considerarse una hipótesis. Además, el modelo asigna la misma puntuación redondeada a los trastornos paranoide, esquizotípico e histriónico de la personalidad. Esto indica que la puntuación no distingue entre ellos.
+
+## Evidencia de Ensayos Clínicos
+
+Actualmente no hay ensayos clínicos relacionados registrados.
+
+## Evidencia de Literatura
+
+La única publicación recuperada **no estudia el trastorno esquizoide de la personalidad**, sino el trastorno por atracón. No sirve como prueba de eficacia para la indicación predicha.
+
+| PMID | Año | Tipo | Revista | Hallazgos Principales |
+|------|-----|------|------|---------|
+| [19794312](https://pubmed.ncbi.nlm.nih.gov/19794312/) | 2009 | Ensayo aleatorizado (en otra enfermedad) | International Clinical Psychopharmacology | 30 pacientes con trastorno por atracón, repartidos en tres grupos de tratamiento durante 6 meses. Uno de ellos combinó dieta, terapia cognitivo-conductual y sertralina. El resumen disponible está incompleto y no informa resultados sobre el trastorno esquizoide. |
+
 ## Información de Mercado en España
+
+Constan al menos 20 autorizaciones y la lista puede ser parcial. De las 20 recogidas, 16 están vigentes y 4 anuladas. Se muestran cinco de las vigentes:
 
 <!-- licenses:begin -->
 
@@ -69,6 +107,36 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **7**
 Se muestran las 20 autorizaciones con este principio activo recogidas en los datos de CIMA (AEMPS) para este informe; primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 
 <!-- licenses:end -->
+
+## Consideraciones de Seguridad
+
+Consultar el prospecto para información de seguridad.
+
+## Conclusión y Próximos Pasos
+
+**Decisión: Hold**
+
+**Justificación:**
+La predicción no cuenta con ensayos clínicos ni literatura que estudien directamente el trastorno esquizoide de la personalidad. La puntuación alta del modelo no basta por sí sola para avanzar.
+
+**Para avanzar se necesita:**
+- Descargar y analizar el prospecto de la AEMPS para conocer advertencias y contraindicaciones. Sin ello no puede hacerse el cribado de seguridad.
+- Obtener datos detallados del mecanismo de acción (por ejemplo, de DrugBank).
+- Hacer una búsqueda bibliográfica específica sobre sertralina o ISRS en el trastorno esquizoide de la personalidad.
+- Valorar con especialistas en psiquiatría si existe un síntoma objetivo concreto y medible que justifique un estudio exploratorio.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: sertraline hydrochloride prescribing information, Accord Healthcare, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=205ecf52-8138-44a7-ad9a-b3aa7f4fa11a) |
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: sertraline hydrochloride prescribing information, Accord Healthcare, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=205ecf52-8138-44a7-ad9a-b3aa7f4fa11a) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

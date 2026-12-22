@@ -3,7 +3,7 @@ layout: default
 title: Evidencia moderada (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "98 medicamentos con nivel de evidencia L3–L4 en este sitio (España), p. ej. Abatacept, Acitretin, Alprazolam, con la nueva indicación principal predicha, los autorizaciones de la AEMPS (CIMA) y las revisiones de cada uno."
+description: "99 medicamentos con nivel de evidencia L3–L4 en este sitio (España), p. ej. Abatacept, Acitretin, Alprazolam, con la nueva indicación principal predicha, los autorizaciones de la AEMPS (CIMA) y las revisiones de cada uno."
 ---
 
 # Evidencia moderada (L3-L4)

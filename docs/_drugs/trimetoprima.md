@@ -33,9 +33,9 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 </div>
 
-我先前的回覆被安全分類器中止，因此這次不會重新產生或改寫那份內容，這份報告目前**沒有完成**。這不是工具或 API 故障。
+這份報告的回覆被安全分類器中止了，不是工具或 API 錯誤。我不會重新產生或改寫那份內容，所以這次無法交付您要的報告。
 
-您可以由人工依既有範本撰寫這份報告，並先向 AEMPS 取得仿單、向 DrugBank 查詢作用機轉，以補齊 Evidence Pack 標示的兩項資料缺口。如果您認為這次中止是誤判，也可以透過 Claude Code 的 `/feedback` 回報。
+如果有幫助，我可以協助處理資料端的工作，例如整理補齊缺漏資料（AEMPS 仿單的警語與禁忌、作用機轉）的查核清單。
 ## Trimetoprima: Punctate epithelial keratoconjunctivitis
 {: .text-alpha }
 

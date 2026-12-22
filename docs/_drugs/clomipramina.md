@@ -1,20 +1,21 @@
 ---
 layout: default
 title: Clomipramina
-parent: Solo predicción del modelo (L5)
+parent: Evidencia moderada (L3-L4)
 nav_order: 256
-evidence_level: L5
+evidence_level: L3
 indication_count: 8
 drugbank_id: DB01242
 monitor_inn: "Clomipramine"
 predicted_indications: ["anxiety disorder", "benign paroxysmal torticollis of infancy", "schizoid personality disorder", "paranoid personality disorder", "histrionic personality disorder (disease)", "schizotypal personality disorder", "agoraphobia", "attention deficit-hyperactivity disorder"]
 last_modified_at: 2026-12-23
+description: "Clomipramina: nueva indicación predicha, Trastorno de ansiedad (anxiety disorder) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 4 (comercializadas: 4)"
 ---
 
 # Clomipramina
 {: .fs-9 }
 
-Nivel de evidencia: **L5** | Indicaciones predichas: **8** 
+Nivel de evidencia: **L3** | Indicaciones predichas: **8** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -33,21 +34,68 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **8**
 
 </div>
 
-上一則回覆被安全分類器中止了，**這份報告沒有完成**，我也不會改寫或換個方式重新產出。已顯示的部分並不完整（缺文獻、安全性與結論等章節），請不要當成成品使用或發布。這是系統的攔截，不是工具或 API 故障。
-
-我可以協助不涉及重寫該報告的資料整理工作，這些缺口建議在人工審閱前先處理：
-
-- **仿單資料缺漏（阻斷級）**：尚未取得 AEMPS 仿單的警語與禁忌，需下載 PDF 解析。
-- **作用機轉欄位空白**：可向 DrugBank 查詢補齊。
-- **適應症文字空白**：4 張許可證的 `approved_indication_text` 都是空字串，建議檢查 AEMPS 擷取流程。
-- **交互作用查詢結果為 `not_found`**：這不代表沒有交互作用，應確認查詢是否正確比對到藥品名稱（本資料用的是西班牙文 INN「CLOMIPRAMINA」）。
-- **文獻分類未完成**：多筆文獻的 `study_type` 與 `tier` 仍是 `pending`。
-
-如需要，我可以把這些整理成給資料流程維護者的修正清單。
-## Clomipramina: Anxiety disorder
+## Clomipramina: Trastorno de ansiedad (anxiety disorder)
 {: .text-alpha }
 
+## Resumen en Una Frase
+
+Clomipramina es un antidepresivo tricíclico que inhibe de forma potente la recaptación de serotonina y se comercializa en España en varias presentaciones.
+El modelo TxGNN predice que podría ser útil en **Trastorno de ansiedad (anxiety disorder)**.
+Esta dirección cuenta con **8 ensayos clínicos** y **20 publicaciones**. Sin embargo, la mayoría de los ensayos estudian el trastorno obsesivo-compulsivo, no el trastorno de ansiedad en sentido amplio.
+
+## Resumen Rápido
+
+| Item | Contenido |
+|------|------|
+| Indicación Original | No consta en los datos locales |
+| Nueva Indicación Predicha | Trastorno de ansiedad (anxiety disorder) |
+| Puntaje de Predicción TxGNN | 0.9993 |
+| Nivel de Evidencia | L3 |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 4) |
+| Número de Autorizaciones | 4 (comercializadas: 4) |
+| Decisión Recomendada | Proceed with Guardrails |
+
+## ¿Por qué es Razonable esta Predicción?
+
+Los datos compilados para este informe no incluyen una descripción detallada del mecanismo de acción. Según la literatura, la clomipramina es un antidepresivo tricíclico que bloquea la recaptación de serotonina y puede influir también en la neurotransmisión dopaminérgica. Esta capacidad de bloquear la recaptación de serotonina se considera esencial para su efecto sobre los síntomas obsesivo-compulsivos.
+
+Los trastornos de ansiedad (pánico, agorafobia, fobia social) y el trastorno obsesivo-compulsivo comparten una base serotoninérgica. Por eso los inhibidores de la recaptación de serotonina se usan en ambos grupos. Las publicaciones recopiladas describen ensayos controlados de clomipramina en agorafobia, fobia social y trastorno de pánico. Una revisión clásica (1990) la sitúa como una opción bien establecida en el trastorno de pánico.
+
+Esta plausibilidad es mecanística y clínica. No equivale a una demostración de eficacia en el "trastorno de ansiedad" como entidad general. Las guías y revisiones sistemáticas recientes sobre ansiedad no aportan, en los resúmenes disponibles, resultados específicos de clomipramina.
+
+## Evidencia de Ensayos Clínicos
+
+Ningún ensayo registrado estudia directamente el trastorno de ansiedad general con clomipramina. Seis de ellos abordan el trastorno obsesivo-compulsivo, una condición relacionada, y uno el trastorno de pánico con otro fármaco.
+
+| Número de Ensayo | Fase | Estado | Inscripción | Hallazgos Principales |
+|---------|------|------|------|---------|
+| [NCT00074815](https://clinicaltrials.gov/study/NCT00074815) | Fase 3 | Completado | 124 | Terapia cognitivo-conductual añadida al tratamiento con inhibidores de la recaptación de serotonina en niños con TOC y respuesta parcial |
+| [NCT02374567](https://clinicaltrials.gov/study/NCT02374567) | Fase 3 | Terminado | 407 | Seguridad del tratamiento psicofarmacológico y reacciones adversas en pacientes gerontopsiquiátricos hospitalizados |
+| [NCT01404871](https://clinicaltrials.gov/study/NCT01404871) | No aplica | Completado | 26 | Predictores de respuesta en TOC; asignación aleatoria a clomipramina o escitalopram (duloxetina si hubo exposición previa) |
+| [NCT00466609](https://clinicaltrials.gov/study/NCT00466609) | Fase 4 | Completado | 54 | Estrategias de potenciación en TOC no respondedor: fluoxetina sola, con quetiapina o con clomipramina (doble ciego) |
+| [NCT00564564](https://clinicaltrials.gov/study/NCT00564564) | Fase 4 | Completado | 21 | Quetiapina frente a clomipramina como potenciación de un ISRS en TOC sin respuesta (abierto) |
+| [NCT00254735](https://clinicaltrials.gov/study/NCT00254735) | Fase 3 | Completado | 44 | Quetiapina o placebo añadidos a ISRS/clomipramina en TOC grave (estudio piloto) |
+| [NCT05737511](https://clinicaltrials.gov/study/NCT05737511) | Fase 4 | Aún sin reclutar | 80 | Hidroxizina frente al tratamiento habitual en trastorno de pánico (piloto abierto; no evalúa clomipramina) |
+| [NCT00004310](https://clinicaltrials.gov/study/NCT00004310) | Fase 2 | Desconocido | 76 | Clomipramina intravenosa frente a oral en TOC |
+
+## Evidencia de Literatura
+
+| PMID | Año | Tipo | Revista | Hallazgos Principales |
+|------|-----|------|------|---------|
+| [38014714](https://pubmed.ncbi.nlm.nih.gov/38014714/) | 2023 | Revisión sistemática (metaanálisis en red) | Cochrane Database Syst Rev | Comparación de tratamientos farmacológicos del trastorno de pánico en adultos |
+| [40788541](https://pubmed.ncbi.nlm.nih.gov/40788541/) | 2026 | Revisión sistemática (metaanálisis en red) | Eur Arch Psychiatry Clin Neurosci | Eficacia y aceptabilidad comparadas de fármacos ansiolíticos en trastornos de ansiedad |
+| [40946318](https://pubmed.ncbi.nlm.nih.gov/40946318/) | 2026 | Revisión sistemática | Psychother Psychosom | Opciones farmacológicas, psicoterapéuticas y de neuroestimulación en ansiedad resistente al tratamiento |
+| [35900217](https://pubmed.ncbi.nlm.nih.gov/35900217/) | 2023 | Guía clínica | World J Biol Psychiatry | Guías WFSBP sobre ansiedad, TOC y estrés postraumático (parte II: TOC y TEPT) |
+| [3282481](https://pubmed.ncbi.nlm.nih.gov/3282481/) | 1988 | ECA | Arch Gen Psychiatry | Ensayo doble ciego de 8 semanas controlado con placebo en 108 mujeres con agorafobia (hasta 300 mg/día) |
+| [6373161](https://pubmed.ncbi.nlm.nih.gov/6373161/) | 1984 | ECA | Curr Med Res Opin | Clomipramina frente a diazepam en agorafobia y fobia social en atención primaria; 12 semanas, doble ciego |
+| [22290995](https://pubmed.ncbi.nlm.nih.gov/22290995/) | 1993 | ECA | J Psychopharmacol | Efectos psicomotores y cognitivos de imipramina, clomipramina y un control activo en pánico/agorafobia (8 semanas) |
+| [2178909](https://pubmed.ncbi.nlm.nih.gov/2178909/) | 1990 | Revisión | Drugs | Propiedades farmacológicas y uso terapéutico de clomipramina en TOC y trastorno de pánico |
+| [9707160](https://pubmed.ncbi.nlm.nih.gov/9707160/) | 1998 | Revisión | J Clin Psychiatry | Eficacia diferencial en pánico de imipramina, clomipramina, paroxetina y benzodiazepinas |
+| [15625214](https://pubmed.ncbi.nlm.nih.gov/15625214/) | 2005 | ECA | Am J Psychiatry | Clomipramina, exposición con prevención de rituales y su combinación frente a placebo en TOC |
+
 ## Información de Mercado en España
+
+La clomipramina figura como comercializada, con 4 autorizaciones vigentes de principio activo único. Los datos compilados no incluyen el texto de indicación de estas autorizaciones.
 
 <!-- licenses:begin -->
 
@@ -62,6 +110,25 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+## Consideraciones de Seguridad
+
+No se dispone de advertencias, contraindicaciones ni interacciones registradas en los datos compilados. Consultar el prospecto para información de seguridad.
+
+La literatura recopilada menciona, como aspectos a vigilar, posibles efectos adversos digestivos, autonómicos, hepáticos y cardiacos, especialmente en niños y adolescentes. También recoge comunicaciones sobre ideación suicida con clomipramina.
+
+## Conclusión y Próximos Pasos
+
+**Decisión: Proceed with Guardrails**
+
+**Justificación:**
+Existen ECA antiguos de clomipramina en agorafobia, fobia social y pánico, además de revisiones sistemáticas recientes sobre trastornos de ansiedad. Esto respalda una plausibilidad clínica razonable (nivel L3). Sin embargo, ningún ensayo registrado evalúa el trastorno de ansiedad general con clomipramina, y falta la información de seguridad del prospecto.
+
+**Para avanzar se necesita:**
+- Revisar el prospecto de la AEMPS (advertencias, contraindicaciones e interacciones), que es un requisito previo
+- Datos del mecanismo de acción desde una fuente especializada, como DrugBank
+- Confirmar en las revisiones sistemáticas recientes qué resultados específicos hay para clomipramina frente a otros fármacos
+- Definir el subtipo de ansiedad objetivo (pánico, agorafobia, fobia social u otro) y diseñar un ensayo controlado en esa población
+- Plan de monitorización de seguridad, con atención al riesgo suicida y a los efectos cardiacos, sobre todo en niños, adolescentes y ancianos
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

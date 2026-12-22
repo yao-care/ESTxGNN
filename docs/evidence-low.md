@@ -3,7 +3,7 @@ layout: default
 title: Solo predicción del modelo (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "948 medicamentos con nivel de evidencia L5 en este sitio (España), p. ej. Ethinylestradiol, Methionine, Lamotrigina, con la nueva indicación principal predicha, los autorizaciones de la AEMPS (CIMA) y las revisiones de cada uno."
+description: "947 medicamentos con nivel de evidencia L5 en este sitio (España), p. ej. Ethinylestradiol, Methionine, Lamotrigina, con la nueva indicación principal predicha, los autorizaciones de la AEMPS (CIMA) y las revisiones de cada uno."
 ---
 
 # Solo predicción del modelo (L5)

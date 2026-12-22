@@ -704,12 +704,12 @@
   }
  },
  "medium": {
-  "count": 98,
+  "count": 99,
   "by_level": {
-   "L3": 43,
+   "L3": 44,
    "L4": 55
   },
-  "with_current": 95,
+  "with_current": 96,
   "none_current": 2,
   "without_data": 22,
   "with_reviews": 86,
@@ -801,6 +801,17 @@
     "r": 2,
     "rs": "Eliminado: descripción de la tabla anterior y número de autorizaciones; «Las otras dos son» → «Entre las…",
     "x": 0
+   },
+   {
+    "t": "Clomipramina",
+    "u": "/drugs/clomipramina/",
+    "l": "L3",
+    "i": "Trastorno de ansiedad",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Clonazepam",
@@ -1813,11 +1824,11 @@
   }
  },
  "low": {
-  "count": 948,
+  "count": 947,
   "by_level": {
-   "L5": 948
+   "L5": 947
   },
-  "with_current": 859,
+  "with_current": 858,
   "none_current": 88,
   "without_data": 232,
   "with_reviews": 798,
@@ -2310,7 +2321,7 @@
     "t": "Sertralina",
     "u": "/drugs/sertralina/",
     "l": "L5",
-    "i": "schizoid personality disorder",
+    "i": "Trastorno esquizoide de la personalidad",
     "lt": 0,
     "lv": 16,
     "r": 0,
@@ -6375,17 +6386,6 @@
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
-   },
-   {
-    "t": "Clomipramina",
-    "u": "/drugs/clomipramina/",
-    "l": "L5",
-    "i": "anxiety disorder",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Codeine",
