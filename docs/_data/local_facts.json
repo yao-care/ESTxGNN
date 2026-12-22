@@ -21,11 +21,11 @@
   "items_current": 3008
  },
  "reviews": {
-  "records": 1562,
+  "records": 1564,
   "pages": 938,
   "public_pages_with_records": 938,
   "by_action": {
-   "correct": 575,
+   "correct": 577,
    "mechanism": 987
   }
  },
@@ -285,6 +285,18 @@
  },
  "recent_reviews": [
   {
+   "t": "Quetiapina",
+   "u": "/drugs/quetiapina/",
+   "s": "刪除重複的報告標題",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Midodrina",
+   "u": "/drugs/midodrina/",
+   "s": "刪除重複的報告標題與自我更正說明",
+   "d": "2026-12-22"
+  },
+  {
    "t": "Zanubrutinib",
    "u": "/drugs/zanubrutinib/",
    "s": "«las cuatro vigentes» → eliminado",
@@ -414,18 +426,6 @@
    "t": "Talc",
    "u": "/drugs/talc/",
    "s": "«Casen Recordati, autorización vigente» → eliminado; titulares en la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sulthiame",
-   "u": "/drugs/sulthiame/",
-   "s": "«autorización vigente» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Simoctocog Alfa",
-   "u": "/drugs/simoctocog-alfa/",
-   "s": "«8 vigentes; ninguna cancelada» → sin cifra ni estado",
    "d": "2026-12-01"
   }
  ],

@@ -34,22 +34,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 </div>
 
-## Midodrina: Prionopatía variablemente sensible a proteasas (variably protease-sensitive prionopathy)
-{: .text-alpha }
-
-## Resumen en Una Frase
-
-Midodrina es un agonista alfa-1 adrenérgico periférico (profármaco de la desglimidodrina) que actualmente cuenta con una autorización vigente en España.
-El modelo TxGNN predice que podría ser efectivo para **trastorno hipotensivo (hypotensive disorder)**; sin embargo, la primera predicción de la lista es otra (ver nota más abajo), por lo que este informe sigue estrictamente el orden de las predicciones.
-
-> **Nota importante sobre la predicción principal:** la predicción principal de los datos compilados para este informe es **trastorno prionopático variablemente sensible a proteasas (variably protease-sensitive prionopathy)**, con un puntaje TxGNN de 0.9999. No hay ensayos clínicos ni publicaciones que la respalden, y no existe un vínculo mecanístico plausible. Por las reglas de este informe, esa es la predicción principal y se presenta a continuación; el trastorno hipotensivo se trata como predicción secundaria (rango 4).
-
----
-
-**Corrección de la estructura del informe conforme a las reglas:**
-
 ## Midodrina: agonista alfa-1 adrenérgico periférico → prionopatía variablemente sensible a proteasas (variably protease-sensitive prionopathy)
 {: .text-alpha }
+
+<!-- review:begin es-fix-20261222-midodrina-1 -->
+
+> **Corrección de revisión (2026-12-22)**: Texto original: "## Midodrina: Prionopatía variablemente sensible a proteasas (variably protease-sensitive prionopathy) / {: .text-alpha } / ## Resumen en Una Frase / Midodrina es un agonista alfa-1 adrenérgico periférico (profármaco de la desglimidodrina) que actualmente cuenta con una autorización vigente en España. / El modelo TxGNN predice que podría ser efectivo para **trastorno hipotensivo (hypotensive disorder)**; sin embargo, la primera predicción de la lista es otra (ver nota más abajo), por lo que este informe sigue estrictamente el orden de las predicciones. / > **Nota importante sobre la predicción principal:** la predicción principal de los datos compilados para este informe es **trastorno prionopático variablemente sensible a proteasas (variably protease-sensitive prionopathy)**, con un puntaje TxGNN de 0.9999. No hay ensayos clínicos ni publicaciones que la respalden, y no existe un vínculo mecanístico plausible. Por las reglas de este informe, esa es la predicción principal y se presenta a continuación; el trastorno hipotensivo se trata como predicción secundaria (rango 4). / --- / **Corrección de la estructura del informe conforme a las reglas:**" 刪除：產線自我更正留下的第一個報告標題、說明與「依規則修正報告結構」一行；正確的報告標題與內容保留在下方。模型預測、等級與結論不動。. Fuente: [TxGNN 藥師報告產線（本站頁面）](https://estxgnn.yao.care/drugs/midodrina/).
+
+<!-- review:end es-fix-20261222-midodrina-1 -->
 
 ## Resumen en Una Frase
 
@@ -126,12 +118,13 @@ Para la predicción principal no existe ningún ensayo ni publicación, ni un me
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: midodrine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17b24a0b-03e4-4b58-87ab-3d66fec30226) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: midodrine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17b24a0b-03e4-4b58-87ab-3d66fec30226) |
+| 2026-12-22 | 刪除重複的報告標題與自我更正說明 | Corregido | [TxGNN 藥師報告產線（本站頁面）](https://estxgnn.yao.care/drugs/midodrina/) |
 
 <!-- review:end log -->
 

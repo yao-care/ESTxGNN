@@ -34,13 +34,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 </div>
 
-## Quetiapina: distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies)
-{: .text-alpha }
-
-Nota de coherencia: la primera predicción de la lista es la distrofia retiniana, por lo que es la predicción principal de este informe.
-
 ## Quetiapina: antipsicótico atípico → distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies)
 {: .text-alpha }
+
+<!-- review:begin es-fix-20261222-quetiapina-1 -->
+
+> **Corrección de revisión (2026-12-22)**: Texto original: "## Quetiapina: distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies) / {: .text-alpha } / Nota de coherencia: la primera predicción de la lista es la distrofia retiniana, por lo que es la predicción principal de este informe." 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Fuente: [TxGNN 藥師報告產線（本站頁面）](https://etxgnn.yao.care/drugs/quetiapina/).
+
+<!-- review:end es-fix-20261222-quetiapina-1 -->
 
 ## Resumen en Una Frase
 
@@ -119,12 +120,13 @@ La predicción principal carece de ensayos clínicos, literatura y vínculo meca
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
+| 2026-12-22 | 刪除重複的報告標題 | Corregido | [TxGNN 藥師報告產線（本站頁面）](https://etxgnn.yao.care/drugs/quetiapina/) |
 
 <!-- review:end log -->
 
