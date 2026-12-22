@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre varices (varicose disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre varices (varicose disease). 2 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre varices (varicose disease). 2 noticias, 3 medicamentos relacionados."
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre varices (varicose disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre varices (varicose disease)?">
-<strong>varices (varicose disease)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
+<strong>varices (varicose disease)</strong> tiene actualmente <strong>2 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «varices» y enumera p
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/etelcalcetida/' | relative_url }}">Etelcalcetida</a></li>
 <li><a href="{{ '/drugs/etelcalcetide/' | relative_url }}">Etelcalcetide</a></li>
 <li><a href="{{ '/drugs/teprotumumab/' | relative_url }}">Teprotumumab</a></li>
 </ul>

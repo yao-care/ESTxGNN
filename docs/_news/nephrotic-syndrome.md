@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre síndrome nefrótico (nephrotic syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre síndrome nefrótico (nephrotic syndrome). 3 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre síndrome nefrótico (nephrotic syndrome). 3 noticias, 3 medicamentos relacionados."
 permalink: /news/nephrotic-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre síndrome nefrótico (nephrotic syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre síndrome nefrótico (nephrotic syndrome)?">
-<strong>síndrome nefrótico (nephrotic syndrome)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
+<strong>síndrome nefrótico (nephrotic syndrome)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne las últimas noticias de salud sobre «síndrome nefrótico�
 <ul>
 <li><a href="{{ '/drugs/clobetasone/' | relative_url }}">Clobetasone</a></li>
 <li><a href="{{ '/drugs/lidocaine/' | relative_url }}">Lidocaine</a></li>
+<li><a href="{{ '/drugs/lidocaína/' | relative_url }}">Lidocaína</a></li>
 </ul>
 </div>
 

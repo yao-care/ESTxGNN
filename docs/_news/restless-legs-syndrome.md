@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Síndrome de piernas inquietas (restless legs syndrome). 6 noticias, 8 medicamentos relacionados."
+description: "Noticias de salud sobre Síndrome de piernas inquietas (restless legs syndrome). 6 noticias, 11 medicamentos relacionados."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Síndrome de piernas inquietas (restless legs syndrome)?">
-<strong>Síndrome de piernas inquietas (restless legs syndrome)</strong> tiene actualmente <strong>6 noticias</strong> y 8 medicamentos relacionados.
+<strong>Síndrome de piernas inquietas (restless legs syndrome)</strong> tiene actualmente <strong>6 noticias</strong> y 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,11 +26,14 @@ Esta página reúne las últimas noticias de salud sobre «Síndrome de piernas 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/atomoxetina/' | relative_url }}">Atomoxetina</a></li>
 <li><a href="{{ '/drugs/atomoxetine/' | relative_url }}">Atomoxetine</a></li>
 <li><a href="{{ '/drugs/clobazam/' | relative_url }}">Clobazam</a></li>
 <li><a href="{{ '/drugs/clonazepam/' | relative_url }}">Clonazepam</a></li>
+<li><a href="{{ '/drugs/guanfacina/' | relative_url }}">Guanfacina</a></li>
 <li><a href="{{ '/drugs/guanfacine/' | relative_url }}">Guanfacine</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
+<li><a href="{{ '/drugs/oxcarbazepina/' | relative_url }}">Oxcarbazepina</a></li>
 <li><a href="{{ '/drugs/oxcarbazepine/' | relative_url }}">Oxcarbazepine</a></li>
 <li><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Oxybutynin</a></li>
 <li><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Urofollitropin</a></li>

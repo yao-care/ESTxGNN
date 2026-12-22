@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre isquemia miocárdica (myocardial ischemia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre isquemia miocárdica (myocardial ischemia). 1 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre isquemia miocárdica (myocardial ischemia). 1 noticias, 4 medicamentos relacionados."
 permalink: /news/myocardial-ischemia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre isquemia miocárdica (myocardial ischemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre isquemia miocárdica (myocardial ischemia)?">
-<strong>isquemia miocárdica (myocardial ischemia)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
+<strong>isquemia miocárdica (myocardial ischemia)</strong> tiene actualmente <strong>1 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ Esta página reúne las últimas noticias de salud sobre «isquemia miocárdica�
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/ebastina/' | relative_url }}">Ebastina</a></li>
 <li><a href="{{ '/drugs/ebastine/' | relative_url }}">Ebastine</a></li>
+<li><a href="{{ '/drugs/vinpocetina/' | relative_url }}">Vinpocetina</a></li>
 <li><a href="{{ '/drugs/vinpocetine/' | relative_url }}">Vinpocetine</a></li>
 </ul>
 </div>

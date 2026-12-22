@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre obstrucción intestinal (intestinal obstruction)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre obstrucción intestinal (intestinal obstruction). 1 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre obstrucción intestinal (intestinal obstruction). 1 noticias, 2 medicamentos relacionados."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre obstrucción intestinal (intestinal obstruction)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre obstrucción intestinal (intestinal obstruction)?">
-<strong>obstrucción intestinal (intestinal obstruction)</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
+<strong>obstrucción intestinal (intestinal obstruction)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «obstrucción intestin
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Acetazolamida</a></li>
 <li><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Acetazolamide</a></li>
 </ul>
 </div>

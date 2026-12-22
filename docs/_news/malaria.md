@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre paludismo (malaria)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre paludismo (malaria). 42 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre paludismo (malaria). 42 noticias, 4 medicamentos relacionados."
 permalink: /news/malaria/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre paludismo (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre paludismo (malaria)?">
-<strong>paludismo (malaria)</strong> tiene actualmente <strong>42 noticias</strong> y 3 medicamentos relacionados.
+<strong>paludismo (malaria)</strong> tiene actualmente <strong>42 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «paludismo» y enumera
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/clofazimina/' | relative_url }}">Clofazimina</a></li>
 <li><a href="{{ '/drugs/clofazimine/' | relative_url }}">Clofazimine</a></li>
 <li><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">Nadifloxacin</a></li>
 <li><a href="{{ '/drugs/ozenoxacin/' | relative_url }}">Ozenoxacin</a></li>

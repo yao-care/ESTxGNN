@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre úlcera perforada (peptic ulcer perforation)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre úlcera perforada (peptic ulcer perforation). 1 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre úlcera perforada (peptic ulcer perforation). 1 noticias, 4 medicamentos relacionados."
 permalink: /news/peptic-ulcer-perforation/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre úlcera perforada (peptic ulcer perforation)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre úlcera perforada (peptic ulcer perforation)?">
-<strong>úlcera perforada (peptic ulcer perforation)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
+<strong>úlcera perforada (peptic ulcer perforation)</strong> tiene actualmente <strong>1 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ Esta página reúne las últimas noticias de salud sobre «úlcera perforada» y
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/metoclopramida/' | relative_url }}">Metoclopramida</a></li>
 <li><a href="{{ '/drugs/metoclopramide/' | relative_url }}">Metoclopramide</a></li>
+<li><a href="{{ '/drugs/ranitidina/' | relative_url }}">Ranitidina</a></li>
 <li><a href="{{ '/drugs/ranitidine/' | relative_url }}">Ranitidine</a></li>
 </ul>
 </div>

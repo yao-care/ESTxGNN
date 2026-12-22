@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Migraña (migraine disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Migraña (migraine disorder). 22 noticias, 33 medicamentos relacionados."
+description: "Noticias de salud sobre Migraña (migraine disorder). 22 noticias, 57 medicamentos relacionados."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Migraña (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Migraña (migraine disorder)?">
-<strong>Migraña (migraine disorder)</strong> tiene actualmente <strong>22 noticias</strong> y 33 medicamentos relacionados.
+<strong>Migraña (migraine disorder)</strong> tiene actualmente <strong>22 noticias</strong> y 57 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -29,34 +29,57 @@ Esta página reúne las últimas noticias de salud sobre «Migraña» y enumera 
 <li><a href="{{ '/drugs/apixaban/' | relative_url }}">Apixaban</a></li>
 <li><a href="{{ '/drugs/bromazepam/' | relative_url }}">Bromazepam</a></li>
 <li><a href="{{ '/drugs/candesartan/' | relative_url }}">Candesartan</a></li>
+<li><a href="{{ '/drugs/clonidina/' | relative_url }}">Clonidina</a></li>
 <li><a href="{{ '/drugs/clonidine/' | relative_url }}">Clonidine</a></li>
 <li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/dapoxetina/' | relative_url }}">Dapoxetina</a></li>
 <li><a href="{{ '/drugs/dapoxetine/' | relative_url }}">Dapoxetine</a></li>
 <li><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Dexketoprofen</a></li>
+<li><a href="{{ '/drugs/dexmedetomidina/' | relative_url }}">Dexmedetomidina</a></li>
+<li><a href="{{ '/drugs/dobutamina/' | relative_url }}">Dobutamina</a></li>
 <li><a href="{{ '/drugs/doxazosin/' | relative_url }}">Doxazosin</a></li>
+<li><a href="{{ '/drugs/doxazosina/' | relative_url }}">Doxazosina</a></li>
 <li><a href="{{ '/drugs/dronabinol/' | relative_url }}">Dronabinol</a></li>
+<li><a href="{{ '/drugs/eslicarbazepina/' | relative_url }}">Eslicarbazepina</a></li>
 <li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
+<li><a href="{{ '/drugs/exemestano/' | relative_url }}">Exemestano</a></li>
+<li><a href="{{ '/drugs/fluticasona/' | relative_url }}">Fluticasona</a></li>
 <li><a href="{{ '/drugs/inclisiran/' | relative_url }}">Inclisiran</a></li>
+<li><a href="{{ '/drugs/isoflurano/' | relative_url }}">Isoflurano</a></li>
+<li><a href="{{ '/drugs/lacosamida/' | relative_url }}">Lacosamida</a></li>
 <li><a href="{{ '/drugs/lornoxicam/' | relative_url }}">Lornoxicam</a></li>
 <li><a href="{{ '/drugs/manidipine/' | relative_url }}">Manidipine</a></li>
+<li><a href="{{ '/drugs/memantina/' | relative_url }}">Memantina</a></li>
 <li><a href="{{ '/drugs/metamizole/' | relative_url }}">Metamizole</a></li>
 <li><a href="{{ '/drugs/methylergometrine/' | relative_url }}">Methylergometrine</a></li>
+<li><a href="{{ '/drugs/mexiletina/' | relative_url }}">Mexiletina</a></li>
 <li><a href="{{ '/drugs/milrinone/' | relative_url }}">Milrinone</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
+<li><a href="{{ '/drugs/nicergolina/' | relative_url }}">Nicergolina</a></li>
 <li><a href="{{ '/drugs/nitrendipine/' | relative_url }}">Nitrendipine</a></li>
 <li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
 <li><a href="{{ '/drugs/palonosetron/' | relative_url }}">Palonosetron</a></li>
 <li><a href="{{ '/drugs/parecoxib/' | relative_url }}">Parecoxib</a></li>
+<li><a href="{{ '/drugs/periciazina/' | relative_url }}">Periciazina</a></li>
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
 <li><a href="{{ '/drugs/pregabalin/' | relative_url }}">Pregabalin</a></li>
+<li><a href="{{ '/drugs/pregabalina/' | relative_url }}">Pregabalina</a></li>
 <li><a href="{{ '/drugs/prilocaine/' | relative_url }}">Prilocaine</a></li>
+<li><a href="{{ '/drugs/prilocaína/' | relative_url }}">Prilocaína</a></li>
 <li><a href="{{ '/drugs/propofol/' | relative_url }}">Propofol</a></li>
+<li><a href="{{ '/drugs/ropivacaína/' | relative_url }}">Ropivacaína</a></li>
 <li><a href="{{ '/drugs/selpercatinib/' | relative_url }}">Selpercatinib</a></li>
+<li><a href="{{ '/drugs/sevoflurano/' | relative_url }}">Sevoflurano</a></li>
 <li><a href="{{ '/drugs/siponimod/' | relative_url }}">Siponimod</a></li>
 <li><a href="{{ '/drugs/tapentadol/' | relative_url }}">Tapentadol</a></li>
 <li><a href="{{ '/drugs/terazosin/' | relative_url }}">Terazosin</a></li>
 <li><a href="{{ '/drugs/thiopental/' | relative_url }}">Thiopental</a></li>
+<li><a href="{{ '/drugs/tiaprida/' | relative_url }}">Tiaprida</a></li>
+<li><a href="{{ '/drugs/tizanidina/' | relative_url }}">Tizanidina</a></li>
+<li><a href="{{ '/drugs/trimebutina/' | relative_url }}">Trimebutina</a></li>
 <li><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Urofollitropin</a></li>
+<li><a href="{{ '/drugs/vareniclina/' | relative_url }}">Vareniclina</a></li>
+<li><a href="{{ '/drugs/ziconotida/' | relative_url }}">Ziconotida</a></li>
 </ul>
 </div>
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre trombocitopenia (thrombocytopenia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre trombocitopenia (thrombocytopenia). 1 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre trombocitopenia (thrombocytopenia). 1 noticias, 5 medicamentos relacionados."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre trombocitopenia (thrombocytopenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre trombocitopenia (thrombocytopenia)?">
-<strong>trombocitopenia (thrombocytopenia)</strong> tiene actualmente <strong>1 noticias</strong> y 4 medicamentos relacionados.
+<strong>trombocitopenia (thrombocytopenia)</strong> tiene actualmente <strong>1 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «trombocitopenia» y e
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/lomitapida/' | relative_url }}">Lomitapida</a></li>
 <li><a href="{{ '/drugs/lomitapide/' | relative_url }}">Lomitapide</a></li>
 <li><a href="{{ '/drugs/ribociclib/' | relative_url }}">Ribociclib</a></li>
 <li><a href="{{ '/drugs/voxelotor/' | relative_url }}">Voxelotor</a></li>

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de cabeza y cuello (head and neck cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de cabeza y cuello (head and neck cancer). 11 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de cabeza y cuello (head and neck cancer). 11 noticias, 2 medicamentos relacionados."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre cáncer de cabeza y cuello (head and neck cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de cabeza y cuello (head and neck cancer)?">
-<strong>cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de cabeza y c
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/mitoxantrona/' | relative_url }}">Mitoxantrona</a></li>
 <li><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">Mitoxantrone</a></li>
 </ul>
 </div>

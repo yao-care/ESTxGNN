@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 36 noticias, 16 medicamentos relacionados."
+description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 36 noticias, 28 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>36 noticias</strong> y 16 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>36 noticias</strong> y 28 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,20 +26,32 @@ Esta página reúne las últimas noticias de salud sobre «TDAH» y enumera por 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/baclofeno/' | relative_url }}">Baclofeno</a></li>
 <li><a href="{{ '/drugs/biperiden/' | relative_url }}">Biperiden</a></li>
+<li><a href="{{ '/drugs/biperideno/' | relative_url }}">Biperideno</a></li>
 <li><a href="{{ '/drugs/bupropion/' | relative_url }}">Bupropion</a></li>
+<li><a href="{{ '/drugs/clomipramina/' | relative_url }}">Clomipramina</a></li>
 <li><a href="{{ '/drugs/clomipramine/' | relative_url }}">Clomipramine</a></li>
+<li><a href="{{ '/drugs/clozapina/' | relative_url }}">Clozapina</a></li>
 <li><a href="{{ '/drugs/diazepam/' | relative_url }}">Diazepam</a></li>
 <li><a href="{{ '/drugs/disopyramide/' | relative_url }}">Disopyramide</a></li>
 <li><a href="{{ '/drugs/droperidol/' | relative_url }}">Droperidol</a></li>
+<li><a href="{{ '/drugs/flavoxato/' | relative_url }}">Flavoxato</a></li>
+<li><a href="{{ '/drugs/imipramina/' | relative_url }}">Imipramina</a></li>
 <li><a href="{{ '/drugs/imipramine/' | relative_url }}">Imipramine</a></li>
+<li><a href="{{ '/drugs/midodrina/' | relative_url }}">Midodrina</a></li>
 <li><a href="{{ '/drugs/midodrine/' | relative_url }}">Midodrine</a></li>
+<li><a href="{{ '/drugs/nortriptilina/' | relative_url }}">Nortriptilina</a></li>
 <li><a href="{{ '/drugs/nortriptyline/' | relative_url }}">Nortriptyline</a></li>
+<li><a href="{{ '/drugs/pimozida/' | relative_url }}">Pimozida</a></li>
 <li><a href="{{ '/drugs/pimozide/' | relative_url }}">Pimozide</a></li>
 <li><a href="{{ '/drugs/pitolisant/' | relative_url }}">Pitolisant</a></li>
+<li><a href="{{ '/drugs/pramipexol/' | relative_url }}">Pramipexol</a></li>
 <li><a href="{{ '/drugs/pramipexole/' | relative_url }}">Pramipexole</a></li>
 <li><a href="{{ '/drugs/procyclidine/' | relative_url }}">Procyclidine</a></li>
+<li><a href="{{ '/drugs/ropinirol/' | relative_url }}">Ropinirol</a></li>
 <li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+<li><a href="{{ '/drugs/rotigotina/' | relative_url }}">Rotigotina</a></li>
 <li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
 <li><a href="{{ '/drugs/solriamfetol/' | relative_url }}">Solriamfetol</a></li>
 </ul>

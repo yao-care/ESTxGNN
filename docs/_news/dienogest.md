@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dienogest. 10 indicaciones predichas."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Dienogest
@@ -46,7 +46,7 @@ Esta página combina las indicaciones predichas por IA para Dienogest con las ú
 
 ### [Preeclampsia, menopausia precoz o disfunción eréctil: las señales que pueden alertar de un riesgo cardiovascular](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5)
 
-2026-12-11 <span class="news-indication-tag">menopausia precoz</span>
+2026-12-11 <span class="news-indication-tag">menopausia precoz</span> <span class="news-indication-tag">preeclampsia</span>
 
 <span class="news-basis">Relación: “menopausia precoz” → indicación predicha «primary ovarian failure» (L5)</span>
 

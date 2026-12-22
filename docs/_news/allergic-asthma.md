@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre asma alérgica (allergic asthma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre asma alérgica (allergic asthma). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre asma alérgica (allergic asthma). 4 noticias, 3 medicamentos relacionados."
 permalink: /news/allergic-asthma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre asma alérgica (allergic asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre asma alérgica (allergic asthma)?">
-<strong>asma alérgica (allergic asthma)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>asma alérgica (allergic asthma)</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne las últimas noticias de salud sobre «asma alérgica» y en
 <ul>
 <li><a href="{{ '/drugs/articaine/' | relative_url }}">Articaine</a></li>
 <li><a href="{{ '/drugs/prilocaine/' | relative_url }}">Prilocaine</a></li>
+<li><a href="{{ '/drugs/prilocaína/' | relative_url }}">Prilocaína</a></li>
 </ul>
 </div>
 

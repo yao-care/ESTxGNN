@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedades oculares (eye disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedades oculares (eye disease). 8 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedades oculares (eye disease). 8 noticias, 4 medicamentos relacionados."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre enfermedades oculares (eye disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedades oculares (eye disease)?">
-<strong>enfermedades oculares (eye disease)</strong> tiene actualmente <strong>8 noticias</strong> y 3 medicamentos relacionados.
+<strong>enfermedades oculares (eye disease)</strong> tiene actualmente <strong>8 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -29,6 +29,7 @@ Esta página reúne las últimas noticias de salud sobre «enfermedades oculares
 <li><a href="{{ '/drugs/brodalumab/' | relative_url }}">Brodalumab</a></li>
 <li><a href="{{ '/drugs/bromfenac/' | relative_url }}">Bromfenac</a></li>
 <li><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">Fludrocortisone</a></li>
+<li><a href="{{ '/drugs/nepafenaco/' | relative_url }}">Nepafenaco</a></li>
 </ul>
 </div>
 

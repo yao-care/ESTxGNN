@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Hipertricosis (hypertrichosis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Hipertricosis (hypertrichosis). 1 noticias, 23 medicamentos relacionados."
+description: "Noticias de salud sobre Hipertricosis (hypertrichosis). 1 noticias, 29 medicamentos relacionados."
 permalink: /news/hypertrichosis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Hipertricosis (hypertrichosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hipertricosis (hypertrichosis)?">
-<strong>Hipertricosis (hypertrichosis)</strong> tiene actualmente <strong>1 noticias</strong> y 23 medicamentos relacionados.
+<strong>Hipertricosis (hypertrichosis)</strong> tiene actualmente <strong>1 noticias</strong> y 29 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -29,6 +29,7 @@ Esta página reúne las últimas noticias de salud sobre «Hipertricosis» y enu
 <li><a href="{{ '/drugs/alfuzosin/' | relative_url }}">Alfuzosin</a></li>
 <li><a href="{{ '/drugs/ambrisentan/' | relative_url }}">Ambrisentan</a></li>
 <li><a href="{{ '/drugs/aprepitant/' | relative_url }}">Aprepitant</a></li>
+<li><a href="{{ '/drugs/bicalutamida/' | relative_url }}">Bicalutamida</a></li>
 <li><a href="{{ '/drugs/bosentan/' | relative_url }}">Bosentan</a></li>
 <li><a href="{{ '/drugs/buserelin/' | relative_url }}">Buserelin</a></li>
 <li><a href="{{ '/drugs/cetrorelix/' | relative_url }}">Cetrorelix</a></li>
@@ -39,15 +40,20 @@ Esta página reúne las últimas noticias de salud sobre «Hipertricosis» y enu
 <li><a href="{{ '/drugs/finasteride/' | relative_url }}">Finasteride</a></li>
 <li><a href="{{ '/drugs/ganirelix/' | relative_url }}">Ganirelix</a></li>
 <li><a href="{{ '/drugs/indacaterol/' | relative_url }}">Indacaterol</a></li>
+<li><a href="{{ '/drugs/ivabradina/' | relative_url }}">Ivabradina</a></li>
+<li><a href="{{ '/drugs/lanreotida/' | relative_url }}">Lanreotida</a></li>
 <li><a href="{{ '/drugs/lanreotide/' | relative_url }}">Lanreotide</a></li>
 <li><a href="{{ '/drugs/methylergometrine/' | relative_url }}">Methylergometrine</a></li>
+<li><a href="{{ '/drugs/mexiletina/' | relative_url }}">Mexiletina</a></li>
 <li><a href="{{ '/drugs/nafarelin/' | relative_url }}">Nafarelin</a></li>
 <li><a href="{{ '/drugs/naphazoline/' | relative_url }}">Naphazoline</a></li>
+<li><a href="{{ '/drugs/nicergolina/' | relative_url }}">Nicergolina</a></li>
 <li><a href="{{ '/drugs/roxithromycin/' | relative_url }}">Roxithromycin</a></li>
 <li><a href="{{ '/drugs/silodosin/' | relative_url }}">Silodosin</a></li>
 <li><a href="{{ '/drugs/tadalafil/' | relative_url }}">Tadalafil</a></li>
 <li><a href="{{ '/drugs/tamsulosin/' | relative_url }}">Tamsulosin</a></li>
 <li><a href="{{ '/drugs/tolvaptan/' | relative_url }}">Tolvaptan</a></li>
+<li><a href="{{ '/drugs/triptorelina/' | relative_url }}">Triptorelina</a></li>
 </ul>
 </div>
 

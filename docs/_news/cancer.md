@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tumor (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tumor (cancer). 50 noticias, 29 medicamentos relacionados."
+description: "Noticias de salud sobre tumor (cancer). 50 noticias, 37 medicamentos relacionados."
 permalink: /news/cancer/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre tumor (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tumor (cancer)?">
-<strong>tumor (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 29 medicamentos relacionados.
+<strong>tumor (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 37 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,9 +27,11 @@ Esta página reúne las últimas noticias de salud sobre «tumor» y enumera por
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/axitinib/' | relative_url }}">Axitinib</a></li>
+<li><a href="{{ '/drugs/bendamustina/' | relative_url }}">Bendamustina</a></li>
 <li><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bendamustine</a></li>
 <li><a href="{{ '/drugs/carbamazepine/' | relative_url }}">Carbamazepine</a></li>
 <li><a href="{{ '/drugs/clobetasol/' | relative_url }}">Clobetasol</a></li>
+<li><a href="{{ '/drugs/clofarabina/' | relative_url }}">Clofarabina</a></li>
 <li><a href="{{ '/drugs/clofarabine/' | relative_url }}">Clofarabine</a></li>
 <li><a href="{{ '/drugs/cytarabine/' | relative_url }}">Cytarabine</a></li>
 <li><a href="{{ '/drugs/dasatinib/' | relative_url }}">Dasatinib</a></li>
@@ -37,22 +39,28 @@ Esta página reúne las últimas noticias de salud sobre «tumor» y enumera por
 <li><a href="{{ '/drugs/docetaxel/' | relative_url }}">Docetaxel</a></li>
 <li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Doxorubicin</a></li>
 <li><a href="{{ '/drugs/everolimus/' | relative_url }}">Everolimus</a></li>
+<li><a href="{{ '/drugs/fludarabina/' | relative_url }}">Fludarabina</a></li>
 <li><a href="{{ '/drugs/idelalisib/' | relative_url }}">Idelalisib</a></li>
+<li><a href="{{ '/drugs/lenalidomida/' | relative_url }}">Lenalidomida</a></li>
 <li><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Lenalidomide</a></li>
 <li><a href="{{ '/drugs/lenvatinib/' | relative_url }}">Lenvatinib</a></li>
 <li><a href="{{ '/drugs/lomustine/' | relative_url }}">Lomustine</a></li>
+<li><a href="{{ '/drugs/mercaptopurina/' | relative_url }}">Mercaptopurina</a></li>
 <li><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Mercaptopurine</a></li>
 <li><a href="{{ '/drugs/methotrexate/' | relative_url }}">Methotrexate</a></li>
 <li><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Ofatumumab</a></li>
 <li><a href="{{ '/drugs/oxaliplatin/' | relative_url }}">Oxaliplatin</a></li>
 <li><a href="{{ '/drugs/panobinostat/' | relative_url }}">Panobinostat</a></li>
 <li><a href="{{ '/drugs/pazopanib/' | relative_url }}">Pazopanib</a></li>
+<li><a href="{{ '/drugs/procarbazina/' | relative_url }}">Procarbazina</a></li>
 <li><a href="{{ '/drugs/procarbazine/' | relative_url }}">Procarbazine</a></li>
 <li><a href="{{ '/drugs/regorafenib/' | relative_url }}">Regorafenib</a></li>
 <li><a href="{{ '/drugs/ribociclib/' | relative_url }}">Ribociclib</a></li>
 <li><a href="{{ '/drugs/sunitinib/' | relative_url }}">Sunitinib</a></li>
 <li><a href="{{ '/drugs/vandetanib/' | relative_url }}">Vandetanib</a></li>
+<li><a href="{{ '/drugs/vinblastina/' | relative_url }}">Vinblastina</a></li>
 <li><a href="{{ '/drugs/vinblastine/' | relative_url }}">Vinblastine</a></li>
+<li><a href="{{ '/drugs/vinorelbina/' | relative_url }}">Vinorelbina</a></li>
 <li><a href="{{ '/drugs/vinorelbine/' | relative_url }}">Vinorelbine</a></li>
 </ul>
 </div>

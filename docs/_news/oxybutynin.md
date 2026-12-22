@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Oxybutynin. 3 indicaciones predichas."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Oxybutynin
@@ -69,7 +69,7 @@ Fuente: [Granada es Noticia](https://news.google.com/rss/articles/CBMi7wFBVV95cU
 
 ### [Kenny Avilés no tenía apendicitis: la operaron durante siete horas por una úlcera péptica perforada y pide más apoyo económico - Ella e Online](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZktEemlZd1hfZkpzX2pSN0dJazRHaU1pN3lyWGM1NFhCSHdhQ1lPdG9BX052TzFaLWZCaHh2eXIwYXFsVi10M3ZvZTdVU0hjeUtsQ21iOEozUldqWkpldUFlZ211S2JYQTEtUE1NYU10bXNDbGRvbW1lUmgyZW1nVEgteU1JWEdMbV9aWlhMREx6VEV6eWxMbVVaVEtpSXNhYzNfLVBIazdKMFNhdTBuM2JBVHpXMWluV2d1SU0xRXVGd0ZrQ05oT0I0UVhoLVJwQWJwLTdYenJXVlNpNTNZQkNXcVhTUzVMSjNDUW9KSWwzZm5vOUItTDM1UVlCZko1aG42UHdnOFNQR3BKdlg3b1pqNzU?oc=5)
 
-2026-12-13 <span class="news-indication-tag">apendicitis</span> <span class="news-indication-tag">úlcera péptica</span>
+2026-12-13 <span class="news-indication-tag">úlcera péptica</span> <span class="news-indication-tag">apendicitis</span>
 
 <span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
 

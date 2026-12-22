@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Leucemia mieloide (myeloid leukemia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Leucemia mieloide (myeloid leukemia). 13 noticias, 13 medicamentos relacionados."
+description: "Noticias de salud sobre Leucemia mieloide (myeloid leukemia). 13 noticias, 16 medicamentos relacionados."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Leucemia mieloide (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Leucemia mieloide (myeloid leukemia)?">
-<strong>Leucemia mieloide (myeloid leukemia)</strong> tiene actualmente <strong>13 noticias</strong> y 13 medicamentos relacionados.
+<strong>Leucemia mieloide (myeloid leukemia)</strong> tiene actualmente <strong>13 noticias</strong> y 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,10 +26,13 @@ Esta página reúne las últimas noticias de salud sobre «Leucemia mieloide» y
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/clofarabina/' | relative_url }}">Clofarabina</a></li>
 <li><a href="{{ '/drugs/clofarabine/' | relative_url }}">Clofarabine</a></li>
 <li><a href="{{ '/drugs/epirubicin/' | relative_url }}">Epirubicin</a></li>
 <li><a href="{{ '/drugs/idelalisib/' | relative_url }}">Idelalisib</a></li>
+<li><a href="{{ '/drugs/lenalidomida/' | relative_url }}">Lenalidomida</a></li>
 <li><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Lenalidomide</a></li>
+<li><a href="{{ '/drugs/mercaptopurina/' | relative_url }}">Mercaptopurina</a></li>
 <li><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Mercaptopurine</a></li>
 <li><a href="{{ '/drugs/panobinostat/' | relative_url }}">Panobinostat</a></li>
 <li><a href="{{ '/drugs/plerixafor/' | relative_url }}">Plerixafor</a></li>

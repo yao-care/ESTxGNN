@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Acné (acne). 4 noticias, 18 medicamentos relacionados."
+description: "Noticias de salud sobre Acné (acne). 4 noticias, 20 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acné (acne)?">
-<strong>Acné (acne)</strong> tiene actualmente <strong>4 noticias</strong> y 18 medicamentos relacionados.
+<strong>Acné (acne)</strong> tiene actualmente <strong>4 noticias</strong> y 20 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,8 +35,10 @@ Esta página reúne las últimas noticias de salud sobre «Acné» y enumera por
 <li><a href="{{ '/drugs/ketoconazole/' | relative_url }}">Ketoconazole</a></li>
 <li><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Levonorgestrel</a></li>
 <li><a href="{{ '/drugs/maraviroc/' | relative_url }}">Maraviroc</a></li>
+<li><a href="{{ '/drugs/mebendazol/' | relative_url }}">Mebendazol</a></li>
 <li><a href="{{ '/drugs/mebendazole/' | relative_url }}">Mebendazole</a></li>
 <li><a href="{{ '/drugs/methionine/' | relative_url }}">Methionine</a></li>
+<li><a href="{{ '/drugs/miconazol/' | relative_url }}">Miconazol</a></li>
 <li><a href="{{ '/drugs/miconazole/' | relative_url }}">Miconazole</a></li>
 <li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
 <li><a href="{{ '/drugs/risdiplam/' | relative_url }}">Risdiplam</a></li>

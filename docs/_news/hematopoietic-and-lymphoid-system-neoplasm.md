@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm). 4 noticias, 2 medicamentos relacionados."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)?">
-<strong>cáncer hematológico (hematopoietic and lymphoid system neoplasm)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer hematológico (hematopoietic and lymphoid system neoplasm)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Esta página reúne las últimas noticias de salud sobre «cáncer hematológico
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Moxifloxacin</a></li>
+<li><a href="{{ '/drugs/moxifloxacino/' | relative_url }}">Moxifloxacino</a></li>
 </ul>
 </div>
 

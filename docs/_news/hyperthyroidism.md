@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Hipertiroidismo (hyperthyroidism)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Hipertiroidismo (hyperthyroidism). 1 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre Hipertiroidismo (hyperthyroidism). 1 noticias, 8 medicamentos relacionados."
 permalink: /news/hyperthyroidism/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Hipertiroidismo (hyperthyroidism)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hipertiroidismo (hyperthyroidism)?">
-<strong>Hipertiroidismo (hyperthyroidism)</strong> tiene actualmente <strong>1 noticias</strong> y 5 medicamentos relacionados.
+<strong>Hipertiroidismo (hyperthyroidism)</strong> tiene actualmente <strong>1 noticias</strong> y 8 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,9 +26,12 @@ Esta página reúne las últimas noticias de salud sobre «Hipertiroidismo» y e
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/amsacrina/' | relative_url }}">Amsacrina</a></li>
 <li><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Cabazitaxel</a></li>
+<li><a href="{{ '/drugs/fludarabina/' | relative_url }}">Fludarabina</a></li>
 <li><a href="{{ '/drugs/fluorescein/' | relative_url }}">Fluorescein</a></li>
 <li><a href="{{ '/drugs/palbociclib/' | relative_url }}">Palbociclib</a></li>
+<li><a href="{{ '/drugs/procainamida/' | relative_url }}">Procainamida</a></li>
 <li><a href="{{ '/drugs/procaine/' | relative_url }}">Procaine</a></li>
 </ul>
 </div>

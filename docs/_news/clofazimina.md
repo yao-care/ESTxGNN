@@ -1,0 +1,504 @@
+---
+layout: default
+title: "Noticias sobre Clofazimina"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud relacionadas con Clofazimina. 3 indicaciones predichas."
+permalink: /news/clofazimina/
+last_modified_at: 2026-12-22
+---
+
+# Noticias sobre Clofazimina
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Clofazimina?">
+<strong>Clofazimina</strong> tiene actualmente <strong>42 noticias</strong> y 3 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Clofazimina con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (3)</strong>:<ul>
+<li>neumocistosis (pneumocystosis)</li>
+<li class="indication-matched">malaria<span class="indication-tag">📰 paludismo</span></li>
+<li>gastrin secretion abnormality</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/clofazimina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (42)
+
+### [De las 70.000 camas a frenar el paludismo: cómo Ramón Carrillo cambió la salud pública en ocho años - Nuevo Diario Web](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZktJSHBmalAycVNvS3dlQVN2bUMySzU4d1BvckdlNTQyNkVrZ2c1MXlLTUNXeXdici1LWi1jWVFnMmVMNkpyNGV1OFE4NXNrcVQwZFZVeENnby1ELUVZb3ZlSHpmQ0RZZUZnZGxKc1dKZ2dlckVtcnlyeDVuR2xGZV8teXVTMFFnRmI0bW04Vm1mTlRTZEk4MmMtWTRaeTMyeWdiUzdsejk1SGRTSlR6UXZkM1pWZnRFNGZhdGV2T3U2X0RzY3djUnQwYVkwMmZYX3NtVmhJY2lzbFZTd091R3BLVENaUmJQbmxCRC02SnRGV0VMcGc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Nuevo Diario Web](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZktJSHBmalAycVNvS3dlQVN2bUMySzU4d1BvckdlNTQyNkVrZ2c1MXlLTUNXeXdici1LWi1jWVFnMmVMNkpyNGV1OFE4NXNrcVQwZFZVeENnby1ELUVZb3ZlSHpmQ0RZZUZnZGxKc1dKZ2dlckVtcnlyeDVuR2xGZV8teXVTMFFnRmI0bW04Vm1mTlRTZEk4MmMtWTRaeTMyeWdiUzdsejk1SGRTSlR6UXZkM1pWZnRFNGZhdGV2T3U2X0RzY3djUnQwYVkwMmZYX3NtVmhJY2lzbFZTd091R3BLVENaUmJQbmxCRC02SnRGV0VMcGc?oc=5)
+
+---
+
+### [Busca Matamoros prevenir paludismo - El Mañana de Reynosa](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2JFTXRSSDRhQl8tbmdqNWI1Rl9taU5RY1FXTDc2MWk0ZVNwMVNEZlZnZkNiaDNKbW8tNHBlRFJtNXBGTTdaNC13a2c4NFlqeWpJc09QT2pBRm1XRExMcVBMallMeWVWVmVhMlZtVGRZWkgwMGM1ci1BVHBxUXpwd1FLS1dseE83b2VqOTZNQ2xqOXAxaWl3Ynp4TWk3cDJT0gGmAUFVX3lxTFAtMFBsSnVDZFVVX3I1bExsaS1BVjBrbW1aVGVoTTlOUEt3aGd3amhqU21DbWpUQXhqRDlyR1NqYm5WRFFhWTZGZW1JbnNpRUZWNThxSHAzNDlLYWFFMUlZc3hNdE9mS09uSUEwclBwX2xaelNJTUdNWTl2VWtocnAzSVlnaV9PNHJJWU50Qm5tQ1JUSmlyWjdYZWVEQ0ZfMnVKU0UtUHc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Mañana de Reynosa](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2JFTXRSSDRhQl8tbmdqNWI1Rl9taU5RY1FXTDc2MWk0ZVNwMVNEZlZnZkNiaDNKbW8tNHBlRFJtNXBGTTdaNC13a2c4NFlqeWpJc09QT2pBRm1XRExMcVBMallMeWVWVmVhMlZtVGRZWkgwMGM1ci1BVHBxUXpwd1FLS1dseE83b2VqOTZNQ2xqOXAxaWl3Ynp4TWk3cDJT0gGmAUFVX3lxTFAtMFBsSnVDZFVVX3I1bExsaS1BVjBrbW1aVGVoTTlOUEt3aGd3amhqU21DbWpUQXhqRDlyR1NqYm5WRFFhWTZGZW1JbnNpRUZWNThxSHAzNDlLYWFFMUlZc3hNdE9mS09uSUEwclBwX2xaelNJTUdNWTl2VWtocnAzSVlnaV9PNHJJWU50Qm5tQ1JUSmlyWjdYZWVEQ0ZfMnVKU0UtUHc?oc=5)
+
+---
+
+### [Sin riesgo de malaria en Yucatán: hallan nueva especie de mosquito - Diario de Yucatán](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVk50X2hHdm45elpnYldLZmdQbDhia3MtVHBDdzlOdnJnWUloN1lGZGNudzlRXzlzVlNSVnZkU0NENmx1Uy1KUTZnNTdITHZjOUVmVm02Rzk4VGtrWWplX3FQNkd3YTFMRTdKUGkwOXpPSXpXSmR4WHFNWW56TDBtcDdzU0loYU5vWlJNNzAzUl9TUURJYXIzOGg3dm40OXpVc3NjLXJOSWVGakxpZ2xQb3dRcGR5QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Diario de Yucatán](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVk50X2hHdm45elpnYldLZmdQbDhia3MtVHBDdzlOdnJnWUloN1lGZGNudzlRXzlzVlNSVnZkU0NENmx1Uy1KUTZnNTdITHZjOUVmVm02Rzk4VGtrWWplX3FQNkd3YTFMRTdKUGkwOXpPSXpXSmR4WHFNWW56TDBtcDdzU0loYU5vWlJNNzAzUl9TUURJYXIzOGg3dm40OXpVc3NjLXJOSWVGakxpZ2xQb3dRcGR5QQ?oc=5)
+
+---
+
+### [Brigadistas tras certificación por estado libre de paludismo](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRktoR3dFcFM3RkJ2QnRrVmdIVGFXelFUaEo3SG9mS1cyRTV4eVk2YUlLMVFhQm53ZFo4VEU5dHhNcEJ3RDdxUEJLeE44OVM2bU54c0ZMRi1paURlNjF1QmRGal9mT0RheXZsMFRTX3NUVHdPRnVoNTVTT2xVZXVGRjIwU2stX20tQWNIRWduXzRaNDNOSWNxNUdBVHpFWHRGWTRBZFVOcXZCYVR4dHhaQmdvYmUxUFlpVTBlVmFVUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [FM105.com.mx](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRktoR3dFcFM3RkJ2QnRrVmdIVGFXelFUaEo3SG9mS1cyRTV4eVk2YUlLMVFhQm53ZFo4VEU5dHhNcEJ3RDdxUEJLeE44OVM2bU54c0ZMRi1paURlNjF1QmRGal9mT0RheXZsMFRTX3NUVHdPRnVoNTVTT2xVZXVGRjIwU2stX20tQWNIRWduXzRaNDNOSWNxNUdBVHpFWHRGWTRBZFVOcXZCYVR4dHhaQmdvYmUxUFlpVTBlVmFVUQ?oc=5)
+
+---
+
+### [Bhután elimina el paludismo, certifica la OMS - Maya Comunicación](https://news.google.com/rss/articles/CBMicEFVX3lxTE9RMHBJSk1kM1dWWG40WkNqLWF6OVdjdmxBLWdwdk12bGZuX0JiLUFyQmEwUHhkaDYySVBkSGhsdFZ0aENiYVhfZ28wZTNxY3ZHN2luZ3BaRm9hcENyb1BRWjZpdW1pNUFXeF9sMWxrZzk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Maya Comunicación](https://news.google.com/rss/articles/CBMicEFVX3lxTE9RMHBJSk1kM1dWWG40WkNqLWF6OVdjdmxBLWdwdk12bGZuX0JiLUFyQmEwUHhkaDYySVBkSGhsdFZ0aENiYVhfZ28wZTNxY3ZHN2luZ3BaRm9hcENyb1BRWjZpdW1pNUFXeF9sMWxrZzk?oc=5)
+
+---
+
+### [Chiapas concentra todos los casos de malaria en México y supera cifras de 2025 - El Sol de México](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1d0VXhoM1E1enBYRHA1REdOSUo3RHBQelE1REtic3pyamc1aXNCcVFEaWZyMzZndUx4T1hHRENvTElKVHQzYmE1eG1aemxObG93Ym9TVzBrZHZXdW93cHdkYWptUDhvVGhpdmFIdDNmZFNmYjF2NWJqZGVodkhVMm5oa1RpMF9SX3dKa3VON3FtMktodzFDcmlCN0Y0eW1fOVp5amtqQ2ZjdmJoeHhsZWFuaU95ZFJ0VFVaUXkzVHZRVkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1d0VXhoM1E1enBYRHA1REdOSUo3RHBQelE1REtic3pyamc1aXNCcVFEaWZyMzZndUx4T1hHRENvTElKVHQzYmE1eG1aemxObG93Ym9TVzBrZHZXdW93cHdkYWptUDhvVGhpdmFIdDNmZFNmYjF2NWJqZGVodkhVMm5oa1RpMF9SX3dKa3VON3FtMktodzFDcmlCN0Y0eW1fOVp5amtqQ2ZjdmJoeHhsZWFuaU95ZFJ0VFVaUXkzVHZRVkE?oc=5)
+
+---
+
+### [La OMS certifica que Bhután está libre de paludismo](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sVmhITDZ3aHUzNWdXSlpKVTRNY2Jma3pLQ3lDMVlhMG9jdXFMeHJpd2MxMm45RWZ1TmhHbEdQcTN3cHZTUTRtNTdpNXMyTmI5UHNwV2Nlek9OWGc0MUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sVmhITDZ3aHUzNWdXSlpKVTRNY2Jma3pLQ3lDMVlhMG9jdXFMeHJpd2MxMm45RWZ1TmhHbEdQcTN3cHZTUTRtNTdpNXMyTmI5UHNwV2Nlek9OWGc0MUE?oc=5)
+
+---
+
+### [La OMS certifica que Bhután está libre de paludismo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXdNa3c1SVVsX1QzNWE4TGdXeU5wcU1aYlQ1bVlickp6ekNpYnh0NW1SZHdjV1Z2OTk2dDJld1RFRDFDdk1UT0EwejdpdnFNczF5aEREWG11eERhV043aElRUGZWYmFtdlVScW9EQXRrSVM2YzJfc05nV29TVWpkbTcwTkttQldQRHdadkRVQmRQUElTYkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXdNa3c1SVVsX1QzNWE4TGdXeU5wcU1aYlQ1bVlickp6ekNpYnh0NW1SZHdjV1Z2OTk2dDJld1RFRDFDdk1UT0EwejdpdnFNczF5aEREWG11eERhV043aElRUGZWYmFtdlVScW9EQXRrSVM2YzJfc05nV29TVWpkbTcwTkttQldQRHdadkRVQmRQUElTYkE?oc=5)
+
+---
+
+### [Sinaloa obtiene certificación nacional por ausencia de transmisión autóctona de paludismo - LM Noticias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSlhsRG1fMHZjOE5UM011N05Hb0ZKeXROa3NTSFdULWJEOHAzYldpRDJXWC1tXzRjaDQ2R3JvNVBfeExzZzJYOUpkb29wM2k1dGs1NVNPTWRTQnN2ODNNbDdaSzhLRnZlQWhtVHhkRjVlanFWcTk0eGJfQUt4VWg2Qzl1Z0g4ZjItUE5xaHFKYzBVZjNxcThxMFg1YTJGN1p6OEJEVGxYa21UV1VtQk85NHdlbXNTZ2dZRE0za05nR09RbU1sZnBvbkhzNDgxVXEySk9EUw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [LM Noticias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSlhsRG1fMHZjOE5UM011N05Hb0ZKeXROa3NTSFdULWJEOHAzYldpRDJXWC1tXzRjaDQ2R3JvNVBfeExzZzJYOUpkb29wM2k1dGs1NVNPTWRTQnN2ODNNbDdaSzhLRnZlQWhtVHhkRjVlanFWcTk0eGJfQUt4VWg2Qzl1Z0g4ZjItUE5xaHFKYzBVZjNxcThxMFg1YTJGN1p6OEJEVGxYa21UV1VtQk85NHdlbXNTZ2dZRE0za05nR09RbU1sZnBvbkhzNDgxVXEySk9EUw?oc=5)
+
+---
+
+### [Sonora recibe certificación como estado libre de transmisión de paludismo](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ081T0ExcU14S0VZOUhPOHllajBMbkVhR1F6T2l3ZGJocUtoeV9fS0Q4VWFpNUNFWHNySXViZWt0a243Q0ZlMm1STEJneGg5QVBXblZqUXFoNC16SURTMWxwdS0zUnlsV3NfenZkQWMzcVlLSllEUURQd25HMzkwZjkxRXpqanplSnRqazBlN19OUXhVOWxOSTRQUDJ0LWRyeHc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [alfredoalvarez.mx](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ081T0ExcU14S0VZOUhPOHllajBMbkVhR1F6T2l3ZGJocUtoeV9fS0Q4VWFpNUNFWHNySXViZWt0a243Q0ZlMm1STEJneGg5QVBXblZqUXFoNC16SURTMWxwdS0zUnlsV3NfenZkQWMzcVlLSllEUURQd25HMzkwZjkxRXpqanplSnRqazBlN19OUXhVOWxOSTRQUDJ0LWRyeHc?oc=5)
+
+---
+
+### [Sonora recibe certificación como estado libre de paludismo tras años de trabajo - Canal Sonora](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZm5FdnR6S1FxWWt1VTdCZ3VOakJKUFQ5dUlrTEg3UVNqdGhQR3J1M2xFbkFxa1R4NUZlLXExeWhhVXVNcEhDRUx6V05RYU81OWhOcnd6d1BpQ3M1czlELVNHYmFXRDNqZmJCbDJ5N0tnelNIQ085MHpmdGp6SDh4WTBNZ00wc21PMzRKMUdRejMtdU1RTlpzeGM0SWZrMHZMZTJCYlJHSWpDV1AzdU9WN0V3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Canal Sonora](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZm5FdnR6S1FxWWt1VTdCZ3VOakJKUFQ5dUlrTEg3UVNqdGhQR3J1M2xFbkFxa1R4NUZlLXExeWhhVXVNcEhDRUx6V05RYU81OWhOcnd6d1BpQ3M1czlELVNHYmFXRDNqZmJCbDJ5N0tnelNIQ085MHpmdGp6SDh4WTBNZ00wc21PMzRKMUdRejMtdU1RTlpzeGM0SWZrMHZMZTJCYlJHSWpDV1AzdU9WN0V3?oc=5)
+
+---
+
+### [La OMS certifica que Bhután está libre de paludismo - World Health Organization (WHO)](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcllzMm1TcEVmM0g5aWxNZ01yRE1kcUtLeVdRdUJXaElCbFVnNUFOdS1kLWJCN0ZVSzEzMHdwTVBPWDQxM1UyODNMOUxjNXBlQXc5a3o0US04MnBwNkZ4ZzBrS3BmUDlvYmRmM3pNa21od295SjBfZjc4T1pMaDF5MkRyaFRFV1U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcllzMm1TcEVmM0g5aWxNZ01yRE1kcUtLeVdRdUJXaElCbFVnNUFOdS1kLWJCN0ZVSzEzMHdwTVBPWDQxM1UyODNMOUxjNXBlQXc5a3o0US04MnBwNkZ4ZzBrS3BmUDlvYmRmM3pNa21od295SjBfZjc4T1pMaDF5MkRyaFRFV1U?oc=5)
+
+---
+
+### [Reconocen trabajo de brigadistas tras certificación como estado libre de paludismo](https://news.google.com/rss/articles/CBMibkFVX3lxTFBhMklIYVluczBia1FpdE8za251dWFTdE5uOHh0dDJleWlFY1NNOERFV01DdDBTQTMxNWdfMHBLdDV3NUhSd0NpeHVkQnRUc3hWYzJ5bjFfVVYweDRyLVdTX1I4OWV3RGdxTExRNW1n?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Critica](https://news.google.com/rss/articles/CBMibkFVX3lxTFBhMklIYVluczBia1FpdE8za251dWFTdE5uOHh0dDJleWlFY1NNOERFV01DdDBTQTMxNWdfMHBLdDV3NUhSd0NpeHVkQnRUc3hWYzJ5bjFfVVYweDRyLVdTX1I4OWV3RGdxTExRNW1n?oc=5)
+
+---
+
+### [Sinaloa recibe certificación como estado libre de transmisión autóctona de paludismo - Gobierno del Estado de Sinaloa](https://news.google.com/rss/articles/CBMirAFBVV95cUxPaG5UdDVjOXVKUjhpQWhvUURBOGVxLXF5bjgzQkw0QWlsTV9mUk13X18wcmZrSm1TRkxJalZLd2NuSEgxaU1jbXZOOTJGS3VLVlZnTUlKR0tSNm1fVkxOSXlZZlUzVGRuWnR5NlR4MXFKcWxGR2U5R29CRUh0LWhteFIxajhlVUFmakpJb3VDQkFQdEttWHdhME82SmRxX2lRYUJiSDhwVGJsOHRI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Gobierno del Estado de Sinaloa](https://news.google.com/rss/articles/CBMirAFBVV95cUxPaG5UdDVjOXVKUjhpQWhvUURBOGVxLXF5bjgzQkw0QWlsTV9mUk13X18wcmZrSm1TRkxJalZLd2NuSEgxaU1jbXZOOTJGS3VLVlZnTUlKR0tSNm1fVkxOSXlZZlUzVGRuWnR5NlR4MXFKcWxGR2U5R29CRUh0LWhteFIxajhlVUFmakpJb3VDQkFQdEttWHdhME82SmRxX2lRYUJiSDhwVGJsOHRI?oc=5)
+
+---
+
+### [Sinaloa obtiene certificación de ausencia de paludismo - Punto MX](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVlxVHlOOFVsT3ZOR1dZNERxT0VuckV1Q2FjTzJHc0dTRGtDLXFiUXk2cGdQWWFWYWZBUEZpREh2Xy0xRWxIQzJBQnJiTURRazlPQnZsU0Q0a1JWYkxabkdMNTE4WTdwMXl6MHBCVl9Vd05YeTdlanIybHB0ZUZxTnpabk5NdklibzVJ0gGTAUFVX3lxTFBqa1d2VUo2Vk5DNHk0UzhRRU9YY0o5V3NvMTRuVTR1NWg4b0JrakIydm8tNEw0bVFiRU81RkxjU1l2VGNfYV9JSnZXQzVvVnFSQlJNWVVpbzlTX2JraWUxUzNHY2YxNEVUY2hkX3pfeW15TTlSbHZMSEs3NTk5SFN4VExIZHZwaTNsSWJXZjE2Qmg4NA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Punto MX](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVlxVHlOOFVsT3ZOR1dZNERxT0VuckV1Q2FjTzJHc0dTRGtDLXFiUXk2cGdQWWFWYWZBUEZpREh2Xy0xRWxIQzJBQnJiTURRazlPQnZsU0Q0a1JWYkxabkdMNTE4WTdwMXl6MHBCVl9Vd05YeTdlanIybHB0ZUZxTnpabk5NdklibzVJ0gGTAUFVX3lxTFBqa1d2VUo2Vk5DNHk0UzhRRU9YY0o5V3NvMTRuVTR1NWg4b0JrakIydm8tNEw0bVFiRU81RkxjU1l2VGNfYV9JSnZXQzVvVnFSQlJNWVVpbzlTX2JraWUxUzNHY2YxNEVUY2hkX3pfeW15TTlSbHZMSEs3NTk5SFN4VExIZHZwaTNsSWJXZjE2Qmg4NA?oc=5)
+
+---
+
+### [Sinaloa, libre de paludismo: un logro que debemos proteger - Sector Primario Informativo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclVsQWlNTVVQam9aQnE0Y0I2NDZnQkVvdXpNZGJ5SEZkSThObWM0Tk5NYTJRbnA0OV92YUtnVFpySERUTUNvSUEyN1lyNmJCRXE3TVAtbVNFLXlBUzhHNF9EWDVsUzJ2WUhRNHBxUWhBNW1MT01vZWltSUR4emJIMVJ6UVNkTTRLOXhMNU5nOENlaG02Z1Z6dklB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Sector Primario Informativo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclVsQWlNTVVQam9aQnE0Y0I2NDZnQkVvdXpNZGJ5SEZkSThObWM0Tk5NYTJRbnA0OV92YUtnVFpySERUTUNvSUEyN1lyNmJCRXE3TVAtbVNFLXlBUzhHNF9EWDVsUzJ2WUhRNHBxUWhBNW1MT01vZWltSUR4emJIMVJ6UVNkTTRLOXhMNU5nOENlaG02Z1Z6dklB?oc=5)
+
+---
+
+### [Sonora es declarada libre de paludismo tras certificación federal e internacional: José Luis Alomía - La Tribuna (México)](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVBzRU1VSll3QVMyenlWelFWdUttVWd0dnBleWs0Vkg2cEpGMWVRMVRXTVlrLWY2bDVDQVFjRUJkYkZPRmc4dTVsSXh2S1RwRnZPU0lPWkc0QWdkVDlYT2FGck9NSnNrMEkxdU9QU003M201Q3QwVktqcC1aWmFJamhLMEJmR3VJVXBqeUVtR19tRzZORlEwa1dqYUUyMVlvN01TZTgzVllQbkZQUXZRcnVaM19xN05pT1VkZHNtdUh4azVuUHYzNF9KaFdLWHZtLVpHcEhISnFFYVVmWDlaaGJTZEktZ1dCNXZfUUY4OA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [La Tribuna (México)](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVBzRU1VSll3QVMyenlWelFWdUttVWd0dnBleWs0Vkg2cEpGMWVRMVRXTVlrLWY2bDVDQVFjRUJkYkZPRmc4dTVsSXh2S1RwRnZPU0lPWkc0QWdkVDlYT2FGck9NSnNrMEkxdU9QU003M201Q3QwVktqcC1aWmFJamhLMEJmR3VJVXBqeUVtR19tRzZORlEwa1dqYUUyMVlvN01TZTgzVllQbkZQUXZRcnVaM19xN05pT1VkZHNtdUh4azVuUHYzNF9KaFdLWHZtLVpHcEhISnFFYVVmWDlaaGJTZEktZ1dCNXZfUUY4OA?oc=5)
+
+---
+
+### [La región de Sonora es declarada libre de paludismo - El Sol de Hermosillo - El Sol de México](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGVQRlJ0V2xhcEY1Rzk3NmhLTDZxY20tV3M1YzRTaTlHalBCR2xnNWU3U0R5Vy11ZzhLSEFZTVZhYjNwazV5TFJsS2U1OE1hQ3Y3TmI0OUFqVDdTZFlTZ095N0hUSkZhUzdBN3JWbllwTnlON0lWOVg4cWZBTXZPYlhCTHp2NzJ1NE0yUFQzVFVhUEpKaHYxWVktWF9xN20yLTN4SUVB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGVQRlJ0V2xhcEY1Rzk3NmhLTDZxY20tV3M1YzRTaTlHalBCR2xnNWU3U0R5Vy11ZzhLSEFZTVZhYjNwazV5TFJsS2U1OE1hQ3Y3TmI0OUFqVDdTZFlTZ095N0hUSkZhUzdBN3JWbllwTnlON0lWOVg4cWZBTXZPYlhCTHp2NzJ1NE0yUFQzVFVhUEpKaHYxWVktWF9xN20yLTN4SUVB?oc=5)
+
+---
+
+### [Informe mundial sobre malaria 2026](https://news.google.com/rss/articles/CBMizwFBVV95cUxPWXNwcDFCcmNZUjNmRFhBd08zdFdNR3ZvNmoyTno3X1dCREdaSnU1MWNOYXpBVHFWUVg1N0s1MWJkME8xMlhTdWhRbUN5ak1MZmdIYU9rd25rczY0RERQd2FoS2YyZkZxdllpMy1PMHE0TVI3eWVFTFRzSWdmam1uQ1BhajRQUHc4UnpJOXpKNVRySkpBd0JyMWV5dmxsa0dsclNUdjEtWWowM2Z3TDhvV2FhekhKV0JaREdrc1h6dUlsSmMzeEJnWm52cmJIQXM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [lagacetaonline.com.ar](https://news.google.com/rss/articles/CBMizwFBVV95cUxPWXNwcDFCcmNZUjNmRFhBd08zdFdNR3ZvNmoyTno3X1dCREdaSnU1MWNOYXpBVHFWUVg1N0s1MWJkME8xMlhTdWhRbUN5ak1MZmdIYU9rd25rczY0RERQd2FoS2YyZkZxdllpMy1PMHE0TVI3eWVFTFRzSWdmam1uQ1BhajRQUHc4UnpJOXpKNVRySkpBd0JyMWV5dmxsa0dsclNUdjEtWWowM2Z3TDhvV2FhekhKV0JaREdrc1h6dUlsSmMzeEJnWm52cmJIQXM?oc=5)
+
+---
+
+### [Certifican a Sonora libre de transmisión autóctona de paludismo - Radio Sonora](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN21SUTFmeWhfSWFuM0ZCbXJwWGRXVzVCMDZuTVBtNVo5U0ViNklLZURrT2drOFd2X3hrejJ5Q1h5Vm5vbVk2RHgzeGRiZTRqSGNIOUIzdjVsdmJKclpQZVVNS2Q2cm1zOS1jcjZOWUtSeTVPR2x1SmRJNVowYVZJQ2RHZjJFZGExOFlQM19RQnp0OFZuZnkwX2Utcw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Radio Sonora](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN21SUTFmeWhfSWFuM0ZCbXJwWGRXVzVCMDZuTVBtNVo5U0ViNklLZURrT2drOFd2X3hrejJ5Q1h5Vm5vbVk2RHgzeGRiZTRqSGNIOUIzdjVsdmJKclpQZVVNS2Q2cm1zOS1jcjZOWUtSeTVPR2x1SmRJNVowYVZJQ2RHZjJFZGExOFlQM19RQnp0OFZuZnkwX2Utcw?oc=5)
+
+---
+
+### [Sonora obtiene certificación como estado libre de paludismo - RTN Medios](https://news.google.com/rss/articles/CBMikwFBVV95cUxONEFvOXpoUG5scGRNQ1Z4OFZGcTV5S3pnbzdqQmtCSXhKSmFMZDUxWndfeC04OVZwcVdVMjIxanhzM3BEbzB2ak80ajl6NEw2MUd6Z3NIX2M0TE1ickl4cFpGWG13NlpzSF9PRDhtNlRaeC1CV0dQUnF1X0lPaFl2eHpFbTYwd0dodFYxMXpRcFlYaHM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [RTN Medios](https://news.google.com/rss/articles/CBMikwFBVV95cUxONEFvOXpoUG5scGRNQ1Z4OFZGcTV5S3pnbzdqQmtCSXhKSmFMZDUxWndfeC04OVZwcVdVMjIxanhzM3BEbzB2ak80ajl6NEw2MUd6Z3NIX2M0TE1ickl4cFpGWG13NlpzSF9PRDhtNlRaeC1CV0dQUnF1X0lPaFl2eHpFbTYwd0dodFYxMXpRcFlYaHM?oc=5) · [Expreso](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGc3eTg4cUxXS0NGMkwyVHJWYUJnaUV5MDdfVlNZVWVwUDBaVUpVVGR1dEMzWTBTc2NESmpJT2ZST3M5ajFpeWs5U2l1ZGJNTnF1THdhZjVETlBhbDFhbGhhSkNCUmNPTEg5Ykw5NTBCdVN5TzFQWFU1S3lOS1FjQXJVdl9OV0RZd0J2NE9KSlRSS3E5YnVEZ3YxV2Zrd3UxQVHSAacBQVVfeXFMUGswQjNta1B3MERSc3gyTnY5bGxEcWlWenFDV0J5ZGRQM3JSYkJudnpKWHlnMkxjY2xoYk5IbDJSRUpaQmRSRk1uSWw1ZE5MQ3Y5bS0tWThKZURRam9UMUNMUUZKSUw2S1czQ3hLVTBZM3ZvRmVUbDNXV2hKemp4VnNXX3dCb2JEMzB1MGQ5XzExa0I2MU1PR29NX3pzYWFQeFp4YUtsclU?oc=5)
+
+---
+
+### [Confirman eliminación de la transmisión de la enfermedad del paludismo en Sonora - Proyecto Puente](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXBZVjBBekNaanJXZy02UDd6NXZxeVdmRWppcHEzOWppRk9vU1VhVkVZUVFNSEpkZ3lfZW92b19yVlBEaWRud0pla3RhMkpZcHVSSzhEMVNIa1BNNW5UUkkzOUlVd2tBSVEwQkxjNnpISVJXaml5TlhISXhpeHA3cDZzZjBtMFEzLXJjblN6YXFBdkVnT3ZFZXR4SUgwVXNTR2FrSUJITDlJOEltT3VieE9kXzNTM0w5ZXpyOGdqcw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Proyecto Puente](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXBZVjBBekNaanJXZy02UDd6NXZxeVdmRWppcHEzOWppRk9vU1VhVkVZUVFNSEpkZ3lfZW92b19yVlBEaWRud0pla3RhMkpZcHVSSzhEMVNIa1BNNW5UUkkzOUlVd2tBSVEwQkxjNnpISVJXaml5TlhISXhpeHA3cDZzZjBtMFEzLXJjblN6YXFBdkVnT3ZFZXR4SUgwVXNTR2FrSUJITDlJOEltT3VieE9kXzNTM0w5ZXpyOGdqcw?oc=5)
+
+---
+
+### [Sonora recibe reconocimiento nacional por eliminar la transmisión local de paludismo - Medios OBSON](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnE1enBLc3l4aU9QMmp3RHpaUUNuMkRUVGx4clN0MVRmU0xDZ2trNmNVckRiRVdJeXZKNWFoMHJpVC15bG1fT0dWQy1tRVQ4T1FLMEtBcEJ4ZkhWSHRibjJYczRpTWcydnBveHg2Qkk0V0xUQnpNY3JRaHNSZmxGYTdFRm80SndEaDM3M3pRcmRxSjVZbHV0UE9xTW1ONXVNRkxXS0pCdENKWEFhZnB3dXhLaFVScDl3T3pFYQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Medios OBSON](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnE1enBLc3l4aU9QMmp3RHpaUUNuMkRUVGx4clN0MVRmU0xDZ2trNmNVckRiRVdJeXZKNWFoMHJpVC15bG1fT0dWQy1tRVQ4T1FLMEtBcEJ4ZkhWSHRibjJYczRpTWcydnBveHg2Qkk0V0xUQnpNY3JRaHNSZmxGYTdFRm80SndEaDM3M3pRcmRxSjVZbHV0UE9xTW1ONXVNRkxXS0pCdENKWEFhZnB3dXhLaFVScDl3T3pFYQ?oc=5)
+
+---
+
+### [Sonora luchó contra el paludismo desde los años cuarenta y ahora recibe la certificación como estado libre de transmisión - El Imparcial](https://news.google.com/rss/articles/CBMiggJBVV95cUxPaGRqdDVjTXJmMHVFU25UMGtBbTBCRk8zNG5nTG9mOXgwSko2RjNDbUdISG96ZzhGZDlzTTFFOGhtR0hIZ19UNk9RY2RjSXBBdWt3WU5uc3E2d2FvSXZSWG1BUmNkZGVOQWdnX0ZuZVF5T3F1SkY0SXdlSVk1NzI2WVJyczF5b2Q5SjFPT2FXaDVjSTREcmY1YV84WVR1LUdkYWM3X2VsTEFYX0YyTlByUVhVeDNKUF9mOERTZDdxNk9tcXlNRDlZM0tQMDM0MTl0QWtpSENMNlk0VmZreTFLMGd1eEdXbUlRLTBXeENsSGdndG95eE1mVU9hT0JjdlREMmfSAZwCQVVfeXFMT190M25lQXQ2bTdveWI4NnZXLXJHRnlUekVITms5YjJhRlZQd2hUZUFhTXl6N2x0VTd5aEdVOV82YUpKaGx6VmQ2SDZ2T3IyT3pLSEg1T0ZlZ244bXJaeENjTlpHSFpMa3lFRVFNS3hNTnlxY1JUTkY2R2NPRGY4ckFDSURxX0tVMTBSQXJKZ1RQdFNHeDVEMTJtZnphclZkYWVIdzhmaHpoNFFnU2hKcU01UG1iZndvQ0hkWklPQU1SZmJWZXVRMlZGYW1Vbm10RF95VkdnT1lfOUFvdnRlY0NwU0E0VkExN3FQWFZzRWF0VTF1SGd1em5lNXRENTQ1amI2M0RITTJweFdybXVPWmtzcDBxWm5XTllqOGI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Imparcial](https://news.google.com/rss/articles/CBMiggJBVV95cUxPaGRqdDVjTXJmMHVFU25UMGtBbTBCRk8zNG5nTG9mOXgwSko2RjNDbUdISG96ZzhGZDlzTTFFOGhtR0hIZ19UNk9RY2RjSXBBdWt3WU5uc3E2d2FvSXZSWG1BUmNkZGVOQWdnX0ZuZVF5T3F1SkY0SXdlSVk1NzI2WVJyczF5b2Q5SjFPT2FXaDVjSTREcmY1YV84WVR1LUdkYWM3X2VsTEFYX0YyTlByUVhVeDNKUF9mOERTZDdxNk9tcXlNRDlZM0tQMDM0MTl0QWtpSENMNlk0VmZreTFLMGd1eEdXbUlRLTBXeENsSGdndG95eE1mVU9hT0JjdlREMmfSAZwCQVVfeXFMT190M25lQXQ2bTdveWI4NnZXLXJHRnlUekVITms5YjJhRlZQd2hUZUFhTXl6N2x0VTd5aEdVOV82YUpKaGx6VmQ2SDZ2T3IyT3pLSEg1T0ZlZ244bXJaeENjTlpHSFpMa3lFRVFNS3hNTnlxY1JUTkY2R2NPRGY4ckFDSURxX0tVMTBSQXJKZ1RQdFNHeDVEMTJtZnphclZkYWVIdzhmaHpoNFFnU2hKcU01UG1iZndvQ0hkWklPQU1SZmJWZXVRMlZGYW1Vbm10RF95VkdnT1lfOUFvdnRlY0NwU0E0VkExN3FQWFZzRWF0VTF1SGd1em5lNXRENTQ1amI2M0RITTJweFdybXVPWmtzcDBxWm5XTllqOGI?oc=5)
+
+---
+
+### [La OMS advirtió que la lucha contra la malaria se estanca: 287 millones de casos en el mundo, aunque Colombia y Brasil reducen sus contagios - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPblE4NmVhSHBheTlzR0F2dkVJaUt1U2MxTHJGWGstcEtZcVpYUHI2b05DN2NXSlJyb0RPRHA4VDBZLVprVWpjZHNCZVhXY1dhcXZza1A5a2hxRHRqVXdyeG5XZVlZWl9oUDBNd284czZ0RXFMeTJFQ3V1VFNaM2RvRGpYWWJYUW1ZX3F2VDgxdXp3dmdud3d3QTZoUExNWmVENW9YdTZZWHRMVHpfZnhseQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPblE4NmVhSHBheTlzR0F2dkVJaUt1U2MxTHJGWGstcEtZcVpYUHI2b05DN2NXSlJyb0RPRHA4VDBZLVprVWpjZHNCZVhXY1dhcXZza1A5a2hxRHRqVXdyeG5XZVlZWl9oUDBNd284czZ0RXFMeTJFQ3V1VFNaM2RvRGpYWWJYUW1ZX3F2VDgxdXp3dmdud3d3QTZoUExNWmVENW9YdTZZWHRMVHpfZnhseQ?oc=5)
+
+---
+
+### [Trasladan en helicóptero a Cartagena a un viajero de 30 años enfermo de malaria - La Opinión de Murcia](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHcyS3ZFdUhnQS0zR1hhM1M5VVRTRVJLbzBnNXJodS1lV1Vkdm12U3FMdmpseGxsOEVfU1BnN001cm9XbDVhZUFXS09WWm83bzRyX08yWHlIb0Z1ckpHem5ZVTJ3bGNudXNlNzJKXzYyM0R1VmN3Uk52YWdpNGVDZWk0X0tCVFA1SzZNSElQNGNEeU1SMkR4TWM2a0hLMGFId09TTVYzWmtldzNLTFR5Q9IBtgFBVV95cUxNRFp3R2lCSFlCdU5tWW9lVEZIekdpQkxVTTV0UHpEczNPZ0djTF9NLTNuQ0U1Sl9LQ2VGX0NXZ3BRUXhlNWZYR1FIUEozdVVwbzJERU5DRUJ5TFRoSlU2UV9wMzczVEJmRWpQakQybHI4TzVBbjgyTEE3eTFvT3REVGIwOEV6OTl0c3lYYXpOWkxqbXE4NzVERkQyOElVZktXbkxjMVVTWjR4cUhjZ0kwMUtrclRldw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [La Opinión de Murcia](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHcyS3ZFdUhnQS0zR1hhM1M5VVRTRVJLbzBnNXJodS1lV1Vkdm12U3FMdmpseGxsOEVfU1BnN001cm9XbDVhZUFXS09WWm83bzRyX08yWHlIb0Z1ckpHem5ZVTJ3bGNudXNlNzJKXzYyM0R1VmN3Uk52YWdpNGVDZWk0X0tCVFA1SzZNSElQNGNEeU1SMkR4TWM2a0hLMGFId09TTVYzWmtldzNLTFR5Q9IBtgFBVV95cUxNRFp3R2lCSFlCdU5tWW9lVEZIekdpQkxVTTV0UHpEczNPZ0djTF9NLTNuQ0U1Sl9LQ2VGX0NXZ3BRUXhlNWZYR1FIUEozdVVwbzJERU5DRUJ5TFRoSlU2UV9wMzczVEJmRWpQakQybHI4TzVBbjgyTEE3eTFvT3REVGIwOEV6OTl0c3lYYXpOWkxqbXE4NzVERkQyOElVZktXbkxjMVVTWjR4cUhjZ0kwMUtrclRldw?oc=5)
+
+---
+
+### [Soconusco: el mosquito del paludismo ya resiste dos insecticidas comunes](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm9PTm81REFtSE02dlV0dHR1UWZBLWNRYy1QdVZlcXhuZ3Z1YnF5UkM0Q3M5OVZxbkRPZkh5N25yNEpER1ZWeVZYbUpaNzd6dTZrb3k5V1lhWjhEdWEtc2lFcFNBQ19uSnBLVlU2b2VqdUFrcFNoYmRmenNqeUtmc1dpWGdQdmVNemVlMFY4c0o3V01kMk42SnFQbWNNeDlLZmp2Qm9tQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [alertachiapas.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm9PTm81REFtSE02dlV0dHR1UWZBLWNRYy1QdVZlcXhuZ3Z1YnF5UkM0Q3M5OVZxbkRPZkh5N25yNEpER1ZWeVZYbUpaNzd6dTZrb3k5V1lhWjhEdWEtc2lFcFNBQ19uSnBLVlU2b2VqdUFrcFNoYmRmenNqeUtmc1dpWGdQdmVNemVlMFY4c0o3V01kMk42SnFQbWNNeDlLZmp2Qm9tQQ?oc=5)
+
+---
+
+### [Certifican a Jalisco como Estado Libre de Paludismo](https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3FXLWo3T0xlTUxrVVdzY2VaTG92U1Jxa3VkcllMaGpKNXZCZnJNMVBLcjBTRHRtS191QXFnLUVHaHl4LUpPcklBTFVsaUR6Z0dHLUlaV2dmMG9SbFZhNFFUU05lVzVrOXNrd2FaVGtMYzJEdG9MdGNXRlBHcUFhcWNsR3N3VEozTnljdjgxcmhnaEhCa1JPRUlxejIxTWZyX3JRVjZpaUJqVHdLSTFZ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Notigram](https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3FXLWo3T0xlTUxrVVdzY2VaTG92U1Jxa3VkcllMaGpKNXZCZnJNMVBLcjBTRHRtS191QXFnLUVHaHl4LUpPcklBTFVsaUR6Z0dHLUlaV2dmMG9SbFZhNFFUU05lVzVrOXNrd2FaVGtMYzJEdG9MdGNXRlBHcUFhcWNsR3N3VEozTnljdjgxcmhnaEhCa1JPRUlxejIxTWZyX3JRVjZpaUJqVHdLSTFZ?oc=5)
+
+---
+
+### [Obtiene Jalisco certificación como Estado Libre de Paludismo - Quadratin Jalisco](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWk5OGhXcmwtTmJVd0p4ZTJIN25SNk9feHBQLWkwWU1rNUVreTBMbGRNSmUzQkNHY0VXUDVVaU1hUkVKNUhLdG82LXdnTzhQU1FLOUp0XzF4eVkycTlOSF8xakh4a1A5SVVrbGxBUkVoMVFnV2lZbmtjdVc1aDlDbVlkVWFLVS1VZ1NMVFRFREowLUV4NHo0RWJJLTZFcW1qZkE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Quadratin Jalisco](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWk5OGhXcmwtTmJVd0p4ZTJIN25SNk9feHBQLWkwWU1rNUVreTBMbGRNSmUzQkNHY0VXUDVVaU1hUkVKNUhLdG82LXdnTzhQU1FLOUp0XzF4eVkycTlOSF8xakh4a1A5SVVrbGxBUkVoMVFnV2lZbmtjdVc1aDlDbVlkVWFLVS1VZ1NMVFRFREowLUV4NHo0RWJJLTZFcW1qZkE?oc=5)
+
+---
+
+### [Yucatán logra certificación nacional por eliminar transmisión de paludismo - Reporte Indigo](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnVhREZXbVBwQlliWFJHZS1tUTZBX3pGQjdja2xrWjkxOTVfQnhEc2VzVmRocXc2QXVwc0xLYUlPLUYybGFBalp6cHllb0lMY3dmUTAtOHpTelVSb2dNNUNGelQ5TF81a3ZPVjlkSC0zWUFMRm9GX05QUGRPTmRuemkyMVA3dDNNNWVfcG42b3V2VFdyYzJ0VDliaWo0c1JmcmgzY3FhVGtQbm1JaUx6VTBkSWZybFBKT3FUc25Obm45eXFsMXZzSUpSX0E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Reporte Indigo](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnVhREZXbVBwQlliWFJHZS1tUTZBX3pGQjdja2xrWjkxOTVfQnhEc2VzVmRocXc2QXVwc0xLYUlPLUYybGFBalp6cHllb0lMY3dmUTAtOHpTelVSb2dNNUNGelQ5TF81a3ZPVjlkSC0zWUFMRm9GX05QUGRPTmRuemkyMVA3dDNNNWVfcG42b3V2VFdyYzJ0VDliaWo0c1JmcmgzY3FhVGtQbm1JaUx6VTBkSWZybFBKT3FUc25Obm45eXFsMXZzSUpSX0E?oc=5)
+
+---
+
+### [Autoridades federales certifican a Guanajuato como un estado libre de transmisiones de paludismo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5)
+
+2026-12-06 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5)
+
+---
+
+### [Tres personas contrajeron malaria tras regresar de África.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5)
+
+---
+
+### [Consolida Baja California años de trabajo en salud y logra certificación como entidad libre de paludismo - Uniradio Informa](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlpLRVNEOG8tY1J0SmxGUVNRSGNKX1g1eEdnYVQwX2xOZkJ5NFFRd1J1X0hnTTZHSmhFeVpKUzJrczZrSVNLUEhULU1hYWhiZ2ttSFR3MlA4UC1jS1pCTEZkbm5rMnVhNzVZWEowd0FvMlU2X0d4MGNlRTRfNkIwWGdhc0M1bUUyV1EyYVFRNVJjSVBzbFk0ZkRQMnRIM1Y1VUJRRWhnNXFvTWo0amJaeEU5Tk9nRFJWQW1uaGVXSC14am9KZHBOTXJRT1NFYS1vOHo2WEpBMUdNRFZWdUNN?oc=5)
+
+2026-12-05 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Uniradio Informa](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlpLRVNEOG8tY1J0SmxGUVNRSGNKX1g1eEdnYVQwX2xOZkJ5NFFRd1J1X0hnTTZHSmhFeVpKUzJrczZrSVNLUEhULU1hYWhiZ2ttSFR3MlA4UC1jS1pCTEZkbm5rMnVhNzVZWEowd0FvMlU2X0d4MGNlRTRfNkIwWGdhc0M1bUUyV1EyYVFRNVJjSVBzbFk0ZkRQMnRIM1Y1VUJRRWhnNXFvTWo0amJaeEU5Tk9nRFJWQW1uaGVXSC14am9KZHBOTXJRT1NFYS1vOHo2WEpBMUdNRFZWdUNN?oc=5)
+
+---
+
+### [Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWlibXdqOGpLMmp4Wnd6aWJYQ212bTlncVFCSXg2X3d1V2xoQ1JGNm9mNG5SNEdsZzZSZjNEemlVN3JSTWFlSmY0UzhidEl0RFhWcnFwMnhMalpxZG5HNHZtdjBzYVRCZjE5b0k3WVQyaTl4eTFhMW1CQ2NmTHdJX1JYbjNSeUJ6Uk1OVmxuaEdCYWtNVklBN0xLd0FHaVBYbVY3QW1Ka3NiXzVJdzBpVXJLRGpjLXBvQnVOZ194Rk5OWWRCZTRR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [agendahidalguense](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWlibXdqOGpLMmp4Wnd6aWJYQ212bTlncVFCSXg2X3d1V2xoQ1JGNm9mNG5SNEdsZzZSZjNEemlVN3JSTWFlSmY0UzhidEl0RFhWcnFwMnhMalpxZG5HNHZtdjBzYVRCZjE5b0k3WVQyaTl4eTFhMW1CQ2NmTHdJX1JYbjNSeUJ6Uk1OVmxuaEdCYWtNVklBN0xLd0FHaVBYbVY3QW1Ka3NiXzVJdzBpVXJLRGpjLXBvQnVOZ194Rk5OWWRCZTRR?oc=5)
+
+---
+
+### [Reconoce SS a Coahuila y otros 17 estados, por sumar tres años sin transmisión autóctona de paludismo - La Rancherita del Aire, desde Piedras Negras, Coahuila, México.](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdkg4a2NDbGoyME9aekpFcm1tUDlmMUJhRDNKaDdBbEtMUkdpVnJIR1VucjZ4U3lSUEpZTVI1eFNxdmhhdUdHdnpzSEp3RE56OGlEUjF4ZFBaWFF3M3E5T0czd09fY0I0ekVKM3JIdXpCSEtGT2ZTQjRSWWd2alZJOGhNU2RiNmVPM0xQeFJ3SmttSEFuZnY0U0JyRU91cDdHa3FFWXM5Y2h4OUNhU05IZXZQSkRqZGs5WmVtV2h0UmJvN1c4akNXbWtIYnh4LXJsSFZyaEREZC1RenRFSll4R3hjNmZaMUpRWjhUcQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [La Rancherita del Aire, desde Piedras Negras, Coahuila, México.](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdkg4a2NDbGoyME9aekpFcm1tUDlmMUJhRDNKaDdBbEtMUkdpVnJIR1VucjZ4U3lSUEpZTVI1eFNxdmhhdUdHdnpzSEp3RE56OGlEUjF4ZFBaWFF3M3E5T0czd09fY0I0ekVKM3JIdXpCSEtGT2ZTQjRSWWd2alZJOGhNU2RiNmVPM0xQeFJ3SmttSEFuZnY0U0JyRU91cDdHa3FFWXM5Y2h4OUNhU05IZXZQSkRqZGs5WmVtV2h0UmJvN1c4akNXbWtIYnh4LXJsSFZyaEREZC1RenRFSll4R3hjNmZaMUpRWjhUcQ?oc=5)
+
+---
+
+### [Reconocen a Coahuila por mantener tres años sin paludismo autóctono - El Siglo de Torreón](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUNtdV9LTkc0ZWR5TlN5XzZLUTRScTRsU2FzSEFmMWtjenV1NW5xRm9BaE9HaUxLVXlmc3RkWjBXb3FzUlNEVzMxZk55VUtfV2V5YWRXWGh4VE1qcDI4TlJQelY0V3c1QndyQTNwcFdxRlhPT0RscUhPbWVyczdzUmhhUVRTekxTRWk1ZHJtd0FzZU1EcG53dEZTSnRCUnNNLUVvdFZObThJUnJxemlTVEh4WjdmXzhyUVNtRkJR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Siglo de Torreón](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUNtdV9LTkc0ZWR5TlN5XzZLUTRScTRsU2FzSEFmMWtjenV1NW5xRm9BaE9HaUxLVXlmc3RkWjBXb3FzUlNEVzMxZk55VUtfV2V5YWRXWGh4VE1qcDI4TlJQelY0V3c1QndyQTNwcFdxRlhPT0RscUhPbWVyczdzUmhhUVRTekxTRWk1ZHJtd0FzZU1EcG53dEZTSnRCUnNNLUVvdFZObThJUnJxemlTVEh4WjdmXzhyUVNtRkJR?oc=5)
+
+---
+
+### [Hidalgo recibe certificación por 27 años sin transmisión autóctona de paludismo - Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVS0zT2hZRmRaM2dYV01KMTFRRW9wQnZ3Y1VaSF9KRkcwcTJCWmxhX2xSX3JNZWc4U2lzNzh6Mmg2UllRSEdtQVFtVzNmaHc4LUpnb19ycngwbGZLVnlGOW94aXVBNzlVVlJ6aFhaaDJyUWFPeXVTN25UbklHZWt6ZWdTeUJmQnNrVXlZZ0Q3MjVXY2RaWGJPZ0ZnT0gwX0d1N0dKQzQ5UERsaW1ZZU1TRk80SDl4Zw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Noticias - Énfasis](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVS0zT2hZRmRaM2dYV01KMTFRRW9wQnZ3Y1VaSF9KRkcwcTJCWmxhX2xSX3JNZWc4U2lzNzh6Mmg2UllRSEdtQVFtVzNmaHc4LUpnb19ycngwbGZLVnlGOW94aXVBNzlVVlJ6aFhaaDJyUWFPeXVTN25UbklHZWt6ZWdTeUJmQnNrVXlZZ0Q3MjVXY2RaWGJPZ0ZnT0gwX0d1N0dKQzQ5UERsaW1ZZU1TRk80SDl4Zw?oc=5)
+
+---
+
+### [Hidalgo 27 años sin paludismo - Diario Vía Libre](https://news.google.com/rss/articles/CBMibEFVX3lxTE5xa1R0Sklkc0JlY0ctR0dlck93VVNpd1k4RWU3aE1UUlVFSlY2WWxZTUlIU3dfWFM0dHYyTmx4SFZjWHhySHlsTmJ6dmRxUjdsTUZTYmhGR05WVjYtZEpPckIxQnM4UjhQWjBiVw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Diario Vía Libre](https://news.google.com/rss/articles/CBMibEFVX3lxTE5xa1R0Sklkc0JlY0ctR0dlck93VVNpd1k4RWU3aE1UUlVFSlY2WWxZTUlIU3dfWFM0dHYyTmx4SFZjWHhySHlsTmJ6dmRxUjdsTUZTYmhGR05WVjYtZEpPckIxQnM4UjhQWjBiVw?oc=5)
+
+---
+
+### [Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo - Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
+
+---
+
+### [NAYARIT ES RECONOCIDO POR SUS ACCIONES CONTRA EL PALUDISMO - Periódico Express de Nayarit](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMVZLQ2NuTTBtZXdzQzFQS0J0UEd2LUoyd0pQS3FaRFdEX2pyeFRwQVRPelhING91aUVnRnpfWjIyTEplMTNoQVJvNmRKMUpkdkY5OUVB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Periódico Express de Nayarit](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMVZLQ2NuTTBtZXdzQzFQS0J0UEd2LUoyd0pQS3FaRFdEX2pyeFRwQVRPelhING91aUVnRnpfWjIyTEplMTNoQVJvNmRKMUpkdkY5OUVB?oc=5)
+
+---
+
+### [Puebla recibe certificado por tres años sin transmisión local de paludismo](https://news.google.com/rss/articles/CBMic0FVX3lxTFBQd3h4UnRzUGsxWEVFMzFJVE1lbldoekpMVHQ2VXZlckhERHJzRWNNVGNiTXM0OXctOFpFMm1EMkVCZ1hoaDN2cnVqQ1Y3dC1MOVBCeHdqVV9CVWZ3QTNtSVBSdzhQVnBCSFczTzV0NnNwam8?oc=5)
+
+2026-12-04 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Poblanerías](https://news.google.com/rss/articles/CBMic0FVX3lxTFBQd3h4UnRzUGsxWEVFMzFJVE1lbldoekpMVHQ2VXZlckhERHJzRWNNVGNiTXM0OXctOFpFMm1EMkVCZ1hoaDN2cnVqQ1Y3dC1MOVBCeHdqVV9CVWZ3QTNtSVBSdzhQVnBCSFczTzV0NnNwam8?oc=5)
+
+---
+
+### [Michoacán, territorio protegido de paludismo tras 22 años sin transmisión local](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFRzbWFBMjhqN1pYSjlxNnhIdXJSWnFGVkNRTndKT0R1NlM3Z1lEOE5YVVVPTGhYUC14X1B6UG95RzF2d3c1UVQxRV9GRU40SGxJYnc3S3pWNC1OVDNBZ05Tc0tmdVlxYUI0dnpMS0VQUUhsWWMwQ0Z0VFJRWllBOQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFRzbWFBMjhqN1pYSjlxNnhIdXJSWnFGVkNRTndKT0R1NlM3Z1lEOE5YVVVPTGhYUC14X1B6UG95RzF2d3c1UVQxRV9GRU40SGxJYnc3S3pWNC1OVDNBZ05Tc0tmdVlxYUI0dnpMS0VQUUhsWWMwQ0Z0VFJRWllBOQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

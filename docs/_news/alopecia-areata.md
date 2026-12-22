@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre pelada (alopecia areata)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre pelada (alopecia areata). 7 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre pelada (alopecia areata). 7 noticias, 7 medicamentos relacionados."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre pelada (alopecia areata)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre pelada (alopecia areata)?">
-<strong>pelada (alopecia areata)</strong> tiene actualmente <strong>7 noticias</strong> y 4 medicamentos relacionados.
+<strong>pelada (alopecia areata)</strong> tiene actualmente <strong>7 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,9 +26,12 @@ Esta página reúne las últimas noticias de salud sobre «pelada» y enumera po
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/fluocinonida/' | relative_url }}">Fluocinonida</a></li>
 <li><a href="{{ '/drugs/fluocinonide/' | relative_url }}">Fluocinonide</a></li>
 <li><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">Hydrocortisone</a></li>
+<li><a href="{{ '/drugs/prednisolona/' | relative_url }}">Prednisolona</a></li>
 <li><a href="{{ '/drugs/prednisolone/' | relative_url }}">Prednisolone</a></li>
+<li><a href="{{ '/drugs/prednisona/' | relative_url }}">Prednisona</a></li>
 <li><a href="{{ '/drugs/prednisone/' | relative_url }}">Prednisone</a></li>
 </ul>
 </div>

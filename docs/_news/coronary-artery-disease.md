@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad coronaria (coronary artery disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad coronaria (coronary artery disease). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad coronaria (coronary artery disease). 4 noticias, 4 medicamentos relacionados."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre enfermedad coronaria (coronary artery disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad coronaria (coronary artery disease)?">
-<strong>enfermedad coronaria (coronary artery disease)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>enfermedad coronaria (coronary artery disease)</strong> tiene actualmente <strong>4 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad coronaria�
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/ebastina/' | relative_url }}">Ebastina</a></li>
 <li><a href="{{ '/drugs/ebastine/' | relative_url }}">Ebastine</a></li>
+<li><a href="{{ '/drugs/vinpocetina/' | relative_url }}">Vinpocetina</a></li>
 <li><a href="{{ '/drugs/vinpocetine/' | relative_url }}">Vinpocetine</a></li>
 </ul>
 </div>

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre herpes genital (herpetic vulvovaginitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre herpes genital (herpetic vulvovaginitis). 1 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre herpes genital (herpetic vulvovaginitis). 1 noticias, 3 medicamentos relacionados."
 permalink: /news/herpetic-vulvovaginitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre herpes genital (herpetic vulvovaginitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre herpes genital (herpetic vulvovaginitis)?">
-<strong>herpes genital (herpetic vulvovaginitis)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
+<strong>herpes genital (herpetic vulvovaginitis)</strong> tiene actualmente <strong>1 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Esta página reúne las últimas noticias de salud sobre «herpes genital» y en
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/fenticonazole/' | relative_url }}">Fenticonazole</a></li>
+<li><a href="{{ '/drugs/idoxuridina/' | relative_url }}">Idoxuridina</a></li>
 <li><a href="{{ '/drugs/idoxuridine/' | relative_url }}">Idoxuridine</a></li>
 </ul>
 </div>

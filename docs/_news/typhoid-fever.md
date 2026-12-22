@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fiebre tifoidea (typhoid fever)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fiebre tifoidea (typhoid fever). 1 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre fiebre tifoidea (typhoid fever). 1 noticias, 4 medicamentos relacionados."
 permalink: /news/typhoid-fever/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre fiebre tifoidea (typhoid fever)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fiebre tifoidea (typhoid fever)?">
-<strong>fiebre tifoidea (typhoid fever)</strong> tiene actualmente <strong>1 noticias</strong> y 3 medicamentos relacionados.
+<strong>fiebre tifoidea (typhoid fever)</strong> tiene actualmente <strong>1 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne las últimas noticias de salud sobre «fiebre tifoidea» y e
 <ul>
 <li><a href="{{ '/drugs/amikacin/' | relative_url }}">Amikacin</a></li>
 <li><a href="{{ '/drugs/imipenem/' | relative_url }}">Imipenem</a></li>
+<li><a href="{{ '/drugs/vancomicina/' | relative_url }}">Vancomicina</a></li>
 <li><a href="{{ '/drugs/vancomycin/' | relative_url }}">Vancomycin</a></li>
 </ul>
 </div>
