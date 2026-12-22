@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre leucodistrofia metacromática (metachromatic leukodystrophy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre leucodistrofia metacromática (metachromatic leukodystrophy). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre leucodistrofia metacromática (metachromatic leukodystrophy). 3 noticias, 1 medicamentos relacionados."
 permalink: /news/metachromatic-leukodystrophy/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre leucodistrofia metacromática (metachromatic leukodystrophy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre leucodistrofia metacromática (metachromatic leukodystrophy)?">
-<strong>leucodistrofia metacromática (metachromatic leukodystrophy)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>leucodistrofia metacromática (metachromatic leukodystrophy)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «leucodistrofia metacr
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Los farmacéuticos reconocen una terapia génica para tratar la leucodistrofia metacromática como el medicamento más innovador de 2026 - Interempresas Media](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1aFlldFVFdnNSUjRMS2RZSVp6dVA3ODU3b0NLTnZSRXAxYkI0NE13amtHVGs2S3FObk9SVTZ6RUZUZGNRbjNxU1BJc3FEZw?oc=5)
+
+2026-12-22
+
+Fuente: [Interempresas Media](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1aFlldFVFdnNSUjRMS2RZSVp6dVA3ODU3b0NLTnZSRXAxYkI0NE13amtHVGs2S3FObk9SVTZ6RUZUZGNRbjNxU1BJc3FEZw?oc=5)
+
+---
 
 ### [Los farmacéuticos premian como medicamento más innovador de 2026 una terapia génica contra la leucodistrofia metacromática](https://news.google.com/rss/articles/CBMihAJBVV95cUxPVFZiOHhKQmtQbWVlYWl0ejkwMGRham4yQ01IQmxnbzZiaHcwWTRScTY2VW16a0FTLUUtWXhZQ2t5OVc2RjJUT09FeFNjdVdJRUpTekRhbTg1Wk9UcThnRmlSdjBVNnhXOXBnU1ZrdXRseDFIWENzaHBEMVVOeDBScDFCdEdBM1Vodk1vVTZZeDR1eGNnZVFzVGZRcTF1NVhfRFluTnExUTdSc09pbnpJeFh0eEhjdTNRWENRcjRYekxGZzEtTmYyeVphUHpQQzR4TGlXcXlIZTlGamtHX0c4X1NsWm1NQndsSjQ2dTNJNVdsOW1qTlhoYnVFMThhY2tmZnlvUQ?oc=5)
 

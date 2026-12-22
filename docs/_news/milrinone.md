@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Milrinone. 9 indicaciones predichas."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Milrinone
@@ -42,6 +42,26 @@ Esta página combina las indicaciones predichas por IA para Milrinone con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Científicos chinos desarrollan un peine electrónico que podría ayudar a combatir la calvicie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [PostaMx](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+---
+
+### [Dr. Marco Romagnoli: «En la alopecia, la genética marca el riesgo, pero no el resultado final»](https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Telva](https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5)
+
+---
 
 ### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
 
@@ -520,26 +540,6 @@ Fuente: [Xataka](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3Nn
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Pulzo](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaTBQOGt0UHYzQjRmWGhiY3ZWelJqb0I0Q2xHSUZjUUhyd3psWENnQ1JxWk80cldDOVBIcUFUbEZDREhUdHhYRzlsVmNNZEg3MXk0U01FbWtvNkVxazdrY01uWWxkUnVDTFlxMlpxY1ZoOEd5WDY0cW1aN1RQUXlVdnp6Qng1YTZqRk53Wll3YVVkWkxjV0tSdGhUOVBycVQ0NDNFSDR0dWd6bVY4VjFKLVBpQTFlcThYcEU00gHAAUFVX3lxTE1meFN6ci13cE5zS1U2QVNmdzN4M2F1RE5sX3Nod1NzaHp5elcyM0tiTkNGY2tjLXg5dkpaOE54TDRKbkFPUVo4Q0JoM2JOaTdOOHp6UFNOQjVnMEZGZERDVGJTOVRxN2x6ako0ZGZIZi1QYXdVYmFtbVBrRUVWYmVPMWFBUnZ2ZHpHbDZ3eFRDdXRRbmdhVnFnOGw2SzRIZF9EWUdJRGwyWEZEaE12UTMtY1lpVjkzZWYyX0tCTnlpdA?oc=5)
-
----
-
-### [Un dolor de cabeza: el complicado historial de Argentina vs. España en lo que va del siglo XXI - El Intransigente](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEZWSmRxaGljVE9naHpELXc1LWF1TDZEc2hjdmt1SWJmakpNUU02d09WdWhTWTFLZDNRY3Rwd2Z2WGJILTNUUTd1aDZjNHRpNmtVRy0wUUt2U3l1a21LRGFaUXhPVWlRMXNGQ192czZ1U1UzSm9IXzBCSmlYY1BlNlNsNHJleGF1ZmhwS2dFMGU4b3NpU2dHYm9zWFFId0dVczItZWg3dnlpZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [El Intransigente](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEZWSmRxaGljVE9naHpELXc1LWF1TDZEc2hjdmt1SWJmakpNUU02d09WdWhTWTFLZDNRY3Rwd2Z2WGJILTNUUTd1aDZjNHRpNmtVRy0wUUt2U3l1a21LRGFaUXhPVWlRMXNGQ192czZ1U1UzSm9IXzBCSmlYY1BlNlNsNHJleGF1ZmhwS2dFMGU4b3NpU2dHYm9zWFFId0dVczItZWg3dnlpZw?oc=5)
-
----
-
-### [Otro dolor de cabeza para San Lorenzo: la FIFA lo inhibió por una millonaria deuda - Diario Uno Santa Fe](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkF3bldYUTZDSWJPczZQamNVa3V3UDRMRWJDUE5Lc0d0RFBneDlQaDRvQ1pnd0lwOC1wa3JJRDlPWHZYbUttR1lOS2VaT3ZuU2t0YktlUm5COHBBNzVIa05UekIwUFUzWVNRVGJtNVQwT0o2b0drYWZZRF8zeW81QU1YMGVfaGhNcjl5WlY1eTRRUE9rc3VQV25hY0N3NlJsdkFtWVNCMjFLemZfc0ZsaXp5dEpGaExjR1llWUdlSkxEYWdp0gHEAUFVX3lxTE9GQXduV1hRNkNJYk9zNlBqY1VrdXdQNExFYkNQTktzR3REUGd4OVBoNG9DWmd3SXA4LXBrcklEOU9YdlhtS21HWU5LZVpPdm5Ta3RiS2VSbkI4cEE3NUhrTlR6QjBQVTNZU1FUYm01VDBPSjZvR2thZllEXzN5bzVBTVgwZV9oaE1yOXlaVjV5NFFQT2tzdVBXbmFjQ3c2Umx2QW1ZU0IyMUt6Zl9zRmxpenl0SkZoTGNHWWVZR2VKTERhZ2k?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Diario Uno Santa Fe](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkF3bldYUTZDSWJPczZQamNVa3V3UDRMRWJDUE5Lc0d0RFBneDlQaDRvQ1pnd0lwOC1wa3JJRDlPWHZYbUttR1lOS2VaT3ZuU2t0YktlUm5COHBBNzVIa05UekIwUFUzWVNRVGJtNVQwT0o2b0drYWZZRF8zeW81QU1YMGVfaGhNcjl5WlY1eTRRUE9rc3VQV25hY0N3NlJsdkFtWVNCMjFLemZfc0ZsaXp5dEpGaExjR1llWUdlSkxEYWdp0gHEAUFVX3lxTE9GQXduV1hRNkNJYk9zNlBqY1VrdXdQNExFYkNQTktzR3REUGd4OVBoNG9DWmd3SXA4LXBrcklEOU9YdlhtS21HWU5LZVpPdm5Ta3RiS2VSbkI4cEE3NUhrTlR6QjBQVTNZU1FUYm01VDBPSjZvR2thZllEXzN5bzVBTVgwZV9oaE1yOXlaVjV5NFFQT2tzdVBXbmFjQ3c2Umx2QW1ZU0IyMUt6Zl9zRmxpenl0SkZoTGNHWWVZR2VKTERhZ2k?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Montelukast. 2 indicaciones predichas."
 permalink: /news/montelukast/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Montelukast
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Montelukast?">
-<strong>Montelukast</strong> tiene actualmente <strong>1 noticias</strong> y 2 indicaciones predichas.
+<strong>Montelukast</strong> tiene actualmente <strong>3 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina las indicaciones predichas por IA para Montelukast con las 
 <p><a href="{{ '/drugs/montelukast/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (3)
+
+### [El relato de Mirtha Legrand a flor de piel por sus 18 días en terapia intensiva por una bronquitis: “Estoy fantástica”](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5lYlZodWpQYVRlRnRoQ0tyZzM5bzN2SktvOW1TelZqZXdtWXBHNlBmVkZYaGo4WlpLMjVrSXB0SmdrOEg3ZF92Ym1fVW9YYmgyS0JwWHN0NzE5dDhGWVdsZ05IYVloZV9sVHh5aTNNNVhtaTFXdHA4Y0NJbzJLZDRuV3pDWGxKZzZTSjczTnI4WVVMaGlVRy1EUFhXM1dVbnR1Y1JtejJic1BKLVFEVXUxbk9RQWpQNHY4bzR3VjQzc3ZHOS1QM3l1SkVxNl92R19qTC1DazRoQmlPZUZPUkNjVVkwaXRucTF2U0VydG1fOExicUHSAZACQVVfeXFMTURSbnhYM01xOWFodnV3cW5wZlRadDNObFpNTm5HZjNBdDhPT1VUQmF1YUp0Q3lmbE5tUXc4MUY4LWRmdDZnU2VGVnEyYW1XaERDcWtTdHZXNmgxQktRRTd2UWdDa25GTnVEbjZLY3NQYW5PV2R3ZGpCRERCTXdHM0d0NzlYYjFMZHhJOWlWRzROcEhIalFlY0RSUzRRYXhsY3NoWC1SN2NkVDRyZVN0cC1GZlZUZU85Y3NXSWEzWVd3WmNTOEk4N0ItTE1LamJfTl9HMWpjTVBXZXdtS0xPMjNQZ2R0eVJEaklUZ21hdnlpbDJOdzlPd2NBV3dwc19fdGgwSURPSmx0ek95NXBiMEI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronquitis</span>
+
+<span class="news-basis">Relación: “bronquitis” → indicación predicha «bronquitis (bronchitis)» (L2)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5lYlZodWpQYVRlRnRoQ0tyZzM5bzN2SktvOW1TelZqZXdtWXBHNlBmVkZYaGo4WlpLMjVrSXB0SmdrOEg3ZF92Ym1fVW9YYmgyS0JwWHN0NzE5dDhGWVdsZ05IYVloZV9sVHh5aTNNNVhtaTFXdHA4Y0NJbzJLZDRuV3pDWGxKZzZTSjczTnI4WVVMaGlVRy1EUFhXM1dVbnR1Y1JtejJic1BKLVFEVXUxbk9RQWpQNHY4bzR3VjQzc3ZHOS1QM3l1SkVxNl92R19qTC1DazRoQmlPZUZPUkNjVVkwaXRucTF2U0VydG1fOExicUHSAZACQVVfeXFMTURSbnhYM01xOWFodnV3cW5wZlRadDNObFpNTm5HZjNBdDhPT1VUQmF1YUp0Q3lmbE5tUXc4MUY4LWRmdDZnU2VGVnEyYW1XaERDcWtTdHZXNmgxQktRRTd2UWdDa25GTnVEbjZLY3NQYW5PV2R3ZGpCRERCTXdHM0d0NzlYYjFMZHhJOWlWRzROcEhIalFlY0RSUzRRYXhsY3NoWC1SN2NkVDRyZVN0cC1GZlZUZU85Y3NXSWEzWVd3WmNTOEk4N0ItTE1LamJfTl9HMWpjTVBXZXdtS0xPMjNQZ2R0eVJEaklUZ21hdnlpbDJOdzlPd2NBV3dwc19fdGgwSURPSmx0ek95NXBiMEI?oc=5)
+
+---
+
+### [El relato de Mirtha Legrand tras 18 días en terapia intensiva: "Tuve una bronquitis muy fuerte](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFdNX1dNcWRPN05sT2pKeTR1ZllfN19GeVo2d1pnSThldnBUbjNjVXN1cVl1bFhrb095dC1aT09WMGNUMDJxc2pOUmxXQmVCU1RIZW5kalhQcXpWVTZObC01TGJoYjVJTUY2MjVGLXROQ3k5ZVJRb1h3ZUcwUTh0QmdDMlk0OGxJNFlaN2RFSmNUT1hIMTVoMEZnbmhidEdZWmxCNktxNHlwOThhRFVPTS1pZWNiLThHQXNneWdSYi11bnNxTmkxRG1Bc3IxNGpNNTMycXhSeDM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronquitis</span>
+
+<span class="news-basis">Relación: “bronquitis” → indicación predicha «bronquitis (bronchitis)» (L2)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFdNX1dNcWRPN05sT2pKeTR1ZllfN19GeVo2d1pnSThldnBUbjNjVXN1cVl1bFhrb095dC1aT09WMGNUMDJxc2pOUmxXQmVCU1RIZW5kalhQcXpWVTZObC01TGJoYjVJTUY2MjVGLXROQ3k5ZVJRb1h3ZUcwUTh0QmdDMlk0OGxJNFlaN2RFSmNUT1hIMTVoMEZnbmhidEdZWmxCNktxNHlwOThhRFVPTS1pZWNiLThHQXNneWdSYi11bnNxTmkxRG1Bc3IxNGpNNTMycXhSeDM?oc=5)
+
+---
 
 ### [Montelukast se asocia con mayor riesgo de trastornos del sueño en niños pequeños](https://news.google.com/rss/articles/CBMivgFBVV95cUxQR1ZLSUpOaXBvN1FVRGN1UWRCcmpTb2tnaHQyUE1RTFo4amhrNlBYWVJNcUZxZ2t5YlV1aFlES0NqZnJ1WlRTOU9kdVUxa2xteTVudl8xQ2JMcDNUMUlVbk9id3BIMkc3NnBBNERGYm4tLTdqTnhLREl6dE5aNmEtN3BWRWl0UXBzck9NMjhWbXM2aUZmbDRUa3JFbHFPRktZcjR2a1lzYXhLOEZjeGJGV2ZvMEtXSEFld3dYc1Z30gGyAUFVX3lxTFBtTlFTNWJtbVJCNXo4ZlFZbk5SMGFwMm1ERFhXY1ZNZTNmbHJKeDZYTlduQ2VuNEtKMThjMnRLZ2ZtOHZERVlBUFRyYmd5NGtaaUNfZ21XeVZkZUpkZWFMU2NmUVVHNERDRTRlaXY1V2FtZVdnaVR4OXB2SVVWQzZyVG5XZjh3UEJ4MnVNaXc4bmlXVDREd1RoaFMyb3hXZGdvT1VHSHlWM2t2aE9kbjJFT2c?oc=5)
 

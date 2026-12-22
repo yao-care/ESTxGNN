@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 26 noticias, 6 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 27 noticias, 6 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre hipertensión (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>26 noticias</strong> y 6 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>27 noticias</strong> y 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (27)
+
+### [La FDA aprueba el medicamento contra la hipertensión arterial no controlada de Mineralys](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTzU4ZzJjTnNQWWpXdW5zTHRrZnJLMXVKdUJtU29RZ3c0b0c1a1J4MUFUa0J2VEx3bW1RLVM0RjVfY1RMZXhKOUZJN0VhUGI1MFZuVzhiZ19nUHRTTGFHaVh0QUlYUnczdHd2TnluT09FSWh3bTJ3dzJxNlUyLTR1MUtpQUd5QkNWaUVadEs3MzNLUjFfak5Xd21kbEVkWjZvQ3hrNWdoNWlzQ2FncGItTUpSbUgyVlpPUHhrOF9hS0Zua2MzQ3NhQlpnRTkwM0RuT0lhbGxR?oc=5)
+
+2026-12-22
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTzU4ZzJjTnNQWWpXdW5zTHRrZnJLMXVKdUJtU29RZ3c0b0c1a1J4MUFUa0J2VEx3bW1RLVM0RjVfY1RMZXhKOUZJN0VhUGI1MFZuVzhiZ19nUHRTTGFHaVh0QUlYUnczdHd2TnluT09FSWh3bTJ3dzJxNlUyLTR1MUtpQUd5QkNWaUVadEs3MzNLUjFfak5Xd21kbEVkWjZvQ3hrNWdoNWlzQ2FncGItTUpSbUgyVlpPUHhrOF9hS0Zua2MzQ3NhQlpnRTkwM0RuT0lhbGxR?oc=5)
+
+---
 
 ### [Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2xkYjh1U0FxRFhrV0YtUWJXRFJ2SFhSMVBnS1ZaZGdnZnRGOTExNUVyRV9xSkctU0I3bjlBTEtBZERrTUlqREIwSnpvVS1KN19KZlpyN09sck9kWVJLY05YOGQ2czI5dzZrRFJLUV9MTjBSNWRtS0ptWE90RnNHa1JoLTlnWGdZUmt2bERTM0p5WVo1MVhFVUYtVWtQdDB6NmRSMnhPT0tCTFNqQ1U4RkthaEhEVjlTdFdETjJsTVI3cWVVMXM4V05RYU9zWDNNZjdvLWJhQkRVdDlIVWVqS0NlamJmQ1ZzaWdjbE1DZ25MS3hGRVRudXpFQTNTTmFMMUt0eTN1d195bEowYVRaWFA5Z9IBmAJBVV95cUxQTGZVaDB2bTVWMmd3Y083b3c2ckdjc2dkZTFTVUZhdjltZm5vUmtfdW8zWHpCNFNhSzR0UWg5aFRCLWVZSXNxOUhYZzNQU0drdG9aR2J6T29VTE9CT19IMUk2QXY1X2JJMi01b2hLUUhIRkRiZmZqZDJNNk1KYmxGaVBoZ2MzbjhJd3lNUS0zZ3Uwel9lM0tvemM0OFo4T2F3c3VTQzIyQlg4em9oNWZxdXNlcTNtTlZ3bGFXcHRVc2dKSTI3NGJoSUdSdUlFLWlfdnU1MHItZXVCSFpyUnR1RFhGQVZ4ZkFPZS1oTDhPSFhSQzZiQWdNYkwtSjVYTEFqSHFjRWJ2WXk3SlM5ZVlYWDhkNlF4MG5a?oc=5)
 

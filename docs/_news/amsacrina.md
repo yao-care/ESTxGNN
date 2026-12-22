@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amsacrina?">
-<strong>Amsacrina</strong> tiene actualmente <strong>1 noticias</strong> y 5 indicaciones predichas.
+<strong>Amsacrina</strong> tiene actualmente <strong>3 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,33 @@ Esta página combina las indicaciones predichas por IA para Amsacrina con las ú
 <li>plasma cell myeloma</li>
 <li>indolent plasma cell myeloma</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronquitis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amsacrina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (3)
+
+### [El relato de Mirtha Legrand a flor de piel por sus 18 días en terapia intensiva por una bronquitis: “Estoy fantástica”](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5lYlZodWpQYVRlRnRoQ0tyZzM5bzN2SktvOW1TelZqZXdtWXBHNlBmVkZYaGo4WlpLMjVrSXB0SmdrOEg3ZF92Ym1fVW9YYmgyS0JwWHN0NzE5dDhGWVdsZ05IYVloZV9sVHh5aTNNNVhtaTFXdHA4Y0NJbzJLZDRuV3pDWGxKZzZTSjczTnI4WVVMaGlVRy1EUFhXM1dVbnR1Y1JtejJic1BKLVFEVXUxbk9RQWpQNHY4bzR3VjQzc3ZHOS1QM3l1SkVxNl92R19qTC1DazRoQmlPZUZPUkNjVVkwaXRucTF2U0VydG1fOExicUHSAZACQVVfeXFMTURSbnhYM01xOWFodnV3cW5wZlRadDNObFpNTm5HZjNBdDhPT1VUQmF1YUp0Q3lmbE5tUXc4MUY4LWRmdDZnU2VGVnEyYW1XaERDcWtTdHZXNmgxQktRRTd2UWdDa25GTnVEbjZLY3NQYW5PV2R3ZGpCRERCTXdHM0d0NzlYYjFMZHhJOWlWRzROcEhIalFlY0RSUzRRYXhsY3NoWC1SN2NkVDRyZVN0cC1GZlZUZU85Y3NXSWEzWVd3WmNTOEk4N0ItTE1LamJfTl9HMWpjTVBXZXdtS0xPMjNQZ2R0eVJEaklUZ21hdnlpbDJOdzlPd2NBV3dwc19fdGgwSURPSmx0ek95NXBiMEI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronquitis</span>
+
+<span class="news-basis">Relación: “bronquitis” → indicación predicha «bronchitis» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5lYlZodWpQYVRlRnRoQ0tyZzM5bzN2SktvOW1TelZqZXdtWXBHNlBmVkZYaGo4WlpLMjVrSXB0SmdrOEg3ZF92Ym1fVW9YYmgyS0JwWHN0NzE5dDhGWVdsZ05IYVloZV9sVHh5aTNNNVhtaTFXdHA4Y0NJbzJLZDRuV3pDWGxKZzZTSjczTnI4WVVMaGlVRy1EUFhXM1dVbnR1Y1JtejJic1BKLVFEVXUxbk9RQWpQNHY4bzR3VjQzc3ZHOS1QM3l1SkVxNl92R19qTC1DazRoQmlPZUZPUkNjVVkwaXRucTF2U0VydG1fOExicUHSAZACQVVfeXFMTURSbnhYM01xOWFodnV3cW5wZlRadDNObFpNTm5HZjNBdDhPT1VUQmF1YUp0Q3lmbE5tUXc4MUY4LWRmdDZnU2VGVnEyYW1XaERDcWtTdHZXNmgxQktRRTd2UWdDa25GTnVEbjZLY3NQYW5PV2R3ZGpCRERCTXdHM0d0NzlYYjFMZHhJOWlWRzROcEhIalFlY0RSUzRRYXhsY3NoWC1SN2NkVDRyZVN0cC1GZlZUZU85Y3NXSWEzWVd3WmNTOEk4N0ItTE1LamJfTl9HMWpjTVBXZXdtS0xPMjNQZ2R0eVJEaklUZ21hdnlpbDJOdzlPd2NBV3dwc19fdGgwSURPSmx0ek95NXBiMEI?oc=5)
+
+---
+
+### [El relato de Mirtha Legrand tras 18 días en terapia intensiva: "Tuve una bronquitis muy fuerte](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFdNX1dNcWRPN05sT2pKeTR1ZllfN19GeVo2d1pnSThldnBUbjNjVXN1cVl1bFhrb095dC1aT09WMGNUMDJxc2pOUmxXQmVCU1RIZW5kalhQcXpWVTZObC01TGJoYjVJTUY2MjVGLXROQ3k5ZVJRb1h3ZUcwUTh0QmdDMlk0OGxJNFlaN2RFSmNUT1hIMTVoMEZnbmhidEdZWmxCNktxNHlwOThhRFVPTS1pZWNiLThHQXNneWdSYi11bnNxTmkxRG1Bc3IxNGpNNTMycXhSeDM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronquitis</span>
+
+<span class="news-basis">Relación: “bronquitis” → indicación predicha «bronchitis» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFdNX1dNcWRPN05sT2pKeTR1ZllfN19GeVo2d1pnSThldnBUbjNjVXN1cVl1bFhrb095dC1aT09WMGNUMDJxc2pOUmxXQmVCU1RIZW5kalhQcXpWVTZObC01TGJoYjVJTUY2MjVGLXROQ3k5ZVJRb1h3ZUcwUTh0QmdDMlk0OGxJNFlaN2RFSmNUT1hIMTVoMEZnbmhidEdZWmxCNktxNHlwOThhRFVPTS1pZWNiLThHQXNneWdSYi11bnNxTmkxRG1Bc3IxNGpNNTMycXhSeDM?oc=5)
+
+---
 
 ### [Novedoso método para calcular la dosis justa en el tratamiento del hipertiroidismo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekRMYTNTT0Z2a3JJbFl6Qnc3NFFMQWhhZFYzRmdmNWtTUkEyUnlnVDgyR01ieGNLREtmYVpSaUt4OTZNa2ZzZFZLZG82dk9wOW5aMGR1V3F0eVBEc0syNXlGVy1va0dTT0VxT212RG9xU1BqcjJwS0N0OGFLNlJoREhWSC1nWEdYTFI1YXFjU1JWWHc5YzlXa2V0am9qN0NudmluNmkyeTRpZG1kbzRxancwLWtScE5Qdm00U0RtQ0VHUkU?oc=5)
 

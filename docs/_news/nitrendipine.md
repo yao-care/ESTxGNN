@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nitrendipine. 3 indicaciones predichas."
 permalink: /news/nitrendipine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Nitrendipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nitrendipine?">
-<strong>Nitrendipine</strong> tiene actualmente <strong>48 noticias</strong> y 3 indicaciones predichas.
+<strong>Nitrendipine</strong> tiene actualmente <strong>49 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Nitrendipine con las
 <p><a href="{{ '/drugs/nitrendipine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
+
+### [La FDA aprueba el medicamento contra la hipertensión arterial no controlada de Mineralys](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTzU4ZzJjTnNQWWpXdW5zTHRrZnJLMXVKdUJtU29RZ3c0b0c1a1J4MUFUa0J2VEx3bW1RLVM0RjVfY1RMZXhKOUZJN0VhUGI1MFZuVzhiZ19nUHRTTGFHaVh0QUlYUnczdHd2TnluT09FSWh3bTJ3dzJxNlUyLTR1MUtpQUd5QkNWaUVadEs3MzNLUjFfak5Xd21kbEVkWjZvQ3hrNWdoNWlzQ2FncGItTUpSbUgyVlpPUHhrOF9hS0Zua2MzQ3NhQlpnRTkwM0RuT0lhbGxR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTzU4ZzJjTnNQWWpXdW5zTHRrZnJLMXVKdUJtU29RZ3c0b0c1a1J4MUFUa0J2VEx3bW1RLVM0RjVfY1RMZXhKOUZJN0VhUGI1MFZuVzhiZ19nUHRTTGFHaVh0QUlYUnczdHd2TnluT09FSWh3bTJ3dzJxNlUyLTR1MUtpQUd5QkNWaUVadEs3MzNLUjFfak5Xd21kbEVkWjZvQ3hrNWdoNWlzQ2FncGItTUpSbUgyVlpPUHhrOF9hS0Zua2MzQ3NhQlpnRTkwM0RuT0lhbGxR?oc=5)
+
+---
 
 ### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
 

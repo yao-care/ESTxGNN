@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Volanesorsen
@@ -90,7 +90,7 @@ Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR
 
 <span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
 
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjU3Y2ZzdWstUmoyQW1HcWNCZUtIOEFzTGZ4S1FrZkwwR0N6NVpDSl9CVGl6MUFFc2NVUFRabm9abHA4bWY1V2ZVTEs3ejlINVdIRFpnOEYzci10ekJfSHJzVi1EUGVzeEZSaG82M0xpWWdlbU9xYUlTREpWQk1hSG4yM0JtMUk4Nlhlc2cxcDM?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE16b0tNQU4ydi1nbm9malhnNTNyc1RCNFpmcURhcEVPWDRKakZCQmhxRG9XUHpUUmozQWxvS1VIRGJoaWpNVzhCWnQtZzBTeElYb3NFSmtGWnAzUzJwQmpzbGpQUVJBMU5ieGEwdU9LUlo3enI4V1NzSA?oc=5)
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjU3Y2ZzdWstUmoyQW1HcWNCZUtIOEFzTGZ4S1FrZkwwR0N6NVpDSl9CVGl6MUFFc2NVUFRabm9abHA4bWY1V2ZVTEs3ejlINVdIRFpnOEYzci10ekJfSHJzVi1EUGVzeEZSaG82M0xpWWdlbU9xYUlTREpWQk1hSG4yM0JtMUk4Nlhlc2cxcDM?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0cl9rYzlmdWN3SDFaRFhFYkpuOFkwWjhFTGMxd2NQRXNya0tGNnRJdFVjN3ppQTdZTzFiWE16R2VubTg3RjlFbkdWTjU1YmplWTlVNjZxSHEwUVV5R1hOVnVqYm1xMm1weVpqYW9RNGhxbUxWYmxn?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE16b0tNQU4ydi1nbm9malhnNTNyc1RCNFpmcURhcEVPWDRKakZCQmhxRG9XUHpUUmozQWxvS1VIRGJoaWpNVzhCWnQtZzBTeElYb3NFSmtGWnAzUzJwQmpzbGpQUVJBMU5ieGEwdU9LUlo3enI4V1NzSA?oc=5)
 
 ---
 

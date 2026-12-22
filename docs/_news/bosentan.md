@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bosentan. 8 indicaciones predichas."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bosentan?">
-<strong>Bosentan</strong> tiene actualmente <strong>45 noticias</strong> y 8 indicaciones predichas.
+<strong>Bosentan</strong> tiene actualmente <strong>46 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Bosentan con las úl
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (46)
+
+### [La FDA aprueba el medicamento contra la hipertensión arterial no controlada de Mineralys](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTzU4ZzJjTnNQWWpXdW5zTHRrZnJLMXVKdUJtU29RZ3c0b0c1a1J4MUFUa0J2VEx3bW1RLVM0RjVfY1RMZXhKOUZJN0VhUGI1MFZuVzhiZ19nUHRTTGFHaVh0QUlYUnczdHd2TnluT09FSWh3bTJ3dzJxNlUyLTR1MUtpQUd5QkNWaUVadEs3MzNLUjFfak5Xd21kbEVkWjZvQ3hrNWdoNWlzQ2FncGItTUpSbUgyVlpPUHhrOF9hS0Zua2MzQ3NhQlpnRTkwM0RuT0lhbGxR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTzU4ZzJjTnNQWWpXdW5zTHRrZnJLMXVKdUJtU29RZ3c0b0c1a1J4MUFUa0J2VEx3bW1RLVM0RjVfY1RMZXhKOUZJN0VhUGI1MFZuVzhiZ19nUHRTTGFHaVh0QUlYUnczdHd2TnluT09FSWh3bTJ3dzJxNlUyLTR1MUtpQUd5QkNWaUVadEs3MzNLUjFfak5Xd21kbEVkWjZvQ3hrNWdoNWlzQ2FncGItTUpSbUgyVlpPUHhrOF9hS0Zua2MzQ3NhQlpnRTkwM0RuT0lhbGxR?oc=5)
+
+---
 
 ### [Ni una gota de alcohol al volante: Guadalajara premia a una treintena de conductores por dar 0,0 en los controles de alcoholemia de la Policía Local](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
 

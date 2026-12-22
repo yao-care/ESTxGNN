@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>22 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>24 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (24)
+
+### [Depresión y cansancio después de un ictus: cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
+
+---
+
+### [El apoyo familiar, el mejor escudo frente a la ansiedad y la depresión de los adolescentes trans y no binarios - Radio Latina 107.1](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObF9IV3BsakdSaUt0bUFFYWkydl9tOUJjV0EwVTNXeVJmTkVYTFBpVzZkU2o2NXpXd1BOTy1xWnBwMHNpQ1BUWVRYX0tZbXE1czNIdEdDMzk3REdVSV9RLWxuN3IyLTZPbHBEM3Y5am5XcFlSdTR1bTkyWjNRSDdsWExVclQ2RTVHaEFNY0lVY1JIRU5mWjk1WFR6NlRLdmtJaE5HaXNPakZLSHpKWnRDZGlOODRQM0p5UTNyX2huLXBhOGd4empzUw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [Radio Latina 107.1](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObF9IV3BsakdSaUt0bUFFYWkydl9tOUJjV0EwVTNXeVJmTkVYTFBpVzZkU2o2NXpXd1BOTy1xWnBwMHNpQ1BUWVRYX0tZbXE1czNIdEdDMzk3REdVSV9RLWxuN3IyLTZPbHBEM3Y5am5XcFlSdTR1bTkyWjNRSDdsWExVclQ2RTVHaEFNY0lVY1JIRU5mWjk1WFR6NlRLdmtJaE5HaXNPakZLSHpKWnRDZGlOODRQM0p5UTNyX2huLXBhOGd4empzUw?oc=5)
+
+---
 
 ### [Depresión, fibromialgia y presión alta, secuelas de la violencia a mujeres - Quadratín Tabasco](https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3dyQ3UtZVNxZzRZdEJTMGc3WTJ0TDdDYVdCbl9faElZb3U1SnVPcFFJYU5TUVJnVDNmMWYzRDg3VFg1X0JwWXlPX1NDTl82U0hrb3ZzWmdUY29sUHRId1IzajRGMHh5a2dqZi1wdVU1WTM1MkhQUG1fbC1WdkRTM1JwT09Vb2RJUHVORUFxdzNMcGpoZG1oMk5lTzlteEFzQnlRRHk4U21vOEE1RnR5cEpB?oc=5)
 

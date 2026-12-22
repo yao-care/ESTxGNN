@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre depresión (depression)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre depresión (depression). 21 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre depresión (depression). 23 noticias, 1 medicamentos relacionados."
 permalink: /news/depression/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre depresión (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre depresión (depression)?">
-<strong>depresión (depression)</strong> tiene actualmente <strong>21 noticias</strong> y 1 medicamentos relacionados.
+<strong>depresión (depression)</strong> tiene actualmente <strong>23 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «depresión» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (23)
+
+### [Depresión y cansancio después de un ictus: cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
+
+2026-12-22
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
+
+---
+
+### [El apoyo familiar, el mejor escudo frente a la ansiedad y la depresión de los adolescentes trans y no binarios - Radio Latina 107.1](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObF9IV3BsakdSaUt0bUFFYWkydl9tOUJjV0EwVTNXeVJmTkVYTFBpVzZkU2o2NXpXd1BOTy1xWnBwMHNpQ1BUWVRYX0tZbXE1czNIdEdDMzk3REdVSV9RLWxuN3IyLTZPbHBEM3Y5am5XcFlSdTR1bTkyWjNRSDdsWExVclQ2RTVHaEFNY0lVY1JIRU5mWjk1WFR6NlRLdmtJaE5HaXNPakZLSHpKWnRDZGlOODRQM0p5UTNyX2huLXBhOGd4empzUw?oc=5)
+
+2026-12-21
+
+Fuente: [Radio Latina 107.1](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObF9IV3BsakdSaUt0bUFFYWkydl9tOUJjV0EwVTNXeVJmTkVYTFBpVzZkU2o2NXpXd1BOTy1xWnBwMHNpQ1BUWVRYX0tZbXE1czNIdEdDMzk3REdVSV9RLWxuN3IyLTZPbHBEM3Y5am5XcFlSdTR1bTkyWjNRSDdsWExVclQ2RTVHaEFNY0lVY1JIRU5mWjk1WFR6NlRLdmtJaE5HaXNPakZLSHpKWnRDZGlOODRQM0p5UTNyX2huLXBhOGd4empzUw?oc=5)
+
+---
 
 ### [Depresión, fibromialgia y presión alta, secuelas de la violencia a mujeres - Quadratín Tabasco](https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3dyQ3UtZVNxZzRZdEJTMGc3WTJ0TDdDYVdCbl9faElZb3U1SnVPcFFJYU5TUVJnVDNmMWYzRDg3VFg1X0JwWXlPX1NDTl82U0hrb3ZzWmdUY29sUHRId1IzajRGMHh5a2dqZi1wdVU1WTM1MkhQUG1fbC1WdkRTM1JwT09Vb2RJUHVORUFxdzNMcGpoZG1oMk5lTzlteEFzQnlRRHk4U21vOEE1RnR5cEpB?oc=5)
 

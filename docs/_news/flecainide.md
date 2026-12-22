@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flecainide. 9 indicaciones predichas."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Flecainide
@@ -42,6 +42,26 @@ Esta página combina las indicaciones predichas por IA para Flecainide con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Espasticidad después de un ictus: qué es, tratamiento y dolor de hombro](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZVRpa3N3dlFld2VDVmxSRWNaQlVyeG5fcU8wOEdwVnJRN3dEUlJBdzdnSGRyQTVMVGJWVkpJbmlwbWVpYmROel8yeWx4VHd3Q0YtU09meFE1cE5tOXZGU0ZDYTYzVk5GZTl4c0xlSkRTclhraFAwTXk4Z0hCRUEtQVZSMGN6dHlpMEZWZVlmejRNMWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZVRpa3N3dlFld2VDVmxSRWNaQlVyeG5fcU8wOEdwVnJRN3dEUlJBdzdnSGRyQTVMVGJWVkpJbmlwbWVpYmROel8yeWx4VHd3Q0YtU09meFE1cE5tOXZGU0ZDYTYzVk5GZTl4c0xlSkRTclhraFAwTXk4Z0hCRUEtQVZSMGN6dHlpMEZWZVlmejRNMWc?oc=5)
+
+---
+
+### [Depresión y cansancio después de un ictus: cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
+
+---
 
 ### [La Gripe Puede Disparar Hasta Diez Veces el Riesgo de Infarto y Accidente Cerebrovascular - Diario CAMBIO22](https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3BEaHpRa0l4MTJ6TXVwclk3aUxld2I3NG1HNy04LXpmMGFvZmhTTXJKQlVrdHA2YzJOZGdKcEJEeXpUdjhhNFJqSUlmMXY1aURGM0EwWV9HNVhvbWJOZlVUalpLajBDRnh4ZEFyVEtCakJtUUxObDZLbkhIM2NnbDFIR0Y4aXFWaENyb0JsV0lzMktBMkpLUmtvenNIZVk5Qll4NktrbHZvLWhCaE56WkVLbm5HU00?oc=5)
 
@@ -520,26 +540,6 @@ Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenZSc
 <span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
 
 Fuente: [Canal 4 Diario](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNW50YlgyejI3NUI3UjRNanpnNHN3SjlBMWt0YWgyeWxaaXhVbkx0LU5zVDdneXN6cDRGOUJ6TXdaVkRVWFp5V1NPZzlDNlFVeGsxemNFcGdkTUdYdndnQm8yak5XbTJjTkZXZnIxMUFncGFZSGFEdEwxbXVTWFVJdmlVT1NSZHlQX0tmZkdkczZGSGZfYzRoMWx3Y253RkxpaldTc1RrTUxFVWI3WGp1M1ByaEFUVWc5WEpTR1BPbVhJc3k2MzNWLU9vWnBXSW1PMzgxdi1B?oc=5)
-
----
-
-### [Un análisis de sangre podría ayudar a predecir un infarto o un ictus hasta 30 años antes, según estudios ci...](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZHhLdkhLUmpzNDEyMVphNjRtdXJtM0VLV2NPZHhiZmRhN1VfWTJhRTJ0YWFtbWdGQWhuYmdGZFdYTWZRei1Jd3pSUW4wZDRsbWJwZUZObW5SaXFnVlk2N3pUUENRdkhvX0dTYjJ0bERLS0ZiSkxxVEI4OHppWGIxYzBhellTaWdoR0hxeHlwdkVNZXFOQ0NhVFdMREtfWkNlbHNhMzVpbk42YjBGbm5PY0NMdEE1SGh0OWtjMG50YVZ2Y1JyMVJKZWtmaElPLUpOLURQajJ30gHbAUFVX3lxTFBwUERUMUlualdmaGczdUtJeVlJM196Ym9seV8zc3VBV05aSUh1Q2o0Q0pWNVdfMTB4Sm1ValhUcnhxdVhuU1F6aVdLLU5pVlFVQmR6WFFuT2g5cXZtSGJqZ0I4ZnM3cVNwN0lBU1BsNzdnbFhSOEhnOHZhbTZYeE9zWGQ3STAtaWNNTWRjbUdjTTdMV1lieHRJX1ZJNW1ON09ycVE0TzJlLUVqOXJjYzVtTTlJbk8yM3dKemlOSTdTeldmWUpNZ2FiS2UtbXNycjd0MzA5Y2NGVkpTOA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L3)</span>
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZHhLdkhLUmpzNDEyMVphNjRtdXJtM0VLV2NPZHhiZmRhN1VfWTJhRTJ0YWFtbWdGQWhuYmdGZFdYTWZRei1Jd3pSUW4wZDRsbWJwZUZObW5SaXFnVlk2N3pUUENRdkhvX0dTYjJ0bERLS0ZiSkxxVEI4OHppWGIxYzBhellTaWdoR0hxeHlwdkVNZXFOQ0NhVFdMREtfWkNlbHNhMzVpbk42YjBGbm5PY0NMdEE1SGh0OWtjMG50YVZ2Y1JyMVJKZWtmaElPLUpOLURQajJ30gHbAUFVX3lxTFBwUERUMUlualdmaGczdUtJeVlJM196Ym9seV8zc3VBV05aSUh1Q2o0Q0pWNVdfMTB4Sm1ValhUcnhxdVhuU1F6aVdLLU5pVlFVQmR6WFFuT2g5cXZtSGJqZ0I4ZnM3cVNwN0lBU1BsNzdnbFhSOEhnOHZhbTZYeE9zWGQ3STAtaWNNTWRjbUdjTTdMV1lieHRJX1ZJNW1ON09ycVE0TzJlLUVqOXJjYzVtTTlJbk8yM3dKemlOSTdTeldmWUpNZ2FiS2UtbXNycjd0MzA5Y2NGVkpTOA?oc=5)
-
----
-
-### [La ansiedad aumenta el riesgo de accidente cerebrovascular en un 71%: los pacientes cardíacos no deben confiarse.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">accidente cerebrovascular</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «ictus (stroke disorder)» (L3)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
 
 ---
 

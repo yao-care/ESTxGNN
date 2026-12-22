@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Theophylline. 6 indicaciones predichas."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Theophylline?">
-<strong>Theophylline</strong> tiene actualmente <strong>12 noticias</strong> y 6 indicaciones predichas.
+<strong>Theophylline</strong> tiene actualmente <strong>14 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Esta página combina las indicaciones predichas por IA para Theophylline con las
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (14)
+
+### [El relato de Mirtha Legrand a flor de piel por sus 18 días en terapia intensiva por una bronquitis: “Estoy fantástica”](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5lYlZodWpQYVRlRnRoQ0tyZzM5bzN2SktvOW1TelZqZXdtWXBHNlBmVkZYaGo4WlpLMjVrSXB0SmdrOEg3ZF92Ym1fVW9YYmgyS0JwWHN0NzE5dDhGWVdsZ05IYVloZV9sVHh5aTNNNVhtaTFXdHA4Y0NJbzJLZDRuV3pDWGxKZzZTSjczTnI4WVVMaGlVRy1EUFhXM1dVbnR1Y1JtejJic1BKLVFEVXUxbk9RQWpQNHY4bzR3VjQzc3ZHOS1QM3l1SkVxNl92R19qTC1DazRoQmlPZUZPUkNjVVkwaXRucTF2U0VydG1fOExicUHSAZACQVVfeXFMTURSbnhYM01xOWFodnV3cW5wZlRadDNObFpNTm5HZjNBdDhPT1VUQmF1YUp0Q3lmbE5tUXc4MUY4LWRmdDZnU2VGVnEyYW1XaERDcWtTdHZXNmgxQktRRTd2UWdDa25GTnVEbjZLY3NQYW5PV2R3ZGpCRERCTXdHM0d0NzlYYjFMZHhJOWlWRzROcEhIalFlY0RSUzRRYXhsY3NoWC1SN2NkVDRyZVN0cC1GZlZUZU85Y3NXSWEzWVd3WmNTOEk4N0ItTE1LamJfTl9HMWpjTVBXZXdtS0xPMjNQZ2R0eVJEaklUZ21hdnlpbDJOdzlPd2NBV3dwc19fdGgwSURPSmx0ek95NXBiMEI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronquitis</span>
+
+<span class="news-basis">Relación: “bronquitis” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5lYlZodWpQYVRlRnRoQ0tyZzM5bzN2SktvOW1TelZqZXdtWXBHNlBmVkZYaGo4WlpLMjVrSXB0SmdrOEg3ZF92Ym1fVW9YYmgyS0JwWHN0NzE5dDhGWVdsZ05IYVloZV9sVHh5aTNNNVhtaTFXdHA4Y0NJbzJLZDRuV3pDWGxKZzZTSjczTnI4WVVMaGlVRy1EUFhXM1dVbnR1Y1JtejJic1BKLVFEVXUxbk9RQWpQNHY4bzR3VjQzc3ZHOS1QM3l1SkVxNl92R19qTC1DazRoQmlPZUZPUkNjVVkwaXRucTF2U0VydG1fOExicUHSAZACQVVfeXFMTURSbnhYM01xOWFodnV3cW5wZlRadDNObFpNTm5HZjNBdDhPT1VUQmF1YUp0Q3lmbE5tUXc4MUY4LWRmdDZnU2VGVnEyYW1XaERDcWtTdHZXNmgxQktRRTd2UWdDa25GTnVEbjZLY3NQYW5PV2R3ZGpCRERCTXdHM0d0NzlYYjFMZHhJOWlWRzROcEhIalFlY0RSUzRRYXhsY3NoWC1SN2NkVDRyZVN0cC1GZlZUZU85Y3NXSWEzWVd3WmNTOEk4N0ItTE1LamJfTl9HMWpjTVBXZXdtS0xPMjNQZ2R0eVJEaklUZ21hdnlpbDJOdzlPd2NBV3dwc19fdGgwSURPSmx0ek95NXBiMEI?oc=5)
+
+---
+
+### [El relato de Mirtha Legrand tras 18 días en terapia intensiva: "Tuve una bronquitis muy fuerte](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFdNX1dNcWRPN05sT2pKeTR1ZllfN19GeVo2d1pnSThldnBUbjNjVXN1cVl1bFhrb095dC1aT09WMGNUMDJxc2pOUmxXQmVCU1RIZW5kalhQcXpWVTZObC01TGJoYjVJTUY2MjVGLXROQ3k5ZVJRb1h3ZUcwUTh0QmdDMlk0OGxJNFlaN2RFSmNUT1hIMTVoMEZnbmhidEdZWmxCNktxNHlwOThhRFVPTS1pZWNiLThHQXNneWdSYi11bnNxTmkxRG1Bc3IxNGpNNTMycXhSeDM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronquitis</span>
+
+<span class="news-basis">Relación: “bronquitis” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFdNX1dNcWRPN05sT2pKeTR1ZllfN19GeVo2d1pnSThldnBUbjNjVXN1cVl1bFhrb095dC1aT09WMGNUMDJxc2pOUmxXQmVCU1RIZW5kalhQcXpWVTZObC01TGJoYjVJTUY2MjVGLXROQ3k5ZVJRb1h3ZUcwUTh0QmdDMlk0OGxJNFlaN2RFSmNUT1hIMTVoMEZnbmhidEdZWmxCNktxNHlwOThhRFVPTS1pZWNiLThHQXNneWdSYi11bnNxTmkxRG1Bc3IxNGpNNTMycXhSeDM?oc=5)
+
+---
 
 ### [Un medicamento común para el asma se vincula a un mayor riesgo de insomnio y pesadillas en preescolares](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQjVLMS02YXZwWGI4WV9CMjh6dzF4ODM4aDl3c2UwaHVsY1hQb0h6VU1oUUpQZGFvQnBTT1FYSVNwdzhvcTRYOTdBZUdsZXFZTnplVDh5ZW1hTEN4WDloOS1tMlpLWXJranJuOUhTZWF2OVpWbnAwU0w5cV9ielE0dFQtVDVadjNuaWtHOUVaS3NoRk5LVlZnUzlLUWltNS1mZjcwam9HZG5FdjFpV3JWWFRfem5yLUx4TEpqeU1iZV90Z2dMSF9FbDc2V3dnX2dLVVBwdC1yend1a1cwRXfSAfgBQVVfeXFMTmRxU3A1ZC1IR2Zwa0t5RkRWX2w4QzNLbU5CR0o4YlJBMXNDRWJybkZZc3h0RUlfUThXSjZYWEFncHZlRGg0RjFlY2hpbEhwTlhzQ1h4bklKS25Ud3dobTllTFZybkhIZEltUW9ucnhmNDhOXzVpTWQzc1A4aWludWV4UGh5dzBIY2c4OTBwWEQyWWNLMk1DRFRFLVF0MTVOcDBNVy16LTY1ZUlPblRySFJKRklKTjZ5Z3FUS1VhdlBFZ0RfbjFPekpodmJxck80SEZWbXA4eEg2S2NZNXFHUG5Xd1ZoTE1YS0hTbms3eTRIS1NtMGtXelo?oc=5)
 

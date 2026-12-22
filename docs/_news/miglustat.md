@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Miglustat. 10 indicaciones predichas."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Miglustat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Miglustat?">
-<strong>Miglustat</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Miglustat</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Miglustat con las ú
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Los farmacéuticos reconocen una terapia génica para tratar la leucodistrofia metacromática como el medicamento más innovador de 2026 - Interempresas Media](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1aFlldFVFdnNSUjRMS2RZSVp6dVA3ODU3b0NLTnZSRXAxYkI0NE13amtHVGs2S3FObk9SVTZ6RUZUZGNRbjNxU1BJc3FEZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">leucodistrofia metacromática</span>
+
+<span class="news-basis">Relación: “leucodistrofia metacromática” → indicación predicha «metachromatic leukodystrophy» (L5)</span>
+
+Fuente: [Interempresas Media](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1aFlldFVFdnNSUjRMS2RZSVp6dVA3ODU3b0NLTnZSRXAxYkI0NE13amtHVGs2S3FObk9SVTZ6RUZUZGNRbjNxU1BJc3FEZw?oc=5)
+
+---
 
 ### [Los farmacéuticos premian como medicamento más innovador de 2026 una terapia génica contra la leucodistrofia metacromática](https://news.google.com/rss/articles/CBMihAJBVV95cUxPVFZiOHhKQmtQbWVlYWl0ejkwMGRham4yQ01IQmxnbzZiaHcwWTRScTY2VW16a0FTLUUtWXhZQ2t5OVc2RjJUT09FeFNjdVdJRUpTekRhbTg1Wk9UcThnRmlSdjBVNnhXOXBnU1ZrdXRseDFIWENzaHBEMVVOeDBScDFCdEdBM1Vodk1vVTZZeDR1eGNnZVFzVGZRcTF1NVhfRFluTnExUTdSc09pbnpJeFh0eEhjdTNRWENRcjRYekxGZzEtTmYyeVphUHpQQzR4TGlXcXlIZTlGamtHX0c4X1NsWm1NQndsSjQ2dTNJNVdsOW1qTlhoYnVFMThhY2tmZnlvUQ?oc=5)
 
