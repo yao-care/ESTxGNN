@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre cáncer de ovario (ovarian cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de ovario (ovarian cancer). 4 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de ovario (ovarian cancer). 5 noticias, 3 medicamentos relacionados."
 permalink: /news/ovarian-cancer/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de ovario (ovarian cancer)?">
-<strong>cáncer de ovario (ovarian cancer)</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
+<strong>cáncer de ovario (ovarian cancer)</strong> tiene actualmente <strong>5 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de ovario» y
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Red regional amplía acceso a pruebas genómicas para cáncer de ovario - Lab Medica en Español](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOREp0VXVmQzUtWUhlNHlVV1prT2ZZRWt3Y2dlcjhmRTJTS09MYlk4cTdLVlpURjY1MThfRDY1TTZjOGFHYS1fRlYzRHlkRDlnazZjZkdKVV92STN4b2ttQlZJWC1XYnViaTc0ZkxJSmNwazFnOHNYNmgyVGpBbkNnSzlYakhSZGtOSkxLTzdIU3RKQ3FQNHRxbTV1emZCT3lPWlFheWZ3MnFNRXF0RnZTb1J5NXlOc3hnMU0wZndJd2Q5MmZGWlF1RU9XcFZLblU5aHdVdm5R0gHfAUFVX3lxTFBNUmRTZVROYkUzSjNQTW0tTm1BdGg4bU9yaHlkTzQ1U0ZFTEtSc1JPOWM1NlJpVTkzZFVQLUN6VlNrSS1sMC10NUN0enl4VTRmb05TeWxQZWJCeEZ3UTlEUnl5ZGcwU0w5bWxmRDNpQ0tQdGRGVVROWUNZanRRRklnZWxoWTFxOE5SVU5vQ0hRblVtcDFES2lTamZLREZSenl0TEExeGlpMTIyeWM3WXdOaFdtQVdpLVEtRzZXZFM0b2ZHV3dzdGk1MGF2LWZJUzhJa1NqejZ4NTdxRkJGLVU?oc=5)
+
+2026-12-22
+
+Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOREp0VXVmQzUtWUhlNHlVV1prT2ZZRWt3Y2dlcjhmRTJTS09MYlk4cTdLVlpURjY1MThfRDY1TTZjOGFHYS1fRlYzRHlkRDlnazZjZkdKVV92STN4b2ttQlZJWC1XYnViaTc0ZkxJSmNwazFnOHNYNmgyVGpBbkNnSzlYakhSZGtOSkxLTzdIU3RKQ3FQNHRxbTV1emZCT3lPWlFheWZ3MnFNRXF0RnZTb1J5NXlOc3hnMU0wZndJd2Q5MmZGWlF1RU9XcFZLblU5aHdVdm5R0gHfAUFVX3lxTFBNUmRTZVROYkUzSjNQTW0tTm1BdGg4bU9yaHlkTzQ1U0ZFTEtSc1JPOWM1NlJpVTkzZFVQLUN6VlNrSS1sMC10NUN0enl4VTRmb05TeWxQZWJCeEZ3UTlEUnl5ZGcwU0w5bWxmRDNpQ0tQdGRGVVROWUNZanRRRklnZWxoWTFxOE5SVU5vQ0hRblVtcDFES2lTamZLREZSenl0TEExeGlpMTIyeWM3WXdOaFdtQVdpLVEtRzZXZFM0b2ZHV3dzdGk1MGF2LWZJUzhJa1NqejZ4NTdxRkJGLVU?oc=5)
+
+---
 
 ### [Cáncer de ovario: una PET detecta más tumores que el TAC](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZHVvMVMxdThWQTRVUlBqSkRiWHlCSWMxU2tNYWIyeVAyUzVPZFJFb3VicnFwMGRuWFdOb1BURnk3SHlfX0pzTi1nRVVlNlpETmFxREUwOGhXcFJMc2N6OVR1OWxZLTlja2E1MGNZdVpfMERjb0hWMk5RN0RzQjE4ZE9hQ0d2ZTV3Tkl2Y2ZpRnJ3Snh2S0FiR1J3UFB5M0NqbHBmcEY3b0RFbkVPMWVzaV9VSk5iRHZWSzhNNk9B0gHDAUFVX3lxTE4xd0RkblBxem1ZZDRleXVGSUdSejdaV3RUNUUteWxNNlcxcnNtOVZnY0g2OGJkS29FVEJWcXI0VmhkLWV0VGE1TGRlVVp5ZjJ6SVg5a0cyR3prQ3FFd3NnUnJ3X2ppZjNKM1J5VHZQNEdSMG9DZ0tzaUFYY040ZGNRVGdVRk55UjV5WGVXUmdtb3BIRkNHWlNDa1FXeUozSk1MUFJqSkI2MzI5QzhMQnlBZnRsSE10SGI4NEVhZFhaZWlIaw?oc=5)
 

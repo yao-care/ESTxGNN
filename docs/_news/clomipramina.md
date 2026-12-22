@@ -25,7 +25,7 @@ Esta página combina las indicaciones predichas por IA para Clomipramina con las
 <div class="drug-info-card">
 <strong>Información del medicamento</strong>
 <ul>
-<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Nivel de evidencia</strong>: L3</li>
 <li><strong>Indicaciones predichas (8)</strong>:<ul>
 <li class="indication-matched">anxiety disorder<span class="indication-tag">📰 Trastorno de ansiedad</span></li>
 <li>benign paroxysmal torticollis of infancy</li>

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamida?">
-<strong>Acetazolamida</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamida</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <li>hipertermia maligna inducida por el ejercicio (exercise-induced malignant hyperthermia)</li>
 <li class="indication-matched">hypertrophic cardiomyopathy<span class="indication-tag">📰 miocardiopatía hipertrófica</span></li>
 <li>congenital myopathy with excess of thin filaments</li>
-<li>hypertrophic cardiomyopathy due to intensive athletic training</li>
+<li class="indication-matched">hypertrophic cardiomyopathy due to intensive athletic training<span class="indication-tag">📰 corazón de atleta</span></li>
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 miocardiopatía</span></li>
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <p><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (12)
+
+### [Aficamten mejora la miocardiopatía hipertrófica no obstructiva en un ensayo - Estrella Digital](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmYtRF9uaXBZclV3LUVJLXZKUzB6UFhoTjNCUGxzY0h1RFhlaENkTGxscmZnWU00ajZrSDN5Wlc0OUpfckJsOGczLVZaeXM2YzBXcGJ2ejliT0tWVTgyVlFWOXRkUXJfb1l1cDlMLTk5N3F5SGo3WnY0cUtVdmx2UTFqa0dSeVF3aHdIcGh3UXc3WU1BWlpFUWZFU3Nod19NQ29XdlFZUUJNbjZLWFRWc1IwdUZLZUhua2FMcjNVUUpIZ1pKQ1o2VXlYc3lFV1A1TFQ0SUJDNNIB3AFBVV95cUxQVUlRRjJZZDJZNm5EazI4WlJHS21JVW1YS1ltbkU2Q0NNak1XWmpROWUwOXliWGY3QWVJWFpPRHowbVZaclg4X1k5cFVHNUl3V0p4ZjE4OWp2dU5PaEpRZ2pHM1R0ZkFWSEdxWDJsbzcxX2FKSUVsaGZaempNM0ZPN25jdGU0YXdOMm5QYUJOYV9mSWF6ek1QTU5kTU5LOG0yRHBTMnkwck5WNjF6SFFNTUpxQk9fTkJDVnhHOHdzZ3BPdnltNFVFc3BJYkxWMlVpOURRWkk1OGxnSzdE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmYtRF9uaXBZclV3LUVJLXZKUzB6UFhoTjNCUGxzY0h1RFhlaENkTGxscmZnWU00ajZrSDN5Wlc0OUpfckJsOGczLVZaeXM2YzBXcGJ2ejliT0tWVTgyVlFWOXRkUXJfb1l1cDlMLTk5N3F5SGo3WnY0cUtVdmx2UTFqa0dSeVF3aHdIcGh3UXc3WU1BWlpFUWZFU3Nod19NQ29XdlFZUUJNbjZLWFRWc1IwdUZLZUhua2FMcjNVUUpIZ1pKQ1o2VXlYc3lFV1A1TFQ0SUJDNNIB3AFBVV95cUxQVUlRRjJZZDJZNm5EazI4WlJHS21JVW1YS1ltbkU2Q0NNak1XWmpROWUwOXliWGY3QWVJWFpPRHowbVZaclg4X1k5cFVHNUl3V0p4ZjE4OWp2dU5PaEpRZ2pHM1R0ZkFWSEdxWDJsbzcxX2FKSUVsaGZaempNM0ZPN25jdGU0YXdOMm5QYUJOYV9mSWF6ek1QTU5kTU5LOG0yRHBTMnkwck5WNjF6SFFNTUpxQk9fTkJDVnhHOHdzZ3BPdnltNFVFc3BJYkxWMlVpOURRWkk1OGxnSzdE?oc=5)
+
+---
+
+### [Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRFJFTVlJdThSTkFra01zZnd5OUo3Qk54MFpLczlkQko5b2padFBTektCc1Rqay0yLURlR09SV0tSREhjZUNzTUN2WFBDWW14UjI3cWdRSnpCOGZuc2F0S0lPYThFRkpnSjZZOUgyTl9sQkJ1LXNvVEctX1pBUDVOcEhnUFJqb19nVkNSSWtyNnFFTTNRYloxaTBJN0pXU09zRW14S2k1RS1GU2F0QWVCYlhRaXp3X1VUTThtSnR2RnVlX0lm?oc=5)
+
+2026-12-22 <span class="news-indication-tag">corazón de atleta</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “corazón de atleta” → indicación predicha «hypertrophic cardiomyopathy due to intensive athletic training» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRFJFTVlJdThSTkFra01zZnd5OUo3Qk54MFpLczlkQko5b2padFBTektCc1Rqay0yLURlR09SV0tSREhjZUNzTUN2WFBDWW14UjI3cWdRSnpCOGZuc2F0S0lPYThFRkpnSjZZOUgyTl9sQkJ1LXNvVEctX1pBUDVOcEhnUFJqb19nVkNSSWtyNnFFTTNRYloxaTBJN0pXU09zRW14S2k1RS1GU2F0QWVCYlhRaXp3X1VUTThtSnR2RnVlX0lm?oc=5)
+
+---
 
 ### [Un niño superó una miocardiopatía con un corazón artificial y hoy juega al fútbol - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWMxVUx2LXNIUzRqU1B0b3U4c2xJeVpEeHlBeXNDTU5hTHQ3eFoyTVRnMV9SNWw0NURDU2lzXzB6ZEhOVkd5cE9KTGpXaGtHN0ROZG5NclEwUmNIQWVCSDJvcFF3NjJUM1RJRG9hQTZHTWl2a0VIaEpfTVJEdENqWnE2ank3cWVaVEIxbTNGOWFhNy1BcUU0REFwOTFaOTJWRHhvWW55Nll1WVJwMl9taUtfWnZhZTV4ekpGRFhwaG5xU3dOWmFSUtIBzgFBVV95cUxNblVzcGFMcm1tdG5ZY2NxZng2cWJOTmFrSzY4VnhXdzhLdEZPMF9fSVh1eF9Za19EZnBOLS16YVY1enZJaVo5Y2pYRHdLX3ZNbXNqdmoxNjhtczlyamVoSlZqQ1g1R292U1p6UzBOZ1pGWUZiOHg0UXd5eDdySXRlZjhsUk9wNnJ3aU1iZW5jOF9JU1dwVlNBWkoxTmx6eHpwOEpzTFp6S3pydnpWc213R0hoZkNPS2JkbGtZM2t0X0E5a0pzTHlDTXhSUXFHZw?oc=5)
 

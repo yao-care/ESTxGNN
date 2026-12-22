@@ -3,17 +3,22 @@
     {
       "url": "/news/acetazolamida/",
       "title": "Noticias sobre Acetazolamida",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/hypertrophic-cardiomyopathy-due-to-intensive-athletic-training/",
+      "title": "Noticias sobre corazón de atleta (hypertrophic cardiomyopathy due to intensive athletic training)",
+      "count": 1
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -25,17 +30,22 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Noticias sobre Acetazolamide",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/hypertrophic-cardiomyopathy-due-to-intensive-athletic-training/",
+      "title": "Noticias sobre corazón de atleta (hypertrophic cardiomyopathy due to intensive athletic training)",
+      "count": 1
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -95,12 +105,12 @@
     {
       "url": "/news/agomelatina/",
       "title": "Noticias sobre Agomelatina",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/agoraphobia/",
@@ -112,12 +122,12 @@
     {
       "url": "/news/agomelatine/",
       "title": "Noticias sobre Agomelatine",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/agoraphobia/",
@@ -296,18 +306,6 @@
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
       "count": 5
-    }
-  ],
-  "/drugs/ampicilina/": [
-    {
-      "url": "/news/ampicilina/",
-      "title": "Noticias sobre Ampicilina",
-      "count": 1
-    },
-    {
-      "url": "/news/chronic-rhinosinusitis/",
-      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
-      "count": 1
     }
   ],
   "/drugs/ampicillin/": [
@@ -1313,7 +1311,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/clofarabine/": [
@@ -1330,7 +1328,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/clofazimina/": [
@@ -2240,12 +2238,12 @@
     {
       "url": "/news/epirubicin/",
       "title": "Noticias sobre Epirubicin",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/erdafitinib/": [
@@ -2545,6 +2543,18 @@
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
       "count": 50
+    }
+  ],
+  "/drugs/fluconazole/": [
+    {
+      "url": "/news/fluconazole/",
+      "title": "Noticias sobre Fluconazole",
+      "count": 1
+    },
+    {
+      "url": "/news/oral-candidiasis/",
+      "title": "Noticias sobre muguet (oral candidiasis)",
+      "count": 1
     }
   ],
   "/drugs/fludarabina/": [
@@ -3034,7 +3044,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -3358,12 +3368,12 @@
     {
       "url": "/news/ivosidenib/",
       "title": "Noticias sobre Ivosidenib",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/ketamina/": [
@@ -3568,7 +3578,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/lenalidomide/": [
@@ -3585,7 +3595,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/lenvatinib/": [
@@ -3652,12 +3662,12 @@
     {
       "url": "/news/lisdexamfetamine/",
       "title": "Noticias sobre Lisdexamfetamine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/narcolepsy/",
       "title": "Noticias sobre narcolepsia (narcolepsy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lomitapida/": [
@@ -3847,12 +3857,12 @@
     {
       "url": "/news/megestrol/",
       "title": "Noticias sobre Megestrol",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "Noticias sobre cáncer de ovario (ovarian cancer)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/memantina/": [
@@ -3910,7 +3920,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -3932,7 +3942,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -4094,12 +4104,12 @@
     {
       "url": "/news/mianserin/",
       "title": "Noticias sobre Mianserin",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/agoraphobia/",
@@ -4541,12 +4551,12 @@
     {
       "url": "/news/nilotinib/",
       "title": "Noticias sobre Nilotinib",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -4676,7 +4686,7 @@
     {
       "url": "/news/obinutuzumab/",
       "title": "Noticias sobre Obinutuzumab",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ocrelizumab/": [
@@ -4910,7 +4920,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/parecoxib/": [
@@ -5010,6 +5020,13 @@
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre Migraña (migraine disorder)",
       "count": 22
+    }
+  ],
+  "/drugs/pertuzumab/": [
+    {
+      "url": "/news/pertuzumab/",
+      "title": "Noticias sobre Pertuzumab",
+      "count": 1
     }
   ],
   "/drugs/phenazopyridine/": [
@@ -5175,12 +5192,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/bronchitis/",
@@ -5192,12 +5209,12 @@
     {
       "url": "/news/ponatinib/",
       "title": "Noticias sobre Ponatinib",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -5513,6 +5530,30 @@
       "count": 2
     }
   ],
+  "/drugs/prucaloprida/": [
+    {
+      "url": "/news/prucaloprida/",
+      "title": "Noticias sobre Prucaloprida",
+      "count": 1
+    },
+    {
+      "url": "/news/oral-candidiasis/",
+      "title": "Noticias sobre muguet (oral candidiasis)",
+      "count": 1
+    }
+  ],
+  "/drugs/prucalopride/": [
+    {
+      "url": "/news/prucalopride/",
+      "title": "Noticias sobre Prucalopride",
+      "count": 1
+    },
+    {
+      "url": "/news/oral-candidiasis/",
+      "title": "Noticias sobre muguet (oral candidiasis)",
+      "count": 1
+    }
+  ],
   "/drugs/raltitrexed/": [
     {
       "url": "/news/raltitrexed/",
@@ -5594,12 +5635,12 @@
     {
       "url": "/news/reboxetina/",
       "title": "Noticias sobre Reboxetina",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/agoraphobia/",
@@ -5611,12 +5652,12 @@
     {
       "url": "/news/reboxetine/",
       "title": "Noticias sobre Reboxetine",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/agoraphobia/",
@@ -5722,7 +5763,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -5757,6 +5798,18 @@
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
       "count": 4
+    }
+  ],
+  "/drugs/rifaximin/": [
+    {
+      "url": "/news/rifaximin/",
+      "title": "Noticias sobre Rifaximin",
+      "count": 1
+    },
+    {
+      "url": "/news/oral-candidiasis/",
+      "title": "Noticias sobre muguet (oral candidiasis)",
+      "count": 1
     }
   ],
   "/drugs/risankizumab/": [
@@ -6747,12 +6800,12 @@
     {
       "url": "/news/trabectedin/",
       "title": "Noticias sobre Trabectedin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "Noticias sobre cáncer de ovario (ovarian cancer)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/tramadol/": [
@@ -6795,16 +6848,23 @@
     {
       "url": "/news/tranylcypromine/",
       "title": "Noticias sobre Tranylcypromine",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre Agorafobia (agoraphobia)",
+      "count": 1
+    }
+  ],
+  "/drugs/trastuzumab/": [
+    {
+      "url": "/news/trastuzumab/",
+      "title": "Noticias sobre Trastuzumab",
       "count": 1
     }
   ],
@@ -7197,24 +7257,24 @@
     {
       "url": "/news/vortioxetina/",
       "title": "Noticias sobre Vortioxetina",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/vortioxetine/": [
     {
       "url": "/news/vortioxetine/",
       "title": "Noticias sobre Vortioxetine",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/voxelotor/": [
@@ -7255,12 +7315,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Noticias sobre Zanubrutinib",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/ziconotida/": [

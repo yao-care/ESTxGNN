@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Agomelatina?">
-<strong>Agomelatina</strong> tiene actualmente <strong>5 noticias</strong> y 7 indicaciones predichas.
+<strong>Agomelatina</strong> tiene actualmente <strong>7 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Esta página combina las indicaciones predichas por IA para Agomelatina con las 
 <p><a href="{{ '/drugs/agomelatina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (7)
+
+### [Neurosis renace de las cenizas: tras un sorpresivo regreso al estudio, los exponentes del post-metal ya planean un nuevo proyecto musical - Futuro Chile](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOW05OVNyTnJZWV9pMmdMSFFPc21YREVJRDV1cWZMMUZHZGU5Qmx1TlhHNG9xY1FXSVhETGdqWm5hOVNkTTBKdl9iTnY4WXdpbmw0Mjl5djFpVWE4Mkh2eVpaOENhR0R1bW5HWUoyMjBHd1dRU3dQSnlFdDNWYTRXUW9sYzA0NzVUZ293djJUY1NlcWZSXzRlOXpiLXlhWENxVlA2Z2dDUWxHUzkwTmM4YThydmxwaER2T1lGZVd4Uk93UzNLRFVOX2lGV08xMTlIR3UtdTNSU3Bkd1ZzdUJlWlRGXy16dlp2cjZEY3RQNkctNGQ4d1RfY2d30gH_AUFVX3lxTE9GR3g0X3R1aUk5bzBDV3ZjbXAtNDE2a05GUHhtR0xRYlBCdnpRWFRGVFVCRDRqSUxVOE16TGxpUnljcnBLaDZjcVgtUV9yelJtWGhwNTd5WENYdUtsOXNuVUo3SUJ1ckV4Z3BoNExoS1NoamowWS04SmdlS01HTTFVVTlPcXotVEp6TUxMVUxhUjZoVlU5ODNILUZua1Ezck9xOEFQc0s3cDFpYlIxckM2QUx2RlNhMGRsMTl0dVRSZ0ZIUmZYdmRVUHNvUjlpTlM3Q25tRUg2M2k3YXFwMk9VbXk1UTZoVDcxSjZ6VkxyUXFkc2drajgyQV9hWXNYYw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «neurotic disorder» (L5)</span>
+
+Fuente: [Futuro Chile](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOW05OVNyTnJZWV9pMmdMSFFPc21YREVJRDV1cWZMMUZHZGU5Qmx1TlhHNG9xY1FXSVhETGdqWm5hOVNkTTBKdl9iTnY4WXdpbmw0Mjl5djFpVWE4Mkh2eVpaOENhR0R1bW5HWUoyMjBHd1dRU3dQSnlFdDNWYTRXUW9sYzA0NzVUZ293djJUY1NlcWZSXzRlOXpiLXlhWENxVlA2Z2dDUWxHUzkwTmM4YThydmxwaER2T1lGZVd4Uk93UzNLRFVOX2lGV08xMTlIR3UtdTNSU3Bkd1ZzdUJlWlRGXy16dlp2cjZEY3RQNkctNGQ4d1RfY2d30gH_AUFVX3lxTE9GR3g0X3R1aUk5bzBDV3ZjbXAtNDE2a05GUHhtR0xRYlBCdnpRWFRGVFVCRDRqSUxVOE16TGxpUnljcnBLaDZjcVgtUV9yelJtWGhwNTd5WENYdUtsOXNuVUo3SUJ1ckV4Z3BoNExoS1NoamowWS04SmdlS01HTTFVVTlPcXotVEp6TUxMVUxhUjZoVlU5ODNILUZua1Ezck9xOEFQc0s3cDFpYlIxckM2QUx2RlNhMGRsMTl0dVRSZ0ZIUmZYdmRVUHNvUjlpTlM3Q25tRUg2M2k3YXFwMk9VbXk1UTZoVDcxSjZ6VkxyUXFkc2drajgyQV9hWXNYYw?oc=5)
+
+---
+
+### [Las señales que podrían indicar que tienes neurosis](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmNlTzNQR0RrX2s3aExlMTNZNzY0ZEFfbVBmbDZSQ0FGWXVuYnpzSGVseXhfby1MRnVwd3RoTUpQdUZPd0ZObFpCYm9DWXFLQU5Kc3R2dWZvWldjcU5qczhmc3dDWU0yNllHVlhxTmFVTmpBckEzazNXSHU1N3ZNUm1TcDFndTh2dWdn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «neurotic disorder» (L5)</span>
+
+Fuente: [xeu.mx](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmNlTzNQR0RrX2s3aExlMTNZNzY0ZEFfbVBmbDZSQ0FGWXVuYnpzSGVseXhfby1MRnVwd3RoTUpQdUZPd0ZObFpCYm9DWXFLQU5Kc3R2dWZvWldjcU5qczhmc3dDWU0yNllHVlhxTmFVTmpBckEzazNXSHU1N3ZNUm1TcDFndTh2dWdn?oc=5)
+
+---
 
 ### [Neurosis anuncia su inminente regreso al estudio con material inédito - El Cuartel del Metal](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5)
 
