@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre PLAN (pla2g6-associated neurodegeneration)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 48 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 50 noticias, 7 medicamentos relacionados."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>48 noticias</strong> y 7 medicamentos relacionados.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>50 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ Esta página reúne las últimas noticias de salud sobre «PLAN» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (50)
+
+### [Plan de choque del Gobierno en salud no cumplirá la meta de los 90 días: estos son los avances, las dificultades y lo que sigue - El Tiempo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGhLMDI5djVnRGRpNHNITEdLUFdvckxLY240b09lQlhRV3ZMV29hd3Aza3JkcWhrQmpIczZCNEhSY0FGb2gyNXhYMGlUVFBDMU1tdTNFX1lnYUVEb3VseTUtNmpMSjN1bkR2azlKYXdzZU1zTUpPaW5oUDB1eVVHYzdhYU5zVmExNjRYUEtBOGtEOGktTjdJNnFuU1VKWFpFX0RGQlZxUGI0RWo3WnhHZjVJMEdFWkNjVG5lUGx4ckNRdktBVE9CYWJ3aktlRkZfZmpxcTU3R1JBcGJLb3lDY2FRSVRyTmR5eVh1ZUpfUG5wbDRXVXVV0gH8AUFVX3lxTFBSYXZ6TzUyd1lGbGNlbFpTbzhmVTRRSmtTUzdJN001SmlpQzVfWUFZMkxlSGRCMmluaGs1OXpjTlFuQkNpNHFGZm9vLXV2SWFYX1FMTG9VTGlsUnRfdHVaellVT081VkxnVjNRbUJac1hpT0pYbFNmcDRMckpnSFdzQXBaN091UDl4eWJhTTFuTlZiVDRzUUMzeU03aWhDLTlwTlNnRmxPdUNvWGZRc1I2b0VZeE9JX3N4ZkxuVWs1dkNWeXcwaU1EWFVQUm1ITWxLbHFxRHBKQzVSRTBLS0RFRjdLV2tYS2kwMFZQU1BsdkZ2WEZKQU5rYUo2bw?oc=5)
+
+2026-12-21
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGhLMDI5djVnRGRpNHNITEdLUFdvckxLY240b09lQlhRV3ZMV29hd3Aza3JkcWhrQmpIczZCNEhSY0FGb2gyNXhYMGlUVFBDMU1tdTNFX1lnYUVEb3VseTUtNmpMSjN1bkR2azlKYXdzZU1zTUpPaW5oUDB1eVVHYzdhYU5zVmExNjRYUEtBOGtEOGktTjdJNnFuU1VKWFpFX0RGQlZxUGI0RWo3WnhHZjVJMEdFWkNjVG5lUGx4ckNRdktBVE9CYWJ3aktlRkZfZmpxcTU3R1JBcGJLb3lDY2FRSVRyTmR5eVh1ZUpfUG5wbDRXVXVV0gH8AUFVX3lxTFBSYXZ6TzUyd1lGbGNlbFpTbzhmVTRRSmtTUzdJN001SmlpQzVfWUFZMkxlSGRCMmluaGs1OXpjTlFuQkNpNHFGZm9vLXV2SWFYX1FMTG9VTGlsUnRfdHVaellVT081VkxnVjNRbUJac1hpT0pYbFNmcDRMckpnSFdzQXBaN091UDl4eWJhTTFuTlZiVDRzUUMzeU03aWhDLTlwTlNnRmxPdUNvWGZRc1I2b0VZeE9JX3N4ZkxuVWs1dkNWeXcwaU1EWFVQUm1ITWxLbHFxRHBKQzVSRTBLS0RFRjdLV2tYS2kwMFZQU1BsdkZ2WEZKQU5rYUo2bw?oc=5)
+
+---
+
+### [Lugones convocó a sociedades científicas para reforzar el plan contra infartos y ACV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjlFQ0xLX3hMZDNMdFZGVnd2UXhoTHlSaXkxMk1Tc19qeXFSY1FST29oZ0ZxZHJtZU5kZ2I2Zm5Eb1hJU0hBXzF4SjVUcG1hSnNWX2dXeU1kZFV0NG5jekZXWGs5RXlHYTdVd1NFcTAxTUw2MUJWd1R0b3dVOVB6Y2JKakdYOE43UUY0VUtYODlSRFBmZXVuSEdLbVRtQ3pHdER0UE5DOUxqaHVScTVXRWZPMEdabTdZWWfSAb8BQVVfeXFMT1c2ZnNUNTg2VXNJN1M2ZmYyaXRsa2FwSm5ZN19nLUE2cTFRdXRQVWwyODFRem85M1AxY3p0X2UyQ3l5VzE3dlVmVkRPT2R4SVdyV0owRS13VmEzZkR1YV9Fdzl0ZjJkS2dQRlFQSEF5eklkNnBKMkFoeWw5aFVRdXdhX21mcTZyNHMxYk5Oc2NrcWpxcVdRczE2VjE5Rm1vMnZQLUpPdzRWM3FSbEtKcTVzTXRubERJRmZERmdDS3M?oc=5)
+
+2026-12-20
+
+Fuente: [Crónica](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjlFQ0xLX3hMZDNMdFZGVnd2UXhoTHlSaXkxMk1Tc19qeXFSY1FST29oZ0ZxZHJtZU5kZ2I2Zm5Eb1hJU0hBXzF4SjVUcG1hSnNWX2dXeU1kZFV0NG5jekZXWGs5RXlHYTdVd1NFcTAxTUw2MUJWd1R0b3dVOVB6Y2JKakdYOE43UUY0VUtYODlSRFBmZXVuSEdLbVRtQ3pHdER0UE5DOUxqaHVScTVXRWZPMEdabTdZWWfSAb8BQVVfeXFMT1c2ZnNUNTg2VXNJN1M2ZmYyaXRsa2FwSm5ZN19nLUE2cTFRdXRQVWwyODFRem85M1AxY3p0X2UyQ3l5VzE3dlVmVkRPT2R4SVdyV0owRS13VmEzZkR1YV9Fdzl0ZjJkS2dQRlFQSEF5eklkNnBKMkFoeWw5aFVRdXdhX21mcTZyNHMxYk5Oc2NrcWpxcVdRczE2VjE5Rm1vMnZQLUpPdzRWM3FSbEtKcTVzTXRubERJRmZERmdDS3M?oc=5)
+
+---
 
 ### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
 

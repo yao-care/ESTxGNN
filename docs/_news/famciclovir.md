@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Famciclovir. 9 indicaciones predichas."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Famciclovir?">
-<strong>Famciclovir</strong> tiene actualmente <strong>11 noticias</strong> y 9 indicaciones predichas.
+<strong>Famciclovir</strong> tiene actualmente <strong>15 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Famciclovir con las 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (15)
+
+### [Salta ya registra más de 500 casos de varicela en lo que va del año - Radio Profesional 89.9](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmtnbTZ6anJHRkZRMkdWX2lUZjN3SmlWa1gwcW1RQnlUX1BiLWR2TS1iQzB3bDRBWDhtcWNzcU0xZUViamxLMGtmUWNyYnZrM1FkMGx6OWgxZ3VfLTMxNWxVWkhJVTNqMjdQT25zdkxkWnBjc2I5SzdnYjZwSzE1cy1UVlF5R1llRFZZOTV1WDFXMDA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [Radio Profesional 89.9](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmtnbTZ6anJHRkZRMkdWX2lUZjN3SmlWa1gwcW1RQnlUX1BiLWR2TS1iQzB3bDRBWDhtcWNzcU0xZUViamxLMGtmUWNyYnZrM1FkMGx6OWgxZ3VfLTMxNWxVWkhJVTNqMjdQT25zdkxkWnBjc2I5SzdnYjZwSzE1cy1UVlF5R1llRFZZOTV1WDFXMDA?oc=5)
+
+---
+
+### [Salta superó los 500 casos de varicela en lo que va del año - El Vocero - El Vocero](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVVpMTBxMFJwWU5iMzZNblFldVJJSlBPS2lJdHZWNDhYLVpMMXd4al94bXg3bjJWX1gwTFE0OHFvUTVxYVN1cXJkYS1sRnhmanhFVWRFT0JhaUFvd2hUM0dSSm41RlRiZmota2tXZGZwUktKZjkyMUtnRVVUOFliTXpPSEs3OWRvUzhLcGFIS2huWHhxZVQ3LWdTR05UX1pf?oc=5)
+
+2026-12-18 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [El Vocero - El Vocero](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVVpMTBxMFJwWU5iMzZNblFldVJJSlBPS2lJdHZWNDhYLVpMMXd4al94bXg3bjJWX1gwTFE0OHFvUTVxYVN1cXJkYS1sRnhmanhFVWRFT0JhaUFvd2hUM0dSSm41RlRiZmota2tXZGZwUktKZjkyMUtnRVVUOFliTXpPSEs3OWRvUzhLcGFIS2huWHhxZVQ3LWdTR05UX1pf?oc=5)
+
+---
+
+### [Varicela rebasa los 52 mil casos en México](https://news.google.com/rss/articles/CBMifkFVX3lxTE4tY3pMbVNPVEtCM3h1S0RETW8tMFpleW9BZzBMZFM2T3NPeEQ5MHNFSjh0THBITWF2azZ1Z1Bhd01tN05EZFhVZWVKdDFmMEpMdTg4a0JXdk9nSFRITm00Z3ItRE9BZGJyeS1VWEx1YWJZMV9UbDNlVW93X2oyUdIBgwFBVV95cUxQSHd1cU5rREdETnNOcDhtUUZNNXFCU3BZOHFpaTVJdzcyNTV4RkNRY1V0eld1d2NIakZJRVltd1VydlhkUzY0dG1NczlNUzRQUXlQbEFYclVmakdWZkZxWDl3d2RkT0JRNVYtZE93MnVNNU9qT05pOVZybkQ5bDFLRXFuWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [Excélsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE4tY3pMbVNPVEtCM3h1S0RETW8tMFpleW9BZzBMZFM2T3NPeEQ5MHNFSjh0THBITWF2azZ1Z1Bhd01tN05EZFhVZWVKdDFmMEpMdTg4a0JXdk9nSFRITm00Z3ItRE9BZGJyeS1VWEx1YWJZMV9UbDNlVW93X2oyUdIBgwFBVV95cUxQSHd1cU5rREdETnNOcDhtUUZNNXFCU3BZOHFpaTVJdzcyNTV4RkNRY1V0eld1d2NIakZJRVltd1VydlhkUzY0dG1NczlNUzRQUXlQbEFYclVmakdWZkZxWDl3d2RkT0JRNVYtZE93MnVNNU9qT05pOVZybkQ5bDFLRXFuWQ?oc=5)
+
+---
 
 ### [Resumen semanal: Riesgos para la patente y el precio de Wegovy y ensayo de los NIH sobre la COVID persistente](https://news.google.com/rss/articles/CBMibEFVX3lxTFB2M3RZVzU1X2JXWURRYnFPTEtoOFFPcjBnVHdBM0FPR3lVQ29ZQm9jYmMwcGg1Y21GWng3QjJaN3JGTUVwWk1oa2dQY3c0dHR6Wm9ZR2wtVExhZlNxUlBVaTZSSFl3ZzA3MEhJSg?oc=5)
 
@@ -50,6 +80,16 @@ Esta página combina las indicaciones predichas por IA para Famciclovir con las 
 <span class="news-basis">Relación: “covid persistente” → indicación predicha «sequela of COVID-19» (L5)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFB2M3RZVzU1X2JXWURRYnFPTEtoOFFPcjBnVHdBM0FPR3lVQ29ZQm9jYmMwcGg1Y21GWng3QjJaN3JGTUVwWk1oa2dQY3c0dHR6Wm9ZR2wtVExhZlNxUlBVaTZSSFl3ZzA3MEhJSg?oc=5)
+
+---
+
+### [Aguascalientes Acumula 919 Casos De Varicela, 15.4% Más Que En Todo 2025](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtMnE4LUhRc0NJX1h0aU40RHhSX2ZRUUV5M0RGZlFQU19zUS1TZ1JoQ0FzMWRqWEVGczZHLU5hREdqbkVBczV0VkJFVUxiSzVJdC1TS3pvNFIxbEpZSUQ0Nk9fVF92QUVuZ192TjJn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
+
+Fuente: [JLMNoticias](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtMnE4LUhRc0NJX1h0aU40RHhSX2ZRUUV5M0RGZlFQU19zUS1TZ1JoQ0FzMWRqWEVGczZHLU5hREdqbkVBczV0VkJFVUxiSzVJdC1TS3pvNFIxbEpZSUQ0Nk9fVF92QUVuZ192TjJn?oc=5)
 
 ---
 

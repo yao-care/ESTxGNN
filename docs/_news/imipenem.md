@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imipenem. 9 indicaciones predichas."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imipenem?">
-<strong>Imipenem</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Imipenem</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <li>fiebre paratifoidea (paratyphoid fever)</li>
 <li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonelosis</span></li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
-<li>chronic rhinosinusitis</li>
+<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 sinusitis crónica</span></li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 fiebre tifoidea</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li>paranasal sinus neoplasm (disease)</li>
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Nuevos tratamientos buscan mejorar el control del asma grave y la sinusitis crónica - El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTRQMVdUNzFNWFoxVFBpb2xwcFo0Zi1nMWZCejA0bFdiaC10YV95ZkNBc1NVaXBGUGtfTjdlb2lkZndMb3h0emY2VzA0Sms4WWIxU0pIdm5XV09tVm9DbmJzYlBtcnlHMERjd2QwQ01WUV9zRnhLVXh0aUFHcjVvTVZRNEw5Q1QtQW02b0g0emdBaWd5M0JZaFJkZ0hBT05XQUM5NE9pU2ZVYjFiNzVqU0R4RzN0d9IBuwFBVV95cUxQcG04OFlZTzhtVEhWZHBEU09qYU9INzk3dGNYZ045VHhuVGx5bVByLWJOdFduOXU4LWpYSXBmT01PMWxlaHFRLU41TlNsc3JzQ01wT1RhUWdfaXhXOEZlamNwYVdkSnFUVjhYT3M3Mmp6MTlON190UUFQTkdNYUpzY19OUXZYYlhqNDBNeDR5MzRsek8yMHRkUEhjdW9NRlk3dTBRRl9oZGFCa0FuMkF5bzVZRmJoNTdyeUgw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">asma</span> <span class="news-indication-tag">sinusitis crónica</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis crónica” → indicación predicha «chronic rhinosinusitis» (L5); “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTRQMVdUNzFNWFoxVFBpb2xwcFo0Zi1nMWZCejA0bFdiaC10YV95ZkNBc1NVaXBGUGtfTjdlb2lkZndMb3h0emY2VzA0Sms4WWIxU0pIdm5XV09tVm9DbmJzYlBtcnlHMERjd2QwQ01WUV9zRnhLVXh0aUFHcjVvTVZRNEw5Q1QtQW02b0g0emdBaWd5M0JZaFJkZ0hBT05XQUM5NE9pU2ZVYjFiNzVqU0R4RzN0d9IBuwFBVV95cUxQcG04OFlZTzhtVEhWZHBEU09qYU9INzk3dGNYZ045VHhuVGx5bVByLWJOdFduOXU4LWpYSXBmT01PMWxlaHFRLU41TlNsc3JzQ01wT1RhUWdfaXhXOEZlamNwYVdkSnFUVjhYT3M3Mmp6MTlON190UUFQTkdNYUpzY19OUXZYYlhqNDBNeDR5MzRsek8yMHRkUEhjdW9NRlk3dTBRRl9oZGFCa0FuMkF5bzVZRmJoNTdyeUgw?oc=5)
+
+---
 
 ### [Mercado de alergias y sinusitis hasta 2035: la demanda se acelera con el cuidado durante todo el año y los formatos premium - Noticias y Estadísticas](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQlZ0YndBNzBfdUJmVkVvQlJGOVFFOHZUOWNVMHNKWTlzdzZLN0hOZjEzWlZlUXRxSEJibVZfSzBNdUZMT1l3ZUMwVHhmNDV1VEllT3ZiTkdUVkg3R3poWFFCaVBpTHJib3JFT2lrMjh2SGVTYmJGdnlRNVE1cG9ERmowV2kwX3FyTndTbnBTM1MwVFpBVkMzd2VsVGV6b1FvZ1lNOUkteFZWNVR0cU5BWDRtdG9WVU8zajQ0bENhNnIzLVl1RXR2UzY5UmJpLWNCanJrYklYTzZDazBWb1VGYg?oc=5)
 

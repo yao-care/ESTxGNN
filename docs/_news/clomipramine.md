@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clomipramine. 8 indicaciones predichas."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clomipramine?">
-<strong>Clomipramine</strong> tiene actualmente <strong>34 noticias</strong> y 8 indicaciones predichas.
+<strong>Clomipramine</strong> tiene actualmente <strong>43 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,87 @@ Esta página combina las indicaciones predichas por IA para Clomipramine con las
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (34)
+## Noticias relacionadas (43)
+
+### [TDAH entre los diagnósticos más atendidos, pero su medicamento es el que más escasea - El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
+
+---
+
+### [TDAH en la infancia: la historia de una mamá que aprendió a acompañar a su hijo - MDZ Online](https://news.google.com/rss/articles/CBMizgFBVV95cUxNS0NhQ3pySmNVLUFMcUs3dXBiTVhvMjFzeGlEazA1LUtsRWpfTGY1TlFKMzRYVVM0c1A3UjFjaTFad2x1S3lvd0w2bHBRWmVOOERJODVoMl9HbDRCVGFLOUYzeTY4M0E0SjBGbUZRVTNjOGR2OE84WDNMUVJ2ZS1CS2dzTGdqSjVZU0Y0SGJOVGJDR3g2d2x5Nk9WV3FQQXdTRUM5Tzc3NDJTQ1NkeEtHT2p4ODl0MFQ2YmloVUxnY25TXzZMZThIWEJrMFZ3Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMizgFBVV95cUxNS0NhQ3pySmNVLUFMcUs3dXBiTVhvMjFzeGlEazA1LUtsRWpfTGY1TlFKMzRYVVM0c1A3UjFjaTFad2x1S3lvd0w2bHBRWmVOOERJODVoMl9HbDRCVGFLOUYzeTY4M0E0SjBGbUZRVTNjOGR2OE84WDNMUVJ2ZS1CS2dzTGdqSjVZU0Y0SGJOVGJDR3g2d2x5Nk9WV3FQQXdTRUM5Tzc3NDJTQ1NkeEtHT2p4ODl0MFQ2YmloVUxnY25TXzZMZThIWEJrMFZ3Zw?oc=5)
+
+---
+
+### [Conoce los riesgo del autodiagnóstico del TDAH - Diario La Hora](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOFhPSUx5UUFCeXhkYTN3NUhzZHdDNC0wQW9PZ3NkVngwVkctZ2tzTFhkbEVvNHZFOEt1c2Vub0IxYnVSckQtQ3JpZGhzd1BrOHZiNk1OY2R6S3hZQkJlRXV4UGwtSDNlR3ZBbHlOQWtpQmFRUGRCdGViZ0phQkg0dUZObkUxaW5VSmtydWtEOUt3NkEtN0xMaFlyVTA4WXdsdkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Diario La Hora](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOFhPSUx5UUFCeXhkYTN3NUhzZHdDNC0wQW9PZ3NkVngwVkctZ2tzTFhkbEVvNHZFOEt1c2Vub0IxYnVSckQtQ3JpZGhzd1BrOHZiNk1OY2R6S3hZQkJlRXV4UGwtSDNlR3ZBbHlOQWtpQmFRUGRCdGViZ0phQkg0dUZObkUxaW5VSmtydWtEOUt3NkEtN0xMaFlyVTA4WXdsdkE?oc=5)
+
+---
+
+### [Daniella Karagach cuenta cómo el baile la ayudó tras el TDAH](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkVrWjBjVlhNUngweUZoYllEMUYyeU5JbThFYkNmX1JlQ0NTd181aDcxUk90b01sSVJDT3lhU0pFMHpESmlRcGlESWtVUlBXTUVoSVJYczMtVXMxcWtmTXdFSUEzOXdoVjdEYmI1X29Cako4NHQ2NFlUcDc1eFEzWnJpMEJNeVVqelE2bjU5cFI4VXpsR3UzOUFySzhXTmdmNjZEQ1Y5dHFYZEI2VElNTVNLMS1tX1A1MDcza09NRDA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [AhoraMismo.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkVrWjBjVlhNUngweUZoYllEMUYyeU5JbThFYkNmX1JlQ0NTd181aDcxUk90b01sSVJDT3lhU0pFMHpESmlRcGlESWtVUlBXTUVoSVJYczMtVXMxcWtmTXdFSUEzOXdoVjdEYmI1X29Cako4NHQ2NFlUcDc1eFEzWnJpMEJNeVVqelE2bjU5cFI4VXpsR3UzOUFySzhXTmdmNjZEQ1Y5dHFYZEI2VElNTVNLMS1tX1A1MDcza09NRDA?oc=5)
+
+---
+
+### [Navidad, compromisos y agotamiento mental: 5 claves para sobrellevar diciembre si tienes TDAH - El Vacanudo](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GSm9BbXF1cGxpMk92cFpROVJxU0ZIeWRxb3MzTEJiREZBM2hya1JjQ04wUWNqS0dfQTZDMlZLVkxOYUoyS2V5OWxMNWl4NWdnQThHTTlRNDNJZHhKWFIwUlNGdzB3empfVFJYZTI2MkZvQTA2ZEJ4czhwdEZOdzBsaUlXbTJjSmFPaUpCWTJaVll2ZnI2Sm9qYURuZUhvZzB3dEFOUWRSakM5ZE1DOGF1MG9mYmhCOTVuVlNyR0ZWdFJS?oc=5)
+
+2026-12-19 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [El Vacanudo](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GSm9BbXF1cGxpMk92cFpROVJxU0ZIeWRxb3MzTEJiREZBM2hya1JjQ04wUWNqS0dfQTZDMlZLVkxOYUoyS2V5OWxMNWl4NWdnQThHTTlRNDNJZHhKWFIwUlNGdzB3empfVFJYZTI2MkZvQTA2ZEJ4czhwdEZOdzBsaUlXbTJjSmFPaUpCWTJaVll2ZnI2Sm9qYURuZUhvZzB3dEFOUWRSakM5ZE1DOGF1MG9mYmhCOTVuVlNyR0ZWdFJS?oc=5)
+
+---
+
+### [TDAH en adultos: las señales que pueden pasar inadvertidas y cómo se llega al diagnóstico - Canal 9 Televida](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2RHc0RMNEM1T1JERUI3amg1MnR2NGJta1FNOTRTWjhrV3lxVU0yYi1RcFI3bFkyUHRoNzU2c1FBdzRnNDVQTklUSE9CUkphNWRWYmhMNlFpbTVzMXV4azZ6M1FoUUliZjdxYWJ1bFA1eHdud2lva29jWDdjd3JzXzhybHFXQ0RISHV0Y2lzV211Z0FYV01SeTVDNktxWlhBaE53TTRxajZDSHZVTjlaZ0lPU0w3d1JVTl9TeDYxb3F0bXlrNUM3Y09zelNVNUNQQkVrYg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Canal 9 Televida](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2RHc0RMNEM1T1JERUI3amg1MnR2NGJta1FNOTRTWjhrV3lxVU0yYi1RcFI3bFkyUHRoNzU2c1FBdzRnNDVQTklUSE9CUkphNWRWYmhMNlFpbTVzMXV4azZ6M1FoUUliZjdxYWJ1bFA1eHdud2lva29jWDdjd3JzXzhybHFXQ0RISHV0Y2lzV211Z0FYV01SeTVDNktxWlhBaE53TTRxajZDSHZVTjlaZ0lPU0w3d1JVTl9TeDYxb3F0bXlrNUM3Y09zelNVNUNQQkVrYg?oc=5)
+
+---
+
+### [Una terapia digital con evidencia clínica amplía las opciones de entrenamiento parental en niños con TDAH - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemU4NXhRa29xS1NVUlhYNWtfa2dUN1YyODJIWVRFVTNPUllJZFh2WHFBZGJJNzctUGdaUFZNUjVneGtwR0xaZUdtYVZneXBBb0Nib1hrYjJweWI3UjloemhFbWItS2dlNGVyRUFuVDQtZGdPRlhub0JzYWxoUzgwTlg0X0lzZl9oZUFxZGwtNWdDOGNJRVhRUHdBaUVLREZDM3hJeW1nanBmSWZFVVRrQ0VHRDY5bk5wSmZtd0ZadDPSAbsBQVVfeXFMTllKQTAxVXFHZEs0YUc0QkNvRGYxeEZsWFppR2VfQmVRR0tBZmY3YnJmZjlhZnNVdXpKNHJpcU1zM1czMkI0QWQ2Qy0zU3FVWUh3M0hJTThpTXhtVTJsd0tRSXduMTAzSGNFXzZJNTNPRTJCRUx6eFZ0bUhGOWY1NmREX1d6THpXUkwwLVRKN2U4UE1qM1BlS2tCZEQ4Qk0yOGNCczJwdzdCeWNFTHd3dFNjbXFzdFh3UWpGYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemU4NXhRa29xS1NVUlhYNWtfa2dUN1YyODJIWVRFVTNPUllJZFh2WHFBZGJJNzctUGdaUFZNUjVneGtwR0xaZUdtYVZneXBBb0Nib1hrYjJweWI3UjloemhFbWItS2dlNGVyRUFuVDQtZGdPRlhub0JzYWxoUzgwTlg0X0lzZl9oZUFxZGwtNWdDOGNJRVhRUHdBaUVLREZDM3hJeW1nanBmSWZFVVRrQ0VHRDY5bk5wSmZtd0ZadDPSAbsBQVVfeXFMTllKQTAxVXFHZEs0YUc0QkNvRGYxeEZsWFppR2VfQmVRR0tBZmY3YnJmZjlhZnNVdXpKNHJpcU1zM1czMkI0QWQ2Qy0zU3FVWUh3M0hJTThpTXhtVTJsd0tRSXduMTAzSGNFXzZJNTNPRTJCRUx6eFZ0bUhGOWY1NmREX1d6THpXUkwwLVRKN2U4UE1qM1BlS2tCZEQ4Qk0yOGNCczJwdzdCeWNFTHd3dFNjbXFzdFh3UWpGYw?oc=5)
+
+---
+
+### [Santi Millán descubre su TDAH gracias a la terapia de sus dos hijos: “Muchas veces no es una hiperactividad física, es mental” - Cadena 100](https://news.google.com/rss/articles/CBMi-wFBVV95cUxObFhmTElHQW5rbzFRSEYzakN3UGZnM19kVElmOFpLQkdnNmhvRHdrSmQtSXJQcElyeVFYTXBLT2xobC1BOExKY1VNU254d3BHVTNBT3Q1bVY2aVUzWmltenF2c3J6aXl1dE94Ykd2SEdubGI5Uzk0RFJFLXR0Zm93Zl95bWpUQU85Y2ZHekREa2NZQ3kxOGxJVlU2OWlod0YwZDRjVjk0N3NOeFFEa3lxaUdyNVFQN0NBU2JoTUxUNEI0ckttQURVRFRVWE5PTTBTSTVMT1BMLWNCTm9Gc0VYOFNsZlVnTF9CYURKWGVUTldPb3BKcjF1dkQwUdIBgAJBVV95cUxQWV9aQVVtelJjTG5oOXFOSWJHWjBNcXlMazduQWV2NzhvZW5fMjZlVTEyWnBwbTI5aTdVYk1BYTNhY1hkc25QMzR0Y09HQ3dyeEVHdDBleUdKdGpQOWliaXozMlpTLXhJaHJISmJtai15RlFWX3g2UUEteFdKQ1hwRGxWamxDbXYxV2xqWklabFItQ3lEQnpmb2FhX2pmNVlEN1J2Wmtsdmg5VHEwZXVIRmxpbzFnVUFhQ1cyQkJWVzRQOWswRkJubEo0QXRYQkkzaVVZTWowRFZSUUlKc0hBZG9DN3JsTFZEZEdHLTNpb0ZaQk5WRk42VUpnZld2WXdC?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi-wFBVV95cUxObFhmTElHQW5rbzFRSEYzakN3UGZnM19kVElmOFpLQkdnNmhvRHdrSmQtSXJQcElyeVFYTXBLT2xobC1BOExKY1VNU254d3BHVTNBT3Q1bVY2aVUzWmltenF2c3J6aXl1dE94Ykd2SEdubGI5Uzk0RFJFLXR0Zm93Zl95bWpUQU85Y2ZHekREa2NZQ3kxOGxJVlU2OWlod0YwZDRjVjk0N3NOeFFEa3lxaUdyNVFQN0NBU2JoTUxUNEI0ckttQURVRFRVWE5PTTBTSTVMT1BMLWNCTm9Gc0VYOFNsZlVnTF9CYURKWGVUTldPb3BKcjF1dkQwUdIBgAJBVV95cUxQWV9aQVVtelJjTG5oOXFOSWJHWjBNcXlMazduQWV2NzhvZW5fMjZlVTEyWnBwbTI5aTdVYk1BYTNhY1hkc25QMzR0Y09HQ3dyeEVHdDBleUdKdGpQOWliaXozMlpTLXhJaHJISmJtai15RlFWX3g2UUEteFdKQ1hwRGxWamxDbXYxV2xqWklabFItQ3lEQnpmb2FhX2pmNVlEN1J2Wmtsdmg5VHEwZXVIRmxpbzFnVUFhQ1cyQkJWVzRQOWswRkJubEo0QXRYQkkzaVVZTWowRFZSUUlKc0hBZG9DN3JsTFZEZEdHLTNpb0ZaQk5WRk42VUpnZld2WXdC?oc=5)
+
+---
 
 ### [Estudiantes de Celaya crean copiloto con inteligencia artificial para apoyar a jóvenes con TDAH](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHlNWTJUdGtDSHlVTHNPM1lDaW5vRlNuNFhjeUJFUjI0XzdoeExfQTdUV24tUHJzMk1Gb0tXenhRV0xpaVB3SnN5MHZBZi1aWEppUlRsZG1HQWF2N3h4TVJQa2hYNUpZRUExQlV6T0hRWkVEVVAzSmQ3TkxqUE5QdVI5N3JZSHVQUExrZ0g5NnNXaTI4bVhPQnhMYTg0aHN4RHhEVGhWRllmUmVEc01JOU01am5YY3V1eFZCUXV1TzhJOWpGZDItek1RcE0?oc=5)
 
@@ -152,6 +232,16 @@ Fuente: [Diario del Istmo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxN
 
 ---
 
+### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social - Europa Press](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMWRDaUlheXZkbzlpT3I5bXd5dUpMVUwyQTlmMnpHR1IwbDZRTlg3bTFXQW1VR3ZQQU5PVWlhM3lkem9YOWpkRzIxbTIxaVB5UThfcGlsY2oxR3ZLUGNOS1lXbGFRelJrLXJkMm9ZSFpnbDBQSldTNE1Za3NsRWVqY0JkWDVoUThJNU04ZDYwUF9ZeEhVYXlKcEo3UnZmd2lnZE1tOEZnbFNENWthUlpIMjRMamtiOVZ0MmR3NlBuR2RlUl85SFZtb3hoTm5sbUtNd1M5Y0p1cFRURHNERXRrT3lWQ1BDWFQzemUydDBXVkFKMlo2U2V6LWVINVYtdlJkT3dwbWs3VHZGVG8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ansiedad</span> <span class="news-indication-tag">Trastorno de ansiedad</span>
+
+<span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L2)</span>
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMWRDaUlheXZkbzlpT3I5bXd5dUpMVUwyQTlmMnpHR1IwbDZRTlg3bTFXQW1VR3ZQQU5PVWlhM3lkem9YOWpkRzIxbTIxaVB5UThfcGlsY2oxR3ZLUGNOS1lXbGFRelJrLXJkMm9ZSFpnbDBQSldTNE1Za3NsRWVqY0JkWDVoUThJNU04ZDYwUF9ZeEhVYXlKcEo3UnZmd2lnZE1tOEZnbFNENWthUlpIMjRMamtiOVZ0MmR3NlBuR2RlUl85SFZtb3hoTm5sbUtNd1M5Y0p1cFRURHNERXRrT3lWQ1BDWFQzemUydDBXVkFKMlo2U2V6LWVINVYtdlJkT3dwbWs3VHZGVG8?oc=5)
+
+---
+
 ### [Neurodiversidad: el cambio de paradigma que está transformando la manera de entender el autismo y el TDAH - Gizmodo en Español](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPREJNQXNVa3R0Z3BDaUpPSlRLeWR6U1ZnNUlUN3lxUnd1UFFzMGVSLU9YT00xaVlhdFRXY3E1TXdwOWJlRjhwSFJVaG9rc2JycENxMi1HTzZXaGhuR19iejlxV0lnMmNxVlFOMzc5T2tFM3ppVlgyN0hPWjdtLVl6cGEtbkd3aWdnNDBub0M2UHhjc2hCUTRTSkh4UkNKNF9kbWRWYURHNnA0aHBqMWozT244SjhyYmp4dWFOZGhTZ2RfemdQSUZhWXk5b1JOY0ZCNnJxNA?oc=5)
 
 2026-12-15 <span class="news-indication-tag">TDAH</span>
@@ -172,16 +262,6 @@ Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXJJR
 
 ---
 
-### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">ansiedad</span> <span class="news-indication-tag">Trastorno de ansiedad</span>
-
-<span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L2)</span>
-
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
-
----
-
 ### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
 
 2026-12-15 <span class="news-indication-tag">ansiedad</span> <span class="news-indication-tag">Trastorno de ansiedad</span>
@@ -189,6 +269,16 @@ Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3N
 <span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L2)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
+
+---
+
+### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ansiedad</span> <span class="news-indication-tag">Trastorno de ansiedad</span>
+
+<span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L2)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
 
 ---
 

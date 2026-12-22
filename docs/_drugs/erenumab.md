@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 302
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-21
 description: "Erenumab: usos conocidos y estado de comercialización en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---

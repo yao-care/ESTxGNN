@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre ictus (stroke)"
+title: "Noticias sobre accidente cerebrovascular (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ictus (stroke). 50 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre accidente cerebrovascular (stroke). 50 noticias, 3 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# Noticias sobre ictus (stroke)
+# Noticias sobre accidente cerebrovascular (stroke)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
-<strong>ictus (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre accidente cerebrovascular (stroke)?">
+<strong>accidente cerebrovascular (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «accidente cerebrovascular» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -33,6 +33,14 @@ Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por
 </div>
 
 ## Noticias relacionadas (50)
+
+### [La Gripe Puede Disparar Hasta Diez Veces el Riesgo de Infarto y Accidente Cerebrovascular - Diario CAMBIO22](https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3BEaHpRa0l4MTJ6TXVwclk3aUxld2I3NG1HNy04LXpmMGFvZmhTTXJKQlVrdHA2YzJOZGdKcEJEeXpUdjhhNFJqSUlmMXY1aURGM0EwWV9HNVhvbWJOZlVUalpLajBDRnh4ZEFyVEtCakJtUUxObDZLbkhIM2NnbDFIR0Y4aXFWaENyb0JsV0lzMktBMkpLUmtvenNIZVk5Qll4NktrbHZvLWhCaE56WkVLbm5HU00?oc=5)
+
+2026-12-21
+
+Fuente: [Diario CAMBIO22](https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3BEaHpRa0l4MTJ6TXVwclk3aUxld2I3NG1HNy04LXpmMGFvZmhTTXJKQlVrdHA2YzJOZGdKcEJEeXpUdjhhNFJqSUlmMXY1aURGM0EwWV9HNVhvbWJOZlVUalpLajBDRnh4ZEFyVEtCakJtUUxObDZLbkhIM2NnbDFIR0Y4aXFWaENyb0JsV0lzMktBMkpLUmtvenNIZVk5Qll4NktrbHZvLWhCaE56WkVLbm5HU00?oc=5)
+
+---
 
 ### [Indemnizan a un paciente en Ferrol con 200.000 euros tras sufrir un ictus y no ser atendido a tiempo - La Voz de Galicia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN1J3RzhPVVRwbEFNTUYtYlluT3U0WDNURGw5UWxvVXU0REsxeWZDMHk2bmRkUktmSlBmQVVtRDY2ajg1dkhOVFRXTkxEWUFVZUUzRzI0T0FEdUZ3d0E4RVp6d2pvcVJ2eTdqWE54dS1DdWZuV2h3SzBGclRoTnRndDd5U3hFNFl6b0ZTOGgxaWdOLUZ1NUloX3RFMHVLbVJPSDkxOW9uU3lLU09rcFJoTWNMVEctOUltRTF4YjJOTFpTWFR1RkdqRW4tdWh1a1ZXSlA5a0dubzBwYUxwVzBr0gH7AUFVX3lxTE5wd3o2R3p4ejAzaWV5N2c3dDNIZk05SGtpMEE3aHRNUWtzb2pHbDhHVVpCcmlOdHYwMVFPbDJuWXlPTVdhZ3p3MmtROUxjTzJPTDFfV2hfTjV3eDVFQ01md000a3dfZUNzR2NjejdpLVdyOHppQW5DclowY0FKemxZNVFGMHZucjFTemYtdXVSUlRCV0EyWUprUkxYaFR6Ql9pYkVuek9JNlNfNWh1RHhadWpWSEo3TnBId0dhQVJVTTZsei1PUkZpWnFGaHhGWHBhYTBFVWlPYjBEaHAySlpuaDJmRWMxbU1hVW9BVy1KV1hJckd0ZUZhYXhz?oc=5)
 
@@ -423,14 +431,6 @@ Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZHhLdkhL
 2026-12-02
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
-
----
-
-### [Cómo evitar otro ictus: los medicamentos y el nuevo asundexián](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXpydFctd3A2VDNPVDJ4QlM3R0lDV0NYbjB3WlhVRzJwZnI1TVVaNXcyZ192a3Uxa0VWWjVncWtXamVILUJrcFRCbWZ1eC1yYUpNOHVnLThxYklmSFZzUmVtMXZCR0pEUkFLZ19McW9pZHNSZlREOTFLa0hJd203MWVVZ29IQQ?oc=5)
-
-2026-11-22
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXpydFctd3A2VDNPVDJ4QlM3R0lDV0NYbjB3WlhVRzJwZnI1TVVaNXcyZ192a3Uxa0VWWjVncWtXamVILUJrcFRCbWZ1eC1yYUpNOHVnLThxYklmSFZzUmVtMXZCR0pEUkFLZ19McW9pZHNSZlREOTFLa0hJd203MWVVZ29IQQ?oc=5)
 
 ---
 

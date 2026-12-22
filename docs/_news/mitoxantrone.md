@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mitoxantrone?">
-<strong>Mitoxantrone</strong> tiene actualmente <strong>9 noticias</strong> y 7 indicaciones predichas.
+<strong>Mitoxantrone</strong> tiene actualmente <strong>12 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,13 @@ Esta página combina las indicaciones predichas por IA para Mitoxantrone con las
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 <li>pulmonary blastoma</li>
 <li class="indication-matched">head and neck cancer<span class="indication-tag">📰 tumores de cabeza y cuello</span></li>
-<li>bladder exstrophy-epispadias-cloacal exstrophy complex</li>
+<li class="indication-matched">bladder exstrophy-epispadias-cloacal exstrophy complex<span class="indication-tag">📰 extrofia vesical</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (12)
 
 ### [Identifican en Asturias bacterias en la saliva vinculadas al cáncer de cabeza y cuello - Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
 
@@ -48,6 +48,16 @@ Esta página combina las indicaciones predichas por IA para Mitoxantrone con las
 <span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
 
 Fuente: [Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
+
+---
+
+### [Encuentro de pacientes con extrofia vesical - Fundació Puigvert](https://news.google.com/rss/articles/CBMiggFBVV95cUxNekZwZXIyempxUWNfWkppcEpkQTZfVHBDUXM2RWcyS0JFdjUxREZYSVZXX0ZESU5xRzZBejJhRXZ2Y3NKVmxZdjhFY1FhQ0VLSGx1d1FLSGxLNzQybjZmaFU2UGlYV3QzRWo2aEM2UHBlUk5ZRXRCa1FkUktDMjI2SUR3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">extrofia vesical</span>
+
+<span class="news-basis">Relación: “extrofia vesical” → indicación predicha «bladder exstrophy-epispadias-cloacal exstrophy complex» (L5)</span>
+
+Fuente: [Fundació Puigvert](https://news.google.com/rss/articles/CBMiggFBVV95cUxNekZwZXIyempxUWNfWkppcEpkQTZfVHBDUXM2RWcyS0JFdjUxREZYSVZXX0ZESU5xRzZBejJhRXZ2Y3NKVmxZdjhFY1FhQ0VLSGx1d1FLSGxLNzQybjZmaFU2UGlYV3QzRWo2aEM2UHBlUk5ZRXRCa1FkUktDMjI2SUR3?oc=5)
 
 ---
 
@@ -61,6 +71,16 @@ Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVBDaEc
 
 ---
 
+### [Identifican bacterias en la saliva vinculadas al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSUlER0x4UzUzMVBoLS13U2NmZ00wOWNfVl83aGhuY2NpY3h0c21ZVHZlbjFudGtNN3hIVmZnNF94bElWckhtX05WOTltTFY2VXdnVV8xLTNRakNaQjZEYThYdzJvYXBqWU10NjNaQnBrZzV1UTFWZm5LMTR3Z0tvTHk0Q1R3ZmI1MDNZY3NUYWNpcC1hb0ZGNG1YMWg2dG9kZEdQV2dJcTYwTHpHSlB3U2tMbkFZNUJPY0xnSnRTeVlPUEg5WVVubDYxaFJhZ3VTN2lXY3ZvWmxSUUFZSFBQUjdibnXSAeQBQVVfeXFMT0pNLWU4QXRWUmNNU1lLRC13NEE2bmhvNVRRbXpscWtUeDFYWmx3ZGt4TzRmY296VUExcU1PNEtBRFZjQTdJbzdUVXpnekxaWlJJQXpiaFh3TzZCMkFXdU51TXhYQnhFcmF3OGRPVjB0WW5DWDJENXA5M0ZoYjRrQ2I5c0V3cWNnWk1MRzRhWUxlTHA3d0FVVm5mMllSbEdRa3BlWjZxLVlBb2xkN0JwNklBbVhOcHp5ZXhGZGs5YVVGVW1sN3E3Mm1McWJtR2t1UXh2RWVVU2E3ZnBsd1BTSDlPYklj?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
+
+Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSUlER0x4UzUzMVBoLS13U2NmZ00wOWNfVl83aGhuY2NpY3h0c21ZVHZlbjFudGtNN3hIVmZnNF94bElWckhtX05WOTltTFY2VXdnVV8xLTNRakNaQjZEYThYdzJvYXBqWU10NjNaQnBrZzV1UTFWZm5LMTR3Z0tvTHk0Q1R3ZmI1MDNZY3NUYWNpcC1hb0ZGNG1YMWg2dG9kZEdQV2dJcTYwTHpHSlB3U2tMbkFZNUJPY0xnSnRTeVlPUEg5WVVubDYxaFJhZ3VTN2lXY3ZvWmxSUUFZSFBQUjdibnXSAeQBQVVfeXFMT0pNLWU4QXRWUmNNU1lLRC13NEE2bmhvNVRRbXpscWtUeDFYWmx3ZGt4TzRmY296VUExcU1PNEtBRFZjQTdJbzdUVXpnekxaWlJJQXpiaFh3TzZCMkFXdU51TXhYQnhFcmF3OGRPVjB0WW5DWDJENXA5M0ZoYjRrQ2I5c0V3cWNnWk1MRzRhWUxlTHA3d0FVVm5mMllSbEdRa3BlWjZxLVlBb2xkN0JwNklBbVhOcHp5ZXhGZGs5YVVGVW1sN3E3Mm1McWJtR2t1UXh2RWVVU2E3ZnBsd1BTSDlPYklj?oc=5)
+
+---
+
 ### [Identifican bacterias en la saliva vinculadas al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTtIBvAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span>
@@ -68,6 +88,16 @@ Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVBDaEc
 <span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
 
 Fuente: [Expansión](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTtIBvAFBVV95cUxPSFcxcDVDMkpjbS1ESXNJZURaWS0tZXJhMjJmRVNiZ1Axc2tLOV9FNDdDOWNHVDd5YUpQRUJYYmUxWXgzY1R0RU5ydGZLU25Ha0JDSHNZTnBXZ1M0U3R2SnpBYXN2d0dzaDYtZ3pFX0txYTRRLUFSYzRaaFlnVl9udGF5RUVjZjFYdDhEODdnczhEUVlyRnpYRFp2RmsySlY4MnE2ekFuSEpLYWlwVld5Q1MyRGFpYUFSX2NXTg?oc=5)
+
+---
+
+### [Investigadores asturianos identifican una firma bacteriana en saliva relacionada con el pronóstico del cáncer de cabeza y cuello - El Búscolu](https://news.google.com/rss/articles/CBMilAJBVV95cUxOWllWVldjcU5Cbk5pWUZ4Zjh5WThUd19KOFlfbTIzVlpYNlg1SVR4SkdWVzAyMTVpOEx5QUU5NDBZVlBUWHdVODg1MGVnYXkwbEdmelFBcGRxaVRiUGVDV3ktR3VxTnY0cl9mazZBV2hRNng2YnpKcldlcEpNNnVsNUZiYkVJSnM3UncwakZadXg3LU5NV3BNbFpRV18wYVQxOThuRVFsQWZwb2FxN19mUW5fOHluSUxvbnFmX09DV25nUTl6UHRnRzNjM1V3VFV0WVNxWTF6T3hOSDBGSm5xM3NLbmVkVzlDbTdLMzZsdkRCRE9UY25hNkRQWDNuMFNGRk5MWFVodFRib0VwZnVDeGNFYkY?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer de cabeza y cuello” → indicación predicha «head and neck cancer» (L5)</span>
+
+Fuente: [El Búscolu](https://news.google.com/rss/articles/CBMilAJBVV95cUxOWllWVldjcU5Cbk5pWUZ4Zjh5WThUd19KOFlfbTIzVlpYNlg1SVR4SkdWVzAyMTVpOEx5QUU5NDBZVlBUWHdVODg1MGVnYXkwbEdmelFBcGRxaVRiUGVDV3ktR3VxTnY0cl9mazZBV2hRNng2YnpKcldlcEpNNnVsNUZiYkVJSnM3UncwakZadXg3LU5NV3BNbFpRV18wYVQxOThuRVFsQWZwb2FxN19mUW5fOHluSUxvbnFmX09DV25nUTl6UHRnRzNjM1V3VFV0WVNxWTF6T3hOSDBGSm5xM3NLbmVkVzlDbTdLMzZsdkRCRE9UY25hNkRQWDNuMFNGRk5MWFVodFRib0VwZnVDeGNFYkY?oc=5)
 
 ---
 
