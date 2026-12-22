@@ -8,7 +8,8 @@ indication_count: 2
 drugbank_id: DB00121
 monitor_inn: "Biotin"
 predicted_indications: ["dyspepsia", "gastroparesis (disease)"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
+description: "Biotina: nueva indicación predicha, Dispepsia (dyspepsia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 2; autorizadas no comercializadas: 2)"
 ---
 
 # Biotina
@@ -33,15 +34,53 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **2**
 
 </div>
 
-我先前的回應被安全分類器中止，後面的內容沒有送出，因此這份報告沒有完成。這不是工具或 API 錯誤，我也不會再產生或改寫那段內容。請不要把已顯示的部分當成完整報告使用。
-
-我可以協助不涉及重寫該報告的工作，例如：
-
-- 整理產生報告前需要補齊的資料，以及取得方式
-- 檢查 Evidence Pack 的欄位結構與資料品質
-- 檢查提示詞模板中規則彼此衝突或容易出錯的地方
-## Biotina: Dyspepsia
+## Biotina: Dispepsia (dyspepsia)
 {: .text-alpha }
+
+## Resumen en Una Frase
+
+La biotina es una vitamina hidrosoluble del grupo B que actúa como cofactor de diversas enzimas carboxilasas.
+El modelo TxGNN predice que podría ser efectiva para la **Dispepsia (dyspepsia)**.
+Actualmente hay **0 ensayos clínicos** y **ninguna publicación que evalúe la biotina como tratamiento de la dispepsia**, por lo que se trata solo de una predicción del modelo.
+
+## Resumen Rápido
+
+| Item | Contenido |
+|------|------|
+| Indicación Original | No consta en los datos locales |
+| Nueva Indicación Predicha | Dispepsia (dyspepsia) |
+| Puntaje de Predicción TxGNN | 0.9943 |
+| Nivel de Evidencia | L5 (solo predicción del modelo) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 2 de 4; autorizadas no comercializadas: 2) |
+| Número de Autorizaciones | 4 (comercializadas: 2) |
+| Decisión Recomendada | En espera |
+
+## ¿Es Razonable esta Predicción?
+
+Con los datos disponibles, **no se ha establecido un vínculo mecanístico** entre la biotina y la dispepsia. La biotina es cofactor de carboxilasas que participan en la síntesis de ácidos grasos, la gluconeogénesis y el catabolismo de aminoácidos.
+
+Los datos recopilados para este informe no muestran que actúe sobre la motilidad gástrica, la secreción ácida, la sensibilidad visceral u otras vías implicadas en la dispepsia. Tampoco se dispone de una descripción detallada de su mecanismo de acción como fármaco.
+
+El puntaje de TxGNN es alto, pero es un resultado computacional. No demuestra eficacia clínica ni debe interpretarse como una probabilidad de éxito.
+
+El modelo señala además la **gastroparesia** (puntaje 0,9942), para la que no se han recuperado ensayos clínicos ni literatura. Su nivel de evidencia es también L5.
+
+## Evidencia de Ensayos Clínicos
+
+Actualmente no hay ensayos clínicos relacionados registrados.
+
+## Evidencia de Literatura
+
+Ninguna de las publicaciones recuperadas evalúa la biotina como tratamiento de la dispepsia, por lo que no respaldan la predicción. En varias, el resumen disponible está incompleto y no incluye los resultados.
+
+| PMID | Año | Tipo | Revista | Hallazgos Principales |
+|------|-----|------|------|---------|
+| [15863846](https://pubmed.ncbi.nlm.nih.gov/15863846/) | 2005 | Reporte de caso | The Journal of Dermatology | Déficit de biotina en un lactante de 5 meses alimentado solo con una fórmula de aminoácidos, indicada tras un diagnóstico neonatal de dispepsia. No estudia la biotina para tratar la dispepsia. |
+| [21695955](https://pubmed.ncbi.nlm.nih.gov/21695955/) | 2011 | Estudio de intervención o revisión (no está claro) | Eksperimental'naia i Klinicheskaia Gastroenterologiia | Evalúa un complemento con inulina, oligofructosa, varias vitaminas (entre ellas biotina) y minerales sobre la microbiota de pacientes con enfermedad broncopulmonar tratados con antibióticos. No permite aislar el efecto de la biotina. |
+| [25110039](https://pubmed.ncbi.nlm.nih.gov/25110039/) | 2014 | Estudio observacional de tejido | International Journal of Molecular Medicine | Examina las células endocrinas del antro gástrico en pacientes con síndrome del intestino irritable. El resumen disponible no menciona la biotina. |
+| [24891930](https://pubmed.ncbi.nlm.nih.gov/24891930/) | 2014 | Estudio observacional de tejido | World Journal of Gastrointestinal Endoscopy | Estudia las células endocrinas de la mucosa oxíntica en el síndrome del intestino irritable. El resumen disponible no menciona la biotina. |
+| [11304845](https://pubmed.ncbi.nlm.nih.gov/11304845/) | 2001 | Estudio observacional y de laboratorio | Journal of Clinical Pathology | Analiza la interleucina 10 en la gastritis asociada a *Helicobacter pylori*. El resumen disponible no menciona la biotina. |
+| [10354275](https://pubmed.ncbi.nlm.nih.gov/10354275/) | 1999 | Estudio observacional de tejido | Kidney International | Investiga signos de inflamación en la mucosa del intestino delgado en la nefropatía por IgA. El resumen disponible no menciona la biotina. |
 
 ## Información de Mercado en España
 
@@ -58,6 +97,25 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+La biotina cuenta con autorizaciones vigentes como monofármaco, en comprimidos y en solución inyectable, de Laboratorio Reig Jofre, S.A.
+
+## Consideraciones de Seguridad
+
+Consultar el prospecto para información de seguridad.
+
+## Conclusión y Próximos Pasos
+
+**Decisión: En espera**
+
+**Justificación:**
+La predicción se apoya únicamente en el modelo (L5). No hay ensayos clínicos, publicaciones que estudien este uso ni un mecanismo plausible identificado.
+
+**Para avanzar se necesita:**
+- Obtener y revisar el prospecto de la AEMPS para conocer advertencias y contraindicaciones. Sin ello no puede iniciarse la evaluación de seguridad.
+- Completar los datos sobre el mecanismo de acción, por ejemplo a partir de DrugBank.
+- Identificar una hipótesis biológica que relacione la biotina con la fisiopatología de la dispepsia.
+- Realizar una búsqueda bibliográfica dirigida a la biotina como intervención en la dispepsia.
+- Verificar en el prospecto la posible interferencia de la biotina, sobre todo en dosis altas, con determinados análisis de laboratorio.
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

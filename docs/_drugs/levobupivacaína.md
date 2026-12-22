@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB01002
 monitor_inn: "Levobupivacaine"
 predicted_indications: ["gastroduodenitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Levobupivacaína: nueva indicación predicha, Gastroduodenitis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 20 (comercializadas: 15)"
 ---
 

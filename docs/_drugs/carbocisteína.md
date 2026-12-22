@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB04339
 monitor_inn: "Carbocisteine"
 predicted_indications: ["gout"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Carbocisteína: nueva indicación predicha, Gota (gout) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 

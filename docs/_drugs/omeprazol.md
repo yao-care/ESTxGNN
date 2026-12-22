@@ -8,7 +8,8 @@ indication_count: 1
 drugbank_id: DB00338
 monitor_inn: "Omeprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
+description: "Omeprazol: nueva indicación predicha, Obstrucción duodenal (duodenal obstruction) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
 # Omeprazol
@@ -33,11 +34,53 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 </div>
 
-我上一則回覆被安全分類器中止了，其餘內容沒有送出，因此我不會重新產生這份報告，也不會換個寫法再寫一次。這不是工具或 API 錯誤。我不知道是哪一段內容觸發了攔截。
-
-如果您認為是誤判，可以向平台回報。我可以另外協助整理這份 Evidence Pack 的資料缺口清單（例如仿單警語與禁忌、作用機轉），供您後續補件。
-## Omeprazol: Duodenal obstruction
+## Omeprazol: Obstrucción duodenal (duodenal obstruction)
 {: .text-alpha }
+
+## Resumen en Una Frase
+
+Omeprazol es un inhibidor de la bomba de protones que reduce la secreción de ácido gástrico.
+El modelo TxGNN predice que podría ser útil para la **obstrucción duodenal (duodenal obstruction)**, pero la evidencia directa es muy limitada: **1 ensayo clínico** con relación solo indirecta y **5 publicaciones**, casi todas informes de casos o revisiones de baja calidad.
+
+## Resumen Rápido
+
+| Item | Contenido |
+|------|------|
+| Indicación Original | No consta en los datos locales |
+| Nueva Indicación Predicha | Obstrucción duodenal (duodenal obstruction) |
+| Puntaje de Predicción TxGNN | 0.9964 |
+| Nivel de Evidencia | L5 |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 12; autorizadas no comercializadas: 1; revocadas o suspendidas: 7) |
+| Número de Autorizaciones | al menos 20 |
+| Decisión Recomendada | Hold |
+
+## ¿Por qué es Razonable esta Predicción?
+
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Omeprazol (traducción no oficial): «El omeprazol pertenece a una clase de compuestos antisecretores, los bencimidazoles sustituidos, que suprimen la secreción de ácido gástrico mediante la inhibición específica del sistema enzimático H + /K + ATPasa en la superficie secretora de la célula parietal gástrica. Dado que este sistema enzimático se considera la bomba de ácido (protones) de la mucosa gástrica, el omeprazol se ha caracterizado como un inhibidor de la bomba de ácido gástrico, en el sentido de que bloquea el paso final de la producción de ácido.» Texto original en inglés: "Omeprazole belongs to a class of antisecretory compounds, the substituted benzimidazoles, that suppress gastric acid secretion by specific inhibition of the H + /K + ATPase enzyme system at the secretory surface of the gastric parietal cell. Because this enzyme system is regarded as the acid (proton) pump within the gastric mucosa, omeprazole has been characterized as a gastric acid-pump inhibitor, in that it blocks the final step of acid production." ([DailyMed: omeprazole prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df), versión del 2026-11-17; consultado el 2026-12-22). Según el conocimiento farmacológico general, omeprazol bloquea de forma irreversible la bomba H+/K+-ATPasa de la célula parietal gástrica y así reduce de forma intensa la acidez.
+
+Mecanísticamente, la supresión ácida podría ayudar cuando la obstrucción duodenal se debe a inflamación y edema de una úlcera péptica activa, porque favorece la cicatrización de la úlcera. No se espera que revierta estenosis fibróticas establecidas. Tampoco hay una justificación clara para obstrucciones mecánicas, congénitas o malignas. Un beneficio en la estenosis duodenal asociada a enfermedad de Crohn no está demostrado por los registros disponibles.
+
+Por tanto, la predicción es plausible solo en un subgrupo estrecho de casos (obstrucción de origen ulceroso inflamatorio). No lo es para la obstrucción duodenal en general.
+
+## Evidencia de Ensayos Clínicos
+
+| Número de Ensayo | Fase | Estado | Inscripción | Hallazgos Principales |
+|---------|------|------|------|---------|
+| [NCT00557921](https://clinicaltrials.gov/study/NCT00557921) | Fase 3 | Terminado | 5000 (puede ser la cifra planificada) | Estudio COGENT-1: combinación clopidogrel + omeprazol frente a clopidogrel para reducir eventos gastrointestinales altos (sangrado y úlcera sintomática) en pacientes con aspirina. La obstrucción formaba parte de un criterio de valoración compuesto, no era la condición tratada. Evidencia solo indirecta (grado C). |
+
+Este ensayo no demuestra eficacia en obstrucción duodenal.
+
+## Evidencia de Literatura
+
+| PMID | Año | Tipo | Revista | Hallazgos Principales |
+|------|-----|------|------|---------|
+| [7795284](https://pubmed.ncbi.nlm.nih.gov/7795284/) | 1995 | Caso clínico / estudio observacional | Ital J Gastroenterol | Adolescente con úlcera duodenal y estenosis del bulbo; cuatro meses de omeprazol 40 mg no modificaron el cuadro endoscópico, y la erradicación de *H. pylori* curó la úlcera y la estenosis. |
+| [9306611](https://pubmed.ncbi.nlm.nih.gov/9306611/) | 1997 | Caso clínico | Surg Today | Enfermedad de Crohn duodenal con obstrucción persistente de la salida gástrica que requirió tratamiento quirúrgico. |
+| [9005711](https://pubmed.ncbi.nlm.nih.gov/9005711/) | 1996 | Caso con revisión | Acta Med Port | Crohn gastroduodenal con obstrucción a la salida del estómago; prednisolona y omeprazol no tuvieron éxito y fue necesaria la cirugía. |
+| [1475769](https://pubmed.ncbi.nlm.nih.gov/1475769/) | 1992 | Revisión | Ther Umsch | Diagnóstico de la enfermedad ulcerosa péptica; sin evidencia de tratamiento para la obstrucción. |
+| [8165479](https://pubmed.ncbi.nlm.nih.gov/8165479/) | 1994 | Probable caso clínico | Surg Endosc | Úlcera marginal gigante tras gastroenterostomía; trata una condición distinta de la obstrucción duodenal. |
+
+Los dos casos que usaron omeprazol para la obstrucción no mostraron beneficio con el fármaco solo.
 
 ## Información de Mercado en España
 
@@ -69,6 +112,38 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 Se muestran las 20 autorizaciones con este principio activo recogidas en los datos de CIMA (AEMPS) para este informe; primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 
 <!-- licenses:end -->
+
+Omeprazol está **comercializado** en España. Las formas farmacéuticas son cápsulas duras gastrorresistentes y polvo para solución para perfusión. El número de autorizaciones es de al menos 20, por lo que la lista puede ser parcial.
+
+## Consideraciones de Seguridad
+
+Consultar el prospecto para información de seguridad.
+
+## Conclusión y Próximos Pasos
+
+**Decisión: Hold**
+
+**Justificación:**
+El puntaje del modelo es alto (0,9964), pero ningún estudio demuestra beneficio de omeprazol en la obstrucción duodenal. El único ensayo es indirecto y los casos publicados describen fracaso del fármaco solo, por lo que el nivel de evidencia es L5.
+
+**Para avanzar se necesita:**
+- Definir el subgrupo plausible (obstrucción por úlcera péptica activa con edema) y distinguirlo de las estenosis fibróticas, mecánicas o malignas.
+- Estudios clínicos o series observacionales que evalúen directamente omeprazol en esa población.
+- Datos del mecanismo de acción y de seguridad obtenidos de fuentes verificadas (prospecto de la AEMPS, DrugBank).
+- Confirmar la vía de administración necesaria, ya que la obstrucción puede impedir la absorción oral y haría relevante la formulación intravenosa.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: omeprazole prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df) |
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: omeprazole prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

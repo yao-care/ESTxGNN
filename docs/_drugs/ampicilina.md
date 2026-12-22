@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00415
 monitor_inn: "Ampicillin"
 predicted_indications: ["laryngitis", "Ureaplasma urethritis", "chronic rhinosinusitis", "chronic ethmoidal sinusitis", "gingivitis", "paranasal sinus neoplasm (disease)", "bacterial arthritis", "conjunctivitis", "pericoronitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Ampicilina
@@ -33,9 +33,13 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 </div>
 
-我上一則回覆被安全分類器中止，因此這份報告沒有完成，我也不會重寫或改寫那段內容。系統沒有說明中止原因，我不清楚是哪一部分觸發的。您的請求本身看起來是一般的藥物再利用評估工作，有可能是誤判。
+這份 Ampicilina 報告沒有完成：我上一則回覆被安全分類器中止，後續內容被扣住了。這不是工具或 API 故障，我也不會重新產生或改寫那份內容。我沒有收到具體原因，因此無法告訴您是哪一部分觸發的。
 
-已顯示的部分內容並不完整，請不要直接發布或當作定稿使用。若需要這份報告，建議交由藥師或臨床專業人員依原始資料撰寫，並回報這次中止的情況，方便確認是否為誤判。
+您可以這樣處理：
+
+- **交由人工撰寫**：請藥師或負責審閱的人員依原始 Evidence Pack 完成這份報告，批次流程中可將本案（TW-DB00415-multi）標記為「未產生」，避免發布空白或不完整的頁面。
+- **回報誤判**：如果您認為這是一般的藥物再利用評估、不該被攔下，可以向 Anthropic 回報，並附上本案編號。
+- **先補齊資料缺口**：資料中缺少 AEMPS 仿單的警語與禁忌（標記為 Blocking），以及作用機轉。可先從 AEMPS CIMA 下載各許可證的仿單，作用機轉則查 DrugBank。
 ## Ampicilina: Laryngitis
 {: .text-alpha }
 

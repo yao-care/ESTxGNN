@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB01086
 monitor_inn: "Benzocaine"
 predicted_indications: ["papillary conjunctivitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Benzocaína: nueva indicación predicha, Conjuntivitis papilar (papillary conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 5)"
 ---
 

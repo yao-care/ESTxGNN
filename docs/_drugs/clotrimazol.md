@@ -8,7 +8,8 @@ indication_count: 2
 drugbank_id: DB00257
 monitor_inn: "Clotrimazole"
 predicted_indications: ["acne (disease)", "postmenopausal atrophic vaginitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
+description: "Clotrimazol: nueva indicación predicha, Acné (acne (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
 # Clotrimazol
@@ -33,13 +34,58 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **2**
 
 </div>
 
-我上一則回覆被安全分類器中止，因此這份報告我不會重新產生，也不會換個說法再寫一次。這不是工具或 API 錯誤，目前沒有完成的報告可交付，請不要把先前的部分輸出當成成品使用。
-
-我無法得知分類器中止的具體原因。如果您認為這個請求被誤判，建議回報給負責這套流程的人員，並將此候選項目（TW-DB00257-multi）標記為「未產生」，交由人工撰寫或審閱。
-## Clotrimazol: Acne (disease)
+## Clotrimazol: Acné (acne (disease))
 {: .text-alpha }
 
+## Resumen en Una Frase
+
+Clotrimazol es un antifúngico de tipo imidazol, comercializado en España en formas cutáneas, vaginales y óticas. El modelo TxGNN predice que podría ser efectivo para **Acné (acne (disease))**, pero la evidencia es muy limitada: **1 ensayo clínico** de baja relevancia (una combinación de tres fármacos, suspendido) y **ninguna publicación** que lo respalde.
+
+---
+
+## Resumen Rápido
+
+| Item | Contenido |
+|------|------|
+| Indicación Original | No consta en los datos locales |
+| Nueva Indicación Predicha | Acné (acne (disease)) |
+| Puntaje de Predicción TxGNN | 0.9986 |
+| Nivel de Evidencia | L5 |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 18; autorizadas no comercializadas: 2) |
+| Número de Autorizaciones | al menos 20 |
+| Decisión Recomendada | Hold |
+
+---
+
+## ¿Por qué es Razonable esta Predicción?
+
+Según la sección «Clinical Pharmacology» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Clotrimazol (traducción no oficial): «El clotrimazol es un agente antifúngico de amplio espectro que inhibe el crecimiento de levaduras patógenas al alterar la permeabilidad de las membranas celulares. La acción del clotrimazol es fungistática a concentraciones del fármaco de hasta 20 mcg/mL y puede ser fungicida in vitro contra Candida albicans y otras especies del género Candida a concentraciones más altas.» Texto original en inglés: "Clotrimazole is a broad-spectrum antifungal agent that inhibits the growth of pathogenic yeasts by altering the permeability of cell membranes. The action of clotrimazole is fungistatic at concentrations of drug up to 20 mcg/mL and may be fungicidal in vitro against Candida albicans and other species of the genus Candida at higher concentrations." ([DailyMed: clotrimazole prescribing information, Padagis US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f57ef51-8202-4d0b-95a8-d2df468b8d9a), versión del 2022-05-31; consultado el 2026-12-22). Según el conocimiento farmacológico general, clotrimazol es un antifúngico imidazólico que inhibe la síntesis de ergosterol a través de la enzima lanosterol 14-alfa-desmetilasa.
+
+El vínculo mecanístico con el acné es **débil y no demostrado**. El acné depende sobre todo de la hiperqueratinización folicular, la producción de sebo, la colonización por *Cutibacterium acnes* y la inflamación. Ninguno de estos procesos es una diana establecida de clotrimazol. Cualquier actividad antibacteriana limitada tendría que verificarse frente a *C. acnes*.
+
+Existe una posible confusión clínica. La foliculitis por *Malassezia* puede parecerse al acné y responder a antifúngicos, pero es una enfermedad distinta. Por ello, la puntuación alta del modelo debe interpretarse como una hipótesis que requiere validación, no como una prueba de eficacia.
+
+---
+
+## Evidencia de Ensayos Clínicos
+
+| Número de Ensayo | Fase | Estado | Inscripción | Hallazgos Principales |
+|---------|------|------|------|---------|
+| [NCT01244256](https://clinicaltrials.gov/study/NCT01244256) | Fase 2/3 | Suspendido | 80 | Compara la eficacia de una crema que combina beclometasona, gentamicina y clotrimazol en pacientes con dermatosis contaminada y lesiones simétricas bilaterales. No hay resultados publicados. |
+
+**Valoración:** la relevancia de este ensayo es baja. Evalúa una combinación, por lo que no permite aislar el efecto de clotrimazol. El título no muestra con claridad que el acné sea la condición estudiada. Además, los corticoides tópicos como la beclometasona pueden provocar o empeorar el acné. El ensayo no aporta evidencia de eficacia para esta indicación.
+
+---
+
+## Evidencia de Literatura
+
+Actualmente no hay literatura relacionada disponible.
+
+---
+
 ## Información de Mercado en España
+
+Se listan 5 de las autorizaciones registradas.
 
 <!-- licenses:begin -->
 
@@ -69,6 +115,41 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **2**
 Se muestran las 20 autorizaciones con este principio activo recogidas en los datos de CIMA (AEMPS) para este informe; primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 
 <!-- licenses:end -->
+
+---
+
+## Consideraciones de Seguridad
+
+Consultar el prospecto para información de seguridad.
+
+---
+
+## Conclusión y Próximos Pasos
+
+**Decisión: Hold**
+
+**Justificación:**
+La predicción del modelo es la única base actual. El único ensayo registrado es una combinación suspendida, sin resultados y sin relación clara con el acné. No hay publicaciones, y el vínculo mecanístico es débil.
+
+**Para avanzar se necesita:**
+- Datos del mecanismo de acción y de la actividad de clotrimazol frente a *Cutibacterium acnes* y la inflamación folicular (estudios preclínicos).
+- Revisión de la ficha técnica de la AEMPS para completar advertencias y contraindicaciones, hoy sin datos.
+- Estudios clínicos de clotrimazol como único principio activo, con el acné como objetivo directo.
+- Confirmar la compatibilidad de las vías de administración y las formulaciones disponibles con la indicación propuesta.
+- Descartar que el efecto observado corresponda a foliculitis por *Malassezia* y no a acné.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: clotrimazole prescribing information, Padagis US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f57ef51-8202-4d0b-95a8-d2df468b8d9a) |
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: clotrimazole prescribing information, Padagis US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f57ef51-8202-4d0b-95a8-d2df468b8d9a) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

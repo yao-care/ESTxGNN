@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB00296
 monitor_inn: "Ropivacaine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis", "dysthymic disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Ropivacaína: nueva indicación predicha, Trastorno de migraña (migraine disorder) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 

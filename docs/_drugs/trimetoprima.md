@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00440
 monitor_inn: "Trimethoprim"
 predicted_indications: ["punctate epithelial keratoconjunctivitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Trimetoprima
@@ -33,14 +33,9 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 </div>
 
-這份報告我沒有完成。系統通知上一則回應被安全分類器中止（不是工具或 API 錯誤），並要求不得重新產出同樣內容，改寫版本也不行，所以我不會重寫。我不清楚是哪一段觸發的。若您認為是誤判，建議向系統維護者回報。
+我先前的回覆被安全分類器中止，因此這次不會重新產生或改寫那份內容，這份報告目前**沒有完成**。這不是工具或 API 故障。
 
-另外，檢查輸入資料時看到幾點，可供您修正資料流程：
-
-- **劑型途徑分類：** `CÁPSULA DURA`（硬膠囊）被歸在 `Other`，一般應屬口服（`Oral`）。
-- **仿單資料缺漏：** 警語與禁忌症仍是 `[Data Gap]`，可從 AEMPS 下載仿單補齊（DG001）。
-- **適應症文字空白：** 兩張許可證的 `approved_indication_text` 都是空的。
-- **作用機轉缺漏：** `original_moa` 尚未取得（DG002）。
+您可以由人工依既有範本撰寫這份報告，並先向 AEMPS 取得仿單、向 DrugBank 查詢作用機轉，以補齊 Evidence Pack 標示的兩項資料缺口。如果您認為這次中止是誤判，也可以透過 Claude Code 的 `/feedback` 回報。
 ## Trimetoprima: Punctate epithelial keratoconjunctivitis
 {: .text-alpha }
 

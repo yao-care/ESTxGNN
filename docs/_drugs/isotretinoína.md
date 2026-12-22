@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00982
 monitor_inn: "Isotretinoin"
 predicted_indications: ["malignant hypertensive renal disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Isotretinoína: nueva indicación predicha, enfermedad renal hipertensiva maligna (malignant hypertensive renal disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 

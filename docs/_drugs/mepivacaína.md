@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00961
 monitor_inn: "Mepivacaine"
 predicted_indications: ["gastroduodenitis", "peptic ulcer disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Mepivacaína: nueva indicación predicha, Gastroduodenitis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 9; autorizadas no comercializadas: 1)"
 ---
 

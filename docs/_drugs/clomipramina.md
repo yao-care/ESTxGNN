@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB01242
 monitor_inn: "Clomipramine"
 predicted_indications: ["anxiety disorder", "benign paroxysmal torticollis of infancy", "schizoid personality disorder", "paranoid personality disorder", "histrionic personality disorder (disease)", "schizotypal personality disorder", "agoraphobia", "attention deficit-hyperactivity disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Clomipramina
@@ -33,18 +33,17 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **8**
 
 </div>
 
-上一則回覆被安全分類器中止，所以這次我不會重新產生那份報告，也不會換句話改寫。我無法得知是哪一段內容觸發的。
+上一則回覆被安全分類器中止了，**這份報告沒有完成**，我也不會改寫或換個方式重新產出。已顯示的部分並不完整（缺文獻、安全性與結論等章節），請不要當成成品使用或發布。這是系統的攔截，不是工具或 API 故障。
 
-以下是與報告本身分開的資料檢查結果，供人工撰寫或修正 Evidence Pack 時參考：
+我可以協助不涉及重寫該報告的資料整理工作，這些缺口建議在人工審閱前先處理：
 
-- **安全性資料不足**：仿單警語與禁忌症缺漏（DG001，標記為 Blocking），交互作用查詢結果為 `not_found`。這不代表沒有交互作用，發布前應依 AEMPS 仿單補齊。
-- **作用機轉缺漏**：`original_moa` 為 Data Gap（DG002）。
-- **原適應症空白**：4 張許可證的 `approved_indication_text` 都是空字串。
-- **主要預測的證據需人工分級**：列出的臨床試驗多針對強迫症或恐慌症，部分試驗的研究主題並非 clomipramine 的療效（例如 hydroxyzine 試驗、老年精神科藥物安全監測）。不宜直接用試驗數量判定「anxiety disorder」的證據等級。
-- **文獻相關性未篩選**：`relevance` 與 `classification` 全部是 `pending`，有些文獻與所對應的預測疾病關聯很弱。
-- **預測可能重複或涵蓋範圍重疊**：例如 anxiety disorder 與 agoraphobia 共用部分文獻，引用時應避免重複計算。
+- **仿單資料缺漏（阻斷級）**：尚未取得 AEMPS 仿單的警語與禁忌，需下載 PDF 解析。
+- **作用機轉欄位空白**：可向 DrugBank 查詢補齊。
+- **適應症文字空白**：4 張許可證的 `approved_indication_text` 都是空字串，建議檢查 AEMPS 擷取流程。
+- **交互作用查詢結果為 `not_found`**：這不代表沒有交互作用，應確認查詢是否正確比對到藥品名稱（本資料用的是西班牙文 INN「CLOMIPRAMINA」）。
+- **文獻分類未完成**：多筆文獻的 `study_type` 與 `tier` 仍是 `pending`。
 
-建議先補齊仿單安全性資料並完成文獻相關性篩選，再由具藥學或臨床背景的人員審閱後撰寫正式報告。
+如需要，我可以把這些整理成給資料流程維護者的修正清單。
 ## Clomipramina: Anxiety disorder
 {: .text-alpha }
 

@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB00297
 monitor_inn: "Bupivacaine"
 predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "amyopathic dermatomyositis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Bupivacaína: nueva indicación predicha, Acrodermatitis crónica atrófica (acrodermatitis chronica atrophicans) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 5)"
 ---
 

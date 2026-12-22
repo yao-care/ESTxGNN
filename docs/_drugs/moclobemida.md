@@ -8,7 +8,8 @@ indication_count: 2
 drugbank_id: DB01171
 monitor_inn: "Moclobemide"
 predicted_indications: ["agoraphobia", "benign paroxysmal torticollis of infancy"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
+description: "Moclobemida: nueva indicación predicha, Agorafobia (agoraphobia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
 ---
 
 # Moclobemida
@@ -33,11 +34,41 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **2**
 
 </div>
 
-我上一則回覆被安全分類器中止，其餘內容未送出，因此我不會重新產生或改寫這份報告。目前這份報告**尚未完成**，請不要把已顯示的部分當成完整版本發布。我不知道觸發的具體原因。
-
-您提供的是藥物再利用的評估資料，若您認為這是誤判，可以透過介面的回饋功能回報。此批次若要繼續處理，建議將這一筆標記為「待人工撰寫或覆核」，以免流程把它當成已完成。
-## Moclobemida: Agoraphobia
+## Moclobemida: Agorafobia (agoraphobia)
 {: .text-alpha }
+
+## Resumen en Una Frase
+
+Moclobemida es un fármaco de una sola sustancia activa que se comercializa actualmente en España y que, por su clase, se conoce como inhibidor de la monoaminooxidasa A.
+El modelo TxGNN predice que podría ser efectivo para **Agorafobia (agoraphobia)**, pero en los datos compilados para este informe hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección, por lo que por ahora es solo una hipótesis del modelo.
+
+## Resumen Rápido
+
+| Item | Contenido |
+|------|------|
+| Indicación Original | No consta en los datos locales |
+| Nueva Indicación Predicha | Agorafobia (agoraphobia) |
+| Puntaje de Predicción TxGNN | 0.9943 |
+| Nivel de Evidencia | L5 |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 2 de 2) |
+| Número de Autorizaciones | 2 (comercializadas: 2) |
+| Decisión Recomendada | Hold |
+
+## ¿Por qué es Razonable esta Predicción?
+
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Moclobemida es (traducción no oficial): «Inhibidor de la monoaminooxidasa A». Texto original en inglés: "Monoamine oxidase A inhibitor" ([ChEMBL CHEMBL86304 (moclobemide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL86304), CC BY-SA 3.0; consultado el 2026-12-22). Por la clase farmacológica conocida, moclobemida actúa sobre la degradación de neurotransmisores monoaminérgicos (serotonina, noradrenalina y dopamina) mediante la inhibición reversible de la MAO-A. Esta información proviene de conocimiento general de la clase y no de los datos compilados.
+
+La agorafobia es un trastorno de ansiedad en el que los sistemas monoaminérgicos se consideran relevantes. Por eso, mecanísticamente, un fármaco que modula estos sistemas podría ser aplicable. Se trata de un razonamiento plausible pero no verificado: el análisis de vínculo mecanístico y de similitud con la indicación original aún está pendiente.
+
+El puntaje de 0,9943 es una salida del modelo TxGNN y no equivale a evidencia clínica. Para valorar la predicción hay que contrastarla con estudios reales, que hoy no figuran en los datos.
+
+## Evidencia de Ensayos Clínicos
+
+Actualmente no hay ensayos clínicos relacionados registrados.
+
+## Evidencia de Literatura
+
+Actualmente no hay literatura relacionada disponible.
 
 ## Información de Mercado en España
 
@@ -51,6 +82,38 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **2**
 Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
+
+Las dos autorizaciones son de una sola sustancia activa y están vigentes.
+
+## Consideraciones de Seguridad
+
+Consultar el prospecto para información de seguridad.
+
+## Conclusión y Próximos Pasos
+
+**Decisión: Hold**
+
+**Justificación:**
+La predicción no tiene respaldo en ensayos clínicos ni en literatura, por lo que el nivel de evidencia es L5. Tampoco hay datos de seguridad ni de mecanismo de acción que permitan evaluar el riesgo-beneficio.
+
+**Para avanzar se necesita:**
+- Obtener y analizar el prospecto de la AEMPS (advertencias y contraindicaciones), un vacío de datos bloqueante para el cribado de seguridad.
+- Completar los datos del mecanismo de acción (por ejemplo, desde DrugBank) para analizar el vínculo mecanístico con la agorafobia.
+- Buscar de forma sistemática ensayos clínicos y literatura sobre moclobemida en agorafobia y trastornos de ansiedad relacionados.
+- Evaluar la compatibilidad de la vía de administración y la población diana si aparece evidencia directa.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL86304 (moclobemide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL86304) |
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL86304 (moclobemide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL86304) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 
