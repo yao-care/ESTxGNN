@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21",
-  "total_drugs": 1143,
+  "generated": "2026-12-22",
+  "total_drugs": 1142,
   "level_counts": {
     "L1": 18,
     "L2": 42,
-    "L3": 43,
+    "L3": 44,
     "L4": 55,
-    "L5": 948
+    "L5": 946
   },
   "all_drugs": [
     {
@@ -362,12 +362,6 @@
       "slug": "amoxicillin",
       "level": "L5",
       "indication_count": 8
-    },
-    {
-      "name": "Ampicilina",
-      "slug": "ampicilina",
-      "level": "L5",
-      "indication_count": 9
     },
     {
       "name": "Ampicillin",
@@ -1482,7 +1476,7 @@
     {
       "name": "Clomipramina",
       "slug": "clomipramina",
-      "level": "L5",
+      "level": "L3",
       "indication_count": 8
     },
     {

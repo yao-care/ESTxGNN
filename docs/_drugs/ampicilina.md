@@ -1,4 +1,7 @@
 ---
+noindex: true
+sitemap: false
+search_exclude: true
 layout: default
 title: Ampicilina
 parent: Solo predicción del modelo (L5)
@@ -32,8 +35,6 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 ## Informe de evaluación farmacéutica
 
 </div>
-
-這份報告沒有完成：我上一則回覆被安全分類器中止，其餘內容沒有送出。這不是工具或 API 錯誤，我也不會換個寫法重新產生同樣的內容。
 
 從您提供的資料看，這是一般的藥物再利用評估工作。我無法得知分類器中止的原因，如果您認為是誤判，可以透過所用平台的回饋管道回報。
 

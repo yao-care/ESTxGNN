@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 1143,
+  "drug_count": 1142,
   "drugs": [
     {
       "slug": "abacavir",
@@ -650,17 +650,6 @@
         "es": []
       },
       "url": "/drugs/amoxicillin/"
-    },
-    {
-      "slug": "ampicilina",
-      "name": "Ampicilina",
-      "keywords": {
-        "en": [
-          "ampicilina"
-        ],
-        "es": []
-      },
-      "url": "/drugs/ampicilina/"
     },
     {
       "slug": "ampicillin",
@@ -19125,7 +19114,6 @@
       ],
       "related_drugs": [
         "acetohydroxamic-acid",
-        "ampicilina",
         "ampicillin",
         "aztreonam",
         "cefoxitin",
@@ -19140,12 +19128,6 @@
         "acetohydroxamic-acid": [
           {
             "name": "Uretritis por Ureaplasma (Ureaplasma urethritis)",
-            "level": "L5"
-          }
-        ],
-        "ampicilina": [
-          {
-            "name": "Ureaplasma urethritis",
             "level": "L5"
           }
         ],
@@ -34023,7 +34005,6 @@
         "Laringitis"
       ],
       "related_drugs": [
-        "ampicilina",
         "ampicillin",
         "dexrazoxane",
         "ethambutol",
@@ -34031,12 +34012,6 @@
         "meropenem"
       ],
       "related_basis": {
-        "ampicilina": [
-          {
-            "name": "laryngitis",
-            "level": "L5"
-          }
-        ],
         "ampicillin": [
           {
             "name": "Laringitis (laryngitis)",
@@ -34086,7 +34061,6 @@
         "sinusitis crónica"
       ],
       "related_drugs": [
-        "ampicilina",
         "ampicillin",
         "cilastatin",
         "imipenem",
@@ -34094,12 +34068,6 @@
         "tetracycline"
       ],
       "related_basis": {
-        "ampicilina": [
-          {
-            "name": "chronic rhinosinusitis",
-            "level": "L5"
-          }
-        ],
         "ampicillin": [
           {
             "name": "chronic rhinosinusitis",
@@ -34142,7 +34110,6 @@
         "es": []
       },
       "related_drugs": [
-        "ampicilina",
         "ampicillin",
         "cilastatin",
         "imipenem",
@@ -34150,12 +34117,6 @@
         "tetracycline"
       ],
       "related_basis": {
-        "ampicilina": [
-          {
-            "name": "chronic ethmoidal sinusitis",
-            "level": "L5"
-          }
-        ],
         "ampicillin": [
           {
             "name": "chronic ethmoidal sinusitis",
@@ -34198,16 +34159,9 @@
         "es": []
       },
       "related_drugs": [
-        "ampicilina",
         "ampicillin"
       ],
       "related_basis": {
-        "ampicilina": [
-          {
-            "name": "gingivitis",
-            "level": "L5"
-          }
-        ],
         "ampicillin": [
           {
             "name": "gingivitis",
@@ -34233,19 +34187,12 @@
         "artritis séptica"
       ],
       "related_drugs": [
-        "ampicilina",
         "ampicillin",
         "ertapenem",
         "meropenem",
         "sulbactam"
       ],
       "related_basis": {
-        "ampicilina": [
-          {
-            "name": "bacterial arthritis",
-            "level": "L5"
-          }
-        ],
         "ampicillin": [
           {
             "name": "Artritis bacteriana (bacterial arthritis)",
@@ -34287,7 +34234,6 @@
         "Conjuntivitis"
       ],
       "related_drugs": [
-        "ampicilina",
         "ampicillin",
         "artemether",
         "dexrazoxane",
@@ -34301,12 +34247,6 @@
         "zonisamida"
       ],
       "related_basis": {
-        "ampicilina": [
-          {
-            "name": "conjunctivitis",
-            "level": "L5"
-          }
-        ],
         "ampicillin": [
           {
             "name": "Conjuntivitis (conjunctivitis)",
@@ -34392,16 +34332,9 @@
         "pericoronaritis"
       ],
       "related_drugs": [
-        "ampicilina",
         "ampicillin"
       ],
       "related_basis": {
-        "ampicilina": [
-          {
-            "name": "pericoronitis",
-            "level": "L5"
-          }
-        ],
         "ampicillin": [
           {
             "name": "pericoronitis",

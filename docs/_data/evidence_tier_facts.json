@@ -1824,11 +1824,11 @@
   }
  },
  "low": {
-  "count": 947,
+  "count": 946,
   "by_level": {
-   "L5": 947
+   "L5": 946
   },
-  "with_current": 858,
+  "with_current": 857,
   "none_current": 88,
   "without_data": 232,
   "with_reviews": 798,
@@ -4769,17 +4769,6 @@
     "r": 2,
     "rs": "Eliminado: \"Se muestran 5 de las 18 autorizaciones vigentes, todas de monofármaco y en forma de colirio\"",
     "x": 0
-   },
-   {
-    "t": "Ampicilina",
-    "u": "/drugs/ampicilina/",
-    "l": "L5",
-    "i": "laryngitis",
-    "lt": 13,
-    "lv": 8,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ampicillin",

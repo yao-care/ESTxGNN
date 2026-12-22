@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21",
-  "total_count": 1143,
+  "generated": "2026-12-22",
+  "total_count": 1142,
   "source": "ESTxGNN",
   "drugs": [
     {
@@ -592,16 +592,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/amoxicillin/"
-    },
-    {
-      "slug": "ampicilina",
-      "name": "Ampicilina",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ampicilina/"
     },
     {
       "slug": "ampicillin",
@@ -2456,7 +2446,7 @@
     {
       "slug": "clomipramina",
       "name": "Clomipramina",
-      "evidence_level": "L5",
+      "evidence_level": "L3",
       "indication_count": 8,
       "original_indication": "",
       "predicted_indication": "",
