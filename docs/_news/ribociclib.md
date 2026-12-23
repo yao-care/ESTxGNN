@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ribociclib. 4 indicaciones predichas."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Ribociclib
@@ -398,6 +398,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcGJiUGY0b
 
 ---
 
+### [Ivosidenib sumado a la quimioterapia reduce a la mitad el riesgo de muerte en un tipo de leucemia mieloide aguda - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3ZFYkhYSlN1Y2ktRno4ZWFUZWR6WnNjU2NaXzhuZVdqOWgxejJRT2txUHg1VUxGNDlkRVJuZTBmVjFscTgyWnZ5SHhxRm5FZEZXWXR1bzJ6alEzaHpLdkRPeTVkdHVSTWRjU0JXWFp3RVdoTWVrX0NmbHBsS1JBaTZmSlo4TnpDMjNmZnRTRERCbzViaWZWcEZTbXQtUUpvaGV2U2llTlJJM0stb2EwZA?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Ivosidenib</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3ZFYkhYSlN1Y2ktRno4ZWFUZWR6WnNjU2NaXzhuZVdqOWgxejJRT2txUHg1VUxGNDlkRVJuZTBmVjFscTgyWnZ5SHhxRm5FZEZXWXR1bzJ6alEzaHpLdkRPeTVkdHVSTWRjU0JXWFp3RVdoTWVrX0NmbHBsS1JBaTZmSlo4TnpDMjNmZnRTRERCbzViaWZWcEZTbXQtUUpvaGV2U2llTlJJM0stb2EwZA?oc=5)
+
+---
+
 ### [Acceso ensayos clínicos cáncer infantil - Somos Pacientes](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmFNelc0ZTQ3Q1htY3pSbWdPNUctN2dIV2JJdjNXdEdNMDlEUjJ0QmdScmUzMERQSE05RmJHS2M5OWxsdkQtczNKSDBFYzJza2lkaDJLUFdTYm80NXZRQ0g4SlVGbGIxbHF0YXNzQWJYSzhXNkQzaDN4SGk0LWE3a2FKc29zRU9OTnlpdmQ5X3F4RW5hQWlPQk1TUml6XzBs?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOVZYSE
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
 
 Fuente: [Diario Médico](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSG10OHRxSFpGOW9XR2FOd0l2Z0JtWkFnQ1dSUjNKamk0Q19IdnZ2ajJIZlhuM2hLLWVzNTdWRVpkeUkzbTc3Y3hjWnBLZkZLU1Y2MXNUM2RNLURXRk5Na3pPYXRXZ3gyZVZsREpjc3FKaVdRUVowbVlmbTlPSVN2MnJ2TlNwRDZ6R2xYb0NUeEJXSFl4bEJ5SFJrOFFReWVkMk5GengxMkZablNKTUpYT184aw?oc=5)
-
----
-
-### [El éxito de los 300 bidones solidarios contra el cáncer de María Gómez: "Tu vida se para y entras en un paréntesis"](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2xzWUh6aXNGaVdBQlA2blFadjJZbTF0aGp1b3hPRXlONzNneHVFaDBGRjBCbHhybVVQdUFwRFVfTV9tTTFVelJCSlVvaDBTemJCMDNiZTJUZ1RjWC1OeFVwTHRmWC1xdlhJTWhqRmZMZHNoMGZ3OWtnYkE5dm5hTXFaX1B0YnRtUTYzdXNSdlJfS2xVQTQ3Mk5YYk54X0tTcWZFblRfNHhPWnVlMTU5WllDWUdVRFE5VDluSFcwa1VqUmNMRXdhSFV5TE96ZE50?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
-
-Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2xzWUh6aXNGaVdBQlA2blFadjJZbTF0aGp1b3hPRXlONzNneHVFaDBGRjBCbHhybVVQdUFwRFVfTV9tTTFVelJCSlVvaDBTemJCMDNiZTJUZ1RjWC1OeFVwTHRmWC1xdlhJTWhqRmZMZHNoMGZ3OWtnYkE5dm5hTXFaX1B0YnRtUTYzdXNSdlJfS2xVQTQ3Mk5YYk54X0tTcWZFblRfNHhPWnVlMTU5WllDWUdVRFE5VDluSFcwa1VqUmNMRXdhSFV5TE96ZE50?oc=5)
 
 ---
 

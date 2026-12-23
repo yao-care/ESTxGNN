@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperideno. 10 indicaciones predichas."
 permalink: /news/biperideno/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Biperideno
@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 
 ## Noticias relacionadas (50)
 
+### [¿Hay más casos de autismo y TDAH o se detectan mejor? Esto explican especialistas en La Laguna - TV Azteca Laguna](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0x0SWtTdEhXdVg3S2dxMm8wcXFjcWtOUFAzYXdSa1dkME01dTBkeV9xMmJGR0tRSDdIdmhpUHBwZXhIbDZDRkFxVDlmdlluMnZrSGxJSWxPTFZCelRNN1JDN0xoajZDNkRBMmZWX1pzWEpzdTgzZnhKZkh1UkN1RHJ0dDNhdVN3WHI0eW9ZbGxnVE1uY0xPRFBqbGNId2hIWnBrNzU1MnpNU212dW1OaXp3ZmFhd0hLeVJURzZKNUFFT3kyN2FSZlB4QQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [TV Azteca Laguna](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0x0SWtTdEhXdVg3S2dxMm8wcXFjcWtOUFAzYXdSa1dkME01dTBkeV9xMmJGR0tRSDdIdmhpUHBwZXhIbDZDRkFxVDlmdlluMnZrSGxJSWxPTFZCelRNN1JDN0xoajZDNkRBMmZWX1pzWEpzdTgzZnhKZkh1UkN1RHJ0dDNhdVN3WHI0eW9ZbGxnVE1uY0xPRFBqbGNId2hIWnBrNzU1MnpNU212dW1OaXp3ZmFhd0hLeVJURzZKNUFFT3kyN2FSZlB4QQ?oc=5)
+
+---
+
+### [TDAH entre los diagnósticos más atendidos, pero su medicamento es el que más escasea - El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
+
+---
+
 ### [Plan de choque del Gobierno en salud no cumplirá la meta de los 90 días: estos son los avances, las dificultades y lo que sigue - El Tiempo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGhLMDI5djVnRGRpNHNITEdLUFdvckxLY240b09lQlhRV3ZMV29hd3Aza3JkcWhrQmpIczZCNEhSY0FGb2gyNXhYMGlUVFBDMU1tdTNFX1lnYUVEb3VseTUtNmpMSjN1bkR2azlKYXdzZU1zTUpPaW5oUDB1eVVHYzdhYU5zVmExNjRYUEtBOGtEOGktTjdJNnFuU1VKWFpFX0RGQlZxUGI0RWo3WnhHZjVJMEdFWkNjVG5lUGx4ckNRdktBVE9CYWJ3aktlRkZfZmpxcTU3R1JBcGJLb3lDY2FRSVRyTmR5eVh1ZUpfUG5wbDRXVXVV0gH8AUFVX3lxTFBSYXZ6TzUyd1lGbGNlbFpTbzhmVTRRSmtTUzdJN001SmlpQzVfWUFZMkxlSGRCMmluaGs1OXpjTlFuQkNpNHFGZm9vLXV2SWFYX1FMTG9VTGlsUnRfdHVaellVT081VkxnVjNRbUJac1hpT0pYbFNmcDRMckpnSFdzQXBaN091UDl4eWJhTTFuTlZiVDRzUUMzeU03aWhDLTlwTlNnRmxPdUNvWGZRc1I2b0VZeE9JX3N4ZkxuVWs1dkNWeXcwaU1EWFVQUm1ITWxLbHFxRHBKQzVSRTBLS0RFRjdLV2tYS2kwMFZQU1BsdkZ2WEZKQU5rYUo2bw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">PLAN</span>
@@ -54,13 +74,23 @@ Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGhLMDI
 
 ---
 
-### [TDAH entre los diagnósticos más atendidos, pero su medicamento es el que más escasea - El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
+### [Santi Millán, 58 años, tras convivir toda su vida con TDAH sin diagnosticar: "El hecho de saberlo hace que lo gestiones un poco mejor"](https://news.google.com/rss/articles/CBMiggJBVV95cUxPN3VXZGx4bWsxQUhVVHlxMmpXMHVJRXVuMVBIVlVNTGpOYjJzdUtFbTA1VnpJYl9iRExtZUFwLWFuWlRPNEpYUzVzSzNiblZBbVJnZGl1eHkzMzl5T1NHNzhlSzdvajlyUnhSQWFDOG5BNWZyMlpSV1YzUUl6bWt0cmpLVXA0TkMzbUkyeU9ialZVR3NFTXdWcng4ZWwzaWpNQlQwOTFKcVh0dElQaXV3QjZtLVJtWXphQXVEMmhIOEJWSjZvMWVZd2pmSXd0V200N3FFZlJ1ZDZKVGpaaUxrcjJZalY1bHN5LXJKQkEtajk4M202SUtrRVNDRW8zYlJjTWc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">TDAH</span>
 
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
+Fuente: [HOLA](https://news.google.com/rss/articles/CBMiggJBVV95cUxPN3VXZGx4bWsxQUhVVHlxMmpXMHVJRXVuMVBIVlVNTGpOYjJzdUtFbTA1VnpJYl9iRExtZUFwLWFuWlRPNEpYUzVzSzNiblZBbVJnZGl1eHkzMzl5T1NHNzhlSzdvajlyUnhSQWFDOG5BNWZyMlpSV1YzUUl6bWt0cmpLVXA0TkMzbUkyeU9ialZVR3NFTXdWcng4ZWwzaWpNQlQwOTFKcVh0dElQaXV3QjZtLVJtWXphQXVEMmhIOEJWSjZvMWVZd2pmSXd0V200N3FFZlJ1ZDZKVGpaaUxrcjJZalY1bHN5LXJKQkEtajk4M202SUtrRVNDRW8zYlJjTWc?oc=5)
+
+---
+
+### [Rafa Guerrero, psicólogo: "Estamos diagnosticando TDAH en cinco minutos a niños que están traumatizados" - El Confidencial](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHZnWUtsODNHYmVNMkQtNWpJZ2hPX25IcVpLZVVkVXJmRS1tX2phdUZ6YUlrOG9SZk5BTlVtZnNHUDRpWDRWNE1kOEpCVkctdkhFNnZ1UkpJZk5ZRkhVb1VuN0RuWGN6SjB2cmVZYmxvX0tIYlNWNjJURHAweDRJUnA0aGhkNUdGZXlXMEFOMEhycGJxTjRkRUZJLVRMak1PRDlQb0RWWVNURHJ3eUFRX1Fsd050NEFsT0xITm1vcWhfeHhmaHEyUndiRmxMUWx6VExHUzhZaHI?oc=5)
+
+2026-12-21 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHZnWUtsODNHYmVNMkQtNWpJZ2hPX25IcVpLZVVkVXJmRS1tX2phdUZ6YUlrOG9SZk5BTlVtZnNHUDRpWDRWNE1kOEpCVkctdkhFNnZ1UkpJZk5ZRkhVb1VuN0RuWGN6SjB2cmVZYmxvX0tIYlNWNjJURHAweDRJUnA0aGhkNUdGZXlXMEFOMEhycGJxTjRkRUZJLVRMak1PRDlQb0RWWVNURHJ3eUFRX1Fsd050NEFsT0xITm1vcWhfeHhmaHEyUndiRmxMUWx6VExHUzhZaHI?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Fuente: [Heraldo de Aragón](https://news.google.com/rss/articles/CBMi7AFBVV95cU
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [VIGO PLAN](https://news.google.com/rss/articles/CBMieEFVX3lxTFBpQ0JTVld0ZTRNNGNJd3NLXzNvYnZXSFg2WW5DaHhXdEVQS09QQ1d2aEhXWHJoZVdIdW5odEVEQmlhd2ZJTWF2b19lWHVOTmJkMTZWS2NOWGM3TFVBTENrbmE5ZW9zNGRKMzliVEpucEp3aVBoNnVnLQ?oc=5)
-
----
-
-### [«Van a imputar al partido»: las cloacas querían un plan de lavado de cara del PSOE ante el temor de que fuera encausado - El Correo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTc5TkRzRF9uZ1J2THZ0YkI0aXN2X1NWYUxUbERraDZTaEJTX3o4ekxpNm9aTDVnTjNXbk1PN3I5TmVJSml3QUxzMDFhQlQwVnlIVFVIZ25scXMwd1dmek1fZHJyR0VxX0JBdEJfSG9MWXlydVluSVdWa2V1X01tN05PbjdiTFpVUWE3NFZwQzhhc082ejFvc2pHc2Z1UWNxOHllVTU4aWI2QdIBrwFBVV95cUxQc3lxb3VNMzVoRTdXMGk4elk2VGprRVA4RVI2TktLbGwzU1c3WHM0WkdmdVdYczFkWW5NbnRfQnNJaWtnVWxzcnlYN2JkV3NsbW9xZjAzVHZiYi1Ca0hHLWVNS2tuWWZMSkhGVzF4UmFxem9FYjM0dXBMUVVybGxUWElZbURkOWlMSVpraUlCUlVfUmo0RlBWQ0hlSkRqRUxDdWozZG1KcV8wWWlkckNZ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [El Correo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTc5TkRzRF9uZ1J2THZ0YkI0aXN2X1NWYUxUbERraDZTaEJTX3o4ekxpNm9aTDVnTjNXbk1PN3I5TmVJSml3QUxzMDFhQlQwVnlIVFVIZ25scXMwd1dmek1fZHJyR0VxX0JBdEJfSG9MWXlydVluSVdWa2V1X01tN05PbjdiTFpVUWE3NFZwQzhhc082ejFvc2pHc2Z1UWNxOHllVTU4aWI2QdIBrwFBVV95cUxQc3lxb3VNMzVoRTdXMGk4elk2VGprRVA4RVI2TktLbGwzU1c3WHM0WkdmdVdYczFkWW5NbnRfQnNJaWtnVWxzcnlYN2JkV3NsbW9xZjAzVHZiYi1Ca0hHLWVNS2tuWWZMSkhGVzF4UmFxem9FYjM0dXBMUVVybGxUWElZbURkOWlMSVpraUlCUlVfUmo0RlBWQ0hlSkRqRUxDdWozZG1KcV8wWWlkckNZ?oc=5)
-
----
-
-### [ENTRENAMIENTOS | Plan semanal (14-20 diciembre) - Unionistas CF](https://news.google.com/rss/articles/CBMieEFVX3lxTE9tVXFzVVhDVDFDNkt6MkxjUFFQOWo4bzE5VTY5VkcwYkkybzNZNnFxaTY2aVk5ZFloQmlzT0Z0b1NQaTliT3ZoSS1BM2xqclJmMFVuSzVab1hKMWVsTUxaM3JKNmx5dFR4eTZEdk5zdlFIVG00MC1mVA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Unionistas CF](https://news.google.com/rss/articles/CBMieEFVX3lxTE9tVXFzVVhDVDFDNkt6MkxjUFFQOWo4bzE5VTY5VkcwYkkybzNZNnFxaTY2aVk5ZFloQmlzT0Z0b1NQaTliT3ZoSS1BM2xqclJmMFVuSzVab1hKMWVsTUxaM3JKNmx5dFR4eTZEdk5zdlFIVG00MC1mVA?oc=5)
-
----
-
-### [Aguirre estabiliza su plan en el Valencia CF - Plaza Deportiva](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1h3X01uUi16cDAtbzJZTkxzQXkxYmxKTl9BUVd4b0lQYklFNVllQ21SQ0VZZkdLX1FFb21jYkZQc1poZWFjYlZVN1VfSklBN3RsMVZxZlFialgtWnBaOFFqYlEzYW9lWHdmZVVmOHRkLWdVV0JKS2d5UkdkM1hiN0UxMkJIbDYzcHFQS2ZNUVJDamxiQkphYkR1S04wLXFOM0VSV2J2dWlScWVINjk5SA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Plaza Deportiva](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1h3X01uUi16cDAtbzJZTkxzQXkxYmxKTl9BUVd4b0lQYklFNVllQ21SQ0VZZkdLX1FFb21jYkZQc1poZWFjYlZVN1VfSklBN3RsMVZxZlFialgtWnBaOFFqYlEzYW9lWHdmZVVmOHRkLWdVV0JKS2d5UkdkM1hiN0UxMkJIbDYzcHFQS2ZNUVJDamxiQkphYkR1S04wLXFOM0VSV2J2dWlScWVINjk5SA?oc=5)
 
 ---
 
