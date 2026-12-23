@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nilotinib?">
-<strong>Nilotinib</strong> tiene actualmente <strong>15 noticias</strong> y 1 indicaciones predichas.
+<strong>Nilotinib</strong> tiene actualmente <strong>16 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Nilotinib con las ú
 <p><a href="{{ '/drugs/nilotinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general”](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “leucemia mieloide crónica” → indicación original; “Leucemia mieloide” → indicación original</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+---
 
 ### [Ivosidenib sumado a la quimioterapia reduce a la mitad el riesgo de muerte en un tipo de leucemia mieloide aguda - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3ZFYkhYSlN1Y2ktRno4ZWFUZWR6WnNjU2NaXzhuZVdqOWgxejJRT2txUHg1VUxGNDlkRVJuZTBmVjFscTgyWnZ5SHhxRm5FZEZXWXR1bzJ6alEzaHpLdkRPeTVkdHVSTWRjU0JXWFp3RVdoTWVrX0NmbHBsS1JBaTZmSlo4TnpDMjNmZnRTRERCbzViaWZWcEZTbXQtUUpvaGV2U2llTlJJM0stb2EwZA?oc=5)
 

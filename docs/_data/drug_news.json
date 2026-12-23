@@ -324,7 +324,12 @@
     {
       "url": "/news/amsacrina/",
       "title": "Noticias sobre Amsacrina",
-      "count": 3
+      "count": 8
+    },
+    {
+      "url": "/news/plasma-cell-myeloma/",
+      "title": "Noticias sobre mieloma múltiple (plasma cell myeloma)",
+      "count": 5
     },
     {
       "url": "/news/bronchitis/",
@@ -514,7 +519,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -543,18 +548,18 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 6
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)",
       "count": 6
-    },
-    {
-      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
-      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 5
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -570,18 +575,18 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 6
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)",
       "count": 6
-    },
-    {
-      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
-      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 5
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -729,12 +734,12 @@
     {
       "url": "/news/bosentan/",
       "title": "Noticias sobre Bosentan",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/gout/",
@@ -999,7 +1004,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
@@ -1059,7 +1064,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -1281,7 +1286,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -1310,13 +1315,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/clofarabine/": [
@@ -1327,13 +1332,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/clofazimina/": [
@@ -1540,7 +1545,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -1617,7 +1622,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -1629,7 +1634,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1910,7 +1915,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -1990,7 +1995,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -2243,12 +2248,12 @@
     {
       "url": "/news/epirubicin/",
       "title": "Noticias sobre Epirubicin",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/erdafitinib/": [
@@ -2423,7 +2428,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -2570,8 +2575,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/plasma-cell-myeloma/",
+      "title": "Noticias sobre mieloma múltiple (plasma cell myeloma)",
+      "count": 5
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -3043,23 +3053,23 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
+    },
+    {
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 6
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)",
       "count": 6
-    },
-    {
-      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
-      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 5
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -3117,12 +3127,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Noticias sobre Iloprost",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -3373,12 +3383,12 @@
     {
       "url": "/news/ivosidenib/",
       "title": "Noticias sobre Ivosidenib",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/ketamina/": [
@@ -3577,13 +3587,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/lenalidomide/": [
@@ -3594,13 +3604,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/lenvatinib/": [
@@ -3611,7 +3621,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -3707,7 +3717,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -3919,13 +3929,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -3941,13 +3951,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -3999,7 +4009,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -4058,24 +4068,24 @@
     {
       "url": "/news/metronidazol/",
       "title": "Noticias sobre Metronidazol",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/myiasis/",
       "title": "Noticias sobre miasis (myiasis)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/metronidazole/": [
     {
       "url": "/news/metronidazole/",
       "title": "Noticias sobre Metronidazole",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/myiasis/",
       "title": "Noticias sobre miasis (myiasis)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/mexiletina/": [
@@ -4196,12 +4206,12 @@
     {
       "url": "/news/miglustat/",
       "title": "Noticias sobre Miglustat",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/metachromatic-leukodystrophy/",
       "title": "Noticias sobre leucodistrofia metacromática (metachromatic leukodystrophy)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/milrinone/": [
@@ -4404,7 +4414,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
@@ -4556,17 +4566,17 @@
     {
       "url": "/news/nilotinib/",
       "title": "Noticias sobre Nilotinib",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/nintedanib/": [
@@ -4597,7 +4607,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4714,13 +4724,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Noticias sobre metástasis (metastatic neoplasm)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/olanzapina/": [
@@ -4801,7 +4811,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -4919,13 +4929,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/parecoxib/": [
@@ -4953,7 +4963,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -5149,12 +5159,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Noticias sobre Pioglitazone",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Noticias sobre diabetes (diabetes mellitus)",
-      "count": 45
+      "count": 46
     }
   ],
   "/drugs/piperacillin/": [
@@ -5197,12 +5207,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/bronchitis/",
@@ -5214,17 +5224,17 @@
     {
       "url": "/news/ponatinib/",
       "title": "Noticias sobre Ponatinib",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/povidone/": [
@@ -5485,7 +5495,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -5497,7 +5507,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -5690,7 +5700,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -5762,13 +5772,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -6311,7 +6321,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -6911,12 +6921,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Noticias sobre Treprostinil",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -7079,7 +7089,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -7136,17 +7146,17 @@
     {
       "url": "/news/venetoclax/",
       "title": "Noticias sobre Venetoclax",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Noticias sobre metástasis (metastatic neoplasm)",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -7162,7 +7172,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -7174,7 +7184,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -7186,7 +7196,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -7198,7 +7208,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -7320,12 +7330,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Noticias sobre Zanubrutinib",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/ziconotida/": [

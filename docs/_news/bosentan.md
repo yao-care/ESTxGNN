@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bosentan. 8 indicaciones predichas."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bosentan?">
-<strong>Bosentan</strong> tiene actualmente <strong>48 noticias</strong> y 8 indicaciones predichas.
+<strong>Bosentan</strong> tiene actualmente <strong>49 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Bosentan con las úl
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
+
+### [Sanidad anuncia más de 5 semanas de desabastecimiento para un tratamiento común de la hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU1JuMXVybHREVDZyc2NWRnRmZEhJYXV1TTJiMWloeWNRX1FSWk9sc1MtcWM2aUlxVE40QUtCcXZiT05CY2FKNXcwNjg0SUR0QmNueW1ZQUNSNm9leU5Dal9LWkExeEdrdmhQbWlldS11dERCRGFuRmRJaVNQUmF2VnlTcDVBNERLczBtYjN0TGljVjJ6TkltMDIwc21odk5oSkVWbVhBaHd3SGdTZ3FFalZJOWh0RUpvUXBlZ0drT1ZrT0RRR05Nc2lFb2ZQVVh3ZmFBSUxxWkJNX2VfXzRhOURBc1VnNTFIemJtU1k0cXNoRVBJX2h5SHc4Q2xZOFBuVm5fVjFlUHXSAY4CQVVfeXFMTWhydjhCcDByLVNGOXpzZWV6bjU5azRETFFUTmZ4VGZkNzhVTE5DdEMwbHBKMnlCbWRINnlfSjJwMFI5SU9NRWs3NmxGSmtCM29KajJISDRydzIwZ1RSLVpSMkVpVWtSRm5RcHdzR05lclhrc2FXVFprak4wOGFnNWROcDhUWE8yT281OGRSNUlYQzBVSk9xR193Rm1teDdZMzRiREsxNi0tSmp4cUQxbl95aVdaS0FXU1lJYkkwcjN0bTZWTExSN2Jnd29GcGRJRXJRVjByQVV6ajJZdzNZVlhhd18tNUREblZxS1F0YVBtMG43LVl2WFFjNE9YbEo3OV9Hb2pNamhmTmJwY2FR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU1JuMXVybHREVDZyc2NWRnRmZEhJYXV1TTJiMWloeWNRX1FSWk9sc1MtcWM2aUlxVE40QUtCcXZiT05CY2FKNXcwNjg0SUR0QmNueW1ZQUNSNm9leU5Dal9LWkExeEdrdmhQbWlldS11dERCRGFuRmRJaVNQUmF2VnlTcDVBNERLczBtYjN0TGljVjJ6TkltMDIwc21odk5oSkVWbVhBaHd3SGdTZ3FFalZJOWh0RUpvUXBlZ0drT1ZrT0RRR05Nc2lFb2ZQVVh3ZmFBSUxxWkJNX2VfXzRhOURBc1VnNTFIemJtU1k0cXNoRVBJX2h5SHc4Q2xZOFBuVm5fVjFlUHXSAY4CQVVfeXFMTWhydjhCcDByLVNGOXpzZWV6bjU5azRETFFUTmZ4VGZkNzhVTE5DdEMwbHBKMnlCbWRINnlfSjJwMFI5SU9NRWs3NmxGSmtCM29KajJISDRydzIwZ1RSLVpSMkVpVWtSRm5RcHdzR05lclhrc2FXVFprak4wOGFnNWROcDhUWE8yT281OGRSNUlYQzBVSk9xR193Rm1teDdZMzRiREsxNi0tSmp4cUQxbl95aVdaS0FXU1lJYkkwcjN0bTZWTExSN2Jnd29GcGRJRXJRVjByQVV6ajJZdzNZVlhhd18tNUREblZxS1F0YVBtMG43LVl2WFFjNE9YbEo3OV9Hb2pNamhmTmJwY2FR?oc=5)
+
+---
 
 ### [Sanidad confirma problemas de suministro de 35 medicamentos para el asma, la hipertensión y otras enfermedades: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPSnJBOG1GbXhRcjAtVTJHcV80d3l1eG9MWENDYVhlZUdDLW5DRlI4Rm1JYmVlaldJbU1NZXJHUndLRjJyX3kteEhTdzF1ekdCWkdWczRER3FOaHJwajhXQkdLSzBHY1l5Qks2ajJpZXoyR2NKRjRqZm15WVYyclJYSXNEeHl5dkFON2Q3NmZhekZkT1liSi1ta2dndjhidFpncXYtb0dwcnJPSmkxdnhDZVJIcUhmUVlQNTFEUnVkVjdDNUY4M2oxT2NSMVNqMGpVdklyOFFIaVN5RDQ4MlpSNjhwT0szTGRiZmktVGNBeld4bDQzdUwxVnN1aTF4Y0Y4VTducw?oc=5)
 

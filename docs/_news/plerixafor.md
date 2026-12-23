@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Plerixafor?">
-<strong>Plerixafor</strong> tiene actualmente <strong>17 noticias</strong> y 6 indicaciones predichas.
+<strong>Plerixafor</strong> tiene actualmente <strong>18 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Plerixafor con las �
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (18)
+
+### [Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general”](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+---
 
 ### [El relato de Mirtha Legrand a flor de piel por sus 18 días en terapia intensiva por una bronquitis: “Estoy fantástica”](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5lYlZodWpQYVRlRnRoQ0tyZzM5bzN2SktvOW1TelZqZXdtWXBHNlBmVkZYaGo4WlpLMjVrSXB0SmdrOEg3ZF92Ym1fVW9YYmgyS0JwWHN0NzE5dDhGWVdsZ05IYVloZV9sVHh5aTNNNVhtaTFXdHA4Y0NJbzJLZDRuV3pDWGxKZzZTSjczTnI4WVVMaGlVRy1EUFhXM1dVbnR1Y1JtejJic1BKLVFEVXUxbk9RQWpQNHY4bzR3VjQzc3ZHOS1QM3l1SkVxNl92R19qTC1DazRoQmlPZUZPUkNjVVkwaXRucTF2U0VydG1fOExicUHSAZACQVVfeXFMTURSbnhYM01xOWFodnV3cW5wZlRadDNObFpNTm5HZjNBdDhPT1VUQmF1YUp0Q3lmbE5tUXc4MUY4LWRmdDZnU2VGVnEyYW1XaERDcWtTdHZXNmgxQktRRTd2UWdDa25GTnVEbjZLY3NQYW5PV2R3ZGpCRERCTXdHM0d0NzlYYjFMZHhJOWlWRzROcEhIalFlY0RSUzRRYXhsY3NoWC1SN2NkVDRyZVN0cC1GZlZUZU85Y3NXSWEzWVd3WmNTOEk4N0ItTE1LamJfTl9HMWpjTVBXZXdtS0xPMjNQZ2R0eVJEaklUZ21hdnlpbDJOdzlPd2NBV3dwc19fdGgwSURPSmx0ek95NXBiMEI?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre diabetes (diabetes mellitus)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre diabetes (diabetes mellitus). 45 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre diabetes (diabetes mellitus). 46 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>45 noticias</strong> y 2 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tiene actualmente <strong>46 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (46)
+
+### [Descubren que medicamentos para la diabetes aumentan el riesgo de fimosis - La Razón](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGl4VGhTTjI4OG1FWVlTU002NlhQMUxyRHJKdVNROFd0enV6ZzVOSWg2TkNSdDgweUNNRXByVlp3LUlKal9BSE9WcTFZNVFxdDdqc2dJV3QtaTdCcW81R0JWUVpKVGJnSkdlZ0xCOHY4ajY2c29CWUJFMGJNV2h6UjhycU5XdlQ2QV8wS09wZW9lQ0Nad2ZIOGdCbHVMOFBFaU5RUS1KMVJRa3ZmQlc1Z01zUDdvcDFUVTJaektySHd6U0Fi0gHYAUFVX3lxTE9WRUdvbW83ZVV2d1pSd0dVV28xMmFHbW1ycUNjWHhEQ3k1ZmVMQWwyQ244aXVmRVRqblRScHJ3d05sSmVwSlJMRXNycnFDbEFGN2FCRVhIbVMzcVhsa1RMUGthMUpRRjhpczNBZnhfb2VubjFWOG1CeXphOHRmalJYZnZpM1MzWUE2RHpvekYyNFRJZzY5Vy1RNXZKaDkxSlZUTlRhR1FrdVlhbHRWd2VZcnlrMy02RXA0SVpOQUNkcGNIdWpkbWJSMEJKUUxRaE1nbDJLOXd2Zw?oc=5)
+
+2026-12-23
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGl4VGhTTjI4OG1FWVlTU002NlhQMUxyRHJKdVNROFd0enV6ZzVOSWg2TkNSdDgweUNNRXByVlp3LUlKal9BSE9WcTFZNVFxdDdqc2dJV3QtaTdCcW81R0JWUVpKVGJnSkdlZ0xCOHY4ajY2c29CWUJFMGJNV2h6UjhycU5XdlQ2QV8wS09wZW9lQ0Nad2ZIOGdCbHVMOFBFaU5RUS1KMVJRa3ZmQlc1Z01zUDdvcDFUVTJaektySHd6U0Fi0gHYAUFVX3lxTE9WRUdvbW83ZVV2d1pSd0dVV28xMmFHbW1ycUNjWHhEQ3k1ZmVMQWwyQ244aXVmRVRqblRScHJ3d05sSmVwSlJMRXNycnFDbEFGN2FCRVhIbVMzcVhsa1RMUGthMUpRRjhpczNBZnhfb2VubjFWOG1CeXphOHRmalJYZnZpM1MzWUE2RHpvekYyNFRJZzY5Vy1RNXZKaDkxSlZUTlRhR1FrdVlhbHRWd2VZcnlrMy02RXA0SVpOQUNkcGNIdWpkbWJSMEJKUUxRaE1nbDJLOXd2Zw?oc=5)
+
+---
 
 ### [Medicamentos falsificados para diabetes y obesidad: un riesgo que puede agravar la enfermedad - El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcU9icFdaejhPckNmUFlzUzM3bG5qRHU5eDVUVUk2ckNtQVgybmFQMVBRVFlaRllmeTJTTk5ZdE9OV1k3c1dRWVhHY3RyaFhiNmQzdEtxVGZUVWJvcmI4QlRGb1ZjRTJnS3UzWWZMWnJtUVV0TG1OMnM5ZU1DcHhnT29ncEZ0cUVNb21GZkdYSVIza0QxLVBCRFExSVE4el92U1pxNG5YLTh3emFzcUUzZWszM0Vzem9XWmJ4RHgyYi1QZkpVWk1vMWs2bHRXSlVfakI0R2htR0dTeWhGb0tBWEhVcWQ?oc=5)
 
