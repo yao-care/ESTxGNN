@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre calvicie (alopecia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre calvicie (alopecia). 25 noticias, 20 medicamentos relacionados."
+description: "Noticias de salud sobre calvicie (alopecia). 26 noticias, 20 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre calvicie (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre calvicie (alopecia)?">
-<strong>calvicie (alopecia)</strong> tiene actualmente <strong>25 noticias</strong> y 20 medicamentos relacionados.
+<strong>calvicie (alopecia)</strong> tiene actualmente <strong>26 noticias</strong> y 20 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,15 @@ Esta página reúne las últimas noticias de salud sobre «calvicie» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
+
+### [Minoxidil oral: de antihipertensivo a posible blockbuster de la alopecia](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+2026-12-22
+
+Fuente: [PMFarma](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+---
 
 ### [Científicos chinos desarrollan un peine electrónico que podría ayudar a combatir la calvicie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
 

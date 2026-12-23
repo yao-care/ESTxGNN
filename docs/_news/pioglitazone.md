@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>46 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>47 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (46)
+## Noticias relacionadas (47)
 
 ### [Descubren que medicamentos para la diabetes aumentan el riesgo de fimosis - La Razón](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGl4VGhTTjI4OG1FWVlTU002NlhQMUxyRHJKdVNROFd0enV6ZzVOSWg2TkNSdDgweUNNRXByVlp3LUlKal9BSE9WcTFZNVFxdDdqc2dJV3QtaTdCcW81R0JWUVpKVGJnSkdlZ0xCOHY4ajY2c29CWUJFMGJNV2h6UjhycU5XdlQ2QV8wS09wZW9lQ0Nad2ZIOGdCbHVMOFBFaU5RUS1KMVJRa3ZmQlc1Z01zUDdvcDFUVTJaektySHd6U0Fi0gHYAUFVX3lxTE9WRUdvbW83ZVV2d1pSd0dVV28xMmFHbW1ycUNjWHhEQ3k1ZmVMQWwyQ244aXVmRVRqblRScHJ3d05sSmVwSlJMRXNycnFDbEFGN2FCRVhIbVMzcVhsa1RMUGthMUpRRjhpczNBZnhfb2VubjFWOG1CeXphOHRmalJYZnZpM1MzWUE2RHpvekYyNFRJZzY5Vy1RNXZKaDkxSlZUTlRhR1FrdVlhbHRWd2VZcnlrMy02RXA0SVpOQUNkcGNIdWpkbWJSMEJKUUxRaE1nbDJLOXd2Zw?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <span class="news-basis">Relación: “diabetes” → indicación original</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGl4VGhTTjI4OG1FWVlTU002NlhQMUxyRHJKdVNROFd0enV6ZzVOSWg2TkNSdDgweUNNRXByVlp3LUlKal9BSE9WcTFZNVFxdDdqc2dJV3QtaTdCcW81R0JWUVpKVGJnSkdlZ0xCOHY4ajY2c29CWUJFMGJNV2h6UjhycU5XdlQ2QV8wS09wZW9lQ0Nad2ZIOGdCbHVMOFBFaU5RUS1KMVJRa3ZmQlc1Z01zUDdvcDFUVTJaektySHd6U0Fi0gHYAUFVX3lxTE9WRUdvbW83ZVV2d1pSd0dVV28xMmFHbW1ycUNjWHhEQ3k1ZmVMQWwyQ244aXVmRVRqblRScHJ3d05sSmVwSlJMRXNycnFDbEFGN2FCRVhIbVMzcVhsa1RMUGthMUpRRjhpczNBZnhfb2VubjFWOG1CeXphOHRmalJYZnZpM1MzWUE2RHpvekYyNFRJZzY5Vy1RNXZKaDkxSlZUTlRhR1FrdVlhbHRWd2VZcnlrMy02RXA0SVpOQUNkcGNIdWpkbWJSMEJKUUxRaE1nbDJLOXd2Zw?oc=5)
+
+---
+
+### [Caso interactivo: diabetes, triglicéridos altos y omega-3 del herbolario en atención primaria, qué va antes](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaGx6cmhwd2loMWxuT3AtTHhrbkhnMW1BbzFMLUtueXJkTXFQU2taTm82TjFEYkNtdHctT3pRWWNwQUhRb3ltT0FTWmdPODl1eTZ5V0ZpOFJfZkpKb3hRNFoySVhQUktnQTY2TzlYeV9adDFHaUszcUxDQWxkR3BqdkdCS25hYklvOHlNSmVvbUVTeDd2VGdPeXAxUzBHY0ZrcHJKS05LR2MtV00tMXJFY3pDMFpvTllPWVp0OGRnYTBFbE4tMnlHa1FpQlM5MlhDeEdPS2ZyTEJXVk0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaGx6cmhwd2loMWxuT3AtTHhrbkhnMW1BbzFMLUtueXJkTXFQU2taTm82TjFEYkNtdHctT3pRWWNwQUhRb3ltT0FTWmdPODl1eTZ5V0ZpOFJfZkpKb3hRNFoySVhQUktnQTY2TzlYeV9adDFHaUszcUxDQWxkR3BqdkdCS25hYklvOHlNSmVvbUVTeDd2VGdPeXAxUzBHY0ZrcHJKS05LR2MtV00tMXJFY3pDMFpvTllPWVp0OGRnYTBFbE4tMnlHa1FpQlM5MlhDeEdPS2ZyTEJXVk0?oc=5)
 
 ---
 

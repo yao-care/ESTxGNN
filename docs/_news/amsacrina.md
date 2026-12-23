@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amsacrina?">
-<strong>Amsacrina</strong> tiene actualmente <strong>8 noticias</strong> y 5 indicaciones predichas.
+<strong>Amsacrina</strong> tiene actualmente <strong>9 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Amsacrina con las ú
 <p><a href="{{ '/drugs/amsacrina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Aumentan hasta 30% las consultas por enfermedades respiratorias como influenza, COVID, bronquitis y neumonía - Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronquitis</span>
+
+<span class="news-basis">Relación: “bronquitis” → indicación predicha «bronchitis» (L5)</span>
+
+Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+---
 
 ### [Gilead Sciences y Kite obtienen la aprobación acelerada de la FDA para Zenddmya en mieloma múltiple - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU1Zod1N6WWs1QWpTMUFUckNUMXZzYzZYcmJpTVBPUUtjSmxPSVhrN29jRU9hZnRXN0pTRjRVY0lJSHgxRjEtTERfc3NrT0FoM3YtQ0Qta1pqRkdfVVZ6bHR5ckEzU1Qzd3A0Y0xqb3RfdjRBd3dfVEc1by1zT0UyQXV6LXF5MGFRbkZ3S2Z3RGVKQk9qRHpySU5xZEs1cVNBbkhCMWxpc2lqaVE0Zno3R3R6NFJDeTdQaEtTUWRlZzVjeV8zSzZFamRJdnBJR0VnN3J6YzBmbUJhRjJiQlpsLThnT0czdURhX29j?oc=5)
 

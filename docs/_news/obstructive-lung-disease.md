@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre EPOC (obstructive lung disease)"
+title: "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre EPOC (obstructive lung disease). 14 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease). 15 noticias, 2 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
-# Noticias sobre EPOC (obstructive lung disease)
+# Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre EPOC (obstructive lung disease)?">
-<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>14 noticias</strong> y 2 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)?">
+<strong>enfermedad pulmonar obstructiva crónica (obstructive lung disease)</strong> tiene actualmente <strong>15 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «enfermedad pulmonar obstructiva crónica» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [En condiciones de frío intenso, las personas con enfermedad pulmonar obstructiva crónica (EPOC) se enfrentan al riesgo de insuficiencia respiratoria y muerte.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0ljT2Q5X0hXUGU5TFVQT1BPcGJiTUp2MU0tcnk4NDdMVkpqaHQ5Vk42WXN2Mzc3Z0hiNkhhcGRtcWUwSjZxV3VPODVfTjhKWU5taVZGTzhIYVJUX2ZyVWtkSDZyXy01cWFBOUxVVVpremVMNFVlTko5ZEVXRjZPTlVqUVdzSC1yS0tFNThTd09XUDh0dEFERFV5d29EWExpdA?oc=5)
+
+2026-12-21
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0ljT2Q5X0hXUGU5TFVQT1BPcGJiTUp2MU0tcnk4NDdMVkpqaHQ5Vk42WXN2Mzc3Z0hiNkhhcGRtcWUwSjZxV3VPODVfTjhKWU5taVZGTzhIYVJUX2ZyVWtkSDZyXy01cWFBOUxVVVpremVMNFVlTko5ZEVXRjZPTlVqUVdzSC1yS0tFNThTd09XUDh0dEFERFV5d29EWExpdA?oc=5)
+
+---
 
 ### [Cuidados para pacientes con EPOC y asma durante eventos de tiempo severo y falta de energía eléctrica - Ministerio de Salud Publica y Bienestar Social](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb19LajZyYWNaV3M0ZG4zeC1Ndjc3dm1RMF9MQWlGa3BneWFmME16b0tBUXlDdVNHX1g4aVc3UE5udXJldjlQbUwyZWhWakJ1cnFnMVhnY3d0YUNwOUpoLUFWS01GT25OTEpmbVRCWmVJZWdBd1pMQ3lvSTZLYWlYMk5vLUIxeXV0eEZPaGlhbzlxNTc2MG1NclJJY0ZQZDA2QlM3QTlOTDhFWUc0ZEJFZHJwMWhXd2dlNXdOaTZLbjh1VVdISGVjMU54aThWNlB3SFpwTDExcVpKZld4?oc=5)
 

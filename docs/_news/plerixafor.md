@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Plerixafor?">
-<strong>Plerixafor</strong> tiene actualmente <strong>18 noticias</strong> y 6 indicaciones predichas.
+<strong>Plerixafor</strong> tiene actualmente <strong>22 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Plerixafor con las �
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (22)
+
+### [Aumentan hasta 30% las consultas por enfermedades respiratorias como influenza, COVID, bronquitis y neumonía - Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronquitis</span>
+
+<span class="news-basis">Relación: “bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+---
 
 ### [Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general”](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
 
@@ -47,6 +57,16 @@ Esta página combina las indicaciones predichas por IA para Plerixafor con las �
 <span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+---
+
+### [Los resultados del ensayo clínico sobre la leucemia mieloide aguda podrían cambiar las perspectivas de inversión en SELLAS Life Sciences Group (SLS) - Simply Wall St](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQkFqQXpmbHJ6VmN5ZVh0MnZVeUhza0EyYTdCU2dON043c2NleTBiM0FWbllwZXZ0ZlozaXhVQkwzRFVYVE1tRlIzRG9SVXZueE5NS2duMUZwOHN2a21qbDIwbVdGSGMwd0w2QmI0SXhYTmQxdVJkOUJPbWxCZVV2eHNYamotVGVaXzh2QlZ1dTN6ZlhRTFltbFdQSnVwRzVzWmZ3UUkzQzlLQ2E4OGdRUmRDZF9fbVBRYV9qSnBtZzhsS1lvNkFiNWxiUm1HdTY1VG5wSzhydTF2MWlHUHhzY1hCanlGNEFYZmNUcXlQbHFoOXhl0gH6AUFVX3lxTFBlQm9INk5uQ19KRlp1Z0NRa2p6bUVzUFpjVG5SdXY0dDE3RllaYjlFT0M0R3NTblAxZUpUWDBpTXBjLTdlek1WLVcwU2tqbVVzWjRCdnVpTF8tWEJJMG9tUW4yLWhOb3FSd1FnX0NJWEFnSHJDaWhPNDM2VHFWWkdvQzY1Y2ZsZTc5VUJ4UGZkbEhSME1jcTVkYk1zcWNMTXZuZ0h3NmxydDlKaktwZGIzLUZWdW1fSi1xSXRaNmZqOTNNcGNIS0ZxVjR3enpTWnM1LXEyek5vaVMtNzlHVjN2NEQydmdsdm03QlNiNF9hdHpVaklqWjBPU3c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [Simply Wall St](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQkFqQXpmbHJ6VmN5ZVh0MnZVeUhza0EyYTdCU2dON043c2NleTBiM0FWbllwZXZ0ZlozaXhVQkwzRFVYVE1tRlIzRG9SVXZueE5NS2duMUZwOHN2a21qbDIwbVdGSGMwd0w2QmI0SXhYTmQxdVJkOUJPbWxCZVV2eHNYamotVGVaXzh2QlZ1dTN6ZlhRTFltbFdQSnVwRzVzWmZ3UUkzQzlLQ2E4OGdRUmRDZF9fbVBRYV9qSnBtZzhsS1lvNkFiNWxiUm1HdTY1VG5wSzhydTF2MWlHUHhzY1hCanlGNEFYZmNUcXlQbHFoOXhl0gH6AUFVX3lxTFBlQm9INk5uQ19KRlp1Z0NRa2p6bUVzUFpjVG5SdXY0dDE3RllaYjlFT0M0R3NTblAxZUpUWDBpTXBjLTdlek1WLVcwU2tqbVVzWjRCdnVpTF8tWEJJMG9tUW4yLWhOb3FSd1FnX0NJWEFnSHJDaWhPNDM2VHFWWkdvQzY1Y2ZsZTc5VUJ4UGZkbEhSME1jcTVkYk1zcWNMTXZuZ0h3NmxydDlKaktwZGIzLUZWdW1fSi1xSXRaNmZqOTNNcGNIS0ZxVjR3enpTWnM1LXEyek5vaVMtNzlHVjN2NEQydmdsdm03QlNiNF9hdHpVaklqWjBPU3c?oc=5)
 
 ---
 
@@ -70,6 +90,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFdNX1dNc
 
 ---
 
+### [Leucemia mieloide aguda: un hemograma a tiempo salva vidas - ABC Color](https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2lPUjlncUs3WVhjU0xlWE12bHl5OHFqQkZydEdZNmJON0xVUThmTkxGelRRTnlWNWM1a0p3ZGc2eFdhNGxyV0lHeS1INXhucVl3TGRtVzM4cm5Na3ktZTdoZEE3S0xjVXNDcVAwRVpqS2pDQ1pHVkJEVldMZEY4YzdQb1BIM2FwZGNMNFhma0piUm5vQ1Y3cVFEOTN6YThpTjFHOEFn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [ABC Color](https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2lPUjlncUs3WVhjU0xlWE12bHl5OHFqQkZydEdZNmJON0xVUThmTkxGelRRTnlWNWM1a0p3ZGc2eFdhNGxyV0lHeS1INXhucVl3TGRtVzM4cm5Na3ktZTdoZEE3S0xjVXNDcVAwRVpqS2pDQ1pHVkJEVldMZEY4YzdQb1BIM2FwZGNMNFhma0piUm5vQ1Y3cVFEOTN6YThpTjFHOEFn?oc=5)
+
+---
+
 ### [Ivosidenib sumado a la quimioterapia reduce a la mitad el riesgo de muerte en un tipo de leucemia mieloide aguda - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3ZFYkhYSlN1Y2ktRno4ZWFUZWR6WnNjU2NaXzhuZVdqOWgxejJRT2txUHg1VUxGNDlkRVJuZTBmVjFscTgyWnZ5SHhxRm5FZEZXWXR1bzJ6alEzaHpLdkRPeTVkdHVSTWRjU0JXWFp3RVdoTWVrX0NmbHBsS1JBaTZmSlo4TnpDMjNmZnRTRERCbzViaWZWcEZTbXQtUUpvaGV2U2llTlJJM0stb2EwZA?oc=5)
 
 2026-12-20 <span class="news-drug-tag">Ivosidenib</span> <span class="news-indication-tag">Leucemia mieloide</span>
@@ -77,6 +107,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFdNX1dNc
 <span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
 
 Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3ZFYkhYSlN1Y2ktRno4ZWFUZWR6WnNjU2NaXzhuZVdqOWgxejJRT2txUHg1VUxGNDlkRVJuZTBmVjFscTgyWnZ5SHhxRm5FZEZXWXR1bzJ6alEzaHpLdkRPeTVkdHVSTWRjU0JXWFp3RVdoTWVrX0NmbHBsS1JBaTZmSlo4TnpDMjNmZnRTRERCbzViaWZWcEZTbXQtUUpvaGV2U2llTlJJM0stb2EwZA?oc=5)
+
+---
+
+### [Datos clave: TuHURA informa de cuatro respuestas, inicia un ensayo en leucemia mieloide aguda y dispone de unos $36 millones](https://news.google.com/rss/articles/CBMibkFVX3lxTFBwQWNVNkpYZEJzNHVabGJrQ1JDeFplc2x5Vy1HRzUwUFNiY3cxS3lmR0xaQ2JJdkZodDY5TkZKUk9YTkJkVy1oWFZ5bzJ2Sm1TdVY3blZlLUxsU1VQVTI5dmpIV01xbURQTmVGdVRn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBwQWNVNkpYZEJzNHVabGJrQ1JDeFplc2x5Vy1HRzUwUFNiY3cxS3lmR0xaQ2JJdkZodDY5TkZKUk9YTkJkVy1oWFZ5bzJ2Sm1TdVY3blZlLUxsU1VQVTI5dmpIV01xbURQTmVGdVRn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pemigatinib. 9 indicaciones predichas."
 permalink: /news/pemigatinib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Pemigatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pemigatinib?">
-<strong>Pemigatinib</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Pemigatinib</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Pemigatinib con las 
 <p><a href="{{ '/drugs/pemigatinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [El Campo de Fútbol Municipal Las Veredillas acoge este sábado, 26 de diciembre, un partido a beneficio de los enfermos de Esclerosis Lateral Amiotrófica (ELA) - Ayuntamiento de Torrejon](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbloyWVpBSEtRNHZmZWlGbDNTeXJTUlMzVUJpQjV1d3g4TC10Vjg2YnBDcWNYTXlvYUxaM0I0MVRicEJ5MjNTaksyVFR1RnZpbnE1VHp1VzBtTmlMZ1lrS0lGSnBqSFFzUU81LUE3Y21ocUtNMU15VFlhQlR6aG9LeUJkLTJxcm1KUXNTYmh2Zkw5VHBFdlYyYUp2VGlFazFHSEdmUmtaQmdyVHAydnhqbWpfMEgtVmNnSlZV?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Esclerosis lateral amiotrófica</span>
+
+<span class="news-basis">Relación: “Esclerosis lateral amiotrófica” → indicación predicha «Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis)» (L5)</span>
+
+Fuente: [Ayuntamiento de Torrejon](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbloyWVpBSEtRNHZmZWlGbDNTeXJTUlMzVUJpQjV1d3g4TC10Vjg2YnBDcWNYTXlvYUxaM0I0MVRicEJ5MjNTaksyVFR1RnZpbnE1VHp1VzBtTmlMZ1lrS0lGSnBqSFFzUU81LUE3Y21ocUtNMU15VFlhQlR6aG9LeUJkLTJxcm1KUXNTYmh2Zkw5VHBFdlYyYUp2VGlFazFHSEdmUmtaQmdyVHAydnhqbWpfMEgtVmNnSlZV?oc=5)
+
+---
 
 ### [Algunas pacientes con cáncer de mama HER2 positivo podrían evitar la cirugía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME55bW5rY1dWcHNXQVBBTzNpc0txeWVPVXYxd1FaaWNfYzBUTGJWYVhwLTIyZHM4aENOeFMtS2J1WXRiaGk3VjlkNWNRdW1nSFJaNGFpWEp6SE9xdElRSUJtRjA2RXRkZDY5ZjJGQVJOaE5OOGNIRUdHYU5HN0Z2TXNTeGg5bGkwNUluQUwyQURDTlZjVE5QRW14cXpaQV9YX1JmWjJ4Rl96ZGtGQWgzdjJ4UXVETEFv0gGsAUFVX3lxTE1qdHkwTzkzUE9nNUVIalBxN3Nnc1dJYmFIVnBRRzVQMU5SVDJjbU44UzhfMU1mZl92N0dXZG82ZHNOQlJTNTg1S2JVUWh3dkQ0NTFLNlNybl9wV3cxSGludFVmWEs4YXhUZUpXMlRCX3RqTkxpUzZkdVBTZ2ROUVJRc0hMUzNMNE1yajF1MzZjY1NHaGVoLXNoYW55UDhIZlFSWjI1a0VIWncwWlA?oc=5)
 

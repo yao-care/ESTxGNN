@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rasagilina. 6 indicaciones predichas."
 permalink: /news/rasagilina/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Rasagilina
@@ -39,6 +39,66 @@ Esta página combina las indicaciones predichas por IA para Rasagilina con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Castilla-La Mancha aprueba su nuevo Plan de Salud hasta 2030 - EL DECANO DE GUADALAJARA](https://news.google.com/rss/articles/CBMitwFBVV95cUxQalBGTy1MQTdDcGFja2VhYkJnYzN2QjF2Ym81U29qSHdMWTN3T2U2ZjR0VU1USFNmMnZBdlZ1MFBUZjI0ZVVkWFIzc3o3MHluekpoY2p5S0xIOEg0ZVhOQWxMRHBEZW5IUXFlUTFiRFRpejh2YzJVdmcyYk5GTXdzZ2NWMG52anl4cFNUdEd1WUJlZUtGd2dOUmN4S2kxYlI5SklyaURRTklndlh6VFNLT2NleVowbGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [EL DECANO DE GUADALAJARA](https://news.google.com/rss/articles/CBMitwFBVV95cUxQalBGTy1MQTdDcGFja2VhYkJnYzN2QjF2Ym81U29qSHdMWTN3T2U2ZjR0VU1USFNmMnZBdlZ1MFBUZjI0ZVVkWFIzc3o3MHluekpoY2p5S0xIOEg0ZVhOQWxMRHBEZW5IUXFlUTFiRFRpejh2YzJVdmcyYk5GTXdzZ2NWMG52anl4cFNUdEd1WUJlZUtGd2dOUmN4S2kxYlI5SklyaURRTklndlh6VFNLT2NleVowbGc?oc=5)
+
+---
+
+### [Farmacias privadas alistan plan para evitar desabasto de medicinas controladas y psiquiátricas - UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTejNLeW5teHN5ZmxNTV93ZHRkQ3dLUXU2RXRQRS0zT0VFTWxBVXE1V3VHNl9jc29ma3NzWHFXdHZoVU80aDA5NmJFZW8wRXRxZ3lDUWlqR0M4Qk5NSl9OVDBiV05qZE5kcXVpUUtfQ2MySWVSZ1dCVGk0Vjl5dTVfOWJRNDkyRmZYaDVCLVpZSzlKVjNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTejNLeW5teHN5ZmxNTV93ZHRkQ3dLUXU2RXRQRS0zT0VFTWxBVXE1V3VHNl9jc29ma3NzWHFXdHZoVU80aDA5NmJFZW8wRXRxZ3lDUWlqR0M4Qk5NSl9OVDBiV05qZE5kcXVpUUtfQ2MySWVSZ1dCVGk0Vjl5dTVfOWJRNDkyRmZYaDVCLVpZSzlKVjNR?oc=5)
+
+---
+
+### [Castilla-La Mancha aprueba el nuevo Plan de Salud hasta 2030 y un acuerdo de 78 millones para medicamentos biológicos - Surco CLM](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUEF6ZVpabTRLVUl4SEZpVE5iT2dNWnhrSmhsWnNhTmlWWWVVdkQ2Smw4d1BUQ0ozbWVCN0FKb0VWZUkta01KMUVRV2lvai12QjN2eG1wWVIyMmVQUlVtUjAyUkR3b3hNbVIzaDMydm16NEdEX2dPeW80R2lCN1B1S0Rha3g0SDd6MUMtOEJlcXIyLXpRUmtxRjdjd2RvbzVMNG1lNm84ZW9hd0Y1bGVKcUZ0T0g3dHMtNmRtYTFmS1Eyc0l0WTQ1dmhsQ1k2WmQtcXFMUkF4OUdYZE53bGpXX3pYSTNySVZWaGxjOFlJR3U?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Surco CLM](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUEF6ZVpabTRLVUl4SEZpVE5iT2dNWnhrSmhsWnNhTmlWWWVVdkQ2Smw4d1BUQ0ozbWVCN0FKb0VWZUkta01KMUVRV2lvai12QjN2eG1wWVIyMmVQUlVtUjAyUkR3b3hNbVIzaDMydm16NEdEX2dPeW80R2lCN1B1S0Rha3g0SDd6MUMtOEJlcXIyLXpRUmtxRjdjd2RvbzVMNG1lNm84ZW9hd0Y1bGVKcUZ0T0g3dHMtNmRtYTFmS1Eyc0l0WTQ1dmhsQ1k2WmQtcXFMUkF4OUdYZE53bGpXX3pYSTNySVZWaGxjOFlJR3U?oc=5)
+
+---
+
+### [Castilla-La Mancha aprueba el nuevo Plan de Salud, la hoja de ruta de la Sanidad regional hasta 2030 - Torrijos Today](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWGZkX19GamJEMGw3SjFoTEZWcWNZMFp1WG16S3FVeUVrMEsxYW4xYWV1Q2tmY2t1QzQ5b2RjMC1WUWFZSWZFbnBWeFhDNkZNV3BRblVJX05Mbk9hUnBJRlRGSVBDYV9kT3NndEJ1dUJFNEhNQlI4WEpoQTFVd3A3LUxwRDdNQkYwdFdacjVISk9ZWWVjRkREZUdWeWVTR0kxOWJHeS1lN1plNFhtX05DOWFjTnZtQm8yM0dtRnAzV1hwNlBsN1ZuY0g5QXNvNDBLQWVuTWZ1Ui1IVHQzaHc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Torrijos Today](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWGZkX19GamJEMGw3SjFoTEZWcWNZMFp1WG16S3FVeUVrMEsxYW4xYWV1Q2tmY2t1QzQ5b2RjMC1WUWFZSWZFbnBWeFhDNkZNV3BRblVJX05Mbk9hUnBJRlRGSVBDYV9kT3NndEJ1dUJFNEhNQlI4WEpoQTFVd3A3LUxwRDdNQkYwdFdacjVISk9ZWWVjRkREZUdWeWVTR0kxOWJHeS1lN1plNFhtX05DOWFjTnZtQm8yM0dtRnAzV1hwNlBsN1ZuY0g5QXNvNDBLQWVuTWZ1Ui1IVHQzaHc?oc=5)
+
+---
+
+### [Castilla-La Mancha sitúa la prevención y los hábitos saludables en el centro de su nuevo Plan de Salud 2030](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [ABC](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
+
+---
+
+### [La Junta aprueba el nuevo Plan de Salud hasta 2030 y un acuerdo de medicamentos por 78,3 millones - Objetivo Castilla-La Mancha Noticias](https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2llbk5wcjV3TDlJS2luQ0RMTVpuQllscjY4UHo4RmtZSUdxMFNIN2JhdmxqTG9kcVFacGpQbTdMYkhsdnl6OEFSNUttbVBtemtvbjgwY3BCUXFnQWtwVURFVjZ1bHU5cUhfNm9iZEdmd01RREhXUUlzcmh4Mm5VYUYyVnJ6UWFrUTYtMmZNYWJMWC1pUS1hQVBRTkRJWE1KYmdSRjJkcVE5bWtXZGVTbnlUZ3hGZzQ2TVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Objetivo Castilla-La Mancha Noticias](https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2llbk5wcjV3TDlJS2luQ0RMTVpuQllscjY4UHo4RmtZSUdxMFNIN2JhdmxqTG9kcVFacGpQbTdMYkhsdnl6OEFSNUttbVBtemtvbjgwY3BCUXFnQWtwVURFVjZ1bHU5cUhfNm9iZEdmd01RREhXUUlzcmh4Mm5VYUYyVnJ6UWFrUTYtMmZNYWJMWC1pUS1hQVBRTkRJWE1KYmdSRjJkcVE5bWtXZGVTbnlUZ3hGZzQ2TVE?oc=5)
+
+---
 
 ### [Plan de choque del Gobierno en salud no cumplirá la meta de los 90 días: estos son los avances, las dificultades y lo que sigue - El Tiempo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGhLMDI5djVnRGRpNHNITEdLUFdvckxLY240b09lQlhRV3ZMV29hd3Aza3JkcWhrQmpIczZCNEhSY0FGb2gyNXhYMGlUVFBDMU1tdTNFX1lnYUVEb3VseTUtNmpMSjN1bkR2azlKYXdzZU1zTUpPaW5oUDB1eVVHYzdhYU5zVmExNjRYUEtBOGtEOGktTjdJNnFuU1VKWFpFX0RGQlZxUGI0RWo3WnhHZjVJMEdFWkNjVG5lUGx4ckNRdktBVE9CYWJ3aktlRkZfZmpxcTU3R1JBcGJLb3lDY2FRSVRyTmR5eVh1ZUpfUG5wbDRXVXVV0gH8AUFVX3lxTFBSYXZ6TzUyd1lGbGNlbFpTbzhmVTRRSmtTUzdJN001SmlpQzVfWUFZMkxlSGRCMmluaGs1OXpjTlFuQkNpNHFGZm9vLXV2SWFYX1FMTG9VTGlsUnRfdHVaellVT081VkxnVjNRbUJac1hpT0pYbFNmcDRMckpnSFdzQXBaN091UDl4eWJhTTFuTlZiVDRzUUMzeU03aWhDLTlwTlNnRmxPdUNvWGZRc1I2b0VZeE9JX3N4ZkxuVWs1dkNWeXcwaU1EWFVQUm1ITWxLbHFxRHBKQzVSRTBLS0RFRjdLV2tYS2kwMFZQU1BsdkZ2WEZKQU5rYUo2bw?oc=5)
 
@@ -477,66 +537,6 @@ Fuente: [El Diario de Huesca](https://news.google.com/rss/articles/CBMi1AFBVV95c
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [El Diario de Huesca](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUTFJazQwRUY2NkNjZFF3RElKM3FJaEFVYThEbVlXUVdQUk9JdzAzMXhGVndxZk90T2xxV0NJTFVKQkE1Vjl1b3R2cUN2dTlzemhlQkdLTmdJRU1JZl9xcGJ6QVkyeXJaaENkZ0NNeEc3ME13aDdjNVNpNXU5TlU2eUFKSTAwcGhDUzhNQk16Qzk3S1NFM2pvdzBjcEVUS1JfcWl1QmNXelV1R0VrcE5fdnFSdndyTHpaZzJJ?oc=5)
-
----
-
-### [El Ayuntamiento de Irun presenta 'IrunGO 2040', la nueva identidad del Plan Estratégico de la ciudad - Irungo Udala](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT21lLTY3OFNyNXJpSUw2bENLbUdIQlROeU91WTFMS3c4VzlhT1ZfdFN3RzhuSV9MMlE5NWVNcFZPNmY4OUd3dU9RUzdUUjh2cHRMQ294WkdHQmgyeEI1dkZtU2hUMnh6eS1ZQUMyY1pIZXU5WnZvMGR5UlF0MmJIUzIwcjV1VzNfRW1HWDdUaUhXREE3YURINnpJU3hsM0MtYkl1MjNDWUU4TzM4M2ZNNU9KN2cyUWxESkFHQTNtZjBWQkU3SjNpUXRGLWhjM2thSlcydVZhR0JQY1hKZTQtMzhUdmJINklGZXV2VkRvV0xGY2JL?oc=5)
-
-2026-12-04 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Irungo Udala](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT21lLTY3OFNyNXJpSUw2bENLbUdIQlROeU91WTFMS3c4VzlhT1ZfdFN3RzhuSV9MMlE5NWVNcFZPNmY4OUd3dU9RUzdUUjh2cHRMQ294WkdHQmgyeEI1dkZtU2hUMnh6eS1ZQUMyY1pIZXU5WnZvMGR5UlF0MmJIUzIwcjV1VzNfRW1HWDdUaUhXREE3YURINnpJU3hsM0MtYkl1MjNDWUU4TzM4M2ZNNU9KN2cyUWxESkFHQTNtZjBWQkU3SjNpUXRGLWhjM2thSlcydVZhR0JQY1hKZTQtMzhUdmJINklGZXV2VkRvV0xGY2JL?oc=5)
-
----
-
-### [Deusto presenta su nuevo Plan Estratégico con seis transformaciones para abordar el futuro desde su tradición - Estrategia Empresarial](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlBIUmdyTXFwbVo4alRKRnoybkJWdl9DV0NyMjJsS193dkFsUkNnTThxa0ZONmxYYlZ1NFg3ZVRhdTFzRVhGcTFWSlZBWWhlSjk2aGxQQ3didk92eE9KUV9QWEJ6ajJBQlo4Ul9wdFl4ZFB2aWNMakhVSDhUZEtOTGhJOVhJUDh5ajdOMWFLUk5zc0VVVjA1dFZGdEV5VlNqWTRHc2xjWVBwYVdNMGdubXJuMGVhV1JKUDdNVlROMjd0SWRKNkdUX2kzYXRIYXZkMkhkcWhlaEI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Estrategia Empresarial](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlBIUmdyTXFwbVo4alRKRnoybkJWdl9DV0NyMjJsS193dkFsUkNnTThxa0ZONmxYYlZ1NFg3ZVRhdTFzRVhGcTFWSlZBWWhlSjk2aGxQQ3didk92eE9KUV9QWEJ6ajJBQlo4Ul9wdFl4ZFB2aWNMakhVSDhUZEtOTGhJOVhJUDh5ajdOMWFLUk5zc0VVVjA1dFZGdEV5VlNqWTRHc2xjWVBwYVdNMGdubXJuMGVhV1JKUDdNVlROMjd0SWRKNkdUX2kzYXRIYXZkMkhkcWhlaEI?oc=5)
-
----
-
-### [Payaso Peter Punk | Evento Solidario en Vigo - VIGO PLAN](https://news.google.com/rss/articles/CBMifEFVX3lxTE14Q0M4NVk5LTRFM0N2OERyTEhzSzZsVUZhX3FYTmxSQ2RzLWxCYW9fUFhjS19kdjBiZ1NJXy1kRWNsQllHcWlpSEo5aVlPU2pRR25XTkRCcFpwM1VpZ1dNSV92SUpDVUEtT2JSLTFOOUwtZXVJaWJqQ3IwQ1A?oc=5)
-
-2026-12-04 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [VIGO PLAN](https://news.google.com/rss/articles/CBMifEFVX3lxTE14Q0M4NVk5LTRFM0N2OERyTEhzSzZsVUZhX3FYTmxSQ2RzLWxCYW9fUFhjS19kdjBiZ1NJXy1kRWNsQllHcWlpSEo5aVlPU2pRR25XTkRCcFpwM1VpZ1dNSV92SUpDVUEtT2JSLTFOOUwtZXVJaWJqQ3IwQ1A?oc=5)
-
----
-
-### [Medicamentos para 10 días: el plan de Salud ante posibles aislamientos en San Juan - El Zonda](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3lHMHNJLWJoVU9EclZhZ3dGbTVCSEFnRmx0RFJrRVJFZnhwckdGTFJuUHNMZjA1UUxkcHJIVHlMQXFGUENTcHV3ZExXeWxKNHIzYlNJdVZMUlRhek1BYTZuMktvd3NXM3BMR2x6OEhLMUQyalA3emRtRFZVVm9mSjNwUHBhS19WV0dzTFdqc2dRelpLakJKTUVDVG1NWmNFRnlsV0VOcmZEMmQ0MExIaGtJN3k2RmhfV0E4YldVcDBDdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [El Zonda](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3lHMHNJLWJoVU9EclZhZ3dGbTVCSEFnRmx0RFJrRVJFZnhwckdGTFJuUHNMZjA1UUxkcHJIVHlMQXFGUENTcHV3ZExXeWxKNHIzYlNJdVZMUlRhek1BYTZuMktvd3NXM3BMR2x6OEhLMUQyalA3emRtRFZVVm9mSjNwUHBhS19WV0dzTFdqc2dRelpLakJKTUVDVG1NWmNFRnlsV0VOcmZEMmQ0MExIaGtJN3k2RmhfV0E4YldVcDBDdw?oc=5)
-
----
-
-### [BioSim se inspira en Reino Unido en su Plan Nacional de Biosimilares de 2027](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHphZmxJWnNRd3lJM21UelRfTVAzRTdtcVY0YXZEYmxyQ1NwdklYLWVnUjVHNXZJRXNFVWp2amNTcmRPWm45TXJqcXdITmhtUm0zYzFOckdyZkZBZjh1U1Q2NWFSekhDLWNMWXBHS0t1THRPV3VKSFdPY3JsZnhRblVmZ3FCbzBMNlFlck9vWnJjTm1tYmM4WW5IRTY2eXpmS0V4OFl1MTFHZzh4aHJ6Qg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHphZmxJWnNRd3lJM21UelRfTVAzRTdtcVY0YXZEYmxyQ1NwdklYLWVnUjVHNXZJRXNFVWp2amNTcmRPWm45TXJqcXdITmhtUm0zYzFOckdyZkZBZjh1U1Q2NWFSekhDLWNMWXBHS0t1THRPV3VKSFdPY3JsZnhRblVmZ3FCbzBMNlFlck9vWnJjTm1tYmM4WW5IRTY2eXpmS0V4OFl1MTFHZzh4aHJ6Qg?oc=5)
-
----
-
-### [BridgeBio en la conferencia de Citi: plan de lanzamiento de cuatro productos toma forma - Investing.com España](https://news.google.com/rss/articles/CBMi2AFBVV95cUxONkFPMDhpWmFXSE9HZ0JMd0JhaU4tbVp2M20wbDFEeURoNV8wS3FtZHZIeWtZZTdqTHFjNUZyR0pNczJKZXJzU1N4dTNaYjVxNjJSUFExOXBzUlJfcFlMZW44LXVkaHBwWkc4XzlfeVJJcVRZNVlnY1JyUkxqamh4WHR0M0V0R2xJUEdQVzhFZ0Fidk9DeEdpMncxa0Vhd1o5UkNmT3FvdFNhNGI3MHpFMl9KQ1p4bFR1RlRJMVV2MWpzZ3NtQjN3WjRhVk5xaUZ4YUl0enR0OV8?oc=5)
-
-2026-12-01 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMi2AFBVV95cUxONkFPMDhpWmFXSE9HZ0JMd0JhaU4tbVp2M20wbDFEeURoNV8wS3FtZHZIeWtZZTdqTHFjNUZyR0pNczJKZXJzU1N4dTNaYjVxNjJSUFExOXBzUlJfcFlMZW44LXVkaHBwWkc4XzlfeVJJcVRZNVlnY1JyUkxqamh4WHR0M0V0R2xJUEdQVzhFZ0Fidk9DeEdpMncxa0Vhd1o5UkNmT3FvdFNhNGI3MHpFMl9KQ1p4bFR1RlRJMVV2MWpzZ3NtQjN3WjRhVk5xaUZ4YUl0enR0OV8?oc=5)
 
 ---
 

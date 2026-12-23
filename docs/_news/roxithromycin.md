@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Roxithromycin. 8 indicaciones predichas."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Roxithromycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Roxithromycin?">
-<strong>Roxithromycin</strong> tiene actualmente <strong>16 noticias</strong> y 8 indicaciones predichas.
+<strong>Roxithromycin</strong> tiene actualmente <strong>22 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ Esta página combina las indicaciones predichas por IA para Roxithromycin con la
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (22)
+
+### [Atento, Lepra: River va a fondo por Alex Arce y está dispuesto a pagar la cifra millonaria que pide el azul - Mendoza Today](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkZuNVZ0V054dERyNFFRaVJtV1A4bGtfSG92Nk01LWI1WkZJTEFxdzZ4ODRpTGdrRXR3RUhQR0NSZlVxY08ydHZ1c1BnRzgzYlc1QWZydlF0X0RXb2lRNU1oZnFEOWE0VmJaQzE1Sk44NnVkb3hYd3Q4WnhMN2VhdGFMMVJoRjdyUXNQMHUtZUNaVmRRUE5VTkV1ZFd5ck1aUkFpZmpzMTN0X1NFck1oNkpzb1g4UEVodHBpcHZZdWt0RzdkdU1adWdpbmpRT2FYSWtVck50QXJRWVHSAdQBQVVfeXFMTW5LUWhXYkhUanVVam1JZDJROGNkSW15bnR5cHdhek40NFNuR2p0c1RkM1hZamFoQk0wR3djbmFnTHAwWE9iaVFlMzB1Y3lOVzI5eEpqLWhGLTVzckVwTWJhTGtsSkZBMVgyUkM5ZzVScjZuRFY2MXZJZHVwbzFKd3dFdGZjZnZ3TjRnTkp3SXBRQ2FPY1VhQ1ZHUmZxNkRNb19HbFhOekVkdjkzVGVLNkZ0dUVRQk1KaVlZMktBYmdGMGtXNEljWEJoZ0ZtcnFOYWVKWC0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkZuNVZ0V054dERyNFFRaVJtV1A4bGtfSG92Nk01LWI1WkZJTEFxdzZ4ODRpTGdrRXR3RUhQR0NSZlVxY08ydHZ1c1BnRzgzYlc1QWZydlF0X0RXb2lRNU1oZnFEOWE0VmJaQzE1Sk44NnVkb3hYd3Q4WnhMN2VhdGFMMVJoRjdyUXNQMHUtZUNaVmRRUE5VTkV1ZFd5ck1aUkFpZmpzMTN0X1NFck1oNkpzb1g4UEVodHBpcHZZdWt0RzdkdU1adWdpbmpRT2FYSWtVck50QXJRWVHSAdQBQVVfeXFMTW5LUWhXYkhUanVVam1JZDJROGNkSW15bnR5cHdhek40NFNuR2p0c1RkM1hZamFoQk0wR3djbmFnTHAwWE9iaVFlMzB1Y3lOVzI5eEpqLWhGLTVzckVwTWJhTGtsSkZBMVgyUkM5ZzVScjZuRFY2MXZJZHVwbzFKd3dFdGZjZnZ3TjRnTkp3SXBRQ2FPY1VhQ1ZHUmZxNkRNb19HbFhOekVkdjkzVGVLNkZ0dUVRQk1KaVlZMktBYmdGMGtXNEljWEJoZ0ZtcnFOYWVKWC0?oc=5)
+
+---
+
+### [Primero que se suma a la lepra: Lorenzo Faravelli es nuevo refuerzo de Newells - 11 Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Z9IBtgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Zw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [11 Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Z9IBtgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Zw?oc=5)
+
+---
+
+### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+---
+
+### [Hipertensión pulmonar: las proteínas que avisan del riesgo](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+---
+
+### [Se sorteó el fixture de la Liga Profesional: el camino del Lobo, la Lepra y del Tomba - Diario Vox](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVNjRGgwLUlRVG41cTNERmJnZ1drMktPNl9odXYzRDNkMTlFMldKR2hPTDhKUFFnUDltbEtXNXhXWnBaQWFTYjRUVkpaSEE1U1ZSN3AtRjlvRVBueFBlZkV1Sm9QR1BxS1Y40gHCAUFVX3lxTFBLS3dOcEdyS2l6OXItUTNjSHBjU015OEczaVRMOERWM0haa3B1RkxCbjllSTliODNVdzJLQjQxc2tPSXhLUGdRdkNQRG9ZOERrTnd6U3RRc0pOc21WQjRDRDBqekhGbVdCMnBVZ3Rvb3F1Rm5wTnNTcDR4SDh6N1Qwc2hFSF80N0VBWFNVbmpUc2MtOGZRWkZqbi1GZWlmVXd4YVRpRDFWWEM0ZUJNMnVEN0RnM2lGQkF0N3phVms5dHlR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario Vox](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVNjRGgwLUlRVG41cTNERmJnZ1drMktPNl9odXYzRDNkMTlFMldKR2hPTDhKUFFnUDltbEtXNXhXWnBaQWFTYjRUVkpaSEE1U1ZSN3AtRjlvRVBueFBlZkV1Sm9QR1BxS1Y40gHCAUFVX3lxTFBLS3dOcEdyS2l6OXItUTNjSHBjU015OEczaVRMOERWM0haa3B1RkxCbjllSTliODNVdzJLQjQxc2tPSXhLUGdRdkNQRG9ZOERrTnd6U3RRc0pOc21WQjRDRDBqekhGbVdCMnBVZ3Rvb3F1Rm5wTnNTcDR4SDh6N1Qwc2hFSF80N0VBWFNVbmpUc2MtOGZRWkZqbi1GZWlmVXd4YVRpRDFWWEM0ZUJNMnVEN0RnM2lGQkF0N3phVms5dHlR?oc=5)
+
+---
+
+### [Se sorteó el Apertura 2027: cuándo se juegan los clásicos entre el Tomba, la Lepra y el Lobo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMVVkbWJWVGg0bFYxOFhweFBlTnE4ZjFlTlh3XzI5T0pVZm9nZHNaZkJXbHhLUTlLQlViNUhmdVJzVGZkZDltbmNqci1hbmNUa0kxd2czQmVsTHkxaDlUZFhTbkdNM0lBbEMtZHJTdFBwUlJCNjg5THQzM0JpTEtsRkI4MmhrTl81dHBZTTV1Ump3R2dsWm55Y2hQWmNyMUJBcWJvMVd5VGNVLWVxY0c5a0g5bmZ0M21ZWkdYdjJBYm1KRXNySjdqdlVuVkROWTFSX2xBNTJPY1Y2UHJjQjZhRHJaZGpaVXYy?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [MendoVoz](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMVVkbWJWVGg0bFYxOFhweFBlTnE4ZjFlTlh3XzI5T0pVZm9nZHNaZkJXbHhLUTlLQlViNUhmdVJzVGZkZDltbmNqci1hbmNUa0kxd2czQmVsTHkxaDlUZFhTbkdNM0lBbEMtZHJTdFBwUlJCNjg5THQzM0JpTEtsRkI4MmhrTl81dHBZTTV1Ump3R2dsWm55Y2hQWmNyMUJBcWJvMVd5VGNVLWVxY0c5a0g5bmZ0M21ZWkdYdjJBYm1KRXNySjdqdlVuVkROWTFSX2xBNTJPY1Y2UHJjQjZhRHJaZGpaVXYy?oc=5)
+
+---
 
 ### [River se movió por el goleador de la Libertadores y habló con la Lepra: "Buen puerto" - Soy del Millo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPX3h4bXNWZ0lLTzdBSUZTQTZrR0luN0hJRDNCU1lDVVdDTzJSdUc1YTJPNHhpa0t0Y2J4Y1h0YktKbUJKQ0xyMWFfcnBDb0d0UW5pNnltZ2xwSWJobkN5UWoxZl95dDJPQnZWalhfel9SYmRuc2ZWdENzdlNCajNQcjdaLUs4OHJ1N2kyb2EtQ1dHODFDTG1XS2xmWTloX0g1UDk0ZkhyZ3l0ZzBEVENWZkk3X00?oc=5)
 

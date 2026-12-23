@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «FIRES» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (10)
+
+### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5)
+
+2026-12-22
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5)
+
+---
+
+### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnpJRWQ5NWxZZTJOcGx2MDRzYVdvOS1zVDBKVmREYWdTVE12b0hlRHBKRkFXb0pQa0lMRHdXYU9OSU5nOGgtSzFUbGlnX2pXUEJrV21qMDRFWlkxQ3Qtbm5HdUxTb3ZMWDVlVEFmQlN3bjZYRXQwbDVHaHk0OHdUTnJHdGtrWHZrWWdFR09zSkNPTXZMSjQ4dDVIM2tGNFY5NVNGdW1QZWZHOWZTazE4ZS1oZw?oc=5)
+
+2026-12-21
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnpJRWQ5NWxZZTJOcGx2MDRzYVdvOS1zVDBKVmREYWdTVE12b0hlRHBKRkFXb0pQa0lMRHdXYU9OSU5nOGgtSzFUbGlnX2pXUEJrV21qMDRFWlkxQ3Qtbm5HdUxTb3ZMWDVlVEFmQlN3bjZYRXQwbDVHaHk0OHdUTnJHdGtrWHZrWWdFR09zSkNPTXZMSjQ4dDVIM2tGNFY5NVNGdW1QZWZHOWZTazE4ZS1oZw?oc=5)
+
+---
+
+### [World Liberty CEO Fires Back At Justin Sun, Defends USD1 Backing Amid Stablecoin Feud: 'You Are a Serial Liar'](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeDZEd0o1ZHpmQVNKT0N3TlhMaVhtcVBDVlZuaDdOV2dWVVdGRVpzUFB3T2JHUVFmYTd2MXNCWnhlMmRPWWh2ZE1VWFMwLXNWdFdXUXlZYXduYlpNQS03V0g3V2dwaDBLSTJPUklsTGdFdUEwVVBSSFZPYUFIekxzOUtlSXliUDhnTjAzODZnNC1lT0Y2MmZDSXRLelA0dHBRYWdyY3BPS1p5WlYwRUx4MExZMkhtaEFrczVGb01HOWlhN2l5bVZacDFoanhveGdtbEpmNFFYaERGcHBXX29ITkJGak9OVkRLM1FZZjBSTWVtOFhYOTZDakh3?oc=5)
+
+2026-12-20
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeDZEd0o1ZHpmQVNKT0N3TlhMaVhtcVBDVlZuaDdOV2dWVVdGRVpzUFB3T2JHUVFmYTd2MXNCWnhlMmRPWWh2ZE1VWFMwLXNWdFdXUXlZYXduYlpNQS03V0g3V2dwaDBLSTJPUklsTGdFdUEwVVBSSFZPYUFIekxzOUtlSXliUDhnTjAzODZnNC1lT0Y2MmZDSXRLelA0dHBRYWdyY3BPS1p5WlYwRUx4MExZMkhtaEFrczVGb01HOWlhN2l5bVZacDFoanhveGdtbEpmNFFYaERGcHBXX29ITkJGak9OVkRLM1FZZjBSTWVtOFhYOTZDakh3?oc=5)
+
+---
 
 ### [‘Maybe he would play more’ – José Mourinho fires back at agent of Real Madrid star - Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjlxb3hXYlRZYmdNbHhNS2FCQ2szYnBaTlNFYXZwcTQzVzFEcnIzZ3Vvcm9CQXRrdjR0NGJIM25NVGJyX2lWZU50dmV1SkVIY2dJSzBZV1pfbDVFSkRIYm5MNFJoTGdpYmZqR18ydnd2U01DSE1mUTN4TlN0ck5wV2hpWnpsU2p3M2Fhbg?oc=5)
 

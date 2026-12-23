@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Capreomycin. 9 indicaciones predichas."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Capreomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Capreomycin?">
-<strong>Capreomycin</strong> tiene actualmente <strong>46 noticias</strong> y 9 indicaciones predichas.
+<strong>Capreomycin</strong> tiene actualmente <strong>50 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ Esta página combina las indicaciones predichas por IA para Capreomycin con las 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (46)
+## Noticias relacionadas (50)
+
+### [Dark Cómics, Gota a Gota y Domínguez ganan el Concurso de Escaparates Navideños de Guadalajara - Nueva Alcarria.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlJsbklhanBTZXpFdnBLMFYyM3J2eVVuRFpiSEU0eGFpZmVEQlB0aHAyNTNSRG1KSUlYejE5ZWxrQjJneG9fSk1Lc0ZSbnpGdzhhbWRJaVZsVFlucUZqZ3A1SmJtVzM3LU5LMi1oUGI1OWlmcU9IVmpnb0hVOWpjWGc3S21JVFlfWl9iNzBZM3VDU2U5TDVQdVUwZ0RnSk9ERmJfaTBsMlFoeVBndDRQVVJkaGVLQk5pUm8yeWZHck9vaVpPYmg0eA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Nueva Alcarria.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlJsbklhanBTZXpFdnBLMFYyM3J2eVVuRFpiSEU0eGFpZmVEQlB0aHAyNTNSRG1KSUlYejE5ZWxrQjJneG9fSk1Lc0ZSbnpGdzhhbWRJaVZsVFlucUZqZ3A1SmJtVzM3LU5LMi1oUGI1OWlmcU9IVmpnb0hVOWpjWGc3S21JVFlfWl9iNzBZM3VDU2U5TDVQdVUwZ0RnSk9ERmJfaTBsMlFoeVBndDRQVVJkaGVLQk5pUm8yeWZHck9vaVpPYmg0eA?oc=5)
+
+---
+
+### [Galán le cierra la llave al gota a gota: comerciantes recibirán bienes gratis pa'l negocio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDFDSlBWb0RiNFNFcmU0RV9TTWxpMjd0ejRpc0ZEWkVnV3hRLXlPMElYZEt4VkpEY0tMNThtN0oyYjRPaWdoT2pDOTh1c0dmVWVaQ2NJa2RHWVZoeHUxcUJkVXdjT2c3UlpnbGRIYldqOWxIUVJFYXVEZldDelpEZTA3YXg4QkJjeG1VR3dKTzc4LW93cnRxNTZYQ1JjaG50R0YwSlZWRThheV9M0gGsAUFVX3lxTE9rTTBNZUQyWGRCYkhEaGFJbVpiZ0hWaVVjQl85bzZ2aWFreHNNbFkxR09HX3ZmVHlMeXZ0NlZINDJ4NHRBQmpwc2JiN1BtUkNrSDBUVV8wUzBSUFF1eEI3Uk5BU0V1Q3lSTDdEc2NjeV9PWURvMWZJX1lnSmMwbG5lMm1qT05udmRNUkZWWUtEUnUyNDYyR1BrSG5zNERjN1Brdm1PTDlINGFEa0E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Alerta](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDFDSlBWb0RiNFNFcmU0RV9TTWxpMjd0ejRpc0ZEWkVnV3hRLXlPMElYZEt4VkpEY0tMNThtN0oyYjRPaWdoT2pDOTh1c0dmVWVaQ2NJa2RHWVZoeHUxcUJkVXdjT2c3UlpnbGRIYldqOWxIUVJFYXVEZldDelpEZTA3YXg4QkJjeG1VR3dKTzc4LW93cnRxNTZYQ1JjaG50R0YwSlZWRThheV9M0gGsAUFVX3lxTE9rTTBNZUQyWGRCYkhEaGFJbVpiZ0hWaVVjQl85bzZ2aWFreHNNbFkxR09HX3ZmVHlMeXZ0NlZINDJ4NHRBQmpwc2JiN1BtUkNrSDBUVV8wUzBSUFF1eEI3Uk5BU0V1Q3lSTDdEc2NjeV9PWURvMWZJX1lnSmMwbG5lMm1qT05udmRNUkZWWUtEUnUyNDYyR1BrSG5zNERjN1Brdm1PTDlINGFEa0E?oc=5)
+
+---
+
+### [Una gota de sangre que protege el futuro: U. de Chile y Ministerio de Salud renuevan su alianza en la Pesquisa Neonatal Ampliada - Instituto de Nutrición y Tecnología de los Alimentos](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEtiTW1DMXBOanRSX1pKVVJZX1pPdDd1dzVyWVZRME5CLTV4ei1zdjYzV1FkR0J2YVBKd1huMV9QR2RRbGxULVpFV1ZkdkZzOXRrcmtVZUE1STJWTGU0VjNuQjRRWnNQV0NXalYwQTVtTzZURDdqNkxYeUhwMXJWUHVaQ3Rjajl1UzRxamRDLUp0dUdzZHhRR0d6Qm9WVWhqSVpBWFNoUS14aFIw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Instituto de Nutrición y Tecnología de los Alimentos](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEtiTW1DMXBOanRSX1pKVVJZX1pPdDd1dzVyWVZRME5CLTV4ei1zdjYzV1FkR0J2YVBKd1huMV9QR2RRbGxULVpFV1ZkdkZzOXRrcmtVZUE1STJWTGU0VjNuQjRRWnNQV0NXalYwQTVtTzZURDdqNkxYeUhwMXJWUHVaQ3Rjajl1UzRxamRDLUp0dUdzZHhRR0d6Qm9WVWhqSVpBWFNoUS14aFIw?oc=5)
+
+---
+
+### [¡Secuestraban a cobradores del ‘gota a gota’! Detenido revela quién le daba órdenes y cuál era su misión](https://news.google.com/rss/articles/CBMipAJBVV95cUxOZ0pFMWZYc1FOV3JSd0oyTXVjalRZZmkxRU9jeHRiZmt2NGxUQXR2SGNxY2QwN0dfaHl1dGFlQjNmeUdFR0RrSHRBYmhBUl9yczhidVR5S1M4RS1QYnRLc2lkaFQ4SlA4TTJOTUl4aHV6NS1PbUZrQTh5anc3eDE3YmFpbHNuek1wOFJESkM2cVFENHZxZzFfeC1WYy1qaDRvdjE0bXRERkR5ZjgybDhrc2pJSWJTOWo2MjRJQ3dkYjFfOUQ5T2dweXFHQmwtMWRnZExQbXVpQ2dKMjhuZld1ZmhRSzZxY3BzNzlVa1doMXBhX0wxVjhpTGFYQzQzMThVbC1BczlKWmFpbS1DbV9Ld1lwNklvZFVTQmVjRi03YkN6V2pt0gG4AkFVX3lxTE5BSVRybjVLNnlsaWFrVXpYMm41aHRkQ2Ria1VoODk2OGxKRDV1dTZELVRyczIzM18xMWZ5N3NOV0MxOXFKRkxxRG10Q1QxZzk0RFUxTFhwZTBlZDdrRHBqMjdObVE0WUZGY1E5UjQ2VnJGbUdpOWxRaGlKc3Q1V3V5RXVGazlSdzNfYy04NmtRNmc2NVNheFBlSUQwS3g2OHFiVUZ4OV9ZaDdvTVg0TzV0UG0xbkluSkg2cVQ3VDV3THB4OWJScEFYTTBIM0hnTUpCQTlxeGRLVjh1V2QzejlHRzNjY3RZUnFBR0UzUEQ0V3pFOEhSWXlHdUc2VXM0ZWtpWXhsT2FwMzJzeDVuMVlDbTFLM09pNFNxYi1WYUJsTm9TV0xWTFQ4VXE3RUtKTS1HQzJ1aHJkbQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Trome.com](https://news.google.com/rss/articles/CBMipAJBVV95cUxOZ0pFMWZYc1FOV3JSd0oyTXVjalRZZmkxRU9jeHRiZmt2NGxUQXR2SGNxY2QwN0dfaHl1dGFlQjNmeUdFR0RrSHRBYmhBUl9yczhidVR5S1M4RS1QYnRLc2lkaFQ4SlA4TTJOTUl4aHV6NS1PbUZrQTh5anc3eDE3YmFpbHNuek1wOFJESkM2cVFENHZxZzFfeC1WYy1qaDRvdjE0bXRERkR5ZjgybDhrc2pJSWJTOWo2MjRJQ3dkYjFfOUQ5T2dweXFHQmwtMWRnZExQbXVpQ2dKMjhuZld1ZmhRSzZxY3BzNzlVa1doMXBhX0wxVjhpTGFYQzQzMThVbC1BczlKWmFpbS1DbV9Ld1lwNklvZFVTQmVjRi03YkN6V2pt0gG4AkFVX3lxTE5BSVRybjVLNnlsaWFrVXpYMm41aHRkQ2Ria1VoODk2OGxKRDV1dTZELVRyczIzM18xMWZ5N3NOV0MxOXFKRkxxRG10Q1QxZzk0RFUxTFhwZTBlZDdrRHBqMjdObVE0WUZGY1E5UjQ2VnJGbUdpOWxRaGlKc3Q1V3V5RXVGazlSdzNfYy04NmtRNmc2NVNheFBlSUQwS3g2OHFiVUZ4OV9ZaDdvTVg0TzV0UG0xbkluSkg2cVQ3VDV3THB4OWJScEFYTTBIM0hnTUpCQTlxeGRLVjh1V2QzejlHRzNjY3RZUnFBR0UzUEQ0V3pFOEhSWXlHdUc2VXM0ZWtpWXhsT2FwMzJzeDVuMVlDbTFLM09pNFNxYi1WYUJsTm9TV0xWTFQ4VXE3RUtKTS1HQzJ1aHJkbQ?oc=5)
+
+---
+
+### [Atacaron a bala a un cobrador ‘gota a gota’ en la calle 25 de Ibagué - Emisora Ondas de Ibagué](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0ZXOF9va09YVnVGdUdYZ3VzTTdxQ0g1YWwtdG1iQjQ2TWcyNHZpZ0RLTjBXN3FqZlJ4M3oxbU4yNHo3YzFMVnE0TFMzbTBwS1ZWOUVDUnBKc0oxRTRRVVVPckJpZ1ZNNHh4TnVLY0dUTk5tZHk5WmxiTTdKVS1CVlhfUjd1dmFUUW9RN3lMU3FYRldqbnd3QnE0dVRxZ2wwSTZIVkk0bWtEaWQ1b3l4UTFXcXJqUUJsT2xv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Emisora Ondas de Ibagué](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0ZXOF9va09YVnVGdUdYZ3VzTTdxQ0g1YWwtdG1iQjQ2TWcyNHZpZ0RLTjBXN3FqZlJ4M3oxbU4yNHo3YzFMVnE0TFMzbTBwS1ZWOUVDUnBKc0oxRTRRVVVPckJpZ1ZNNHh4TnVLY0dUTk5tZHk5WmxiTTdKVS1CVlhfUjd1dmFUUW9RN3lMU3FYRldqbnd3QnE0dVRxZ2wwSTZIVkk0bWtEaWQ1b3l4UTFXcXJqUUJsT2xv?oc=5)
+
+---
+
+### [Se conoce la identidad del gota – gota baleado en las últimas horas en Ibagué - El Irreverente](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0xMXzFsaE56SVpYbUhHYy1KMS1temhGemhXRWdyMWVvb1lwUGJfdmpkQW1DYk1pV0ZvRFBwUVJJb3lrVEIyc0FXNFdXRkpqWWdueG90YmoyYTRiN2czM2RsaEgtX1h4SWhuekJjTUp1enNBa2oxTFN4UF9kcTdxS1JodzVGVFdrN3ZBbU1XQkRYcll3MllTV0xEcHZnTDV2VEFZeWJjV0ZDQWct?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [El Irreverente](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0xMXzFsaE56SVpYbUhHYy1KMS1temhGemhXRWdyMWVvb1lwUGJfdmpkQW1DYk1pV0ZvRFBwUVJJb3lrVEIyc0FXNFdXRkpqWWdueG90YmoyYTRiN2czM2RsaEgtX1h4SWhuekJjTUp1enNBa2oxTFN4UF9kcTdxS1JodzVGVFdrN3ZBbU1XQkRYcll3MllTV0xEcHZnTDV2VEFZeWJjV0ZDQWct?oc=5)
+
+---
+
+### [Condenan a 6 años de pena privativa investigado por cobro “gota a gota" en Chimbote - Chimbote en Línea](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRDlUeVQ2M2FNeUZ2T2NZcFJNNFB0X1dPcUstRW9qeEpWekptbGJUem1ZZzQ1OUZlNDFOdlM2ajdaeG9mZUQxSEdGNk5BUElaUFhiT2x5UWZMX3VPdmVYaC04b0cwek8zUU1ETVhxYkRKdFh1VGZ5d3NBbTR3Nnp6dVJJYUlKNXRON0YxSnlQZjRYbGVuVEI5QUdGVktKOXZTWVdMakRrcTh3ZHB2ZDh6alNsNlQ2SHY5cGdqeGV2UnJuMjZwaTFSVUxObEJENXVQZVZYZ2hiRUhpQVVLSGx4MA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Chimbote en Línea](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRDlUeVQ2M2FNeUZ2T2NZcFJNNFB0X1dPcUstRW9qeEpWekptbGJUem1ZZzQ1OUZlNDFOdlM2ajdaeG9mZUQxSEdGNk5BUElaUFhiT2x5UWZMX3VPdmVYaC04b0cwek8zUU1ETVhxYkRKdFh1VGZ5d3NBbTR3Nnp6dVJJYUlKNXRON0YxSnlQZjRYbGVuVEI5QUdGVktKOXZTWVdMakRrcTh3ZHB2ZDh6alNsNlQ2SHY5cGdqeGV2UnJuMjZwaTFSVUxObEJENXVQZVZYZ2hiRUhpQVVLSGx4MA?oc=5)
+
+---
 
 ### [Ni una gota de alcohol al volante: Guadalajara premia a una treintena de conductores por dar 0,0 en los controles de alcoholemia de la Policía Local](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
 
@@ -470,36 +540,6 @@ Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlZjbkQyU2ZjNnptYlhUOGc3UXBENzJJTnVsdWxoUmlOQUEwaFFlMlZaOV94ZVAyeGdSNUQxNmdXRHJ4em1BcXVHeE14aHNqWHRjQlhxLUZreTVvRU05OVdPU1RldUYzVHFVS0NOVWZ4T1VMMVN5T3Y2cGZNWUJHdGstRVRtODhadGhRR1ZxemdNR1lqckJ1YVpldkNhS19tZlV6NURJN3BpSkw2RGVRUkZpN1pFNEhlOFpwQi1KUjEzRXZDUmo5UENNcTRRc1AzNGVHYjd5WW5RR1ZHZTBxSkt30gH2AUFVX3lxTE8zYThlZngxTTVOMUNZZ0lSaDlzOVkyc00yTGxQM25nRlhjNVNhZEtmZVZKZ3VhQTdxRHhMMjFob3Z4MDBrMU1aNUVvYjVQbmFkN0wzaVdRQURkaVRaQ25yNHVIa0wwQnQzbklDMTAwbGNJbHdSUFh0VjU3eVNCZFpsR2NmS1ZSSDZHbEZjbnNWTzlsRGVHd0NlZzR2S3F1cVp0enMyNzhaQ2dhZkUtUDJoWWs5Y01KVmFrVXhtTC05elFzTHN2YllOMVdWc1pIUm9kWWpfUWNIaURhczFpeGhYOEd6TTcxSFJRMndRUlk1M2lQQ2tUdw?oc=5)
-
----
-
-### [Cavei recomienda incorporar vacuna contra el meningococo en estudiantes de 8° básico ante aumento de casos de la enfermedad - The Clinic](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWltalMxYnBZVlY5VGR0M013YlZoX3BKVlA5X2JnaXN4QVlQelNRcmJEUXlmWVZRcDNVYmxHNXlSOWRBOHdTMHdHTmNIMFNWQ1ZYNzBLOTROOGt6U3pfUTIwQnZKdjg1bUozdVliQVhRM3ZQdGU2WEdaUVRlUllJcFYwU1BWaWJTdDNjRDlqdkppLXdQTGlfS19wb2tKQmxZV2FVTGJMLTBsdy1oOFRINkRwRmVpeVdmeXhUMmFKbGdxX1BQY0w4ZFdpZUZlU1hMamdGR0xYcUpUSUlNWW50TUljbmgxRkdjcHJsNzJ0UEI?oc=5)
-
-2026-11-30 <span class="news-indication-tag">meningococo</span>
-
-<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [The Clinic](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWltalMxYnBZVlY5VGR0M013YlZoX3BKVlA5X2JnaXN4QVlQelNRcmJEUXlmWVZRcDNVYmxHNXlSOWRBOHdTMHdHTmNIMFNWQ1ZYNzBLOTROOGt6U3pfUTIwQnZKdjg1bUozdVliQVhRM3ZQdGU2WEdaUVRlUllJcFYwU1BWaWJTdDNjRDlqdkppLXdQTGlfS19wb2tKQmxZV2FVTGJMLTBsdy1oOFRINkRwRmVpeVdmeXhUMmFKbGdxX1BQY0w4ZFdpZUZlU1hMamdGR0xYcUpUSUlNWW50TUljbmgxRkdjcHJsNzJ0UEI?oc=5)
-
----
-
-### [Desde el 1.º de diciembre se vacunará contra el meningococo a adolescentes de 16 a 18 años - El Rionegrense](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV0E2MGJHd3pFZThyRWJPYjNBMmd0Q1huNVJUd0pWVnY4UkROb2RDS1hLV19hb0ozMHBnMlY0Y2xMVUpWbmxrdkJxSFYtMDRHNlBSYndCdmdhU0NLLXhqbUplMTdkWTZqQ251VU9jS0tTN084LTNSX3NsUllsRFZVVHA4ZU1UN09TNG40TDZtMzhBcVFyZWhFVXRTZllmSlk5N2REeEtfM3d2WGJrMmdMLTNEVnptSkZJQmlqTGpDR0ZjdVRtWDNEUXR3a01kMWxU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">meningococo</span>
-
-<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [El Rionegrense](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV0E2MGJHd3pFZThyRWJPYjNBMmd0Q1huNVJUd0pWVnY4UkROb2RDS1hLV19hb0ozMHBnMlY0Y2xMVUpWbmxrdkJxSFYtMDRHNlBSYndCdmdhU0NLLXhqbUplMTdkWTZqQ251VU9jS0tTN084LTNSX3NsUllsRFZVVHA4ZU1UN09TNG40TDZtMzhBcVFyZWhFVXRTZllmSlk5N2REeEtfM3d2WGJrMmdMLTNEVnptSkZJQmlqTGpDR0ZjdVRtWDNEUXR3a01kMWxU?oc=5)
-
----
-
-### [VACUNACIÓN CONTRA EL MENINGOCOCO PARA ADOLESCENTES COMENZARÁ EL 1.º DE DICIEMBRE - Río Negro Ahora](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNlFpSFhuQzk3bjRHNndzNnNUTFZMd1hZTURRSlp2M01hM3JidEFJdWJFeDJsalVxT1ZBbUhKV2lCOG44ckkzakl3aEtxaGNGWkhnQjNQblh1YnFIcXFTQVBYYlJuemU5R2NMRVVZMmJJc1BkZEN4UC1BaDZnZjQ3TTVYQ3lxRUxJQWtyTjFtcXdkamVycFUwR1lmVlRUR3VKME1OY1ZROHZ6LTc5eFdLdGE5ZjVoYzdWcVE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">meningococo</span>
-
-<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [Río Negro Ahora](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNlFpSFhuQzk3bjRHNndzNnNUTFZMd1hZTURRSlp2M01hM3JidEFJdWJFeDJsalVxT1ZBbUhKV2lCOG44ckkzakl3aEtxaGNGWkhnQjNQblh1YnFIcXFTQVBYYlJuemU5R2NMRVVZMmJJc1BkZEN4UC1BaDZnZjQ3TTVYQ3lxRUxJQWtyTjFtcXdkamVycFUwR1lmVlRUR3VKME1OY1ZROHZ6LTc5eFdLdGE5ZjVoYzdWcVE?oc=5)
 
 ---
 
