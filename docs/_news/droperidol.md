@@ -74,6 +74,16 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUx
 
 ---
 
+### [¿Qué es el dolor de cabeza postorgásmico y cuándo es peligroso? Los episodios intensos pueden extenderse desde un minuto hasta 24 horas - La Prensa Gráfica](https://news.google.com/rss/articles/CBMimgJBVV95cUxOalVfY3ZWY0N2eVhtTm1mVTU1eTBIb0hpa2wta3pYTTZ6MFJuckhVbTJtSGRPbzNqbWxlZEdyMzdfbzZJRkVTNE9zRmdQd3g1eGd4NTVKc3U3blJ2RGFERjY2NXJTUkRHNE9yWTlaclprMGlQY2wtbmVQUzlfVFpLeEJiUVdlYXRvSm5qMnhkNjFheWpQeXBsMkFyZzRIN042dmtaeEVFN25YOERhR0d1XzZGUFh3Z1VRM1Q5OW5mektmZVh5VlhyR3lpdlhNN2JOVzIxQ1FuVkQ3dHRmNEJDelF4Q3owYzRubXpRSGZ6LWFsTzJHWTNuU2s1RFczUnVibV9jWXQ4ODFvcWJVQ2QyLXZRanViNzNoS3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La Prensa Gráfica](https://news.google.com/rss/articles/CBMimgJBVV95cUxOalVfY3ZWY0N2eVhtTm1mVTU1eTBIb0hpa2wta3pYTTZ6MFJuckhVbTJtSGRPbzNqbWxlZEdyMzdfbzZJRkVTNE9zRmdQd3g1eGd4NTVKc3U3blJ2RGFERjY2NXJTUkRHNE9yWTlaclprMGlQY2wtbmVQUzlfVFpLeEJiUVdlYXRvSm5qMnhkNjFheWpQeXBsMkFyZzRIN042dmtaeEVFN25YOERhR0d1XzZGUFh3Z1VRM1Q5OW5mektmZVh5VlhyR3lpdlhNN2JOVzIxQ1FuVkQ3dHRmNEJDelF4Q3owYzRubXpRSGZ6LWFsTzJHWTNuU2s1RFczUnVibV9jWXQ4ODFvcWJVQ2QyLXZRanViNzNoS3c?oc=5)
+
+---
+
 ### [Santi Millán, 58 años, tras convivir toda su vida con TDAH sin diagnosticar: "El hecho de saberlo hace que lo gestiones un poco mejor"](https://news.google.com/rss/articles/CBMiggJBVV95cUxPN3VXZGx4bWsxQUhVVHlxMmpXMHVJRXVuMVBIVlVNTGpOYjJzdUtFbTA1VnpJYl9iRExtZUFwLWFuWlRPNEpYUzVzSzNiblZBbVJnZGl1eHkzMzl5T1NHNzhlSzdvajlyUnhSQWFDOG5BNWZyMlpSV1YzUUl6bWt0cmpLVXA0TkMzbUkyeU9ialZVR3NFTXdWcng4ZWwzaWpNQlQwOTFKcVh0dElQaXV3QjZtLVJtWXphQXVEMmhIOEJWSjZvMWVZd2pmSXd0V200N3FFZlJ1ZDZKVGpaaUxrcjJZalY1bHN5LXJKQkEtajk4M202SUtrRVNDRW8zYlJjTWc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">TDAH</span>
@@ -91,6 +101,16 @@ Fuente: [HOLA](https://news.google.com/rss/articles/CBMiggJBVV95cUxPN3VXZGx4bWsx
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHZnWUtsODNHYmVNMkQtNWpJZ2hPX25IcVpLZVVkVXJmRS1tX2phdUZ6YUlrOG9SZk5BTlVtZnNHUDRpWDRWNE1kOEpCVkctdkhFNnZ1UkpJZk5ZRkhVb1VuN0RuWGN6SjB2cmVZYmxvX0tIYlNWNjJURHAweDRJUnA0aGhkNUdGZXlXMEFOMEhycGJxTjRkRUZJLVRMak1PRDlQb0RWWVNURHJ3eUFRX1Fsd050NEFsT0xITm1vcWhfeHhmaHEyUndiRmxMUWx6VExHUzhZaHI?oc=5)
+
+---
+
+### [Gripe o catarro: un médico de familia aclara cómo diferenciarlos y qué errores no cometer con la medicación](https://news.google.com/rss/articles/CBMihAJBVV95cUxOOHFnWjU3QzdLYzA3c2JvZVNzRTZxeE5HWTJDVkIwWk5KN2I3cHRXYW1OTktYeXY1OElFMkpwZEZ2WWtxR2hNQkJoZ1lKU1hPcWJId2lMSUh5REJ4WGp6bkRya0hOTDVtWS00d3pEcVhpLTB3OHUwMWRtcVozdGdWRnpuRUJxcmZ4TFRWY0VpOS1xY0piem5LQjhGeEhqR1F5TF9tZThIQXEyb2lFRmpkcjRtXzZqajFDN0s0QnVBSnZnYkZlQ0diX19KVkV1UmZ5LVRzQVl0NFRZM0J3Q01qN3Bud0lrSUhoazduT3NpaWR5dHo5M21BdW8xTGVCWms5WnFSMtIBigJBVV95cUxQaEcwUTR4WmpOMEd6STJsR1MzenFyaU5SRTJ1NmtxbkMxbmRZU2xmbkgtZzZVYWU1dlRQQXEwZVEyM0NBRXM4bnpBeldnUGVzZHRpZC1fdVM0R053Nmw0SmtyYjgzZWkwN0d0Vk9fRFlUZ2wxR0tQZll1R1pUVDRNM1FSbWRRQVJSVVpGOVlCN2JOcDB4TmZMdTFMM0lsMUs1UnJDZWFfbm0yNkZmNTRYS0J1cU1fZ3ROSWRRNEY0c3ltM3JTaWFMY1k5aW9GRmUwbEM2SHNpV0dEU1RYc0pXRlNFMzNpRTBPYUt0VzkwMC14cW5HU25wb241d3NZTGVVV0NEdG5KdVE3Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [COPE](https://news.google.com/rss/articles/CBMihAJBVV95cUxOOHFnWjU3QzdLYzA3c2JvZVNzRTZxeE5HWTJDVkIwWk5KN2I3cHRXYW1OTktYeXY1OElFMkpwZEZ2WWtxR2hNQkJoZ1lKU1hPcWJId2lMSUh5REJ4WGp6bkRya0hOTDVtWS00d3pEcVhpLTB3OHUwMWRtcVozdGdWRnpuRUJxcmZ4TFRWY0VpOS1xY0piem5LQjhGeEhqR1F5TF9tZThIQXEyb2lFRmpkcjRtXzZqajFDN0s0QnVBSnZnYkZlQ0diX19KVkV1UmZ5LVRzQVl0NFRZM0J3Q01qN3Bud0lrSUhoazduT3NpaWR5dHo5M21BdW8xTGVCWms5WnFSMtIBigJBVV95cUxQaEcwUTR4WmpOMEd6STJsR1MzenFyaU5SRTJ1NmtxbkMxbmRZU2xmbkgtZzZVYWU1dlRQQXEwZVEyM0NBRXM4bnpBeldnUGVzZHRpZC1fdVM0R053Nmw0SmtyYjgzZWkwN0d0Vk9fRFlUZ2wxR0tQZll1R1pUVDRNM1FSbWRRQVJSVVpGOVlCN2JOcDB4TmZMdTFMM0lsMUs1UnJDZWFfbm0yNkZmNTRYS0J1cU1fZ3ROSWRRNEY0c3ltM3JTaWFMY1k5aW9GRmUwbEM2SHNpV0dEU1RYc0pXRlNFMzNpRTBPYUt0VzkwMC14cW5HU25wb241d3NZTGVVV0NEdG5KdVE3Zw?oc=5)
 
 ---
 
@@ -151,6 +171,16 @@ Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUx
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Vacanudo](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GSm9BbXF1cGxpMk92cFpROVJxU0ZIeWRxb3MzTEJiREZBM2hya1JjQ04wUWNqS0dfQTZDMlZLVkxOYUoyS2V5OWxMNWl4NWdnQThHTTlRNDNJZHhKWFIwUlNGdzB3empfVFJYZTI2MkZvQTA2ZEJ4czhwdEZOdzBsaUlXbTJjSmFPaUpCWTJaVll2ZnI2Sm9qYURuZUhvZzB3dEFOUWRSakM5ZE1DOGF1MG9mYmhCOTVuVlNyR0ZWdFJS?oc=5)
+
+---
+
+### [Dolor de cabeza: cuándo preocuparse y por qué evitar la automedicación - Aries On Line](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0d3SC1zUTF6blJNX3BiN0R6eHFPcnJsVlQ0QmJidmtNeFBsaE9ORlU2aVdOd2NqZmF0NktMcjhJUHd0V3ozZXRWb0FSbHJsYUU3SktOZmFUWk1QT1NiV2Z1NW5QQjVzNHRkcWNhMU9yRVhZakxKcUJLRXNHQmYyRWk0M2V2TktEcDBDODFITnpjbHVjSE9xMkNlVDJ1dG1sTDlYY3ptd3h1VjNnNlo3QlMxNNIBqwFBVV95cUxNN2NJb09Ja0VlWXVhdEJaWUp6bExfcExvN1pVa1NGS3NuUEU0VWJYVDFHZ0dJRVFxb0U2SHh2aUNDeHRHc3hHNzdZOWd0dFlRaDBaWHZjVnJ1Rm1XRlZFanVyOGQ4X09YOXBVZkUzckRGOGNDNndMUDJXTmE1Sm1NZGtNUnNUenI3MTB4QmFJdnhiRzh0dUQxSlNwMk9MTS15akhwa1poUnNvbDg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Aries On Line](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0d3SC1zUTF6blJNX3BiN0R6eHFPcnJsVlQ0QmJidmtNeFBsaE9ORlU2aVdOd2NqZmF0NktMcjhJUHd0V3ozZXRWb0FSbHJsYUU3SktOZmFUWk1QT1NiV2Z1NW5QQjVzNHRkcWNhMU9yRVhZakxKcUJLRXNHQmYyRWk0M2V2TktEcDBDODFITnpjbHVjSE9xMkNlVDJ1dG1sTDlYY3ptd3h1VjNnNlo3QlMxNNIBqwFBVV95cUxNN2NJb09Ja0VlWXVhdEJaWUp6bExfcExvN1pVa1NGS3NuUEU0VWJYVDFHZ0dJRVFxb0U2SHh2aUNDeHRHc3hHNzdZOWd0dFlRaDBaWHZjVnJ1Rm1XRlZFanVyOGQ4X09YOXBVZkUzckRGOGNDNndMUDJXTmE1Sm1NZGtNUnNUenI3MTB4QmFJdnhiRzh0dUQxSlNwMk9MTS15akhwa1poUnNvbDg?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYta
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFE?oc=5)
-
----
-
-### [¡Dolor de cabeza para Bustos! Pieza clave de Universitario descartado para vital duelo ante Alianza Lima - Perú 21](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWExVUmEyZktLR0JOTU1MNDN1WUUzUm5EQ0RSbkE5S04wT2ZPOXhUVXF5V3hNRHVIZTBQRjBfdWtJcXF6cGZVUjVlaEhnQlpVU1BHOGExVkE0aC1PeUdjaWpDZGxyQXJEQ1hsb0Y2Y2NrMWc2RDQyVGEtcGtyblEtQVNGLTZtcHVTeUlmcTV2aVB2R0NyUVZWXzlYOU1Sb1hmaXdhcQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Perú 21](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWExVUmEyZktLR0JOTU1MNDN1WUUzUm5EQ0RSbkE5S04wT2ZPOXhUVXF5V3hNRHVIZTBQRjBfdWtJcXF6cGZVUjVlaEhnQlpVU1BHOGExVkE0aC1PeUdjaWpDZGxyQXJEQ1hsb0Y2Y2NrMWc2RDQyVGEtcGtyblEtQVNGLTZtcHVTeUlmcTV2aVB2R0NyUVZWXzlYOU1Sb1hmaXdhcQ?oc=5)
-
----
-
-### [Otro dolor de cabeza para Independiente: Cedrés intimó por deudas - TyC Sports](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWhIT1FkTXE3SHFIU2Nsc2ZFQ2htWXUyZ1ZFNG92d2xXZTc5S0hzVy1Ba0hhN19yR2lrVXlQX3pWUEhpNmJ4OTBmWUd4SDJqdHpJNHpxZ2hUMWw3SnpoS0MtcWNnR3JWeUtXbUNHbkprbjFsbV80WHlGMXhkcXZYN3BQQXYtMzVsQ3ZlS0hOTGxZWkNlcGtsTThSQ1cxSWlHbTh1NkdOd1o5YXJ5X0ZuUEhoQTFPdkFRM2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [TyC Sports](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWhIT1FkTXE3SHFIU2Nsc2ZFQ2htWXUyZ1ZFNG92d2xXZTc5S0hzVy1Ba0hhN19yR2lrVXlQX3pWUEhpNmJ4OTBmWUd4SDJqdHpJNHpxZ2hUMWw3SnpoS0MtcWNnR3JWeUtXbUNHbkprbjFsbV80WHlGMXhkcXZYN3BQQXYtMzVsQ3ZlS0hOTGxZWkNlcGtsTThSQ1cxSWlHbTh1NkdOd1o5YXJ5X0ZuUEhoQTFPdkFRM2c?oc=5)
-
----
-
-### [Los médicos del Hospital Bach Mai advierten sobre síntomas peligrosos de dolor de cabeza.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnB4MUlKcGtueF92RTFfY0hKVjNDNlROQTRsSnJkY0VHUktwSC1zV05kVUU5aDVTYUN2X2I1X3ZvamFFcXVxSTlnZkFzLWpROE02ZG9PeTBmN2VMSFQ3ZDB2UVFPWVJ3ZG8wWTZfSm43cGRxUGswa0szS1N5TXJCZHZsYUxQaDB5LWtwajhHSkU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnB4MUlKcGtueF92RTFfY0hKVjNDNlROQTRsSnJkY0VHUktwSC1zV05kVUU5aDVTYUN2X2I1X3ZvamFFcXVxSTlnZkFzLWpROE02ZG9PeTBmN2VMSFQ3ZDB2UVFPWVJ3ZG8wWTZfSm43cGRxUGswa0szS1N5TXJCZHZsYUxQaDB5LWtwajhHSkU?oc=5)
 
 ---
 

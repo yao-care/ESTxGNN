@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sulthiame. 10 indicaciones predichas."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Sulthiame
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sulthiame?">
-<strong>Sulthiame</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
+<strong>Sulthiame</strong> tiene actualmente <strong>18 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Sulthiame con las ú
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (18)
 
 ### [Nuevas recomendaciones para tratar las reacciones alérgicas y la anafilaxia en perros y gatos - Diario Veterinario](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVg5cG5XdS1NLUxiMTlZN3FxQVVuZHJORUt6aU5JYVpHbDNNcWtOOW93ZF9lWkVweWxiMVJ1TkdLODhHRVNMaExJbEoyX1NDXzA2aE5RMzl4UTduWk5XVlAyTllYZVZ5NzJMTTRJNHBYUDBiN3JGcnJsSTFnLXFaTGpXWi1pbEpabjZSWVl1Umlmd1dZRVFhcjVKVDI1WkZ1RC1UTDV5aTVOdFE4QXV3Mg?oc=5)
 
@@ -71,6 +71,26 @@ Fuente: [TeleSol Diario](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVH
 <span class="news-basis">Relación: “intestino irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
 
 Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQelNHdkYxbnZRZjFlOTFaamlpcHAtcDlYa2dkT2MwUy1xN00wV3N2RV94bkRnTldhQlhzbm9nQm9iY0E4ZFpmdzA3cW94SzNrWjlxMXRTSGg1Q1hUZlRPR2N3RnBBQmp3bkhRTWE0RDJzQUJDNXQwLXZpMjBrZGE4T0JsY1hoYVBSYU5JZmZnSExoeDJsTnpWQjdlT0FuXzB5Mm9wVTFWa0ZLeDBzVkczck1NVXJfYkRuMVdhX01kdFU4VVF0ZDZSMmxNUzg0RTUyOEZicktJMzhXTmo1TW9OQWh5OUtJSTRadGYyc3hGWmVrODh2Ry1J0gH8AUFVX3lxTE9paEtBTkRTb1RiRk9ZZDlxMzJja043d2dqMEFmY283WlR3dTFKZV9tUDJ1TGt0aTdCbXpBM0dhWUdvMi1JZ0pDaUN1Z0ZvSU9ReHd2Wm0xRldPZXBNQ052d2EtU1Z3VlFJNkZFY0N5OWZReW9Eb1drU05pamdjbXFqM0YtbGFjWUNvY0FfdUx3d2RsZUdXNXktcEdzTXpfWk9OTGxncEtKWUNTeHh0ZkF0Q1NiTURJTTBTZEV1aGctRF81clVEQzNXY2NsS01YYWMwVU5wa0M5azVMejAyVUhqTEJROFdPYzU3NjZLb1Y0cHdaRGN1VFliaTdueQ?oc=5)
+
+---
+
+### [Uso de antibióticos en la infancia eleva el riesgo de colon irritable - Panorama Ecuador](https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2piUE42WjBtZlFGYmdTNFRnVW1Zd3RudFk1cmtiVDU4VU9kTFF4dG11VTI0eFRDTUZiRUF3VmV6TVBNZk5DbXpVMnFBY3czamFsQWtmODEyby1rMHVnWjJIS3kxQm1MUXY2Ykx4Wkp3akhQQVY4WFNxWFE3RFVkdUQxTm1LN25uUEo0M3hrZTVzZHBNM1ZRb25EU0RZQi1pWkRnQWVCQXU5QnpKM0xwVGUwU1Y?oc=5)
+
+2026-12-18 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2piUE42WjBtZlFGYmdTNFRnVW1Zd3RudFk1cmtiVDU4VU9kTFF4dG11VTI0eFRDTUZiRUF3VmV6TVBNZk5DbXpVMnFBY3czamFsQWtmODEyby1rMHVnWjJIS3kxQm1MUXY2Ykx4Wkp3akhQQVY4WFNxWFE3RFVkdUQxTm1LN25uUEo0M3hrZTVzZHBNM1ZRb25EU0RZQi1pWkRnQWVCQXU5QnpKM0xwVGUwU1Y?oc=5)
+
+---
+
+### [No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
 
 ---
 

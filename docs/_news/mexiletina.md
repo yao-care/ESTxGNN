@@ -134,6 +134,16 @@ Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWV6UT
 
 ---
 
+### [¿Qué es el dolor de cabeza postorgásmico y cuándo es peligroso? Los episodios intensos pueden extenderse desde un minuto hasta 24 horas - La Prensa Gráfica](https://news.google.com/rss/articles/CBMimgJBVV95cUxOalVfY3ZWY0N2eVhtTm1mVTU1eTBIb0hpa2wta3pYTTZ6MFJuckhVbTJtSGRPbzNqbWxlZEdyMzdfbzZJRkVTNE9zRmdQd3g1eGd4NTVKc3U3blJ2RGFERjY2NXJTUkRHNE9yWTlaclprMGlQY2wtbmVQUzlfVFpLeEJiUVdlYXRvSm5qMnhkNjFheWpQeXBsMkFyZzRIN042dmtaeEVFN25YOERhR0d1XzZGUFh3Z1VRM1Q5OW5mektmZVh5VlhyR3lpdlhNN2JOVzIxQ1FuVkQ3dHRmNEJDelF4Q3owYzRubXpRSGZ6LWFsTzJHWTNuU2s1RFczUnVibV9jWXQ4ODFvcWJVQ2QyLXZRanViNzNoS3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [La Prensa Gráfica](https://news.google.com/rss/articles/CBMimgJBVV95cUxOalVfY3ZWY0N2eVhtTm1mVTU1eTBIb0hpa2wta3pYTTZ6MFJuckhVbTJtSGRPbzNqbWxlZEdyMzdfbzZJRkVTNE9zRmdQd3g1eGd4NTVKc3U3blJ2RGFERjY2NXJTUkRHNE9yWTlaclprMGlQY2wtbmVQUzlfVFpLeEJiUVdlYXRvSm5qMnhkNjFheWpQeXBsMkFyZzRIN042dmtaeEVFN25YOERhR0d1XzZGUFh3Z1VRM1Q5OW5mektmZVh5VlhyR3lpdlhNN2JOVzIxQ1FuVkQ3dHRmNEJDelF4Q3owYzRubXpRSGZ6LWFsTzJHWTNuU2s1RFczUnVibV9jWXQ4ODFvcWJVQ2QyLXZRanViNzNoS3c?oc=5)
+
+---
+
 ### [Parkinson y migraña: los avances en neurología apuntan a tratamientos más personalizados y a preservar la autonomía](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTZZZDBLYzJMb2JFQWMxZlpGaUhucVhYWHdVLTItWS1qZTJzZHRzRzhSekZobEN3d2k5aW9OLVl5dFdMSnc1ZXpQVGFGallodVpNQkNNbjJIdnBUZ0daRkllZkdsZ2p1dGwwOXQ3anZ2aDkzb2FEN2Uwb3dLRDFDckU5QmxuTjA4bEtBeWJPaW50ZkRHdEhsbGN0dnJSSFR5aXpvTTgyS3l0a2pxZF9mV3BKb0pDX2JPMGMwUGVxdkFPdXZnSHhsZEVCcGlkeUJ6NEV0MkZkUHNSU0NI?oc=5)
 
 2026-12-21 <span class="news-indication-tag">Migraña</span>
@@ -161,6 +171,16 @@ Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcU
 <span class="news-basis">Relación: “Migraña” → indicación predicha «migraine disorder» (L5)</span>
 
 Fuente: [El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
+
+---
+
+### [Dolor de cabeza: cuándo preocuparse y por qué evitar la automedicación - Aries On Line](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0d3SC1zUTF6blJNX3BiN0R6eHFPcnJsVlQ0QmJidmtNeFBsaE9ORlU2aVdOd2NqZmF0NktMcjhJUHd0V3ozZXRWb0FSbHJsYUU3SktOZmFUWk1QT1NiV2Z1NW5QQjVzNHRkcWNhMU9yRVhZakxKcUJLRXNHQmYyRWk0M2V2TktEcDBDODFITnpjbHVjSE9xMkNlVDJ1dG1sTDlYY3ptd3h1VjNnNlo3QlMxNNIBqwFBVV95cUxNN2NJb09Ja0VlWXVhdEJaWUp6bExfcExvN1pVa1NGS3NuUEU0VWJYVDFHZ0dJRVFxb0U2SHh2aUNDeHRHc3hHNzdZOWd0dFlRaDBaWHZjVnJ1Rm1XRlZFanVyOGQ4X09YOXBVZkUzckRGOGNDNndMUDJXTmE1Sm1NZGtNUnNUenI3MTB4QmFJdnhiRzh0dUQxSlNwMk9MTS15akhwa1poUnNvbDg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [Aries On Line](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0d3SC1zUTF6blJNX3BiN0R6eHFPcnJsVlQ0QmJidmtNeFBsaE9ORlU2aVdOd2NqZmF0NktMcjhJUHd0V3ozZXRWb0FSbHJsYUU3SktOZmFUWk1QT1NiV2Z1NW5QQjVzNHRkcWNhMU9yRVhZakxKcUJLRXNHQmYyRWk0M2V2TktEcDBDODFITnpjbHVjSE9xMkNlVDJ1dG1sTDlYY3ptd3h1VjNnNlo3QlMxNNIBqwFBVV95cUxNN2NJb09Ja0VlWXVhdEJaWUp6bExfcExvN1pVa1NGS3NuUEU0VWJYVDFHZ0dJRVFxb0U2SHh2aUNDeHRHc3hHNzdZOWd0dFlRaDBaWHZjVnJ1Rm1XRlZFanVyOGQ4X09YOXBVZkUzckRGOGNDNndMUDJXTmE1Sm1NZGtNUnNUenI3MTB4QmFJdnhiRzh0dUQxSlNwMk9MTS15akhwa1poUnNvbDg?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [TyC Sports](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWhIT1
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnB4MUlKcGtueF92RTFfY0hKVjNDNlROQTRsSnJkY0VHUktwSC1zV05kVUU5aDVTYUN2X2I1X3ZvamFFcXVxSTlnZkFzLWpROE02ZG9PeTBmN2VMSFQ3ZDB2UVFPWVJ3ZG8wWTZfSm43cGRxUGswa0szS1N5TXJCZHZsYUxQaDB5LWtwajhHSkU?oc=5)
-
----
-
-### [Ciberseguridad, el dolor de cabeza que todos ignoraron](https://news.google.com/rss/articles/CBMingFBVV95cUxPbXVNZW5od0dqYWNnMkR0dUxNM0R2ZUV2Uk1sbjY2QlZqNDNhUzlfTkxDbkd5Ukc2T0cwUzhuaVFqRFphTGh4OXYyZU5YLWpTZjRROTk1NFFDV3dSeERza2lWX051ZnVTMGRPSHNvSE9iLTV3aEVvTGNURmNZYnRoU0x4bHdzY3hCc1NiRjhLS0ZHZHR5TTNRQ19GbndWQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
-
-Fuente: [ContraRéplica](https://news.google.com/rss/articles/CBMingFBVV95cUxPbXVNZW5od0dqYWNnMkR0dUxNM0R2ZUV2Uk1sbjY2QlZqNDNhUzlfTkxDbkd5Ukc2T0cwUzhuaVFqRFphTGh4OXYyZU5YLWpTZjRROTk1NFFDV3dSeERza2lWX051ZnVTMGRPSHNvSE9iLTV3aEVvTGNURmNZYnRoU0x4bHdzY3hCc1NiRjhLS0ZHZHR5TTNRQ19GbndWQQ?oc=5)
-
----
-
-### [Diez alimentos que pueden desencadenar dolor de cabeza y cuándo conviene evitarlos - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3RGR3dJNEJGMHZQWVBDeWVKUzhpdFVTaWY2WTNOX3NPUUNsRHdRUTF4RDU0eVBnamFPaW02eWZvUVdjb1lJWE9hM2h5dEYyNUVkVkZ2UWhORWJIV0JSa05XYmtwMDhGckN3Ti1xajBwUUhaSzlncjBiZ3VuOWhHSGdSLU1GRGVxN1JhWmlySUkxb1NtdDRDY2REblNaOVZkQXRpS3lreEJqYTZkTEdrTUU2QXNzNlJENU5OZnY4aWVBbDdMY0ZMTklsRFU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
-
-Fuente: [La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3RGR3dJNEJGMHZQWVBDeWVKUzhpdFVTaWY2WTNOX3NPUUNsRHdRUTF4RDU0eVBnamFPaW02eWZvUVdjb1lJWE9hM2h5dEYyNUVkVkZ2UWhORWJIV0JSa05XYmtwMDhGckN3Ti1xajBwUUhaSzlncjBiZ3VuOWhHSGdSLU1GRGVxN1JhWmlySUkxb1NtdDRDY2REblNaOVZkQXRpS3lreEJqYTZkTEdrTUU2QXNzNlJENU5OZnY4aWVBbDdMY0ZMTklsRFU?oc=5)
 
 ---
 
