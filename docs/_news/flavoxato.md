@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flavoxato. 8 indicaciones predichas."
 permalink: /news/flavoxato/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Flavoxato
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flavoxato?">
-<strong>Flavoxato</strong> tiene actualmente <strong>48 noticias</strong> y 8 indicaciones predichas.
+<strong>Flavoxato</strong> tiene actualmente <strong>50 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Flavoxato con las ú
 <p><a href="{{ '/drugs/flavoxato/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (50)
+
+### [¿Hay más casos de autismo y TDAH o se detectan mejor? Esto explican especialistas en La Laguna - TV Azteca Laguna](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0x0SWtTdEhXdVg3S2dxMm8wcXFjcWtOUFAzYXdSa1dkME01dTBkeV9xMmJGR0tRSDdIdmhpUHBwZXhIbDZDRkFxVDlmdlluMnZrSGxJSWxPTFZCelRNN1JDN0xoajZDNkRBMmZWX1pzWEpzdTgzZnhKZkh1UkN1RHJ0dDNhdVN3WHI0eW9ZbGxnVE1uY0xPRFBqbGNId2hIWnBrNzU1MnpNU212dW1OaXp3ZmFhd0hLeVJURzZKNUFFT3kyN2FSZlB4QQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [TV Azteca Laguna](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0x0SWtTdEhXdVg3S2dxMm8wcXFjcWtOUFAzYXdSa1dkME01dTBkeV9xMmJGR0tRSDdIdmhpUHBwZXhIbDZDRkFxVDlmdlluMnZrSGxJSWxPTFZCelRNN1JDN0xoajZDNkRBMmZWX1pzWEpzdTgzZnhKZkh1UkN1RHJ0dDNhdVN3WHI0eW9ZbGxnVE1uY0xPRFBqbGNId2hIWnBrNzU1MnpNU212dW1OaXp3ZmFhd0hLeVJURzZKNUFFT3kyN2FSZlB4QQ?oc=5)
+
+---
 
 ### [Kenny Avilés recibe el alta médica tras una exitosa y compleja cirugía por úlcera péptica perforada - El Diario de Sonora](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdUJTYTkwNnp5VU9vUEd1Wm5WY0U3eHV3UWZ6VTFRYUNEaVVQaDAycGVWOXQ1N29mYS1jNWpxZzlPaTlNX19SRjg1bG5zNlVuT0NubkJxdkFpLTZqLXA1SjlVYmlxaXlCNFh3a1dBTjdNTjdRcDZ0YjY1d1lURUMyam5HLUczWDhUMVZEVFZpNWdNdTJSeXludk14d3BTb2dmZF9jYzVZdGtOcnRncEs4UC10TndiX1RuNVVnTC16YmhkdGJvTURfQWdjbW5hZ0RQdUhwcS1iS2lqQQ?oc=5)
 
@@ -54,11 +64,31 @@ Fuente: [El Diario de Sonora](https://news.google.com/rss/articles/CBMi2gFBVV95c
 
 ### [TDAH entre los diagnósticos más atendidos, pero su medicamento es el que más escasea - El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
 
-2026-12-21 <span class="news-indication-tag">TDAH</span>
+2026-12-22 <span class="news-indication-tag">TDAH</span>
 
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
+
+---
+
+### [Santi Millán, 58 años, tras convivir toda su vida con TDAH sin diagnosticar: "El hecho de saberlo hace que lo gestiones un poco mejor"](https://news.google.com/rss/articles/CBMiggJBVV95cUxPN3VXZGx4bWsxQUhVVHlxMmpXMHVJRXVuMVBIVlVNTGpOYjJzdUtFbTA1VnpJYl9iRExtZUFwLWFuWlRPNEpYUzVzSzNiblZBbVJnZGl1eHkzMzl5T1NHNzhlSzdvajlyUnhSQWFDOG5BNWZyMlpSV1YzUUl6bWt0cmpLVXA0TkMzbUkyeU9ialZVR3NFTXdWcng4ZWwzaWpNQlQwOTFKcVh0dElQaXV3QjZtLVJtWXphQXVEMmhIOEJWSjZvMWVZd2pmSXd0V200N3FFZlJ1ZDZKVGpaaUxrcjJZalY1bHN5LXJKQkEtajk4M202SUtrRVNDRW8zYlJjTWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [HOLA](https://news.google.com/rss/articles/CBMiggJBVV95cUxPN3VXZGx4bWsxQUhVVHlxMmpXMHVJRXVuMVBIVlVNTGpOYjJzdUtFbTA1VnpJYl9iRExtZUFwLWFuWlRPNEpYUzVzSzNiblZBbVJnZGl1eHkzMzl5T1NHNzhlSzdvajlyUnhSQWFDOG5BNWZyMlpSV1YzUUl6bWt0cmpLVXA0TkMzbUkyeU9ialZVR3NFTXdWcng4ZWwzaWpNQlQwOTFKcVh0dElQaXV3QjZtLVJtWXphQXVEMmhIOEJWSjZvMWVZd2pmSXd0V200N3FFZlJ1ZDZKVGpaaUxrcjJZalY1bHN5LXJKQkEtajk4M202SUtrRVNDRW8zYlJjTWc?oc=5)
+
+---
+
+### [Rafa Guerrero, psicólogo: "Estamos diagnosticando TDAH en cinco minutos a niños que están traumatizados" - El Confidencial](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHZnWUtsODNHYmVNMkQtNWpJZ2hPX25IcVpLZVVkVXJmRS1tX2phdUZ6YUlrOG9SZk5BTlVtZnNHUDRpWDRWNE1kOEpCVkctdkhFNnZ1UkpJZk5ZRkhVb1VuN0RuWGN6SjB2cmVZYmxvX0tIYlNWNjJURHAweDRJUnA0aGhkNUdGZXlXMEFOMEhycGJxTjRkRUZJLVRMak1PRDlQb0RWWVNURHJ3eUFRX1Fsd050NEFsT0xITm1vcWhfeHhmaHEyUndiRmxMUWx6VExHUzhZaHI?oc=5)
+
+2026-12-21 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHZnWUtsODNHYmVNMkQtNWpJZ2hPX25IcVpLZVVkVXJmRS1tX2phdUZ6YUlrOG9SZk5BTlVtZnNHUDRpWDRWNE1kOEpCVkctdkhFNnZ1UkpJZk5ZRkhVb1VuN0RuWGN6SjB2cmVZYmxvX0tIYlNWNjJURHAweDRJUnA0aGhkNUdGZXlXMEFOMEhycGJxTjRkRUZJLVRMak1PRDlQb0RWWVNURHJ3eUFRX1Fsd050NEFsT0xITm1vcWhfeHhmaHEyUndiRmxMUWx6VExHUzhZaHI?oc=5)
 
 ---
 
@@ -122,6 +152,16 @@ Fuente: [El Vacanudo](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GS
 
 ---
 
+### [El uso de antibióticos en la infancia aumenta el riesgo de síndrome del intestino irritable en la edad adulta joven - Uruguay Al Día](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQUJKMG1wb3QycFMwZXBsdWo3WEVUQ1l6XzZ2SjBBMlpSYjJMTDd2WnhYTE5yaXBNODRkMDk2TEVSaC1BWldVd2VvSE9EcWZUdTBaQXBPa3VjNWx4NVFkQmVvaHdhV1gxTS13TWVHSS1SYUpJb2U3QmNiX3hoSng1YkJvTkd2NWgyaEtWWENBbTRfRDVKMEZDc3VtSzJoOEdfVVl4a2xvb3c3YjhCbmY1eWlkbnpYMUxoMHBLRjZnOWd1LUhDZHZWN1l6VzJsejI2QUo3cG4wM0pDM3dw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Síndrome del intestino irritable</span>
+
+<span class="news-basis">Relación: “Síndrome del intestino irritable” → indicación predicha «irritable bowel syndrome» (L5)</span>
+
+Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQUJKMG1wb3QycFMwZXBsdWo3WEVUQ1l6XzZ2SjBBMlpSYjJMTDd2WnhYTE5yaXBNODRkMDk2TEVSaC1BWldVd2VvSE9EcWZUdTBaQXBPa3VjNWx4NVFkQmVvaHdhV1gxTS13TWVHSS1SYUpJb2U3QmNiX3hoSng1YkJvTkd2NWgyaEtWWENBbTRfRDVKMEZDc3VtSzJoOEdfVVl4a2xvb3c3YjhCbmY1eWlkbnpYMUxoMHBLRjZnOWd1LUhDZHZWN1l6VzJsejI2QUo3cG4wM0pDM3dw?oc=5)
+
+---
+
 ### [TDAH en adultos: las señales que pueden pasar inadvertidas y cómo se llega al diagnóstico - Canal 9 Televida](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2RHc0RMNEM1T1JERUI3amg1MnR2NGJta1FNOTRTWjhrV3lxVU0yYi1RcFI3bFkyUHRoNzU2c1FBdzRnNDVQTklUSE9CUkphNWRWYmhMNlFpbTVzMXV4azZ6M1FoUUliZjdxYWJ1bFA1eHdud2lva29jWDdjd3JzXzhybHFXQ0RISHV0Y2lzV211Z0FYV01SeTVDNktxWlhBaE53TTRxajZDSHZVTjlaZ0lPU0w3d1JVTl9TeDYxb3F0bXlrNUM3Y09zelNVNUNQQkVrYg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">TDAH</span>
@@ -129,6 +169,16 @@ Fuente: [El Vacanudo](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GS
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [Canal 9 Televida](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2RHc0RMNEM1T1JERUI3amg1MnR2NGJta1FNOTRTWjhrV3lxVU0yYi1RcFI3bFkyUHRoNzU2c1FBdzRnNDVQTklUSE9CUkphNWRWYmhMNlFpbTVzMXV4azZ6M1FoUUliZjdxYWJ1bFA1eHdud2lva29jWDdjd3JzXzhybHFXQ0RISHV0Y2lzV211Z0FYV01SeTVDNktxWlhBaE53TTRxajZDSHZVTjlaZ0lPU0w3d1JVTl9TeDYxb3F0bXlrNUM3Y09zelNVNUNQQkVrYg?oc=5)
+
+---
+
+### [Uso de antibióticos en la infancia eleva el riesgo de colon irritable - Panorama Ecuador](https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2piUE42WjBtZlFGYmdTNFRnVW1Zd3RudFk1cmtiVDU4VU9kTFF4dG11VTI0eFRDTUZiRUF3VmV6TVBNZk5DbXpVMnFBY3czamFsQWtmODEyby1rMHVnWjJIS3kxQm1MUXY2Ykx4Wkp3akhQQVY4WFNxWFE3RFVkdUQxTm1LN25uUEo0M3hrZTVzZHBNM1ZRb25EU0RZQi1pWkRnQWVCQXU5QnpKM0xwVGUwU1Y?oc=5)
+
+2026-12-18 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «irritable bowel syndrome» (L5)</span>
+
+Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2piUE42WjBtZlFGYmdTNFRnVW1Zd3RudFk1cmtiVDU4VU9kTFF4dG11VTI0eFRDTUZiRUF3VmV6TVBNZk5DbXpVMnFBY3czamFsQWtmODEyby1rMHVnWjJIS3kxQm1MUXY2Ykx4Wkp3akhQQVY4WFNxWFE3RFVkdUQxTm1LN25uUEo0M3hrZTVzZHBNM1ZRb25EU0RZQi1pWkRnQWVCQXU5QnpKM0xwVGUwU1Y?oc=5)
 
 ---
 
@@ -489,36 +539,6 @@ Fuente: [Radio Comarca de Barros](https://news.google.com/rss/articles/CBMilAFBV
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [Valencia Plaza](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORWVNZE5DMFhNcTNCLWlFdjBjUVBfVGY0dGlDZEQ4WTd0QlJBaHpMbngyS3J3a1JRYXktUEhKdm5HdUh5TDFfNDNmS2t0Y1A4OU1qMTc5ajN4eVR0RzdBR1ZSRmZJZ1Z4WTdvaExKQm5aa09IMVBvX3Y4WFFkSEpYTHN4el8xUC1tVmEtcUg3bGpUa1JDcENOb1FQUzhPRWRRZTdmUDYwbFNCaVYxMVNNLVcyYmJQM1NjNWFkM1dwMlFENktZYmloaE9JZUNPNlNmdFhvWG1NTWRiWFBwRHRSa1pIa1c3em0tS05TMDF3?oc=5)
-
----
-
-### [La Generalitat ha previsto espacios adaptados para terapias y actividades de TDAH en los futuros parques inundables metropolitanos - Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ3QTMzV1JPMlVCS3NoV0FWTVJDWDhJd3EyYU5sX25USW9sX1FvalJXOE1Yd3hKM2gzVlhlY2Vnd01zU2YyVEh0ZFN4OFk1a0ZtWWlZVTRlRG43dHIyM3BfN05mZDF1dFA1UnhGSndDNW9KLWtqX3F6aDJKUFZXWGo3U2xnSkh0NENSbldGZHdoT0JOMGhEb3NSOXpXdmtOSDVDa2FIWlJ2Wk83UVJkRmU4Tl9UdkpPVmxaTFR3dGFqUk80NE5xbXJNZjFqQk8yR1hqd3Z6TDBtczlFd3lSaXZtRmhUNDcyZVo1TUNYdXljYlpuOVBNcjd0UVVTNEpNV0tHcUZuNFRvUS1GVmUyOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ3QTMzV1JPMlVCS3NoV0FWTVJDWDhJd3EyYU5sX25USW9sX1FvalJXOE1Yd3hKM2gzVlhlY2Vnd01zU2YyVEh0ZFN4OFk1a0ZtWWlZVTRlRG43dHIyM3BfN05mZDF1dFA1UnhGSndDNW9KLWtqX3F6aDJKUFZXWGo3U2xnSkh0NENSbldGZHdoT0JOMGhEb3NSOXpXdmtOSDVDa2FIWlJ2Wk83UVJkRmU4Tl9UdkpPVmxaTFR3dGFqUk80NE5xbXJNZjFqQk8yR1hqd3Z6TDBtczlFd3lSaXZtRmhUNDcyZVo1TUNYdXljYlpuOVBNcjd0UVVTNEpNV0tHcUZuNFRvUS1GVmUyOA?oc=5)
-
----
-
-### [¿Te vuelve el TDAH más creativo? - Twist - Ver la emisión completa](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [ARTE.tv](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
-
----
-
-### [Identifican 3 biotipos cerebrales detrás del TDAH y la ansiedad en niños - Quadratín San Luis Potosí](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFZmeEZhM3RqOWxPRmk3UVhIX0dmdmZybjMtLUlKV3Z1TzY2ZS0xTDN3VGZERVZ1Y3RYNjdrQnBvZllaZWpjTV9DcGtOUmI0b1REb1dtV21JbHh6d2haN3NvbGNKQzlZd1RQUTE5MFNDZ09sR05TVW96Ql9WLTUwalFnR3prRGFMLUhIS1FMb2V1VnF6ZDlwMWRoXy1rY2dCMEV5OWF1cXBEeGh3cm5NOHNpYmpZZ0ladk1NcTFtQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Quadratín San Luis Potosí](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFZmeEZhM3RqOWxPRmk3UVhIX0dmdmZybjMtLUlKV3Z1TzY2ZS0xTDN3VGZERVZ1Y3RYNjdrQnBvZllaZWpjTV9DcGtOUmI0b1REb1dtV21JbHh6d2haN3NvbGNKQzlZd1RQUTE5MFNDZ09sR05TVW96Ql9WLTUwalFnR3prRGFMLUhIS1FMb2V1VnF6ZDlwMWRoXy1rY2dCMEV5OWF1cXBEeGh3cm5NOHNpYmpZZ0ladk1NcTFtQQ?oc=5) · [Quadratín Tabasco](https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1FVeUtQTGNpMHRUVmhvS2RtVDZlWlEza0NxZVBucUdiLTFpOWhqLVBBTzZlN1hTaVdfUDFXZFBGVFJHZE9kQUluNXpEZUFRZExaT2Nla2NQYzZVN3JBaEdFbHI4MWszREozVUtmbkNTVE5TbVlhYVRXaVJfNDVVRUtxSDlBRFhCemRQTTB3SmcxQjBKT2pETkxuTmNwaTNmaW5lTVE0cmVfa0NiYjJvR3V3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trabectedin. 1 indicaciones predichas."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Trabectedin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trabectedin?">
-<strong>Trabectedin</strong> tiene actualmente <strong>5 noticias</strong> y 1 indicaciones predichas.
+<strong>Trabectedin</strong> tiene actualmente <strong>6 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Trabectedin con las 
 <p><a href="{{ '/drugs/trabectedin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Descubren en ratones una mutación asociada al cáncer de ovario y la fertilidad](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGg3Ny1oLU1xaWtvWXVXQ2duWHBwTGkyaGY3YnozYmgxSTVHVTc5SVdyZ0h2dEFGZzJlRmhLTWF6ZXVrUUhkMmxWVkVVTnNNVlNwcGtITzRDOGJyajFjTndYbmVXcFZ5anpxNVozVjctaV8wZFhtd0g4aDVBck5vQU1IN1pNclZ2MUdnZ3p4YkExMlI5Q0FsX0JrY2hRcHdieWFZMm9qQmVSbEt4OURCZmNudkc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de ovario</span>
+
+<span class="news-basis">Relación: “cáncer de ovario” → indicación original</span>
+
+Fuente: [SINC](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGg3Ny1oLU1xaWtvWXVXQ2duWHBwTGkyaGY3YnozYmgxSTVHVTc5SVdyZ0h2dEFGZzJlRmhLTWF6ZXVrUUhkMmxWVkVVTnNNVlNwcGtITzRDOGJyajFjTndYbmVXcFZ5anpxNVozVjctaV8wZFhtd0g4aDVBck5vQU1IN1pNclZ2MUdnZ3p4YkExMlI5Q0FsX0JrY2hRcHdieWFZMm9qQmVSbEt4OURCZmNudkc?oc=5)
+
+---
 
 ### [Red regional amplía acceso a pruebas genómicas para cáncer de ovario - Lab Medica en Español](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOREp0VXVmQzUtWUhlNHlVV1prT2ZZRWt3Y2dlcjhmRTJTS09MYlk4cTdLVlpURjY1MThfRDY1TTZjOGFHYS1fRlYzRHlkRDlnazZjZkdKVV92STN4b2ttQlZJWC1XYnViaTc0ZkxJSmNwazFnOHNYNmgyVGpBbkNnSzlYakhSZGtOSkxLTzdIU3RKQ3FQNHRxbTV1emZCT3lPWlFheWZ3MnFNRXF0RnZTb1J5NXlOc3hnMU0wZndJd2Q5MmZGWlF1RU9XcFZLblU5aHdVdm5R0gHfAUFVX3lxTFBNUmRTZVROYkUzSjNQTW0tTm1BdGg4bU9yaHlkTzQ1U0ZFTEtSc1JPOWM1NlJpVTkzZFVQLUN6VlNrSS1sMC10NUN0enl4VTRmb05TeWxQZWJCeEZ3UTlEUnl5ZGcwU0w5bWxmRDNpQ0tQdGRGVVROWUNZanRRRklnZWxoWTFxOE5SVU5vQ0hRblVtcDFES2lTamZLREZSenl0TEExeGlpMTIyeWM3WXdOaFdtQVdpLVEtRzZXZFM0b2ZHV3dzdGk1MGF2LWZJUzhJa1NqejZ4NTdxRkJGLVU?oc=5)
 

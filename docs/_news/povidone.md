@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Povidone. 1 indicaciones predichas."
 permalink: /news/povidone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Povidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Povidone?">
-<strong>Povidone</strong> tiene actualmente <strong>18 noticias</strong> y 1 indicaciones predichas.
+<strong>Povidone</strong> tiene actualmente <strong>19 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Povidone con las úl
 <p><a href="{{ '/drugs/povidone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
 
 ### [Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5)
 
@@ -52,6 +52,16 @@ Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG
 <span class="news-basis">Relación: “ojo seco” → indicación original</span>
 
 Fuente: [Cadena Politica](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQTdfbE5oNnI4bDJRUXBTVm9MdV9MY3dfd3BvdTdSM0plemVGcVV3aXJvQ2JLSlNsVVdLLUN2ZzhKNXd4NnV5alAtVkVjcFlZeFBPRlRDTFRGSENJZ3o1YmpCSWg1TzNTbURHdVlCZE16Q0pWWHFibGNKSjkydXpfZVl5QlE0SUFLRkpKV2ZZUQ?oc=5)
+
+---
+
+### [Ojo seco en vacaciones: cómo prevenir las molestias durante los viajes y el verano - Primera Edición](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vWWtvdjEyUDUtaFZQTlVHY0ZKbzZYOEhEWGV0YV8wX1RhOFhER3dKeXpTbnU2dVV2enVHM2gzbEZMSGZVWlI5M21kR09lSmRoT1V6T2ZDUU92dkR1ZFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ojo seco</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación original</span>
+
+Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vWWtvdjEyUDUtaFZQTlVHY0ZKbzZYOEhEWGV0YV8wX1RhOFhER3dKeXpTbnU2dVV2enVHM2gzbEZMSGZVWlI5M21kR09lSmRoT1V6T2ZDUU92dkR1ZFE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bosentan. 8 indicaciones predichas."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bosentan?">
-<strong>Bosentan</strong> tiene actualmente <strong>48 noticias</strong> y 8 indicaciones predichas.
+<strong>Bosentan</strong> tiene actualmente <strong>50 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,107 @@ Esta página combina las indicaciones predichas por IA para Bosentan con las úl
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (50)
+
+### [Dark Cómics, Gota a Gota y Domínguez ganan el Concurso de Escaparates Navideños de Guadalajara - Nueva Alcarria.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlJsbklhanBTZXpFdnBLMFYyM3J2eVVuRFpiSEU0eGFpZmVEQlB0aHAyNTNSRG1KSUlYejE5ZWxrQjJneG9fSk1Lc0ZSbnpGdzhhbWRJaVZsVFlucUZqZ3A1SmJtVzM3LU5LMi1oUGI1OWlmcU9IVmpnb0hVOWpjWGc3S21JVFlfWl9iNzBZM3VDU2U5TDVQdVUwZ0RnSk9ERmJfaTBsMlFoeVBndDRQVVJkaGVLQk5pUm8yeWZHck9vaVpPYmg0eA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Nueva Alcarria.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlJsbklhanBTZXpFdnBLMFYyM3J2eVVuRFpiSEU0eGFpZmVEQlB0aHAyNTNSRG1KSUlYejE5ZWxrQjJneG9fSk1Lc0ZSbnpGdzhhbWRJaVZsVFlucUZqZ3A1SmJtVzM3LU5LMi1oUGI1OWlmcU9IVmpnb0hVOWpjWGc3S21JVFlfWl9iNzBZM3VDU2U5TDVQdVUwZ0RnSk9ERmJfaTBsMlFoeVBndDRQVVJkaGVLQk5pUm8yeWZHck9vaVpPYmg0eA?oc=5)
+
+---
+
+### [Galán le cierra la llave al gota a gota: comerciantes recibirán bienes gratis pa'l negocio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDFDSlBWb0RiNFNFcmU0RV9TTWxpMjd0ejRpc0ZEWkVnV3hRLXlPMElYZEt4VkpEY0tMNThtN0oyYjRPaWdoT2pDOTh1c0dmVWVaQ2NJa2RHWVZoeHUxcUJkVXdjT2c3UlpnbGRIYldqOWxIUVJFYXVEZldDelpEZTA3YXg4QkJjeG1VR3dKTzc4LW93cnRxNTZYQ1JjaG50R0YwSlZWRThheV9M0gGsAUFVX3lxTE9rTTBNZUQyWGRCYkhEaGFJbVpiZ0hWaVVjQl85bzZ2aWFreHNNbFkxR09HX3ZmVHlMeXZ0NlZINDJ4NHRBQmpwc2JiN1BtUkNrSDBUVV8wUzBSUFF1eEI3Uk5BU0V1Q3lSTDdEc2NjeV9PWURvMWZJX1lnSmMwbG5lMm1qT05udmRNUkZWWUtEUnUyNDYyR1BrSG5zNERjN1Brdm1PTDlINGFEa0E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Alerta](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDFDSlBWb0RiNFNFcmU0RV9TTWxpMjd0ejRpc0ZEWkVnV3hRLXlPMElYZEt4VkpEY0tMNThtN0oyYjRPaWdoT2pDOTh1c0dmVWVaQ2NJa2RHWVZoeHUxcUJkVXdjT2c3UlpnbGRIYldqOWxIUVJFYXVEZldDelpEZTA3YXg4QkJjeG1VR3dKTzc4LW93cnRxNTZYQ1JjaG50R0YwSlZWRThheV9M0gGsAUFVX3lxTE9rTTBNZUQyWGRCYkhEaGFJbVpiZ0hWaVVjQl85bzZ2aWFreHNNbFkxR09HX3ZmVHlMeXZ0NlZINDJ4NHRBQmpwc2JiN1BtUkNrSDBUVV8wUzBSUFF1eEI3Uk5BU0V1Q3lSTDdEc2NjeV9PWURvMWZJX1lnSmMwbG5lMm1qT05udmRNUkZWWUtEUnUyNDYyR1BrSG5zNERjN1Brdm1PTDlINGFEa0E?oc=5)
+
+---
+
+### [Una gota de sangre que protege el futuro: U. de Chile y Ministerio de Salud renuevan su alianza en la Pesquisa Neonatal Ampliada - Instituto de Nutrición y Tecnología de los Alimentos](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEtiTW1DMXBOanRSX1pKVVJZX1pPdDd1dzVyWVZRME5CLTV4ei1zdjYzV1FkR0J2YVBKd1huMV9QR2RRbGxULVpFV1ZkdkZzOXRrcmtVZUE1STJWTGU0VjNuQjRRWnNQV0NXalYwQTVtTzZURDdqNkxYeUhwMXJWUHVaQ3Rjajl1UzRxamRDLUp0dUdzZHhRR0d6Qm9WVWhqSVpBWFNoUS14aFIw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Instituto de Nutrición y Tecnología de los Alimentos](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEtiTW1DMXBOanRSX1pKVVJZX1pPdDd1dzVyWVZRME5CLTV4ei1zdjYzV1FkR0J2YVBKd1huMV9QR2RRbGxULVpFV1ZkdkZzOXRrcmtVZUE1STJWTGU0VjNuQjRRWnNQV0NXalYwQTVtTzZURDdqNkxYeUhwMXJWUHVaQ3Rjajl1UzRxamRDLUp0dUdzZHhRR0d6Qm9WVWhqSVpBWFNoUS14aFIw?oc=5)
+
+---
+
+### [¡Secuestraban a cobradores del ‘gota a gota’! Detenido revela quién le daba órdenes y cuál era su misión](https://news.google.com/rss/articles/CBMipAJBVV95cUxOZ0pFMWZYc1FOV3JSd0oyTXVjalRZZmkxRU9jeHRiZmt2NGxUQXR2SGNxY2QwN0dfaHl1dGFlQjNmeUdFR0RrSHRBYmhBUl9yczhidVR5S1M4RS1QYnRLc2lkaFQ4SlA4TTJOTUl4aHV6NS1PbUZrQTh5anc3eDE3YmFpbHNuek1wOFJESkM2cVFENHZxZzFfeC1WYy1qaDRvdjE0bXRERkR5ZjgybDhrc2pJSWJTOWo2MjRJQ3dkYjFfOUQ5T2dweXFHQmwtMWRnZExQbXVpQ2dKMjhuZld1ZmhRSzZxY3BzNzlVa1doMXBhX0wxVjhpTGFYQzQzMThVbC1BczlKWmFpbS1DbV9Ld1lwNklvZFVTQmVjRi03YkN6V2pt0gG4AkFVX3lxTE5BSVRybjVLNnlsaWFrVXpYMm41aHRkQ2Ria1VoODk2OGxKRDV1dTZELVRyczIzM18xMWZ5N3NOV0MxOXFKRkxxRG10Q1QxZzk0RFUxTFhwZTBlZDdrRHBqMjdObVE0WUZGY1E5UjQ2VnJGbUdpOWxRaGlKc3Q1V3V5RXVGazlSdzNfYy04NmtRNmc2NVNheFBlSUQwS3g2OHFiVUZ4OV9ZaDdvTVg0TzV0UG0xbkluSkg2cVQ3VDV3THB4OWJScEFYTTBIM0hnTUpCQTlxeGRLVjh1V2QzejlHRzNjY3RZUnFBR0UzUEQ0V3pFOEhSWXlHdUc2VXM0ZWtpWXhsT2FwMzJzeDVuMVlDbTFLM09pNFNxYi1WYUJsTm9TV0xWTFQ4VXE3RUtKTS1HQzJ1aHJkbQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Trome.com](https://news.google.com/rss/articles/CBMipAJBVV95cUxOZ0pFMWZYc1FOV3JSd0oyTXVjalRZZmkxRU9jeHRiZmt2NGxUQXR2SGNxY2QwN0dfaHl1dGFlQjNmeUdFR0RrSHRBYmhBUl9yczhidVR5S1M4RS1QYnRLc2lkaFQ4SlA4TTJOTUl4aHV6NS1PbUZrQTh5anc3eDE3YmFpbHNuek1wOFJESkM2cVFENHZxZzFfeC1WYy1qaDRvdjE0bXRERkR5ZjgybDhrc2pJSWJTOWo2MjRJQ3dkYjFfOUQ5T2dweXFHQmwtMWRnZExQbXVpQ2dKMjhuZld1ZmhRSzZxY3BzNzlVa1doMXBhX0wxVjhpTGFYQzQzMThVbC1BczlKWmFpbS1DbV9Ld1lwNklvZFVTQmVjRi03YkN6V2pt0gG4AkFVX3lxTE5BSVRybjVLNnlsaWFrVXpYMm41aHRkQ2Ria1VoODk2OGxKRDV1dTZELVRyczIzM18xMWZ5N3NOV0MxOXFKRkxxRG10Q1QxZzk0RFUxTFhwZTBlZDdrRHBqMjdObVE0WUZGY1E5UjQ2VnJGbUdpOWxRaGlKc3Q1V3V5RXVGazlSdzNfYy04NmtRNmc2NVNheFBlSUQwS3g2OHFiVUZ4OV9ZaDdvTVg0TzV0UG0xbkluSkg2cVQ3VDV3THB4OWJScEFYTTBIM0hnTUpCQTlxeGRLVjh1V2QzejlHRzNjY3RZUnFBR0UzUEQ0V3pFOEhSWXlHdUc2VXM0ZWtpWXhsT2FwMzJzeDVuMVlDbTFLM09pNFNxYi1WYUJsTm9TV0xWTFQ4VXE3RUtKTS1HQzJ1aHJkbQ?oc=5)
+
+---
+
+### [Atacaron a bala a un cobrador ‘gota a gota’ en la calle 25 de Ibagué - Emisora Ondas de Ibagué](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0ZXOF9va09YVnVGdUdYZ3VzTTdxQ0g1YWwtdG1iQjQ2TWcyNHZpZ0RLTjBXN3FqZlJ4M3oxbU4yNHo3YzFMVnE0TFMzbTBwS1ZWOUVDUnBKc0oxRTRRVVVPckJpZ1ZNNHh4TnVLY0dUTk5tZHk5WmxiTTdKVS1CVlhfUjd1dmFUUW9RN3lMU3FYRldqbnd3QnE0dVRxZ2wwSTZIVkk0bWtEaWQ1b3l4UTFXcXJqUUJsT2xv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Emisora Ondas de Ibagué](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0ZXOF9va09YVnVGdUdYZ3VzTTdxQ0g1YWwtdG1iQjQ2TWcyNHZpZ0RLTjBXN3FqZlJ4M3oxbU4yNHo3YzFMVnE0TFMzbTBwS1ZWOUVDUnBKc0oxRTRRVVVPckJpZ1ZNNHh4TnVLY0dUTk5tZHk5WmxiTTdKVS1CVlhfUjd1dmFUUW9RN3lMU3FYRldqbnd3QnE0dVRxZ2wwSTZIVkk0bWtEaWQ1b3l4UTFXcXJqUUJsT2xv?oc=5)
+
+---
+
+### [Se conoce la identidad del gota – gota baleado en las últimas horas en Ibagué - El Irreverente](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0xMXzFsaE56SVpYbUhHYy1KMS1temhGemhXRWdyMWVvb1lwUGJfdmpkQW1DYk1pV0ZvRFBwUVJJb3lrVEIyc0FXNFdXRkpqWWdueG90YmoyYTRiN2czM2RsaEgtX1h4SWhuekJjTUp1enNBa2oxTFN4UF9kcTdxS1JodzVGVFdrN3ZBbU1XQkRYcll3MllTV0xEcHZnTDV2VEFZeWJjV0ZDQWct?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [El Irreverente](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0xMXzFsaE56SVpYbUhHYy1KMS1temhGemhXRWdyMWVvb1lwUGJfdmpkQW1DYk1pV0ZvRFBwUVJJb3lrVEIyc0FXNFdXRkpqWWdueG90YmoyYTRiN2czM2RsaEgtX1h4SWhuekJjTUp1enNBa2oxTFN4UF9kcTdxS1JodzVGVFdrN3ZBbU1XQkRYcll3MllTV0xEcHZnTDV2VEFZeWJjV0ZDQWct?oc=5)
+
+---
+
+### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+---
+
+### [Sanidad anuncia más de 5 semanas de desabastecimiento para un tratamiento común de la hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU1JuMXVybHREVDZyc2NWRnRmZEhJYXV1TTJiMWloeWNRX1FSWk9sc1MtcWM2aUlxVE40QUtCcXZiT05CY2FKNXcwNjg0SUR0QmNueW1ZQUNSNm9leU5Dal9LWkExeEdrdmhQbWlldS11dERCRGFuRmRJaVNQUmF2VnlTcDVBNERLczBtYjN0TGljVjJ6TkltMDIwc21odk5oSkVWbVhBaHd3SGdTZ3FFalZJOWh0RUpvUXBlZ0drT1ZrT0RRR05Nc2lFb2ZQVVh3ZmFBSUxxWkJNX2VfXzRhOURBc1VnNTFIemJtU1k0cXNoRVBJX2h5SHc4Q2xZOFBuVm5fVjFlUHXSAY4CQVVfeXFMTWhydjhCcDByLVNGOXpzZWV6bjU5azRETFFUTmZ4VGZkNzhVTE5DdEMwbHBKMnlCbWRINnlfSjJwMFI5SU9NRWs3NmxGSmtCM29KajJISDRydzIwZ1RSLVpSMkVpVWtSRm5RcHdzR05lclhrc2FXVFprak4wOGFnNWROcDhUWE8yT281OGRSNUlYQzBVSk9xR193Rm1teDdZMzRiREsxNi0tSmp4cUQxbl95aVdaS0FXU1lJYkkwcjN0bTZWTExSN2Jnd29GcGRJRXJRVjByQVV6ajJZdzNZVlhhd18tNUREblZxS1F0YVBtMG43LVl2WFFjNE9YbEo3OV9Hb2pNamhmTmJwY2FR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU1JuMXVybHREVDZyc2NWRnRmZEhJYXV1TTJiMWloeWNRX1FSWk9sc1MtcWM2aUlxVE40QUtCcXZiT05CY2FKNXcwNjg0SUR0QmNueW1ZQUNSNm9leU5Dal9LWkExeEdrdmhQbWlldS11dERCRGFuRmRJaVNQUmF2VnlTcDVBNERLczBtYjN0TGljVjJ6TkltMDIwc21odk5oSkVWbVhBaHd3SGdTZ3FFalZJOWh0RUpvUXBlZ0drT1ZrT0RRR05Nc2lFb2ZQVVh3ZmFBSUxxWkJNX2VfXzRhOURBc1VnNTFIemJtU1k0cXNoRVBJX2h5SHc4Q2xZOFBuVm5fVjFlUHXSAY4CQVVfeXFMTWhydjhCcDByLVNGOXpzZWV6bjU5azRETFFUTmZ4VGZkNzhVTE5DdEMwbHBKMnlCbWRINnlfSjJwMFI5SU9NRWs3NmxGSmtCM29KajJISDRydzIwZ1RSLVpSMkVpVWtSRm5RcHdzR05lclhrc2FXVFprak4wOGFnNWROcDhUWE8yT281OGRSNUlYQzBVSk9xR193Rm1teDdZMzRiREsxNi0tSmp4cUQxbl95aVdaS0FXU1lJYkkwcjN0bTZWTExSN2Jnd29GcGRJRXJRVjByQVV6ajJZdzNZVlhhd18tNUREblZxS1F0YVBtMG43LVl2WFFjNE9YbEo3OV9Hb2pNamhmTmJwY2FR?oc=5)
+
+---
+
+### [Hipertensión pulmonar: las proteínas que avisan del riesgo](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+---
+
+### [Condenan a 6 años de pena privativa investigado por cobro “gota a gota" en Chimbote - Chimbote en Línea](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRDlUeVQ2M2FNeUZ2T2NZcFJNNFB0X1dPcUstRW9qeEpWekptbGJUem1ZZzQ1OUZlNDFOdlM2ajdaeG9mZUQxSEdGNk5BUElaUFhiT2x5UWZMX3VPdmVYaC04b0cwek8zUU1ETVhxYkRKdFh1VGZ5d3NBbTR3Nnp6dVJJYUlKNXRON0YxSnlQZjRYbGVuVEI5QUdGVktKOXZTWVdMakRrcTh3ZHB2ZDh6alNsNlQ2SHY5cGdqeGV2UnJuMjZwaTFSVUxObEJENXVQZVZYZ2hiRUhpQVVLSGx4MA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Chimbote en Línea](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRDlUeVQ2M2FNeUZ2T2NZcFJNNFB0X1dPcUstRW9qeEpWekptbGJUem1ZZzQ1OUZlNDFOdlM2ajdaeG9mZUQxSEdGNk5BUElaUFhiT2x5UWZMX3VPdmVYaC04b0cwek8zUU1ETVhxYkRKdFh1VGZ5d3NBbTR3Nnp6dVJJYUlKNXRON0YxSnlQZjRYbGVuVEI5QUdGVktKOXZTWVdMakRrcTh3ZHB2ZDh6alNsNlQ2SHY5cGdqeGV2UnJuMjZwaTFSVUxObEJENXVQZVZYZ2hiRUhpQVVLSGx4MA?oc=5)
+
+---
 
 ### [Sanidad confirma problemas de suministro de 35 medicamentos para el asma, la hipertensión y otras enfermedades: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPSnJBOG1GbXhRcjAtVTJHcV80d3l1eG9MWENDYVhlZUdDLW5DRlI4Rm1JYmVlaldJbU1NZXJHUndLRjJyX3kteEhTdzF1ekdCWkdWczRER3FOaHJwajhXQkdLSzBHY1l5Qks2ajJpZXoyR2NKRjRqZm15WVYyclJYSXNEeHl5dkFON2Q3NmZhekZkT1liSi1ta2dndjhidFpncXYtb0dwcnJPSmkxdnhDZVJIcUhmUVlQNTFEUnVkVjdDNUY4M2oxT2NSMVNqMGpVdklyOFFIaVN5RDQ4MlpSNjhwT0szTGRiZmktVGNBeld4bDQzdUwxVnN1aTF4Y0Y4VTducw?oc=5)
 
@@ -439,86 +539,6 @@ Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREpw
 <span class="news-basis">Relación: “hipertensión” → indicación original; “hipertensión arterial pulmonar” → indicación original</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
-
----
-
-### [La hipertensión arterial en el embarazo es una alerta temprana de enfermedad cardiovascular - Diario Extra](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGJHODNPNW5pVlV2TmxacHRDMkdfWDdZTWhOOXNCM0JwaGFxVkZlcUZaVE5NLTYyV05aUHljZGpjMjRJQjBOTmxGX2t2RTljYU1EOHBkYTBsaFJzR0xsVW51eGIyOTdVanVxenlpSUVzS3d4ckIzVTk4MmZJZGNoMU9ybWlQR3pOYUZjQk5BMjBXU0FaNVRsTU14VVM2QzJXUTMyeHFkcS1mSHZxMGpDY3BqSjNqaDU3X1kwbjdDTEdHTkNLMy1R0gHHAUFVX3lxTFB4Ykc4M081bmlWVXZObFpwdEMyR19YN1lNaE45c0IzQnBoYXFWRmVxRlpUTk0tNjJXTlpQeWNkamMyNElCME5ObEZfa3ZFOWNhTUQ4cGRhMGxoUnNHTGxVbnV4YjI5N1VqdXF6eWlJRXNLd3hyQjNVOTgyZklkY2gxT3JtaVBHek5hRmNCTkEyMFdTQVo1VGxNTXhVUzZDMldRMzJ4cWRxLWZIdnEwakNjcGpKM2poNTdfWTBuN0NMR0dOQ0szLVE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Diario Extra](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGJHODNPNW5pVlV2TmxacHRDMkdfWDdZTWhOOXNCM0JwaGFxVkZlcUZaVE5NLTYyV05aUHljZGpjMjRJQjBOTmxGX2t2RTljYU1EOHBkYTBsaFJzR0xsVW51eGIyOTdVanVxenlpSUVzS3d4ckIzVTk4MmZJZGNoMU9ybWlQR3pOYUZjQk5BMjBXU0FaNVRsTU14VVM2QzJXUTMyeHFkcS1mSHZxMGpDY3BqSjNqaDU3X1kwbjdDTEdHTkNLMy1R0gHHAUFVX3lxTFB4Ykc4M081bmlWVXZObFpwdEMyR19YN1lNaE45c0IzQnBoYXFWRmVxRlpUTk0tNjJXTlpQeWNkamMyNElCME5ObEZfa3ZFOWNhTUQ4cGRhMGxoUnNHTGxVbnV4YjI5N1VqdXF6eWlJRXNLd3hyQjNVOTgyZklkY2gxT3JtaVBHek5hRmNCTkEyMFdTQVo1VGxNTXhVUzZDMldRMzJ4cWRxLWZIdnEwakNjcGpKM2poNTdfWTBuN0NMR0dOQ0szLVE?oc=5)
-
----
-
-### [La hipertensión arterial en el embarazo: una alerta temprana de enfermedad cardiovascular](https://news.google.com/rss/articles/CBMi-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYtIB-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYtIB-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYg?oc=5)
-
----
-
-### [Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Sotatercept</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original; “hipertensión arterial pulmonar” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
-
----
-
-### [Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original; “hipertensión arterial pulmonar” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
-
----
-
-### [Hipertensión resistente: qué cuarto fármaco baja más la presión arterial según un metaanálisis en red](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
-
----
-
-### [La hipertensión arterial en el embarazo: una alerta temprana de enfermedad cardiovascular](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmNjWmZXWkVRbUp5bm1MRUR2Z0tJOHVqX1BySUh6Q0l0Qk5Pc2pPdFdsVGxEc1FNS19DbmFCT09LQTVaTjFZczZPdm8zdlp4NmhtR2hZbVNfSnlmUkxCTGphdmZCRjFkeERITWlmczU2RHR6YlNYbDBtNEtuTWpodWFkczNXSnAzcHNDd1V3aTZEQVpoXzdwWERmbW9sUmItN3o4VGQ0ZDVZSW9HZ2ZWUUlWSks4enVCSlNjV2xXdEZpM1pIdWRQcWFaTkYzaWttYW9LX3pUYzbSAfMBQVVfeXFMT0RNeU1sMmtkaUdvZ01CZnZUSHVEX2laeGRZS2tGcFdXQW1oZFFCYVY0NW93RmNTS1c1QUVodjdIZkNCN2hFWXdQZ1kzc3RHOWhoU19EbkJpMWxBLW5STkIyREszOEg2RU1DY29kMzQ0dHlWcE1PRjAzdHlhbXZTdHZpTS1fcWxSTm5qMnRsOFZ3bmh6SElheTA2eU12R2NYQUJHYVBQODhKTzY4TDRCZTVRdmJVR3BMa2hxaHlNQWdvTXNoYWpNT0I1bUJ0Q2d6SDB5SkJwV0FtSzdDNF9UME9xYlM3aWpXWnkyV1ViVmw3T29F?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmNjWmZXWkVRbUp5bm1MRUR2Z0tJOHVqX1BySUh6Q0l0Qk5Pc2pPdFdsVGxEc1FNS19DbmFCT09LQTVaTjFZczZPdm8zdlp4NmhtR2hZbVNfSnlmUkxCTGphdmZCRjFkeERITWlmczU2RHR6YlNYbDBtNEtuTWpodWFkczNXSnAzcHNDd1V3aTZEQVpoXzdwWERmbW9sUmItN3o4VGQ0ZDVZSW9HZ2ZWUUlWSks4enVCSlNjV2xXdEZpM1pIdWRQcWFaTkYzaWttYW9LX3pUYzbSAfMBQVVfeXFMT0RNeU1sMmtkaUdvZ01CZnZUSHVEX2laeGRZS2tGcFdXQW1oZFFCYVY0NW93RmNTS1c1QUVodjdIZkNCN2hFWXdQZ1kzc3RHOWhoU19EbkJpMWxBLW5STkIyREszOEg2RU1DY29kMzQ0dHlWcE1PRjAzdHlhbXZTdHZpTS1fcWxSTm5qMnRsOFZ3bmh6SElheTA2eU12R2NYQUJHYVBQODhKTzY4TDRCZTVRdmJVR3BMa2hxaHlNQWdvTXNoYWpNT0I1bUJ0Q2d6SDB5SkJwV0FtSzdDNF9UME9xYlM3aWpXWnkyV1ViVmw3T29F?oc=5)
-
----
-
-### [Sanidad alerta de problemas de suministro de medicamentos para el párkinson, la depresión y la hipertensión - El Digital de Albacete](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDVOalF6WmlVeUZUQ3dTQXppQ29HSGhiSU85Q1VYMF9keVp1QWEzaWpEVHdONG9vMGx1QWlDUlF0Zm9uMFNDdGF2Z2JYeVlvdWxtb3NVS1VIeHlMbUJxWUFFYjg0cVI2allXQ2NBaWRmTjdZSkh2WEZIWm1QM3E5WFcwNEpuSzVnNHRqb0szS0xfMnoyOEJvbWlGcTl6bXZJT2xpaVdMY1huUlFNcDhCR0prTi1fVFBGYkNvVDhhZnZYTGVoR245bjBSNDBreTlhOW1JRE5PM01VbnNOaFdzV1ZVLWNDVHYxZHc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDVOalF6WmlVeUZUQ3dTQXppQ29HSGhiSU85Q1VYMF9keVp1QWEzaWpEVHdONG9vMGx1QWlDUlF0Zm9uMFNDdGF2Z2JYeVlvdWxtb3NVS1VIeHlMbUJxWUFFYjg0cVI2allXQ2NBaWRmTjdZSkh2WEZIWm1QM3E5WFcwNEpuSzVnNHRqb0szS0xfMnoyOEJvbWlGcTl6bXZJT2xpaVdMY1huUlFNcDhCR0prTi1fVFBGYkNvVDhhZnZYTGVoR245bjBSNDBreTlhOW1JRE5PM01VbnNOaFdzV1ZVLWNDVHYxZHc?oc=5)
-
----
-
-### [Viviendo con hipertricosis, el "síndrome de hombre lobo" que afecta a una sola familia mexicana](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Hipertricosis</span>
-
-<span class="news-basis">Relación: “Hipertricosis” → indicación predicha «Hipertricosis (hypertrichosis (disease))» (L5)</span>
-
-Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
 
 ---
 

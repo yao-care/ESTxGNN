@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobazam. 10 indicaciones predichas."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobazam?">
-<strong>Clobazam</strong> tiene actualmente <strong>13 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobazam</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Clobazam con las úl
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (17)
+
+### [Síndrome de piernas inquietas: Las personas se sienten agotadas, pero sus piernas aún quieren "correr" incluso cuando necesitan descansar.](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3VKVzJ5SnNNSDdwSHlBTGVTOXotb2hhSFBJT1pCX2dxcVpmZWpILUx5NnBrQkU1RUt3YUNEVlgyMFZpSGVXMHp5cVNiTUJLNXVZSDJYa2RNRzBERTU1czBsRW00WDJ4TVpzd3UtOS12MHpKUVBVZFpmc0ptd2NNWS1RanRwbi1JSzZJS3ZsSkFIMEVnVVRrMWV4RXJsaHNTX0tVMmh1aHlSSW10NWFsQTNxWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3VKVzJ5SnNNSDdwSHlBTGVTOXotb2hhSFBJT1pCX2dxcVpmZWpILUx5NnBrQkU1RUt3YUNEVlgyMFZpSGVXMHp5cVNiTUJLNXVZSDJYa2RNRzBERTU1czBsRW00WDJ4TVpzd3UtOS12MHpKUVBVZFpmc0ptd2NNWS1RanRwbi1JSzZJS3ZsSkFIMEVnVVRrMWV4RXJsaHNTX0tVMmh1aHlSSW10NWFsQTNxWQ?oc=5)
+
+---
+
+### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «Síndrome de epilepsia relacionada con infección febril (FIRES) (febrile infection-related epilepsy syndrome)» (L4)</span>
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5)
+
+---
+
+### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnpJRWQ5NWxZZTJOcGx2MDRzYVdvOS1zVDBKVmREYWdTVE12b0hlRHBKRkFXb0pQa0lMRHdXYU9OSU5nOGgtSzFUbGlnX2pXUEJrV21qMDRFWlkxQ3Qtbm5HdUxTb3ZMWDVlVEFmQlN3bjZYRXQwbDVHaHk0OHdUTnJHdGtrWHZrWWdFR09zSkNPTXZMSjQ4dDVIM2tGNFY5NVNGdW1QZWZHOWZTazE4ZS1oZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «Síndrome de epilepsia relacionada con infección febril (FIRES) (febrile infection-related epilepsy syndrome)» (L4)</span>
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnpJRWQ5NWxZZTJOcGx2MDRzYVdvOS1zVDBKVmREYWdTVE12b0hlRHBKRkFXb0pQa0lMRHdXYU9OSU5nOGgtSzFUbGlnX2pXUEJrV21qMDRFWlkxQ3Qtbm5HdUxTb3ZMWDVlVEFmQlN3bjZYRXQwbDVHaHk0OHdUTnJHdGtrWHZrWWdFR09zSkNPTXZMSjQ4dDVIM2tGNFY5NVNGdW1QZWZHOWZTazE4ZS1oZw?oc=5)
+
+---
+
+### [World Liberty CEO Fires Back At Justin Sun, Defends USD1 Backing Amid Stablecoin Feud: 'You Are a Serial Liar'](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeDZEd0o1ZHpmQVNKT0N3TlhMaVhtcVBDVlZuaDdOV2dWVVdGRVpzUFB3T2JHUVFmYTd2MXNCWnhlMmRPWWh2ZE1VWFMwLXNWdFdXUXlZYXduYlpNQS03V0g3V2dwaDBLSTJPUklsTGdFdUEwVVBSSFZPYUFIekxzOUtlSXliUDhnTjAzODZnNC1lT0Y2MmZDSXRLelA0dHBRYWdyY3BPS1p5WlYwRUx4MExZMkhtaEFrczVGb01HOWlhN2l5bVZacDFoanhveGdtbEpmNFFYaERGcHBXX29ITkJGak9OVkRLM1FZZjBSTWVtOFhYOTZDakh3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «Síndrome de epilepsia relacionada con infección febril (FIRES) (febrile infection-related epilepsy syndrome)» (L4)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeDZEd0o1ZHpmQVNKT0N3TlhMaVhtcVBDVlZuaDdOV2dWVVdGRVpzUFB3T2JHUVFmYTd2MXNCWnhlMmRPWWh2ZE1VWFMwLXNWdFdXUXlZYXduYlpNQS03V0g3V2dwaDBLSTJPUklsTGdFdUEwVVBSSFZPYUFIekxzOUtlSXliUDhnTjAzODZnNC1lT0Y2MmZDSXRLelA0dHBRYWdyY3BPS1p5WlYwRUx4MExZMkhtaEFrczVGb01HOWlhN2l5bVZacDFoanhveGdtbEpmNFFYaERGcHBXX29ITkJGak9OVkRLM1FZZjBSTWVtOFhYOTZDakh3?oc=5)
+
+---
 
 ### [‘Maybe he would play more’ – José Mourinho fires back at agent of Real Madrid star - Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjlxb3hXYlRZYmdNbHhNS2FCQ2szYnBaTlNFYXZwcTQzVzFEcnIzZ3Vvcm9CQXRrdjR0NGJIM25NVGJyX2lWZU50dmV1SkVIY2dJSzBZV1pfbDVFSkRIYm5MNFJoTGdpYmZqR18ydnd2U01DSE1mUTN4TlN0ck5wV2hpWnpsU2p3M2Fhbg?oc=5)
 

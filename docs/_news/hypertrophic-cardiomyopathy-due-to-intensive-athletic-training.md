@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre corazón de atleta (hypertrophic cardiomyopathy due to intensive athletic training). 1 noticias, 2 medicamentos relacionados."
 permalink: /news/hypertrophic-cardiomyopathy-due-to-intensive-athletic-training/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre corazón de atleta (hypertrophic cardiomyopathy due to intensive athletic training)
@@ -37,7 +37,7 @@ Esta página reúne las últimas noticias de salud sobre «corazón de atleta» 
 
 2026-12-22
 
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRFJFTVlJdThSTkFra01zZnd5OUo3Qk54MFpLczlkQko5b2padFBTektCc1Rqay0yLURlR09SV0tSREhjZUNzTUN2WFBDWW14UjI3cWdRSnpCOGZuc2F0S0lPYThFRkpnSjZZOUgyTl9sQkJ1LXNvVEctX1pBUDVOcEhnUFJqb19nVkNSSWtyNnFFTTNRYloxaTBJN0pXU09zRW14S2k1RS1GU2F0QWVCYlhRaXp3X1VUTThtSnR2RnVlX0lm?oc=5)
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRFJFTVlJdThSTkFra01zZnd5OUo3Qk54MFpLczlkQko5b2padFBTektCc1Rqay0yLURlR09SV0tSREhjZUNzTUN2WFBDWW14UjI3cWdRSnpCOGZuc2F0S0lPYThFRkpnSjZZOUgyTl9sQkJ1LXNvVEctX1pBUDVOcEhnUFJqb19nVkNSSWtyNnFFTTNRYloxaTBJN0pXU09zRW14S2k1RS1GU2F0QWVCYlhRaXp3X1VUTThtSnR2RnVlX0lm?oc=5) · [CardioTeca](https://news.google.com/rss/articles/CBMixAFBVV95cUxNS2YxNW9UOHhva0R6ZGpDdnlvbDRmdkhrSjZsa3hxN0lGOFdhdEg5TzdURHVjcm5jUDczU0k4Q2hlLVNxdC10VmdkNTB1ZExXZFQ0VENkSnpPZi0tNWV2eDlsVzRvd3VIX2FUYmtWRTNrdWdGczluM1BLc3QxZ1hJYUJFVm1NSTk0MlVDbGlwbG41dS02NlJDZE5nT3RSUEoyR2tEWnZFTnNXRS1vU3BRa2d6R3A3emFtcGN4QWczWjdBcEpU?oc=5)
 
 ---
 

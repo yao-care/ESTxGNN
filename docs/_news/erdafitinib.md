@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Erdafitinib. 6 indicaciones predichas."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Erdafitinib?">
-<strong>Erdafitinib</strong> tiene actualmente <strong>4 noticias</strong> y 6 indicaciones predichas.
+<strong>Erdafitinib</strong> tiene actualmente <strong>7 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ Esta página combina las indicaciones predichas por IA para Erdafitinib con las 
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (7)
+
+### [El Campo de Fútbol Municipal Las Veredillas acoge este sábado, 26 de diciembre, un partido a beneficio de los enfermos de Esclerosis Lateral Amiotrófica (ELA) - Ayuntamiento de Torrejon](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbloyWVpBSEtRNHZmZWlGbDNTeXJTUlMzVUJpQjV1d3g4TC10Vjg2YnBDcWNYTXlvYUxaM0I0MVRicEJ5MjNTaksyVFR1RnZpbnE1VHp1VzBtTmlMZ1lrS0lGSnBqSFFzUU81LUE3Y21ocUtNMU15VFlhQlR6aG9LeUJkLTJxcm1KUXNTYmh2Zkw5VHBFdlYyYUp2VGlFazFHSEdmUmtaQmdyVHAydnhqbWpfMEgtVmNnSlZV?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Esclerosis lateral amiotrófica</span>
+
+<span class="news-basis">Relación: “Esclerosis lateral amiotrófica” → indicación predicha «Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis)» (L5)</span>
+
+Fuente: [Ayuntamiento de Torrejon](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbloyWVpBSEtRNHZmZWlGbDNTeXJTUlMzVUJpQjV1d3g4TC10Vjg2YnBDcWNYTXlvYUxaM0I0MVRicEJ5MjNTaksyVFR1RnZpbnE1VHp1VzBtTmlMZ1lrS0lGSnBqSFFzUU81LUE3Y21ocUtNMU15VFlhQlR6aG9LeUJkLTJxcm1KUXNTYmh2Zkw5VHBFdlYyYUp2VGlFazFHSEdmUmtaQmdyVHAydnhqbWpfMEgtVmNnSlZV?oc=5)
+
+---
+
+### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+---
+
+### [Hipertensión pulmonar: las proteínas que avisan del riesgo](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+---
 
 ### [Esclerosis lateral amiotrófica y fútbol profesional: un estudio sugiere un vínculo inesperado que varía según el puesto](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOLUpvUkpFeUpHSUhtX1BDTnB1T3RjRkx5UEFtQTZ5RlZxaWM3a2hlWmVKRlc2N0FmQWZydmZwdDA5MGczaEhXd0Y4YUthcmVXWDNpQ0xHM2ZmMkpSX2h5bDlzd3NQMFExVkxDcGdLb0w4SG5zU1M0dVZXalE4X1Rjdm5HSzlYcGVLVVpKNEgxU1ZiWDMtTjFYQlI5YlFyUHA0a3l5dGVDdkxJbjdVN3lpaHgxcXB6WVRuc3E4ZXNmd0dDZG11RHlDTVA0anV0aHJhSVVDcmtJdFZ4czc5QkJrSUd2ck1KeFJVeGVOUGhSRkVhVTFma0VINl9lWE_SAZcCQVVfeXFMTk9WMThJcWs1eGdmSHJNOUQwbTBRY2FBWmJTOUNocUpUT0s5RkxRWVZTUFVnTFF6U3lPWEQ5X1M0V19vR2tzUzM5V2ZMbXVENUIyWnhIbDd4OEluang3MWhLajI4VHNZdklsVVpWM2tZN0RGMW93eEZRVE5ZYktPa090WVpPZkRKTXJtNU5sNmR3YmVMa2dobGNpS2RZQTljMWtyQUppNWVhSjh6VnRtX1U1QkVXQkNyM1BhMmdUakhjVkw4MERQQ3Jac29NSzV1ZmJQd0xSVnVNbnl6a01peWo1blA5NTFFMGVNYVdxQzBabG1wYUV2cnBQX0pTT0lna0lsMjBHcEJxNkhjX2VZdlpyajlKRTZr?oc=5)
 
