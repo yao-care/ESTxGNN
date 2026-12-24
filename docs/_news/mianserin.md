@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Mianserin. 4 indicaciones predichas."
 permalink: /news/mianserin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Mianserin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mianserin?">
-<strong>Mianserin</strong> tiene actualmente <strong>7 noticias</strong> y 4 indicaciones predichas.
+<strong>Mianserin</strong> tiene actualmente <strong>8 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina las indicaciones predichas por IA para Mianserin con las ú
 <p><a href="{{ '/drugs/mianserin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
 
 ### [Neurosis renace de las cenizas: tras un sorpresivo regreso al estudio, los exponentes del post-metal ya planean un nuevo proyecto musical - Futuro Chile](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOW05OVNyTnJZWV9pMmdMSFFPc21YREVJRDV1cWZMMUZHZGU5Qmx1TlhHNG9xY1FXSVhETGdqWm5hOVNkTTBKdl9iTnY4WXdpbmw0Mjl5djFpVWE4Mkh2eVpaOENhR0R1bW5HWUoyMjBHd1dRU3dQSnlFdDNWYTRXUW9sYzA0NzVUZ293djJUY1NlcWZSXzRlOXpiLXlhWENxVlA2Z2dDUWxHUzkwTmM4YThydmxwaER2T1lGZVd4Uk93UzNLRFVOX2lGV08xMTlIR3UtdTNSU3Bkd1ZzdUJlWlRGXy16dlp2cjZEY3RQNkctNGQ4d1RfY2d30gH_AUFVX3lxTE9GR3g0X3R1aUk5bzBDV3ZjbXAtNDE2a05GUHhtR0xRYlBCdnpRWFRGVFVCRDRqSUxVOE16TGxpUnljcnBLaDZjcVgtUV9yelJtWGhwNTd5WENYdUtsOXNuVUo3SUJ1ckV4Z3BoNExoS1NoamowWS04SmdlS01HTTFVVTlPcXotVEp6TUxMVUxhUjZoVlU5ODNILUZua1Ezck9xOEFQc0s3cDFpYlIxckM2QUx2RlNhMGRsMTl0dVRSZ0ZIUmZYdmRVUHNvUjlpTlM3Q25tRUg2M2k3YXFwMk9VbXk1UTZoVDcxSjZ6VkxyUXFkc2drajgyQV9hWXNYYw?oc=5)
 
@@ -85,6 +85,16 @@ Fuente: [IMDb](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0Jf
 <span class="news-basis">Relación: “neurosis” → indicación predicha «Trastorno neurótico (neurotic disorder)» (L5)</span>
 
 Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm0tY3JtbXJaRW1vaHFZNFRoZG5VcVVPRUdFMzUzNkx1cGhER01BeGhpY3dIRU5UelhHNG5SSFhSZHBNNmZQWGJHRDY2LU1xdlhIY2d3Z3Z4azhMSVJ5UldTUnlYbUxwZm16Z2k0QVZHejRfTC15U1NnajJuWlNtUkRIVml4Qy1jSmJxNG91YnpOUVJjdFVRYm8zX1NhRXdFTGJ5RmF5NWpxQUkyZGxZdnA0ZTcwNWJMd0kwOVdua2Y?oc=5)
+
+---
+
+### [Neurosis en Chile: Venta de entradas](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «Trastorno neurótico (neurotic disorder)» (L5)</span>
+
+Fuente: [iRock.CL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5)
 
 ---
 

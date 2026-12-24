@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Naftidrofuryl. 1 indicaciones predichas."
 permalink: /news/naftidrofuryl/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Naftidrofuryl
@@ -34,6 +34,16 @@ Esta página combina las indicaciones predichas por IA para Naftidrofuryl con la
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El Hospital General Vinh Long ha tratado con éxito su primer caso de accidente cerebrovascular isquémico agudo causado por una obstrucción importante de un vaso sanguíneo.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeUxoZXphcElSaUxfMF84ZXRHcGtPNU5vbTBoVVRyNFdCRWF0YnpqMXJUUURIM2REeXFIRW9QSHlxUFZtOVpiOXBVVldlTDVlcnN5bXB0d3JPNUdaVzEwR0lyVHAxd1YzWGxTTDhGa2YySDM1YWo2b1dzYkx1eGwySGJhc3BQUk4td0FheEVwakEtUUQ5OXhuVHpRWktXX3lFNnM1ZGNfa2E0SmxhcDk1SVg3MWk4azMyZjZkdlMwZno?oc=5)
+
+2026-12-23 <span class="news-indication-tag">accidente cerebrovascular</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeUxoZXphcElSaUxfMF84ZXRHcGtPNU5vbTBoVVRyNFdCRWF0YnpqMXJUUURIM2REeXFIRW9QSHlxUFZtOVpiOXBVVldlTDVlcnN5bXB0d3JPNUdaVzEwR0lyVHAxd1YzWGxTTDhGa2YySDM1YWo2b1dzYkx1eGwySGJhc3BQUk4td0FheEVwakEtUUQ5OXhuVHpRWktXX3lFNnM1ZGNfa2E0SmxhcDk1SVg3MWk4azMyZjZkdlMwZno?oc=5)
+
+---
 
 ### [Advertencia: Mayor riesgo de accidente cerebrovascular con la llegada del frío.](https://news.google.com/rss/articles/CBMihwFBVV95cUxORVRlQXpwYXVaUGg5N1Z2WWJYNHpzb04yZ3ExTURCVW1yQmNSZUZ0a0wzOGE0LUVLVU9rTmRwWHZYZHRKbHVESFFiQmtUMk9fODBNRmVVSVhoaTgzNTBBQW5oemR2YnVaa1Y3M29IMmw5QUZPSDk2VTZQc0VRM0JWdzg3TzNRUEU?oc=5)
 
@@ -522,16 +532,6 @@ Fuente: [ESdiario](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUJYanNV
 <span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
 
 Fuente: [Navarra.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdFZ1ak5Kb3FwMDZEbHpFZ0RWNTBwN2J0WEliRkdlcTZmREFOTm9mcVpjaHo0RUVTajR6REhEWmluaHBzR29MU0ltVG5BQXNHWHpVa0VxN3E3MUNVNm1XUHpqdEpvaU5GVDAzblB6d1Fod3lVNFhUS0xRbC1uclRfQldKY0lBNlFxQ0pMSVFtMy0yc0V1MlROYWxxMFM5bFBqRExWTG5ta2FsVktXRVM5RmFUWDdHTnJRYTFPQXdxVDM0bTZGVmE0QVJxRmtaRlU5eTlzeHRzbUROeXhzZDBTemtfZUw5dUsxNEhXR1hmOVRsQ0IwTVR1dFFYOEN2UdIBgwJBVV95cUxQeWc5Zi00aVM2UWpxYXpZcGUwSmxKa1RGb2M5V3liLWRQTHd5NW9CZTRGUndmSGg5dGpqUWpIakNzNVE3NGtuTkpHZlR2TGt4NnlfelJWZE04TzBVMW5FeW5rUVVsc2xjRjZfM2RNdGlkU2lib0pHSy1RdzNEenVxdWxQcUpLNmdHdW1GYk9teEpYRjVheHFMeDFMdEVWWUp5MldsSUJQTzZLcEh1cDFBbmZITzF5dzdENHFrbk9QeDRSVnIyMWxMOGRuZFJlQXF3Sk43OVppNG9jSG9nWmlYZHdUMElJd2lTemFvV3hwQjI5c2QwZkVDQ3hHMEM4eWlxa2o4?oc=5)
-
----
-
-### [Hoy cumple 69 años el actor de 'La que se avecina' que cae bien a a todo el mundo. Así es la vida de José Luis Gil tras el ictus que le obligó a dejar la serie](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaHkxNDJzLVJlTWw3NFFFUmJTS1ZkaVEwdndGV280dlBWYzNlU1IxeUV0Rkw2dTMtN2g4ak9CZnpkZ0NaZURIbHJZanJsYzc0bGdDREtycHQ3b0hndmoxdzhiVmxrWkp2ZFNrVXI2bkstT0tEamN4THVRWDRZaGFmeTBMRFlRbkxSUDJyZDA1UGRhdXRIVEpVVVI1ODFsUUJHcHJZaWVrcl9RU0ZEeTFHaW83czh6aG03S3ZIX1pvbUVqWGFrbjg0Q2YxOTlyMmE1WF9KcFJlbWRONVRRMjFMaDV4ZzQ3WndXNDNGV2ZhRGtMYzB0N1JZeHVMNNIBgAJBVV95cUxPa0h6MWQtS3lMYmY3enpLcGsyRVYtdUl2SElzTGtJX1NxT0ltVDlsNlYzUDFfQXlaMnZkeFM3alpPMUlDSGdwdFQ2UFZfUkFkS1dldFpBNGdUQTBaVVNDNnJTckM5N3VIQ1FZWFFjNXE4Wm5hXy1RaC1uMHJFSWg4RjUxaHVjaWc5d2xpeXRMelhPVFNBdzNyZlNqZDg3QkZNVU1HX3h5M2l2U1FSLTVwNF9uMnhZMVkxbGFlVjNHaWg2MFY0QjJJdGxKM1BlTkwzd0NNYWJVYmJycWQzU1dPZ21IVjJQMFhtcW91ODc2RUMyQ2g1b3hma1dCRmFibHZk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
-
-Fuente: [Espinof](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaHkxNDJzLVJlTWw3NFFFUmJTS1ZkaVEwdndGV280dlBWYzNlU1IxeUV0Rkw2dTMtN2g4ak9CZnpkZ0NaZURIbHJZanJsYzc0bGdDREtycHQ3b0hndmoxdzhiVmxrWkp2ZFNrVXI2bkstT0tEamN4THVRWDRZaGFmeTBMRFlRbkxSUDJyZDA1UGRhdXRIVEpVVVI1ODFsUUJHcHJZaWVrcl9RU0ZEeTFHaW83czh6aG03S3ZIX1pvbUVqWGFrbjg0Q2YxOTlyMmE1WF9KcFJlbWRONVRRMjFMaDV4ZzQ3WndXNDNGV2ZhRGtMYzB0N1JZeHVMNNIBgAJBVV95cUxPa0h6MWQtS3lMYmY3enpLcGsyRVYtdUl2SElzTGtJX1NxT0ltVDlsNlYzUDFfQXlaMnZkeFM3alpPMUlDSGdwdFQ2UFZfUkFkS1dldFpBNGdUQTBaVVNDNnJTckM5N3VIQ1FZWFFjNXE4Wm5hXy1RaC1uMHJFSWg4RjUxaHVjaWc5d2xpeXRMelhPVFNBdzNyZlNqZDg3QkZNVU1HX3h5M2l2U1FSLTVwNF9uMnhZMVkxbGFlVjNHaWg2MFY0QjJJdGxKM1BlTkwzd0NNYWJVYmJycWQzU1dPZ21IVjJQMFhtcW91ODc2RUMyQ2g1b3hma1dCRmFibHZk?oc=5)
 
 ---
 

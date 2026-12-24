@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamide. 10 indicaciones predichas."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Acetazolamide
@@ -60,7 +60,7 @@ Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQ
 
 <span class="news-basis">Relación: “corazón de atleta” → indicación predicha «hypertrophic cardiomyopathy due to intensive athletic training» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
 
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRFJFTVlJdThSTkFra01zZnd5OUo3Qk54MFpLczlkQko5b2padFBTektCc1Rqay0yLURlR09SV0tSREhjZUNzTUN2WFBDWW14UjI3cWdRSnpCOGZuc2F0S0lPYThFRkpnSjZZOUgyTl9sQkJ1LXNvVEctX1pBUDVOcEhnUFJqb19nVkNSSWtyNnFFTTNRYloxaTBJN0pXU09zRW14S2k1RS1GU2F0QWVCYlhRaXp3X1VUTThtSnR2RnVlX0lm?oc=5)
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRFJFTVlJdThSTkFra01zZnd5OUo3Qk54MFpLczlkQko5b2padFBTektCc1Rqay0yLURlR09SV0tSREhjZUNzTUN2WFBDWW14UjI3cWdRSnpCOGZuc2F0S0lPYThFRkpnSjZZOUgyTl9sQkJ1LXNvVEctX1pBUDVOcEhnUFJqb19nVkNSSWtyNnFFTTNRYloxaTBJN0pXU09zRW14S2k1RS1GU2F0QWVCYlhRaXp3X1VUTThtSnR2RnVlX0lm?oc=5) · [CardioTeca](https://news.google.com/rss/articles/CBMixAFBVV95cUxNS2YxNW9UOHhva0R6ZGpDdnlvbDRmdkhrSjZsa3hxN0lGOFdhdEg5TzdURHVjcm5jUDczU0k4Q2hlLVNxdC10VmdkNTB1ZExXZFQ0VENkSnpPZi0tNWV2eDlsVzRvd3VIX2FUYmtWRTNrdWdGczluM1BLc3QxZ1hJYUJFVm1NSTk0MlVDbGlwbG41dS02NlJDZE5nT3RSUEoyR2tEWnZFTnNXRS1vU3BRa2d6R3A3emFtcGN4QWczWjdBcEpU?oc=5)
 
 ---
 
