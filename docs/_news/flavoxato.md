@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flavoxato. 8 indicaciones predichas."
 permalink: /news/flavoxato/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Flavoxato
@@ -149,6 +149,16 @@ Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi9wFBVV95cU
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [El Vacanudo](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GSm9BbXF1cGxpMk92cFpROVJxU0ZIeWRxb3MzTEJiREZBM2hya1JjQ04wUWNqS0dfQTZDMlZLVkxOYUoyS2V5OWxMNWl4NWdnQThHTTlRNDNJZHhKWFIwUlNGdzB3empfVFJYZTI2MkZvQTA2ZEJ4czhwdEZOdzBsaUlXbTJjSmFPaUpCWTJaVll2ZnI2Sm9qYURuZUhvZzB3dEFOUWRSakM5ZE1DOGF1MG9mYmhCOTVuVlNyR0ZWdFJS?oc=5)
+
+---
+
+### [El uso de antibióticos en la infancia aumenta el riesgo de síndrome del intestino irritable en la edad adulta joven - Uruguay Al Día](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQUJKMG1wb3QycFMwZXBsdWo3WEVUQ1l6XzZ2SjBBMlpSYjJMTDd2WnhYTE5yaXBNODRkMDk2TEVSaC1BWldVd2VvSE9EcWZUdTBaQXBPa3VjNWx4NVFkQmVvaHdhV1gxTS13TWVHSS1SYUpJb2U3QmNiX3hoSng1YkJvTkd2NWgyaEtWWENBbTRfRDVKMEZDc3VtSzJoOEdfVVl4a2xvb3c3YjhCbmY1eWlkbnpYMUxoMHBLRjZnOWd1LUhDZHZWN1l6VzJsejI2QUo3cG4wM0pDM3dw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Síndrome del intestino irritable</span>
+
+<span class="news-basis">Relación: “Síndrome del intestino irritable” → indicación predicha «irritable bowel syndrome» (L5)</span>
+
+Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQUJKMG1wb3QycFMwZXBsdWo3WEVUQ1l6XzZ2SjBBMlpSYjJMTDd2WnhYTE5yaXBNODRkMDk2TEVSaC1BWldVd2VvSE9EcWZUdTBaQXBPa3VjNWx4NVFkQmVvaHdhV1gxTS13TWVHSS1SYUpJb2U3QmNiX3hoSng1YkJvTkd2NWgyaEtWWENBbTRfRDVKMEZDc3VtSzJoOEdfVVl4a2xvb3c3YjhCbmY1eWlkbnpYMUxoMHBLRjZnOWd1LUhDZHZWN1l6VzJsejI2QUo3cG4wM0pDM3dw?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Fuente: [Radio Comarca de Barros](https://news.google.com/rss/articles/CBMilAFBV
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [Valencia Plaza](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORWVNZE5DMFhNcTNCLWlFdjBjUVBfVGY0dGlDZEQ4WTd0QlJBaHpMbngyS3J3a1JRYXktUEhKdm5HdUh5TDFfNDNmS2t0Y1A4OU1qMTc5ajN4eVR0RzdBR1ZSRmZJZ1Z4WTdvaExKQm5aa09IMVBvX3Y4WFFkSEpYTHN4el8xUC1tVmEtcUg3bGpUa1JDcENOb1FQUzhPRWRRZTdmUDYwbFNCaVYxMVNNLVcyYmJQM1NjNWFkM1dwMlFENktZYmloaE9JZUNPNlNmdFhvWG1NTWRiWFBwRHRSa1pIa1c3em0tS05TMDF3?oc=5)
-
----
-
-### [La Generalitat ha previsto espacios adaptados para terapias y actividades de TDAH en los futuros parques inundables metropolitanos - Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ3QTMzV1JPMlVCS3NoV0FWTVJDWDhJd3EyYU5sX25USW9sX1FvalJXOE1Yd3hKM2gzVlhlY2Vnd01zU2YyVEh0ZFN4OFk1a0ZtWWlZVTRlRG43dHIyM3BfN05mZDF1dFA1UnhGSndDNW9KLWtqX3F6aDJKUFZXWGo3U2xnSkh0NENSbldGZHdoT0JOMGhEb3NSOXpXdmtOSDVDa2FIWlJ2Wk83UVJkRmU4Tl9UdkpPVmxaTFR3dGFqUk80NE5xbXJNZjFqQk8yR1hqd3Z6TDBtczlFd3lSaXZtRmhUNDcyZVo1TUNYdXljYlpuOVBNcjd0UVVTNEpNV0tHcUZuNFRvUS1GVmUyOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ3QTMzV1JPMlVCS3NoV0FWTVJDWDhJd3EyYU5sX25USW9sX1FvalJXOE1Yd3hKM2gzVlhlY2Vnd01zU2YyVEh0ZFN4OFk1a0ZtWWlZVTRlRG43dHIyM3BfN05mZDF1dFA1UnhGSndDNW9KLWtqX3F6aDJKUFZXWGo3U2xnSkh0NENSbldGZHdoT0JOMGhEb3NSOXpXdmtOSDVDa2FIWlJ2Wk83UVJkRmU4Tl9UdkpPVmxaTFR3dGFqUk80NE5xbXJNZjFqQk8yR1hqd3Z6TDBtczlFd3lSaXZtRmhUNDcyZVo1TUNYdXljYlpuOVBNcjd0UVVTNEpNV0tHcUZuNFRvUS1GVmUyOA?oc=5)
 
 ---
 

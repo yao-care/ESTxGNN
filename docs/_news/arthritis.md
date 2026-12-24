@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre artritis (arthritis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre artritis (arthritis). 5 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre artritis (arthritis). 6 noticias, 2 medicamentos relacionados."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre artritis (arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre artritis (arthritis)?">
-<strong>artritis (arthritis)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
+<strong>artritis (arthritis)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «artritis» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5)
+
+2026-12-24
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5)
+
+---
 
 ### [Un paciente será indemnizado: el SAS reconoce fallos tras una intervención en el menisco que provocó una artritis por infección](https://news.google.com/rss/articles/CBMihgJBVV95cUxPa1ZDS0FlbjBRRlFXdTBkd0dlZTljTGxBSUVpcXhPMUhOcVd6X01UNnJDMGRiWmpXWFRxTFEtMm94dHJrQmc0ajJBcFhxVEE3Y01xU09ESll3NC1lUFNCSU1RSTdMYW5vVWp4dWpIX0xuMjBTbV9yRFdnTFRSLUZWenRMa0NiSTRNamp0cHhUei02N2RjQnhaUGVxWFpNajAwWHd5OHVSankxbjdhdmJEUTFBU18zSnFZeE9sczRDcG5uYlpaUzZ5a1NTQ3RDdFY4OUIxb1hzSUpBR2lWWXpPSm9vc2pjV3pod2t3Qk14SDVXRTJoQ3VuVmV5MnBVRXhtckR6RDNn?oc=5)
 

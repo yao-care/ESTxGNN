@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Morphine. 10 indicaciones predichas."
 permalink: /news/morphine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Morphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Morphine?">
-<strong>Morphine</strong> tiene actualmente <strong>37 noticias</strong> y 10 indicaciones predichas.
+<strong>Morphine</strong> tiene actualmente <strong>38 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Morphine con las úl
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (37)
+## Noticias relacionadas (38)
 
 ### [La migraña reclama su lugar en la futura Estrategia Europea de Salud Neurológica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
 
@@ -81,6 +81,16 @@ Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMiowFBVV95cUx
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU9nV1VNXy1WM1k3U094NUtjYUVTQ0dCRXJNYTFaWjI3c1A0eUlGaVRvTmZkeDdIV3VLTm14UGpUQmJUcWtnOWtkQ0I5YTBpUzJMcGxVY1VDSktFWXItaEtGRmE3UVpsM0hSS28wS1hUeVhMOFRCWDB2SzRzaDhJaWJ1N2VqVWFhcG1lYTk4T2ViQ0ZYS04teWRWdjZ3c2hVeGFzMHVkZENEQl9Rbl9DX2NNanp6M0dTNGNKclVpQmLSAbsBQVVfeXFMUExMa3pEV3hMVy12TXEzczJfLUxVMXp6T3VXbENocDVhLU1YejN3Y3F0SENaZElnV0F4NHNmNEZtaHBheWtKeXl5QVQ0QWZCQ0NSaEhvNUlQNWJKbTA1NHRpanFoN2x5eFpCb0Jfc2VfZXhvWUlUbXRUdGlYSWZLS19iZU0zUXVxOVN6aE13SDZKVDJtaU04bFdqRlI2X25UZjF4dEVvcmltc3ZBcEpLMkRuMEluMGtxaUlOYw?oc=5)
+
+---
+
+### [Síndrome de piernas inquietas: Las personas se sienten agotadas, pero sus piernas aún quieren "correr" incluso cuando necesitan descansar.](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3VKVzJ5SnNNSDdwSHlBTGVTOXotb2hhSFBJT1pCX2dxcVpmZWpILUx5NnBrQkU1RUt3YUNEVlgyMFZpSGVXMHp5cVNiTUJLNXVZSDJYa2RNRzBERTU1czBsRW00WDJ4TVpzd3UtOS12MHpKUVBVZFpmc0ptd2NNWS1RanRwbi1JSzZJS3ZsSkFIMEVnVVRrMWV4RXJsaHNTX0tVMmh1aHlSSW10NWFsQTNxWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3VKVzJ5SnNNSDdwSHlBTGVTOXotb2hhSFBJT1pCX2dxcVpmZWpILUx5NnBrQkU1RUt3YUNEVlgyMFZpSGVXMHp5cVNiTUJLNXVZSDJYa2RNRzBERTU1czBsRW00WDJ4TVpzd3UtOS12MHpKUVBVZFpmc0ptd2NNWS1RanRwbi1JSzZJS3ZsSkFIMEVnVVRrMWV4RXJsaHNTX0tVMmh1aHlSSW10NWFsQTNxWQ?oc=5)
 
 ---
 

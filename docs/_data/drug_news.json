@@ -346,12 +346,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Noticias sobre Amylmetacresol",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/apixaban/": [
@@ -445,12 +445,12 @@
     {
       "url": "/news/atomoxetina/",
       "title": "Noticias sobre Atomoxetina",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -462,12 +462,12 @@
     {
       "url": "/news/atomoxetine/",
       "title": "Noticias sobre Atomoxetine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1026,12 +1026,17 @@
     {
       "url": "/news/caplacizumab/",
       "title": "Noticias sobre Caplacizumab",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hemophilia/",
       "title": "Noticias sobre hemofilia (hemophilia)",
       "count": 11
+    },
+    {
+      "url": "/news/thrombocytopenic-purpura/",
+      "title": "Noticias sobre Púrpura trombocitopénica (thrombocytopenic purpura)",
+      "count": 1
     }
   ],
   "/drugs/capreomycin/": [
@@ -1265,7 +1270,7 @@
     {
       "url": "/news/clobazam/",
       "title": "Noticias sobre Clobazam",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
@@ -1275,7 +1280,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/clobetasol/": [
@@ -1413,12 +1418,12 @@
     {
       "url": "/news/clonazepam/",
       "title": "Noticias sobre Clonazepam",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/clonidina/": [
@@ -1517,12 +1522,12 @@
     {
       "url": "/news/cyclopentolate/",
       "title": "Noticias sobre Cyclopentolate",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/cyclosporine/": [
@@ -1722,12 +1727,12 @@
     {
       "url": "/news/dexibuprofen/",
       "title": "Noticias sobre Dexibuprofen",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/arthritis/",
       "title": "Noticias sobre artritis (arthritis)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/dexketoprofen/": [
@@ -2181,6 +2186,18 @@
       "count": 2
     }
   ],
+  "/drugs/emicizumab/": [
+    {
+      "url": "/news/emicizumab/",
+      "title": "Noticias sobre Emicizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/thrombotic-thrombocytopenic-purpura/",
+      "title": "Noticias sobre púrpura trombocitopénica trombótica (thrombotic thrombocytopenic purpura)",
+      "count": 1
+    }
+  ],
   "/drugs/entacapona/": [
     {
       "url": "/news/entacapona/",
@@ -2432,6 +2449,18 @@
       "count": 50
     }
   ],
+  "/drugs/evolocumab/": [
+    {
+      "url": "/news/evolocumab/",
+      "title": "Noticias sobre Evolocumab",
+      "count": 1
+    },
+    {
+      "url": "/news/thrombocytopenic-purpura/",
+      "title": "Noticias sobre Púrpura trombocitopénica (thrombocytopenic purpura)",
+      "count": 1
+    }
+  ],
   "/drugs/exemestano/": [
     {
       "url": "/news/exemestano/",
@@ -2535,7 +2564,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/peptic-ulcer-disease/",
@@ -2851,12 +2880,12 @@
     {
       "url": "/news/glucagon/",
       "title": "Noticias sobre Glucagon",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/glucarpidase/": [
@@ -2875,12 +2904,12 @@
     {
       "url": "/news/golimumab/",
       "title": "Noticias sobre Golimumab",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/arthritis/",
       "title": "Noticias sobre artritis (arthritis)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/goserelin/": [
@@ -2943,12 +2972,12 @@
     {
       "url": "/news/guanfacina/",
       "title": "Noticias sobre Guanfacina",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2960,12 +2989,12 @@
     {
       "url": "/news/guanfacine/",
       "title": "Noticias sobre Guanfacine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2989,7 +3018,7 @@
     {
       "url": "/news/hemin/",
       "title": "Noticias sobre Hemin",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/hemophilia/",
@@ -3000,6 +3029,11 @@
       "url": "/news/hereditary-von-willebrand-disease/",
       "title": "Noticias sobre enfermedad de von Willebrand (hereditary von willebrand disease)",
       "count": 2
+    },
+    {
+      "url": "/news/thrombocytopenic-purpura/",
+      "title": "Noticias sobre Púrpura trombocitopénica (thrombocytopenic purpura)",
+      "count": 1
     }
   ],
   "/drugs/hexaminolevulinato/": [
@@ -4351,7 +4385,7 @@
     {
       "url": "/news/morphine/",
       "title": "Noticias sobre Morphine",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4361,7 +4395,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -4824,36 +4858,36 @@
     {
       "url": "/news/oxcarbazepina/",
       "title": "Noticias sobre Oxcarbazepina",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/oxcarbazepine/": [
     {
       "url": "/news/oxcarbazepine/",
       "title": "Noticias sobre Oxcarbazepine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/oxybutynin/": [
     {
       "url": "/news/oxybutynin/",
       "title": "Noticias sobre Oxybutynin",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/peptic-ulcer-disease/",
@@ -5618,6 +5652,13 @@
       "count": 5
     }
   ],
+  "/drugs/ranibizumab/": [
+    {
+      "url": "/news/ranibizumab/",
+      "title": "Noticias sobre Ranibizumab",
+      "count": 1
+    }
+  ],
   "/drugs/ranitidina/": [
     {
       "url": "/news/ranitidina/",
@@ -6235,7 +6276,7 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Noticias sobre Solriamfetol",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -6245,7 +6286,7 @@
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/sotatercept/": [
@@ -6315,12 +6356,12 @@
     {
       "url": "/news/sulthiame/",
       "title": "Noticias sobre Sulthiame",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/anaphylaxis/",
@@ -6559,12 +6600,12 @@
     {
       "url": "/news/tetracaine/",
       "title": "Noticias sobre Tetracaine",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/bronchitis/",
@@ -6576,12 +6617,12 @@
     {
       "url": "/news/tetracaína/",
       "title": "Noticias sobre Tetracaína",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/bronchitis/",
@@ -7006,24 +7047,24 @@
     {
       "url": "/news/tropicamida/",
       "title": "Noticias sobre Tropicamida",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/tropicamide/": [
     {
       "url": "/news/tropicamide/",
       "title": "Noticias sobre Tropicamide",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/upadacitinib/": [
@@ -7037,7 +7078,7 @@
     {
       "url": "/news/urofollitropin/",
       "title": "Noticias sobre Urofollitropin",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
@@ -7047,12 +7088,12 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/ustekinumab/": [

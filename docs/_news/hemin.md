@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Hemin. 10 indicaciones predichas."
 permalink: /news/hemin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Hemin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hemin?">
-<strong>Hemin</strong> tiene actualmente <strong>13 noticias</strong> y 10 indicaciones predichas.
+<strong>Hemin</strong> tiene actualmente <strong>14 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Hemin con las últim
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
+
+### [Sanofi anuncia que la FDA aprueba Cablivi para la púrpura trombocitopénica trombótica adquirida en adultos, con o sin recambio plasmático - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaHVhRFc1RElUX1ptSkJtaHBrb1FwYVU3eVBCSzU2Mmxna25nWF9kUkQ0UVlKMnE4OWlYUlRFellXTU1LN25Ha0szeXY5Z2JhdjNpc1FwOVhYbEhiUE5aWkNxMERobnBhSEY5ajNVbklmN2xGRnNxa29OVDV3N3p2WU5ORzlVN3VjRFB1V1J4LXV4UFZxRFVHaXhVS0R3Q09VRWxJWEIxRjBNdG5VTDVDcU9LVkRrLXNFbW44YjMxUXJIdkhTSWp1dDJ6Y2l1V3ZHbnM0cVBLVklHWS1lRFNBY1pMN3oxNzZmaWZxbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">púrpura trombocitopénica trombótica</span> <span class="news-indication-tag">Púrpura trombocitopénica</span>
+
+<span class="news-basis">Relación: “Púrpura trombocitopénica” → indicación predicha «Púrpura trombocitopénica (thrombocytopenic purpura)» (L5)</span>
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaHVhRFc1RElUX1ptSkJtaHBrb1FwYVU3eVBCSzU2Mmxna25nWF9kUkQ0UVlKMnE4OWlYUlRFellXTU1LN25Ha0szeXY5Z2JhdjNpc1FwOVhYbEhiUE5aWkNxMERobnBhSEY5ajNVbklmN2xGRnNxa29OVDV3N3p2WU5ORzlVN3VjRFB1V1J4LXV4UFZxRFVHaXhVS0R3Q09VRWxJWEIxRjBNdG5VTDVDcU9LVkRrLXNFbW44YjMxUXJIdkhTSWp1dDJ6Y2l1V3ZHbnM0cVBLVklHWS1lRFNBY1pMN3oxNzZmaWZxbw?oc=5)
+
+---
 
 ### [“Nuestra meta es cero sangrados”: hematólogo pediátrico explica cómo detectar a tiempo la hemofilia en los niños - Metro Puerto Rico](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZFRmV1gxUEJKNUZRQ3Nhd25fUnF5RnlaMzItc3JEVjNVWmMtQ0VPeVZhMjhqVmp0Q2REODhWOWVIMHpEd2pzQkRiMWRsZVNySVB1ZUk0bEtHVFY3d0o4Y1M2WUpXQW9tcTk4S1ptdjFqQ2xwX0FyUlVCZ2F6RV9iVDNSVk95aTFEREpaSXEzcm51Q245d0tnMHg5WDN6blVFbTFzSV8wOVlDOFNlSmhnc1gwTThLeTVaMEtuRjA1VVZNajdUMWxTYUZZNW1kMVJrWHFLaXk1X0VPa04tWGt5c29PN29IQ1pjdlE?oc=5)
 
