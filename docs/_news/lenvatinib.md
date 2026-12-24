@@ -199,6 +199,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUF9jYT
 
 ---
 
+### [Riesgo cardíaco subestimado tras el cáncer de mama: estudio NIH - El Planeta](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1NYWXFac0lzdlZuRmpYZDB4d01UdnM4UWY1UDk0cFhYS0xXZXVlUnd3VzNVRnNjdWxFLW5Xek96RzhwQUdNZjZTOVNzaURTVllJeTVwXzYwbVJpU0prc1hDZTJzMXZQN3hNY2oyWTJsU1pwNnVuX3VCVGRLelRpUWhEYkdjMEcyMUJkMktVNHk0TVl4ams4MzZsNUFkcEpnNGdrM0loUU8?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [El Planeta](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1NYWXFac0lzdlZuRmpYZDB4d01UdnM4UWY1UDk0cFhYS0xXZXVlUnd3VzNVRnNjdWxFLW5Xek96RzhwQUdNZjZTOVNzaURTVllJeTVwXzYwbVJpU0prc1hDZTJzMXZQN3hNY2oyWTJsU1pwNnVuX3VCVGRLelRpUWhEYkdjMEcyMUJkMktVNHk0TVl4ams4MzZsNUFkcEpnNGdrM0loUU8?oc=5)
+
+---
+
 ### [Adamari López da positivo en una prueba de cáncer colorrectal y revela qué encontraron los médicos tras hacerle una colonoscopia](https://news.google.com/rss/articles/CBMikAJBVV95cUxQLWdvNFZvMkd1UHlILUNFWmZpTVFMOFVkaFljOWI2cWZjaHlieC16SXpkSEhuTFpvZGdCQ3FDRUNhQzhCbUZDak9lOElhNjZaYUVhSVRoY1NMaWtrbERJa3ZKVEhDR1oyRXRUdzZlMnVsb1pUOUozM0J3dTQ5LW02T3FnckNqN0hJS1NFcjZJT0NsdHFPYmh4bGZOMWNkeEpnZzQ2YzNDQTVHYWZBQUs1Mjdja3BEOEEtbXl6dGstNVlqTnQ3QXpvMnF3c1BHLTFJR19Xczk0d1RsS0ZJSVprU1RFQkZLdWh3TkNuVHhyLUV6R3RWdXBfQ1R2Mng0ajYyeVJ2elJ4RzBEV0J1MDV3SA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -526,16 +536,6 @@ Fuente: [MariskalRock.com](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQ
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU210VnV4cDBzWHlyT0Rtbk42R1ZfZXBGS1RnLVNxWDhVaUhHZzJIQ0w1dnJwSEM2b201X1M0ZTdYakJMWFdGOUpFVnZNX2J6a1RrcWpLa0d6S2tCd2ROMktpTzM3MGozbW1PdXRURVVPOTMyWUl1RTJwMWRXMzEycWNSRVpjU29RbUdvZjlwMkhIRzMyZTJ6a0pqc3FPMmFvaDZvSEtscjRQSHlTVnRyN0VPTmxjZmZUeC1fSnVqQzBvQdIBvAFBVV95cUxQS1VFMUptQ3cxOVRfMGZCSGJpSGtrTVFkazNoTWM0UEFfRkZvdFJUYTZqbjI0M0twaWlBdlh1OWwzOWRodUM0OHdQbVpvSllNZ1RlZG9fYzlnWG5RdWZMRWlaOXo1OWgxdjJCSXJKSWU1N0hUTHBzVU15VzlTeW5Xck1XN195TURYeHd4b3A3UW1RVEhEVkxrVnp6dWxNbWVpenNPNmdNRzJNRWdIQTJ4bzk3ZmUtb3c4V0lLdQ?oc=5)
-
----
-
-### [El Arnau de Vilanova deniega la quimioterapia a un paciente con cáncer que se acaba curando en la sanidad privada - La Ciutat](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkViVEloT1l0cmNnRkJxbTFnVm9DbVB5VVgzQzdzbzJjenNLWnMwOFU2aVk5YUo0SkY4cWktRmUzSkRFS2Vab3daQXFTcE5FV3Q2Y05pYnFmTEJIMl9PaEJzUVlwV3FSZTF3TnZGLXJkTm8tdTlXNEdCaXI3N3VjMzBVdU5SM3pmdHk5SUplNlZjdE9mSjJjRGxMSE5QckpOMW1vOVVHdlYwaS0xOGRRb3NKbE11eE9wc2VYZFdRZVR6SmlXOGJPUFh4Y1FmcTR3aDg2cl9kU3d0My1PWklNaTdyb9IB6AFBVV95cUxNT0o2REdLdXVTbkdiekc0UlhQc25FNkpYbEx4WDdCYXBVWkwzR3ZQOFM2SzZDSzBFdkg2eFlGNXp0RzQxZUpwQXNxLWM3Mmp2VDBUN3hWaW1MMVR3WEI3Rk5rOUFXWkQ5M2dEdXNEYmt5M0JvdGw0MkpPUkJBX0hKd0JRUHpJUmJlZGQ2MXFES2FRX1Q3UmVmUV90WWw3SFM1V0UtdVFwRElfR3pJM1FxQlJfaGZ5YXhUMTNaZHhfc3MzZk9acG9hU2VGejFOaFVPWGRLYXI4dm4yVmRwSUR4bkctUGdCWm1W?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
-
-Fuente: [La Ciutat](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkViVEloT1l0cmNnRkJxbTFnVm9DbVB5VVgzQzdzbzJjenNLWnMwOFU2aVk5YUo0SkY4cWktRmUzSkRFS2Vab3daQXFTcE5FV3Q2Y05pYnFmTEJIMl9PaEJzUVlwV3FSZTF3TnZGLXJkTm8tdTlXNEdCaXI3N3VjMzBVdU5SM3pmdHk5SUplNlZjdE9mSjJjRGxMSE5QckpOMW1vOVVHdlYwaS0xOGRRb3NKbE11eE9wc2VYZFdRZVR6SmlXOGJPUFh4Y1FmcTR3aDg2cl9kU3d0My1PWklNaTdyb9IB6AFBVV95cUxNT0o2REdLdXVTbkdiekc0UlhQc25FNkpYbEx4WDdCYXBVWkwzR3ZQOFM2SzZDSzBFdkg2eFlGNXp0RzQxZUpwQXNxLWM3Mmp2VDBUN3hWaW1MMVR3WEI3Rk5rOUFXWkQ5M2dEdXNEYmt5M0JvdGw0MkpPUkJBX0hKd0JRUHpJUmJlZGQ2MXFES2FRX1Q3UmVmUV90WWw3SFM1V0UtdVFwRElfR3pJM1FxQlJfaGZ5YXhUMTNaZHhfc3MzZk9acG9hU2VGejFOaFVPWGRLYXI4dm4yVmRwSUR4bkctUGdCWm1W?oc=5)
 
 ---
 

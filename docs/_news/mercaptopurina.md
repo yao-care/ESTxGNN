@@ -202,6 +202,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUF9jYT
 
 ---
 
+### [Riesgo cardíaco subestimado tras el cáncer de mama: estudio NIH - El Planeta](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1NYWXFac0lzdlZuRmpYZDB4d01UdnM4UWY1UDk0cFhYS0xXZXVlUnd3VzNVRnNjdWxFLW5Xek96RzhwQUdNZjZTOVNzaURTVllJeTVwXzYwbVJpU0prc1hDZTJzMXZQN3hNY2oyWTJsU1pwNnVuX3VCVGRLelRpUWhEYkdjMEcyMUJkMktVNHk0TVl4ams4MzZsNUFkcEpnNGdrM0loUU8?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fuente: [El Planeta](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1NYWXFac0lzdlZuRmpYZDB4d01UdnM4UWY1UDk0cFhYS0xXZXVlUnd3VzNVRnNjdWxFLW5Xek96RzhwQUdNZjZTOVNzaURTVllJeTVwXzYwbVJpU0prc1hDZTJzMXZQN3hNY2oyWTJsU1pwNnVuX3VCVGRLelRpUWhEYkdjMEcyMUJkMktVNHk0TVl4ams4MzZsNUFkcEpnNGdrM0loUU8?oc=5)
+
+---
+
 ### [Adamari López da positivo en una prueba de cáncer colorrectal y revela qué encontraron los médicos tras hacerle una colonoscopia](https://news.google.com/rss/articles/CBMikAJBVV95cUxQLWdvNFZvMkd1UHlILUNFWmZpTVFMOFVkaFljOWI2cWZjaHlieC16SXpkSEhuTFpvZGdCQ3FDRUNhQzhCbUZDak9lOElhNjZaYUVhSVRoY1NMaWtrbERJa3ZKVEhDR1oyRXRUdzZlMnVsb1pUOUozM0J3dTQ5LW02T3FnckNqN0hJS1NFcjZJT0NsdHFPYmh4bGZOMWNkeEpnZzQ2YzNDQTVHYWZBQUs1Mjdja3BEOEEtbXl6dGstNVlqTnQ3QXpvMnF3c1BHLTFJR19Xczk0d1RsS0ZJSVprU1RFQkZLdWh3TkNuVHhyLUV6R3RWdXBfQ1R2Mng0ajYyeVJ2elJ4RzBEV0J1MDV3SA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -529,16 +539,6 @@ Fuente: [TVN](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUV6VUJOWHRyc
 <span class="news-basis">Relación: “cáncer” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fuente: [El Maule Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTE1uY1QtRmJhUTlydUZQYzVyMU1Hb0hvZHFtT1pMcTV5V3UyN0x2S01TbEJ5TzlVVkxkc3AwVHJBT1Z1MTBMWEs5U2xvZEtCa3V6eUxEbnZodG9hNHE0RTdpbFRfZDB4T1Nzb3MyS2EyRUpUWEh1WmRNVE1PNTdaemM?oc=5) · [Enfoque Digital TV](https://news.google.com/rss/articles/CBMif0FVX3lxTE1JbXJWOXJ2WmZCWW1GMDZfN0FTd1BoRTVHQjZFeGJiSUlJMkZmSmVpRFZNdHhQaVhUUTk0YURRajVFSkp3UzVjNExZamdsRWttcnlWZmFoS2M5NUhkWm1FRHJQTTZiclVXbXNlaDZOVVBXNlJhWFVURzNkNWlwUWc?oc=5)
-
----
-
-### [Ganglios linfáticos inflamados e indoloros: ¿Cuándo se debe realizar una revisión para detectar el riesgo de cáncer?](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVMzVUxhVFFMaV9MbWRpYS1KSTJyTlVyd0xCNzNialhzeDZpczQzeE9ETjI3NmM1RTZtbFNLaE92alRHTG9BM2FCTTI1dHF1NzNpbDMyX3VOTldrNVk0Q3pscHRJZ0xlMlk5QUlVUTI3QmNUYWxUOXBfOEo3TDBuTnNhZzZKWXRp?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVMzVUxhVFFMaV9MbWRpYS1KSTJyTlVyd0xCNzNialhzeDZpczQzeE9ETjI3NmM1RTZtbFNLaE92alRHTG9BM2FCTTI1dHF1NzNpbDMyX3VOTldrNVk0Q3pscHRJZ0xlMlk5QUlVUTI3QmNUYWxUOXBfOEo3TDBuTnNhZzZKWXRp?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pioglitazone. 9 indicaciones predichas."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pioglitazone?">
-<strong>Pioglitazone</strong> tiene actualmente <strong>47 noticias</strong> y 9 indicaciones predichas.
+<strong>Pioglitazone</strong> tiene actualmente <strong>49 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (49)
+
+### [Depresión y corazón: el vínculo genético con la diabetes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlVWUTVYejl6N3Vfd05JOGYwSUlsd1ZmeWlEejhFOU9vTDBrTmlCbTJRZHN5Q3FFNHdBYWhMSHVXbnoyRzhaWWI3RTd6VXhlNnpsUnpySm5CZFNLRUZXSkpqcFBIdjE3TFNIc1pJcHlvdDVPdWpLZGtSNDFzSndMRy0wMjBzeUVWVVJ2a2o5eXNLSDRlUzJnQkIxX05oVEN1TmN3ZkJjMl9JS3Raa0wxOE5yNEZYalVST0FBaVdZUVBmdTTSAcgBQVVfeXFMT2V1Z0VmMTBOS3l5T0k2SXFlbHlFakVxbWdpdGlWcnlRS1FYQ3UyRWx5cTJ4YW92VHZwNmZsQk9IckE2UlRYQjMyZEhtRnpDZ1ZDS09IWkdzNlRib2M3MTJaek8tRXc5a25BenhKc2Y2NkhUdnh1Z3V5eTdjbURtbWFudHNsZmM5blBMTVowVERGZ2JCalhDeW1QLW9YYlR2Vl9Za1lsTlVOVHRZWlhDdGdvYmI2Nk53ZXg2M19vMjVlMXNQelFhakQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlVWUTVYejl6N3Vfd05JOGYwSUlsd1ZmeWlEejhFOU9vTDBrTmlCbTJRZHN5Q3FFNHdBYWhMSHVXbnoyRzhaWWI3RTd6VXhlNnpsUnpySm5CZFNLRUZXSkpqcFBIdjE3TFNIc1pJcHlvdDVPdWpLZGtSNDFzSndMRy0wMjBzeUVWVVJ2a2o5eXNLSDRlUzJnQkIxX05oVEN1TmN3ZkJjMl9JS3Raa0wxOE5yNEZYalVST0FBaVdZUVBmdTTSAcgBQVVfeXFMT2V1Z0VmMTBOS3l5T0k2SXFlbHlFakVxbWdpdGlWcnlRS1FYQ3UyRWx5cTJ4YW92VHZwNmZsQk9IckE2UlRYQjMyZEhtRnpDZ1ZDS09IWkdzNlRib2M3MTJaek8tRXc5a25BenhKc2Y2NkhUdnh1Z3V5eTdjbURtbWFudHNsZmM5blBMTVowVERGZ2JCalhDeW1QLW9YYlR2Vl9Za1lsTlVOVHRZWlhDdGdvYmI2Nk53ZXg2M19vMjVlMXNQelFhakQ?oc=5)
+
+---
+
+### [Diabetes tipo 2: la metformina deja de ser primera opción y la ADA prioriza los medicamentos SGLT2 y GLP-1](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNzBhZVNEeXduT1V4X2FheUVDMWNObUJTZGY0d1dJMGtZQTRKXzBPX2Zid0pxS1FoWW5id3FvaUxZNF9yMzJ1MlRKNUJKU1Z0V3pyMTJySjB6dExpUmQxS1M2WENqYXI0TGRtc0RhZnNTR2E0cTJlOExPeFpBRnVKZUhzRklUa0p4MHhsU0lKa0VUcjlCZG5pSkJIbktHRi0yQzJBRElmdklhWmpFT19yRHZwVlVIcGYyRnlBMzBTbGNnbzhrbDFrMkVDR2tpd0VuQ2R3V1dIQmtlMHphU0VR0gH6AUFVX3lxTE5zVDB2NnJzVWd2cU5yZkpqdUFRNkRLZ3YzTGs4NG11S1NubGlYUV9BdGVqOGpmZ3RKWWtvYVVnbEZwa2R2THhKUk83bGhrWE5CbVMtSy03eHcwQmF6aXdkQXg4OVJveEtHU0JqVnJRbFlUS3dUcHFXb05xaUZBOEdYVmFTUjBQQ3pweEM2RlpzMlpSckZYYWRmZjU5dTR2YWFacm5VSHZVX1VjOXdiQXkxYzMtYTNwSldIa0p1UFpKdjFuNnc3eENNVW1qd2c0MEVkVU55WFJYYWowWTF4Ni02YlBGTHNpYzBIdUtkck5qTmpCN1BUdV9Cemc?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Metformina</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNzBhZVNEeXduT1V4X2FheUVDMWNObUJTZGY0d1dJMGtZQTRKXzBPX2Zid0pxS1FoWW5id3FvaUxZNF9yMzJ1MlRKNUJKU1Z0V3pyMTJySjB6dExpUmQxS1M2WENqYXI0TGRtc0RhZnNTR2E0cTJlOExPeFpBRnVKZUhzRklUa0p4MHhsU0lKa0VUcjlCZG5pSkJIbktHRi0yQzJBRElmdklhWmpFT19yRHZwVlVIcGYyRnlBMzBTbGNnbzhrbDFrMkVDR2tpd0VuQ2R3V1dIQmtlMHphU0VR0gH6AUFVX3lxTE5zVDB2NnJzVWd2cU5yZkpqdUFRNkRLZ3YzTGs4NG11S1NubGlYUV9BdGVqOGpmZ3RKWWtvYVVnbEZwa2R2THhKUk83bGhrWE5CbVMtSy03eHcwQmF6aXdkQXg4OVJveEtHU0JqVnJRbFlUS3dUcHFXb05xaUZBOEdYVmFTUjBQQ3pweEM2RlpzMlpSckZYYWRmZjU5dTR2YWFacm5VSHZVX1VjOXdiQXkxYzMtYTNwSldIa0p1UFpKdjFuNnc3eENNVW1qd2c0MEVkVU55WFJYYWowWTF4Ni02YlBGTHNpYzBIdUtkck5qTmpCN1BUdV9Cemc?oc=5)
+
+---
 
 ### [Descubren que medicamentos para la diabetes aumentan el riesgo de fimosis - La Razón](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGl4VGhTTjI4OG1FWVlTU002NlhQMUxyRHJKdVNROFd0enV6ZzVOSWg2TkNSdDgweUNNRXByVlp3LUlKal9BSE9WcTFZNVFxdDdqc2dJV3QtaTdCcW81R0JWUVpKVGJnSkdlZ0xCOHY4ajY2c29CWUJFMGJNV2h6UjhycU5XdlQ2QV8wS09wZW9lQ0Nad2ZIOGdCbHVMOFBFaU5RUS1KMVJRa3ZmQlc1Z01zUDdvcDFUVTJaektySHd6U0Fi0gHYAUFVX3lxTE9WRUdvbW83ZVV2d1pSd0dVV28xMmFHbW1ycUNjWHhEQ3k1ZmVMQWwyQ244aXVmRVRqblRScHJ3d05sSmVwSlJMRXNycnFDbEFGN2FCRVhIbVMzcVhsa1RMUGthMUpRRjhpczNBZnhfb2VubjFWOG1CeXphOHRmalJYZnZpM1MzWUE2RHpvekYyNFRJZzY5Vy1RNXZKaDkxSlZUTlRhR1FrdVlhbHRWd2VZcnlrMy02RXA0SVpOQUNkcGNIdWpkbWJSMEJKUUxRaE1nbDJLOXd2Zw?oc=5)
 
