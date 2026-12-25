@@ -1,7 +1,2299 @@
 {
-  "generated": "2026-12-25T09:16:26.004755+00:00",
-  "count": 1470,
+  "generated": "2026-12-25T16:02:38.914416+00:00",
+  "count": 1490,
   "news": [
+    {
+      "id": "29374290f52e",
+      "title": "Salvador Macip, investigador de la Fundación Pasqual Maragall: “Los nuevos fármacos contra el Alzheimer son un cambio de paradigma” - Diari ARA",
+      "published": "2026-12-25T15:48:05+00:00",
+      "sources": [
+        {
+          "name": "Diari ARA",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkJfWVFGVTF5ZFBYMUE5aVc0UHZ5dENsZmNGTUV3X29CX1ZQN3RxZGNrMTBNb014WmtvVXJJMFdaUUFyWDJnN1RqX292X1ZnRHBEN3lBNXctU0NFSk1FVHQ3TkY1U0EwU3RaVXF4eWN0WVM4dE93WG1Cd1pKWGdOd2t1M29fVlhMNVRrSFgwemJ6d280Mm9uX0J0LUJmOGQ5ckVsN0FTenJxYUt5M1U3NndYMldQdmFwMjN6YzZ3M1Q3cGdqRlFuenJ4bVpLQlNBWVdlSGd0WEpnYV9UUWZmYU9hUFQ2R0hYVXlSbUk4a0ZwWjc3UmpBQmtB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "70aec86dc43c",
+      "title": "Un agente de policía móvil dona plaquetas para salvar a un paciente en estado crítico con hemorragia cerebral.",
+      "published": "2026-12-25T11:01:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHZ4RzdqX1N2cXlmWVAxeUpZaFRYOFBiMEpiWWNBaHc5Y3lUaUhORTB0X1NEdzFnMGlVcUVMcGFhTUpja29pdGVWSjFLd1ktaThuOEpEMzRXN1pVYVYxRGZkQTF4bUhEVVQyOUIxTWVpV2thVktycHVURXc1SXNRdVlTUHU1ZkNDckhFTDZBY1dLcnR4bWlVOHdRNFZrTTJvUzNJeTdRcVoyM2NP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "amlodipino",
+              "name": "Amlodipino",
+              "url": "/drugs/amlodipino/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5561b7d11ada",
+      "title": "El norte de Vietnam sufre un frío intenso: los médicos del hospital Bach Mai advierten que un derrame cerebral puede confundirse fácilmente con un resfriado común.",
+      "published": "2026-12-25T03:18:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "derrame cerebral",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "resfriado común",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec565da259af",
+      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
+      "published": "2026-12-24T13:02:39+00:00",
+      "sources": [
+        {
+          "name": "El Periódico",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "artritis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "03922ac3e1fe",
+      "title": "La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas - 20 Minutos",
+      "published": "2026-12-24T11:45:51+00:00",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustina",
+              "name": "Bendamustina",
+              "url": "/drugs/bendamustina/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabina",
+              "name": "Clofarabina",
+              "url": "/drugs/clofarabina/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "Lenalidomida",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazina",
+              "name": "Procarbazina",
+              "url": "/drugs/procarbazina/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastina",
+              "name": "Vinblastina",
+              "url": "/drugs/vinblastina/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6168169f3548",
+      "title": "Controla la hepatitis B antes de que sea demasiado tarde.",
+      "published": "2026-12-24T11:22:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "dasabuvir",
+              "name": "Dasabuvir",
+              "url": "/drugs/dasabuvir/"
+            },
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c0dd5cdd944",
+      "title": "Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia",
+      "published": "2026-12-24T04:00:52+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamida",
+              "name": "Zonisamida",
+              "url": "/drugs/zonisamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "289d87c2f612",
+      "title": "10 avances científicos previstos para 2026: desde la revolución de la IA en matemáticas hasta los tratamientos contra el cáncer.",
+      "published": "2026-12-24T02:18:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVU3TFhINVBBeFc1akpka3JPcENVTmJ6MnE5M2ZESWg2MEozSzlsTGJEMUxVa0Q4OFlXM2s3alFiSy1WUVJIUTF3YXk5aFpDRXNZODVub1YybEV5ZzY1eU96RzI3Wl9UMTU4bjJfNUZKemJUbkhVclc5X3pJVkVRSFZvc0pvXzJJcEljR1BWX0VrRXdiU1Nod2dSTmpXNnJhdzA5UlBkNzdYbjFIbzQyelZxc20?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustina",
+              "name": "Bendamustina",
+              "url": "/drugs/bendamustina/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabina",
+              "name": "Clofarabina",
+              "url": "/drugs/clofarabina/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "Lenalidomida",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazina",
+              "name": "Procarbazina",
+              "url": "/drugs/procarbazina/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastina",
+              "name": "Vinblastina",
+              "url": "/drugs/vinblastina/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8420e68a79fa",
+      "title": "La Agencia del Medicamento estadounidense autoriza un ensayo en cáncer con un compuesto similar a la lejía doméstica - El Mundo",
+      "published": "2026-12-24T00:24:08+00:00",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4c1BGWjhBQWRlaXBOS1J1OC01R3B5UnBjbW11LXk1UUZ0TmhUQU9oczdyejdQU2pscXd0TUtBWTBXeDhPWFJBdVZIclJnamhadktHZy1aMjUwYkNuRTk5VkR2YjJTWXFDcWtNMlA2UmpTWG0xMmJiWdIBeEFVX3lxTE80bllDbG9ONWpkQWFBdEhQeVV3b3B6bzJzMVotVl9GdEkxM3dLZ000TFJYNWtpZXZzTHJ4bVJmb3FILWN3S0RIaV94dkotVU1wNmxuQ0JySUNNdDJnbHIxZE9LLWhXbHN5TXpBR1kzbnRzZ3hVc2d2dA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustina",
+              "name": "Bendamustina",
+              "url": "/drugs/bendamustina/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabina",
+              "name": "Clofarabina",
+              "url": "/drugs/clofarabina/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "Lenalidomida",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazina",
+              "name": "Procarbazina",
+              "url": "/drugs/procarbazina/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastina",
+              "name": "Vinblastina",
+              "url": "/drugs/vinblastina/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d25fb11e3fe1",
+      "title": "Florida registró un aumento de casos de varicela mientras avanza el plan para eliminar la vacuna obligatoria en las escuelas",
+      "published": "2026-12-23T23:50:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkQwSFF5aUFrWDZ2ZXI2eXcwNU9fSEQtYUdsWGpfWWo2bU5Xdm9fYVNiWG4xZF9JeVpMWXRuRFN4ejdtZGRFREloVHZQZmg2WkJ6RUZFV2hyNVN2cElNQ1V6eVBNMDBvTDUyMzNHTkVmY2QyR0FfcmNrMktPTmItY0hEeWZMTWstNG9UVVR0anR4RnN3dE54N2c5UGtieGNwTWZhRFJlVFBvMDgzSFJyaWxJeFp3VnNQZE1NSkZzSmhPcFlBcGEtYkVSWk02XzZkVzZoVnpjbExtc1VRNHhSNFpEY2ZaQTQzMWxQVXRVRmtmUS1XLXpoUVJNNW56a1A3dFZXVVRB0gGgAkFVX3lxTE1ocTllUzBIazhOM05LYWpMOWRrSU93YTJveHh0M3dyWGV0LV9SdHBnMExxTW5HOFBzVEY3ZTJ6eUZoS1ZzT2Z3eG16NTF2cDhCd3lQYTNXaHdkRDVRYXpGQ1dIQ1NuNlVsbHo0U0Z2elhTaFRSMTRpV0ZlbURHeS1Hd0kyNFBXRE04Nnh3YlJURjJWUjB1X1UwcVF6eEF1V0I0NnQ2WkdsaDc1SHY2WnM2aTluWVg2NFB4WFlWcWlEQV9BYUxYZnZJZ3JBNUFKc3gwcTA1NUlJZEw4REExUFFzVUdSYmkzU2JoN1JiREtTbC1GTUdGaU1Mdmd6SUtRZmhIVXJLRjRZR05pZ2hzWWJpRkI5QVpRRzl1clpIcGgzOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "varicela",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0df93423fa6a",
+      "title": "Sanidad quiere acelerar la llegada del fármaco contra el cáncer de páncreas - El Correo",
+      "published": "2026-12-23T23:07:52+00:00",
+      "sources": [
+        {
+          "name": "El Correo",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZWMwOWo1UHh5LUZLSUNsNVhyUnVxR0lNR2JiLVhIT01yR3hYc0xFYURXSUlBNTExLUxtbzhGQnpub0FDRTFFa2MzSzNJM183LUZIX2RUUld5LVNUYk0zcUVBbERhcGFFUkFnVWp2NHI2T2RsM216NjZiUzh3WjZhQjgxdXNIX3Jja1FNSkZEVzlJVi0tVlBUdy15YUxqOWhmc1MyZXV2eWZ6eGNKak42Y1JpNzlOZnZUbFHSAb8BQVVfeXFMTVVYLUtyM045TG5iRHN4WXVwXy1GMnFFVmdOejZOUDFfSTAtZ0tWbE9jLUc1anRSVkI5RnUwQ1hjZnlBWDR0eXZpOVF2WUxoNHZRLUVGTXdKeGVxeC1jMldnNmZsbGdjU3A0UmtmUjhnMXVTYXFtTFhkSHlvY0ZCZXFqZkp0UjdISW9QMUdRQTBVcWZHMlhHZHlTX0g3Z1VIYXBpcEE5djBqaV9EeDFIVUQ3bTlnandwOVRRamtrVG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustina",
+              "name": "Bendamustina",
+              "url": "/drugs/bendamustina/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabina",
+              "name": "Clofarabina",
+              "url": "/drugs/clofarabina/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "Lenalidomida",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazina",
+              "name": "Procarbazina",
+              "url": "/drugs/procarbazina/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastina",
+              "name": "Vinblastina",
+              "url": "/drugs/vinblastina/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3eae0424c6e3",
+      "title": "Qué es la fibromialgia y por qué afecta más a las mujeres - Medios AZ",
+      "published": "2026-12-23T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medios AZ",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVpPb2U1TmtTQTB4S2ZOTlJtSGRaWldCV3l0N09leTdfSFgtSEI4WG1Mc040NXBSYjVfeG1UWkZyckRNWno5TUk2UmUxWWtOSGlyTmNEeXBmajU3ZkxsRDdhMkpkeHZlbWhQMkRjMWN2eElwdW5vZ2RtcmJ1bGNOTEl2eUtRR2pjTXBnT29NcVAxeHg2ZFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamida",
+              "name": "Zonisamida",
+              "url": "/drugs/zonisamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e859a8fb347f",
+      "title": "Castilla-La Mancha aprueba su nuevo Plan de Salud hasta 2030 - EL DECANO DE GUADALAJARA",
+      "published": "2026-12-23T18:23:47+00:00",
+      "sources": [
+        {
+          "name": "EL DECANO DE GUADALAJARA",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQalBGTy1MQTdDcGFja2VhYkJnYzN2QjF2Ym81U29qSHdMWTN3T2U2ZjR0VU1USFNmMnZBdlZ1MFBUZjI0ZVVkWFIzc3o3MHluekpoY2p5S0xIOEg0ZVhOQWxMRHBEZW5IUXFlUTFiRFRpejh2YzJVdmcyYk5GTXdzZ2NWMG52anl4cFNUdEd1WUJlZUtGd2dOUmN4S2kxYlI5SklyaURRTklndlh6VFNLT2NleVowbGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dd917b92f0e",
+      "title": "El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.",
+      "published": "2026-12-23T13:25:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d02037681586",
+      "title": "Destacan varicela y VPH en los registros sanitarios - El Mañana de Reynosa",
+      "published": "2026-12-23T12:14:00+00:00",
+      "sources": [
+        {
+          "name": "El Mañana de Reynosa",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLUhFMVRBczFmX1hTZnd2OUx2c0VKRVlDZWk2OTdHY2NrUXZnS2tzOGZRZDA1aTlGY3BjMXRMSVhwQUQ0ejROTndZdzBOLUlsY3JOV00yaGZYVkRkRTRMTUZOMkZWNDFlbENkU3M1ckNCOF9YaGh0OFg0WUpIOENUSGFqbFZkU01Ta0hGZlkxUlBRb0XSAZgBQVVfeXFMT2ZwdlJPdDJobTFxY1VKTnctU0tHNW1oZkRieU5QcWtLTi1WU1Q2ZHFKXzQxLVJRQUpTc0xqa3lDSDJzSElFV3pwb2h3X3plTE41ZkpGeHpvcWhrQVVOUDVjVHpOWUE5eWZjdDNzS283aWFNdXB3cHUxZWhCV2s1a0JKYmp1WUE2RHpOZTRmR0t3NGtNRnlscWo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "varicela",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc5d30138859",
+      "title": "Descubren que medicamentos para la diabetes aumentan el riesgo de fimosis - La Razón",
+      "published": "2026-12-23T11:27:17+00:00",
+      "sources": [
+        {
+          "name": "La Razón",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGl4VGhTTjI4OG1FWVlTU002NlhQMUxyRHJKdVNROFd0enV6ZzVOSWg2TkNSdDgweUNNRXByVlp3LUlKal9BSE9WcTFZNVFxdDdqc2dJV3QtaTdCcW81R0JWUVpKVGJnSkdlZ0xCOHY4ajY2c29CWUJFMGJNV2h6UjhycU5XdlQ2QV8wS09wZW9lQ0Nad2ZIOGdCbHVMOFBFaU5RUS1KMVJRa3ZmQlc1Z01zUDdvcDFUVTJaektySHd6U0Fi0gHYAUFVX3lxTE9WRUdvbW83ZVV2d1pSd0dVV28xMmFHbW1ycUNjWHhEQ3k1ZmVMQWwyQ244aXVmRVRqblRScHJ3d05sSmVwSlJMRXNycnFDbEFGN2FCRVhIbVMzcVhsa1RMUGthMUpRRjhpczNBZnhfb2VubjFWOG1CeXphOHRmalJYZnZpM1MzWUE2RHpvekYyNFRJZzY5Vy1RNXZKaDkxSlZUTlRhR1FrdVlhbHRWd2VZcnlrMy02RXA0SVpOQUNkcGNIdWpkbWJSMEJKUUxRaE1nbDJLOXd2Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "de94d3ca0e04",
+      "title": "Delgado ve con pocas expectativas la presidencia del Congreso de Cayetana Álvarez de Toledo: \"Es una persona con fobia a la pluralidad\"",
+      "published": "2026-12-23T09:52:29+00:00",
+      "sources": [
+        {
+          "name": "LaSexta",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOOFVuT3R6Rll5alZpbUVfc0kzZ0RmYUdwSkt0WVpnTjVKcUhCR1RoMHRCU2VibVNPaHdEVXBQRlhkd2pWcXNzSGcxemp5YWJxVXI0WW1rc1JTZ0M4SzZhZl9PdXpHT1dNd0tHdE0yZDJfY0dGN213Rm1FTDRkR2t2MVlZbk1qZmNMajFQX0NGdlJGZUljaXh3dUJXWTU4aUNFXzQ4Szd4VVdxYUpYWUh3T3UySENLYk1iR3RKOGJtQ2QxakJrMVlnUnNfdEZPQ1BZYlJGUXhmX0NnNG5NWTRlTWNoVndQV2J4cWpxVWZUVlRuc1lja3NrZnZWT042RURXWDNBcV8tRVhGS2UzckHSAY4CQVVfeXFMUEUzTUN5MF9LLUFIZE5FNllVenczYmRteHBZY2RiMTRhNjF0TnFQQUlZbGJhcmlnMGxYMEpRV0VjLW5DcERjYm1WUXVGOHVaRTExZnBjSERYQS1wb0RVTXlmUHFUSzlxRWxFNE1oN1RwemNQQUp4ZFZuQWxNUXVPTHp6RlJwRVgwTDZfSzh0NC1VLW54NFJKLXpVc2lPOFAzSnZvYTgwSlZjRVQ1QURZMjBWQTdCelZmZVpXVmR1aVJHYjRDQzZYdG1LRWRuNXY3NHN3cnNiM2huekZFRV9acXJSbVBIRnJTYnJoVTJjTjR4bHhTSGhvNWVubzJxZmdxUTkydHlwTUdqZng4cnN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodona",
+              "name": "Trazodona",
+              "url": "/drugs/trazodona/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70cce0656305",
+      "title": "Delgado: \"Álvarez de Toledo tiene fobia plural\"",
+      "published": "2026-12-23T09:51:57+00:00",
+      "sources": [
+        {
+          "name": "atresplayer",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbEZsVUh4SmJiNjVRaXRQYkNUdHduZ1pJRkJTZ3VWR19DcHBBWHJ1aDZfaUhha0tYUzdSbEV3Y3JZLVpNY19PaEhjWEtoV0s5V1d4V3NsSFJRODJYamk2WnlRZ3BkbjNXQThfVWJmWWlHaHRPLWgtbm5JV1c5TWEzeVI1NVk4eVVvc3kyTzZxUjlIV1FoblZYZkd0eWk2SDRCcE5Ma1RpLUhURmVndlpCdVpYQUJoNEIwZzdwaE9EdGp3cHJvWlRKOThZOF9PaUs2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodona",
+              "name": "Trazodona",
+              "url": "/drugs/trazodona/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8290e1b0d365",
+      "title": "Sanidad anuncia más de 5 semanas de desabastecimiento para un tratamiento común de la hipertensión - Redacción Médica",
+      "published": "2026-12-23T04:14:00+00:00",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU1JuMXVybHREVDZyc2NWRnRmZEhJYXV1TTJiMWloeWNRX1FSWk9sc1MtcWM2aUlxVE40QUtCcXZiT05CY2FKNXcwNjg0SUR0QmNueW1ZQUNSNm9leU5Dal9LWkExeEdrdmhQbWlldS11dERCRGFuRmRJaVNQUmF2VnlTcDVBNERLczBtYjN0TGljVjJ6TkltMDIwc21odk5oSkVWbVhBaHd3SGdTZ3FFalZJOWh0RUpvUXBlZ0drT1ZrT0RRR05Nc2lFb2ZQVVh3ZmFBSUxxWkJNX2VfXzRhOURBc1VnNTFIemJtU1k0cXNoRVBJX2h5SHc4Q2xZOFBuVm5fVjFlUHXSAY4CQVVfeXFMTWhydjhCcDByLVNGOXpzZWV6bjU5azRETFFUTmZ4VGZkNzhVTE5DdEMwbHBKMnlCbWRINnlfSjJwMFI5SU9NRWs3NmxGSmtCM29KajJISDRydzIwZ1RSLVpSMkVpVWtSRm5RcHdzR05lclhrc2FXVFprak4wOGFnNWROcDhUWE8yT281OGRSNUlYQzBVSk9xR193Rm1teDdZMzRiREsxNi0tSmp4cUQxbl95aVdaS0FXU1lJYkkwcjN0bTZWTExSN2Jnd29GcGRJRXJRVjByQVV6ajJZdzNZVlhhd18tNUREblZxS1F0YVBtMG43LVl2WFFjNE9YbEo3OV9Hb2pNamhmTmJwY2FR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3d37a1ce99ab",
+      "title": "Derrapó en su motocicleta por el pavimento mojado y sufrió una hemorragia cerebral - Contacto Hoy",
+      "published": "2026-12-22T20:29:31+00:00",
+      "sources": [
+        {
+          "name": "Contacto Hoy",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG4wT3lNM0pkTmRSU01YWVpSdlNwcTcydEFRdEpMLU5sbTJzY0R2U1I5RUxWa053eEg1X29HRzlPSHBHOVhCb1diUkJSQ3hYNEttUlFtSGFFZm1oQ2tzLWZ5M2NZaDFaTDYxZnZNWkZ3eTZxV25VU29YbF9wLVVLb05XU2NXNHJfalBod0cxc3ZZcXBJQjJGM0ktZTZfZnFUVnlvUm9WbldJSVlqbzhSaDZ3WEJzVWNOdmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "amlodipino",
+              "name": "Amlodipino",
+              "url": "/drugs/amlodipino/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8f9314aa4d1",
+      "title": "Sanidad confirma problemas de suministro de 35 medicamentos para el asma, la hipertensión y otras enfermedades: esta es la lista - El Digital de Albacete",
+      "published": "2026-12-22T20:24:17+00:00",
+      "sources": [
+        {
+          "name": "El Digital de Albacete",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSnJBOG1GbXhRcjAtVTJHcV80d3l1eG9MWENDYVhlZUdDLW5DRlI4Rm1JYmVlaldJbU1NZXJHUndLRjJyX3kteEhTdzF1ekdCWkdWczRER3FOaHJwajhXQkdLSzBHY1l5Qks2ajJpZXoyR2NKRjRqZm15WVYyclJYSXNEeHl5dkFON2Q3NmZhekZkT1liSi1ta2dndjhidFpncXYtb0dwcnJPSmkxdnhDZVJIcUhmUVlQNTFEUnVkVjdDNUY4M2oxT2NSMVNqMGpVdklyOFFIaVN5RDQ4MlpSNjhwT0szTGRiZmktVGNBeld4bDQzdUwxVnN1aTF4Y0Y4VTducw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4138bd1d94ba",
+      "title": "Cemdi-poze de Regeneron supera a eculizumab en ensayo de fase 3 - Investing.com España",
+      "published": "2026-12-22T12:05:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0I3UDlValp6UGw2cUFTWXhqTmVNQUozSzZ3OTJ0M3QwdTVQckhoa181X1d4SXhYUEtWSFNrQ2M4ODZTNTRpbmExQ05QaFJGYUhNQXM5Q21jM1Q0dlpXczhWN0hhQjM1akpYdkg0YkR4T1F2a0F1Nk41c0NmTXFkT1dJTXJBa0dLdEh0a2VYa3ptZ202cWRCaHJxV0V6cjNkaWJtZ2hCTWd2TUJ3aVFOS2hnUF9OTGxDaGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "eculizumab",
+          "name": "Eculizumab",
+          "slug": "eculizumab",
+          "url": "/drugs/eculizumab/"
+        }
+      ]
+    },
+    {
+      "id": "3e4ef6c56e63",
+      "title": "El Gobierno de Castilla-La Mancha apoya a Fibroreal con una chocolatada solidaria para visibilizar la fibromialgia y contribuir a sus terapias - Gobierno de Castilla-La Mancha",
+      "published": "2026-12-22T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Gobierno de Castilla-La Mancha",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzFrOTNzYlBvbG84M3V3OFJNSGgtZmVZRTJWbGViUjZRV2lnWHN4dXc3UU5UQUJqbnVya2cyRU5qc2tJNTJSemxuUWl2UVhYeEZpU2pWYWp6Y2kxREZ4ZF9DYnZmOHZBbzR0bG45YXlEZ1IxemdRcXhNck9qelQtVFRxenFCbHhoVzdlQmRFVnBZMmNsWHhNaGZLSFo0WFc5b2VEMEhUazd2MkNPeW9pUi0zOFFHeVhCeUI2LUhKZEVIUUtScFVTUlNaaW5vSi12R2dJb2hBU09FaUVkT0ZNZ3Y2ZV9RTFY0U1gyZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamida",
+              "name": "Zonisamida",
+              "url": "/drugs/zonisamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7cf7f1b11305",
+      "title": "Muere mexicano bajo custodia de ICE por hemorragia cerebral; SRE exige aclarar las circunstancias - Radio Fórmula",
+      "published": "2026-12-22T02:10:47+00:00",
+      "sources": [
+        {
+          "name": "Radio Fórmula",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGZiQjQzTkFOQ3h6UjdGUXJoNVdvdDFvTEhoRmNBUWVCMzh1QWktb1lxZDM4RXJZYnFCWTBGVWp6aWNNU1ppLUpqbEJoUDN3cjFmSmV1TERUYXVHamQ1VVFITVlzeDRmUHFhRzlnblphSFpzUUpEOWVlQ1BYbmdvVm5RY1V2TTg1dDA5LXl6YkQxbjJwMEFNWlFWLWZuc2FoTmZ5eHBHYjZibjZMWElBNDNkYXlLcVNMMTJ6cHp1Yzdjd1A4QWtYLVpNaVh2VDZOMVBkak4yRExmUkJmUFNERWx6cXN1b0t5WW1ObdIB8gFBVV95cUxQbXh4SW9GZXQ4V2RlckpaaVB3LUI2VVh6QWNnSzdUZldBcHJ3c01KZU96NEhyV1dwamhMYURIVzl0T0N1UWlFa2J5ai1hOEwwUEFYd3pzNUNLZTUwckNOYlJEVnpmUVZZWWZ2R213alpIWmw1aHNaeThWY2hPVndmRTN3WWVIS0d0WUFKUlVadnEzWjdIYWxUY2ZMenQzUjZRYXhSTTVya01qLWdaUHQwZGdCY2NXRE43NzRiSThfWHpvOGNZZTBLVUxMNWF2MGpaUC1CamphQ0ZSM3FMdFlPX2laMWQxZUwxbzU2WHRNbndqZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "amlodipino",
+              "name": "Amlodipino",
+              "url": "/drugs/amlodipino/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61e658898e09",
+      "title": "Atiende CAPASITS a 200 pacientes con hepatitis C en la región Norte - Capital Coahuila",
+      "published": "2026-12-21T21:49:31+00:00",
+      "sources": [
+        {
+          "name": "Capital Coahuila",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHhuYm5SQThDVmRJVFVBRUpabVhWR3lyOVc1V3NMX3BBOFBnWUc2Y1V0N1lkY1dWd0cwYVJNSy1sLXduc3Y0OHF4ZVBZNXd0cGtOV2hWWHEwa1cwdkRkSnJjdHN5ZkdHcEZvYlBpQjFZOEdYb0k0Mkx0b01ONkNXZHJScEc4N3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e0c320fd46a",
+      "title": "Una limpiadora con fibromialgia logra la incapacidad absoluta con el 100% de la pensión después de que la Seguridad Social intentara dejar fuera del juicio el cáncer de mama que le detectaron durante el proceso - Noticias Trabajo",
+      "published": "2026-12-21T13:16:18+00:00",
+      "sources": [
+        {
+          "name": "Noticias Trabajo",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNZnp6WWo5TXFXNlpUNE5IYmlIVk44V1lkbGJrRmRvNHhpLUlGa1l6bWZTa3FUSWt5SWhrUjBmSllNLVBRejY1b0FaM003d2Joc0swcTRoM05SbUdSNi1XcW5EenBYUG16OGZzcm1QYXNFLUNEU1ZNWnRKOWlrOFp4aVFQWlJQVURTQ2RUbzRiWmtxRXlBdWI1bGRzTUE5TjI1aHpSU2h1ZWVqX1pOQndVcXp0cWE2dElXUG9HY1RlVVR5ZE5zTkM3QjVvbFFnczN5eTQ4QjItY2FKM1duYXViZGcyb25VYThRZW9DX3RRTzBxN3BUYlNJY0tKUFRxZ0xtdHY3VkFSQmx5TFEwUkFTUE1BTjlOaXU4V19PVm1ObTM1LTJ2emFVMFZMNWRmMU9mUDFsLVlSVjd0d1I2T01QSzJtMmx5STY1MmRLaTNRaklKRUlJRjVzMUdjVkdlR0ZFa0hGeDdHNEdKcEtmcWxoU0xxX1FoWlHSAfwCQVVfeXFMT3B4akY2YmJwQ2RlMG93Y1BWZkVMLWwyMmN6M1FiTzlsM2ZWMGduV3MxdnVIa2J3SnJuNDFUZGpGTGVTbGRYUUJaT05BV1hCUmZxdDhsb29MLVlnb2toaUQzbVJfQ3hKbmsyX0UtcmxlQkFQVlhyaER4VGh1RHFwNTQ1dHB4Yk55QzBNUjltQ1hmMm5jUFNHZTh4QjFhVXdkcFpoMGhCYWtrOVU2YmZvaEwxVXQxNW5paGxtUXRhQXo4WVJqYWJjLUJOSGJxTzNXNG5rRDVJZVVTdzhKQWgtMmZIRnU2LXo5NFU4dGVPb0hQV2lUZ0M0MEIzX2E0a1hUV2ZiN0gyWGxhdVFOM1UyLTk4bTBvT2JnNlNNTmZIaHJnS1YtTjdDb0MzSGpzd0dkbktGOUdqeDd3THhDaURPT3FKeG1iUnJsUWVVNHl6c2NmRXk1bnNjR3dmaUxDNFVXZktXRE85bmd6aVJMelR4eWlqNVpsLXBLckVPZWE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustina",
+              "name": "Bendamustina",
+              "url": "/drugs/bendamustina/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabina",
+              "name": "Clofarabina",
+              "url": "/drugs/clofarabina/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "Lenalidomida",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazina",
+              "name": "Procarbazina",
+              "url": "/drugs/procarbazina/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastina",
+              "name": "Vinblastina",
+              "url": "/drugs/vinblastina/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamida",
+              "name": "Zonisamida",
+              "url": "/drugs/zonisamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db9361dd9c5b",
+      "title": "Pruebas de factor VIII podrían pasar por alto riesgo hemorrágico en mujeres con variantes de hemofilia A - Lab Medica en Español",
+      "published": "2026-12-21T07:41:15+00:00",
+      "sources": [
+        {
+          "name": "Lab Medica en Español",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFFnSE5XNDV2M1E0YVhSOHRoRnpZVTFfRFUtSW55MXBzZmVGa3pQWDJWUGxCN2EyS2xqNXVLQ2NrVEljcElpcU11SDJMRmNyT0IyVWpiUXJ1NkVpUmM5OUJYUmF0VVZtUzdmcHhCekJRS1JER3RNYy1fMkpOYm9RVEFQbVRBWWxYNFdKVU5YaFZCOEQ0dXp0bDU3bDlVSXBKeXBGMGJEMlQxeTF0bzAwSmZIc0JJUkM3WWNMTU9kWUs2Q25oQTE5MGcyLVVjOWFGWWsxd18yZFNMMlRud0Zpamk5T1NRRG1ObHVNTmxlcnh3YzNQMnR0R9IBggJBVV95cUxPUDlWQXI3OFRfazVnQ29FV1lWZmtyRkJaOWh0UG9BeUVuSG1ubVRzN0lyNFdHa0hVM0tNcHAzZUowaGRrZVpjUnpTbzhBZFVrUTZDQ2poZ3pkUm80YXIzb2xpa3NVNi0wcDNVWEVBQnVwaXRnNWpMc0RvcjNoWXRRYms1UkNZdWwxWS1heE5ON092d2N6bnE1S1BUbGdKVkw4eEhlbkNaZVhTWHlwWk5iVjFWNnVsYWhCbnVOS3ZwcFNTSjRvcldlTGZ0QnV2ckxocWxJNDlTMHBkUi1YdjZGdFhqaVZ4VEx4UEtPRkJoV0VCX3JQSmxyNFRGZUp5cDFGV0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            },
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd32f70880da",
+      "title": "Se realizó en nuestra ciudad la charla de concientización sobre fibromialgia - La Dorrego",
+      "published": "2026-12-20T16:11:42+00:00",
+      "sources": [
+        {
+          "name": "La Dorrego",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb21mb0VqWmZBM1hLeUFvdjFiTXRaMmJONnZ2T2FObF9vZWwtZjBuc2I3VHBpbHhZcmFJOUMwZ3VGcXFuX1RFenVrTGZVTTcyUEJCb1hTc2lCT1lJYlc3R2FoYUJWZlMxS1BOMThLN0JxYnk3TTB2LWZScW9wQV9xcXF3NVpkMnlIZnl2bnBhS3dta05sZVk1cVc1djdlOHdiempTNDZ1Rm4wbGk0NzNmb2x4MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamida",
+              "name": "Zonisamida",
+              "url": "/drugs/zonisamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "532d08326c6b",
+      "title": "Qué es la fibromialgia, cuáles son sus síntomas y por qué se presenta con más frecuencia en mujeres - La Nación",
+      "published": "2026-12-20T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Nación",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYjhKdGdJTmVtV3QxQjVmaHdkNHFhM1FleXJsaWVtY0NIMFVKVV9vWU9BUkVRaTI4ajdMdmhuT3gyc3k5STIzaTdvSmt6Ym0tNEZiekRTQjUzbzNpZ2l3dUZ5NlVtVFpiQTNOSERHQm42ZTB4RTlCN2lUVElldHRlLXoxQ3dPSWVEMzB3eE0tc1BuM3FMQi1mNGJvaHcyS1hkdHFJRGowblFQQzNDQXhkc3ZOM19hZGY3NnJZLVJKcDJhZHpwMmNIODBLVGFBZ1dySHAtb1pMWEFETlRHT0hjOFN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamida",
+              "name": "Zonisamida",
+              "url": "/drugs/zonisamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbdf4f87e18c",
+      "title": "Depresión, fibromialgia y presión alta, secuelas de la violencia a mujeres - Quadratín Tabasco",
+      "published": "2026-12-19T22:15:00+00:00",
+      "sources": [
+        {
+          "name": "Quadratín Tabasco",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3dyQ3UtZVNxZzRZdEJTMGc3WTJ0TDdDYVdCbl9faElZb3U1SnVPcFFJYU5TUVJnVDNmMWYzRDg3VFg1X0JwWXlPX1NDTl82U0hrb3ZzWmdUY29sUHRId1IzajRGMHh5a2dqZi1wdVU1WTM1MkhQUG1fbC1WdkRTM1JwT09Vb2RJUHVORUFxdzNMcGpoZG1oMk5lTzlteEFzQnlRRHk4U21vOEE1RnR5cEpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresión",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamida",
+              "name": "Zonisamida",
+              "url": "/drugs/zonisamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef9211206a07",
+      "title": "Sin seguimiento de tratamiento, 40.9% de pacientes con hepatitis C en Juárez - El Heraldo de Juárez - El Sol de México",
+      "published": "2026-12-19T11:06:06+00:00",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT0dIUkZKMXBXcmNtRC1NdGpYLUNWWklhUlZrOFllY1NES1U5OVFVSHQ0Rlg1QVIyRGFCTGg2aWUtd1REeGlpUWRLWVIzYVV6YU1PeDUtNVFvVkp6dDBFTC1VRERGZXpqVTBoQUtsTG40djJPXzE2S29oQmhOX0NMLUVVWlFpYkZTa2ZiT2NMYy1jOGZCNXU1WkowLXhMcmxWLWtUQ241ZlJJV0Nmci05enRveGhGaDZ6eVVCdWdJOVFERDhHZ09raXExV0YwWmZmcVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4225a3443993",
+      "title": "Un estudio en Castilla y León alerta del impacto laboral de la fibromialgia",
+      "published": "2026-12-19T09:08:00+00:00",
+      "sources": [
+        {
+          "name": "SoriaNoticias",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1iTXAzbEREelk3QmxmX1NnTUJNb1AzNl83dzkxcFYyMjlqWHVwVUEtdmJ4cFViLVV4dW84TGlaOWMyenBlaFhzLWFUMnZjZHNKWnRkSmpuenl6Qml5RWZxTUNKV1hteVp4RjNxaG9QS3VHc2x4MTJRT1ZIdUJTWXFZWlZDN05RaTRwM3NMT00zTFNzSFF2TjZ6a0dvaDFTOEppZFlzZ0tlM2RaNE5vZzYtYXZaWldCcTJ3Yy15cFhOS0k1Wmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamida",
+              "name": "Zonisamida",
+              "url": "/drugs/zonisamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a0e999c7000",
+      "title": "SALUD: La Asociación Andaluza de Hemofilia, galardonada por su proyecto de golf adaptado - Canal Sur",
+      "published": "2026-12-19T08:51:00+00:00",
+      "sources": [
+        {
+          "name": "Canal Sur",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjNCODlTT1ZaNjQzQktsdVFyVnBGMXcyckQ4UFk3UG5yNWM5Y2F5RmJHWUl5VU5yTkJmZzctWF9MemxaZDNBeWlwWUN2a3hPWFVPeTFyT0UtUkUxX3FYbm1BTzd5dk1YYmFjWF9PckZHX294X1VpeXQ0ejV1UW9tUlFBN3NUWUVjbkhCTHBVOTlWc2Y1QUNkdHduV09ZY0V5d0NWOE9CYlpTMGNu?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            },
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f4ba7b13ea1",
+      "title": "Muchas personas necesitan trasplantes de hígado porque subestiman los riesgos de la hepatitis B.",
+      "published": "2026-12-19T08:41:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "dasabuvir",
+              "name": "Dasabuvir",
+              "url": "/drugs/dasabuvir/"
+            },
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f923e7c28c5c",
+      "title": "Galardón para el Chuac por un decálogo sobre la eliminación de la hepatitis C - La Voz de Galicia",
+      "published": "2026-12-18T17:15:32+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFZrVzJUblNpSVhwdW5ZbzM5c2VyaGVQV3hKVTE2aDZhQnc3MHFSM0pXUUxPX1RCMFIwNXhVZ3VGdEc2U2FhVmRvb1ViVUZqa3NiSVdQcHR6dV9ST210a2UyaTh0dGtTZTdLSGx0REVHeGVSMTVFWGNieFBCY1VYaUNPSllvTFJfRHluenNFUE8xU2xHcW1kOWNhQzVrencxSThWdVNzRElyM0E2RnR6S3pjaXVNbTZpbnZ6OEh1Q2NxLU1PTTNBZVRsR1Q2UFNt0gHsAUFVX3lxTE9JQnFZM243R0dlUkNfSXo4Q3RsSTdhQl9MMDNGZW4yMWU4NEhRaFBCNHdtV3lyS0ptR3RsT3ZSSGp2cTFXLWxGck5rbUtHdHFIVHJ0LVd1V0VqZWhyRHdfMUlnaGVzT0lwVlNLc2VxOTdpdEQ4YVZ4SEZUUWV1UmpPb2Y4d0FZZXFHSXowc3RNV0tPRGNYWDdXU29kN1hvNGlfZmZvWnE4R0tUVklESjJySElycjNrcXp3WmxZeTY2YmxnbTQ5YWlMZEQ2YXFmdmRLVUNSY2hzQzAzS1hEaXM2Wm1pd1JXcDh4TWh4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7eb98be55370",
+      "title": "El Complejo Hospitalario de A Coruña logra la certificación de excelencia por su labor para eliminar la hepatitis C - Cadena SER",
+      "published": "2026-12-18T16:24:02+00:00",
+      "sources": [
+        {
+          "name": "Cadena SER",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeDRpdzdOdnl4bnktQnh5bjgwVkVEYXFOWE9NRUZ4VlFFOTRmTkhiLU5GdHRvZkJjUDdRakZxaVRKdGZiNGx4NFJpU3M2dWpXaEQ4VU40c3VHRXN5dzQyX3JPcjZrSW5LZTU3X2JlUkw4T1FvX1N3aXJnZUx4cDhOQTlPU3llYUdldWM0dFIxeWdpVmZmeFEwelRoR2wxRWloVklYV3EyMXpjTzJvM1htRUlQUmRuT3ZMa2tIOE1Ra2huQ3NqUHZCVm1IS3lZTUNTOUxDLVlTTVVJVGp0ZzJIZEFrV2RURGN1SjduVk5HVWhSUTRRSENpZGphTXVoOFXSAZMCQVVfeXFMUFdSb2RxVTJWczM2YmNUZ0RMMG03YUNQcHNHdmdCa2U4cllhdUFndVpBQmRfQ1Q0dEpCMzdkWkJXM0ZFZnNGLXdZM0hfMjZnaXU2TkROSXItNVhmVnMwTjJkVGU2T1JKSWNnamZuQ2xKWjRLZFpPeGJfZHlUYlVJeXBOMFE0VUNRbDFqeXktU1VFS255T1A5aGhqTWVoSEZVbFhlSnVkSlNLaUt6SnhDdDNhVVFpLWM0YnZxS0lUWUppbTZuQm9zZ1lzMndpV2tHNU53WFA5NkMwMUhqSEkxMmhFWnZuaUxUT1hxMi1hRDI5N3REdVB0eG5KY0hqT044RUprdFRlY0FxQmpaSjBMTEFNZW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b73f0fbb363",
+      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "63584588a38a",
       "title": "Carolina Molina explica qué es el TDAH, cómo identificar sus señales y la importancia de un diagnóstico profesional - CAMBIO Colombia",
@@ -323,63 +2615,6 @@
       ]
     },
     {
-      "id": "5561b7d11ada",
-      "title": "El norte de Vietnam sufre un frío intenso: los médicos del hospital Bach Mai advierten que un derrame cerebral puede confundirse fácilmente con un resfriado común.",
-      "published": "2026-12-25T03:18:17+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "derrame cerebral",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "resfriado común",
-          "related_drugs": [
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "meclizine",
-              "name": "Meclizine",
-              "url": "/drugs/meclizine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "30582952e680",
       "title": "Yoar Corres, psiquiatra especializado en TDAH: \"Tu marcapasos temporal va a otro ritmo, no es torpeza ni falta de interés\" y señala la pieza que une diez conductas del trastorno - La Razón",
       "published": "2026-12-24T15:14:20+00:00",
@@ -569,225 +2804,6 @@
               "slug": "naftidrofuryl",
               "name": "Naftidrofuryl",
               "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ec565da259af",
-      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
-      "published": "2026-12-24T13:02:39+00:00",
-      "sources": [
-        {
-          "name": "El Periódico",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "arthritis",
-          "keyword": "artritis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "03922ac3e1fe",
-      "title": "La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas - 20 Minutos",
-      "published": "2026-12-24T11:45:51+00:00",
-      "sources": [
-        {
-          "name": "20 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustina",
-              "name": "Bendamustina",
-              "url": "/drugs/bendamustina/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabina",
-              "name": "Clofarabina",
-              "url": "/drugs/clofarabina/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "Lenalidomida",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazina",
-              "name": "Procarbazina",
-              "url": "/drugs/procarbazina/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastina",
-              "name": "Vinblastina",
-              "url": "/drugs/vinblastina/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbina",
-              "name": "Vinorelbina",
-              "url": "/drugs/vinorelbina/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -1199,206 +3215,6 @@
       ]
     },
     {
-      "id": "8420e68a79fa",
-      "title": "La Agencia del Medicamento estadounidense autoriza un ensayo en cáncer con un compuesto similar a la lejía doméstica - El Mundo",
-      "published": "2026-12-24T00:24:08+00:00",
-      "sources": [
-        {
-          "name": "El Mundo",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4c1BGWjhBQWRlaXBOS1J1OC01R3B5UnBjbW11LXk1UUZ0TmhUQU9oczdyejdQU2pscXd0TUtBWTBXeDhPWFJBdVZIclJnamhadktHZy1aMjUwYkNuRTk5VkR2YjJTWXFDcWtNMlA2UmpTWG0xMmJiWdIBeEFVX3lxTE80bllDbG9ONWpkQWFBdEhQeVV3b3B6bzJzMVotVl9GdEkxM3dLZ000TFJYNWtpZXZzTHJ4bVJmb3FILWN3S0RIaV94dkotVU1wNmxuQ0JySUNNdDJnbHIxZE9LLWhXbHN5TXpBR1kzbnRzZ3hVc2d2dA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustina",
-              "name": "Bendamustina",
-              "url": "/drugs/bendamustina/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabina",
-              "name": "Clofarabina",
-              "url": "/drugs/clofarabina/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "Lenalidomida",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazina",
-              "name": "Procarbazina",
-              "url": "/drugs/procarbazina/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastina",
-              "name": "Vinblastina",
-              "url": "/drugs/vinblastina/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbina",
-              "name": "Vinorelbina",
-              "url": "/drugs/vinorelbina/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4ae315ee8047",
       "title": "Ansiedad y adicción: el receptor cerebral que se investiga",
       "published": "2026-12-23T23:43:58+00:00",
@@ -1428,206 +3244,6 @@
               "slug": "lormetazepam",
               "name": "Lormetazepam",
               "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0df93423fa6a",
-      "title": "Sanidad quiere acelerar la llegada del fármaco contra el cáncer de páncreas - El Correo",
-      "published": "2026-12-23T23:07:52+00:00",
-      "sources": [
-        {
-          "name": "El Correo",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZWMwOWo1UHh5LUZLSUNsNVhyUnVxR0lNR2JiLVhIT01yR3hYc0xFYURXSUlBNTExLUxtbzhGQnpub0FDRTFFa2MzSzNJM183LUZIX2RUUld5LVNUYk0zcUVBbERhcGFFUkFnVWp2NHI2T2RsM216NjZiUzh3WjZhQjgxdXNIX3Jja1FNSkZEVzlJVi0tVlBUdy15YUxqOWhmc1MyZXV2eWZ6eGNKak42Y1JpNzlOZnZUbFHSAb8BQVVfeXFMTVVYLUtyM045TG5iRHN4WXVwXy1GMnFFVmdOejZOUDFfSTAtZ0tWbE9jLUc1anRSVkI5RnUwQ1hjZnlBWDR0eXZpOVF2WUxoNHZRLUVGTXdKeGVxeC1jMldnNmZsbGdjU3A0UmtmUjhnMXVTYXFtTFhkSHlvY0ZCZXFqZkp0UjdISW9QMUdRQTBVcWZHMlhHZHlTX0g3Z1VIYXBpcEE5djBqaV9EeDFIVUQ3bTlnandwOVRRamtrVG8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustina",
-              "name": "Bendamustina",
-              "url": "/drugs/bendamustina/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabina",
-              "name": "Clofarabina",
-              "url": "/drugs/clofarabina/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "Lenalidomida",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazina",
-              "name": "Procarbazina",
-              "url": "/drugs/procarbazina/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastina",
-              "name": "Vinblastina",
-              "url": "/drugs/vinblastina/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbina",
-              "name": "Vinorelbina",
-              "url": "/drugs/vinorelbina/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -1718,69 +3334,6 @@
               "url": "/drugs/carfilzomib/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "bc5d30138859",
-      "title": "Descubren que medicamentos para la diabetes aumentan el riesgo de fimosis - La Razón",
-      "published": "2026-12-23T11:27:17+00:00",
-      "sources": [
-        {
-          "name": "La Razón",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGl4VGhTTjI4OG1FWVlTU002NlhQMUxyRHJKdVNROFd0enV6ZzVOSWg2TkNSdDgweUNNRXByVlp3LUlKal9BSE9WcTFZNVFxdDdqc2dJV3QtaTdCcW81R0JWUVpKVGJnSkdlZ0xCOHY4ajY2c29CWUJFMGJNV2h6UjhycU5XdlQ2QV8wS09wZW9lQ0Nad2ZIOGdCbHVMOFBFaU5RUS1KMVJRa3ZmQlc1Z01zUDdvcDFUVTJaektySHd6U0Fi0gHYAUFVX3lxTE9WRUdvbW83ZVV2d1pSd0dVV28xMmFHbW1ycUNjWHhEQ3k1ZmVMQWwyQ244aXVmRVRqblRScHJ3d05sSmVwSlJMRXNycnFDbEFGN2FCRVhIbVMzcVhsa1RMUGthMUpRRjhpczNBZnhfb2VubjFWOG1CeXphOHRmalJYZnZpM1MzWUE2RHpvekYyNFRJZzY5Vy1RNXZKaDkxSlZUTlRhR1FrdVlhbHRWd2VZcnlrMy02RXA0SVpOQUNkcGNIdWpkbWJSMEJKUUxRaE1nbDJLOXd2Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "8290e1b0d365",
-      "title": "Sanidad anuncia más de 5 semanas de desabastecimiento para un tratamiento común de la hipertensión - Redacción Médica",
-      "published": "2026-12-23T04:14:00+00:00",
-      "sources": [
-        {
-          "name": "Redacción Médica",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU1JuMXVybHREVDZyc2NWRnRmZEhJYXV1TTJiMWloeWNRX1FSWk9sc1MtcWM2aUlxVE40QUtCcXZiT05CY2FKNXcwNjg0SUR0QmNueW1ZQUNSNm9leU5Dal9LWkExeEdrdmhQbWlldS11dERCRGFuRmRJaVNQUmF2VnlTcDVBNERLczBtYjN0TGljVjJ6TkltMDIwc21odk5oSkVWbVhBaHd3SGdTZ3FFalZJOWh0RUpvUXBlZ0drT1ZrT0RRR05Nc2lFb2ZQVVh3ZmFBSUxxWkJNX2VfXzRhOURBc1VnNTFIemJtU1k0cXNoRVBJX2h5SHc4Q2xZOFBuVm5fVjFlUHXSAY4CQVVfeXFMTWhydjhCcDByLVNGOXpzZWV6bjU5azRETFFUTmZ4VGZkNzhVTE5DdEMwbHBKMnlCbWRINnlfSjJwMFI5SU9NRWs3NmxGSmtCM29KajJISDRydzIwZ1RSLVpSMkVpVWtSRm5RcHdzR05lclhrc2FXVFprak4wOGFnNWROcDhUWE8yT281OGRSNUlYQzBVSk9xR193Rm1teDdZMzRiREsxNi0tSmp4cUQxbl95aVdaS0FXU1lJYkkwcjN0bTZWTExSN2Jnd29GcGRJRXJRVjByQVV6ajJZdzNZVlhhd18tNUREblZxS1F0YVBtMG43LVl2WFFjNE9YbEo3OV9Hb2pNamhmTmJwY2FR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e8f9314aa4d1",
-      "title": "Sanidad confirma problemas de suministro de 35 medicamentos para el asma, la hipertensión y otras enfermedades: esta es la lista - El Digital de Albacete",
-      "published": "2026-12-22T20:24:17+00:00",
-      "sources": [
-        {
-          "name": "El Digital de Albacete",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSnJBOG1GbXhRcjAtVTJHcV80d3l1eG9MWENDYVhlZUdDLW5DRlI4Rm1JYmVlaldJbU1NZXJHUndLRjJyX3kteEhTdzF1ekdCWkdWczRER3FOaHJwajhXQkdLSzBHY1l5Qks2ajJpZXoyR2NKRjRqZm15WVYyclJYSXNEeHl5dkFON2Q3NmZhekZkT1liSi1ta2dndjhidFpncXYtb0dwcnJPSmkxdnhDZVJIcUhmUVlQNTFEUnVkVjdDNUY4M2oxT2NSMVNqMGpVdklyOFFIaVN5RDQ4MlpSNjhwT0szTGRiZmktVGNBeld4bDQzdUwxVnN1aTF4Y0Y4VTducw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "asma",
-          "related_drugs": []
         }
       ]
     },
@@ -2297,25 +3850,6 @@
               "url": "/drugs/tropicamide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "3b73f0fbb363",
-      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -5907,91 +7441,6 @@
               "slug": "prednisone",
               "name": "Prednisone",
               "url": "/drugs/prednisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e859a8fb347f",
-      "title": "Castilla-La Mancha aprueba su nuevo Plan de Salud hasta 2030 - EL DECANO DE GUADALAJARA",
-      "published": "2026-12-23T18:23:47+00:00",
-      "sources": [
-        {
-          "name": "EL DECANO DE GUADALAJARA",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQalBGTy1MQTdDcGFja2VhYkJnYzN2QjF2Ym81U29qSHdMWTN3T2U2ZjR0VU1USFNmMnZBdlZ1MFBUZjI0ZVVkWFIzc3o3MHluekpoY2p5S0xIOEg0ZVhOQWxMRHBEZW5IUXFlUTFiRFRpejh2YzJVdmcyYk5GTXdzZ2NWMG52anl4cFNUdEd1WUJlZUtGd2dOUmN4S2kxYlI5SklyaURRTklndlh6VFNLT2NleVowbGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapona",
-              "name": "Entacapona",
-              "url": "/drugs/entacapona/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamida",
-              "name": "Safinamida",
-              "url": "/drugs/safinamida/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapona",
-              "name": "Tolcapona",
-              "url": "/drugs/tolcapona/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
             }
           ]
         }
@@ -41280,102 +42729,6 @@
       ]
     },
     {
-      "id": "cd32f70880da",
-      "title": "Se realizó en nuestra ciudad la charla de concientización sobre fibromialgia - La Dorrego",
-      "published": "2026-12-20T16:11:42+00:00",
-      "sources": [
-        {
-          "name": "La Dorrego",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb21mb0VqWmZBM1hLeUFvdjFiTXRaMmJONnZ2T2FObF9vZWwtZjBuc2I3VHBpbHhZcmFJOUMwZ3VGcXFuX1RFenVrTGZVTTcyUEJCb1hTc2lCT1lJYlc3R2FoYUJWZlMxS1BOMThLN0JxYnk3TTB2LWZScW9wQV9xcXF3NVpkMnlIZnl2bnBhS3dta05sZVk1cVc1djdlOHdiempTNDZ1Rm4wbGk0NzNmb2x4MA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "sevoflurano",
-              "name": "Sevoflurano",
-              "url": "/drugs/sevoflurano/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            },
-            {
-              "slug": "zonisamida",
-              "name": "Zonisamida",
-              "url": "/drugs/zonisamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fbdf4f87e18c",
-      "title": "Depresión, fibromialgia y presión alta, secuelas de la violencia a mujeres - Quadratín Tabasco",
-      "published": "2026-12-19T22:15:00+00:00",
-      "sources": [
-        {
-          "name": "Quadratín Tabasco",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3dyQ3UtZVNxZzRZdEJTMGc3WTJ0TDdDYVdCbl9faElZb3U1SnVPcFFJYU5TUVJnVDNmMWYzRDg3VFg1X0JwWXlPX1NDTl82U0hrb3ZzWmdUY29sUHRId1IzajRGMHh5a2dqZi1wdVU1WTM1MkhQUG1fbC1WdkRTM1JwT09Vb2RJUHVORUFxdzNMcGpoZG1oMk5lTzlteEFzQnlRRHk4U21vOEE1RnR5cEpB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depresión",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "sevoflurano",
-              "name": "Sevoflurano",
-              "url": "/drugs/sevoflurano/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            },
-            {
-              "slug": "zonisamida",
-              "name": "Zonisamida",
-              "url": "/drugs/zonisamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c4e9dd0e9fba",
       "title": "«Fobia y Zalamería» (por Jesús Antonio Fernández Olmedo)",
       "published": "2026-12-19T17:53:50+00:00",
@@ -41522,51 +42875,6 @@
         {
           "name": "Zamora News",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3FEMGR4NnBYbVBuNXF4Qk51V1dvX0Y0d3Rqd182SnlHd0ttQ0NSbEU2dUpJSk1nQnFJelREYWNJNF9rcm0xY2VDaGZ6Qk9LYzFXaUxGUWRNUzVGdjFQX2NtNHBtbzR4azY0bDB1dUI2WThMdjNCd3ViMTF1MDczV21yc0Q3eEdWbW9lSXpZSWZmMkowQmJrcUtBWjVXSzVhdjFhX2R4UVhpa1E3MGttVFF3dlNhZmRobWF5Wnh0R3pmcDh0V05ka3JBMEJ0WXhKbnllYnUzbzE1TTJUdUpHdXJrNmVoQdIB6wFBVV95cUxORmk3eWZEWlhnN1ZCeDRLWlhVa0Q0MnY1ZE1fU1JGZ1hNLWxuNGFYRzBMaktyQlA2bmxVcmNRU1lXdThlbWRTWDNGMDBhQjBTZ1hjWUY2U01ZUnRhQ0UxYWxYTUdJY1dubWZGUDc2eDhValdPcjMwUEdLdzE1OF9ObkRKOVl4QkN1bU53cXAtY3hkLTFZUWRZTnRoQlA3MmhkdFFrdm1CQmR1aW1rQ2U1MjhqMmVZOTh5cTA5amhtSjNwMXhoWmJWMndCcGtZZ3BGLW1vdGtfMmplMkpmUGdzQWVNcEVzdVF3dkV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "sevoflurano",
-              "name": "Sevoflurano",
-              "url": "/drugs/sevoflurano/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            },
-            {
-              "slug": "zonisamida",
-              "name": "Zonisamida",
-              "url": "/drugs/zonisamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4225a3443993",
-      "title": "Un estudio en Castilla y León alerta del impacto laboral de la fibromialgia",
-      "published": "2026-12-19T09:08:00+00:00",
-      "sources": [
-        {
-          "name": "SoriaNoticias",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1iTXAzbEREelk3QmxmX1NnTUJNb1AzNl83dzkxcFYyMjlqWHVwVUEtdmJ4cFViLVV4dW84TGlaOWMyenBlaFhzLWFUMnZjZHNKWnRkSmpuenl6Qml5RWZxTUNKV1hteVp4RjNxaG9QS3VHc2x4MTJRT1ZIdUJTWXFZWlZDN05RaTRwM3NMT00zTFNzSFF2TjZ6a0dvaDFTOEppZFlzZ0tlM2RaNE5vZzYtYXZaWldCcTJ3Yy15cFhOS0k1Wmc?oc=5"
         }
       ],
       "keywords": [
@@ -50325,31 +51633,6 @@
       ]
     },
     {
-      "id": "ef9211206a07",
-      "title": "Sin seguimiento de tratamiento, 40.9% de pacientes con hepatitis C en Juárez - El Heraldo de Juárez - El Sol de México",
-      "published": "2026-12-19T11:06:06+00:00",
-      "sources": [
-        {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT0dIUkZKMXBXcmNtRC1NdGpYLUNWWklhUlZrOFllY1NES1U5OVFVSHQ0Rlg1QVIyRGFCTGg2aWUtd1REeGlpUWRLWVIzYVV6YU1PeDUtNVFvVkp6dDBFTC1VRERGZXpqVTBoQUtsTG40djJPXzE2S29oQmhOX0NMLUVVWlFpYkZTa2ZiT2NMYy1jOGZCNXU1WkowLXhMcmxWLWtUQ241ZlJJV0Nmci05enRveGhGaDZ6eVVCdWdJOVFERDhHZ09raXExV0YwWmZmcVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis c virus infection",
-          "keyword": "hepatitis C",
-          "related_drugs": [
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1770dd30a2ca",
       "title": "¿Está el fracaso del ensayo clínico sobre el ictus alterando el perfil de inversión de Bristol Myers Squibb (BMY)? - Simply Wall St",
       "published": "2026-12-19T10:12:49+00:00",
@@ -50379,71 +51662,6 @@
               "slug": "naftidrofuryl",
               "name": "Naftidrofuryl",
               "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3f4ba7b13ea1",
-      "title": "Muchas personas necesitan trasplantes de hígado porque subestiman los riesgos de la hepatitis B.",
-      "published": "2026-12-19T08:41:19+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatitis B",
-          "related_drugs": [
-            {
-              "slug": "dasabuvir",
-              "name": "Dasabuvir",
-              "url": "/drugs/dasabuvir/"
-            },
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
             }
           ]
         }
@@ -50540,31 +51758,6 @@
       ]
     },
     {
-      "id": "f923e7c28c5c",
-      "title": "Galardón para el Chuac por un decálogo sobre la eliminación de la hepatitis C - La Voz de Galicia",
-      "published": "2026-12-18T21:46:37+00:00",
-      "sources": [
-        {
-          "name": "La Voz de Galicia",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFZrVzJUblNpSVhwdW5ZbzM5c2VyaGVQV3hKVTE2aDZhQnc3MHFSM0pXUUxPX1RCMFIwNXhVZ3VGdEc2U2FhVmRvb1ViVUZqa3NiSVdQcHR6dV9ST210a2UyaTh0dGtTZTdLSGx0REVHeGVSMTVFWGNieFBCY1VYaUNPSllvTFJfRHluenNFUE8xU2xHcW1kOWNhQzVrencxSThWdVNzRElyM0E2RnR6S3pjaXVNbTZpbnZ6OEh1Q2NxLU1PTTNBZVRsR1Q2UFNt0gHsAUFVX3lxTE9JQnFZM243R0dlUkNfSXo4Q3RsSTdhQl9MMDNGZW4yMWU4NEhRaFBCNHdtV3lyS0ptR3RsT3ZSSGp2cTFXLWxGck5rbUtHdHFIVHJ0LVd1V0VqZWhyRHdfMUlnaGVzT0lwVlNLc2VxOTdpdEQ4YVZ4SEZUUWV1UmpPb2Y4d0FZZXFHSXowc3RNV0tPRGNYWDdXU29kN1hvNGlfZmZvWnE4R0tUVklESjJySElycjNrcXp3WmxZeTY2YmxnbTQ5YWlMZEQ2YXFmdmRLVUNSY2hzQzAzS1hEaXM2Wm1pd1JXcDh4TWh4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis c virus infection",
-          "keyword": "hepatitis C",
-          "related_drugs": [
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6a1a4b9dd99c",
       "title": "Carmen Barbieri fue internada nuevamente en el Sanatorio Zabala por recaída de infección urinaria - Diario Vox",
       "published": "2026-12-18T20:08:18+00:00",
@@ -50632,31 +51825,6 @@
         {
           "name": "Hoja de Ruta Digital",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Y5ZWVDSVVQZ2VFSmNfUEM4dWlvT1U4RF9pLUthVS1QYTRENkJXZm9CRXRfVmVzdjBVN0tSQ1N3cGlqYnhSX2ctUHRrOFFaUzdGdTQ0OWFKWEFwYXM3YmgwcjFBQkx0YllzQXJUSUhhWEIyNW9Bb3diQmdrS2dManJUbWhnd1ZrYVFYWGQ4VUlFUmw5dHJrTUF2b1pqVlVtNkkw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis c virus infection",
-          "keyword": "hepatitis C",
-          "related_drugs": [
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7eb98be55370",
-      "title": "El Complejo Hospitalario de A Coruña logra la certificación de excelencia por su labor para eliminar la hepatitis C - Cadena SER",
-      "published": "2026-12-18T16:24:02+00:00",
-      "sources": [
-        {
-          "name": "Cadena SER",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeDRpdzdOdnl4bnktQnh5bjgwVkVEYXFOWE9NRUZ4VlFFOTRmTkhiLU5GdHRvZkJjUDdRakZxaVRKdGZiNGx4NFJpU3M2dWpXaEQ4VU40c3VHRXN5dzQyX3JPcjZrSW5LZTU3X2JlUkw4T1FvX1N3aXJnZUx4cDhOQTlPU3llYUdldWM0dFIxeWdpVmZmeFEwelRoR2wxRWloVklYV3EyMXpjTzJvM1htRUlQUmRuT3ZMa2tIOE1Ra2huQ3NqUHZCVm1IS3lZTUNTOUxDLVlTTVVJVGp0ZzJIZEFrV2RURGN1SjduVk5HVWhSUTRRSENpZGphTXVoOFXSAZMCQVVfeXFMUFdSb2RxVTJWczM2YmNUZ0RMMG03YUNQcHNHdmdCa2U4cllhdUFndVpBQmRfQ1Q0dEpCMzdkWkJXM0ZFZnNGLXdZM0hfMjZnaXU2TkROSXItNVhmVnMwTjJkVGU2T1JKSWNnamZuQ2xKWjRLZFpPeGJfZHlUYlVJeXBOMFE0VUNRbDFqeXktU1VFS255T1A5aGhqTWVoSEZVbFhlSnVkSlNLaUt6SnhDdDNhVVFpLWM0YnZxS0lUWUppbTZuQm9zZ1lzMndpV2tHNU53WFA5NkMwMUhqSEkxMmhFWnZuaUxUT1hxMi1hRDI5N3REdVB0eG5KY0hqT044RUprdFRlY0FxQmpaSjBMTEFNZW8?oc=5"
         }
       ],
       "keywords": [

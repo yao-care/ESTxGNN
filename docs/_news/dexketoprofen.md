@@ -74,6 +74,26 @@ Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZktt
 
 ---
 
+### [Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5)
+
+2026-12-24 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5)
+
+---
+
+### [Qué es la fibromialgia y por qué afecta más a las mujeres - Medios AZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVpPb2U1TmtTQTB4S2ZOTlJtSGRaWldCV3l0N09leTdfSFgtSEI4WG1Mc040NXBSYjVfeG1UWkZyckRNWno5TUk2UmUxWWtOSGlyTmNEeXBmajU3ZkxsRDdhMkpkeHZlbWhQMkRjMWN2eElwdW5vZ2RtcmJ1bGNOTEl2eUtRR2pjTXBnT29NcVAxeHg2ZFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Medios AZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVpPb2U1TmtTQTB4S2ZOTlJtSGRaWldCV3l0N09leTdfSFgtSEI4WG1Mc040NXBSYjVfeG1UWkZyckRNWno5TUk2UmUxWWtOSGlyTmNEeXBmajU3ZkxsRDdhMkpkeHZlbWhQMkRjMWN2eElwdW5vZ2RtcmJ1bGNOTEl2eUtRR2pjTXBnT29NcVAxeHg2ZFE?oc=5)
+
+---
+
 ### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Ayacucho al Día](https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1ZaNmpGakxNeGRld1luUE11RXRsdmR0dWN2bG9WeEJ4Rm5yZm90MFBaM2lFSWNibUU0dHI0OElWRDdzWHBMUVctN2l5R2NwUjdiN3pJS3JmWFhiSHpjclZKNE4yVzlVNHA1OW15Ri1GOWJDNWgwSF94M091THVKXzl0Zm5tZURpTldpQ0FaYmFnQVpPZHlLOXNWMkY5NmlHMzhKRk5qNVJ6ZDI5aFBIUnRxR3FSRjNsbDlaTjF0clhqRjgxckNPemxZVjA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">Migraña</span>
@@ -134,6 +154,16 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o
 
 ---
 
+### [El Gobierno de Castilla-La Mancha apoya a Fibroreal con una chocolatada solidaria para visibilizar la fibromialgia y contribuir a sus terapias - Gobierno de Castilla-La Mancha](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzFrOTNzYlBvbG84M3V3OFJNSGgtZmVZRTJWbGViUjZRV2lnWHN4dXc3UU5UQUJqbnVya2cyRU5qc2tJNTJSemxuUWl2UVhYeEZpU2pWYWp6Y2kxREZ4ZF9DYnZmOHZBbzR0bG45YXlEZ1IxemdRcXhNck9qelQtVFRxenFCbHhoVzdlQmRFVnBZMmNsWHhNaGZLSFo0WFc5b2VEMEhUazd2MkNPeW9pUi0zOFFHeVhCeUI2LUhKZEVIUUtScFVTUlNaaW5vSi12R2dJb2hBU09FaUVkT0ZNZ3Y2ZV9RTFY0U1gyZA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Gobierno de Castilla-La Mancha](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzFrOTNzYlBvbG84M3V3OFJNSGgtZmVZRTJWbGViUjZRV2lnWHN4dXc3UU5UQUJqbnVya2cyRU5qc2tJNTJSemxuUWl2UVhYeEZpU2pWYWp6Y2kxREZ4ZF9DYnZmOHZBbzR0bG45YXlEZ1IxemdRcXhNck9qelQtVFRxenFCbHhoVzdlQmRFVnBZMmNsWHhNaGZLSFo0WFc5b2VEMEhUazd2MkNPeW9pUi0zOFFHeVhCeUI2LUhKZEVIUUtScFVTUlNaaW5vSi12R2dJb2hBU09FaUVkT0ZNZ3Y2ZV9RTFY0U1gyZA?oc=5)
+
+---
+
 ### [Solo en Lidl, la máscara para la migraña con temperatura flexible frío y calor localizado con doble acción por solo 7,99 euros - Computer Hoy](https://news.google.com/rss/articles/CBMigwJBVV95cUxQNnZCTWw0eUNOa3Zvb29pX1FwNFhucGQwS2taLUlMVUN2bG1pN0VQc2FuYzhUUUw0Y3ZhSU13ME5uVmZrQTRvd0hJMEJfV1dSbnBHYzdkaVcyb2pGS0lEY3diT3dsNlc5bTdkR1B2RHVyODZaNEF3OGRZWEtmNnQtU3VOQ0pUTU9SQ21LYnJHMWw3SzhFVjNsSFE3bkNuc083VXdwazVjX2NmTDRqSTRqVU9KNEZvNkhkOHpLU3hUb1ZwOWtDSEViU1BDWGQ0RXZhM0h1cWNIZEhHNnJQdmcxOGs3aEE1NGFGQTNPT3ZyOE14UXpCbng3X1RGN3dPN1Fhdk9N?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Migraña</span>
@@ -174,6 +204,16 @@ Fuente: [Paralelo32](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTZZZD
 
 ---
 
+### [Una limpiadora con fibromialgia logra la incapacidad absoluta con el 100% de la pensión después de que la Seguridad Social intentara dejar fuera del juicio el cáncer de mama que le detectaron durante el proceso - Noticias Trabajo](https://news.google.com/rss/articles/CBMi9wJBVV95cUxNZnp6WWo5TXFXNlpUNE5IYmlIVk44V1lkbGJrRmRvNHhpLUlGa1l6bWZTa3FUSWt5SWhrUjBmSllNLVBRejY1b0FaM003d2Joc0swcTRoM05SbUdSNi1XcW5EenBYUG16OGZzcm1QYXNFLUNEU1ZNWnRKOWlrOFp4aVFQWlJQVURTQ2RUbzRiWmtxRXlBdWI1bGRzTUE5TjI1aHpSU2h1ZWVqX1pOQndVcXp0cWE2dElXUG9HY1RlVVR5ZE5zTkM3QjVvbFFnczN5eTQ4QjItY2FKM1duYXViZGcyb25VYThRZW9DX3RRTzBxN3BUYlNJY0tKUFRxZ0xtdHY3VkFSQmx5TFEwUkFTUE1BTjlOaXU4V19PVm1ObTM1LTJ2emFVMFZMNWRmMU9mUDFsLVlSVjd0d1I2T01QSzJtMmx5STY1MmRLaTNRaklKRUlJRjVzMUdjVkdlR0ZFa0hGeDdHNEdKcEtmcWxoU0xxX1FoWlHSAfwCQVVfeXFMT3B4akY2YmJwQ2RlMG93Y1BWZkVMLWwyMmN6M1FiTzlsM2ZWMGduV3MxdnVIa2J3SnJuNDFUZGpGTGVTbGRYUUJaT05BV1hCUmZxdDhsb29MLVlnb2toaUQzbVJfQ3hKbmsyX0UtcmxlQkFQVlhyaER4VGh1RHFwNTQ1dHB4Yk55QzBNUjltQ1hmMm5jUFNHZTh4QjFhVXdkcFpoMGhCYWtrOVU2YmZvaEwxVXQxNW5paGxtUXRhQXo4WVJqYWJjLUJOSGJxTzNXNG5rRDVJZVVTdzhKQWgtMmZIRnU2LXo5NFU4dGVPb0hQV2lUZ0M0MEIzX2E0a1hUV2ZiN0gyWGxhdVFOM1UyLTk4bTBvT2JnNlNNTmZIaHJnS1YtTjdDb0MzSGpzd0dkbktGOUdqeDd3THhDaURPT3FKeG1iUnJsUWVVNHl6c2NmRXk1bnNjR3dmaUxDNFVXZktXRE85bmd6aVJMelR4eWlqNVpsLXBLckVPZWE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Noticias Trabajo](https://news.google.com/rss/articles/CBMi9wJBVV95cUxNZnp6WWo5TXFXNlpUNE5IYmlIVk44V1lkbGJrRmRvNHhpLUlGa1l6bWZTa3FUSWt5SWhrUjBmSllNLVBRejY1b0FaM003d2Joc0swcTRoM05SbUdSNi1XcW5EenBYUG16OGZzcm1QYXNFLUNEU1ZNWnRKOWlrOFp4aVFQWlJQVURTQ2RUbzRiWmtxRXlBdWI1bGRzTUE5TjI1aHpSU2h1ZWVqX1pOQndVcXp0cWE2dElXUG9HY1RlVVR5ZE5zTkM3QjVvbFFnczN5eTQ4QjItY2FKM1duYXViZGcyb25VYThRZW9DX3RRTzBxN3BUYlNJY0tKUFRxZ0xtdHY3VkFSQmx5TFEwUkFTUE1BTjlOaXU4V19PVm1ObTM1LTJ2emFVMFZMNWRmMU9mUDFsLVlSVjd0d1I2T01QSzJtMmx5STY1MmRLaTNRaklKRUlJRjVzMUdjVkdlR0ZFa0hGeDdHNEdKcEtmcWxoU0xxX1FoWlHSAfwCQVVfeXFMT3B4akY2YmJwQ2RlMG93Y1BWZkVMLWwyMmN6M1FiTzlsM2ZWMGduV3MxdnVIa2J3SnJuNDFUZGpGTGVTbGRYUUJaT05BV1hCUmZxdDhsb29MLVlnb2toaUQzbVJfQ3hKbmsyX0UtcmxlQkFQVlhyaER4VGh1RHFwNTQ1dHB4Yk55QzBNUjltQ1hmMm5jUFNHZTh4QjFhVXdkcFpoMGhCYWtrOVU2YmZvaEwxVXQxNW5paGxtUXRhQXo4WVJqYWJjLUJOSGJxTzNXNG5rRDVJZVVTdzhKQWgtMmZIRnU2LXo5NFU4dGVPb0hQV2lUZ0M0MEIzX2E0a1hUV2ZiN0gyWGxhdVFOM1UyLTk4bTBvT2JnNlNNTmZIaHJnS1YtTjdDb0MzSGpzd0dkbktGOUdqeDd3THhDaURPT3FKeG1iUnJsUWVVNHl6c2NmRXk1bnNjR3dmaUxDNFVXZktXRE85bmd6aVJMelR4eWlqNVpsLXBLckVPZWE?oc=5)
+
+---
+
 ### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
 
 2026-12-21 <span class="news-indication-tag">Migraña</span>
@@ -191,6 +231,16 @@ Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcU
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [La Dorrego](https://news.google.com/rss/articles/CBMiswFBVV95cUxPb21mb0VqWmZBM1hLeUFvdjFiTXRaMmJONnZ2T2FObF9vZWwtZjBuc2I3VHBpbHhZcmFJOUMwZ3VGcXFuX1RFenVrTGZVTTcyUEJCb1hTc2lCT1lJYlc3R2FoYUJWZlMxS1BOMThLN0JxYnk3TTB2LWZScW9wQV9xcXF3NVpkMnlIZnl2bnBhS3dta05sZVk1cVc1djdlOHdiempTNDZ1Rm4wbGk0NzNmb2x4MA?oc=5)
+
+---
+
+### [Qué es la fibromialgia, cuáles son sus síntomas y por qué se presenta con más frecuencia en mujeres - La Nación](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYjhKdGdJTmVtV3QxQjVmaHdkNHFhM1FleXJsaWVtY0NIMFVKVV9vWU9BUkVRaTI4ajdMdmhuT3gyc3k5STIzaTdvSmt6Ym0tNEZiekRTQjUzbzNpZ2l3dUZ5NlVtVFpiQTNOSERHQm42ZTB4RTlCN2lUVElldHRlLXoxQ3dPSWVEMzB3eE0tc1BuM3FMQi1mNGJvaHcyS1hkdHFJRGowblFQQzNDQXhkc3ZOM19hZGY3NnJZLVJKcDJhZHpwMmNIODBLVGFBZ1dySHAtb1pMWEFETlRHT0hjOFN3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYjhKdGdJTmVtV3QxQjVmaHdkNHFhM1FleXJsaWVtY0NIMFVKVV9vWU9BUkVRaTI4ajdMdmhuT3gyc3k5STIzaTdvSmt6Ym0tNEZiekRTQjUzbzNpZ2l3dUZ5NlVtVFpiQTNOSERHQm42ZTB4RTlCN2lUVElldHRlLXoxQ3dPSWVEMzB3eE0tc1BuM3FMQi1mNGJvaHcyS1hkdHFJRGowblFQQzNDQXhkc3ZOM19hZGY3NnJZLVJKcDJhZHpwMmNIODBLVGFBZ1dySHAtb1pMWEFETlRHT0hjOFN3?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
-
----
-
-### [UniRadio Jaén pone en marcha un proyecto solidario para apoyar a las personas con fibromialgia](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkh5MVNKVWdWLVVBT0psbW1HNThKS3poaTVXNlBfVzhJWDhLM3E3d1RndWRuM1dSU3ZwaEs3cHZGMDFsNFF4Z2lOQURRNk00THo0c0lyalptOS1iMGNSd3ZWUmpneHhlM0ppbjNuZWF5RGZLZE55QTVWeGxucnJRYlItb251cm1IZmhac1JSMWhTaU1nWUlFdC1MMGFRcWNvM29LQ2xfYUdvYkhERVdIMHNvQWI4ekF6a0E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkh5MVNKVWdWLVVBT0psbW1HNThKS3poaTVXNlBfVzhJWDhLM3E3d1RndWRuM1dSU3ZwaEs3cHZGMDFsNFF4Z2lOQURRNk00THo0c0lyalptOS1iMGNSd3ZWUmpneHhlM0ppbjNuZWF5RGZLZE55QTVWeGxucnJRYlItb251cm1IZmhac1JSMWhTaU1nWUlFdC1MMGFRcWNvM29LQ2xfYUdvYkhERVdIMHNvQWI4ekF6a0E?oc=5)
-
----
-
-### [UniRadio Jaén da voz a la fibromialgia con AFIXA - Hora Jaén](https://news.google.com/rss/articles/CBMijgFBVV95cUxOakVkZVgtMGVDaGhNeElab0E3ejE3eGlETktvZ2xURHBaWlhILWROMUlNV3JrWXo4YmVWUGIzckFLYVVGb3pLd0tTXzNyMmp3aUI0Yl93LW8xS2cwc1M1TE81Q3JUbXFtQ0hTdGJJalcwRXczMGtuRG1kRHYzSHdBeExYUWxhZ3Z6c3VZZy1R?oc=5)
-
-2026-12-15 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [Hora Jaén](https://news.google.com/rss/articles/CBMijgFBVV95cUxOakVkZVgtMGVDaGhNeElab0E3ejE3eGlETktvZ2xURHBaWlhILWROMUlNV3JrWXo4YmVWUGIzckFLYVVGb3pLd0tTXzNyMmp3aUI0Yl93LW8xS2cwc1M1TE81Q3JUbXFtQ0hTdGJJalcwRXczMGtuRG1kRHYzSHdBeExYUWxhZ3Z6c3VZZy1R?oc=5)
-
----
-
-### [La SEFH presenta la adaptación del Modelo CMO a la atención del paciente con migraña para transformar el seguimiento farmacoterapéutico en la práctica asistencial](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
-
-Fuente: [PMFarma](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5)
-
----
-
-### [La SEFH presenta la adaptación del Modelo CMO a la atención del paciente con migraña para transformar el seguimiento farmacoterapéutico en la práctica asistencial](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRThVcl9ZWllrZmxwOFRqVFVMc0tfRFMzaWh3RWlrTXdYdHlOS0hiV0dyQmxJQ0c1RVBHbnp3ZmtmVkVWTWhDTG1hVHRybVJNdDI3NnY4dXVvMkUzV3lyUkFCTVlTVC1CdDU0MnAxRkh3Mjh3ZWc3U1VXOVpPaklxdVNnNFRWYW5wZGFRWW4wOWVIQ3lCVFdIUmUwZnFEM0JQSC1TOTFRSHNqbHV3NTdPeWpwU1QxcUpJTU14cnBDU3YwbDZvYUNuSXRScUFDZk9Qa1RGNWdsZ29qSG1JdWFBLWhFczMyeW9IS1pDRll2ZkkyOTZuTHdJeGsxYmdiY29hdk84ekJMUE5rU3Vwd2txV2ZzSGpaallHd2xRazNBcF9qVVQ0RE9VUFFWaG9pdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
-
-Fuente: [PMFarma](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRThVcl9ZWllrZmxwOFRqVFVMc0tfRFMzaWh3RWlrTXdYdHlOS0hiV0dyQmxJQ0c1RVBHbnp3ZmtmVkVWTWhDTG1hVHRybVJNdDI3NnY4dXVvMkUzV3lyUkFCTVlTVC1CdDU0MnAxRkh3Mjh3ZWc3U1VXOVpPaklxdVNnNFRWYW5wZGFRWW4wOWVIQ3lCVFdIUmUwZnFEM0JQSC1TOTFRSHNqbHV3NTdPeWpwU1QxcUpJTU14cnBDU3YwbDZvYUNuSXRScUFDZk9Qa1RGNWdsZ29qSG1JdWFBLWhFczMyeW9IS1pDRll2ZkkyOTZuTHdJeGsxYmdiY29hdk84ekJMUE5rU3Vwd2txV2ZzSGpaallHd2xRazNBcF9qVVQ0RE9VUFFWaG9pdw?oc=5)
-
----
-
-### [¿Cómo actuar ante una migraña?](https://news.google.com/rss/articles/CBMidEFVX3lxTE1sV0hEblJaTHl0aGFoYkZudVMxeU1SV1l3UGxCa1N5VlY4Z3JuWEZzdHhjYXJOY0w4UzVOcUstSGhkX20tYUZjNFN0T2lCdENtbTEwVmdrN0drQ0N2dC1lN19YZkZWUW9ZSnA0V242RUJ5MFh40gF0QVVfeXFMTWxXSERuUlpMeXRoYWhiRm51UzF5TVJXWXdQbEJrU3lWVjhncm5YRnN0eGNhck5jTDhTNU5xSy1IaGRfbS1hRmM0U3RPaUJ0Q21tMTBWZ2s3R2tDQ3Z0LWU3X1hmRlZRb1lKcDRXbjZFQnkwWHg?oc=5)
-
-2026-12-13 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Trabajadores.cu](https://news.google.com/rss/articles/CBMidEFVX3lxTE1sV0hEblJaTHl0aGFoYkZudVMxeU1SV1l3UGxCa1N5VlY4Z3JuWEZzdHhjYXJOY0w4UzVOcUstSGhkX20tYUZjNFN0T2lCdENtbTEwVmdrN0drQ0N2dC1lN19YZkZWUW9ZSnA0V242RUJ5MFh40gF0QVVfeXFMTWxXSERuUlpMeXRoYWhiRm51UzF5TVJXWXdQbEJrU3lWVjhncm5YRnN0eGNhck5jTDhTNU5xSy1IaGRfbS1hRmM0U3RPaUJ0Q21tMTBWZ2s3R2tDQ3Z0LWU3X1hmRlZRb1lKcDRXbjZFQnkwWHg?oc=5)
 
 ---
 

@@ -288,24 +288,24 @@
     {
       "url": "/news/amlodipine/",
       "title": "Noticias sobre Amlodipine",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/amlodipino/": [
     {
       "url": "/news/amlodipino/",
       "title": "Noticias sobre Amlodipino",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/ampicillin/": [
@@ -1026,12 +1026,12 @@
     {
       "url": "/news/caplacizumab/",
       "title": "Noticias sobre Caplacizumab",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/hemophilia/",
       "title": "Noticias sobre hemofilia (hemophilia)",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/thrombocytopenic-purpura/",
@@ -1606,12 +1606,12 @@
     {
       "url": "/news/dasabuvir/",
       "title": "Noticias sobre Dasabuvir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1742,14 +1742,14 @@
       "count": 50
     },
     {
+      "url": "/news/fibromyalgia/",
+      "title": "Noticias sobre fibromialgia (fibromyalgia)",
+      "count": 36
+    },
+    {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre Migraña (migraine disorder)",
       "count": 33
-    },
-    {
-      "url": "/news/fibromyalgia/",
-      "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 31
     },
     {
       "url": "/news/headache-disorder/",
@@ -2157,6 +2157,13 @@
       "count": 1
     }
   ],
+  "/drugs/eculizumab/": [
+    {
+      "url": "/news/eculizumab/",
+      "title": "Noticias sobre Eculizumab",
+      "count": 1
+    }
+  ],
   "/drugs/elafibranor/": [
     {
       "url": "/news/elafibranor/",
@@ -2173,12 +2180,12 @@
     {
       "url": "/news/elbasvir/",
       "title": "Noticias sobre Elbasvir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -2236,12 +2243,12 @@
     {
       "url": "/news/entecavir/",
       "title": "Noticias sobre Entecavir",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -2477,12 +2484,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Noticias sobre Famciclovir",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/chickenpox/",
       "title": "Noticias sobre varicela (chickenpox)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -2675,24 +2682,24 @@
     {
       "url": "/news/fluoxetina/",
       "title": "Noticias sobre Fluoxetina",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "Noticias sobre fobia (phobic disorder)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/fluoxetine/": [
     {
       "url": "/news/fluoxetine/",
       "title": "Noticias sobre Fluoxetine",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "Noticias sobre fobia (phobic disorder)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/fluticasona/": [
@@ -2808,12 +2815,12 @@
     {
       "url": "/news/galantamine/",
       "title": "Noticias sobre Galantamine",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Noticias sobre alzheimer (alzheimer disease)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/ganirelix/": [
@@ -2863,12 +2870,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Noticias sobre Glecaprevir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -2950,17 +2957,17 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Noticias sobre Grazoprevir",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -3018,12 +3025,12 @@
     {
       "url": "/news/hemin/",
       "title": "Noticias sobre Hemin",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/hemophilia/",
       "title": "Noticias sobre hemofilia (hemophilia)",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/hereditary-von-willebrand-disease/",
@@ -3258,7 +3265,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/headache-disorder/",
@@ -3267,8 +3274,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 7
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 8
     },
     {
       "url": "/news/hypertrichosis/",
@@ -3602,17 +3609,17 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Noticias sobre Ledipasvir",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -5159,12 +5166,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Noticias sobre Pibrentasvir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -5527,17 +5534,17 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 41
+      "count": 47
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 7
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 8
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -5663,12 +5670,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Noticias sobre Ramipril",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/ranibizumab/": [
@@ -5764,12 +5771,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Noticias sobre Regadenoson",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 7
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 8
     }
   ],
   "/drugs/regorafenib/": [
@@ -6128,12 +6135,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 7
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 8
     },
     {
       "url": "/news/common-cold/",
@@ -6213,14 +6220,14 @@
       "count": 50
     },
     {
+      "url": "/news/fibromyalgia/",
+      "title": "Noticias sobre fibromialgia (fibromyalgia)",
+      "count": 36
+    },
+    {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre Migraña (migraine disorder)",
       "count": 33
-    },
-    {
-      "url": "/news/fibromyalgia/",
-      "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 31
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -6273,12 +6280,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Noticias sobre Sofosbuvir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -6375,7 +6382,7 @@
     {
       "url": "/news/sulthiame/",
       "title": "Noticias sobre Sulthiame",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -6384,8 +6391,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 7
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 8
     },
     {
       "url": "/news/autonomic-nervous-system-disease/",
@@ -6445,12 +6452,12 @@
     {
       "url": "/news/talc/",
       "title": "Noticias sobre Talc",
-      "count": 35
+      "count": 40
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/bronchitis/",
@@ -6503,12 +6510,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/temoporfin/": [
@@ -6967,12 +6974,12 @@
     {
       "url": "/news/trazodona/",
       "title": "Noticias sobre Trazodona",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "Noticias sobre fobia (phobic disorder)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/agoraphobia/",
@@ -6984,12 +6991,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Noticias sobre Trazodone",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "Noticias sobre fobia (phobic disorder)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/agoraphobia/",
@@ -7209,12 +7216,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Noticias sobre Velpatasvir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -7393,12 +7400,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Noticias sobre Voxilaprevir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -7480,12 +7487,12 @@
     {
       "url": "/news/zonisamida/",
       "title": "Noticias sobre Zonisamida",
-      "count": 33
+      "count": 38
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/tourette-syndrome/",

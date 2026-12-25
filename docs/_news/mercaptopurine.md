@@ -62,6 +62,16 @@ Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPW
 
 ---
 
+### [10 avances científicos previstos para 2026: desde la revolución de la IA en matemáticas hasta los tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVU3TFhINVBBeFc1akpka3JPcENVTmJ6MnE5M2ZESWg2MEozSzlsTGJEMUxVa0Q4OFlXM2s3alFiSy1WUVJIUTF3YXk5aFpDRXNZODVub1YybEV5ZzY1eU96RzI3Wl9UMTU4bjJfNUZKemJUbkhVclc5X3pJVkVRSFZvc0pvXzJJcEljR1BWX0VrRXdiU1Nod2dSTmpXNnJhdzA5UlBkNzdYbjFIbzQyelZxc20?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVU3TFhINVBBeFc1akpka3JPcENVTmJ6MnE5M2ZESWg2MEozSzlsTGJEMUxVa0Q4OFlXM2s3alFiSy1WUVJIUTF3YXk5aFpDRXNZODVub1YybEV5ZzY1eU96RzI3Wl9UMTU4bjJfNUZKemJUbkhVclc5X3pJVkVRSFZvc0pvXzJJcEljR1BWX0VrRXdiU1Nod2dSTmpXNnJhdzA5UlBkNzdYbjFIbzQyelZxc20?oc=5)
+
+---
+
 ### [La Agencia del Medicamento estadounidense autoriza un ensayo en cáncer con un compuesto similar a la lejía doméstica - El Mundo](https://news.google.com/rss/articles/CBMieEFVX3lxTFB4c1BGWjhBQWRlaXBOS1J1OC01R3B5UnBjbW11LXk1UUZ0TmhUQU9oczdyejdQU2pscXd0TUtBWTBXeDhPWFJBdVZIclJnamhadktHZy1aMjUwYkNuRTk5VkR2YjJTWXFDcWtNMlA2UmpTWG0xMmJiWdIBeEFVX3lxTE80bllDbG9ONWpkQWFBdEhQeVV3b3B6bzJzMVotVl9GdEkxM3dLZ000TFJYNWtpZXZzTHJ4bVJmb3FILWN3S0RIaV94dkotVU1wNmxuQ0JySUNNdDJnbHIxZE9LLWhXbHN5TXpBR1kzbnRzZ3hVc2d2dA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cáncer</span>
@@ -529,16 +539,6 @@ Fuente: [ABC Color](https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2lPUjl
 <span class="news-basis">Relación: “oncología” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fuente: [Prensa Latina](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSS1TczFSOFZFel9CcGtMemxQb1ZHRmthczVQNXZOVzZvRlZJMTBwR3BmczdrY1E0N0VNTy1MYXQ2N1hUOHJwS3NMSWZpQzFvbkxXcC12WEVaclpSXzg3YWQ2Rmc2a0dEdEVkWFphcHJjWl9mY0REdnpxRy00ME1mNzdzTlVnRkRHamcwc2o2NWJUSWJXTUNWaW1LQnU?oc=5)
-
----
-
-### [Cáncer oral: el autoexamen frente al espejo que puede ayudar a detectarlo a tiempo](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUV6VUJOWHRycHkyYnVOYURERXZvVDBXZGNIR0NRXzJ2dkpmaE5IWkFlVEgzMUJrcG82OEFJTDlQMkQtT2dxb3ZEYW9hR1J1VjYtcDN0VGxTY1ppSHdaN3JDZVRXa2N0QkYxUkRWZE4xUUIwRWFKbzEyT3BfZDRvUVlfa2dXcFkxZHhVSUxXRnJzcnk4MGVveUNLeV8yQnNWQkHSAacBQVVfeXFMTWt1Wm1uS3dmOVduYVNVN1I1NGFvZFMyS1YyR2U4TERhNnF5WkJsSmxURm5BX2ZPX3kyX2lTS3FLdUhXTjI5LUpkakdlS25TRnhRTTdhZ0x6eEQzck51cjNyYzdlNlJ5WERtUG96TjlMM25kMXlPWUU4NkJDTjJoOHJlRTJFTHI5Q3RIaXZqdzd6ckJtdnV1MmVxWTZiVzZWbzFMWEtCbDQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fuente: [TVN](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUV6VUJOWHRycHkyYnVOYURERXZvVDBXZGNIR0NRXzJ2dkpmaE5IWkFlVEgzMUJrcG82OEFJTDlQMkQtT2dxb3ZEYW9hR1J1VjYtcDN0VGxTY1ppSHdaN3JDZVRXa2N0QkYxUkRWZE4xUUIwRWFKbzEyT3BfZDRvUVlfa2dXcFkxZHhVSUxXRnJzcnk4MGVveUNLeV8yQnNWQkHSAacBQVVfeXFMTWt1Wm1uS3dmOVduYVNVN1I1NGFvZFMyS1YyR2U4TERhNnF5WkJsSmxURm5BX2ZPX3kyX2lTS3FLdUhXTjI5LUpkakdlS25TRnhRTTdhZ0x6eEQzck51cjNyYzdlNlJ5WERtUG96TjlMM25kMXlPWUU4NkJDTjJoOHJlRTJFTHI5Q3RIaXZqdzd6ckJtdnV1MmVxWTZiVzZWbzFMWEtCbDQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dasabuvir. 5 indicaciones predichas."
 permalink: /news/dasabuvir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Dasabuvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dasabuvir?">
-<strong>Dasabuvir</strong> tiene actualmente <strong>10 noticias</strong> y 5 indicaciones predichas.
+<strong>Dasabuvir</strong> tiene actualmente <strong>11 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Dasabuvir con las ú
 <p><a href="{{ '/drugs/dasabuvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
+
+---
 
 ### [Muchas personas necesitan trasplantes de hígado porque subestiman los riesgos de la hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5)
 

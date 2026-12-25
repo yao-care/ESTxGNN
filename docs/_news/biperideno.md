@@ -144,6 +144,16 @@ Fuente: [www.ecotvpanama.com](https://news.google.com/rss/articles/CBMiuwFBVV95c
 
 ---
 
+### [Florida registró un aumento de casos de varicela mientras avanza el plan para eliminar la vacuna obligatoria en las escuelas](https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkQwSFF5aUFrWDZ2ZXI2eXcwNU9fSEQtYUdsWGpfWWo2bU5Xdm9fYVNiWG4xZF9JeVpMWXRuRFN4ejdtZGRFREloVHZQZmg2WkJ6RUZFV2hyNVN2cElNQ1V6eVBNMDBvTDUyMzNHTkVmY2QyR0FfcmNrMktPTmItY0hEeWZMTWstNG9UVVR0anR4RnN3dE54N2c5UGtieGNwTWZhRFJlVFBvMDgzSFJyaWxJeFp3VnNQZE1NSkZzSmhPcFlBcGEtYkVSWk02XzZkVzZoVnpjbExtc1VRNHhSNFpEY2ZaQTQzMWxQVXRVRmtmUS1XLXpoUVJNNW56a1A3dFZXVVRB0gGgAkFVX3lxTE1ocTllUzBIazhOM05LYWpMOWRrSU93YTJveHh0M3dyWGV0LV9SdHBnMExxTW5HOFBzVEY3ZTJ6eUZoS1ZzT2Z3eG16NTF2cDhCd3lQYTNXaHdkRDVRYXpGQ1dIQ1NuNlVsbHo0U0Z2elhTaFRSMTRpV0ZlbURHeS1Hd0kyNFBXRE04Nnh3YlJURjJWUjB1X1UwcVF6eEF1V0I0NnQ2WkdsaDc1SHY2WnM2aTluWVg2NFB4WFlWcWlEQV9BYUxYZnZJZ3JBNUFKc3gwcTA1NUlJZEw4REExUFFzVUdSYmkzU2JoN1JiREtTbC1GTUdGaU1Mdmd6SUtRZmhIVXJLRjRZR05pZ2hzWWJpRkI5QVpRRzl1clpIcGgzOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span> <span class="news-indication-tag">varicela</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkQwSFF5aUFrWDZ2ZXI2eXcwNU9fSEQtYUdsWGpfWWo2bU5Xdm9fYVNiWG4xZF9JeVpMWXRuRFN4ejdtZGRFREloVHZQZmg2WkJ6RUZFV2hyNVN2cElNQ1V6eVBNMDBvTDUyMzNHTkVmY2QyR0FfcmNrMktPTmItY0hEeWZMTWstNG9UVVR0anR4RnN3dE54N2c5UGtieGNwTWZhRFJlVFBvMDgzSFJyaWxJeFp3VnNQZE1NSkZzSmhPcFlBcGEtYkVSWk02XzZkVzZoVnpjbExtc1VRNHhSNFpEY2ZaQTQzMWxQVXRVRmtmUS1XLXpoUVJNNW56a1A3dFZXVVRB0gGgAkFVX3lxTE1ocTllUzBIazhOM05LYWpMOWRrSU93YTJveHh0M3dyWGV0LV9SdHBnMExxTW5HOFBzVEY3ZTJ6eUZoS1ZzT2Z3eG16NTF2cDhCd3lQYTNXaHdkRDVRYXpGQ1dIQ1NuNlVsbHo0U0Z2elhTaFRSMTRpV0ZlbURHeS1Hd0kyNFBXRE04Nnh3YlJURjJWUjB1X1UwcVF6eEF1V0I0NnQ2WkdsaDc1SHY2WnM2aTluWVg2NFB4WFlWcWlEQV9BYUxYZnZJZ3JBNUFKc3gwcTA1NUlJZEw4REExUFFzVUdSYmkzU2JoN1JiREtTbC1GTUdGaU1Mdmd6SUtRZmhIVXJLRjRZR05pZ2hzWWJpRkI5QVpRRzl1clpIcGgzOA?oc=5)
+
+---
+
 ### [AVISO: Desactivación del Plan de Inclemencias Invernales (Fase de Alerta – Situación Operativa 0) - El Boalo, Cerceda y Mataelpino](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNnVSbG1LV3FIc3Q1UTJzaVQ4Uzl1bTQtaFB4WEhtSUkyMllrQjdqVVc2N19zV1BOazM1TS1melcybWc4Q0V2OXc3N2I0X29LdXdPZlFDaHFIM1RYNWxOaEpHY3VSS1hOMzUxZlY3eURreTBHWE5XYi1UbkVwVmtSWHZOTXdwNFdLUVExWVQ3eXk5QUJMYzAxSk5NWQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">PLAN</span>
@@ -531,16 +541,6 @@ Fuente: [López-Dóriga Digital](https://news.google.com/rss/articles/CBMingFBVV
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [La Capital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRPX3VrSXZORUJYSHJ2NURIbzVBMV9UM1BQemVWX2RvZGVyODFLcWUtbk1Jd0VqTnNuV1dRdU9WNTgxWGFhYV95aDNMVEZOYkdQR2JzNVhnU1hvNTk5SlZuZU1VX19xS0Z3S0RNY2Y4ak56Smx0V3VIcDRrc1RJOVRlbEtKZEVSV2VjeDh6NDVRM01VdW5LVHZXTQ?oc=5)
-
----
-
-### [Consolidar al farmacéutico y la red de farmacias como recurso estructural del sistema sanitario, eje del nuevo Plan Estratégico del COFM - Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5)
-
-2026-12-16 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5)
 
 ---
 

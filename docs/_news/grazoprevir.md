@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Grazoprevir. 10 indicaciones predichas."
 permalink: /news/grazoprevir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Grazoprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Grazoprevir?">
-<strong>Grazoprevir</strong> tiene actualmente <strong>22 noticias</strong> y 10 indicaciones predichas.
+<strong>Grazoprevir</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Grazoprevir con las 
 <p><a href="{{ '/drugs/grazoprevir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (24)
+
+### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
+
+---
+
+### [Atiende CAPASITS a 200 pacientes con hepatitis C en la región Norte - Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHhuYm5SQThDVmRJVFVBRUpabVhWR3lyOVc1V3NMX3BBOFBnWUc2Y1V0N1lkY1dWd0cwYVJNSy1sLXduc3Y0OHF4ZVBZNXd0cGtOV2hWWHEwa1cwdkRkSnJjdHN5ZkdHcEZvYlBpQjFZOEdYb0k0Mkx0b01ONkNXZHJScEc4N3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Relación: “hepatitis C” → indicación original</span>
+
+Fuente: [Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHhuYm5SQThDVmRJVFVBRUpabVhWR3lyOVc1V3NMX3BBOFBnWUc2Y1V0N1lkY1dWd0cwYVJNSy1sLXduc3Y0OHF4ZVBZNXd0cGtOV2hWWHEwa1cwdkRkSnJjdHN5ZkdHcEZvYlBpQjFZOEdYb0k0Mkx0b01ONkNXZHJScEc4N3c?oc=5)
+
+---
 
 ### [Sin seguimiento de tratamiento, 40.9% de pacientes con hepatitis C en Juárez - El Heraldo de Juárez - El Sol de México](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT0dIUkZKMXBXcmNtRC1NdGpYLUNWWklhUlZrOFllY1NES1U5OVFVSHQ0Rlg1QVIyRGFCTGg2aWUtd1REeGlpUWRLWVIzYVV6YU1PeDUtNVFvVkp6dDBFTC1VRERGZXpqVTBoQUtsTG40djJPXzE2S29oQmhOX0NMLUVVWlFpYkZTa2ZiT2NMYy1jOGZCNXU1WkowLXhMcmxWLWtUQ241ZlJJV0Nmci05enRveGhGaDZ6eVVCdWdJOVFERDhHZ09raXExV0YwWmZmcVE?oc=5)
 
@@ -84,16 +104,6 @@ Fuente: [Tribunanoticias](https://news.google.com/rss/articles/CBMikgFBVV95cUxNW
 
 ---
 
-### [Galardón para el Chuac por un decálogo sobre la eliminación de la hepatitis C - La Voz de Galicia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFZrVzJUblNpSVhwdW5ZbzM5c2VyaGVQV3hKVTE2aDZhQnc3MHFSM0pXUUxPX1RCMFIwNXhVZ3VGdEc2U2FhVmRvb1ViVUZqa3NiSVdQcHR6dV9ST210a2UyaTh0dGtTZTdLSGx0REVHeGVSMTVFWGNieFBCY1VYaUNPSllvTFJfRHluenNFUE8xU2xHcW1kOWNhQzVrencxSThWdVNzRElyM0E2RnR6S3pjaXVNbTZpbnZ6OEh1Q2NxLU1PTTNBZVRsR1Q2UFNt0gHsAUFVX3lxTE9JQnFZM243R0dlUkNfSXo4Q3RsSTdhQl9MMDNGZW4yMWU4NEhRaFBCNHdtV3lyS0ptR3RsT3ZSSGp2cTFXLWxGck5rbUtHdHFIVHJ0LVd1V0VqZWhyRHdfMUlnaGVzT0lwVlNLc2VxOTdpdEQ4YVZ4SEZUUWV1UmpPb2Y4d0FZZXFHSXowc3RNV0tPRGNYWDdXU29kN1hvNGlfZmZvWnE4R0tUVklESjJySElycjNrcXp3WmxZeTY2YmxnbTQ5YWlMZEQ2YXFmdmRLVUNSY2hzQzAzS1hEaXM2Wm1pd1JXcDh4TWh4?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Relación: “hepatitis C” → indicación original</span>
-
-Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFZrVzJUblNpSVhwdW5ZbzM5c2VyaGVQV3hKVTE2aDZhQnc3MHFSM0pXUUxPX1RCMFIwNXhVZ3VGdEc2U2FhVmRvb1ViVUZqa3NiSVdQcHR6dV9ST210a2UyaTh0dGtTZTdLSGx0REVHeGVSMTVFWGNieFBCY1VYaUNPSllvTFJfRHluenNFUE8xU2xHcW1kOWNhQzVrencxSThWdVNzRElyM0E2RnR6S3pjaXVNbTZpbnZ6OEh1Q2NxLU1PTTNBZVRsR1Q2UFNt0gHsAUFVX3lxTE9JQnFZM243R0dlUkNfSXo4Q3RsSTdhQl9MMDNGZW4yMWU4NEhRaFBCNHdtV3lyS0ptR3RsT3ZSSGp2cTFXLWxGck5rbUtHdHFIVHJ0LVd1V0VqZWhyRHdfMUlnaGVzT0lwVlNLc2VxOTdpdEQ4YVZ4SEZUUWV1UmpPb2Y4d0FZZXFHSXowc3RNV0tPRGNYWDdXU29kN1hvNGlfZmZvWnE4R0tUVklESjJySElycjNrcXp3WmxZeTY2YmxnbTQ5YWlMZEQ2YXFmdmRLVUNSY2hzQzAzS1hEaXM2Wm1pd1JXcDh4TWh4?oc=5)
-
----
-
 ### [El Hospital de A Coruña recibe el certificado de excelencia por su labor para la eliminación de la hepatitis C - La Opinión A Coruña](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHA3N05INVBxVFJ2VXdzMVJfUGQwb0otNXctSXFzV3BFdElHdUFWQWhYS3RzRVJ6MWF2dW9qenJMTU1DNzEyVkRqOWdNRDFyM181Ymd4dkxQUHpudFdWbGI3VmotNHpxR3p6OFVuc2FSWU0yOUxmQXhGeXV2MVM1M2E3c0pQTXV1QWxLS1BnaDA3R1dBSFViaDZyUlh4bXRHLURiN0g4azBMLU4zRFHSAbMBQVVfeXFMUE1VYmhlNHZNWnEzNUpkRjV6SDZLZnp1SmhkOVZ4MlZlQnBMVDVJVXJNLVRMUlRIaERPNWlMZ25zT2hyLWJUZkpXREM1ZkxJekE4UVlFbElYS01XUmp3SldFNHY4OEZhTDZGbjdGMWh2X2w4UXl1TUkyd1RwR0VXMFRlUHpOMUNFUThNMGRuSG9Kd1o5N1MxQlo0Mlg0YmRMc0dudjdoc2l3VlF4NXI1SURDak0?oc=5)
 
 2026-12-18 <span class="news-indication-tag">hepatitis C</span>
@@ -111,6 +121,16 @@ Fuente: [La Opinión A Coruña](https://news.google.com/rss/articles/CBMirgFBVV9
 <span class="news-basis">Relación: “hepatitis C” → indicación original</span>
 
 Fuente: [Hoja de Ruta Digital](https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Y5ZWVDSVVQZ2VFSmNfUEM4dWlvT1U4RF9pLUthVS1QYTRENkJXZm9CRXRfVmVzdjBVN0tSQ1N3cGlqYnhSX2ctUHRrOFFaUzdGdTQ0OWFKWEFwYXM3YmgwcjFBQkx0YllzQXJUSUhhWEIyNW9Bb3diQmdrS2dManJUbWhnd1ZrYVFYWGQ4VUlFUmw5dHJrTUF2b1pqVlVtNkkw?oc=5)
+
+---
+
+### [Galardón para el Chuac por un decálogo sobre la eliminación de la hepatitis C - La Voz de Galicia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFZrVzJUblNpSVhwdW5ZbzM5c2VyaGVQV3hKVTE2aDZhQnc3MHFSM0pXUUxPX1RCMFIwNXhVZ3VGdEc2U2FhVmRvb1ViVUZqa3NiSVdQcHR6dV9ST210a2UyaTh0dGtTZTdLSGx0REVHeGVSMTVFWGNieFBCY1VYaUNPSllvTFJfRHluenNFUE8xU2xHcW1kOWNhQzVrencxSThWdVNzRElyM0E2RnR6S3pjaXVNbTZpbnZ6OEh1Q2NxLU1PTTNBZVRsR1Q2UFNt0gHsAUFVX3lxTE9JQnFZM243R0dlUkNfSXo4Q3RsSTdhQl9MMDNGZW4yMWU4NEhRaFBCNHdtV3lyS0ptR3RsT3ZSSGp2cTFXLWxGck5rbUtHdHFIVHJ0LVd1V0VqZWhyRHdfMUlnaGVzT0lwVlNLc2VxOTdpdEQ4YVZ4SEZUUWV1UmpPb2Y4d0FZZXFHSXowc3RNV0tPRGNYWDdXU29kN1hvNGlfZmZvWnE4R0tUVklESjJySElycjNrcXp3WmxZeTY2YmxnbTQ5YWlMZEQ2YXFmdmRLVUNSY2hzQzAzS1hEaXM2Wm1pd1JXcDh4TWh4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Relación: “hepatitis C” → indicación original</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFZrVzJUblNpSVhwdW5ZbzM5c2VyaGVQV3hKVTE2aDZhQnc3MHFSM0pXUUxPX1RCMFIwNXhVZ3VGdEc2U2FhVmRvb1ViVUZqa3NiSVdQcHR6dV9ST210a2UyaTh0dGtTZTdLSGx0REVHeGVSMTVFWGNieFBCY1VYaUNPSllvTFJfRHluenNFUE8xU2xHcW1kOWNhQzVrencxSThWdVNzRElyM0E2RnR6S3pjaXVNbTZpbnZ6OEh1Q2NxLU1PTTNBZVRsR1Q2UFNt0gHsAUFVX3lxTE9JQnFZM243R0dlUkNfSXo4Q3RsSTdhQl9MMDNGZW4yMWU4NEhRaFBCNHdtV3lyS0ptR3RsT3ZSSGp2cTFXLWxGck5rbUtHdHFIVHJ0LVd1V0VqZWhyRHdfMUlnaGVzT0lwVlNLc2VxOTdpdEQ4YVZ4SEZUUWV1UmpPb2Y4d0FZZXFHSXowc3RNV0tPRGNYWDdXU29kN1hvNGlfZmZvWnE4R0tUVklESjJySElycjNrcXp3WmxZeTY2YmxnbTQ5YWlMZEQ2YXFmdmRLVUNSY2hzQzAzS1hEaXM2Wm1pd1JXcDh4TWh4?oc=5)
 
 ---
 

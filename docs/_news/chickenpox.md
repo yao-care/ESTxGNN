@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre varicela (chickenpox)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre varicela (chickenpox). 18 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre varicela (chickenpox). 20 noticias, 1 medicamentos relacionados."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre varicela (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre varicela (chickenpox)?">
-<strong>varicela (chickenpox)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
+<strong>varicela (chickenpox)</strong> tiene actualmente <strong>20 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «varicela» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (20)
+
+### [Florida registró un aumento de casos de varicela mientras avanza el plan para eliminar la vacuna obligatoria en las escuelas](https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkQwSFF5aUFrWDZ2ZXI2eXcwNU9fSEQtYUdsWGpfWWo2bU5Xdm9fYVNiWG4xZF9JeVpMWXRuRFN4ejdtZGRFREloVHZQZmg2WkJ6RUZFV2hyNVN2cElNQ1V6eVBNMDBvTDUyMzNHTkVmY2QyR0FfcmNrMktPTmItY0hEeWZMTWstNG9UVVR0anR4RnN3dE54N2c5UGtieGNwTWZhRFJlVFBvMDgzSFJyaWxJeFp3VnNQZE1NSkZzSmhPcFlBcGEtYkVSWk02XzZkVzZoVnpjbExtc1VRNHhSNFpEY2ZaQTQzMWxQVXRVRmtmUS1XLXpoUVJNNW56a1A3dFZXVVRB0gGgAkFVX3lxTE1ocTllUzBIazhOM05LYWpMOWRrSU93YTJveHh0M3dyWGV0LV9SdHBnMExxTW5HOFBzVEY3ZTJ6eUZoS1ZzT2Z3eG16NTF2cDhCd3lQYTNXaHdkRDVRYXpGQ1dIQ1NuNlVsbHo0U0Z2elhTaFRSMTRpV0ZlbURHeS1Hd0kyNFBXRE04Nnh3YlJURjJWUjB1X1UwcVF6eEF1V0I0NnQ2WkdsaDc1SHY2WnM2aTluWVg2NFB4WFlWcWlEQV9BYUxYZnZJZ3JBNUFKc3gwcTA1NUlJZEw4REExUFFzVUdSYmkzU2JoN1JiREtTbC1GTUdGaU1Mdmd6SUtRZmhIVXJLRjRZR05pZ2hzWWJpRkI5QVpRRzl1clpIcGgzOA?oc=5)
+
+2026-12-23
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkQwSFF5aUFrWDZ2ZXI2eXcwNU9fSEQtYUdsWGpfWWo2bU5Xdm9fYVNiWG4xZF9JeVpMWXRuRFN4ejdtZGRFREloVHZQZmg2WkJ6RUZFV2hyNVN2cElNQ1V6eVBNMDBvTDUyMzNHTkVmY2QyR0FfcmNrMktPTmItY0hEeWZMTWstNG9UVVR0anR4RnN3dE54N2c5UGtieGNwTWZhRFJlVFBvMDgzSFJyaWxJeFp3VnNQZE1NSkZzSmhPcFlBcGEtYkVSWk02XzZkVzZoVnpjbExtc1VRNHhSNFpEY2ZaQTQzMWxQVXRVRmtmUS1XLXpoUVJNNW56a1A3dFZXVVRB0gGgAkFVX3lxTE1ocTllUzBIazhOM05LYWpMOWRrSU93YTJveHh0M3dyWGV0LV9SdHBnMExxTW5HOFBzVEY3ZTJ6eUZoS1ZzT2Z3eG16NTF2cDhCd3lQYTNXaHdkRDVRYXpGQ1dIQ1NuNlVsbHo0U0Z2elhTaFRSMTRpV0ZlbURHeS1Hd0kyNFBXRE04Nnh3YlJURjJWUjB1X1UwcVF6eEF1V0I0NnQ2WkdsaDc1SHY2WnM2aTluWVg2NFB4WFlWcWlEQV9BYUxYZnZJZ3JBNUFKc3gwcTA1NUlJZEw4REExUFFzVUdSYmkzU2JoN1JiREtTbC1GTUdGaU1Mdmd6SUtRZmhIVXJLRjRZR05pZ2hzWWJpRkI5QVpRRzl1clpIcGgzOA?oc=5)
+
+---
+
+### [Destacan varicela y VPH en los registros sanitarios - El Mañana de Reynosa](https://news.google.com/rss/articles/CBMikwFBVV95cUxNLUhFMVRBczFmX1hTZnd2OUx2c0VKRVlDZWk2OTdHY2NrUXZnS2tzOGZRZDA1aTlGY3BjMXRMSVhwQUQ0ejROTndZdzBOLUlsY3JOV00yaGZYVkRkRTRMTUZOMkZWNDFlbENkU3M1ckNCOF9YaGh0OFg0WUpIOENUSGFqbFZkU01Ta0hGZlkxUlBRb0XSAZgBQVVfeXFMT2ZwdlJPdDJobTFxY1VKTnctU0tHNW1oZkRieU5QcWtLTi1WU1Q2ZHFKXzQxLVJRQUpTc0xqa3lDSDJzSElFV3pwb2h3X3plTE41ZkpGeHpvcWhrQVVOUDVjVHpOWUE5eWZjdDNzS283aWFNdXB3cHUxZWhCV2s1a0JKYmp1WUE2RHpOZTRmR0t3NGtNRnlscWo?oc=5)
+
+2026-12-23
+
+Fuente: [El Mañana de Reynosa](https://news.google.com/rss/articles/CBMikwFBVV95cUxNLUhFMVRBczFmX1hTZnd2OUx2c0VKRVlDZWk2OTdHY2NrUXZnS2tzOGZRZDA1aTlGY3BjMXRMSVhwQUQ0ejROTndZdzBOLUlsY3JOV00yaGZYVkRkRTRMTUZOMkZWNDFlbENkU3M1ckNCOF9YaGh0OFg0WUpIOENUSGFqbFZkU01Ta0hGZlkxUlBRb0XSAZgBQVVfeXFMT2ZwdlJPdDJobTFxY1VKTnctU0tHNW1oZkRieU5QcWtLTi1WU1Q2ZHFKXzQxLVJRQUpTc0xqa3lDSDJzSElFV3pwb2h3X3plTE41ZkpGeHpvcWhrQVVOUDVjVHpOWUE5eWZjdDNzS283aWFNdXB3cHUxZWhCV2s1a0JKYmp1WUE2RHpOZTRmR0t3NGtNRnlscWo?oc=5)
+
+---
 
 ### [Aumentan los casos de varicela en Florida, mientras reducen los requisitos de vacunación - Telemundo Miami (51)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMV82Y0stZG5QdVFWdUJkVVl2a3lIbkhVRGtBRHZ4aGdVeVdsVmtlaWxvOEJpMjduc2xOM2VZbk5uNF9yaS1ramliVFdkeXJGaUpTdXhrNHNidVFHaEFzTzk3aWhmOGs5aktBMXVFSnJveHRGb1pxLXBtRnV6OGhKUUhTU3gwamFxQVlxbTRHZmFoalY2OVRWbXRZTkd4RDhMbzlLbmdKUUtDdWJHR05RM2VWUV9iTGV4MWlwcEg4MERNUGRBMXQwRkVJTzlNN2FURVNUaXVR0gHeAUFVX3lxTE9xSHdvbGYycjI0Znp2RFJQeVRfaWI1N3ZuQXV2cjJGNHJwSl9pUVRKTTU3dmU1N2JGc2FvY1FtY0YtV1ZzellDVUQ0UXpRWE5TNnc4OG9XLURzbDluU2NiSFFHdmlPSzVjVlBEMEN2OTZldjdVeW1MWU0zWTRmeFhFaVlzRGhHZVB3N3R0VC1FaUhJZnMzdmZLdF8yLWN1RU5ER215UE9mYjZsaUFzMVVGMFJYbDBRSlJBMmJORHZMMENiSS1hR0IyOWRTM0F1dFJCMDFMWVZvSWU0VFN4UQ?oc=5)
 

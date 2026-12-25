@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre alzheimer (alzheimer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre alzheimer (alzheimer disease). 11 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre alzheimer (alzheimer disease). 12 noticias, 1 medicamentos relacionados."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-25
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre alzheimer (alzheimer disease)?">
-<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
+<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [Salvador Macip, investigador de la Fundación Pasqual Maragall: “Los nuevos fármacos contra el Alzheimer son un cambio de paradigma” - Diari ARA](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkJfWVFGVTF5ZFBYMUE5aVc0UHZ5dENsZmNGTUV3X29CX1ZQN3RxZGNrMTBNb014WmtvVXJJMFdaUUFyWDJnN1RqX292X1ZnRHBEN3lBNXctU0NFSk1FVHQ3TkY1U0EwU3RaVXF4eWN0WVM4dE93WG1Cd1pKWGdOd2t1M29fVlhMNVRrSFgwemJ6d280Mm9uX0J0LUJmOGQ5ckVsN0FTenJxYUt5M1U3NndYMldQdmFwMjN6YzZ3M1Q3cGdqRlFuenJ4bVpLQlNBWVdlSGd0WEpnYV9UUWZmYU9hUFQ2R0hYVXlSbUk4a0ZwWjc3UmpBQmtB?oc=5)
+
+2026-12-25
+
+Fuente: [Diari ARA](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkJfWVFGVTF5ZFBYMUE5aVc0UHZ5dENsZmNGTUV3X29CX1ZQN3RxZGNrMTBNb014WmtvVXJJMFdaUUFyWDJnN1RqX292X1ZnRHBEN3lBNXctU0NFSk1FVHQ3TkY1U0EwU3RaVXF4eWN0WVM4dE93WG1Cd1pKWGdOd2t1M29fVlhMNVRrSFgwemJ6d280Mm9uX0J0LUJmOGQ5ckVsN0FTenJxYUt5M1U3NndYMldQdmFwMjN6YzZ3M1Q3cGdqRlFuenJ4bVpLQlNBWVdlSGd0WEpnYV9UUWZmYU9hUFQ2R0hYVXlSbUk4a0ZwWjc3UmpBQmtB?oc=5)
+
+---
 
 ### [Síndrome de Sanfilippo tipo A: diagnostican a un nene de 5 años con el raro trastorno conocido como el “Alzheimer infantil” - Los Andes](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUDhQTUtZUmlYa2FnQUp3OE1HeXA2WTRTclFyT21kazhFVi0tQmZ6Vk9mMFJUZXFEWXhxMzRGdmRSamZMZ2lKcmV3X0hBWnBmSm9NMkIzMHVZNXl6QzVvR2xOQTFSLTBjX21sQXhvQUFlNV9kaFNsN2dNWTBoQmx1YVFlY0VYQVhEeXVJcVc1UlFLRXlJbG9OaFRfT3g3cW0zYmFVR3lXbU9OQjNVdXp3Vm5LOEhCdEtPUmRNRnp0VzlzUVdCM0YzempUamp0U1cyZ19BUUN2X18xTTZtQU4xN2hGRWZ1XzlzUHZ6RnZfN0o?oc=5)
 

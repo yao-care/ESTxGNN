@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 5 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 8 noticias, 4 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre hemorragia cerebral (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemorragia cerebral (intracerebral hemorrhage)?">
-<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>5 noticias</strong> y 4 medicamentos relacionados.
+<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>8 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,31 @@ Esta página reúne las últimas noticias de salud sobre «hemorragia cerebral»
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (8)
+
+### [Un agente de policía móvil dona plaquetas para salvar a un paciente en estado crítico con hemorragia cerebral.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHZ4RzdqX1N2cXlmWVAxeUpZaFRYOFBiMEpiWWNBaHc5Y3lUaUhORTB0X1NEdzFnMGlVcUVMcGFhTUpja29pdGVWSjFLd1ktaThuOEpEMzRXN1pVYVYxRGZkQTF4bUhEVVQyOUIxTWVpV2thVktycHVURXc1SXNRdVlTUHU1ZkNDckhFTDZBY1dLcnR4bWlVOHdRNFZrTTJvUzNJeTdRcVoyM2NP?oc=5)
+
+2026-12-25
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHZ4RzdqX1N2cXlmWVAxeUpZaFRYOFBiMEpiWWNBaHc5Y3lUaUhORTB0X1NEdzFnMGlVcUVMcGFhTUpja29pdGVWSjFLd1ktaThuOEpEMzRXN1pVYVYxRGZkQTF4bUhEVVQyOUIxTWVpV2thVktycHVURXc1SXNRdVlTUHU1ZkNDckhFTDZBY1dLcnR4bWlVOHdRNFZrTTJvUzNJeTdRcVoyM2NP?oc=5)
+
+---
+
+### [Derrapó en su motocicleta por el pavimento mojado y sufrió una hemorragia cerebral - Contacto Hoy](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG4wT3lNM0pkTmRSU01YWVpSdlNwcTcydEFRdEpMLU5sbTJzY0R2U1I5RUxWa053eEg1X29HRzlPSHBHOVhCb1diUkJSQ3hYNEttUlFtSGFFZm1oQ2tzLWZ5M2NZaDFaTDYxZnZNWkZ3eTZxV25VU29YbF9wLVVLb05XU2NXNHJfalBod0cxc3ZZcXBJQjJGM0ktZTZfZnFUVnlvUm9WbldJSVlqbzhSaDZ3WEJzVWNOdmc?oc=5)
+
+2026-12-22
+
+Fuente: [Contacto Hoy](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG4wT3lNM0pkTmRSU01YWVpSdlNwcTcydEFRdEpMLU5sbTJzY0R2U1I5RUxWa053eEg1X29HRzlPSHBHOVhCb1diUkJSQ3hYNEttUlFtSGFFZm1oQ2tzLWZ5M2NZaDFaTDYxZnZNWkZ3eTZxV25VU29YbF9wLVVLb05XU2NXNHJfalBod0cxc3ZZcXBJQjJGM0ktZTZfZnFUVnlvUm9WbldJSVlqbzhSaDZ3WEJzVWNOdmc?oc=5)
+
+---
+
+### [Muere mexicano bajo custodia de ICE por hemorragia cerebral; SRE exige aclarar las circunstancias - Radio Fórmula](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGZiQjQzTkFOQ3h6UjdGUXJoNVdvdDFvTEhoRmNBUWVCMzh1QWktb1lxZDM4RXJZYnFCWTBGVWp6aWNNU1ppLUpqbEJoUDN3cjFmSmV1TERUYXVHamQ1VVFITVlzeDRmUHFhRzlnblphSFpzUUpEOWVlQ1BYbmdvVm5RY1V2TTg1dDA5LXl6YkQxbjJwMEFNWlFWLWZuc2FoTmZ5eHBHYjZibjZMWElBNDNkYXlLcVNMMTJ6cHp1Yzdjd1A4QWtYLVpNaVh2VDZOMVBkak4yRExmUkJmUFNERWx6cXN1b0t5WW1ObdIB8gFBVV95cUxQbXh4SW9GZXQ4V2RlckpaaVB3LUI2VVh6QWNnSzdUZldBcHJ3c01KZU96NEhyV1dwamhMYURIVzl0T0N1UWlFa2J5ai1hOEwwUEFYd3pzNUNLZTUwckNOYlJEVnpmUVZZWWZ2R213alpIWmw1aHNaeThWY2hPVndmRTN3WWVIS0d0WUFKUlVadnEzWjdIYWxUY2ZMenQzUjZRYXhSTTVya01qLWdaUHQwZGdCY2NXRE43NzRiSThfWHpvOGNZZTBLVUxMNWF2MGpaUC1CamphQ0ZSM3FMdFlPX2laMWQxZUwxbzU2WHRNbndqZw?oc=5)
+
+2026-12-22
+
+Fuente: [Radio Fórmula](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGZiQjQzTkFOQ3h6UjdGUXJoNVdvdDFvTEhoRmNBUWVCMzh1QWktb1lxZDM4RXJZYnFCWTBGVWp6aWNNU1ppLUpqbEJoUDN3cjFmSmV1TERUYXVHamQ1VVFITVlzeDRmUHFhRzlnblphSFpzUUpEOWVlQ1BYbmdvVm5RY1V2TTg1dDA5LXl6YkQxbjJwMEFNWlFWLWZuc2FoTmZ5eHBHYjZibjZMWElBNDNkYXlLcVNMMTJ6cHp1Yzdjd1A4QWtYLVpNaVh2VDZOMVBkak4yRExmUkJmUFNERWx6cXN1b0t5WW1ObdIB8gFBVV95cUxQbXh4SW9GZXQ4V2RlckpaaVB3LUI2VVh6QWNnSzdUZldBcHJ3c01KZU96NEhyV1dwamhMYURIVzl0T0N1UWlFa2J5ai1hOEwwUEFYd3pzNUNLZTUwckNOYlJEVnpmUVZZWWZ2R213alpIWmw1aHNaeThWY2hPVndmRTN3WWVIS0d0WUFKUlVadnEzWjdIYWxUY2ZMenQzUjZRYXhSTTVya01qLWdaUHQwZGdCY2NXRE43NzRiSThfWHpvOGNZZTBLVUxMNWF2MGpaUC1CamphQ0ZSM3FMdFlPX2laMWQxZUwxbzU2WHRNbndqZw?oc=5)
+
+---
 
 ### [Consumo excesivo de alcohol puede aumentar el riesgo de hemorragia cerebral, advierte investigación - Noticias SIN](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQmxFMkRWejJseEhWUkdNSjRfRVRSTUdqZDlwYVhkSUhvc3BMbGR1NjIxZWF5ckdERTZsYlJnVVJpdDI4Uk90bTRtcEV6N2pnMkZFcU1oaW9KOUlObzRQQXdtaHlwU1Q4ME1Pd1h0R1lsWGhjMjctZGU1aUJVbWMtTHZzNWNWeGJWZWxGZ0J2cVRLQzBWWDFXRnFnSFlJSFlpTU9FU0RIc3hNSHZXdkpSU3J3dm4wZ9IBvgFBVV95cUxPWmVDMUI1clRWRGlxZVBRU0daOElsLUhKSEE0VTd5dElDMzhpMnFacUM1eklTeHFBWE9mWkxZRHZXd1BpZFpGV18ybkJfby1GNGFVSXE3SmdPU243MXQ1TENTb3R4SWNaNWtkTjNzWVNYa3hkUUZtUGRsOWFtcEp0OE5OUmlzOVRjS1VlMVlwei1OVm1ZZUtEWEZ2S3BiNUw1MXNXTEhzT0MtZmRaVmRpNHk0R21MdDctbDQ3OW5n?oc=5)
 

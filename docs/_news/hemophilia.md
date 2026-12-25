@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemofilia (hemophilia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemofilia (hemophilia). 11 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre hemofilia (hemophilia). 13 noticias, 3 medicamentos relacionados."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre hemofilia (hemophilia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemofilia (hemophilia)?">
-<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>11 noticias</strong> y 3 medicamentos relacionados.
+<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>13 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «hemofilia» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (13)
+
+### [Pruebas de factor VIII podrían pasar por alto riesgo hemorrágico en mujeres con variantes de hemofilia A - Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFFnSE5XNDV2M1E0YVhSOHRoRnpZVTFfRFUtSW55MXBzZmVGa3pQWDJWUGxCN2EyS2xqNXVLQ2NrVEljcElpcU11SDJMRmNyT0IyVWpiUXJ1NkVpUmM5OUJYUmF0VVZtUzdmcHhCekJRS1JER3RNYy1fMkpOYm9RVEFQbVRBWWxYNFdKVU5YaFZCOEQ0dXp0bDU3bDlVSXBKeXBGMGJEMlQxeTF0bzAwSmZIc0JJUkM3WWNMTU9kWUs2Q25oQTE5MGcyLVVjOWFGWWsxd18yZFNMMlRud0Zpamk5T1NRRG1ObHVNTmxlcnh3YzNQMnR0R9IBggJBVV95cUxPUDlWQXI3OFRfazVnQ29FV1lWZmtyRkJaOWh0UG9BeUVuSG1ubVRzN0lyNFdHa0hVM0tNcHAzZUowaGRrZVpjUnpTbzhBZFVrUTZDQ2poZ3pkUm80YXIzb2xpa3NVNi0wcDNVWEVBQnVwaXRnNWpMc0RvcjNoWXRRYms1UkNZdWwxWS1heE5ON092d2N6bnE1S1BUbGdKVkw4eEhlbkNaZVhTWHlwWk5iVjFWNnVsYWhCbnVOS3ZwcFNTSjRvcldlTGZ0QnV2ckxocWxJNDlTMHBkUi1YdjZGdFhqaVZ4VEx4UEtPRkJoV0VCX3JQSmxyNFRGZUp5cDFGV0E?oc=5)
+
+2026-12-21
+
+Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFFnSE5XNDV2M1E0YVhSOHRoRnpZVTFfRFUtSW55MXBzZmVGa3pQWDJWUGxCN2EyS2xqNXVLQ2NrVEljcElpcU11SDJMRmNyT0IyVWpiUXJ1NkVpUmM5OUJYUmF0VVZtUzdmcHhCekJRS1JER3RNYy1fMkpOYm9RVEFQbVRBWWxYNFdKVU5YaFZCOEQ0dXp0bDU3bDlVSXBKeXBGMGJEMlQxeTF0bzAwSmZIc0JJUkM3WWNMTU9kWUs2Q25oQTE5MGcyLVVjOWFGWWsxd18yZFNMMlRud0Zpamk5T1NRRG1ObHVNTmxlcnh3YzNQMnR0R9IBggJBVV95cUxPUDlWQXI3OFRfazVnQ29FV1lWZmtyRkJaOWh0UG9BeUVuSG1ubVRzN0lyNFdHa0hVM0tNcHAzZUowaGRrZVpjUnpTbzhBZFVrUTZDQ2poZ3pkUm80YXIzb2xpa3NVNi0wcDNVWEVBQnVwaXRnNWpMc0RvcjNoWXRRYms1UkNZdWwxWS1heE5ON092d2N6bnE1S1BUbGdKVkw4eEhlbkNaZVhTWHlwWk5iVjFWNnVsYWhCbnVOS3ZwcFNTSjRvcldlTGZ0QnV2ckxocWxJNDlTMHBkUi1YdjZGdFhqaVZ4VEx4UEtPRkJoV0VCX3JQSmxyNFRGZUp5cDFGV0E?oc=5)
+
+---
+
+### [SALUD: La Asociación Andaluza de Hemofilia, galardonada por su proyecto de golf adaptado - Canal Sur](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjNCODlTT1ZaNjQzQktsdVFyVnBGMXcyckQ4UFk3UG5yNWM5Y2F5RmJHWUl5VU5yTkJmZzctWF9MemxaZDNBeWlwWUN2a3hPWFVPeTFyT0UtUkUxX3FYbm1BTzd5dk1YYmFjWF9PckZHX294X1VpeXQ0ejV1UW9tUlFBN3NUWUVjbkhCTHBVOTlWc2Y1QUNkdHduV09ZY0V5d0NWOE9CYlpTMGNu?oc=5)
+
+2026-12-19
+
+Fuente: [Canal Sur](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjNCODlTT1ZaNjQzQktsdVFyVnBGMXcyckQ4UFk3UG5yNWM5Y2F5RmJHWUl5VU5yTkJmZzctWF9MemxaZDNBeWlwWUN2a3hPWFVPeTFyT0UtUkUxX3FYbm1BTzd5dk1YYmFjWF9PckZHX294X1VpeXQ0ejV1UW9tUlFBN3NUWUVjbkhCTHBVOTlWc2Y1QUNkdHduV09ZY0V5d0NWOE9CYlpTMGNu?oc=5)
+
+---
 
 ### [“Nuestra meta es cero sangrados”: hematólogo pediátrico explica cómo detectar a tiempo la hemofilia en los niños - Metro Puerto Rico](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZFRmV1gxUEJKNUZRQ3Nhd25fUnF5RnlaMzItc3JEVjNVWmMtQ0VPeVZhMjhqVmp0Q2REODhWOWVIMHpEd2pzQkRiMWRsZVNySVB1ZUk0bEtHVFY3d0o4Y1M2WUpXQW9tcTk4S1ptdjFqQ2xwX0FyUlVCZ2F6RV9iVDNSVk95aTFEREpaSXEzcm51Q245d0tnMHg5WDN6blVFbTFzSV8wOVlDOFNlSmhnc1gwTThLeTVaMEtuRjA1VVZNajdUMWxTYUZZNW1kMVJrWHFLaXk1X0VPa04tWGt5c29PN29IQ1pjdlE?oc=5)
 
