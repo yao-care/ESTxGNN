@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 2
 monitor_inn: "ALPRAZOLAM"
 predicted_indications: ["insomnia (disease)", "benign paroxysmal torticollis of infancy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alprazolam: nueva indicación predicha, insomnio (insomnia (disease)) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -102,6 +102,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-alprazolam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALPRAZOLAM TEVA-RATIOPHARM 1 mg COMPRIMIDOS EFG (número de registro 63876), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alprazolam está indicado en el tratamiento sintomático a corto plazo de la ansiedad en adultos.
+> Alprazolam solo está indicado cuando el trastorno es grave, incapacitante o somete al individuo a una angustia extrema.
+
+Fuente: [ALPRAZOLAM TEVA-RATIOPHARM 1 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63876/FT_63876.html), sección 4.1 Indicaciones terapéuticas; número de registro 63876; ficha técnica actualizada: 2026-11-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-alprazolam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (100 interacciones identificadas; se muestran algunas):
@@ -128,11 +141,12 @@ La predicción se apoya en un puntaje alto de TxGNN y en un único estudio obser
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Alprazolam Xr (alprazolam) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALPRAZOLAM TEVA-RATIOPHARM 1 mg COMPRIMIDOS EFG | Sección con fuente añadida | [ALPRAZOLAM TEVA-RATIOPHARM 1 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63876/FT_63876.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 716
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Roxithromycin: nueva indicación predicha, Lepra (nivel de evidencia L5). Indicación original: No disponible en las autorizaciones de AEMPS"
 monitor_inn: "roxithromycin"
 predicted_indications: ["leprosy", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis", "pulmonary hypertension"]
@@ -94,6 +94,23 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-roxithromycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ROXITROMICINA SANDOZ 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 64815), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Roxitromicina está indicado en adultos y niños a partir de 4 años de edad, para el tratamiento de:
+> - Infecciones del tracto respiratorio superior:
+> - - amigdalitis,
+> - faringitis,
+> - rinofaringitis,
+> - sinusitis,
+
+Fuente: [ROXITROMICINA SANDOZ 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64815/FT_64815.html), sección 4.1 Indicaciones terapéuticas; número de registro 64815; ficha técnica actualizada: 2021-12-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-roxithromycin-1 -->
+
 ## Consideraciones de Seguridad
 
 **Interacciones Farmacológicas**: la consulta de interacciones se completó y devolvió un registro de tipo farmacológico: roxitromicina actúa sobre el receptor de motilina (MLNR), un efecto conocido en macrólidos que puede asociarse a estimulación de la motilidad gastrointestinal. No se identificaron interacciones con otros fármacos ni niveles de gravedad.
@@ -125,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «comercializado en 150 y 300 mg» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ROXITROMICINA SANDOZ 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [ROXITROMICINA SANDOZ 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64815/FT_64815.html) |
 
 <!-- review:end log -->
 

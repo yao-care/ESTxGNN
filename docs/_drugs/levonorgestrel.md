@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 468
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LEVONORGESTREL"
 predicted_indications: ["acne (disease)", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "apocrine adenosis of breast", "blunt duct adenosis of breast"]
 description: "Levonorgestrel: nueva indicación predicha, Acné (acne (disease)) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
@@ -109,6 +109,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-levonorgestrel-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CUMBRAN 1,5 MG COMPRIMIDO EFG (número de registro 78925), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Anticoncepción de urgencia dentro de las 72 horas siguientes a haber mantenido relaciones sexuales sin protección o al fallo de un método anticonceptivo.
+
+Fuente: [CUMBRAN 1,5 MG COMPRIMIDO EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78925/FT_78925.html), sección 4.1 Indicaciones terapéuticas; número de registro 78925; ficha técnica actualizada: 2026-12-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-levonorgestrel-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 100 interacciones. Las principales son de nivel moderado e incluyen:
@@ -140,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
 | 2026-11-24 | «20 autorizaciones: 16 vigentes, 2 canceladas y 2 sin comercialización» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CUMBRAN 1,5 MG COMPRIMIDO EFG | Sección con fuente añadida | [CUMBRAN 1,5 MG COMPRIMIDO EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78925/FT_78925.html) |
 
 <!-- review:end log -->
 

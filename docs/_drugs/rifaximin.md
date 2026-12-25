@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 700
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "rifaximin"
 predicted_indications: ["oral candidiasis", "commissural lip fistula", "osteoradionecrosis of the mandible", "oral leukoedema", "burning mouth syndrome", "candidiasis"]
 description: "Rifaximin: nueva indicación predicha, Oral candidiasis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 3; autorizadas no comercializadas: 2)"
@@ -89,6 +89,18 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-rifaximin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SPIRAXIN 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 62250), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Spiraxin, Rifaximina, está indicado en la enterocolitis bacteriana resistente al tratamiento sintomático en pacientes de riesgo por patología asociada, inmuno-depresión o edad avanzada. Colitis pseudomembranosa en pacientes resistentes a la vancomicina, diverticulitis aguda. También está indicado como profilaxis pre y post operatoria en cirugía del tracto gastrointestinal y como terapia coadyuvante en la hiperamoniemia.
+
+Fuente: [SPIRAXIN 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62250/FT_62250.html), sección 4.1 Indicaciones terapéuticas; número de registro 62250; ficha técnica actualizada: 2026-11-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-rifaximin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del prospecto): colitis por *Clostridium difficile* y enterocolitis necrosante perinatal.
@@ -116,11 +128,12 @@ La predicción carece de respaldo mecanístico y clínico: no hay ensayos, y la 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SPIRAXIN 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [SPIRAXIN 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62250/FT_62250.html) |
 
 <!-- review:end log -->
 

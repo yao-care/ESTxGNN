@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 400
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Ibuprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
 description: "Ibuprofen: nueva indicación predicha, Displasia acromesomélica, tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (nivel de evidencia L5). Indicación original: No consta en los dat…"
@@ -98,6 +98,22 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ibuprofen-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IBUPROFENO TARBIS 600 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG (número de registro 66298), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> En adultos y adolescentes a partir de 14 años:
+> - Tratamiento sintomático de la fiebre.
+> - Tratamiento del dolor de intensidad leve a moderado incluida la migraña.
+> - Tratamiento sintomático de: artritis (incluyendo la artritis reumatoide juvenil), artrosis, espondilitis anquilosante y de la inflamación no reumática.
+> - Alivio de la sintomatología en la dismenorrea primaria
+
+Fuente: [IBUPROFENO TARBIS 600 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66298/FT_66298.html), sección 4.1 Indicaciones terapéuticas; número de registro 66298; ficha técnica actualizada: 2026-12-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ibuprofen-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, insuficiencia hepática, hepatopatía, enfermedad renal, úlcera péptica, enfermedad inflamatoria intestinal, trombocitopenia, trastornos de la coagulación, ictus y trastornos cerebrovasculares, infarto de miocardio, epilepsia, EPOC, diabetes mellitus y cetoacidosis diabética, lupus eritematoso sistémico, hipotiroidismo, enfermedad de la vesícula biliar, hipertrofia prostática benigna, hipotensión, déficit de potasio y abuso/dependencia de sustancias.
@@ -131,6 +147,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de monofármaco; ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IBUPROFENO TARBIS 600 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | Sección con fuente añadida | [IBUPROFENO TARBIS 600 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66298/FT_66298.html) |
 
 <!-- review:end log -->
 

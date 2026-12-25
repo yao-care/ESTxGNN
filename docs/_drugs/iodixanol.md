@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "IODIXANOL"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Iodixanol: nueva indicación predicha, Osteoartritis (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 ---
 
@@ -88,6 +88,20 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-iodixanol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VISIPAQUE 320 mg /ml SOLUCION INYECTABLE (número de registro 60637), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento es únicamente para uso diagnóstico
+> VISIPAQUE está indicado en:
+> Adultos: para cardioangiografía, angiografía cerebral selectiva convencional , arteriografía periférica convencional, angiografía abdominal (ASD i.a.), urografía, venografía y TC de contraste (TC = tomografía computarizada). Mielografía lumbar, torácica y cervical. Artrografía, histerosalpingografía (HSG) y estudios del tracto gastrointestinal.
+
+Fuente: [VISIPAQUE 320 mg /ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60637/FT_60637.html), sección 4.1 Indicaciones terapéuticas; número de registro 60637; ficha técnica actualizada: 2026-09-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-iodixanol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 100 interacciones; entre las principales, de nivel mayor, figuran metformina, anfotericina B (y sus formulaciones lipídicas y liposomal), mesalazina, balsalazida, olsalazina, sulfasalazina, vancomicina, kanamicina, neomicina, estreptomicina y polimixina B. Manitol figura con nivel moderado.
@@ -117,11 +131,12 @@ El modelo también predice **artritis reumatoide** (puntaje 0,9900), con nivel d
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Visipaque (iodixanol) prescribing information, GE Healthcare Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d964c13-88ad-43be-88d4-a3a7ea4d5b5e) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VISIPAQUE 320 mg /ml SOLUCION INYECTABLE | Sección con fuente añadida | [VISIPAQUE 320 mg /ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60637/FT_60637.html) |
 
 <!-- review:end log -->
 

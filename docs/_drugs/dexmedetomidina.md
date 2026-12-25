@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00633
 monitor_inn: "Dexmedetomidine"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "migraine with brainstem aura", "headache disorder", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Dexmedetomidina: nueva indicación predicha, Síndrome nefrogénico de antidiuresis inadecuada (nephrogenic syndrome of inappropriate antidiuresis) (nivel de evidencia L5)."
 ---
 
@@ -92,6 +92,20 @@ Se muestran 10 de 20 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-dexmedetomidina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DEXMEDETOMIDINA ALTAN 4 MICROGRAMOS/ML SOLUCION PARA PERFUSION (número de registro 84902), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Dexmedetomidina está indicada:
+> 1. Para la sedación de pacientes adultos en la UCI (Unidad de Cuidados Intensivos) que requieran un nivel de sedación no más profundo que despertarse en respuesta a la estimulación verbal (correspondiente a un grado de 0 a -3 en la Escala de Sedación y Agitación de Richmond (RASS)).
+> 2. Para la sedación de pacientes adultos no intubados, antes de y/o durante procedimientos diagnósticos o quirúrgicos que requieren una sedación, p.ej. para sedación de procedimiento/sedación consciente.
+
+Fuente: [DEXMEDETOMIDINA ALTAN 4 MICROGRAMOS/ML SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84902/FT_84902.html), sección 4.1 Indicaciones terapéuticas; número de registro 84902; ficha técnica actualizada: 2026-10-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dexmedetomidina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -108,6 +122,19 @@ La predicción se basa únicamente en el modelo (nivel L5), sin ensayos ni liter
 - Datos del mecanismo de acción detallado del fármaco
 - Información de seguridad del prospecto de la AEMPS (advertencias y contraindicaciones)
 - Estudios clínicos o publicaciones que aborden directamente esta enfermedad
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DEXMEDETOMIDINA ALTAN 4 MICROGRAMOS/ML SOLUCION PARA PERFUSION | Sección con fuente añadida | [DEXMEDETOMIDINA ALTAN 4 MICROGRAMOS/ML SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84902/FT_84902.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

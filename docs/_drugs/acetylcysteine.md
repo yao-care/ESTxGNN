@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 10
 monitor_inn: "Acetylcysteine"
 predicted_indications: ["thrombotic disease", "closed-angle glaucoma", "nasal cavity disease", "dry eye syndrome", "pharyngitis", "acute laryngopharyngitis", "tracheal disease", "transient ischemic attack (disease)", "laryngotracheitis", "angle-closure glaucoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acetylcysteine: nueva indicación predicha, Enfermedad trombótica (thrombotic disease) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -113,6 +113,18 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-acetylcysteine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACETILCISTEINA TEVA-RATIOPHARM 600 mg COMPRIMIDOS EFERVESCENTES EFG (número de registro 63268), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Acetilcisteína está indicada como tratamiento coadyuvante en los procesos respiratorios que cursan con hipersecreción mucosa excesiva o espesa tales como bronquitis aguda y crónica, enfermedad pulmonar obstructiva crónica (EPOC), enfisema, atelectasia debida a obstrucción mucosa, complicaciones pulmonares de la fibrosis quística y otras patologías relacionadas.
+
+Fuente: [ACETILCISTEINA TEVA-RATIOPHARM 600 mg COMPRIMIDOS EFERVESCENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63268/FT_63268.html), sección 4.1 Indicaciones terapéuticas; número de registro 63268; ficha técnica actualizada: 2026-11-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-acetylcysteine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: la consulta de interacciones identificó 100 fármacos con posible interacción. Entre los principales:
@@ -146,6 +158,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Acetadote (acetylcysteine) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39) |
 | 2026-11-24 | «al menos 20 autorizaciones … 17 válidas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACETILCISTEINA TEVA-RATIOPHARM 600 mg COMPRIMIDOS EFERVESCENTES EFG | Sección con fuente añadida | [ACETILCISTEINA TEVA-RATIOPHARM 600 mg COMPRIMIDOS EFERVESCENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63268/FT_63268.html) |
 
 <!-- review:end log -->
 

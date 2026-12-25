@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 207
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CONESTAT ALFA"
 predicted_indications: ["serpinopathy with toxic serpin polymerization", "primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "hemorrhagic disorder due to a constitutional thrombocytopenia", "bleeding diathesis due to a collagen receptor defect", "fetal and neonatal alloimmune thrombocytopenia"]
 description: "Conestat Alfa: nueva indicación predicha, Serpinopathy with toxic serpin polymerization (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 0; autorizadas no comercializadas: 2)"
@@ -105,6 +105,18 @@ Las autorizaciones de la tabla son de tipo monofármaco y su titular es Pharming
 
 <!-- review:end es-lic-20261201s-conestat_alfa-1 -->
 
+<!-- review:begin es-lsmpc-20261225-conestat_alfa-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RUCONEST 2100 U POLVO PARA SOLUCION INYECTABLE (número de registro 110641001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ruconest está indicado para el tratamiento de las crisis agudas de angioedema en adultos, adolescentes y niños (a partir de 2 años) con angioedema hereditario (AEH) debido a un déficit de inhibidor de la C1 esterasa.
+
+Fuente: [RUCONEST 2100 U POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/110641001/FT_110641001.html), sección 4.1 Indicaciones terapéuticas; número de registro 110641001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-conestat_alfa-1 -->
+
 ## Consideraciones de Seguridad
 
 **Interacciones Farmacológicas:** se identificaron 41 interacciones en total. La principal de nivel mayor es:
@@ -149,6 +161,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "y el fármaco ya está comercializado en España" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2108350 (conestat alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108350) |
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RUCONEST 2100 U POLVO PARA SOLUCION INYECTABLE | Sección con fuente añadida | [RUCONEST 2100 U POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/110641001/FT_110641001.html) |
 
 <!-- review:end log -->
 

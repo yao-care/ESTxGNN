@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB06282
 monitor_inn: "Levocetirizine"
 predicted_indications: ["rheumatoid arthritis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Levocetirizina: nueva indicación predicha, Artritis reumatoide (rheumatoid arthritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -86,6 +86,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-levocetirizina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVOCETIRIZINA TEVA-RATIOPHARM 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 70601), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Levocetirizina está indicada en el tratamiento sintomático de la rinitis alérgica (incluyendo la rinitis alérgica persistente) y urticaria en adultos y niños a partir de 6 años.
+
+Fuente: [LEVOCETIRIZINA TEVA-RATIOPHARM 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70601/FT_70601.html), sección 4.1 Indicaciones terapéuticas; número de registro 70601; ficha técnica actualizada: 2026-09-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-levocetirizina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -102,6 +114,19 @@ La predicción para artritis reumatoide se basa solo en el puntaje del modelo, s
 - Estudios preclínicos o clínicos que evalúen directamente el efecto de los antihistamínicos H1 en artritis reumatoide
 - Información de seguridad del prospecto (advertencias y contraindicaciones)
 - Evaluación de la ruta de administración y la dosis necesarias para la nueva indicación
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVOCETIRIZINA TEVA-RATIOPHARM 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [LEVOCETIRIZINA TEVA-RATIOPHARM 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70601/FT_70601.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

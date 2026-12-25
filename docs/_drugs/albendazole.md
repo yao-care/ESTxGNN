@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Albendazole"
 predicted_indications: ["coenurosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Albendazole: nueva indicación predicha, Cenurosis (coenurosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -107,6 +107,20 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-albendazole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ESKAZOLE 400 MG COMPRIMIDOS (número de registro 60407), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Albendazol está indicado en adultos y niños de 6 años o más para el tratamiento de las siguientes infecciones helmínticas sistémicas (ver sección 5.1):
+> ? Equinococosis (enfermedad hidatídica)
+> Albendazol está indicado en el tratamiento de quistes hepáticos, pulmonares y peritoneales.
+
+Fuente: [ESKAZOLE 400 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60407/FT_60407.html), sección 4.1 Indicaciones terapéuticas; número de registro 60407; ficha técnica actualizada: 2026-12-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-albendazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se han identificado 96 interacciones. Entre las de nivel moderado figuran aprepitant, cobicistat, deferasirox, yoduro I-123, yoduro I-131, fostamatinib, abametapir tópico, alemtuzumab, amprenavir, anagrelida, apalutamida, bendamustina, bexaroteno, binimetinib, boceprevir y bosentán. Entre las de nivel menor figuran cimetidina, dexametasona, lidocaína y armodafinilo.
@@ -128,11 +142,12 @@ Ningún ensayo ni publicación estudia directamente la cenurosis; la evidencia p
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Albenza (albendazole) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1977a867-0ee1-44c0-8da3-fe59c48699f5) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ESKAZOLE 400 MG COMPRIMIDOS | Sección con fuente añadida | [ESKAZOLE 400 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60407/FT_60407.html) |
 
 <!-- review:end log -->
 

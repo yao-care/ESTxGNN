@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 332
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "fenticonazole"
 predicted_indications: ["trichomonal vulvovaginitis", "postmenopausal atrophic vaginitis", "vulvitis", "herpetic vulvovaginitis"]
 description: "Fenticonazole: nueva indicación predicha, vulvovaginitis por tricomonas (trichomonal vulvovaginitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 6)"
@@ -104,6 +104,24 @@ Entre las autorizaciones figura LOMEXIN 200 mg cápsulas vaginales blandas (6112
 
 <!-- review:end es-lic-20261124b-fenticonazole-1 -->
 
+<!-- review:begin es-lsmpc-20261225-fenticonazole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LAURIMIC 20 MG/G CREMA (número de registro 61915), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Laurimic 20 mg/g crema está indicada en adultos para el tratamiento local de:
+> - candidiasis dérmicas (intértrigo, perleche, candidiasis facial, candidiasis «de pañal», perineal y escrotal) balanitis, balanopostitis, onicomicosis, oniquia y paroniquia.
+> - dermatomicosis debidas a dermatofitos (Trichophyton, Microsporum y Epidermophyton) con diferentes localizaciones: tinea capitis, tinea corporis, tinea cruris, tinea pedis (pie de atleta), tinea manuum, tinea faciei, tinea barbae, tinea unguium.
+> - pitiriasis versicolor debida a Pityrosporum orbiculare y al P. ovale.
+> - otomicosis debida a Candida o a mohos, únicamente en ausencia de perforación del tímpano.
+> - eritrasma.
+> - micosis con superinfecciones bacterianas debido a bacterias Gram-positivas.
+
+Fuente: [LAURIMIC 20 MG/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61915/FT_61915.html), sección 4.1 Indicaciones terapéuticas; número de registro 61915; ficha técnica actualizada: 2026-11-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fenticonazole-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -130,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «Existe una autorización adicional» → «Entre las autorizaciones figura» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «las 6 vigentes» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LAURIMIC 20 MG/G CREMA | Sección con fuente añadida | [LAURIMIC 20 MG/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61915/FT_61915.html) |
 
 <!-- review:end log -->
 

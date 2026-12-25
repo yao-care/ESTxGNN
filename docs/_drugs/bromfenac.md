@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 118
 evidence_level: L1
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Bromfenac: nueva indicación predicha, Enfermedad ocular (categoría amplia) (nivel de evidencia L1). Indicación original: No disponible en las autorizaciones (el texto de indicación está vací…"
 monitor_inn: "bromfenac"
 predicted_indications: ["eye disease", "optic papillitis", "von Hippel anomaly", "mcpherson robertson cammarano syndrome", "vulvar inverted follicular keratosis", "lagophthalmos", "microblepharon-ablephara syndrome", "seborrheic keratosis", "conjunctival degeneration", "luxation of globe"]
@@ -127,6 +127,18 @@ Todas las autorizaciones son de monofármaco.
 
 <!-- review:end es-lic-20261124b-bromfenac-1 -->
 
+<!-- review:begin es-lsmpc-20261225-bromfenac-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALCARIX 0,9 MG/ML COLIRIO EN SOLUCION (número de registro 91285), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alcarix está indicado en adultos para el tratamiento de la inflamación ocular posoperatoria asociada a la cirugía de cataratas.
+
+Fuente: [ALCARIX 0,9 MG/ML COLIRIO EN SOLUCION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/91285/FT_91285.html), sección 4.1 Indicaciones terapéuticas; número de registro 91285; ficha técnica actualizada: 2026-06-08; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-bromfenac-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no según prospecto)**: artritis reumatoide, diabetes mellitus y cetoacidosis diabética. Deben interpretarse con cautela, pues no proceden del texto de la ficha técnica.
@@ -159,6 +171,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALCARIX 0,9 MG/ML COLIRIO EN SOLUCION | Sección con fuente añadida | [ALCARIX 0,9 MG/ML COLIRIO EN SOLUCION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/91285/FT_91285.html) |
 
 <!-- review:end log -->
 

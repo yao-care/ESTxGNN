@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 144
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "carbenoxolone"
 predicted_indications: ["non-syndromic esophageal malformation", "vitamin deficiency disorder", "biotin metabolic disease", "filariasis", "bile duct disease", "bile duct neoplasm", "tinea nigra"]
 description: "Carbenoxolone: nueva indicación predicha, Malformación esofágica no sindrómica (non-syndromic esophageal malformation) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0)"
@@ -80,6 +80,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-carbenoxolone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SANODIN 20 mg/g POMADA BUCAL (número de registro 44352), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio sintomático de pequeñas aftas o úlceras bucales (menores de 1 cm), también conocidas como “llagas” que aparecen habitualmente en la parte interna de los labios y mejillas, en la base de las encías o debajo de la lengua.
+
+Fuente: [SANODIN 20 mg/g POMADA BUCAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/44352/FT_44352.html), sección 4.1 Indicaciones terapéuticas; número de registro 44352; ficha técnica actualizada: 2017-09-25; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-carbenoxolone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: no se encontraron interacciones registradas en la consulta realizada.
@@ -131,6 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "Titular: Laboratorios Ern S.A. Autorización vigente, de tipo monofármaco" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL499915 (carbenoxolone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL499915) |
 | 2026-12-01 | «la formulación disponible en España» → la única autorización (pomada bucal) está revocada | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SANODIN 20 mg/g POMADA BUCAL | Sección con fuente añadida | [SANODIN 20 mg/g POMADA BUCAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/44352/FT_44352.html) |
 
 <!-- review:end log -->
 

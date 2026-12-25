@@ -21,12 +21,13 @@
   "items_current": 3008
  },
  "reviews": {
-  "records": 1564,
-  "pages": 938,
-  "public_pages_with_records": 938,
+  "records": 2609,
+  "pages": 1127,
+  "public_pages_with_records": 1127,
   "by_action": {
    "correct": 577,
-   "mechanism": 987
+   "mechanism": 987,
+   "section": 1045
   }
  },
  "fhir": {
@@ -49,7 +50,7 @@
    "l": "L5",
    "lt": 67,
    "lv": 50,
-   "r": 4,
+   "r": 5,
    "i": "acne (disease)"
   },
   {
@@ -58,7 +59,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 17,
-   "r": 2,
+   "r": 3,
    "i": "malignant cutaneous granular cell skin tumor"
   },
   {
@@ -67,7 +68,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 16,
-   "r": 2,
+   "r": 3,
    "i": "pulmonary arteriovenous malformation (disease)"
   },
   {
@@ -76,7 +77,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 15,
-   "r": 2,
+   "r": 3,
    "i": "gastroduodenitis"
   },
   {
@@ -85,7 +86,7 @@
    "l": "L5",
    "lt": 16,
    "lv": 14,
-   "r": 0,
+   "r": 1,
    "i": "Trastorno obsesivo-compulsivo"
   },
   {
@@ -94,7 +95,7 @@
    "l": "L4",
    "lt": 16,
    "lv": 14,
-   "r": 2,
+   "r": 3,
    "i": "obsessive-compulsive disorder"
   },
   {
@@ -103,7 +104,7 @@
    "l": "L5",
    "lt": 15,
    "lv": 14,
-   "r": 1,
+   "r": 2,
    "i": "Deficiencia de la proteína de transferencia de ésteres de colesterol"
   }
  ],
@@ -114,7 +115,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "nephrogenic syndrome of inappropriate antidiuresis"
   },
   {
@@ -123,7 +124,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "gastroduodenitis"
   },
   {
@@ -132,7 +133,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "gastroduodenitis"
   },
   {
@@ -141,7 +142,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "Trastorno hipertensivo"
   },
   {
@@ -150,7 +151,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "hipertiroidismo"
   },
   {
@@ -159,7 +160,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "Glanzmann thrombasthenia"
   },
   {
@@ -177,7 +178,7 @@
    "l": "L5",
    "lt": 3,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "colestasis intrahepática recurrente benigna"
   },
   {
@@ -186,7 +187,7 @@
    "l": "L5",
    "lt": 5,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "Enfermedad renal hipertensiva maligna"
   },
   {
@@ -204,7 +205,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "insomnio"
   },
   {
@@ -213,28 +214,19 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "peritonitis pélvica aguda femenina"
   }
  ],
  "no_current_more": 84,
  "most_reviewed": [
   {
-   "t": "Lomustine",
-   "u": "/drugs/lomustine/",
-   "l": "L4",
-   "lt": 1,
-   "lv": 0,
-   "r": 4,
-   "i": "linfosarcoma"
-  },
-  {
    "t": "Methionine",
    "u": "/drugs/methionine/",
    "l": "L5",
    "lt": 67,
    "lv": 50,
-   "r": 4,
+   "r": 5,
    "i": "acne (disease)"
   },
   {
@@ -243,17 +235,8 @@
    "l": "L5",
    "lt": 3,
    "lv": 0,
-   "r": 4,
+   "r": 5,
    "i": "diabetic retinopathy"
-  },
-  {
-   "t": "Phenylbutazone",
-   "u": "/drugs/phenylbutazone/",
-   "l": "L5",
-   "lt": 2,
-   "lv": 1,
-   "r": 4,
-   "i": "Síndrome de microftalmia colobomatosa-displasia rizomélica"
   },
   {
    "t": "Atenolol",
@@ -261,7 +244,7 @@
    "l": "L5",
    "lt": 0,
    "lv": 15,
-   "r": 3,
+   "r": 4,
    "i": "Enfermedad renal hipertensiva maligna"
   },
   {
@@ -270,8 +253,26 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "Malformación esofágica no sindrómica"
+  },
+  {
+   "t": "Catumaxomab",
+   "u": "/drugs/catumaxomab/",
+   "l": "L5",
+   "lt": 4,
+   "lv": 0,
+   "r": 4,
+   "i": "Retinopatía diabética no proliferativa grave"
+  },
+  {
+   "t": "Ciprofloxacin",
+   "u": "/drugs/ciprofloxacin/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 13,
+   "r": 4,
+   "i": "Esclerodermia difusa"
   }
  ],
  "example": {
@@ -280,34 +281,156 @@
   "l": "L1",
   "lt": 14,
   "lv": 9,
-  "r": 0,
+  "r": 1,
   "i": "linfoma de células del manto"
  },
  "recent_reviews": [
   {
-   "t": "Quetiapina",
-   "u": "/drugs/quetiapina/",
-   "s": "Título de informe duplicado eliminado",
-   "d": "2026-12-22"
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CLOPIXOL 10 mg COMPRIMIDOS…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Midodrina",
-   "u": "/drugs/midodrina/",
-   "s": "Título de informe duplicado eliminado",
-   "d": "2026-12-22"
+   "t": "Zonisamida",
+   "u": "/drugs/zonisamida/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZONISAMIDA CINFAMED 100 MG…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zolpidem",
+   "u": "/drugs/zolpidem/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZOLPIDEM TEVA-RATIOPHARM 5…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zolmitriptan",
+   "u": "/drugs/zolmitriptan/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZOLMITRIPTAN FLAS TEVA-RATIO…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZIPRASIDONA CINFA 40 MG…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ziprasidona",
+   "u": "/drugs/ziprasidona/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZIPRASIDONA CINFA 40 MG…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZIDOVUDINA ALTAN 2 MG/ML…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zidovudina",
+   "u": "/drugs/zidovudina/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZIDOVUDINA ALTAN 2 MG/ML…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ziconotida",
+   "u": "/drugs/ziconotida/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRIALT 100 MICROGRAMOS/ML…",
+   "d": "2026-12-25"
   },
   {
    "t": "Zanubrutinib",
    "u": "/drugs/zanubrutinib/",
-   "s": "«las cuatro vigentes» → eliminado",
-   "d": "2026-12-01"
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BRUKINSA 160 MG COMPRIMIDOS…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RELENZA 5 mg/dosis POLVO…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Xylometazoline",
+   "u": "/drugs/xylometazoline/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RHINOVÍN KIDS 0,5 MG/ML…",
+   "d": "2026-12-25"
   },
   {
    "t": "Warfarin",
    "u": "/drugs/warfarin/",
-   "s": "«las cuatro vigentes» → sin estado",
-   "d": "2026-12-01"
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALDOCUMAR 5 mg COMPRIMIDOS",
+   "d": "2026-12-25"
   },
+  {
+   "t": "Voxelotor",
+   "u": "/drugs/voxelotor/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OXBRYTA 500 MG COMPRIMIDOS…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Brintellix 10 mg comprimidos…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vortioxetina",
+   "u": "/drugs/vortioxetina/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Brintellix 10 mg comprimidos…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Volanesorsen",
+   "u": "/drugs/volanesorsen/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de WAYLIVRA 285 MG SOLUCION…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin E",
+   "u": "/drugs/vitamin-e/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AUXINA E-400 UI CAPSULAS…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AUXINA A MASIVA 50.000 UI…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ERIVEDGE 150 MG CAPSULAS…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinpocetine",
+   "u": "/drugs/vinpocetine/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINPOCETINA COVEX 10 MG…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinpocetina",
+   "u": "/drugs/vinpocetina/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINPOCETINA COVEX 10 MG…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinorelbine",
+   "u": "/drugs/vinorelbine/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINORELBINA ACCORD 10 MG/ML…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinorelbina",
+   "u": "/drugs/vinorelbina/",
+   "s": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINORELBINA ACCORD 10 MG/ML…",
+   "d": "2026-12-25"
+  }
+ ],
+ "recent_licence_reviews": [
   {
    "t": "Voxilaprevir",
    "u": "/drugs/voxilaprevir/",
@@ -318,84 +441,6 @@
    "t": "Vincamine",
    "u": "/drugs/vincamine/",
    "s": "«comercializado como ANACERVIX» → consta en CIMA",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "«las cinco vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Turoctocog Alfa Pegol",
-   "u": "/drugs/turoctocog-alfa-pegol/",
-   "s": "«todas vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Turoctocog Alfa",
-   "u": "/drugs/turoctocog-alfa/",
-   "s": "«las seis vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trastuzumab Deruxtecan",
-   "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "«las tres vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trastuzumab",
-   "u": "/drugs/trastuzumab/",
-   "s": "«17 vigentes» → sin cifra ni estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tranylcypromine",
-   "u": "/drugs/tranylcypromine/",
-   "s": "«ambas vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trandolapril",
-   "u": "/drugs/trandolapril/",
-   "s": "«ambas vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tramazoline",
-   "u": "/drugs/tramazoline/",
-   "s": "«ambas vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Toremifene",
-   "u": "/drugs/toremifene/",
-   "s": "«ambas vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tolcapone",
-   "u": "/drugs/tolcapone/",
-   "s": "«ambas vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tocofersolan",
-   "u": "/drugs/tocofersolan/",
-   "s": "«ambas vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tivozanib",
-   "u": "/drugs/tivozanib/",
-   "s": "«ambas vigentes» → solo titular",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tildrakizumab",
-   "u": "/drugs/tildrakizumab/",
-   "s": "«las cuatro vigentes» → sin estado",
    "d": "2026-12-01"
   },
   {
@@ -405,77 +450,33 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Tenofovir Alafenamide",
-   "u": "/drugs/tenofovir-alafenamide/",
-   "s": "«comercializado como Vemlidy» → consta en CIMA",
+   "t": "Selinexor",
+   "u": "/drugs/selinexor/",
+   "s": "«comercializado como NEXPOVIO» → consta en CIMA",
    "d": "2026-12-01"
   },
   {
-   "t": "Tenecteplase",
-   "u": "/drugs/tenecteplase/",
-   "s": "«las tres vigentes» → sin estado",
+   "t": "Resorcinol",
+   "u": "/drugs/resorcinol/",
+   "s": "«comercializado como solución bucal» → consta en CIMA",
    "d": "2026-12-01"
   },
   {
-   "t": "Temoporfin",
-   "u": "/drugs/temoporfin/",
-   "s": "«las cuatro vigentes» → eliminado",
+   "t": "Pipemidic Acid",
+   "u": "/drugs/pipemidic-acid/",
+   "s": "«no comercializado; solo canceladas» → eliminado",
    "d": "2026-12-01"
   },
   {
-   "t": "Talc",
-   "u": "/drugs/talc/",
-   "s": "«Casen Recordati, autorización vigente» → eliminado; titulares en la tabla",
-   "d": "2026-12-01"
-  }
- ],
- "recent_licence_reviews": [
-  {
-   "t": "Zanubrutinib",
-   "u": "/drugs/zanubrutinib/",
-   "s": "«las cuatro vigentes» → eliminado",
+   "t": "Phenylbutazone",
+   "u": "/drugs/phenylbutazone/",
+   "s": "«2: 1 vigente y 1 cancelada» → las autorizaciones de la tabla",
    "d": "2026-12-01"
   },
   {
-   "t": "Warfarin",
-   "u": "/drugs/warfarin/",
-   "s": "«las cuatro vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Voxilaprevir",
-   "u": "/drugs/voxilaprevir/",
-   "s": "«se comercializa dentro de Vosevi» → consta en CIMA dentro de Vosevi",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vincamine",
-   "u": "/drugs/vincamine/",
-   "s": "«comercializado como ANACERVIX» → consta en CIMA",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "«las cinco vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Turoctocog Alfa Pegol",
-   "u": "/drugs/turoctocog-alfa-pegol/",
-   "s": "«todas vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Turoctocog Alfa",
-   "u": "/drugs/turoctocog-alfa/",
-   "s": "«las seis vigentes» → sin estado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trastuzumab Deruxtecan",
-   "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "«las tres vigentes» → sin estado",
+   "t": "Oteracil",
+   "u": "/drugs/oteracil/",
+   "s": "«autorizado no comercializado; ninguna comercializada» → titular y remite a la tabla",
    "d": "2026-12-01"
   }
  ],

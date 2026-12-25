@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 757
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SUNITINIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "angiolipoma", "heart fibrosarcoma"]
 description: "Sunitinib: nueva indicación predicha, Liposarcoma (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
@@ -112,6 +112,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-sunitinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SUNITINIB TEVA 50 MG CAPSULAS DURAS EFG (número de registro 83280), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tumor del estroma gastrointestinal (GIST)
+> Sunitinib Teva está indicado para el tratamiento de tumores malignos no resecables y/o metastásicos del estroma gastrointestinal (GIST) en adultos después del fracaso al tratamiento con imatinib debido a resistencia o intolerancia.
+
+Fuente: [SUNITINIB TEVA 50 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83280/FT_83280.html), sección 4.1 Indicaciones terapéuticas; número de registro 83280; ficha técnica actualizada: 2025-10-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sunitinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -175,6 +188,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes en total (todas monofármaco), la mayoría genéricos EFG" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SUNITINIB TEVA 50 MG CAPSULAS DURAS EFG | Sección con fuente añadida | [SUNITINIB TEVA 50 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83280/FT_83280.html) |
 
 <!-- review:end log -->
 

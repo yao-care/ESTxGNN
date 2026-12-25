@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 522
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "mianserin"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "Ohdo syndrome and variants", "neurotic disorder"]
 description: "Mianserin: nueva indicación predicha, Benign paroxysmal torticollis of infancy (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -95,6 +95,18 @@ Las autorizaciones de la tabla son de monofármaco y su titular es Organon Salud
 
 <!-- review:end es-lic-20261201s-mianserin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-mianserin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LANTANON 30 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 55690), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Para mejorar los síntomas de depresión en aquellos casos de enfermedad depresiva en los que la terapéutica farmacológica está indicada.
+
+Fuente: [LANTANON 30 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55690/FT_55690.html), sección 4.1 Indicaciones terapéuticas; número de registro 55690; ficha técnica actualizada: 2021-11-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-mianserin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: la consulta de interacciones se completó, pero devolvió únicamente datos de farmacología de dianas (afinidad por receptores 5-HT, adrenérgicos alfa-1, LPA1 y NET), no interacciones fármaco-fármaco clínicas con niveles de gravedad. Debe consultarse el prospecto para las interacciones relevantes.
@@ -124,6 +136,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LANTANON 30 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [LANTANON 30 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55690/FT_55690.html) |
 
 <!-- review:end log -->
 

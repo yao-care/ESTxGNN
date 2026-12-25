@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 214
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Cytarabine"
 predicted_indications: ["small cell lung carcinoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "pulmonary blastoma", "upper aerodigestive tract neoplasm", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm", "neuroblastoma"]
 description: "Cytarabine: nueva indicación predicha, Small cell lung carcinoma (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 6 (comercializadas: 4)"
@@ -104,6 +104,18 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-cytarabine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CITARABINA PFIZER 20 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION (número de registro 86180), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Inducción y mantenimiento de la remisión de la leucemia mieloide aguda en adultos y en niños. También ha demostrado ser útil en el tratamiento de otras leucemias agudas y en la leucemia mieloide crónica (fase blástica).
+
+Fuente: [CITARABINA PFIZER 20 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86180/FT_86180.html), sección 4.1 Indicaciones terapéuticas; número de registro 86180; ficha técnica actualizada: 2026-03-30; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cytarabine-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -148,6 +160,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 6 autorizaciones vigentes en total (todas de monofármaco); la tabla muestra las 5 principales" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: cytarabine prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3a8c0e9-19ed-49b7-8464-11e8806f47fd) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CITARABINA PFIZER 20 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION | Sección con fuente añadida | [CITARABINA PFIZER 20 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86180/FT_86180.html) |
 
 <!-- review:end log -->
 

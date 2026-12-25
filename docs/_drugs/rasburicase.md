@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 685
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rasburicase: nueva indicación predicha, Hipouricemia renal (nivel de evidencia L5). Indicación original: Hiperuricemia (enfermedad obsoleta…"
 monitor_inn: "rasburicase"
 predicted_indications: ["hypouricemia, renal", "hypoxanthine guanine phosphoribosyltransferase partial deficiency", "hepatic porphyria", "idiopathic copper-associated cirrhosis", "early-onset familial noncirrhotic portal hypertension", "primitive portal vein thrombosis", "hepatopulmonary syndrome", "hepatoportal sclerosis", "renal tubular acidosis", "disorder of phenylalanine metabolism"]
@@ -118,6 +118,18 @@ Las autorizaciones de la tabla corresponden a monofármaco (fabricante: Sanofi W
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-rasburicase-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FASTURTEC 1,5 MG/ML POLVO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 00170001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento y profilaxis de la hiperuricemia aguda para prevenir la insuficiencia renal aguda en adultos, niños y adolescentes (de entre 0 y 17 años) con neoplasia hematológica maligna, con elevada carga tumoral y riesgo de lisis o reducción tumoral rápidas al inicio de la quimioterapia.
+
+Fuente: [FASTURTEC 1,5 MG/ML POLVO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/00170001/FT_00170001.html), sección 4.1 Indicaciones terapéuticas; número de registro 00170001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-rasburicase-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (13 registradas): 
@@ -153,6 +165,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Elitek (rasburicase) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ae10bc4-6b65-402f-9db5-2d7753054922) |
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FASTURTEC 1,5 MG/ML POLVO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [FASTURTEC 1,5 MG/ML POLVO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/00170001/FT_00170001.html) |
 
 <!-- review:end log -->
 

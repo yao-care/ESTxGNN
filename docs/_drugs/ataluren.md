@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "ataluren"
 predicted_indications: ["benign recurrent intrahepatic cholestasis", "inborn disorder of bilirubin metabolism", "hereditary North American Indian childhood cirrhosis", "familial intrahepatic cholestasis", "severe nonproliferative diabetic retinopathy", "bilirubin metabolism disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ataluren: nueva indicación predicha, colestasis intrahepática recurrente benigna (benign recurrent intrahepatic cholestasis) (nivel de evidencia L5). Indicación original: No consta en los datos local…"
 ---
 
@@ -84,6 +84,18 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ataluren-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRANSLARNA 125 MG GRANULADO PARA SUSPENSION ORAL (número de registro 113902001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Translarna está indicado para el tratamiento de la distrofia muscular de Duchenne (DMD) debida a una mutación sin sentido en el gen de la distrofina, en pacientes ambulatorios a partir de 2 o más años de edad (ver sección 5.1). No se ha demostrado eficacia en pacientes no ambulatorios.
+
+Fuente: [TRANSLARNA 125 MG GRANULADO PARA SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113902001/FT_113902001.html), sección 4.1 Indicaciones terapéuticas; número de registro 113902001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ataluren-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -106,11 +118,12 @@ No existe ningún ensayo clínico ni publicación que estudie directamente esta 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL256997 (ataluren): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL256997) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRANSLARNA 125 MG GRANULADO PARA SUSPENSION ORAL | Sección con fuente añadida | [TRANSLARNA 125 MG GRANULADO PARA SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113902001/FT_113902001.html) |
 
 <!-- review:end log -->
 

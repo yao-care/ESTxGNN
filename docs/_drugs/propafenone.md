@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 668
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Propafenone"
 predicted_indications: ["manic bipolar affective disorder", "periodic paralysis with transient compartment-like syndrome", "Prinzmetal angina", "arrhythmogenic right ventricular cardiomyopathy", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania"]
 description: "Propafenone: nueva indicación predicha, Trastorno bipolar maníaco (manic bipolar affective disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 3)"
@@ -99,6 +99,18 @@ Los textos de indicación aprobada no figuran en los datos compilados.
 
 <!-- review:end es-lic-20261105-propafenone-1 -->
 
+<!-- review:begin es-lsmpc-20261225-propafenone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RYTMONORM 300 mg COMPRIMIDOS RECUBIERTOS (número de registro 55541), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento y prevención de la taquicardia paroxística supraventricular que incluye fibrilación auricular y flutter paroxístico y taquicardia paroxística por fenómenos de reentrada que afectan al nodo auriculo- ventricular o vías accesorias (síndrome de Wolff-Parkinson-White).Tratamiento y prevención de arritmias ventriculares que incluyen extrasístoles ventriculares sintomáticas y/o taquicardia ventricular no sostenida y sostenida.
+
+Fuente: [RYTMONORM 300 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55541/FT_55541.html), sección 4.1 Indicaciones terapéuticas; número de registro 55541; ficha técnica actualizada: 2019-03-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-propafenone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o enfermedades de riesgo según el grafo de conocimiento** (no proceden del texto del prospecto):
@@ -134,6 +146,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Las 5 autorizaciones están vigentes y son de monofármaco" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: propafenone hydrochloride prescribing information, Northstar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RYTMONORM 300 mg COMPRIMIDOS RECUBIERTOS | Sección con fuente añadida | [RYTMONORM 300 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55541/FT_55541.html) |
 
 <!-- review:end log -->
 

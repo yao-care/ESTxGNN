@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 711
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ROMIPLOSTIM"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "fetal and neonatal alloimmune thrombocytopenia", "Scott syndrome", "hemorrhagic disorder due to a constitutional thrombocytopenia", "bleeding diathesis due to a collagen receptor defect", "platelet-type bleeding disorder", "autosomal dominant macrothrombocytopenia", "Ehlers-Danlos syndrome, fibronectinemic type"]
 description: "Romiplostim: nueva indicación predicha, Trastorno primario de liberación plaquetaria (primary release disorder of platelets) (nivel de evidencia L5). Indicación original: No consta en los datos local…"
@@ -100,6 +100,19 @@ Titular de las autorizaciones: Amgen Europe B.V.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-romiplostim-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NPLATE 250 microgramos POLVO PARA SOLUCION INYECTABLE (número de registro 08497001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Adultos:
+> Nplate está indicado para el tratamiento de la trombocitopenia inmune primaria (PTI) en pacientes adultos que sean refractarios a otros tratamientos (por ejemplo, corticosteroides, inmunoglobulinas) (ver las secciones 4.2 y 5.1).
+
+Fuente: [NPLATE 250 microgramos POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/08497001/FT_08497001.html), sección 4.1 Indicaciones terapéuticas; número de registro 08497001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-romiplostim-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 2 registros.
@@ -125,6 +138,19 @@ La predicción se apoya solo en el puntaje del modelo y en una publicación prec
 - Los textos de indicación aprobada de las autorizaciones españolas.
 
 **Nota adicional:** entre las otras predicciones, la trombocitopenia aloinmune fetal y neonatal (puntaje 0,9999, nivel L4) cuenta con literatura indirecta sobre trombocitopenia inmune, pero ninguna sobre esa enfermedad en concreto. Merece considerarse como pregunta de investigación, con dudas abiertas sobre el paso placentario y la seguridad fetal y neonatal.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NPLATE 250 microgramos POLVO PARA SOLUCION INYECTABLE | Sección con fuente añadida | [NPLATE 250 microgramos POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/08497001/FT_08497001.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

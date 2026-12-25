@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 493
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Manidipine: nueva indicación predicha, Trastorno de migraña (nivel de evidencia L5). Indicación original: No disponible en las autorizaciones de la AEMPS (el texto de indicaci…"
 monitor_inn: "manidipine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis", "pulmonary hypertension", "Prinzmetal angina", "kyphoscoliotic heart disease", "benign prostatic hyperplasia (disease)", "atrophoderma vermiculata"]
@@ -117,6 +117,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-manidipine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MANIDIPINO TEVA-RATIOPHARM 20 mg COMPRIMIDOS EFG (número de registro 72352), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertensión arterial esencial leve a moderada.
+
+Fuente: [MANIDIPINO TEVA-RATIOPHARM 20 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/72352/FT_72352.html), sección 4.1 Indicaciones terapéuticas; número de registro 72352; ficha técnica actualizada: 2026-09-30; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-manidipine-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -146,6 +158,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de monofármaco, ninguna cancelada):" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MANIDIPINO TEVA-RATIOPHARM 20 mg COMPRIMIDOS EFG | Sección con fuente añadida | [MANIDIPINO TEVA-RATIOPHARM 20 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/72352/FT_72352.html) |
 
 <!-- review:end log -->
 

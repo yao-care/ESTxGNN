@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Theophylline"
 predicted_indications: ["thrombotic disease", "nasal cavity disease", "laryngotracheitis", "tracheal disease", "pharyngitis", "acute laryngopharyngitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Theophylline: nueva indicación predicha, Enfermedad trombótica (nivel de evidencia L5). Indicación original: Asma, bronquitis, enfisema pulmonar y otras enfermedades pulmonares"
 ---
 
@@ -101,6 +101,19 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 Además existe una autorización cancelada (1891, EUFILINA VENOSA 200 mg solución inyectable).
 
+<!-- review:begin es-lsmpc-20261225-theophylline-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ELIXIFILIN 5,33 MG/ML SOLUCION ORAL (número de registro 45303), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Prevención y tratamiento del broncoespasmo reversible asociado a bronquitits crónica o enfisema y a asma bronquial.
+> La teofilina no se debe usar como medicamento de primera elección para el tratamiento del asma en niños.
+
+Fuente: [ELIXIFILIN 5,33 MG/ML SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/45303/FT_45303.html), sección 4.1 Indicaciones terapéuticas; número de registro 45303; ficha técnica actualizada: 2024-12-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-theophylline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones registradas en el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, insuficiencia hepática, epilepsia, trastornos de ansiedad, porfiria, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, trombocitopenia, hipotiroidismo, úlcera péptica, glaucoma de ángulo abierto, trastornos psicóticos y esquizoafectivos, diabetes mellitus y cetoacidosis diabética, hiperplasia prostática benigna, neutropenia y agranulocitosis.
@@ -135,11 +148,12 @@ No existe ningún ensayo clínico ni estudio que evalúe la teofilina en enferme
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Theo-24 (theophylline anhydrous) prescribing information, ENDO USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a108fa0-c230-475f-be93-6f864b98a410) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ELIXIFILIN 5,33 MG/ML SOLUCION ORAL | Sección con fuente añadida | [ELIXIFILIN 5,33 MG/ML SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/45303/FT_45303.html) |
 
 <!-- review:end log -->
 

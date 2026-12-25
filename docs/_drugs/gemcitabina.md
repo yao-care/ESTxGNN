@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB00441
 monitor_inn: "Gemcitabine"
 predicted_indications: ["rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "villoglandular endometrial endometrioid adenocarcinoma", "endometrial mixed adenocarcinoma", "endometrial mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "mucin-rich endometrial endometrioid adenocarcinoma"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Gemcitabina: nueva indicación predicha, Adenocarcinoma mucinoso de recto (rectum mucinous adenocarcinoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -94,6 +94,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 Según los datos locales, gemcitabina figura como **comercializada** en España. La lista de autorizaciones de los datos compilados puede ser parcial (al menos 20 autorizaciones). Se trata de preparados de principio activo único, en forma de polvo para solución para perfusión, concentrado para solución para perfusión y solución para perfusión.
 
+<!-- review:begin es-lsmpc-20261225-gemcitabina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GEMCITABINA HIKMA 2000 MG CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 85643), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Gemcitabina está indicada en el tratamiento de cáncer de vejiga localmente avanzado o metastático en combinación con cisplatino.
+> Gemcitabina está indicada en el tratamiento de pacientes con adenocarcinoma localmente avanzado o metastático del páncreas.
+
+Fuente: [GEMCITABINA HIKMA 2000 MG CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85643/FT_85643.html), sección 4.1 Indicaciones terapéuticas; número de registro 85643; ficha técnica actualizada: 2026-12-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-gemcitabina-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -125,12 +138,13 @@ La predicción para adenocarcinoma mucinoso de recto carece de ensayos clínicos
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GEMCITABINA HIKMA 2000 MG CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [GEMCITABINA HIKMA 2000 MG CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85643/FT_85643.html) |
 
 <!-- review:end log -->
 

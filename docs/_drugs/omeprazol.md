@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00338
 monitor_inn: "Omeprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Omeprazol: nueva indicación predicha, Obstrucción duodenal (duodenal obstruction) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -115,6 +115,25 @@ Se muestran las 20 autorizaciones con este principio activo recogidas en los dat
 
 Omeprazol está **comercializado** en España. Las formas farmacéuticas son cápsulas duras gastrorresistentes y polvo para solución para perfusión. El número de autorizaciones es de al menos 20, por lo que la lista puede ser parcial.
 
+<!-- review:begin es-lsmpc-20261225-omeprazol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OMEPRAZOL CINFA 20 mg CAPSULAS DURAS GASTRORRESISTENTES EFG (número de registro 63983), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Omeprazol cápsulas está indicado para:
+> Adultos
+> - Tratamiento de úlceras duodenales.
+> - Prevención de la recidiva de úlceras duodenales.
+> - Tratamiento de úlceras gástricas.
+> - Prevención de la recidiva de úlceras gástricas.
+> - En combinación con antibióticos apropiados, erradicación de Helicobacter pylori (H. Pylori) en úlceras pépticas.
+> - Tratamiento de úlceras gástricas y duodenales asociadas a los AINEs.
+
+Fuente: [OMEPRAZOL CINFA 20 mg CAPSULAS DURAS GASTRORRESISTENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html), sección 4.1 Indicaciones terapéuticas; número de registro 63983; ficha técnica actualizada: 2026-11-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-omeprazol-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -136,12 +155,11 @@ El puntaje del modelo es alto (0,9964), pero ningún estudio demuestra beneficio
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: omeprazole prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df) |
-| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: omeprazole prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OMEPRAZOL CINFA 20 mg CAPSULAS DURAS GASTRORRESISTENTES EFG | Sección con fuente añadida | [OMEPRAZOL CINFA 20 mg CAPSULAS DURAS GASTRORRESISTENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html) |
 
 <!-- review:end log -->
 

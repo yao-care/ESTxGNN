@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "amikacin"
 predicted_indications: ["paratyphoid fever", "diffuse scleroderma", "punctate epithelial keratoconjunctivitis", "typhoid fever", "epiglottitis", "salmonellosis", "congenital analbuminemia", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "meningococcemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amikacin: nueva indicación predicha, fiebre paratifoidea (paratyphoid fever) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 4; autorizadas no comercializadas: 3)"
 ---
 
@@ -98,6 +98,25 @@ Se muestran las 8 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-amikacin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMICACINA B BRAUN 10 mg/ml SOLUCION PARA PERFUSION INTRAVENOSA (número de registro 63880), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Amikacina está indicada en el tratamiento, a corto plazo, de las infecciones graves producidas por microorganismos sensibles (ver secciones 4.4 y 5.1) tales como:
+> - Sepsis (incluyendo sepsis neonatal).
+> - Infecciones graves del tracto respiratorio.
+> - Infecciones del sistema nervioso central (meningitis).
+> - Infecciones intra-abdominales, incluyendo peritonitis.
+> - Infecciones complicadas y recidivantes del tracto urinario, cuyo tratamiento no sea posible con otros antibióticos de menor toxicidad.
+> - Infecciones de la piel, huesos, tejidos blandos y articulaciones
+> - Infecciones en quemaduras.
+
+Fuente: [AMICACINA B BRAUN 10 mg/ml SOLUCION PARA PERFUSION INTRAVENOSA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63880/FT_63880.html), sección 4.1 Indicaciones terapéuticas; número de registro 63880; ficha técnica actualizada: 2025-11-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-amikacin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 212 interacciones. Las de nivel mayor incluyen sulfato de magnesio y manitol. Entre las de nivel moderado figuran anfotericina B, kanamicina, neomicina, ácido acetilsalicílico, mesalazina y varios inhibidores de la bomba de protones (omeprazol, pantoprazol, esomeprazol, lansoprazol, rabeprazol).
@@ -119,11 +138,12 @@ No hay ensayos clínicos y ningún estudio evalúa directamente la amikacina en 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: amikacin sulfate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f260ff2a-76a0-4672-9516-91c344b67890) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMICACINA B BRAUN 10 mg/ml SOLUCION PARA PERFUSION INTRAVENOSA | Sección con fuente añadida | [AMICACINA B BRAUN 10 mg/ml SOLUCION PARA PERFUSION INTRAVENOSA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63880/FT_63880.html) |
 
 <!-- review:end log -->
 

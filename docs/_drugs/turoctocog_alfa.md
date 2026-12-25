@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 832
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TUROCTOCOG ALFA"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "acquired coagulation factor deficiency", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "flood factor deficiency", "thrombotic thrombocytopenic purpura", "hereditary thrombocytosis with transverse limb defect"]
 description: "Turoctocog Alfa: nueva indicación predicha, Trastorno de liberación primaria de las plaquetas (primary release disorder of platelets) (nivel de evidencia L5). Indicación original: No consta en los da…"
@@ -115,6 +115,19 @@ Entre las autorizaciones figura NOVOEIGHT 3000 UI (113888006). Las autorizacione
 
 <!-- review:end es-lic-20261201s-turoctocog_alfa-1 -->
 
+<!-- review:begin es-lsmpc-20261225-turoctocog_alfa-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NOVOEIGHT 250 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE (número de registro 113888001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento y profilaxis de hemorragias en pacientes con hemofilia A (deficiencia congénita del factor VIII).
+> NovoEight se puede usar en todos los grupos de edad.
+
+Fuente: [NOVOEIGHT 250 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113888001/FT_113888001.html), sección 4.1 Indicaciones terapéuticas; número de registro 113888001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-turoctocog_alfa-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -147,6 +160,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2108286 (turoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108286) |
 | 2026-11-24 | «Existe además una sexta autorización» → «Entre las autorizaciones figura» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «las seis vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NOVOEIGHT 250 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE | Sección con fuente añadida | [NOVOEIGHT 250 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113888001/FT_113888001.html) |
 
 <!-- review:end log -->
 

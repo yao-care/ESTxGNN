@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 395
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Hydrocortisone"
 predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
 description: "Hydrocortisone: nueva indicación predicha, Alopecia areata (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
@@ -103,6 +103,21 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-hydrocortisone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HIDROCORTISONA PHARMIS 100 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE Y PERFUSIÓN EFG (número de registro 88465), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hidrocortisona Pharmis está indicada para cualquier enfermedad en la que se requiere un rápido e intenso efecto de los corticoesteroides, tales como:
+> - Trastornos endocrinos
+> Insuficiencia adrenocortical primaria o secundaria
+> - Enfermedades del colágeno
+
+Fuente: [HIDROCORTISONA PHARMIS 100 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE Y PERFUSIÓN EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88465/FT_88465.html), sección 4.1 Indicaciones terapéuticas; número de registro 88465; ficha técnica actualizada: 2025-12-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-hydrocortisone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones registradas en los datos compilados (no proceden del prospecto):** hipertensión, epilepsia, úlcera gástrica, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, hiperglucemia, sarampión, queratitis por herpes simple, verrugas comunes e infección genital por virus del papiloma humano, y diversos déficits hipofisarios.
@@ -127,11 +142,12 @@ El único ensayo aleatorizado disponible utilizó la hidrocortisona 1 % como com
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HIDROCORTISONA PHARMIS 100 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE Y PERFUSIÓN EFG | Sección con fuente añadida | [HIDROCORTISONA PHARMIS 100 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE Y PERFUSIÓN EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88465/FT_88465.html) |
 
 <!-- review:end log -->
 

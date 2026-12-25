@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 525
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MIDAZOLAM"
 predicted_indications: ["insomnia (disease)"]
 description: "Midazolam: nueva indicación predicha, Insomnio (insomnia (disease)) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: al menos 20"
@@ -110,6 +110,21 @@ Entre las presentaciones hay formas bucales (Buccolam, Oroxelam) e inyectables; 
 
 <!-- review:end es-lic-20261105-midazolam-1 -->
 
+<!-- review:begin es-lsmpc-20261225-midazolam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MIDAZOLAM NORMON 1 MG/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG (número de registro 63936), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Midazolam Normon es un inductor del sueño de acción breve.
+> Midazolam Normon está indicado:
+> Para los adultos:
+> ? Sedación consciente antes y durante procedimientos diagnósticos o terapéuticos con o sin anestesia local.
+
+Fuente: [MIDAZOLAM NORMON 1 MG/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63936/FT_63936.html), sección 4.1 Indicaciones terapéuticas; número de registro 63936; ficha técnica actualizada: 2026-04-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-midazolam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): enfermedad pulmonar obstructiva crónica (incluida la de inicio temprano grave), cirrosis hepática, glaucoma de ángulo cerrado, enfermedad renal crónica, insuficiencia renal crónica e insuficiencia renal terminal.
@@ -146,6 +161,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | «no hay forma oral» → hay comprimidos (DORMICUM 7,5 mg) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
 | 2026-12-01 | «solo bucales e inyectables, no orales» → en su mayoría bucales e inyectables; recomendación igual | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MIDAZOLAM NORMON 1 MG/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG | Sección con fuente añadida | [MIDAZOLAM NORMON 1 MG/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63936/FT_63936.html) |
 
 <!-- review:end log -->
 

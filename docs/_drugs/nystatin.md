@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 578
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Nystatin"
 predicted_indications: ["disease of orbital region", "disease of orbital part of eye adnexa", "cystic teratoma", "spinal cord dermoid cyst", "postmenopausal atrophic vaginitis", "biotin metabolic disease", "vulvitis", "commissural lip fistula", "osteoradionecrosis of the mandible"]
 description: "Nystatin: nueva indicación predicha, Enfermedad de la región orbitaria (disease of orbital region) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -88,6 +88,21 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-nystatin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MYCOSTATIN 100.000 UI/ml SUSPENSION ORAL (número de registro 28262), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> MYCOSTATIN está indicado en el tratamiento de las siguientes infecciones fúngicas:
+> - Candidiasis oral
+> - Candidiasis intestinal
+> Se deben tener en cuenta las recomendaciones oficiales sobre el uso adecuado de agentes antifúngicos.
+
+Fuente: [MYCOSTATIN 100.000 UI/ml SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/28262/FT_28262.html), sección 4.1 Indicaciones terapéuticas; número de registro 28262; ficha técnica actualizada: 2025-07-24; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-nystatin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y advertencias de la ficha técnica**: no disponibles en los datos compilados.
@@ -118,6 +133,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Nystatin Oral Suspension (nystatin) prescribing information, Xttrium Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4a670371-d373-1ba6-e063-6394a90a13b6) |
 | 2026-12-01 | «se comercializa como suspensión oral» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MYCOSTATIN 100.000 UI/ml SUSPENSION ORAL | Sección con fuente añadida | [MYCOSTATIN 100.000 UI/ml SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/28262/FT_28262.html) |
 
 <!-- review:end log -->
 

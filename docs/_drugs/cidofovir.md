@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 179
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cidofovir: nueva indicación predicha, Colangitis esclerosante (nivel de evidencia L5). Indicación original: No disponible en los datos compilados para este informe (el texto de…"
 monitor_inn: "CIDOFOVIR"
 predicted_indications: ["sclerosing cholangitis", "rheumatoid arthritis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
@@ -87,6 +87,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-cidofovir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CIDOFOVIR ZENTIVA 75 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG (número de registro 81303), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cidofovir está indicado para el tratamiento de la retinitis por CMV en adultos con síndrome de inmunodeficiencia adquirida (SIDA) y sin alteración renal. Solo debe utilizarse cuando otros medicamentos se consideren inadecuados.
+
+Fuente: [CIDOFOVIR ZENTIVA 75 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81303/FT_81303.html), sección 4.1 Indicaciones terapéuticas; número de registro 81303; ficha técnica actualizada: 2024-01-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cidofovir-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones sugeridas por el grafo de conocimiento** (relaciones fármaco-enfermedad de TxGNN/PrimeKG, no del texto del prospecto): enfermedad renal, piouréter, trastorno acidótico y acidosis láctica adquirida.
@@ -126,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cidofovir (cidofovir anhydrous) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56541229-8c1a-4550-8951-2415ed08e7e9) |
 | 2026-12-01 | «actualmente comercializado» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CIDOFOVIR ZENTIVA 75 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [CIDOFOVIR ZENTIVA 75 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81303/FT_81303.html) |
 
 <!-- review:end log -->
 

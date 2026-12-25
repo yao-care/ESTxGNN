@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 534
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Misoprostol: nueva indicación predicha, Amenorrea (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "MISOPROSTOL"
 predicted_indications: ["amenorrhea (disease)", "atypical coarctation of aorta"]
@@ -108,6 +108,20 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-misoprostol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MISOFAR 200 microgramos COMPRIMIDOS VAGINALES (número de registro 69683), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Misofar 200 es un análogo sintético de la prostaglandina E1 que está indicado:
+> - para la dilatación del cérvix de útero no grávido previa a una histeroscopia u otros procedimientos ginecológicos que requieran acceder a la cavidad uterina.
+> - para el tratamiento del aborto espontáneo o inducido incompleto sin complicaciones, en monoterapia o asociado con mifepristona.
+
+Fuente: [MISOFAR 200 microgramos COMPRIMIDOS VAGINALES — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69683/FT_69683.html), sección 4.1 Indicaciones terapéuticas; número de registro 69683; ficha técnica actualizada: 2026-07-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-misoprostol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no texto del prospecto)**: el grafo de conocimiento TxGNN (PrimeKG) asocia misoprostol con contraindicación en: hipertensión, enfermedad hepática e insuficiencia hepática, lesión hepática inducida por fármacos, enfermedad de la vesícula biliar, insuficiencia cardíaca congestiva, enfermedad cardiovascular y cardíaca, infarto de miocardio y trombosis coronaria, ictus y enfermedad cerebrovascular, infarto cerebral, enfermedad inflamatoria intestinal, asma (incluidas formas intrínseca y alérgica), úlcera péptica activa, trastornos de la coagulación, hemoglobinopatías, anemia (incluida la macrocítica), abuso o dependencia de sustancias y meningitis no infecciosa. Deben verificarse con el prospecto oficial.
@@ -138,11 +152,12 @@ La predicción se apoya únicamente en el puntaje computacional; no hay ensayos 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: diclofenac sodium and misoprostol prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7701e8c-4e16-4165-8b83-de2c08d5ded3) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MISOFAR 200 microgramos COMPRIMIDOS VAGINALES | Sección con fuente añadida | [MISOFAR 200 microgramos COMPRIMIDOS VAGINALES — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69683/FT_69683.html) |
 
 <!-- review:end log -->
 

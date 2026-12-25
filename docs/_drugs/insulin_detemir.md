@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 419
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Insulin detemir"
 predicted_indications: ["autoimmune oophoritis", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "focal stiff limb syndrome", "classic stiff person syndrome", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy"]
 description: "Insulin Detemir: nueva indicación predicha, Autoimmune oophoritis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 0; autorizadas no comercializadas: 2)"
@@ -128,6 +128,18 @@ Las autorizaciones de la tabla son de monofármaco y pertenecen a Novo Nordisk A
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-insulin_detemir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVEMIR FLEXPEN 100 U/ML SOLUCION INYECTABLE EN UNA PLUMA PRECARGADA (número de registro 04278005), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Levemir está indicado para el tratamiento de diabetes mellitus en adultos, adolescentes y niños de 1 año en adelante.
+
+Fuente: [LEVEMIR FLEXPEN 100 U/ML SOLUCION INYECTABLE EN UNA PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/04278005/FT_04278005.html), sección 4.1 Indicaciones terapéuticas; número de registro 04278005; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-insulin_detemir-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total. Entre las listadas, la mayoría son de gravedad moderada; entre ellas:
@@ -164,6 +176,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVEMIR FLEXPEN 100 U/ML SOLUCION INYECTABLE EN UNA PLUMA PRECARGADA | Sección con fuente añadida | [LEVEMIR FLEXPEN 100 U/ML SOLUCION INYECTABLE EN UNA PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/04278005/FT_04278005.html) |
 
 <!-- review:end log -->
 

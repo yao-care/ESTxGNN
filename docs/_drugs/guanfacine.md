@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 388
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Guanfacine"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "manic bipolar affective disorder", "restless legs syndrome", "Tourette syndrome"]
 description: "Guanfacine: nueva indicación predicha, Faciodigitogenital syndrome (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 11 (comercializadas: 11)"
@@ -125,6 +125,19 @@ Entre las autorizaciones figuran las de Paxneury (1, 2, 3, 4, 5, 6 y 7 mg), de N
 
 <!-- review:end es-lic-20261124b-guanfacine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-guanfacine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Intuniv 1mg comprimidos de liberacion prolongada (número de registro 1151040002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Intuniv está indicado para el tratamiento del trastorno por déficit de atención e hiperactividad (TDAH) en niños y adolescentes de 6 a 17 años cuando los estimulantes no son adecuados, no se toleran o han mostrado ser ineficaces.
+> Intuniv se debe utilizar como parte de un programa de tratamiento integral del TDAH que generalmente incluye medidas psicológicas, educacionales y sociales.
+
+Fuente: [Intuniv 1mg comprimidos de liberacion prolongada — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151040002/FT_1151040002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1151040002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-guanfacine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): atrofia multisistémica, síndrome de taquicardia postural ortostática, hipotensión ortostática y otros trastornos hipotensores, infarto de miocardio y trombosis coronaria, enfermedad arterial coronaria, trastorno cerebrovascular, bloqueo auriculoventricular y disociación auriculoventricular, enfermedad hepática, enfermedad de la vesícula biliar, enfermedad renal crónica e insuficiencia renal terminal, hemoglobinopatía, estreñimiento, y trastornos de ansiedad, neuróticos y distímicos.
@@ -162,6 +175,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Guanfacine Extended-Release (guanfacine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ec4fed6-cafc-49a0-9540-8d70ac435769) |
 | 2026-11-24 | «Las otras 6» → «Entre las autorizaciones figuran»; Paxneury también 1 mg | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «comercializada con 11 vigentes» → forma y remite a la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Intuniv 1mg comprimidos de liberacion prolongada | Sección con fuente añadida | [Intuniv 1mg comprimidos de liberacion prolongada — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151040002/FT_1151040002.html) |
 
 <!-- review:end log -->
 

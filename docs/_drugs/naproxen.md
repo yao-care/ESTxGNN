@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 552
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Naproxen"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome"]
 description: "Naproxen: nueva indicación predicha, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 5; autorizadas no comercializadas: 1)"
@@ -97,6 +97,20 @@ Entre las autorizaciones figuran también Lundiran 250 mg cápsulas duras, Napro
 
 <!-- review:end es-lic-20261105-naproxen-1 -->
 
+<!-- review:begin es-lsmpc-20261225-naproxen-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NAPROXENO TEVA-RATIOPHARM 500 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG (número de registro 61370), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento del dolor leve o moderado
+> - Tratamiento sintomático de la artritis reumatoide, artrosis, episodios agudos de gota y espondilitis anquilosante
+> - Alivio sintomático en la dismenorrea primaria
+
+Fuente: [NAPROXENO TEVA-RATIOPHARM 500 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61370/FT_61370.html), sección 4.1 Indicaciones terapéuticas; número de registro 61370; ficha técnica actualizada: 2026-11-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-naproxen-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas por el grafo de conocimiento** (no proceden del prospecto): hipertensión, insuficiencia hepática y enfermedad hepática, enfermedad renal, insuficiencia cardíaca congestiva, enfermedad coronaria, infarto de miocardio, ictus y trastornos cerebrovasculares, trastornos de la coagulación, anemia, diabetes mellitus y cetoacidosis diabética, osteoporosis, epilepsia, enfermedad de la vesícula biliar, hiperplasia prostática benigna, obesidad y abuso de sustancias, entre otras.
@@ -128,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «Las otras tres corresponden a» → «figuran también» | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Naprelan (naproxen sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b8a51c9a-488e-4377-a041-436f6a2f8893) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NAPROXENO TEVA-RATIOPHARM 500 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | Sección con fuente añadida | [NAPROXENO TEVA-RATIOPHARM 500 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61370/FT_61370.html) |
 
 <!-- review:end log -->
 

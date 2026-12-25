@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 868
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ZOLPIDEM"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia"]
 description: "Zolpidem: nueva indicación predicha, Benign paroxysmal torticollis of infancy (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -112,6 +112,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-zolpidem-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZOLPIDEM TEVA-RATIOPHARM 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 75795), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento a corto plazo del insomnio en adultos.
+> Las benzodiazepinas o compuestos similares sólo están indicados cuando el trastorno es grave, limita la actividad del paciente o lo somete a una situación de estrés importante.
+
+Fuente: [ZOLPIDEM TEVA-RATIOPHARM 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/75795/FT_75795.html), sección 4.1 Indicaciones terapéuticas; número de registro 75795; ficha técnica actualizada: 2026-10-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-zolpidem-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones sugeridas por el grafo de conocimiento** (no proceden del prospecto): trastorno de ansiedad, trastorno neurótico, trastorno distímico, enfermedad hepática, enfermedad de la vesícula biliar, síndrome de apnea obstructiva del sueño, síndrome de apnea del sueño, síndrome de hipoventilación central congénita, síndrome de Haddad, trastorno amnésico, amnesia retrógrada, trastorno por uso de sustancias, abuso/dependencia de sustancias, trastorno por déficit de atención con hiperactividad (incluido el tipo inatento).
@@ -153,6 +166,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ambien (zolpidem tartrate) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=747949c5-2c91-4909-8a07-71b6826f8e97) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZOLPIDEM TEVA-RATIOPHARM 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [ZOLPIDEM TEVA-RATIOPHARM 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/75795/FT_75795.html) |
 
 <!-- review:end log -->
 

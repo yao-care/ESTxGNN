@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 519
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "metreleptin"
 predicted_indications: ["familial generalized lentiginosis", "gastrocutaneous syndrome", "Moynahan syndrome", "rhabdoid tumor", "osteopathia striata-pigmentary dermopathy-white forelock syndrome", "acromelanosis", "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome", "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome", "benign neoplasm of adrenal gland", "peripheral nerve schwannoma"]
 description: "Metreleptin: nueva indicación predicha, Lentiginosis generalizada familiar (familial generalized lentiginosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)"
@@ -91,6 +91,20 @@ Las autorizaciones de la tabla pertenecen a Chiesi Farmaceutici S.P.A.
 
 <!-- review:end es-lic-20261201s-metreleptin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-metreleptin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MYALEPTA 11,3 MG POLVO PARA SOLUCION INYECTABLE (número de registro 1181276002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Myalepta está indicado, junto con la dieta, como tratamiento restitutivo para tratar las complicaciones derivadas de un déficit de leptina en pacientes:
+> - con lipodistrofia adquirida generalizada (síndrome de Lawrence) o lipodistrofia congénita generalizada (síndrome de Berardinelli‑Seip) confirmadas, en adultos y niños de 2 años o mayores.
+> - con lipodistrofia parcial familiar o lipodistrofia adquirida parcial (síndrome de Barraquer‑Simons) confirmadas, en adultos y niños de 12 años o mayores para los cuales los tratamientos habituales no hayan logrado un control metabólico adecuado.
+
+Fuente: [MYALEPTA 11,3 MG POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181276002/FT_1181276002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1181276002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-metreleptin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 145 interacciones potenciales. Entre las principales (muestra de las listadas) figuran las de nivel **moderado** con abemaciclib, fentanilo, acalabrutinib, etinilestradiol, alfentanilo, alpelisib, noretisterona, desogestrel, avapritinib, benzhidrocodona, bictegravir, brigatinib, buspirona, butorfanol, cabozantinib, capmatinib, cariprazina, ceritinib y clorpropamida; y de nivel **menor** con bortezomib.
@@ -121,6 +135,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Myalept (metreleptin) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3b50bbd-140b-425c-b5ec-d4682aad62bc) |
 | 2026-12-01 | «las tres vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MYALEPTA 11,3 MG POLVO PARA SOLUCION INYECTABLE | Sección con fuente añadida | [MYALEPTA 11,3 MG POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181276002/FT_1181276002.html) |
 
 <!-- review:end log -->
 

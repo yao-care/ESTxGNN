@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 570
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nitisinone: nueva indicación predicha, Acidosis tubular renal (nivel de evidencia L5). Indicación original: Tirosinemia"
 monitor_inn: "nitisinone"
 predicted_indications: ["renal tubular acidosis", "galactosemia", "serpinopathy with toxic serpin polymerization", "C1 inhibitor deficiency", "glycogen storage disease", "adult polyglucosan body disease", "glycogen storage disease due to glucose-6-phosphatase deficiency", "Griscelli syndrome", "granulomatous disease, chronic, X-linked", "ermine phenotype"]
@@ -111,6 +111,19 @@ Se muestran 10 de 12 autorizaciones con este principio activo en los datos de CI
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-nitisinone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NITISINONA DIPHARMA 2 MG CAPSULAS DURAS EFG (número de registro 85156), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tirosinemia hereditaria tipo I (TH-1)
+> Nitisinona está indicado para el tratamiento de pacientes adultos y pediátricos (de cualquier intervalo de edad) con diagnóstico confirmado de tirosinemia hereditaria tipo I (TH-1) en combinación con dieta restrictiva de tirosina y fenilalanina.
+
+Fuente: [NITISINONA DIPHARMA 2 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85156/FT_85156.html), sección 4.1 Indicaciones terapéuticas; número de registro 85156; ficha técnica actualizada: 2025-10-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-nitisinone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Enfermedades con contraindicación según el grafo de conocimiento** (no proviene del prospecto): enfermedad renal, piouréter, trombocitopenia, leucopenia, hipofosfatemia y tirosinemia. Esta información debe verificarse con el prospecto oficial.
@@ -149,6 +162,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NITISINONA DIPHARMA 2 MG CAPSULAS DURAS EFG | Sección con fuente añadida | [NITISINONA DIPHARMA 2 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85156/FT_85156.html) |
 
 <!-- review:end log -->
 

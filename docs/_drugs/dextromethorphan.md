@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 244
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Dextromethorphan"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
 description: "Dextromethorphan: nueva indicación predicha, Enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -99,6 +99,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-dextromethorphan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NOTUS ANTITUSIVO 10 MG PASTILLAS PARA CHUPAR SABOR MIEL - LIMON (número de registro 77424), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento sintomático la tos improductiva (tos irritativa, tos nerviosa) para adultos y adolescentes a partir de 12 años.
+
+Fuente: [NOTUS ANTITUSIVO 10 MG PASTILLAS PARA CHUPAR SABOR MIEL - LIMON — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77424/FT_77424.html), sección 4.1 Indicaciones terapéuticas; número de registro 77424; ficha técnica actualizada: 2026-11-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dextromethorphan-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no provienen del prospecto): hipertensión, síndrome de QT largo (incluido el familiar), torsades de pointes, insuficiencia y enfermedad hepática, epilepsia, EPOC, úlcera gástrica y péptica, enfermedad renal, pancreatitis, enfermedad de la vesícula biliar, trombocitopenia, insuficiencia suprarrenal (enfermedad de Addison), hipotiroidismo, enfermedad inflamatoria intestinal, déficit de potasio, diabetes y cetoacidosis diabética, hiperplasia prostática benigna, bronquitis y trastornos hipotensivos, entre otras.
@@ -130,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de principio activo único)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Auvelity (dextromethorphan hydrobromide, bupropion hydrochloride) prescribing information, Axsome Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NOTUS ANTITUSIVO 10 MG PASTILLAS PARA CHUPAR SABOR MIEL - LIMON | Sección con fuente añadida | [NOTUS ANTITUSIVO 10 MG PASTILLAS PARA CHUPAR SABOR MIEL - LIMON — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77424/FT_77424.html) |
 
 <!-- review:end log -->
 

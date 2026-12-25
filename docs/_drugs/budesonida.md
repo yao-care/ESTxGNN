@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB01222
 monitor_inn: "Budesonide"
 predicted_indications: ["atopic eczema", "bronchitis", "dermatitis, atopic", "polyp of vocal cord", "polyp of middle ear", "epulis", "fibroepithelial polyp", "uterine polyp", "polyp of frontal sinus", "polyp of external auditory canal"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Budesonida: nueva indicación predicha, eccema atópico (atopic eczema) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -106,6 +106,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 La lista de autorizaciones puede ser parcial: hay al menos 20 autorizaciones, de las cuales 19 están vigentes y 1 cancelada.
 
+<!-- review:begin es-lsmpc-20261225-budesonida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BUDESONIDA EASYHALER 400 microgramos POLVO PARA INHALACION (número de registro 66671), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento del asma persistente leve, moderado y grave.
+> (Nota: Budesonida Easyhaler no es adecuada para el tratamiento de ataques de asma agudos.)
+
+Fuente: [BUDESONIDA EASYHALER 400 microgramos POLVO PARA INHALACION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66671/FT_66671.html), sección 4.1 Indicaciones terapéuticas; número de registro 66671; ficha técnica actualizada: 2026-04-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-budesonida-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -129,12 +142,13 @@ No existen ensayos clínicos ni estudios publicados que evalúen la budesonida c
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BUDESONIDA EASYHALER 400 microgramos POLVO PARA INHALACION | Sección con fuente añadida | [BUDESONIDA EASYHALER 400 microgramos POLVO PARA INHALACION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66671/FT_66671.html) |
 
 <!-- review:end log -->
 

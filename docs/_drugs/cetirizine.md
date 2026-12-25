@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 166
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Cetirizine"
 predicted_indications: ["nasal cavity disease", "rosacea conjunctivitis", "recalcitrant atopic dermatitis"]
 description: "Cetirizine: nueva indicación predicha, Nasal cavity disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -106,6 +106,20 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-cetirizine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CETIRIZINA TEVA-RATIOPHARM 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 64869), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cetirizina Teva-ratiopharm está indicada en adultos y pacientes pediátricos a partir de 6 años:
+> - para el alivio de los síntomas nasales y oculares de la rinitis alérgica estacional y perenne.
+> - para el alivio de los síntomas de la urticaria crónica idiopática.
+
+Fuente: [CETIRIZINA TEVA-RATIOPHARM 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64869/FT_64869.html), sección 4.1 Indicaciones terapéuticas; número de registro 64869; ficha técnica actualizada: 2026-12-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cetirizine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proviene del prospecto)**: el grafo asocia cetirizina con enfermedades como hipertensión, enfermedad renal (incluida la insuficiencia renal crónica y terminal), enfermedad hepática, enfermedad de la vesícula biliar, diabetes mellitus y cetoacidosis diabética, hiperplasia benigna de próstata, enfermedad coronaria y aterosclerosis, glaucoma (incluido el de ángulo cerrado) e hipertiroidismo (enfermedad de Graves, tirotoxicosis). Esta información debe verificarse con el prospecto oficial.
@@ -138,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se registran 20 autorizaciones vigentes, todas de fármaco único (sin combinaciones) y ninguna cancelada" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Quzyttir (cetirizine hydrochloride) prescribing information, ESTEVE PHARMACEUTICALS, S.A.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=573770f6-b76e-f6ba-e063-6294a90aa54d) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CETIRIZINA TEVA-RATIOPHARM 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [CETIRIZINA TEVA-RATIOPHARM 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64869/FT_64869.html) |
 
 <!-- review:end log -->
 

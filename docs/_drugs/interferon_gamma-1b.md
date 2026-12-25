@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 425
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "INTERFERON GAMMA-1B"
 predicted_indications: ["heart disease", "Jeune syndrome situs inversus", "orofacial clefting syndrome", "Pierre Robin syndrome associated with a chromosomal anomaly", "disorder of fucoglycosan synthesis", "partial deletion of the long arm of chromosome 7", "genetic syndromic Pierre Robin syndrome", "Laubry-Pezzi syndrome", "partial deletion of the long arm of chromosome 22", "interventricular septum aneurysm"]
 description: "Interferon Gamma-1B: nueva indicación predicha, Heart disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -85,6 +85,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-interferon_gamma-1b-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IMUKIN 100 microgramos SOLUCION INYECTABLE (número de registro 60113), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> IMUKIN está indicado para reducir la frecuencia de infecciones graves en pacientes con enfermedad granulomatosa crónica (EGC) (ver sección 4.4).
+> IMUKIN está indicado para reducir la frecuencia de infecciones graves en pacientes con osteopetrosis maligna grave (ver secciones 4.4 y 5.1).
+
+Fuente: [IMUKIN 100 microgramos SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60113/FT_60113.html), sección 4.1 Indicaciones terapéuticas; número de registro 60113; ficha técnica actualizada: 2022-11-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-interferon_gamma-1b-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: se identificaron 57 interacciones en total. Entre las listadas, las de nivel **mayor** son:
@@ -115,11 +128,12 @@ La predicción carece de ensayos clínicos y de literatura directamente relevant
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Actimmune (interferon gamma-1b) prescribing information, Horizon Therapeutics USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5d0b1256-1981-4519-94f4-a4a2f98bd8a3) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IMUKIN 100 microgramos SOLUCION INYECTABLE | Sección con fuente añadida | [IMUKIN 100 microgramos SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60113/FT_60113.html) |
 
 <!-- review:end log -->
 

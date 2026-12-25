@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 266
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "Doxylamine"
 predicted_indications: ["nasal cavity disease"]
 description: "Doxylamine: nueva indicación predicha, Nasal cavity disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 19 (comercializadas: 10; autorizadas no comercializadas: 1)"
@@ -98,6 +98,18 @@ Se muestran 10 de 19 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-doxylamine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DOXILAMINA AUROVITAS 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 79497), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento sintomático del insomnio ocasional en mayores de 18 años.
+
+Fuente: [DOXILAMINA AUROVITAS 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79497/FT_79497.html), sección 4.1 Indicaciones terapéuticas; número de registro 79497; ficha técnica actualizada: 2026-01-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-doxylamine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): hipertensión, insuficiencia y enfermedad hepática, pancreatitis, enfermedad de la vesícula biliar, úlcera péptica, diabetes mellitus y cetoacidosis diabética, hiperplasia benigna de próstata, obstrucción del cuello vesical, glaucoma de ángulo cerrado e hipertensión ocular, enfermedad coronaria, infarto de miocardio, aterosclerosis, taquicardia ventricular, hipertiroidismo (enfermedad de Graves, tirotoxicosis), hemoglobinopatía, abuso o dependencia de sustancias e intoxicación por paracetamol.
@@ -131,6 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 18 autorizaciones vigentes (todas de medicamentos con un único principio activo)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DOXILAMINA AUROVITAS 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [DOXILAMINA AUROVITAS 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79497/FT_79497.html) |
 
 <!-- review:end log -->
 

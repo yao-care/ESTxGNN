@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00684
 monitor_inn: "Tobramycin"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "epidemic keratoconjunctivitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Tobramicina: nueva indicación predicha, Queratitis por exposición (exposure keratitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 18 (comercializadas: 10)"
 ---
 
@@ -126,6 +126,19 @@ Esto muestra que existen presentaciones oftálmicas, la vía lógica para una po
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-tobramicina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TOBRAMICINA ALTAN 300 MG/5 ML SOLUCION PARA INHALACION POR NEBULIZADOR (número de registro 84187), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> 4.1 Indicaciones terapéuticas
+> Tobramicina está indicado en pacientes de 6 años de edad o mayores, con fibrosis quística (FQ) para tratamiento de larga duración de las infecciones pulmonares crónicas debidas a Pseudomonas aeruginosa.
+
+Fuente: [TOBRAMICINA ALTAN 300 MG/5 ML SOLUCION PARA INHALACION POR NEBULIZADOR — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84187/FT_84187.html), sección 4.1 Indicaciones terapéuticas; número de registro 84187; ficha técnica actualizada: 2026-10-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tobramicina-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Toxicidad sobre el epitelio corneal:** un estudio in vitro en células epiteliales corneales de conejo mostró toxicidad de los aminoglucósidos, incluida la tobramicina. Esto es relevante en una córnea ya dañada por la desecación.
@@ -152,12 +165,13 @@ La queratitis por exposición no es principalmente infecciosa, y ninguna publica
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TOBRAMICINA ALTAN 300 MG/5 ML SOLUCION PARA INHALACION POR NEBULIZADOR | Sección con fuente añadida | [TOBRAMICINA ALTAN 300 MG/5 ML SOLUCION PARA INHALACION POR NEBULIZADOR — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84187/FT_84187.html) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L1
 indication_count: 10
 monitor_inn: "busulfan"
 predicted_indications: ["myelodysplastic syndrome", "refractory cytopenia of childhood", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "aregenerative anemia", "severe congenital hypochromic anemia with ringed sideroblasts", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "seborrheic keratosis", "simian immunodeficiency virus infection"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Busulfan: nueva indicación predicha, Síndrome mielodisplásico (myelodysplastic syndrome) (nivel de evidencia L1). En España, autorizaciones de la AEMPS: 7 (comercializadas: 5)"
 ---
 
@@ -111,6 +111,19 @@ Se muestran las 7 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-busulfan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BUSULFANO GLENMARK 6 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG (número de registro 85690), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Busulfano seguido de ciclofosfamida (BuCy2) está indicado como tratamiento de acondicionamiento previo al trasplante de células progenitoras hematopoyéticas (TCPH) en pacientes adultos, cuando se considera que la combinación es la mejor opción disponible.
+> Busulfano seguido de ciclofosfamida (BuCy4) o melfalán (BuMel) está indicado como tratamiento de acondicionamiento previo al trasplante de células progenitoras hematopoyéticas en pacientes pediátricos.
+
+Fuente: [BUSULFANO GLENMARK 6 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85690/FT_85690.html), sección 4.1 Indicaciones terapéuticas; número de registro 85690; ficha técnica actualizada: 2025-09-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-busulfan-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -144,6 +157,19 @@ Existen ensayos de Fase 3 completados y varios de Fase 2 que estudian directamen
 - Advertencias y contraindicaciones oficiales del prospecto
 - Delimitar el uso al contexto de trasplante, con vigilancia de la toxicidad (enfermedad venooclusiva, convulsiones, mielosupresión)
 - Plan de monitoreo para poblaciones específicas (pacientes de edad avanzada, pediátricos)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BUSULFANO GLENMARK 6 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [BUSULFANO GLENMARK 6 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85690/FT_85690.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

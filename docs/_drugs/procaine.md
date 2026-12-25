@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 664
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 description: "Procaine: nueva indicación predicha, Metahemoglobinemia (nivel de evidencia L4). Indicación original: No disponible en las autorizaciones de la AEMPS (el texto de indicaci…"
 monitor_inn: "procaine"
 predicted_indications: ["methemoglobinemia", "methemoglobinemia, alpha type", "Tourette syndrome", "anaphylaxis", "methemoglobin reductase deficiency", "hyperthyroidism", "fibromyalgia", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis"]
@@ -98,6 +98,21 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-procaine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PROCAINA SERRA 10 MG/ML SOLUCION INYECTABLE (número de registro 37923), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Anestesia local por infiltración en adultos (dolor asociado a heridas, cirugía menor, quemaduras, abrasiones).
+> - Posología y forma administración
+> Posología
+> Anestesia local por infiltración: en general, la dosificación dependerá de la acción anestésica requerida, de la extensión de la zona a anestesiar, etc. La dosis máxima, en 24 horas, en anestesia por infiltración, es de 1 gramo en adultos.
+
+Fuente: [PROCAINA SERRA 10 MG/ML SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/37923/FT_37923.html), sección 4.1 Indicaciones terapéuticas; número de registro 37923; ficha técnica actualizada: 2026-09-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-procaine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proceden del prospecto):** síndrome de QT largo (incluida la forma familiar), torsades de pointes, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, trombocitopenia, lupus eritematoso sistémico, deficiencia de potasio, trastornos hipotensivos, colitis por *Clostridium difficile*, miastenia gravis y enfermedad de la unión neuromuscular, deficiencia de butirilcolinesterasa, enfermedad cardiovascular, bloqueo auriculoventricular, agranulocitosis y neutropenia (incluidas formas congénitas).
@@ -134,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «comercializado (y asociación con penicilina)» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PROCAINA SERRA 10 MG/ML SOLUCION INYECTABLE | Sección con fuente añadida | [PROCAINA SERRA 10 MG/ML SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/37923/FT_37923.html) |
 
 <!-- review:end log -->
 

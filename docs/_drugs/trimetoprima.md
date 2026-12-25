@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00440
 monitor_inn: "Trimethoprim"
 predicted_indications: ["punctate epithelial keratoconjunctivitis"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Trimetoprima: nueva indicación predicha, queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5)."
 ---
 
@@ -86,6 +86,21 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 De las 2 autorizaciones, 1 está vigente (suspensión oral) y 1 está cancelada (cápsula dura).
 
+<!-- review:begin es-lsmpc-20261225-trimetoprima-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TEDIPRIMA 16 MG/ML SUSPENSIÓN ORAL (número de registro 52547), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tedriprima está indicado en adultos, adolescentes, niños y lactantes mayores de un año en el tratamiento de las siguientes infecciones, cuando se considera inapropiado el uso de agentes antibacterianos recomendados normalmente en el tratamiento de primera línea:
+> - Tratamiento de la neumonía por Pneumocystis jirovecii en combinación con dapsona.
+> - Infecciones agudas no complicadas del tracto urinario.
+> - Profilaxis de infección urinaria recurrente.
+
+Fuente: [TEDIPRIMA 16 MG/ML SUSPENSIÓN ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/52547/FT_52547.html), sección 4.1 Indicaciones terapéuticas; número de registro 52547; ficha técnica actualizada: 2025-12-23; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-trimetoprima-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -107,12 +122,11 @@ La predicción se basa únicamente en el modelo (L5), sin ensayos clínicos ni l
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: trimethoprim prescribing information, SQUARE PHARMACEUTICALS PLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e53ccf1b-315f-4454-824e-f69769908597) |
-| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: trimethoprim prescribing information, SQUARE PHARMACEUTICALS PLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e53ccf1b-315f-4454-824e-f69769908597) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TEDIPRIMA 16 MG/ML SUSPENSIÓN ORAL | Sección con fuente añadida | [TEDIPRIMA 16 MG/ML SUSPENSIÓN ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/52547/FT_52547.html) |
 
 <!-- review:end log -->
 

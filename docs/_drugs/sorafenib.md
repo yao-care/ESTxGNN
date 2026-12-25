@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 744
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 monitor_inn: "SORAFENIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "female breast carcinoma", "renal pelvis carcinoma", "vulva sarcoma", "dermatofibrosarcoma protuberans"]
 description: "Sorafenib: nueva indicación predicha, Liposarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 5; autorizadas no comercializadas: 3)"
@@ -104,6 +104,21 @@ Se muestran 10 de 12 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-sorafenib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SORAFENIB TEVA 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 84240), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Carcinoma hepatocelular
+> Sorafenib Teva está indicado para el tratamiento del carcinoma hepatoceclular (ser sección 5.1).
+> Carcinoma de células renales
+> Sorafenib Teva está indicado para el tratamiento de pacientes con carcinoma avanzado de células renales en los que ha fracasado la terapia previa con interferón-alfa o interleukina-2 o que se consideran inapropiados para dicha terapia.
+
+Fuente: [SORAFENIB TEVA 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84240/FT_84240.html), sección 4.1 Indicaciones terapéuticas; número de registro 84240; ficha técnica actualizada: 2025-12-11; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sorafenib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -131,6 +146,18 @@ Ningún estudio evalúa sorafenib en liposarcoma: los ensayos incluyen sarcomas 
 - Estudios clínicos o análisis por subgrupo que evalúen sorafenib de forma específica en liposarcoma.
 - Datos detallados del mecanismo de acción.
 - Información de seguridad del prospecto (advertencias y contraindicaciones) para completar el cribado de seguridad.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SORAFENIB TEVA 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [SORAFENIB TEVA 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84240/FT_84240.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 715
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ROXADUSTAT"
 predicted_indications: ["dry eye syndrome", "bone Paget disease", "dentinogenesis imperfecta", "squamous cell carcinoma"]
 description: "Roxadustat: nueva indicación predicha, Síndrome del ojo seco (dry eye syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 5)"
@@ -101,6 +101,18 @@ Las autorizaciones de la tabla corresponden a monofármaco y su titular es Astel
 
 <!-- review:end es-lic-20261201s-roxadustat-1 -->
 
+<!-- review:begin es-lsmpc-20261225-roxadustat-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EVRENZO 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1211574001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Evrenzo está indicado para el tratamiento de pacientes adultos con anemia sintomática asociada a enfermedad renal crónica (ERC).
+
+Fuente: [EVRENZO 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211574001/FT_1211574001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1211574001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-roxadustat-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: se identificó una entrada de interacción de tipo farmacológico, que corresponde a la diana de roxadustat (la prolil hidroxilasa EGLN2, familia egl-9 del factor inducible por hipoxia) y no a una interacción con otro fármaco. No se dispone de nivel de gravedad.
@@ -132,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «todas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EVRENZO 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [EVRENZO 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211574001/FT_1211574001.html) |
 
 <!-- review:end log -->
 

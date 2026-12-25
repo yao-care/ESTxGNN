@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "isosorbide dinitrate"
 predicted_indications: ["alopecia", "congenital hypotrichosis milia", "hypotrichosis simplex of the scalp", "pulmonary hypertension", "diffuse alopecia areata", "vascular disease", "hypertrichosis (disease)", "kyphoscoliotic heart disease", "visceral calciphylaxis", "arterial thoracic outlet syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Isosorbide Dinitrate: nueva indicación predicha, Alopecia (nivel de evidencia L5). Indicación original: No disponible (la autorización local no incluye texto de indicación)"
 ---
 
@@ -100,6 +100,18 @@ Las cifras y el estado actuales figuran en el Resumen rápido y en la tabla de I
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-isosorbide_dinitrate-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ISO-LACER 5 mg COMPRIMIDOS (número de registro 49679), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Profilaxis y tratamiento de la angina de pecho.
+
+Fuente: [ISO-LACER 5 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49679/FT_49679.html), sección 4.1 Indicaciones terapéuticas; número de registro 49679; ficha técnica actualizada: 2022-04-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-isosorbide_dinitrate-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Relaciones de contraindicación en el grafo de conocimiento** (no proceden del texto del prospecto): hipotensión, miocardiopatía hipertrófica, enfermedad coronaria, accidente cerebrovascular y trastornos cerebrovasculares, infarto cerebral, infarto de miocardio, trombosis coronaria, hemoglobinopatía, anemia (incluida la macrocítica), hipertiroidismo, enfermedad de Graves, tirotoxicosis, pseudotumor cerebral, hipertensión intracraneal, hemorragia intracerebral, acetilación lenta y síndrome de Rowell. Deben verificarse con la ficha técnica oficial.
@@ -140,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Bidil (hydralazine hydrochloride and isosorbide dinitrate) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e1e63cd5-d1e4-4af5-bad5-1ad41ea46b00) |
 | 2026-12-01 | «única autorización cancelada» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «única cancelada; nada comercializado» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ISO-LACER 5 mg COMPRIMIDOS | Sección con fuente añadida | [ISO-LACER 5 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49679/FT_49679.html) |
 
 <!-- review:end log -->
 

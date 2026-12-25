@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 651
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 monitor_inn: "posaconazole"
 predicted_indications: ["pneumocystosis"]
 description: "Posaconazole: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -110,6 +110,23 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-posaconazole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de POSACONAZOL GLENMARK 40 MG/ML SUSPENSION ORAL EFG (número de registro 84701), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Posaconazol Glenmark suspensión oral EFG está indicado en adultos, en el tratamiento de las siguientes infecciones fúngicas (ver sección 5.1):
+> - aspergilosis invasora en pacientes con enfermedad resistente a amfotericina B o itraconazol, o en pacientes que son intolerantes a estos medicamentos;
+> - fusariosis en pacientes con enfermedad resistente a amfotericina B, o en pacientes que son intolerantes a amfotericina B;
+> - cromoblastomicosis y micetoma en pacientes con enfermedad resistente a itraconazol, o en pacientes que son intolerantes a itraconazol;
+> - coccidioidomicosis en pacientes con enfermedad resistente a amfotericina B, itraconazol o fluconazol, o en pacientes que son intolerantes a estos medicamentos;
+> - candidiasis orofaríngea: como terapia de primera línea en pacientes que presentan enfermedad grave o que están inmunodeprimidos, en los que se espera que la respuesta a la terapia tópica sea insuficiente.
+
+Fuente: [POSACONAZOL GLENMARK 40 MG/ML SUSPENSION ORAL EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84701/FT_84701.html), sección 4.1 Indicaciones terapéuticas; número de registro 84701; ficha técnica actualizada: 2026-11-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-posaconazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 269 interacciones. Entre las principales:
@@ -148,6 +165,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 18 autorizaciones vigentes en total (todas de medicamento con un solo principio activo, ninguna cancelada); la tabla muestra las 5 princ" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de POSACONAZOL GLENMARK 40 MG/ML SUSPENSION ORAL EFG | Sección con fuente añadida | [POSACONAZOL GLENMARK 40 MG/ML SUSPENSION ORAL EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84701/FT_84701.html) |
 
 <!-- review:end log -->
 

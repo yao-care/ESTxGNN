@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 484
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LORLATINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "lung germ cell tumor", "pulmonary sulcus neoplasm", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
 description: "Lorlatinib: nueva indicación predicha, Fibromatosis gingival (fibromatosis, gingival) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -102,6 +102,21 @@ Las autorizaciones de la tabla corresponden a Pfizer Europe MA EEIG y son de mon
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-lorlatinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LORVIQUA 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA (número de registro 1191355001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Lorviqua en monoterapia está indicado para el tratamiento de pacientes adultos con cáncer de pulmón no microcítico (CPNM) avanzado positivo para la quinasa del linfoma anaplásico (ALK) no tratado previamente con un inhibidor de ALK.
+> Lorviqua en monoterapia está indicado para el tratamiento de pacientes adultos con CPNM avanzado positivo para ALK cuya enfermedad ha progresado tras recibir:
+> - alectinib o ceritinib como primer tratamiento con un inhibidor de la tirosina quinasa (TKI) ALK; o
+> - crizotinib y al menos otro TKI ALK.
+
+Fuente: [LORVIQUA 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191355001/FT_1191355001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1191355001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lorlatinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -153,6 +168,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lorbrena (lorlatinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b34d62d-e02a-4af3-bc0d-1571dd4ee76d) |
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LORVIQUA 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA | Sección con fuente añadida | [LORVIQUA 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191355001/FT_1191355001.html) |
 
 <!-- review:end log -->
 

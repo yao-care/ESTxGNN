@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 442
 evidence_level: L1
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ketorolac: nueva indicación predicha, Trastorno de cefalea (headache disorder) (nivel de evidencia L1). Indicación original: Conjuntivitis atópica…"
 monitor_inn: "ketorolac"
 predicted_indications: ["headache disorder", "rosacea conjunctivitis", "trigeminal autonomic cephalalgia"]
@@ -121,6 +121,18 @@ Se muestran las 8 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ketorolac-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KETOROLACO TROMETAMOL QUALIGEN 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 70105), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ketorolaco trometamol Qualigen está indicado para el tratamiento a corto plazo del dolor leve o moderado en postoperatorio.
+
+Fuente: [KETOROLACO TROMETAMOL QUALIGEN 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70105/FT_70105.html), sección 4.1 Indicaciones terapéuticas; número de registro 70105; ficha técnica actualizada: 2026-01-23; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ketorolac-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en la base de conocimiento** (no proceden del texto del prospecto): hipertensión, úlcera gástrica y enfermedad ulcerosa péptica activa, enfermedad hepática, enfermedad de la vesícula biliar, artritis reumatoide, enfermedad inflamatoria intestinal, asma (intrínseca y alérgica), diabetes mellitus y cetoacidosis diabética, trastornos de la coagulación y hemofilia, ictus y enfermedad cerebrovascular, infarto de miocardio y trombosis coronaria, hemoglobinopatías y anemias, insuficiencia renal, enfermedad cardiovascular y cardíaca, y síndrome de ojo seco.
@@ -162,6 +174,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 8 autorizaciones vigentes en total, todas de principio activo único" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KETOROLACO TROMETAMOL QUALIGEN 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [KETOROLACO TROMETAMOL QUALIGEN 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70105/FT_70105.html) |
 
 <!-- review:end log -->
 

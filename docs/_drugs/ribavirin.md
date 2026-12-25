@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 696
 evidence_level: L1
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Ribavirin"
 predicted_indications: ["chronic hepatitis B virus infection", "early-onset familial noncirrhotic portal hypertension", "hepatoportal sclerosis", "primitive portal vein thrombosis", "hepatopulmonary syndrome", "hepatic porphyria", "IgG4-related pachymeningitis", "IgG4-related mediastinitis", "IgG4-related mesenteritis"]
 description: "Ribavirin: nueva indicación predicha, Infección crónica por virus de la hepatitis B (chronic hepatitis B virus infection) (nivel de evidencia L1). En España, autorizaciones de la AEMPS: 10 (comercializadas: 1)"
@@ -124,6 +124,18 @@ Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ribavirin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RIBAVIRINA NORMON 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 73658), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ribavirina NORMON está indicado para el tratamiento de la infección por el virus de la hepatitis C crónica (VHC) en adultos, niños a partir de 3 años de edad y adolescentes y sólo debe ser utilizado como parte de un régimen combinado con interferón alfa-2b. No debe utilizarse ribavirina NORMON en monoterapia.
+
+Fuente: [RIBAVIRINA NORMON 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/73658/FT_73658.html), sección 4.1 Indicaciones terapéuticas; número de registro 73658; ficha técnica actualizada: 2024-05-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ribavirin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): enfermedad pulmonar obstructiva crónica, asma, sarcoidosis, enfermedad pulmonar intersticial, cirrosis hepática, hepatitis autoinmune, pancreatitis, anemia (incluidas anemia hemolítica, anemia falciforme, hemoglobinopatías, pancitopenia y anemia aplásica hereditaria), insuficiencia renal, infarto de miocardio, enfermedad arterial coronaria, aterosclerosis, isquemia miocárdica y periodontitis.
@@ -155,6 +167,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 10 autorizaciones vigentes, todas de monofármaco; se muestran las 5 primeras" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ribavirin prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee304d0-c2ea-44f4-97d9-92a414d31b6c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RIBAVIRINA NORMON 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [RIBAVIRINA NORMON 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/73658/FT_73658.html) |
 
 <!-- review:end log -->
 

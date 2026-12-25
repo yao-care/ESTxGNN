@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 538
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Moclobemide"
 predicted_indications: ["agoraphobia", "benign paroxysmal torticollis of infancy"]
 description: "Moclobemide: nueva indicación predicha, Agorafobia (agoraphobia) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -102,6 +102,18 @@ Las autorizaciones de la tabla corresponden a monofármaco y pertenecen a Viatri
 
 <!-- review:end es-lic-20261201s-moclobemide-1 -->
 
+<!-- review:begin es-lsmpc-20261225-moclobemide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MANERIX 300 COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 60824), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de la depresión mayor.
+
+Fuente: [MANERIX 300 COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60824/FT_60824.html), sección 4.1 Indicaciones terapéuticas; número de registro 60824; ficha técnica actualizada: 2025-06-12; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-moclobemide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: los datos compilados describen únicamente las dianas farmacológicas de moclobemida, la monoaminooxidasa A (MAOA) y la monoaminooxidasa B (MAOB); no se dispone de interacciones con otros fármacos clasificadas por nivel de gravedad.
@@ -135,6 +147,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL86304 (moclobemide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL86304) |
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MANERIX 300 COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [MANERIX 300 COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60824/FT_60824.html) |
 
 <!-- review:end log -->
 

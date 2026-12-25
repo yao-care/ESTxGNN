@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 255
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "diphenhydramine"
 predicted_indications: ["rosacea conjunctivitis"]
 description: "Diphenhydramine: nueva indicación predicha, Conjuntivitis rosácea (rosacea conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 5)"
@@ -106,6 +106,18 @@ Se muestran las 8 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-diphenhydramine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NEOSAYOMOL 20 mg/ g CREMA (número de registro 61459), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Está indicado en adultos y niños a partir de 6 años para el alivio local sintomático del picor y escozor de la piel de origen alérgico, producido por picaduras de insectos, ortigas o medusas.
+
+Fuente: [NEOSAYOMOL 20 mg/ g CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61459/FT_61459.html), sección 4.1 Indicaciones terapéuticas; número de registro 61459; ficha técnica actualizada: 2022-03-23; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-diphenhydramine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 394 interacciones registradas. Entre las principales:
@@ -141,6 +153,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Existen 8 autorizaciones vigentes en total (todas de composición simple); se muestran las 5 principales" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: diphenhydramine hydrochloride prescribing information, Henry Schein, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af972e71-62ab-40c6-925a-cbcb4d6720a4) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NEOSAYOMOL 20 mg/ g CREMA | Sección con fuente añadida | [NEOSAYOMOL 20 mg/ g CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61459/FT_61459.html) |
 
 <!-- review:end log -->
 

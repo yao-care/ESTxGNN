@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 357
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fosaprepitant: nueva indicación predicha, Síndrome nefrogénico de antidiuresis inapropiada (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicació…"
 monitor_inn: "FOSAPREPITANT"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "pneumocystosis", "leprosy", "Cryptococcal meningitis", "multiple endocrine neoplasia", "intracranial abscess", "retinitis", "Plasmodium falciparum malaria", "echinococcus granulosus infectious disease", "hyperargininemia"]
@@ -108,6 +108,19 @@ Entre las autorizaciones figura Fosaprepitant Zentiva (nº 84452).
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-fosaprepitant-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOSAPREPITANT ZENTIVA 150 MG POLVO PARA SOLUCION PARA PERFUSION EFG (número de registro 84452), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Prevención de las náuseas y los vómitos asociados a quimioterapia antineoplásica moderada y altamente emetógena en adultos y pacientes pediátricos a partir de 6 meses de edad.
+> Fosaprepitant Zentiva 150 mg se administra como parte de un tratamiento combinado (ver sección 4.2).
+
+Fuente: [FOSAPREPITANT ZENTIVA 150 MG POLVO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84452/FT_84452.html), sección 4.1 Indicaciones terapéuticas; número de registro 84452; ficha técnica actualizada: 2025-03-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fosaprepitant-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (grafo de conocimiento):** el grafo de conocimiento TxGNN señala insuficiencia hepática como enfermedad asociada a contraindicación. No proviene del texto del prospecto.
@@ -143,6 +156,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Navitrux (fosaprepitant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a41b7c3a-1376-43a7-b5b9-6ba2eba1e169) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior («se muestran 5 de las 6…; la sexta es…») | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOSAPREPITANT ZENTIVA 150 MG POLVO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [FOSAPREPITANT ZENTIVA 150 MG POLVO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84452/FT_84452.html) |
 
 <!-- review:end log -->
 

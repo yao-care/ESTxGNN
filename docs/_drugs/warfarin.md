@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 861
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "warfarin"
 predicted_indications: ["heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "thrombophilia", "rheumatoid arthritis", "breast fibrocystic disease", "benign mammary dysplasia"]
 description: "Warfarin: nueva indicación predicha, Deficiencia de cofactor 2 de la heparina (heparin cofactor 2 deficiency) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 4)"
@@ -105,6 +105,18 @@ Las autorizaciones de la tabla son de Laboratorio Aldo Unión S.L. y de monofár
 
 <!-- review:end es-lic-20261201s-warfarin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-warfarin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALDOCUMAR 5 mg COMPRIMIDOS (número de registro 63064), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> ALDOCUMAR está indicado en la profilaxis y/o tratamiento de trombosis venosas, y en el embolismo pulmonar. Profilaxis y/o tratamiento de las complicaciones tromboembólicas asociadas con fibrilación auricular y/o sustitución de válvulas cardíacas.
+
+Fuente: [ALDOCUMAR 5 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html), sección 4.1 Indicaciones terapéuticas; número de registro 63064; ficha técnica actualizada: 2023-01-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-warfarin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, insuficiencia hepática y enfermedad hepática, colestasis, enfermedad de la vesícula biliar, insuficiencia cardíaca congestiva, hipotiroidismo, síndrome nefrótico, insuficiencia renal, trastornos de la coagulación sanguínea, anemia (incluida la macrocítica), hiperlipidemia, trastornos psicóticos y mentales, abuso de sustancias, enfermedades del tejido conectivo, óseas y del cartílago, y enfermedad diarreica crónica.
@@ -140,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Jantoven (warfarin sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730) |
 | 2026-12-01 | «las cuatro vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALDOCUMAR 5 mg COMPRIMIDOS | Sección con fuente añadida | [ALDOCUMAR 5 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html) |
 
 <!-- review:end log -->
 

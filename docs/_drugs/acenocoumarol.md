@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "acenocoumarol"
 predicted_indications: ["heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acenocoumarol: nueva indicación predicha, Deficiencia de cofactor II de la heparina (heparin cofactor 2 deficiency) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 4)"
 ---
 
@@ -85,6 +85,18 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-acenocoumarol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACENOCUMAROL AUROVITAS 1 MG COMPRIMIDOS EFG (número de registro 88278), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento y profilaxis de las afecciones tromboembólicas
+
+Fuente: [ACENOCUMAROL AUROVITAS 1 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88278/FT_88278.html), sección 4.1 Indicaciones terapéuticas; número de registro 88278; ficha técnica actualizada: 2025-07-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-acenocoumarol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 117 interacciones potenciales, todas ellas sin nivel de gravedad clasificado en los datos disponibles. Entre las primeras listadas figuran: calcitriol, pantoprazol, morfina, metformina, omeprazol, lansoprazol, vancomicina, prednisona, hidrocortisona, cloruro de potasio, prednisolona, ranitidina, metronidazol, ácido acetilsalicílico, budesonida, dexametasona, rosiglitazona, lactulosa, simvastatina y rosuvastatina.
@@ -104,6 +116,19 @@ La predicción se apoya solo en el modelo TxGNN y en un razonamiento mecanístic
 - Advertencias y contraindicaciones extraídas del prospecto de la AEMPS
 - Evaluación de la gravedad de las interacciones farmacológicas, dado su volumen (117)
 - Estudios clínicos u observacionales que evalúen eficacia y seguridad en esta población
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACENOCUMAROL AUROVITAS 1 MG COMPRIMIDOS EFG | Sección con fuente añadida | [ACENOCUMAROL AUROVITAS 1 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88278/FT_88278.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 571
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nitrendipine: nueva indicación predicha, Migraña (trastorno migrañoso) (nivel de evidencia L5). Indicación original: Hipertensión arterial de leve a moderada (según la información farmac…"
 monitor_inn: "nitrendipine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "pulmonary hypertension"]
@@ -98,6 +98,18 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-nitrendipine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NITRENDIPINO STADA 20 mg COMPRIMIDOS EFG (número de registro 58172), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de la hipertensión arterial y de la hipertensión arterial sistólica aislada del anciano
+
+Fuente: [NITRENDIPINO STADA 20 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58172/FT_58172.html), sección 4.1 Indicaciones terapéuticas; número de registro 58172; ficha técnica actualizada: 2018-07-18; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-nitrendipine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: no se identificaron interacciones fármaco-fármaco clínicas. Los 5 registros compilados describen interacciones con dianas farmacológicas (canales KCa3.1, Cav1.1, Cav1.2, Cav1.3 y Cav1.4), coherentes con su acción como bloqueador de canales de calcio.
@@ -117,6 +129,19 @@ La predicción para migraña se apoya solo en el modelo (L5), sin ensayos clíni
 - Datos detallados del mecanismo de acción del fármaco.
 - Estudios preclínicos o clínicos de nitrendipino en migraña, o una comparación con bloqueadores de calcio usados en profilaxis (p. ej., flunarizina).
 - Si se desea priorizar, evaluar primero hipertensión pulmonar y angina de Prinzmetal, donde existen datos específicos de nitrendipino.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NITRENDIPINO STADA 20 mg COMPRIMIDOS EFG | Sección con fuente añadida | [NITRENDIPINO STADA 20 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58172/FT_58172.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Allopurinol"
 predicted_indications: ["hepatic porphyria", "early-onset familial noncirrhotic portal hypertension", "hepatopulmonary syndrome", "idiopathic copper-associated cirrhosis", "hepatoportal sclerosis", "primitive portal vein thrombosis", "disorder of phenylalanine metabolism", "immune-mediated necrotizing myopathy", "antisynthetase syndrome", "idiopathic eosinophilic myositis"]
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 description: "Allopurinol: nueva indicación predicha, porfiria hepática (hepatic porphyria) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -104,6 +104,19 @@ Los datos compilados muestran autorizaciones de medicamentos con alopurinol como
 
 <!-- review:end es-lic-20261124c-allopurinol-1 -->
 
+<!-- review:begin es-lsmpc-20261225-allopurinol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALOPURINOL AUROVITAS 300 MG COMPRIMIDOS EFG (número de registro 83686), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Adultos
+> - Todas las formas de hiperuricemia no controlable por la dieta, incluida la hiperuricemia secundaria de origen diferente y en complicaciones clínicas de los estados hiperurémicos, especialmente gota manifiesta, nefropatía por uratos y para la disolución y prevención de cálculos de ácido úrico.
+
+Fuente: [ALOPURINOL AUROVITAS 300 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83686/FT_83686.html), sección 4.1 Indicaciones terapéuticas; número de registro 83686; ficha técnica actualizada: 2026-12-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-allopurinol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: la consulta se completó; solo se registra la interacción farmacológica con su diana, la xantina deshidrogenasa (XDH), sin interacciones con otros fármacos.
@@ -133,6 +146,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Aloprim (allopurinol) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10cc918f-aa44-415b-932d-2404695ac449) |
 | 2026-11-24 | «20 autorizaciones» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALOPURINOL AUROVITAS 300 MG COMPRIMIDOS EFG | Sección con fuente añadida | [ALOPURINOL AUROVITAS 300 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83686/FT_83686.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 328
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "felodipine"
 predicted_indications: ["pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "Braddock syndrome", "chronic pulmonary heart disease"]
 description: "Felodipine: nueva indicación predicha, Pulmonary hypertension with unclear multifactorial mechanism (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 4)"
@@ -84,6 +84,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-felodipine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PLENDIL 5 mg COMPRIMIDOS DE LIBERACION PROLONGADA (número de registro 59269), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertensión.
+> Angina de pecho estable.
+
+Fuente: [PLENDIL 5 mg COMPRIMIDOS DE LIBERACION PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59269/FT_59269.html), sección 4.1 Indicaciones terapéuticas; número de registro 59269; ficha técnica actualizada: 2023-06-23; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-felodipine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones / condiciones de riesgo según el grafo de conocimiento** (no proceden del texto del prospecto): enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, angioedema (adquirido, hereditario y asociado a bloqueantes del sistema renina-angiotensina-aldosterona), neutropenia, agranulocitosis, estenosis aórtica, miocardiopatía hipertrófica, trastornos hipotensivos, infarto de miocardio, enfermedad coronaria y aterosclerosis, obstrucción de la arteria renal, hemoglobinopatías, enfermedades del tejido conectivo, óseo y cartilaginoso.
@@ -109,11 +122,12 @@ La predicción de hipertensión pulmonar de mecanismo multifactorial no aclarado
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Felopdipine (felodipine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=129c48eb-29f2-462b-ad8a-b3bf1b193115) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PLENDIL 5 mg COMPRIMIDOS DE LIBERACION PROLONGADA | Sección con fuente añadida | [PLENDIL 5 mg COMPRIMIDOS DE LIBERACION PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59269/FT_59269.html) |
 
 <!-- review:end log -->
 

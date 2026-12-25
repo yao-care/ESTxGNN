@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB00863
 monitor_inn: "Ranitidine"
 predicted_indications: ["peptic ulcer perforation", "duodenal obstruction", "gastroduodenitis", "Smouldering systemic mastocytosis", "abnormality of glucagon secretion", "lymphoadenopathic mastocytosis with eosinophilia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ranitidina: nueva indicación predicha, Perforación de úlcera péptica (peptic ulcer perforation) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -105,6 +105,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ranitidina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RANITIDINA CINFALAB 75 mg COMPRIMIDOS RECUBIERTOS (número de registro 63445), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio y tratamiento sintomático de la acidez y ardor de estómago en adultos y adolescentes mayores de 16 años.
+
+Fuente: [RANITIDINA CINFALAB 75 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63445/FT_63445.html), sección 4.1 Indicaciones terapéuticas; número de registro 63445; ficha técnica actualizada: 2026-03-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ranitidina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -129,12 +141,13 @@ Los datos compilados no incluyen advertencias, contraindicaciones ni interaccion
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ranitidine prescribing information, Atland Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcf27c99-8bd4-41fb-bff8-38fed9de76d9) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ranitidine prescribing information, Atland Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcf27c99-8bd4-41fb-bff8-38fed9de76d9) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RANITIDINA CINFALAB 75 mg COMPRIMIDOS RECUBIERTOS | Sección con fuente añadida | [RANITIDINA CINFALAB 75 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63445/FT_63445.html) |
 
 <!-- review:end log -->
 

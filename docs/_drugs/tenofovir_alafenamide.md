@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 776
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Tenofovir alafenamide"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Tenofovir Alafenamide: nueva indicación predicha, Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome) (nivel de evidencia L5). Indicación original: No consta en…"
@@ -103,6 +103,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-tenofovir_alafenamide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VEMLIDY 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1161154001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Vemlidy está indicado para el tratamiento de la hepatitis B crónica (HBC) en adultos y pacientes pediátricos de 6 años de edad y mayores y con un peso corporal de al menos 25 kg (ver sección 5.1).
+
+Fuente: [VEMLIDY 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1161154001/FT_1161154001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1161154001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tenofovir_alafenamide-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -135,6 +147,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 | 2026-12-01 | «comercializado como Vemlidy» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VEMLIDY 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [VEMLIDY 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1161154001/FT_1161154001.html) |
 
 <!-- review:end log -->
 

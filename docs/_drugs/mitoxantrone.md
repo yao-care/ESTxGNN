@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 536
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Mitoxantrone"
 predicted_indications: ["upper aerodigestive tract neoplasm", "small cell lung carcinoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "pulmonary blastoma", "head and neck cancer", "bladder exstrophy-epispadias-cloacal exstrophy complex"]
 description: "Mitoxantrone: nueva indicación predicha, Neoplasia del tracto aerodigestivo superior (upper aerodigestive tract neoplasm) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 0)"
@@ -117,6 +117,20 @@ Los datos compilados no incluyen el texto de la indicación aprobada de cada pro
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-mitoxantrone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MITOXANTRONA ACCORD 2 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG (número de registro 79737), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Mitoxantrona Accord está indicada para el tratamiento del cáncer de mama metastásico.
+> Mitoxantrona Accord está indicada para el tratamiento del linfoma no Hodgkin.
+> Mitoxantrona Accord está indicada para el tratamiento de la leucemia mieloide aguda (LMA) en adultos.
+
+Fuente: [MITOXANTRONA ACCORD 2 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79737/FT_79737.html), sección 4.1 Indicaciones terapéuticas; número de registro 79737; ficha técnica actualizada: 2024-10-08; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-mitoxantrone-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -160,6 +174,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Las tres autorizaciones están vigentes y corresponden a medicamentos de principio activo único" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MITOXANTRONA ACCORD 2 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [MITOXANTRONA ACCORD 2 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79737/FT_79737.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 410
 evidence_level: L3
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Imipramine"
 predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "benign paroxysmal torticollis of infancy", "obsessive-compulsive disorder"]
 description: "Imipramine: nueva indicación predicha, Attention deficit-hyperactivity disorder (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)"
@@ -95,6 +95,21 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-imipramine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TOFRANIL 25 mg COMPRIMIDOS RECUBIERTOS (número de registro 31004), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Adultos
+> - Depresión.
+> - Crisis de Ansiedad
+> - Dolor Crónico
+
+Fuente: [TOFRANIL 25 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/31004/FT_31004.html), sección 4.1 Indicaciones terapéuticas; número de registro 31004; ficha técnica actualizada: 2025-09-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-imipramine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del texto del prospecto): epilepsia, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, trastorno bipolar, trastorno afectivo mayor, trombocitopenia, neutropenia, agranulocitosis, abuso/dependencia de sustancias, hiperplasia prostática benigna, enfermedad coronaria, ictus y otros trastornos cerebrovasculares, infarto cerebral, íleo (incluido el paralítico) y obstrucción intestinal, hipertensión ocular, glaucoma de ángulo cerrado, parada cardíaca súbita, enfermedad de la conducción cardíaca, enfermedad cardiovascular y cardíaca, hipertiroidismo (enfermedad de Graves, tirotoxicosis) y piuria ureteral.
@@ -115,6 +130,19 @@ La predicción es mecanísticamente plausible, pero la evidencia es antigua, may
 - Revisión sistemática de la evidencia de imipramina en TDAH, con ensayos controlados modernos.
 - Evaluación del perfil cardiovascular e interacciones en población pediátrica y adulta.
 - Comparación frente a los tratamientos actuales de primera y segunda línea.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TOFRANIL 25 mg COMPRIMIDOS RECUBIERTOS | Sección con fuente añadida | [TOFRANIL 25 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/31004/FT_31004.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

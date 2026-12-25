@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 159
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Ceftriaxone"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "chronic otitis media"]
 description: "Ceftriaxone: nueva indicación predicha, hiperamilasemia (hyperamylasemia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -104,6 +104,25 @@ La lista puede ser parcial. Hay autorizaciones vigentes y otras revocadas; los d
 
 <!-- review:end es-lic-20261124b-ceftriaxone-1 -->
 
+<!-- review:begin es-lsmpc-20261225-ceftriaxone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEFTRIAXONA SALA 1 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG (número de registro 64951), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> La ceftriaxona está indicada en el tratamiento de las siguientes infecciones en adultos y niños, incluidos neonatos a término (desde el nacimiento):
+> - Meningitis bacteriana
+> - Neumonía adquirida en la comunidad
+> - Neumonía nosocomial
+> - Otitis media aguda
+> - Infección intraabdominal
+> - Infección complicada del tracto urinario (incluyendo la pielonefritis)
+> - Infección ósea y articular
+
+Fuente: [CEFTRIAXONA SALA 1 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64951/FT_64951.html), sección 4.1 Indicaciones terapéuticas; número de registro 64951; ficha técnica actualizada: 2026-12-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ceftriaxone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas (gravedad mayor)**: cloruro de calcio, glucoheptonato de calcio y gluconato de calcio.
@@ -134,6 +153,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
 | 2026-11-24 | «17 autorizaciones vigentes y 3 canceladas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEFTRIAXONA SALA 1 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG | Sección con fuente añadida | [CEFTRIAXONA SALA 1 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64951/FT_64951.html) |
 
 <!-- review:end log -->
 

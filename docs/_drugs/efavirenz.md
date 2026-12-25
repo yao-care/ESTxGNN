@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 276
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "EFAVIRENZ"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Efavirenz: nueva indicación predicha, infección por virus de inmunodeficiencia simia (simian immunodeficiency virus infection) (nivel de evidencia L4)."
@@ -107,6 +107,19 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- review:end es-lic-20261201s-efavirenz-1 -->
 
+<!-- review:begin es-lsmpc-20261225-efavirenz-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EFAVIRENZ AUROVITAS 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 79191), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Efavirenz está indicado en el tratamiento antiviral combinado del virus de la inmunodeficiencia humana-1 (VIH-1) en adultos infectados, adolescentes y niños mayores de 3 meses de edad y que pesen al menos 3,5 kg.
+> Efavirenz no se ha estudiado adecuadamente en pacientes con enfermedad por VIH avanzada, es decir, en pacientes con recuentos de CD4 &lt;50 células/mm3, o después del fracaso de tratamiento con un inhibidor de la proteasa (IP). Aunque no se ha documentado la resistencia cruzada de efavirenz con IPs, hasta la fecha no existen datos suficientes sobre la eficacia de la utilización de una terapia combinada con IP, después del fracaso del tratamiento con efavirenz.
+
+Fuente: [EFAVIRENZ AUROVITAS 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79191/FT_79191.html), sección 4.1 Indicaciones terapéuticas; número de registro 79191; ficha técnica actualizada: 2025-04-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-efavirenz-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo registradas en los datos compilados** (no proceden del texto del prospecto): insuficiencia hepática, enfermedad hepática, epilepsia, trastornos de ansiedad, trastorno delirante, esquizofrenia paranoide, enfermedad renal, síndrome de Fanconi, acidosis láctica, hipertrigliceridemia, hígado graso y esteatohepatitis no alcohólica, entre otras.
@@ -137,6 +150,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: efavirenz prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13ca3456-e5bf-4bb1-af95-b1378658a358) |
 | 2026-12-01 | «2 vigentes de 9; 7 canceladas» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EFAVIRENZ AUROVITAS 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [EFAVIRENZ AUROVITAS 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79191/FT_79191.html) |
 
 <!-- review:end log -->
 

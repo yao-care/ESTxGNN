@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB06791
 monitor_inn: "Lanreotide"
 predicted_indications: ["hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "Ambras type hypertrichosis universalis congenita"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Lanreotida: nueva indicación predicha, hipertricosis (hypertrichosis (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 6; autorizadas no comercializadas: 6)"
 ---
 
@@ -94,6 +94,21 @@ Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-lanreotida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MYRELEZ 90 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG (número de registro 86175), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Myrelez está indicado en:
+> - Tratamiento de pacientes con acromegalia cuando las concentraciones circulantes de la hormona de crecimiento (GH) y/o el factor de crecimiento insulínico tipo 1 (IGF-1) siguen siendo anómalas después de una intervención quirúrgica y/o radioterapia o en aquellos pacientes que precisen tratamiento médico.
+> - Tratamiento de pacientes adultos con tumores neuroendocrinos gastroenteropancreáticos (TNEs-GEP) de grado 1 y un subgrupo de grado 2 (índice Ki67 hasta 10 %) de intestino medio, páncreas o de origen desconocido donde se han excluido los de origen de intestino posterior, y que presentan enfermedad localmente avanzada irresecable o metastásica (ver sección 5.1).
+> - Tratamiento de los síntomas asociados con los tumores neuroendocrinos (particularmente carcinoides).
+
+Fuente: [MYRELEZ 90 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86175/FT_86175.html), sección 4.1 Indicaciones terapéuticas; número de registro 86175; ficha técnica actualizada: 2026-02-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lanreotida-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -110,6 +125,19 @@ No existe ningún estudio clínico ni publicación sobre lanreotida en hipertric
 - Advertencias y contraindicaciones del prospecto de la AEMPS, hoy pendientes y que bloquean el cribado de seguridad
 - Estudios preclínicos que evalúen si la modulación de GH/IGF-1 con análogos de somatostatina afecta al folículo piloso
 - Revisión de la literatura sobre hipertricosis y somatostatina para identificar cualquier señal clínica
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MYRELEZ 90 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG | Sección con fuente añadida | [MYRELEZ 90 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86175/FT_86175.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

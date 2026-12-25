@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 653
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Pramipexole"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "attention deficit hyperactivity disorder, inattentive type", "specific developmental disorder", "chondromyxoid fibroma", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "congenital disorder of glycosylation with defective fucosylation", "retinal dystrophy with or without extraocular anomalies", "schizophrenia", "atypical glycine encephalopathy"]
 description: "Pramipexole: nueva indicación predicha, Attention deficit-hyperactivity disorder (nivel de evidencia L4). En España, autorizaciones de la AEMPS: al menos 20"
@@ -113,6 +113,18 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-pramipexole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRAMIPEXOL NORMON 1,57 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG (número de registro 78029), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Pramipexol Normon está indicado en adultos en el tratamiento de los signos y síntomas de la enfermedad de Parkinson idiopática, solo (sin levodopa) o en combinación con levodopa, es decir, durante el curso de la enfermedad, hasta las últimas etapas en las que el efecto de la levodopa desaparece o se convierte en irregular y se producen fluctuaciones del efecto terapéutico (fluctuaciones al final de la dosis o fluctuaciones "on/off").
+
+Fuente: [PRAMIPEXOL NORMON 1,57 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78029/FT_78029.html), sección 4.1 Indicaciones terapéuticas; número de registro 78029; ficha técnica actualizada: 2026-12-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pramipexole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones / enfermedades de precaución según el grafo de conocimiento** (no proceden del texto del prospecto): atrofia multisistémica, hipotensión ortostática, síndrome de taquicardia postural ortostática, discinesia inducida por fármacos, enfermedad renal, trastornos psicóticos (incluidos esquizoafectivo y esquizofreniforme), trastorno mental, melanoma, síndromes de apnea del sueño, narcolepsia y enfermedades del sistema nervioso central.
@@ -148,6 +160,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Pramipexol está comercializado con 20 autorizaciones vigentes, todas de principio activo único y ninguna cancelada" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: pramipexole dihydrochloride prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29b639e3-25a5-4c2f-b4ea-a119db79fe0c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRAMIPEXOL NORMON 1,57 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG | Sección con fuente añadida | [PRAMIPEXOL NORMON 1,57 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78029/FT_78029.html) |
 
 <!-- review:end log -->
 

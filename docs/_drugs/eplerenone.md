@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 298
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "eplerenone"
 predicted_indications: ["pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "Braddock syndrome"]
 description: "Eplerenone: nueva indicación predicha, Pulmonary hypertension owing to lung disease and/or hypoxia (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -108,6 +108,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-eplerenone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EPLERENONA TEVA-RATIO 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 77324), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Eplerenona está indicado:
+> - añadido a la terapia estándar incluyendo beta-bloqueantes, para reducir el riesgo de mortalidad y morbilidad cardiovascular (CV) en pacientes estables con disfunción ventricular izquierda (FEVI ≤ 40 %) y signos clínicos de insuficiencia cardiaca después de un infarto de miocardio (IM) reciente.
+> - Para reducir el riesgo de mortalidad y morbilidad CV en pacientes adultos con insuficiencia cardiaca (crónica) de clase II de la New York Heart Associaton (NYHA) y disfunción sistólica ventricular izquierda (FEVI ≤ 30%) añadido a la terapia estándar óptima (ver sección 5.1).
+
+Fuente: [EPLERENONA TEVA-RATIO 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77324/FT_77324.html), sección 4.1 Indicaciones terapéuticas; número de registro 77324; ficha técnica actualizada: 2026-10-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-eplerenone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): enfermedad hepática, enfermedad de la vesícula biliar, nefropatía diabética y enfermedad con función renal alterada.
@@ -138,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se registran 20 autorizaciones vigentes (todas de monofármaco); se muestran las 5 primeras" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Inspra (eplerenone) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a52bedc-8e2c-4116-a296-a87770676b4a) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EPLERENONA TEVA-RATIO 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [EPLERENONA TEVA-RATIO 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77324/FT_77324.html) |
 
 <!-- review:end log -->
 

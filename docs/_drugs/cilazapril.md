@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 181
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CILAZAPRIL"
 predicted_indications: ["pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease"]
 description: "Cilazapril: nueva indicación predicha, Pulmonary hypertension with unclear multifactorial mechanism (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 1)"
@@ -94,6 +94,20 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-cilazapril-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de INOCAR 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 59330), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Inocar está indicado en:
+> - el tratamiento de la hipertensión arterial.
+> - el tratamiento de la insuficiencia cardíaca crónica
+
+Fuente: [INOCAR 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59330/FT_59330.html), sección 4.1 Indicaciones terapéuticas; número de registro 59330; ficha técnica actualizada: 2021-05-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cilazapril-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: la consulta se completó y solo identificó la interacción farmacológica con su diana, la enzima convertidora de angiotensina (ECA), lo cual corresponde a su mecanismo de acción y no a una interacción con otro fármaco.
@@ -120,11 +134,12 @@ Las otras predicciones (hipertensión pulmonar de mecanismo multifactorial poco 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL515606 (cilazapril): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL515606) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de INOCAR 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [INOCAR 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59330/FT_59330.html) |
 
 <!-- review:end log -->
 

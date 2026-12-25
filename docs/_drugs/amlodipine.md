@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Amlodipine"
 predicted_indications: ["brain stem infarction", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "cerebral artery occlusion", "Braddock syndrome", "MRI defined brain infarct", "ABri amyloidosis", "intracerebral hemorrhage"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amlodipine: nueva indicación predicha, infarto del tronco encefálico (brain stem infarction) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -99,6 +99,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-amlodipine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMLODIPINO TEVA-RATIOPHARM 5 MG COMPRIMIDOS EFG (número de registro 90902), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertensión.
+> Angina de pecho crónica estable.
+> Angina vasoespástica (angina de Prinzmetal).
+
+Fuente: [AMLODIPINO TEVA-RATIOPHARM 5 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90902/FT_90902.html), sección 4.1 Indicaciones terapéuticas; número de registro 90902; ficha técnica actualizada: 2026-09-16; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-amlodipine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de precaución**: los datos compilados señalan relaciones de contraindicación con enfermedades como insuficiencia hepática, enfermedad renal, pancreatitis, hipotiroidismo, angioedema, lupus eritematoso sistémico, miopatías, diabetes mellitus, neutropenia, hiperparatiroidismo y trastornos hipotensivos. Estas relaciones no proceden del texto del prospecto y deben verificarse en él.
@@ -129,6 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
 | 2026-11-24 | «20 autorizaciones…, 11 vigentes y 6 canceladas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMLODIPINO TEVA-RATIOPHARM 5 MG COMPRIMIDOS EFG | Sección con fuente añadida | [AMLODIPINO TEVA-RATIOPHARM 5 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90902/FT_90902.html) |
 
 <!-- review:end log -->
 

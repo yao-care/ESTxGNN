@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 609
 evidence_level: L2
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PANOBINOSTAT"
 predicted_indications: ["myeloid leukemia"]
 description: "Panobinostat: nueva indicación predicha, Leucemia mieloide (myeloid leukemia) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 3 (comercializadas: 0; autorizadas no comercializadas: 3)"
@@ -129,6 +129,18 @@ Las autorizaciones de la tabla pertenecen al titular Pharmaand GmbH.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-panobinostat-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FARYDAK 10 MG CAPSULAS DURAS (número de registro 1151023001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Farydak, en combinación con bortezomib y dexametasona, está indicado para el tratamiento de pacientes adultos con mieloma múltiple refractario y/o en recaída que han recibido al menos dos tratamientos previos con bortezomib y un agente inmunomodulador.
+
+Fuente: [FARYDAK 10 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151023001/FT_1151023001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1151023001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-panobinostat-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -184,6 +196,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «las tres vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FARYDAK 10 MG CAPSULAS DURAS | Sección con fuente añadida | [FARYDAK 10 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151023001/FT_1151023001.html) |
 
 <!-- review:end log -->
 

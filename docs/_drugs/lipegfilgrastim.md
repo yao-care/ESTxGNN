@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 474
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lipegfilgrastim: nueva indicación predicha, Trastorno primario de liberación plaquetaria (primary release disorde… (nivel de evidencia L5). Indicación original: No disponible en los datos compilados …"
 monitor_inn: "LIPEGFILGRASTIM"
 predicted_indications: ["primary release disorder of platelets", "severe nonproliferative diabetic retinopathy", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "diabetic retinopathy"]
@@ -96,6 +96,18 @@ Las autorizaciones de la tabla corresponden al titular Teva B.V. (monofármaco).
 
 <!-- review:end es-lic-20261201s-lipegfilgrastim-1 -->
 
+<!-- review:begin es-lsmpc-20261225-lipegfilgrastim-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LONQUEX 6 MG/0,6 ML SOLUCION INYECTABLE (número de registro 1130856004), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Lonquex está indicado en adultos y en niños de 2 años de edad y mayores, para la reducción de la duración de la neutropenia y de la incidencia de neutropenia febril en pacientes con tumores malignos tratados con quimioterapia citotóxica (con excepción de leucemia mieloide crónica y síndromes mielodisplásicos).
+
+Fuente: [LONQUEX 6 MG/0,6 ML SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1130856004/FT_1130856004.html), sección 4.1 Indicaciones terapéuticas; número de registro 1130856004; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lipegfilgrastim-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -135,6 +147,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "comercializado en España con el nombre Lonquex" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL4594230 (lipegfilgrastim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594230) |
 | 2026-12-01 | «ambas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LONQUEX 6 MG/0,6 ML SOLUCION INYECTABLE | Sección con fuente añadida | [LONQUEX 6 MG/0,6 ML SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1130856004/FT_1130856004.html) |
 
 <!-- review:end log -->
 

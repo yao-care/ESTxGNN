@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 513
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "methoxsalen"
 predicted_indications: ["localized pagetoid reticulosis", "neoplasm of mature B-cells", "small intestinal Burkitt lymphoma", "thyroid gland mucosa-associated lymphoid tissue lymphoma", "small intestinal mucosa-associated lymphoid tissue lymphoma", "breast mucosa-associated lymphoid tissue lymphoma", "tonsillar lymphoma", "vulvar inverted follicular keratosis"]
 description: "Methoxsalen: nueva indicación predicha, Reticulosis pagetoide localizada (localized pagetoid reticulosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 3; autorizadas no comercializadas: 1)"
@@ -92,6 +92,18 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-methoxsalen-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de UVADEX 20 microgramos/ml SOLUCION PARA MODIFICACION DE LAS FRACCIONES SANGUINEAS (número de registro 70858), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> UVADEX se utiliza junto con el sistema de fotoféresis THERAKOS CELLEX para el tratamiento paliativo de las manifestaciones cutáneas (placas en parche, placas extensas, eritrodermia) del linfoma cutáneo de células T (LCCT) en estadio avanzado (T2 – T4), solo en aquellos pacientes que no han respondido a otras formas de tratamiento (por ej.: puvaterapia, corticosteroides sistémicos, cariolisina, interferón alfa).
+
+Fuente: [UVADEX 20 microgramos/ml SOLUCION PARA MODIFICACION DE LAS FRACCIONES SANGUINEAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70858/FT_70858.html), sección 4.1 Indicaciones terapéuticas; número de registro 70858; ficha técnica actualizada: 2026-05-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-methoxsalen-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -129,11 +141,12 @@ La predicción carece de ensayos clínicos y de literatura directa (nivel L4). A
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL416 (methoxsalen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de UVADEX 20 microgramos/ml SOLUCION PARA MODIFICACION DE LAS FRACCIONES SANGUINEAS | Sección con fuente añadida | [UVADEX 20 microgramos/ml SOLUCION PARA MODIFICACION DE LAS FRACCIONES SANGUINEAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70858/FT_70858.html) |
 
 <!-- review:end log -->
 

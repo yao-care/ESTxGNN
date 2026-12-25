@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 810
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Tramazoline"
 predicted_indications: ["allergic urticaria", "nasal cavity disease", "rosacea conjunctivitis", "cold urticaria", "headache disorder", "trigeminal autonomic cephalalgia"]
 description: "Tramazoline: nueva indicación predicha, Urticaria alérgica (allergic urticaria) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -120,6 +120,18 @@ Las autorizaciones de la tabla son de monofármaco y pertenecen a Opella Healthc
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-tramazoline-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RHINOSPRAY EUCALIPTUS 1,18 mg/ ml SOLUCION PARA PULVERIZACION NASAL (número de registro 56731), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio local y temporal de la congestión nasal en adultos y niños a partir de 6 años.
+
+Fuente: [RHINOSPRAY EUCALIPTUS 1,18 mg/ ml SOLUCION PARA PULVERIZACION NASAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56731/FT_56731.html), sección 4.1 Indicaciones terapéuticas; número de registro 56731; ficha técnica actualizada: 2026-01-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tramazoline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no texto del prospecto)**: hipertensión, enfermedad pulmonar obstructiva crónica (EPOC), enfermedad ulcerosa péptica, hiperplasia benigna de próstata, glaucoma de ángulo cerrado, hipertiroidismo (enfermedad de Graves, tirotoxicosis) y obstrucción del cuello vesical.
@@ -152,6 +164,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RHINOSPRAY EUCALIPTUS 1,18 mg/ ml SOLUCION PARA PULVERIZACION NASAL | Sección con fuente añadida | [RHINOSPRAY EUCALIPTUS 1,18 mg/ ml SOLUCION PARA PULVERIZACION NASAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56731/FT_56731.html) |
 
 <!-- review:end log -->
 

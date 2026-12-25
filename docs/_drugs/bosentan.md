@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 110
 evidence_level: L4
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bosentan: nueva indicación predicha, Artritis reumatoide (nivel de evidencia L4). Indicación original: Hipertensión arterial pulmonar / esclerodermia (esclerosis sistémica)"
 monitor_inn: "bosentan"
 predicted_indications: ["rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "pseudoxanthoma elasticum, forme fruste", "kyphoscoliotic heart disease", "elastoma", "gout", "hypertrichosis (disease)"]
@@ -105,6 +105,21 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-bosentan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BOSENTAN NORMON 125 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 80172), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de la hipertensión arterial pulmonar (HAP) para mejorar los síntomas y la capacidad de ejercicio en pacientes de clase funcional III de la OMS. Se ha demostrado eficacia en:
+> - Hipertensión arterial pulmonar primaria (idiopática y hereditaria).
+> - Hipertensión arterial pulmonar secundaria a la esclerodermia sin enfermedad pulmonar intersticial significativa.
+> - Hipertensión arterial pulmonar asociada a cortocircuitos sistémico-pulmonares congénitos y fisiología de Eisenmenger.
+
+Fuente: [BOSENTAN NORMON 125 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80172/FT_80172.html), sección 4.1 Indicaciones terapéuticas; número de registro 80172; ficha técnica actualizada: 2026-10-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-bosentan-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no texto del prospecto)**: insuficiencia hepática, enfermedad hepática, lesión hepática inducida por fármacos, enfermedad de la vesícula biliar, hiperbilirrubinemia (incluida la hereditaria y el síndrome de Gilbert), trombocitopenia, anemia (incluida la macrocítica), insuficiencia cardíaca congestiva, edema pulmonar y enfermedad venooclusiva pulmonar.
@@ -139,6 +154,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de principio activo único)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BOSENTAN NORMON 125 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [BOSENTAN NORMON 125 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80172/FT_80172.html) |
 
 <!-- review:end log -->
 

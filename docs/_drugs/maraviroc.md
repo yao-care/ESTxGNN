@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 494
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Maraviroc: nueva indicación predicha, Neoplasia endocrina múltiple (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "MARAVIROC"
 predicted_indications: ["multiple endocrine neoplasia", "acne (disease)", "primary cutaneous T-cell lymphoma", "pediatric systemic lupus erythematosus", "primary cutaneous T-cell non-Hodgkin lymphoma", "primary cutaneous B-cell lymphoma", "candidiasis", "complement component 4a deficiency", "cytomegalovirus infection", "HER2 positive breast carcinoma"]
@@ -132,6 +132,18 @@ Entre las autorizaciones figura Maraviroc Tarbis 150 mg EFG (89504). Las autoriz
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-maraviroc-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MARAVIROC WAYMADE 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 89845), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Maraviroc, en combinación con otros medicamentos antirretrovirales, está indicado para el tratamiento de adultos, adolescentes, y niños a partir de 2 años de edad con un peso mínimo de 10 kg, con tratamiento previo e infectados solamente por el VIH-1 con tropismo CCR5 detectable (ver secciones 4.2 y 5.1).
+
+Fuente: [MARAVIROC WAYMADE 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89845/FT_89845.html), sección 4.1 Indicaciones terapéuticas; número de registro 89845; ficha técnica actualizada: 2026-05-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-maraviroc-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proviene del prospecto)**: el grafo de conocimiento del modelo asocia maraviroc con enfermedades como hipotensión ortostática, taquicardia postural ortostática, atrofia multisistémica, enfermedad renal (incluida la crónica y terminal), enfermedad hepática, lesión hepática inducida por fármacos, infección crónica por virus de la hepatitis B y C, enfermedad coronaria, infarto de miocardio, isquemia miocárdica, enfermedad de la vesícula biliar y hemoglobinopatías. Deben verificarse con el prospecto oficial.
@@ -165,6 +177,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | Eliminado: «no listada arriba por el límite de cinco»; «Existe una sexta autorización» → «Entre las autorizaciones figura» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «las 6 vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MARAVIROC WAYMADE 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [MARAVIROC WAYMADE 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89845/FT_89845.html) |
 
 <!-- review:end log -->
 

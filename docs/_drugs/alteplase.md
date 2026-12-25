@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "alteplase"
 predicted_indications: ["heparin cofactor 2 deficiency", "congenital coronary artery anomaly", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "thrombophilia", "coronary stenosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alteplase: nueva indicación predicha, Deficiencia de cofactor II de la heparina (heparin cofactor 2 deficiency) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1)"
 ---
 
@@ -91,6 +91,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-alteplase-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACTILYSE POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION (número de registro 59494), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento trombolítico en el infarto agudo de miocardio (IAM)
+> - Régimen de dosificación de 90 minutos (acelerado) (ver sección 4.2): para pacientes en los cuales el tratamiento puede iniciarse dentro de las 6 horas después de la presentación de los síntomas.
+
+Fuente: [ACTILYSE POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59494/FT_59494.html), sección 4.1 Indicaciones terapéuticas; número de registro 59494; ficha técnica actualizada: 2026-06-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-alteplase-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 140 interacciones. Entre las principales:
@@ -122,6 +135,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cathflo Activase (alteplase) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=91ecdef2-95ff-42dd-a31c-c8a09cab3ad9) |
 | 2026-12-01 | «está comercializado en España» → figura en CIMA (ACTILYSE) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACTILYSE POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION | Sección con fuente añadida | [ACTILYSE POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59494/FT_59494.html) |
 
 <!-- review:end log -->
 

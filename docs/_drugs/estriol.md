@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 310
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Estriol: nueva indicación predicha, Amenorrea (nivel de evidencia L3). Indicación original: No disponible en los datos de las autorizaciones de AEMPS (el texto d…"
 monitor_inn: "ESTRIOL"
 predicted_indications: ["amenorrhea (disease)"]
@@ -104,6 +104,19 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-estriol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FEMMYN 0,03 MG ÓVULOS (número de registro 82222), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento local de los síntomas de la atrofia vaginal producida por la deficiencia de estrógenos en mujeres postmenopáusicas.
+> La experiencia en el tratamiento de personas mayores de 65 años es limitada.
+
+Fuente: [FEMMYN 0,03 MG ÓVULOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82222/FT_82222.html), sección 4.1 Indicaciones terapéuticas; número de registro 82222; ficha técnica actualizada: 2026-07-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-estriol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas / farmacología**: Se identificaron 2 registros, correspondientes a la actividad del estriol sobre sus dianas, el receptor de estrógeno alfa (ESR1) y el receptor de estrógeno beta (ESR2). No son interacciones con otros fármacos con nivel de gravedad asignado.
@@ -130,11 +143,12 @@ La evidencia se limita a un estudio fisiológico pequeño y una revisión, sin e
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL193482 (estriol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL193482) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FEMMYN 0,03 MG ÓVULOS | Sección con fuente añadida | [FEMMYN 0,03 MG ÓVULOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82222/FT_82222.html) |
 
 <!-- review:end log -->
 

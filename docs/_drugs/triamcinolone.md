@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 823
 evidence_level: L4
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "triamcinolone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
 description: "Triamcinolone: nueva indicación predicha, Alopecia mucinosa (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 12 (comercializadas: 9)"
@@ -100,6 +100,21 @@ Se muestran 10 de 12 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-triamcinolone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRIGON DEPOT 40 mg/ml SUSPENSIÓN INYECTABLE (número de registro 44901), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Trigon Depot es un corticosteroide de tipo glucocorticoide sintético con intenso efecto antiinflamatorio que se administra por vía intramuscular, intraarticular e intrasinovial.
+> Vía intramuscular
+> Cuando la terapia oral con corticoides no sea posible o sea temporalmente desaconsejable según el juicio del facultativo, Trigon Depot está indicado por vía intramuscular en:
+> - Trastornos endocrinos
+
+Fuente: [TRIGON DEPOT 40 mg/ml SUSPENSIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/44901/FT_44901.html), sección 4.1 Indicaciones terapéuticas; número de registro 44901; ficha técnica actualizada: 2026-09-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-triamcinolone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no según prospecto)**: hipertensión, epilepsia, enfermedad hepática, enfermedad de la vesícula biliar, hiperglucemia, sarampión, insuficiencia cardíaca congestiva, queratitis por herpes simple, hipopituitarismo y deficiencias de hormona del crecimiento, y trastornos del ciclo de la urea (por ejemplo, citrulinemia e hiperargininemia).
@@ -129,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 12 autorizaciones vigentes (el texto de indicación aprobada no está disponible en los datos compilados)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRIGON DEPOT 40 mg/ml SUSPENSIÓN INYECTABLE | Sección con fuente añadida | [TRIGON DEPOT 40 mg/ml SUSPENSIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/44901/FT_44901.html) |
 
 <!-- review:end log -->
 

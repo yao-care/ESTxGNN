@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 117
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Bromazepam: nueva indicación predicha, Trastorno de migraña (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "bromazepam"
 predicted_indications: ["migraine disorder"]
@@ -97,6 +97,19 @@ Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-bromazepam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BROMAZEPAM PENSA 3 mg CAPSULAS EFG (número de registro 73319), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Bromazepam Pensa es eficaz en el tratamiento de enfermedades que cursen con síntomas tales como ansiedad, angustia, obsesiones, compulsiones, fobias e hipocondrías.
+> Bromazepam Pensa está indicado en el tratamiento de las reacciones emocionales exageradas que surgen de situaciones conflictivas y de estrés.
+
+Fuente: [BROMAZEPAM PENSA 3 mg CAPSULAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/73319/FT_73319.html), sección 4.1 Indicaciones terapéuticas; número de registro 73319; ficha técnica actualizada: 2023-03-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-bromazepam-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. Cabe señalar que, para esta evaluación, no se dispone de advertencias, contraindicaciones ni interacciones farmacológicas registradas.
@@ -125,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se listan 5 de las 13 autorizaciones vigentes (todas de medicamentos con un único principio activo, en cápsula dura):" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL277062 (bromazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL277062) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BROMAZEPAM PENSA 3 mg CAPSULAS EFG | Sección con fuente añadida | [BROMAZEPAM PENSA 3 mg CAPSULAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/73319/FT_73319.html) |
 
 <!-- review:end log -->
 

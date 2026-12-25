@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00276
 monitor_inn: "Amsacrine"
 predicted_indications: ["hyperthyroidism", "plasma cell myeloma", "indolent plasma cell myeloma", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "bronchitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Amsacrina: nueva indicación predicha, hipertiroidismo (hyperthyroidism) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0)"
 ---
 
@@ -85,6 +85,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-amsacrina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMEKRIN 75 MG/1,5 ML CONCENTRADO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 80607), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de rescate para la leucemia mieloide aguda (LMA) refractaria/en recaída, en combinación con otros tratamientos quimioterápicos.
+
+Fuente: [AMEKRIN 75 MG/1,5 ML CONCENTRADO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80607/FT_80607.html), sección 4.1 Indicaciones terapéuticas; número de registro 80607; ficha técnica actualizada: 2021-12-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-amsacrina-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -116,11 +128,12 @@ La predicción para hipertiroidismo se basa solo en el modelo, sin ensayos ni li
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL43 (amsacrine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL43) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMEKRIN 75 MG/1,5 ML CONCENTRADO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [AMEKRIN 75 MG/1,5 ML CONCENTRADO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80607/FT_80607.html) |
 
 <!-- review:end log -->
 

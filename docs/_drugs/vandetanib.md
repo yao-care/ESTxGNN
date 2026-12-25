@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 840
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "VANDETANIB"
 predicted_indications: ["renal cell carcinoma (disease)", "unclassified renal cell carcinoma", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "renal cell carcinoma associated with neuroblastoma", "renal pelvis carcinoma", "clear cell renal carcinoma", "childhood kidney cell carcinoma", "renal carcinoma", "angiolipoma", "familial spontaneous pneumothorax"]
 description: "Vandetanib: nueva indicación predicha, carcinoma de células renales (renal cell carcinoma (disease)) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -94,6 +94,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-vandetanib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CAPRELSA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 11749001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Caprelsa está indicado para el tratamiento del cáncer medular de tiroides (CMT) oncogén Reorganizado durante la Transfección (RET) mutante agresivo y sintomático en pacientes con enfermedad no resecable localmente avanzada o metastásica.
+> Caprelsa está indicado en adultos, adolescentes y niños de 5 años y mayores.
+
+Fuente: [CAPRELSA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/11749001/FT_11749001.html), sección 4.1 Indicaciones terapéuticas; número de registro 11749001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vandetanib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -128,6 +141,18 @@ Solo un ensayo de fase 2 completado (NCT00566995, en enfermedad de von Hippel-Li
 - Datos detallados del mecanismo de acción
 - Advertencias y contraindicaciones del prospecto
 - Plan de monitoreo cardiovascular (ECG/QT) y de electrolitos
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CAPRELSA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [CAPRELSA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/11749001/FT_11749001.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

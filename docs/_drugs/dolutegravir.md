@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 259
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DOLUTEGRAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Dolutegravir: nueva indicación predicha, Simian immunodeficiency virus infection (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 4 (comercializadas: 3; autorizadas no comercializadas: 1)"
@@ -104,6 +104,18 @@ Las autorizaciones de la tabla corresponden a Viiv Healthcare B.V.
 
 <!-- review:end es-lic-20261201s-dolutegravir-1 -->
 
+<!-- review:begin es-lsmpc-20261225-dolutegravir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TIVICAY 5 MG COMPRIMIDOS DISPERSABLES (número de registro 1130892007), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tivicay está indicado en combinación con otros medicamentos antirretrovirales para el tratamiento de adultos, adolescentes y niños de al menos 4 semanas de edad o mayores y que pesen al menos 3 kg infectados por el Virus de Inmunodeficiencia Humana (VIH).
+
+Fuente: [TIVICAY 5 MG COMPRIMIDOS DISPERSABLES — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1130892007/FT_1130892007.html), sección 4.1 Indicaciones terapéuticas; número de registro 1130892007; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dolutegravir-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 62 interacciones en total; las 20 mostradas en los datos compilados incluyen:
@@ -135,6 +147,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tivicay (dolutegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922) |
 | 2026-12-01 | «todas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TIVICAY 5 MG COMPRIMIDOS DISPERSABLES | Sección con fuente añadida | [TIVICAY 5 MG COMPRIMIDOS DISPERSABLES — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1130892007/FT_1130892007.html) |
 
 <!-- review:end log -->
 

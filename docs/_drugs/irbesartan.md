@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 430
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "irbesartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia"]
 description: "Irbesartan: nueva indicación predicha, Malignant hypertensive renal disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -117,6 +117,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-irbesartan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IRBESARTAN TARBIS FARMA 75 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 88577), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Irbesartán está indicado en adultos para el tratamiento de la hipertensión esencial.
+> También está indicado para el tratamiento de la nefropatía en pacientes adultos con diabetes tipo 2 e hipertensión como parte de su tratamiento antihipertensivo (ver las secciones 4.3, 4.4, 4.5 y 5.1).
+
+Fuente: [IRBESARTAN TARBIS FARMA 75 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88577/FT_88577.html), sección 4.1 Indicaciones terapéuticas; número de registro 88577; ficha técnica actualizada: 2026-06-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-irbesartan-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo según el grafo de conocimiento** (no proceden del texto del prospecto): angioedema (incluido el hereditario y el inducido por bloqueadores del sistema renina-angiotensina), obstrucción de la arteria renal, anuria, hipotensión, diabetes mellitus y cetoacidosis diabética, gota e hiperuricemia, hipercalcemia, hiperparatiroidismo, encefalopatía hepática, lupus eritematoso sistémico, pancreatitis, miopatía y rabdomiólisis, deficiencia de potasio y parálisis periódica familiar, entre otras.
@@ -149,6 +162,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de medicamentos con un único principio activo; ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IRBESARTAN TARBIS FARMA 75 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [IRBESARTAN TARBIS FARMA 75 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88577/FT_88577.html) |
 
 <!-- review:end log -->
 

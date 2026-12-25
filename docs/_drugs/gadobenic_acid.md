@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 367
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Gadobenic Acid: nueva indicación predicha, Osteoartritis (nivel de evidencia L5). Indicación original: Agente de contraste para diagnóstico por RM (las autorizaciones no in…"
 monitor_inn: "gadobenic acid"
 predicted_indications: ["osteoarthritis"]
@@ -96,6 +96,19 @@ Las autorizaciones de la tabla corresponden a Bracco Imaging S.P.A.; el estado d
 
 <!-- review:end es-lic-20261124-gadobenic_acid-1 -->
 
+<!-- review:begin es-lsmpc-20261225-gadobenic_acid-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MULTIHANCE 529 mg/ml SOLUCIÓN INYECTABLE (número de registro 66373), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento es únicamente para uso diagnóstico.
+> MultiHance es un medio de contraste paramagnético para utilización en el diagnóstico por imagen mediante resonancia magnética (RM) del hígado en adultos y niños (mayores de 2 años).
+
+Fuente: [MULTIHANCE 529 mg/ml SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66373/FT_66373.html), sección 4.1 Indicaciones terapéuticas; número de registro 66373; ficha técnica actualizada: 2024-07-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-gadobenic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 50 interacciones en total; las 20 detalladas son de nivel moderado. Las principales incluyen:
@@ -129,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «ambas vigentes» → 71048 suspendida | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «comercializado como MULTIHANCE» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MULTIHANCE 529 mg/ml SOLUCIÓN INYECTABLE | Sección con fuente añadida | [MULTIHANCE 529 mg/ml SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66373/FT_66373.html) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Aceclofenac"
 predicted_indications: ["brachyolmia-amelogenesis imperfecta syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "hypermobility of coccyx", "Kummell disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aceclofenac: nueva indicación predicha, síndrome de braquiolmia-amelogénesis imperfecta (brachyolmia-amelogenesis imperfecta syndrome) (nivel de evidencia L5). Indicación original: No consta en los d…"
 ---
 
@@ -99,6 +99,18 @@ Se muestran 10 de 16 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-aceclofenac-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AIRTAL DIFUCREM 15 mg/g CREMA (número de registro 60191), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento sintomático del dolor e inflamación asociados a traumatismos y trastornos musculoesqueléticos tales como tendinitis, tenosinovitis, esguinces, luxaciones, periartritis, distensiones, lumbago y tortícolis.
+
+Fuente: [AIRTAL DIFUCREM 15 mg/g CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60191/FT_60191.html), sección 4.1 Indicaciones terapéuticas; número de registro 60191; ficha técnica actualizada: 2025-04-25; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-aceclofenac-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -125,6 +137,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «10 vigentes y 6 canceladas» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AIRTAL DIFUCREM 15 mg/g CREMA | Sección con fuente añadida | [AIRTAL DIFUCREM 15 mg/g CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60191/FT_60191.html) |
 
 <!-- review:end log -->
 

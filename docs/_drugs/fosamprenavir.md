@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 356
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "FOSAMPRENAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "breast fibrocystic disease", "apocrine adenosis of breast", "blunt duct adenosis of breast", "benign mammary dysplasia"]
 description: "Fosamprenavir: nueva indicación predicha, Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome) (nivel de evidencia L5). Indicación original: No consta en los dat…"
@@ -99,6 +99,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-fosamprenavir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TELZIR 700 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 04282001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Telzir, en combinación con ritonavir a dosis bajas, está indicado para el tratamiento de adultos, adolescentes y niños de 6 años en adelante, infectados por el virus de la inmunodeficiencia humana Tipo 1 (VIH-1), en combinación con otros agentes antirretrovirales.
+> En adultos tratados previamente de forma moderada con antirretrovirales, Telzir en combinación con ritonavir a dosis bajas no ha demostrado ser tan eficaz como lopinavir / ritonavir. No se han realizado estudios comparativos en niños o adolescentes.
+
+Fuente: [TELZIR 700 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/04282001/FT_04282001.html), sección 4.1 Indicaciones terapéuticas; número de registro 04282001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fosamprenavir-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, enfermedad hepática, enfermedad de la vesícula biliar, hiperglucemia, diabetes mellitus, cetoacidosis diabética, infección crónica por virus de la hepatitis C y B, hipertrigliceridemia, enfermedad coronaria, infarto de miocardio, obesidad, hemoglobinopatías, nefrolitiasis, nefropatía aguda por uratos, anemia hemolítica, hemofilia y lipodistrofia.
@@ -131,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Ambas autorizaciones están vigentes, son de medicamento único y pertenecen a Viiv Healthcare B.V" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TELZIR 700 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [TELZIR 700 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/04282001/FT_04282001.html) |
 
 <!-- review:end log -->
 

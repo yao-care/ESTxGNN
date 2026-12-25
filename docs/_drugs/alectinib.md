@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "ALECTINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "lung germ cell tumor", "pulmonary sulcus neoplasm", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Alectinib: nueva indicación predicha, fibromatosis gingival (fibromatosis, gingival) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 2; autorizadas no comercializadas: 1)"
 ---
 
@@ -92,6 +92,19 @@ Todas las autorizaciones corresponden al mismo producto (ALECENSA 150 mg cápsul
 
 <!-- review:end es-lic-20261125-alectinib-1 -->
 
+<!-- review:begin es-lsmpc-20261225-alectinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALECENSA 150 MG CAPSULAS DURAS (número de registro 1161169001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento adyuvante en cáncer de pulmón no microcítico (CPNM) resecado
+> Alecensa en monoterapia está indicado como tratamiento adyuvante tras la resección completa del tumor en pacientes adultos con CPNM positivo para ALK, con alto riesgo de recidiva (ver criterios de selección en sección 5.1).
+
+Fuente: [ALECENSA 150 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1161169001/FT_1161169001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1161169001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-alectinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -129,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb) |
 | 2026-11-25 | «Ambas» → todas (se añade una importación paralela) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALECENSA 150 MG CAPSULAS DURAS | Sección con fuente añadida | [ALECENSA 150 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1161169001/FT_1161169001.html) |
 
 <!-- review:end log -->
 

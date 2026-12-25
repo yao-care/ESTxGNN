@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 268
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "dronedarone"
 predicted_indications: ["stroke disorder", "ABri amyloidosis", "cerebrovascular disorder", "brain stem infarction", "sick sinus syndrome 2, autosomal dominant", "duodenal obstruction", "cerebral artery occlusion", "sarcoglycanopathy", "Wildervanck syndrome"]
 description: "Dronedarone: nueva indicación predicha, Ictus (stroke disorder) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 10 (comercializadas: 8)"
@@ -108,6 +108,18 @@ Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-dronedarone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DRONEDARONA ARISTO 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 84320), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Dronedarona está indicado para el mantenimiento del ritmo sinusal después de una cardioversión efectiva en pacientes adultos y clínicamente estables con fibrilación auricular (FA) paroxística o persistente. Por su perfil de seguridad (ver secciones 4.3 y 4.4), dronedarona debe prescribirse sólo después de que otras opciones alternativas de tratamiento hayan sido consideradas.
+
+Fuente: [DRONEDARONA ARISTO 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84320/FT_84320.html), sección 4.1 Indicaciones terapéuticas; número de registro 84320; ficha técnica actualizada: 2025-10-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dronedarone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el prospecto)**: síndrome de QT largo (incluido el familiar), torsades de pointes, insuficiencia hepática, deficiencia de potasio, bloqueo auriculoventricular y síndrome del seno enfermo (incluida su forma familiar).
@@ -138,6 +150,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se listan 5 de las 9 autorizaciones vigentes (todas de principio activo único)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DRONEDARONA ARISTO 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [DRONEDARONA ARISTO 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84320/FT_84320.html) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB01182
 monitor_inn: "Propafenone"
 predicted_indications: ["manic bipolar affective disorder", "periodic paralysis with transient compartment-like syndrome", "Prinzmetal angina", "arrhythmogenic right ventricular cardiomyopathy", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Propafenona: nueva indicación predicha, Trastorno afectivo bipolar maníaco (manic bipolar affective disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 3)"
 ---
 
@@ -94,6 +94,18 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 Tres autorizaciones están vigentes y dos (las de Accord) figuran como canceladas.
 
+<!-- review:begin es-lsmpc-20261225-propafenona-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RYTMONORM 300 mg COMPRIMIDOS RECUBIERTOS (número de registro 55541), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento y prevención de la taquicardia paroxística supraventricular que incluye fibrilación auricular y flutter paroxístico y taquicardia paroxística por fenómenos de reentrada que afectan al nodo auriculo- ventricular o vías accesorias (síndrome de Wolff-Parkinson-White).Tratamiento y prevención de arritmias ventriculares que incluyen extrasístoles ventriculares sintomáticas y/o taquicardia ventricular no sostenida y sostenida.
+
+Fuente: [RYTMONORM 300 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55541/FT_55541.html), sección 4.1 Indicaciones terapéuticas; número de registro 55541; ficha técnica actualizada: 2019-03-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-propafenona-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -117,12 +129,13 @@ No existe ningún estudio que evalúe la propafenona como tratamiento de la man�
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: propafenone hydrochloride prescribing information, Northstar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: propafenone hydrochloride prescribing information, Northstar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RYTMONORM 300 mg COMPRIMIDOS RECUBIERTOS | Sección con fuente añadida | [RYTMONORM 300 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55541/FT_55541.html) |
 
 <!-- review:end log -->
 

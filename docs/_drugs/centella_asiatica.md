@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 163
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Centella Asiatica: nueva indicación predicha, Insomnio (nivel de evidencia L4). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "centella asiatica"
 predicted_indications: ["insomnia (disease)", "anxiety", "sleep disorder, initiating and maintaining sleep"]
@@ -89,6 +89,18 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-centella_asiatica-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BLASTOESTIMULINA 10 MG/G POMADA (número de registro 86442), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cicatrización de heridas, fisuras, úlceras, llagas, escaras y demás quiebras de la piel. También está indicada en la cicatrización de quemaduras leves y de heridas post-operatorias.
+
+Fuente: [BLASTOESTIMULINA 10 MG/G POMADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86442/FT_86442.html), sección 4.1 Indicaciones terapéuticas; número de registro 86442; ficha técnica actualizada: 2022-08-09; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-centella_asiatica-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. No se dispone de interacciones farmacológicas registradas para este fármaco en los datos compilados.
@@ -107,6 +119,19 @@ La predicción se sustenta únicamente en un estudio preclínico en pez cebra y 
 - Estudios preclínicos en mamíferos que confirmen el efecto sobre el sueño.
 - Evaluar la compatibilidad de las vías de administración: la mayoría de los productos autorizados son tópicos y solo uno es oral (cápsulas).
 - Ensayos clínicos controlados en humanos con insomnio, si los estudios preclínicos son favorables.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BLASTOESTIMULINA 10 MG/G POMADA | Sección con fuente añadida | [BLASTOESTIMULINA 10 MG/G POMADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86442/FT_86442.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

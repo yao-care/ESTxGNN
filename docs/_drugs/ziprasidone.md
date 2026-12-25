@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 866
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Ziprasidone"
 predicted_indications: ["trichotillomania", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "myopia X-linked", "retinal dystrophy with or without extraocular anomalies", "Tourette syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia 26, X-linked, female-limited", "syndromic myopia"]
 description: "Ziprasidone: nueva indicación predicha, Tricotilomanía (trichotillomania) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -88,6 +88,19 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ziprasidone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZIPRASIDONA CINFA 40 MG CAPSULAS DURAS EFG (número de registro 80959), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ziprasidona está indicada para el tratamiento de la esquizofrenia en adultos.
+> Ziprasidona está indicada para el tratamiento de episodios maníacos o mixtos de gravedad moderada asociados con trastorno bipolar en adultos y en niños y adolescentes de 10 a 17 años (no se ha establecido la prevención de episodios en trastorno bipolar – véase la sección 5.1).
+
+Fuente: [ZIPRASIDONA CINFA 40 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80959/FT_80959.html), sección 4.1 Indicaciones terapéuticas; número de registro 80959; ficha técnica actualizada: 2026-11-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ziprasidone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas / perfil de receptores**: la ziprasidona se une a los receptores 5-HT1A, 5-HT1B, 5-HT1D, 5-HT1E, 5-HT2A, 5-HT2C, 5-HT7, D2 y H1, y a los transportadores NET y SERT. No se dispone de interacciones con otros fármacos clasificadas por nivel de gravedad.
@@ -108,6 +121,18 @@ La predicción para tricotilomanía se basa solo en el puntaje del modelo (0,998
 - Datos detallados del mecanismo de acción y de su relevancia para conductas repetitivas
 - Revisión del prospecto de la AEMPS (advertencias y contraindicaciones), con especial atención al riesgo cardíaco (QTc)
 - Si hay señales favorables, un estudio piloto con seguimiento electrocardiográfico
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZIPRASIDONA CINFA 40 MG CAPSULAS DURAS EFG | Sección con fuente añadida | [ZIPRASIDONA CINFA 40 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80959/FT_80959.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

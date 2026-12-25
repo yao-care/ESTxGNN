@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00448
 monitor_inn: "Lansoprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Lansoprazol: nueva indicación predicha, Obstrucción duodenal (duodenal obstruction) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -87,6 +87,21 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-lansoprazol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ESTOMIL 15 mg CAPSULAS DURAS GASTRORRESISTENTES EFG (número de registro 62316), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento de la úlcera duodenal y gástrica.
+> - Tratamiento de la esofagitis por reflujo.
+> - Profilaxis de la esofagitis por reflujo.
+> - Erradicación de Helicobacter pylori (H. pylori), en combinación con los antibióticos apropiados para el tratamiento de úlceras asociadas a H. pylori.
+
+Fuente: [ESTOMIL 15 mg CAPSULAS DURAS GASTRORRESISTENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62316/FT_62316.html), sección 4.1 Indicaciones terapéuticas; número de registro 62316; ficha técnica actualizada: 2026-12-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lansoprazol-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -103,6 +118,19 @@ No hay ensayos clínicos ni literatura que estudien directamente la obstrucción
 - Una revisión de la literatura clínica que estudie lansoprazol, o los inhibidores de la bomba de protones, en obstrucción duodenal.
 - Definir en qué causas de obstrucción (por ejemplo, la secundaria a úlcera péptica) tendría sentido plantear un estudio.
 - Información de seguridad (advertencias, contraindicaciones e interacciones) extraída del prospecto de la AEMPS.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ESTOMIL 15 mg CAPSULAS DURAS GASTRORRESISTENTES EFG | Sección con fuente añadida | [ESTOMIL 15 mg CAPSULAS DURAS GASTRORRESISTENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62316/FT_62316.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

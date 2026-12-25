@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB08984
 monitor_inn: "Etofenamate"
 predicted_indications: ["ankylosing spondylitis", "rheumatoid vasculitis", "hypermobility of coccyx", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "pseudoachondroplasia", "myosclerosis", "polyarticular juvenile rheumatoid arthritis", "Kummell disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Etofenamato: nueva indicación predicha, Espondilitis anquilosante (ankylosing spondylitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 4)"
 ---
 
@@ -89,6 +89,18 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-etofenamato-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZENAVAN 50 MG/G GEL (número de registro 54646), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Zenavan está indicado en adultos y adolescentes mayores de 12 años, para el alivio local del dolor y de la inflamación leves y ocasionales producidos por: pequeñas contusiones, golpes, distensiones, tortícolis u otras contracturas, lumbalgias y esguinces leves producidos como consecuencia de una torcedura.
+
+Fuente: [ZENAVAN 50 MG/G GEL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/54646/FT_54646.html), sección 4.1 Indicaciones terapéuticas; número de registro 54646; ficha técnica actualizada: 2026-07-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-etofenamato-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -105,6 +117,19 @@ La predicción se apoya solo en el puntaje del modelo. No hay ensayos clínicos 
 - Datos sobre si la vía tópica puede alcanzar concentraciones útiles en las articulaciones axiales y sacroilíacas.
 - Datos detallados del mecanismo de acción.
 - Revisión del prospecto de la AEMPS para completar las advertencias, contraindicaciones e interacciones.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZENAVAN 50 MG/G GEL | Sección con fuente añadida | [ZENAVAN 50 MG/G GEL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/54646/FT_54646.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

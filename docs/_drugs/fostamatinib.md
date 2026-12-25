@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 361
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fostamatinib: nueva indicación predicha, Trombocitopenia autosómica con plaquetas normales (nivel de evidencia L5). Indicación original: Trombocitopenia por destrucción inmune"
 monitor_inn: "FOSTAMATINIB"
 predicted_indications: ["autosomal thrombocytopenia with normal platelets", "non-syndromic esophageal malformation"]
@@ -91,6 +91,18 @@ Las autorizaciones de la tabla son de Instituto Grifols S.A. y de principio acti
 
 <!-- review:end es-lic-20261201s-fostamatinib-1 -->
 
+<!-- review:begin es-lsmpc-20261225-fostamatinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TAVLESSE 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1191405001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> TAVLESSE está indicado para el tratamiento de la trombocitopenia inmunitaria (TPI) crónica en pacientes adultos que son resistentes a otros tratamientos (ver sección 5.1).
+
+Fuente: [TAVLESSE 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191405001/FT_1191405001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1191405001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fostamatinib-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total. Entre las principales:
@@ -123,6 +135,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tavalisse (fostamatinib) prescribing information, Rigel Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21149cc3-049b-43e2-b141-c9499160556c) |
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TAVLESSE 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [TAVLESSE 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191405001/FT_1191405001.html) |
 
 <!-- review:end log -->
 

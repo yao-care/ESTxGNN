@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 305
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ERTAPENEM"
 predicted_indications: ["bacterial arthritis"]
 description: "Ertapenem: nueva indicación predicha, Artritis bacteriana (bacterial arthritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 6; autorizadas no comercializadas: 1)"
@@ -121,6 +121,23 @@ Se muestran las 8 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-ertapenem-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ERTAPENEM QILU 1 G POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG (número de registro 89595), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento
+> Ertapenem Qilu está indicado en pacientes pediátricos (de 3 meses a 17 años de edad) y en adultos para el tratamiento de las siguientes infecciones cuando son causadas por bacterias sensibles o muy probablemente sensibles a ertapenem y cuando se requiere tratamiento parenteral (ver secciones 4.4 y 5.1):
+> - Infecciones intraabdominales
+> - Neumonía adquirida en la comunidad
+> - Infecciones ginecológicas agudas
+> - Infecciones de pie diabético que afectan a la piel y tejidos blandos (ver sección 4.4).
+
+Fuente: [ERTAPENEM QILU 1 G POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89595/FT_89595.html), sección 4.1 Indicaciones terapéuticas; número de registro 89595; ficha técnica actualizada: 2026-08-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ertapenem-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o enfermedades de precaución (según relaciones del grafo de conocimiento, no según el texto del prospecto):** epilepsia, enfermedad renal, piouréter, colitis por *Clostridium difficile* y enterocolitis necrosante perinatal.
@@ -158,6 +175,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 8 autorizaciones vigentes, todas de fármaco único" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Invanz (ertapenem sodium) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33f3b99b-fa82-42e0-26bf-f49891ae3d22) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ERTAPENEM QILU 1 G POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [ERTAPENEM QILU 1 G POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89595/FT_89595.html) |
 
 <!-- review:end log -->
 

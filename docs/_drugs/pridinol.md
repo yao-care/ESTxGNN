@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 661
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pridinol: nueva indicación predicha, Insomnio (nivel de evidencia L5). Indicación original: No disponible en los datos compilados"
 monitor_inn: "PRIDINOL"
 predicted_indications: ["insomnia (disease)"]
@@ -100,6 +100,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-pridinol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MYDITIN 3 MG COMPRIMIDOS EFG (número de registro 85256), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Espasmos musculares centrales y periféricos, dolor lumbar, tortícolis, dolor muscular generalizado en adultos.
+
+Fuente: [MYDITIN 3 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85256/FT_85256.html), sección 4.1 Indicaciones terapéuticas; número de registro 85256; ficha técnica actualizada: 2023-08-11; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pridinol-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -129,6 +141,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «no comercializado; solo canceladas» → consta en CIMA (MYDITIN) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MYDITIN 3 MG COMPRIMIDOS EFG | Sección con fuente añadida | [MYDITIN 3 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85256/FT_85256.html) |
 
 <!-- review:end log -->
 

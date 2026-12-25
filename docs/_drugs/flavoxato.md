@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB01148
 monitor_inn: "Flavoxate"
 predicted_indications: ["attention deficit hyperactivity disorder, inattentive type", "irritable bowel syndrome", "specific developmental disorder", "attention deficit-hyperactivity disorder", "cauda equina syndrome", "obsolete neurogenic bladder (disease)", "gastroduodenitis", "peptic ulcer disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Flavoxato: nueva indicación predicha, Trastorno por déficit de atención e hiperactividad, tipo inatento (attention deficit hyperactivity disorder, inattentive type) (nivel de evidencia L5)."
 ---
 
@@ -94,6 +94,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-flavoxato-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de URONID 200 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA (número de registro 53032), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Uronid está indicado para el tratamiento del alivio de los síntomas del tracto urinario, tales como: disuria, incontinencia de urgencia, nocturia, dolor suprapúbico vesical, frecuencia e incontinencia, que pueden presentarse en diferentes enfermedades urológicas.
+
+Fuente: [URONID 200 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/53032/FT_53032.html), sección 4.1 Indicaciones terapéuticas; número de registro 53032; ficha técnica actualizada: 2019-02-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-flavoxato-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -117,11 +129,12 @@ No existe ningún ensayo clínico ni publicación que estudie esta enfermedad co
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: flavoxate hydrochloride prescribing information, PuraCap Laboratories LLC dba Blu Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6a06eda-2480-4c0d-8d1e-9e3e89d3ee88) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de URONID 200 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA | Sección con fuente añadida | [URONID 200 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/53032/FT_53032.html) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00811
 monitor_inn: "Ribavirin"
 predicted_indications: ["chronic hepatitis B virus infection", "early-onset familial noncirrhotic portal hypertension", "hepatoportal sclerosis", "primitive portal vein thrombosis", "hepatopulmonary syndrome", "hepatic porphyria", "IgG4-related pachymeningitis", "IgG4-related mediastinitis", "IgG4-related mesenteritis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ribavirina: nueva indicación predicha, Infección crónica por el virus de la hepatitis B (chronic hepatitis B virus infection) (nivel de evidencia L2)."
 ---
 
@@ -120,6 +120,18 @@ Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ribavirina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RIBAVIRINA NORMON 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 73658), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ribavirina NORMON está indicado para el tratamiento de la infección por el virus de la hepatitis C crónica (VHC) en adultos, niños a partir de 3 años de edad y adolescentes y sólo debe ser utilizado como parte de un régimen combinado con interferón alfa-2b. No debe utilizarse ribavirina NORMON en monoterapia.
+
+Fuente: [RIBAVIRINA NORMON 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/73658/FT_73658.html), sección 4.1 Indicaciones terapéuticas; número de registro 73658; ficha técnica actualizada: 2024-05-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ribavirina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -141,11 +153,12 @@ Hay ensayos que prueban la ribavirina junto a interferón en hepatitis B crónic
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ribavirin prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=35f99f76-f2ef-4a81-91ff-285419664be3) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RIBAVIRINA NORMON 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [RIBAVIRINA NORMON 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/73658/FT_73658.html) |
 
 <!-- review:end log -->
 

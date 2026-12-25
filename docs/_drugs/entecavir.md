@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 292
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ENTECAVIR"
 predicted_indications: ["chronic hepatitis C virus infection", "HIV infectious disease", "hepatitis C virus infection", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hepatitis, viral, animal", "hepatitis E virus infection", "hepatitis A virus infection"]
 description: "Entecavir: nueva indicación predicha, Infección crónica por el virus de la hepatitis C (chronic hepatitis C virus infection) (nivel de evidencia L4). Indicación original: No consta en los datos local…"
@@ -120,6 +120,20 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-entecavir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ENTECAVIR TEVA 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULAS EFG (número de registro 82119), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Entecavir Teva está indicado para el tratamiento de la infección crónica por el virus de la hepatitis B (VHB) (ver sección 5.1) en adultos con:
+> - enfermedad hepática compensada y evidencia de replicación viral activa, niveles de alanina aminotransferasa (ALT) sérica persistentemente elevados y pruebas histológicas de inflamación activa y/o fibrosis.
+> - enfermedad hepática descompensada (ver sección 4.4)
+
+Fuente: [ENTECAVIR TEVA 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82119/FT_82119.html), sección 4.1 Indicaciones terapéuticas; número de registro 82119; ficha técnica actualizada: 2026-10-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-entecavir-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o condiciones de riesgo (según el grafo de conocimiento, no el prospecto):** insuficiencia renal, hígado graso, esteatohepatitis no alcohólica y acidosis láctica.
@@ -158,6 +172,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Entecavir tiene 20 autorizaciones vigentes (todas de medicamentos con un solo principio activo, ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ENTECAVIR TEVA 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULAS EFG | Sección con fuente añadida | [ENTECAVIR TEVA 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82119/FT_82119.html) |
 
 <!-- review:end log -->
 

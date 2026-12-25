@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 211
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "Cyclophosphamide"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
 description: "Cyclophosphamide: nueva indicación predicha, Anomalías vertebrales con disfunción endocrina y de células T variable (vertebral anomalies and variable endocrine and T-cell dysfunction) (nivel de evidencia L5)."
@@ -91,6 +91,25 @@ Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-cyclophosphamide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CICLOFOSFAMIDA DR. REDDYS 500 MG/ML CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION (número de registro 86548), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> La ciclofosfamida se utiliza en regímenes de quimioterapia sola o combinada, dependiendo de la indicación.
+> Ciclofosfamida Dr. Reddys está indicado en el tratamiento de:
+> - Leucemia linfocítica crónica (LLC)
+> - Leucemia linfocítica aguda (LLA)
+> - A modo de acondicionamiento para un trasplante de médula ósea, en el tratamiento de la leucemia linfocítica aguda, la leucemia mielógena crónica y la leucemia mielógena aguda en combinación con la irradiación de todo el cuerpo o el busulfano.
+> - Enfermedad de Hodgkin, linfoma no Hodgkin y mieloma múltiple.
+> - Carcinoma metastásico de ovario y de mama
+> - Tratamiento adyuvante del carcinoma de mama
+
+Fuente: [CICLOFOSFAMIDA DR. REDDYS 500 MG/ML CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86548/FT_86548.html), sección 4.1 Indicaciones terapéuticas; número de registro 86548; ficha técnica actualizada: 2026-12-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cyclophosphamide-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -132,11 +151,12 @@ La predicción no cuenta con ensayos clínicos ni literatura que estudien esta e
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Frindovyx (cyclophosphamide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ad8ea65-4c98-487a-9c8d-df778765ec5e) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CICLOFOSFAMIDA DR. REDDYS 500 MG/ML CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION | Sección con fuente añadida | [CICLOFOSFAMIDA DR. REDDYS 500 MG/ML CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86548/FT_86548.html) |
 
 <!-- review:end log -->
 

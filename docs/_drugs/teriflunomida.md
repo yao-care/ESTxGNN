@@ -4,7 +4,7 @@ title: Teriflunomida
 parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 1033
 drugbank_id: DB08880
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Teriflunomida: usos conocidos y estado de mercado en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 indication_count: 0
@@ -69,11 +69,35 @@ La teriflunomida figura como comercializada en España, con autorizaciones vigen
 
 La lista disponible es parcial.
 
+<!-- review:begin es-lsmpc-20261225-teriflunomida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TERIFLUNOMIDA SANDOZ 14 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 88466), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Teriflunomida está indicado para el tratamiento de pacientes adultos y pacientes pediátricos de 10 años de edad y mayores con esclerosis múltiple (EM) remitente recurrente (ver sección 5.1 para información de interés sobre la población en la que la eficacia se ha establecida).
+
+Fuente: [TERIFLUNOMIDA SANDOZ 14 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88466/FT_88466.html), sección 4.1 Indicaciones terapéuticas; número de registro 88466; ficha técnica actualizada: 2026-11-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-teriflunomida-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
 
 Los datos recopilados no incluyen las advertencias ni las contraindicaciones del prospecto. La búsqueda de interacciones farmacológicas no devolvió resultados, lo que no permite concluir que no existan.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TERIFLUNOMIDA SANDOZ 14 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [TERIFLUNOMIDA SANDOZ 14 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88466/FT_88466.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

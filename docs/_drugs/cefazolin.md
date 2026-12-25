@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Cefazolin"
 predicted_indications: ["infectious otitis media", "bronchitis", "middle ear disease", "chronic otitis media", "suppurative otitis media", "otosalpingitis", "non-suppurative otitis media", "allergic otitis media"]
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 description: "Cefazolin: nueva indicación predicha, Otitis media infecciosa (infectious otitis media) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 14 (comercializadas: 12; autorizadas no comercializadas: 1)"
 ---
 
@@ -96,6 +96,19 @@ Se muestran 10 de 14 autorizaciones con este principio activo en los datos de CI
 
 Cefazolina está comercializada en España con autorizaciones vigentes de medicamentos de un solo principio activo (todas en polvo para solución inyectable, con o sin disolvente, y para perfusión). El texto de indicación aprobada no figura en los datos locales.
 
+<!-- review:begin es-lsmpc-20261225-cefazolin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEFAZOLINA QILU 2 G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG (número de registro 83506), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cefazolina está indicado como antibacteriano en el tratamiento de las siguientes infecciones en adultos y niños de más de un mes de edad (ver secciones 4.2 y 4.4), provocadas por microorganismos sensibles a la cefazolina (ver sección 5.1).
+> - Infecciones de la piel y tejidos blandos
+
+Fuente: [CEFAZOLINA QILU 2 G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83506/FT_83506.html), sección 4.1 Indicaciones terapéuticas; número de registro 83506; ficha técnica actualizada: 2026-07-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cefazolin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (nivel moderado): kanamicina, neomicina, estreptomicina y ácido picosulfúrico. Se registran además otras interacciones de nivel no clasificado, por ejemplo con anfotericina B, ácido acetilsalicílico, amoxicilina, metformina y morfina.
@@ -119,11 +132,12 @@ La predicción tiene un puntaje alto (0,9944), pero no hay ensayos clínicos ni 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEFAZOLINA QILU 2 G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG | Sección con fuente añadida | [CEFAZOLINA QILU 2 G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83506/FT_83506.html) |
 
 <!-- review:end log -->
 

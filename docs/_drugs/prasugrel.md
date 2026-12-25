@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 655
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Prasugrel: nueva indicación predicha, Hipertensión pulmonar (nivel de evidencia L5). Indicación original: Síndrome coronario agudo"
 monitor_inn: "PRASUGREL"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "migraine with brainstem aura", "kyphoscoliotic heart disease", "rheumatoid arthritis", "homozygous familial hypercholesterolemia", "hypoalphalipoproteinemia", "brachydactyly-syndactyly syndrome", "leprosy"]
@@ -96,6 +96,19 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-prasugrel-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRASUGREL TEVA-RATIOPHARM 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 82929), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Prasugrel Teva-ratiopharm, coadministrado con ácido acetilsalicílico (AAS), está indicado para la prevención de eventos aterotrombóticos en pacientes adultos con síndrome coronario agudo (p.ej. angina inestable, infarto de miocardio sin elevación del segmento ST \[AI/IMSEST\] o infarto de miocardio con elevación del segmento ST \[IMEST\]) sometidos a intervención coronaria percutánea (ICP) primaria o aplazada.
+> Para más información ver sección 5.1.
+
+Fuente: [PRASUGREL TEVA-RATIOPHARM 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82929/FT_82929.html), sección 4.1 Indicaciones terapéuticas; número de registro 82929; ficha técnica actualizada: 2026-10-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-prasugrel-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones sugeridas por el grafo de conocimiento** (no proceden del prospecto): insuficiencia hepática, trastornos hipotensivos, enfermedades de la coagulación, ictus y trastornos cerebrovasculares, infarto cerebral, ataque isquémico transitorio, insuficiencia vertebrobasilar, hemorragia intracraneal, púrpura trombocitopénica y lesiones o traumatismos.
@@ -128,6 +141,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes, todas de medicamentos de un solo principio activo (comprimidos recubiertos con película, 5 mg y 10 mg)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRASUGREL TEVA-RATIOPHARM 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [PRASUGREL TEVA-RATIOPHARM 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82929/FT_82929.html) |
 
 <!-- review:end log -->
 

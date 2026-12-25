@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 209
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Cyanocobalamin"
 predicted_indications: ["biotin metabolic disease"]
 description: "Cyanocobalamin: nueva indicación predicha, Enfermedad metabólica de la biotina (biotin metabolic disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 4; autorizadas no comercializadas: 1)"
@@ -96,6 +96,19 @@ Entre las autorizaciones figura Vitamina B12 Ankermann 1.000 microgramos comprim
 
 <!-- review:end es-lic-20261105-cyanocobalamin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-cyanocobalamin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OPTOVITE B12 1.000 MICROGRAMOS SOLUCIÓN INYECTABLE (número de registro 48877), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de los estados de deficiencia de vitamina B12 en adultos.
+> La deficiencia de vitamina B12 puede ser debida a la dieta (como personas vegetarianas estrictas), inducida por fármacos o en síndromes de malabsorción de cianocobalamina (como en esprúe y enfermedad de Crohn).
+
+Fuente: [OPTOVITE B12 1.000 MICROGRAMOS SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/48877/FT_48877.html), sección 4.1 Indicaciones terapéuticas; número de registro 48877; ficha técnica actualizada: 2026-11-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cyanocobalamin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones potenciales. Las diez primeras de la lista consultada son de nivel **menor** e incluyen antagonistas H2 e inhibidores de la bomba de protones (famotidina, ranitidina, cimetidina, nizatidina, omeprazol, esomeprazol, lansoprazol, dexlansoprazol, pantoprazol, rabeprazol), además del cloruro de potasio. También figuran interacciones de nivel no clasificado con glimepirida, mesalazina, doxiciclina, acarbosa, morfina, metformina, sucralfato y rosiglitazona.
@@ -125,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: «Se muestran 5 de las 6…»; «La sexta es» → «Entre las autorizaciones figura» | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: cyanocobalamin prescribing information, SOLA Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e559c6c8-2973-77fb-e053-2995a90af43d) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OPTOVITE B12 1.000 MICROGRAMOS SOLUCIÓN INYECTABLE | Sección con fuente añadida | [OPTOVITE B12 1.000 MICROGRAMOS SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/48877/FT_48877.html) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "METOPROLOL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease", "trichotillomania"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Metoprolol: nueva indicación predicha, Malignant hypertensive renal disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 3)"
 ---
 
@@ -118,6 +118,19 @@ Entre las autorizaciones figura una revocada (81030, Metoprolol Krka Retard 95 m
 
 <!-- review:end es-lic-20261124b-metoprolol-1 -->
 
+<!-- review:begin es-lsmpc-20261225-metoprolol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BELOKEN 1 mg/ml SOLUCION INYECTABLE (número de registro 56989), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Arritmias cardíacas, especialmente taquicardia supraventricular.
+> Infarto de miocardio confirmado o sospechado.
+
+Fuente: [BELOKEN 1 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56989/FT_56989.html), sección 4.1 Indicaciones terapéuticas; número de registro 56989; ficha técnica actualizada: 2026-11-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-metoprolol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones registradas en el grafo de conocimiento** (no provienen del texto del prospecto): trastorno de ansiedad, pancreatitis, enfermedad hepática, lupus eritematoso sistémico, psoriasis, diabetes mellitus, cetoacidosis diabética, gota, hipotensión, miastenia gravis, feocromocitoma y encefalopatía hepática, entre otras.
@@ -149,6 +162,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Toprol Xl (metoprolol succinate) prescribing information, Melinta Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=496ddfaa-7c9c-4888-b747-a210249b367a) |
 | 2026-11-24 | Eliminado: «no mostrada para respetar el límite de cinco filas» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BELOKEN 1 mg/ml SOLUCION INYECTABLE | Sección con fuente añadida | [BELOKEN 1 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56989/FT_56989.html) |
 
 <!-- review:end log -->
 

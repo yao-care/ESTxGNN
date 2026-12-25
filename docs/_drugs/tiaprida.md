@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB13025
 monitor_inn: "Tiapride"
 predicted_indications: ["migraine disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Tiaprida: nueva indicación predicha, Trastorno de migraña (migraine disorder) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)"
 ---
 
@@ -109,6 +109,20 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-tiaprida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TIAPRIZAL 100 mg COMPRIMIDOS (número de registro 54279), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tiaprizal está indicado:
+> - para el tratamiento a corto plazo de estados de agitación y agresividad en pacientes alcohólicos.
+> - para el tratamiento en los casos graves de Corea de Huntington.
+
+Fuente: [TIAPRIZAL 100 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/54279/FT_54279.html), sección 4.1 Indicaciones terapéuticas; número de registro 54279; ficha técnica actualizada: 2024-01-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tiaprida-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -128,6 +142,19 @@ Las publicaciones sugieren un posible beneficio de tiaprida en migraña y cefale
 - Revisar a fondo el ECA piloto de 2022 (tiaprida frente a topiramato), incluidos sus resultados completos y su perfil de seguridad.
 - Valorar un ensayo controlado de mayor tamaño, con criterios diagnósticos modernos de migraña.
 - Evaluar el perfil de seguridad para uso crónico profiláctico, ya que se trata de un antagonista dopaminérgico.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TIAPRIZAL 100 mg COMPRIMIDOS | Sección con fuente añadida | [TIAPRIZAL 100 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/54279/FT_54279.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

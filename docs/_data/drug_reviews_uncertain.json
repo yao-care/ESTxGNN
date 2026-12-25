@@ -2177,6 +2177,1464 @@
     "ChEMBL drug mechanism"
    ],
    "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vinpocetine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL71752 has no mechanism entry"
+  },
+  {
+   "file": "acetic_acid.md",
+   "drug": "acetic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 12467",
+    "número de registro (CIMA): 56618"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "acetohydroxamic_acid.md",
+   "drug": "acetohydroxamic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 56203",
+    "número de registro (CIMA): 56204"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "alanine.md",
+   "drug": "alanine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 52469"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "amiloride.md",
+   "drug": "amiloride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 53265",
+    "número de registro (CIMA): 55423",
+    "número de registro (CIMA): 57632",
+    "número de registro (CIMA): 86330"
+   ],
+   "reason": "ninguno de los 4 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "amylmetacresol.md",
+   "drug": "amylmetacresol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 483218-7-10",
+    "número de registro (CIMA): 483218710IP",
+    "número de registro (CIMA): 56417",
+    "número de registro (CIMA): 56418",
+    "número de registro (CIMA): 61935",
+    "número de registro (CIMA): 63896",
+    "número de registro (CIMA): 76813",
+    "número de registro (CIMA): 76814",
+    "número de registro (CIMA): 76949",
+    "número de registro (CIMA): 76950",
+    "número de registro (CIMA): 76952",
+    "número de registro (CIMA): 78850",
+    "número de registro (CIMA): 78851",
+    "número de registro (CIMA): 78858",
+    "número de registro (CIMA): 80162",
+    "número de registro (CIMA): 80163",
+    "número de registro (CIMA): 85434",
+    "número de registro (CIMA): 9500006",
+    "número de registro (CIMA): BE207462",
+    "número de registro (CIMA): PL 00063-0397"
+   ],
+   "reason": "ninguno de los 20 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "antazoline.md",
+   "drug": "antazoline",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 19763",
+    "número de registro (CIMA): 81752"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "artemether.md",
+   "drug": "artemether",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 63764"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "articaine.md",
+   "drug": "articaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 55033",
+    "número de registro (CIMA): 55034",
+    "número de registro (CIMA): 59941",
+    "número de registro (CIMA): 59942",
+    "número de registro (CIMA): 61194",
+    "número de registro (CIMA): 61195",
+    "número de registro (CIMA): 61479",
+    "número de registro (CIMA): 61480",
+    "número de registro (CIMA): 68103",
+    "número de registro (CIMA): 68104",
+    "número de registro (CIMA): 89153",
+    "número de registro (CIMA): 89154"
+   ],
+   "reason": "ninguno de los 12 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "aspartic_acid.md",
+   "drug": "aspartic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 48924"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "avibactam.md",
+   "drug": "avibactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1161109001",
+    "número de registro (CIMA): 1161109001IP",
+    "número de registro (CIMA): 1241808001"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "bacitracin.md",
+   "drug": "bacitracin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 25490",
+    "número de registro (CIMA): 39071",
+    "número de registro (CIMA): 45656"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "bendroflumethiazide.md",
+   "drug": "bendroflumethiazide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 56535"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "bictegravir.md",
+   "drug": "bictegravir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1181289001",
+    "número de registro (CIMA): 181289001IP",
+    "número de registro (CIMA): 181289001IP1"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "brompheniramine.md",
+   "drug": "brompheniramine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 33844",
+    "número de registro (CIMA): 60577",
+    "número de registro (CIMA): 79577"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "capreomycin.md",
+   "drug": "capreomycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 45261"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "ceftolozane.md",
+   "drug": "ceftolozane",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1151032001"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "chlordiazepoxide.md",
+   "drug": "chlordiazepoxide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 37620 → https://cima.aemps.es/cima/dochtml/ft/37620/FT_37620.html (la sección no está en la ficha técnica de CIMA)",
+    "número de registro (CIMA): 37794 → https://cima.aemps.es/cima/dochtml/ft/37794/FT_37794.html (la sección no está en la ficha técnica de CIMA)",
+    "número de registro (CIMA): 37809 → https://cima.aemps.es/cima/dochtml/ft/37809/FT_37809.html (la sección no está en la ficha técnica de CIMA)"
+   ],
+   "reason": "las fichas técnicas encontradas no tienen una sección 4.1 Indicaciones terapéuticas utilizable"
+  },
+  {
+   "file": "cilastatin.md",
+   "drug": "cilastatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1191420001",
+    "número de registro (CIMA): 71285",
+    "número de registro (CIMA): 72637",
+    "número de registro (CIMA): 82045",
+    "número de registro (CIMA): 82046",
+    "número de registro (CIMA): 84189",
+    "número de registro (CIMA): 89645",
+    "número de registro (CIMA): 90726",
+    "número de registro (CIMA): 90727"
+   ],
+   "reason": "ninguno de los 9 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "cinchocaine.md",
+   "drug": "cinchocaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 86172"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "citric_acid.md",
+   "drug": "citric_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 038254013",
+    "número de registro (CIMA): 3400938416459",
+    "número de registro (CIMA): 3400938416459IP",
+    "número de registro (CIMA): 3400938416459IP1",
+    "número de registro (CIMA): 3400938416459IP2",
+    "número de registro (CIMA): 43081",
+    "número de registro (CIMA): 49187",
+    "número de registro (CIMA): 50733172",
+    "número de registro (CIMA): 5073317IP",
+    "número de registro (CIMA): 5073317IP1",
+    "número de registro (CIMA): 55299",
+    "número de registro (CIMA): 57192",
+    "número de registro (CIMA): 5861646",
+    "número de registro (CIMA): 58835",
+    "número de registro (CIMA): 69539",
+    "número de registro (CIMA): 72279",
+    "número de registro (CIMA): 88845",
+    "número de registro (CIMA): PL 12695-0007IP"
+   ],
+   "reason": "ninguno de los 18 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "clavulanic_acid.md",
+   "drug": "clavulanic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 59515",
+    "número de registro (CIMA): 64008",
+    "número de registro (CIMA): 64418",
+    "número de registro (CIMA): 64425",
+    "número de registro (CIMA): 64712",
+    "número de registro (CIMA): 64898",
+    "número de registro (CIMA): 65136",
+    "número de registro (CIMA): 66565",
+    "número de registro (CIMA): 67171",
+    "número de registro (CIMA): 68003",
+    "número de registro (CIMA): 70189",
+    "número de registro (CIMA): 80066",
+    "número de registro (CIMA): 83523",
+    "número de registro (CIMA): 83994",
+    "número de registro (CIMA): 84183",
+    "número de registro (CIMA): 84184",
+    "número de registro (CIMA): 84356",
+    "número de registro (CIMA): 85181",
+    "número de registro (CIMA): 87835",
+    "número de registro (CIMA): 89514"
+   ],
+   "reason": "ninguno de los 20 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "clioquinol.md",
+   "drug": "clioquinol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 51784",
+    "número de registro (CIMA): 52444",
+    "número de registro (CIMA): 54860"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "clofazimina.md",
+   "drug": "clofazimina",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 48886"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "clofazimine.md",
+   "drug": "clofazimine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 48886"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "dapsona.md",
+   "drug": "dapsona",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 15201"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "dapsone.md",
+   "drug": "dapsone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 15201"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "deanol.md",
+   "drug": "deanol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 49691",
+    "número de registro (CIMA): 54990"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "dronabinol.md",
+   "drug": "dronabinol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 72544"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "elbasvir.md",
+   "drug": "elbasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1161119001",
+    "número de registro (CIMA): 1161119001IP"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "elvitegravir.md",
+   "drug": "elvitegravir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 113830001",
+    "número de registro (CIMA): 113830001IP",
+    "número de registro (CIMA): 1151061001",
+    "número de registro (CIMA): 1151061001IP",
+    "número de registro (CIMA): 1151061001IP1"
+   ],
+   "reason": "ninguno de los 5 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "ergocalciferol.md",
+   "drug": "ergocalciferol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 61020",
+    "número de registro (CIMA): 61021"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "ethinylestradiol.md",
+   "drug": "ethinylestradiol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 00-2881",
+    "número de registro (CIMA): 00000235",
+    "número de registro (CIMA): 00053-0064",
+    "número de registro (CIMA): 02-8016-8",
+    "número de registro (CIMA): 02223001",
+    "número de registro (CIMA): 02223001IP",
+    "número de registro (CIMA): 02223001IP1",
+    "número de registro (CIMA): 02223001IP2",
+    "número de registro (CIMA): 02223001IP3",
+    "número de registro (CIMA): 02223001IP4",
+    "número de registro (CIMA): 02223002",
+    "número de registro (CIMA): 02223002IP",
+    "número de registro (CIMA): 02223002IP1",
+    "número de registro (CIMA): 02223002IP2",
+    "número de registro (CIMA): 02223002IP3",
+    "número de registro (CIMA): 02223002IP4",
+    "número de registro (CIMA): 02223003",
+    "número de registro (CIMA): 027358011",
+    "número de registro (CIMA): 05-3805",
+    "número de registro (CIMA): 12-49-1"
+   ],
+   "reason": "ninguno de los 239 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "fluocinolone_acetonide.md",
+   "drug": "fluocinolone_acetonide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 64658"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "flupentixol.md",
+   "drug": "flupentixol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 50102"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "fluphenazine.md",
+   "drug": "fluphenazine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 52602"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "framycetin.md",
+   "drug": "framycetin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 42725",
+    "número de registro (CIMA): 49840",
+    "número de registro (CIMA): 55286"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "gadodiamida.md",
+   "drug": "gadodiamida",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 60331",
+    "número de registro (CIMA): 62699"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "gimeracil.md",
+   "drug": "gimeracil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 111669001",
+    "número de registro (CIMA): 111669002",
+    "número de registro (CIMA): 111669003",
+    "número de registro (CIMA): 111669004"
+   ],
+   "reason": "ninguno de los 4 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "glecaprevir.md",
+   "drug": "glecaprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1171213001",
+    "número de registro (CIMA): 1171213001IP",
+    "número de registro (CIMA): 1171213002"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "glutamic_acid.md",
+   "drug": "glutamic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 52469"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "grazoprevir.md",
+   "drug": "grazoprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1161119001",
+    "número de registro (CIMA): 1161119001IP"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "hesperidin.md",
+   "drug": "hesperidin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1-20685",
+    "número de registro (CIMA): 1-20685IP",
+    "número de registro (CIMA): 4691-2004",
+    "número de registro (CIMA): 4691-2004IP",
+    "número de registro (CIMA): 4691-2004IP1",
+    "número de registro (CIMA): 4691-2004IP2",
+    "número de registro (CIMA): 4691-2004IP3",
+    "número de registro (CIMA): 59080",
+    "número de registro (CIMA): 59471",
+    "número de registro (CIMA): 8539291C"
+   ],
+   "reason": "ninguno de los 10 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "hexetidine.md",
+   "drug": "hexetidine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 56385"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "idoxuridina.md",
+   "drug": "idoxuridina",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 51201",
+    "número de registro (CIMA): 51202",
+    "número de registro (CIMA): 58135"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "idoxuridine.md",
+   "drug": "idoxuridine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 51201",
+    "número de registro (CIMA): 51202",
+    "número de registro (CIMA): 58135"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "imipenem.md",
+   "drug": "imipenem",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1191420001",
+    "número de registro (CIMA): 71285",
+    "número de registro (CIMA): 72637",
+    "número de registro (CIMA): 82045",
+    "número de registro (CIMA): 82046",
+    "número de registro (CIMA): 84189",
+    "número de registro (CIMA): 89645",
+    "número de registro (CIMA): 90726",
+    "número de registro (CIMA): 90727"
+   ],
+   "reason": "ninguno de los 9 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "indinavir.md",
+   "drug": "indinavir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 96024003",
+    "número de registro (CIMA): 96024005",
+    "número de registro (CIMA): 96024009"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "lactic_acid.md",
+   "drug": "lactic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 08690",
+    "número de registro (CIMA): 55796",
+    "número de registro (CIMA): 57626"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "ledipasvir.md",
+   "drug": "ledipasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 114958001"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "liothyronine.md",
+   "drug": "liothyronine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 45503"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "lomustina.md",
+   "drug": "lomustina",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 58474"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "lomustine.md",
+   "drug": "lomustine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 58474"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "lopinavir.md",
+   "drug": "lopinavir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 01172003",
+    "número de registro (CIMA): 01172005",
+    "número de registro (CIMA): 01172006",
+    "número de registro (CIMA): 01172008",
+    "número de registro (CIMA): 1151067001",
+    "número de registro (CIMA): 1151067006",
+    "número de registro (CIMA): 80104"
+   ],
+   "reason": "ninguno de los 7 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "lumacaftor.md",
+   "drug": "lumacaftor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1151059001",
+    "número de registro (CIMA): 1151059005",
+    "número de registro (CIMA): 1151059006",
+    "número de registro (CIMA): 1151059007",
+    "número de registro (CIMA): 1151059008"
+   ],
+   "reason": "ninguno de los 5 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "medazepam.md",
+   "drug": "medazepam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 48887",
+    "número de registro (CIMA): 48888"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "midecamycin.md",
+   "drug": "midecamycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 57810",
+    "número de registro (CIMA): 61271",
+    "número de registro (CIMA): 64153"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "miglitol.md",
+   "drug": "miglitol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 62701",
+    "número de registro (CIMA): 62702"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "naftidrofuryl.md",
+   "drug": "naftidrofuryl",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 54807"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "naphazoline.md",
+   "drug": "naphazoline",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 19763",
+    "número de registro (CIMA): 21032",
+    "número de registro (CIMA): 22414",
+    "número de registro (CIMA): 42972",
+    "número de registro (CIMA): 46527",
+    "número de registro (CIMA): 56489",
+    "número de registro (CIMA): 81752"
+   ],
+   "reason": "ninguno de los 7 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "necitumumab.md",
+   "drug": "necitumumab",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1151084001"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "netarsudil.md",
+   "drug": "netarsudil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1201502001",
+    "número de registro (CIMA): 1201502001IP",
+    "número de registro (CIMA): 1201502001IP1"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "nicergolina.md",
+   "drug": "nicergolina",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 53366"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "norelgestromin.md",
+   "drug": "norelgestromin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 02223001",
+    "número de registro (CIMA): 02223001IP",
+    "número de registro (CIMA): 02223001IP1",
+    "número de registro (CIMA): 02223001IP2",
+    "número de registro (CIMA): 02223001IP3",
+    "número de registro (CIMA): 02223001IP4",
+    "número de registro (CIMA): 02223002",
+    "número de registro (CIMA): 02223002IP",
+    "número de registro (CIMA): 02223002IP1",
+    "número de registro (CIMA): 02223002IP2",
+    "número de registro (CIMA): 02223002IP3",
+    "número de registro (CIMA): 02223002IP4",
+    "número de registro (CIMA): 02223003"
+   ],
+   "reason": "ninguno de los 13 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "norgestimate.md",
+   "drug": "norgestimate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 83379",
+    "número de registro (CIMA): 84027",
+    "número de registro (CIMA): BE141215"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "oteracil.md",
+   "drug": "oteracil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 111669001",
+    "número de registro (CIMA): 111669002",
+    "número de registro (CIMA): 111669003",
+    "número de registro (CIMA): 111669004"
+   ],
+   "reason": "ninguno de los 4 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "oxiconazole.md",
+   "drug": "oxiconazole",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 59854 → https://cima.aemps.es/cima/dochtml/ft/59854/FT_59854.html (sección vacía en CIMA)"
+   ],
+   "reason": "las fichas técnicas encontradas no tienen una sección 4.1 Indicaciones terapéuticas utilizable"
+  },
+  {
+   "file": "phenazopyridine.md",
+   "drug": "phenazopyridine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 34653",
+    "número de registro (CIMA): 938033"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "phenylbutazone.md",
+   "drug": "phenylbutazone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 47135",
+    "número de registro (CIMA): 49472"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "pibrentasvir.md",
+   "drug": "pibrentasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1171213001",
+    "número de registro (CIMA): 1171213001IP",
+    "número de registro (CIMA): 1171213002"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "pipemidic_acid.md",
+   "drug": "pipemidic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 55224"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "piperacillin.md",
+   "drug": "piperacillin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 67902",
+    "número de registro (CIMA): 67903",
+    "número de registro (CIMA): 68206",
+    "número de registro (CIMA): 71286",
+    "número de registro (CIMA): 71287",
+    "número de registro (CIMA): 71600",
+    "número de registro (CIMA): 71601",
+    "número de registro (CIMA): 71824",
+    "número de registro (CIMA): 71826",
+    "número de registro (CIMA): 78656",
+    "número de registro (CIMA): 78660",
+    "número de registro (CIMA): 86581",
+    "número de registro (CIMA): 86582",
+    "número de registro (CIMA): 88715",
+    "número de registro (CIMA): 88716",
+    "número de registro (CIMA): 88988",
+    "número de registro (CIMA): 88989",
+    "número de registro (CIMA): 89485",
+    "número de registro (CIMA): 89486",
+    "número de registro (CIMA): 89690"
+   ],
+   "reason": "ninguno de los 20 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "primidone.md",
+   "drug": "primidone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 18498 → https://cima.aemps.es/cima/dochtml/ft/18498/FT_18498.html (la sección no está en la ficha técnica de CIMA)"
+   ],
+   "reason": "las fichas técnicas encontradas no tienen una sección 4.1 Indicaciones terapéuticas utilizable"
+  },
+  {
+   "file": "relebactam.md",
+   "drug": "relebactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1191420001"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "resorcinol.md",
+   "drug": "resorcinol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 45563"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "sacubitril.md",
+   "drug": "sacubitril",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1151058001",
+    "número de registro (CIMA): 151058001IP1",
+    "número de registro (CIMA): 151058003IP",
+    "número de registro (CIMA): 151058003IP1",
+    "número de registro (CIMA): 151058003IP3",
+    "número de registro (CIMA): 151058006IP1",
+    "número de registro (CIMA): 161103001IP",
+    "número de registro (CIMA): 161103006IP",
+    "número de registro (CIMA): 90633",
+    "número de registro (CIMA): 90635",
+    "número de registro (CIMA): 90718",
+    "número de registro (CIMA): 90777",
+    "número de registro (CIMA): 90818",
+    "número de registro (CIMA): 90822",
+    "número de registro (CIMA): 90857",
+    "número de registro (CIMA): 90865",
+    "número de registro (CIMA): 90866",
+    "número de registro (CIMA): 90931",
+    "número de registro (CIMA): 91062",
+    "número de registro (CIMA): 91116"
+   ],
+   "reason": "ninguno de los 20 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "salicylamide.md",
+   "drug": "salicylamide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 47802"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "saquinavir.md",
+   "drug": "saquinavir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 96026002"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "selinexor.md",
+   "drug": "selinexor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1211537001 → https://cima.aemps.es/cima/dochtml/ft/1211537001/FT_1211537001.html (la sección no está en la ficha técnica de CIMA)"
+   ],
+   "reason": "las fichas técnicas encontradas no tienen una sección 4.1 Indicaciones terapéuticas utilizable"
+  },
+  {
+   "file": "sulbactam.md",
+   "drug": "sulbactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 88957"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "sulfamethoxazole.md",
+   "drug": "sulfamethoxazole",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 45611",
+    "número de registro (CIMA): 48669",
+    "número de registro (CIMA): 48670",
+    "número de registro (CIMA): 48671",
+    "número de registro (CIMA): 49391",
+    "número de registro (CIMA): 54920",
+    "número de registro (CIMA): 58501"
+   ],
+   "reason": "ninguno de los 7 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "sulfanilamida.md",
+   "drug": "sulfanilamida",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 35027"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "sulfanilamide.md",
+   "drug": "sulfanilamide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 35027"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "tazobactam.md",
+   "drug": "tazobactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1151032001",
+    "número de registro (CIMA): 67902",
+    "número de registro (CIMA): 67903",
+    "número de registro (CIMA): 68206",
+    "número de registro (CIMA): 71286",
+    "número de registro (CIMA): 71287",
+    "número de registro (CIMA): 71600",
+    "número de registro (CIMA): 71601",
+    "número de registro (CIMA): 71824",
+    "número de registro (CIMA): 71826",
+    "número de registro (CIMA): 78656",
+    "número de registro (CIMA): 86581",
+    "número de registro (CIMA): 86582",
+    "número de registro (CIMA): 88715",
+    "número de registro (CIMA): 88716",
+    "número de registro (CIMA): 88988",
+    "número de registro (CIMA): 88989",
+    "número de registro (CIMA): 89485",
+    "número de registro (CIMA): 89486",
+    "número de registro (CIMA): 89690"
+   ],
+   "reason": "ninguno de los 20 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "telavancin.md",
+   "drug": "telavancin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 111705001",
+    "número de registro (CIMA): 111705002"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "tetracycline.md",
+   "drug": "tetracycline",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 25697",
+    "número de registro (CIMA): 75095"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "thiocolchicoside.md",
+   "drug": "thiocolchicoside",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 46534"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "tinidazol.md",
+   "drug": "tinidazol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 52568"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "tinidazole.md",
+   "drug": "tinidazole",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 52568"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "tipiracil.md",
+   "drug": "tipiracil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1161096001",
+    "número de registro (CIMA): 1161096001IP",
+    "número de registro (CIMA): 1161096003",
+    "número de registro (CIMA): 1161096003IP",
+    "número de registro (CIMA): 1161096004",
+    "número de registro (CIMA): 1161096006",
+    "número de registro (CIMA): 91317",
+    "número de registro (CIMA): 91318"
+   ],
+   "reason": "ninguno de los 8 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "triamterene.md",
+   "drug": "triamterene",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 53542"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "trimebutina.md",
+   "drug": "trimebutina",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 49925",
+    "número de registro (CIMA): 49927"
+   ],
+   "reason": "ninguno de los 2 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "triprolidine.md",
+   "drug": "triprolidine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 38249",
+    "número de registro (CIMA): 52677",
+    "número de registro (CIMA): 72689"
+   ],
+   "reason": "ninguno de los 3 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "velpatasvir.md",
+   "drug": "velpatasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1161116001",
+    "número de registro (CIMA): 1161116001IP",
+    "número de registro (CIMA): 1161116001IP1",
+    "número de registro (CIMA): 1161116003",
+    "número de registro (CIMA): 1161116004",
+    "número de registro (CIMA): 1171223001"
+   ],
+   "reason": "ninguno de los 6 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "vilanterol.md",
+   "drug": "vilanterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 113886002",
+    "número de registro (CIMA): 113886005",
+    "número de registro (CIMA): 113898002",
+    "número de registro (CIMA): 114898002IP",
+    "número de registro (CIMA): 114898002IP1",
+    "número de registro (CIMA): 114898002IP2",
+    "número de registro (CIMA): 114898002IP3",
+    "número de registro (CIMA): 114898002IP4",
+    "número de registro (CIMA): 114898002IP5",
+    "número de registro (CIMA): 114899002",
+    "número de registro (CIMA): 114929002",
+    "número de registro (CIMA): 114929002IP",
+    "número de registro (CIMA): 114929002IP1",
+    "número de registro (CIMA): 114929005",
+    "número de registro (CIMA): 117123602",
+    "número de registro (CIMA): 1171237002",
+    "número de registro (CIMA): 1191378002",
+    "número de registro (CIMA): 13886002IP",
+    "número de registro (CIMA): 13886002IP1",
+    "número de registro (CIMA): 13886002IP2"
+   ],
+   "reason": "ninguno de los 20 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "vinburnina.md",
+   "drug": "vinburnina",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 56110"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "vincamine.md",
+   "drug": "vincamine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 54852"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
+  },
+  {
+   "file": "voxilaprevir.md",
+   "drug": "voxilaprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No se ha encontrado la sección 4.1 de una ficha técnica española para esta página",
+   "searched": [
+    "número de registro (CIMA): 1171223001"
+   ],
+   "reason": "ninguno de los 1 números de registro de CIMA de este medicamento corresponde a un producto con un solo principio activo y ficha técnica seccionada (no se usan las asociaciones)"
   }
  ]
 }

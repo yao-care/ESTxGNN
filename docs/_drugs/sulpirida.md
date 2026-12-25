@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00391
 monitor_inn: "Sulpiride"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "myopia 26, X-linked, female-limited", "syndromic myopia", "atypical glycine encephalopathy"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Sulpirida: nueva indicación predicha, distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies) (nivel de evidencia L5)."
 ---
 
@@ -89,6 +89,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-sulpirida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DOGMATIL FUERTE 200 mg COMPRIMIDOS (número de registro 48558), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento de los trastornos depresivos con síntomas psicóticos en combinación con antidepresivos, cuando el tratamiento solo con antidepresivos haya sido ineficaz, y para el tratamiento de otras formas graves de depresión resistentes a los antidepresivos.
+> - Tratamiento del vértigo en los casos en los que no haya respuesta al tratamiento habitual antivertiginoso.
+
+Fuente: [DOGMATIL FUERTE 200 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/48558/FT_48558.html), sección 4.1 Indicaciones terapéuticas; número de registro 48558; ficha técnica actualizada: 2025-09-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sulpirida-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -105,6 +118,19 @@ La predicción se apoya solo en un puntaje computacional y en dos estudios precl
 - Estudios preclínicos específicos con sulpirida en modelos de distrofia retiniana
 - Información de seguridad del prospecto de AEMPS (advertencias y contraindicaciones)
 - Evaluación de la tolerabilidad en un tratamiento crónico (por ejemplo, efectos extrapiramidales e hiperprolactinemia)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DOGMATIL FUERTE 200 mg COMPRIMIDOS | Sección con fuente añadida | [DOGMATIL FUERTE 200 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/48558/FT_48558.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

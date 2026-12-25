@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 794
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tildrakizumab: nueva indicación predicha, Retinopatía diabética no proliferativa grave (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (el texto de indicación de l…"
 monitor_inn: "TILDRAKIZUMAB"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy", "diabetic cataract", "drug-induced osteoporosis"]
@@ -101,6 +101,18 @@ Titular: Almirall S.A. Las autorizaciones de la tabla son de monofármaco.
 
 <!-- review:end es-lic-20261201s-tildrakizumab-1 -->
 
+<!-- review:begin es-lsmpc-20261225-tildrakizumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ILUMETRI 100 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA (número de registro 1181323001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ilumetri está indicado para el tratamiento de la psoriasis en placas de moderada a grave en adultos que son candidatos a tratamiento sistémico.
+
+Fuente: [ILUMETRI 100 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181323001/FT_1181323001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1181323001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tildrakizumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 78 interacciones en total; a continuación se listan algunas de las principales (de la muestra disponible):
@@ -136,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ilumya (tildrakizumab-asmn) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6a322bb-51b9-4f0e-8642-62a9682ffcde) |
 | 2026-12-01 | «las cuatro vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ILUMETRI 100 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA | Sección con fuente añadida | [ILUMETRI 100 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181323001/FT_1181323001.html) |
 
 <!-- review:end log -->
 

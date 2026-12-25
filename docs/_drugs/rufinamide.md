@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 717
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Rufinamide"
 predicted_indications: ["perioral myoclonia with absences"]
 description: "Rufinamide: nueva indicación predicha, Perioral myoclonia with absences (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 4)"
@@ -98,6 +98,18 @@ Las autorizaciones de la tabla son de monocomponente y del titular Eisai GmbH.
 
 <!-- review:end es-lic-20261201s-rufinamide-1 -->
 
+<!-- review:begin es-lsmpc-20261225-rufinamide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de INOVELON 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 06378001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Inovelon está indicado como terapia coadyuvante en el tratamiento de las crisis asociadas al síndrome de Lennox‑Gastaut en pacientes de 1 año de edad o mayores.
+
+Fuente: [INOVELON 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/06378001/FT_06378001.html), sección 4.1 Indicaciones terapéuticas; número de registro 06378001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-rufinamide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del texto del prospecto): insuficiencia hepática, enfermedad hepática, enfermedad de la vesícula biliar, leucopenia, trastorno de ansiedad, trastorno neurótico y trastorno distímico.
@@ -131,6 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Banzel (rufinamide) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a3fa925-1abd-458a-bd57-4ae780a1ef2d) |
 | 2026-12-01 | «las cuatro vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de INOVELON 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [INOVELON 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/06378001/FT_06378001.html) |
 
 <!-- review:end log -->
 

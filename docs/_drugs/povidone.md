@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 652
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Povidone: nueva indicación predicha, Eritrodermia ictiosiforme congénita (nivel de evidencia L5). Indicación original: Síndrome del ojo seco / xeroftalmia"
 monitor_inn: "povidone"
 predicted_indications: ["congenital ichthyosiform erythroderma"]
@@ -88,6 +88,18 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 La indicación original (síndrome del ojo seco / xeroftalmia) no proviene del texto de las autorizaciones; procede del modelo TxGNN (deep learning) y puede reflejar similitudes que el modelo aprendió entre enfermedades relacionadas, no evidencia biológica.
 
+<!-- review:begin es-lsmpc-20261225-povidone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OCULOTECT 50 mg/ml COLIRIO EN SOLUCION EN ENVASE UNIDOSIS (número de registro 61983), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento sintomático de la sequedad ocular.
+
+Fuente: [OCULOTECT 50 mg/ml COLIRIO EN SOLUCION EN ENVASE UNIDOSIS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61983/FT_61983.html), sección 4.1 Indicaciones terapéuticas; número de registro 61983; ficha técnica actualizada: 2021-02-24; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-povidone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proceden del prospecto):** epilepsia, enfermedad hepática, enfermedad de la vesícula biliar, insuficiencia respiratoria, disociación auriculoventricular, bloqueo auriculoventricular y bloqueo cardíaco. Estas asociaciones deben interpretarse con cautela, ya que no están verificadas con el texto oficial de la ficha técnica.
@@ -108,6 +120,19 @@ La predicción se basa únicamente en el modelo (nivel L5), sin ensayos clínico
 - Estudios preclínicos o revisión de la literatura que sustenten un posible efecto en trastornos de la queratinización
 - Evaluación de la compatibilidad de vía de administración y formulación (el producto actual es oftálmico)
 - Confirmación de las contraindicaciones señaladas por el grafo de conocimiento frente a fuentes oficiales
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OCULOTECT 50 mg/ml COLIRIO EN SOLUCION EN ENVASE UNIDOSIS | Sección con fuente añadida | [OCULOTECT 50 mg/ml COLIRIO EN SOLUCION EN ENVASE UNIDOSIS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61983/FT_61983.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

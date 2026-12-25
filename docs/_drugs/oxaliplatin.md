@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 594
 evidence_level: L2
 indication_count: 4
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 monitor_inn: "oxaliplatin"
 predicted_indications: ["malignant pleural mesothelioma", "malignant epithelioid mesothelioma", "sarcomatoid mesothelioma", "malignant visceral pleura tumor"]
 description: "Oxaliplatin: nueva indicación predicha, Mesotelioma pleural maligno (malignant pleural mesothelioma) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 13 (comercializadas: 6; autorizadas no comercializadas: 1)"
@@ -111,6 +111,20 @@ Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-oxaliplatin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OXALIPLATINO TEVA 5 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG (número de registro 69288), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Oxaliplatino en combinación con 5-fluorouracilo (5-FU) y ácido folínico (AF) está indicado para:
+> - Tratamiento adyuvante del cáncer de colon estadio III (estadio C de Dukes) tras resección completa del tumor primario.
+> - Tratamiento del cáncer colorrectal metastásico.
+
+Fuente: [OXALIPLATINO TEVA 5 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69288/FT_69288.html), sección 4.1 Indicaciones terapéuticas; número de registro 69288; ficha técnica actualizada: 2026-09-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-oxaliplatin-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -154,6 +168,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 13 autorizaciones vigentes en total (todas de monofármaco); aquí se muestran las 5 principales" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OXALIPLATINO TEVA 5 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [OXALIPLATINO TEVA 5 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69288/FT_69288.html) |
 
 <!-- review:end log -->
 

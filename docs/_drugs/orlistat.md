@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 592
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ORLISTAT"
 predicted_indications: ["hypervitaminosis"]
 description: "Orlistat: nueva indicación predicha, Hipervitaminosis (hypervitaminosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -99,6 +99,19 @@ Entre las autorizaciones figuran Beacita, Orlidunn, Normostat, Linestat, Orlilos
 
 <!-- review:end es-lic-20261124b-orlistat-1 -->
 
+<!-- review:begin es-lsmpc-20261225-orlistat-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ORLISTAT TEVA 120 MG CAPSULAS DURAS (número de registro 81233), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Orlistat Teva está indicado junto con una dieta hipocalórica moderada para el tratamiento de pacientes obesos con un índice de masa corporal (IMC) mayor o igual a 30 kg/m2, o pacientes con sobrepeso (IMC = 28 kg/m2) con factores de riesgo asociados.
+> El tratamiento con orlistat se debe interrumpir después de 12 semanas si los pacientes no han perdido al menos el 5% del peso corporal determinado al inicio del tratamiento.
+
+Fuente: [ORLISTAT TEVA 120 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81233/FT_81233.html), sección 4.1 Indicaciones terapéuticas; número de registro 81233; ficha técnica actualizada: 2026-11-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-orlistat-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): insuficiencia hepática, hiperoxaluria primaria, anorexia nerviosa, bulimia nerviosa, trastornos por déficit vitamínico, colestasis (incluidas la colestasis intrahepática recurrente benigna y la familiar) y lesión hepática inducida por fármacos.
@@ -131,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se identificaron 20 autorizaciones vigentes, todas de monofármaco y ninguna cancelada" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | «Entre las demás» → «Entre las autorizaciones»; Orlistat Aristo revocada | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ORLISTAT TEVA 120 MG CAPSULAS DURAS | Sección con fuente añadida | [ORLISTAT TEVA 120 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81233/FT_81233.html) |
 
 <!-- review:end log -->
 

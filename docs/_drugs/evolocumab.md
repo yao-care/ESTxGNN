@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 322
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Evolocumab: nueva indicación predicha, Forma sintomática de hemofilia en mujeres portadoras (nivel de evidencia L5). Indicación original: Hipercolesterolemia familiar homocigota"
 monitor_inn: "EVOLOCUMAB"
 predicted_indications: ["symptomatic form of hemophilia in female carriers", "familial apolipoprotein C-II deficiency", "thrombocytopenic purpura", "factor XI deficiency", "hemophilia A with vascular abnormality", "disease of catalytic activity"]
@@ -91,6 +91,21 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 Titular: Amgen Europe B.V.
 
+<!-- review:begin es-lsmpc-20261225-evolocumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de REPATHA 140 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA (número de registro 1151016002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipercolesterolemia y dislipidemia mixta
+> Repatha está indicado en adultos con hipercolesterolemia primaria (familiar heterocigótica y no familiar) o dislipidemia mixta, y en pacientes pediátricos a partir de 10 años con hipercolesterolemia familiar heterocigótica, como complemento a la dieta:
+> - en combinación con una estatina o con una estatina y otros tratamientos hipolipemiantes en pacientes que no consiguen alcanzar los niveles objetivo de C‑LDL con la dosis máxima tolerada de estatina, o bien
+> - solo o en combinación con otros tratamientos hipolipemiantes en pacientes intolerantes a las estatinas o en los que las estatinas están contraindicadas.
+
+Fuente: [REPATHA 140 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151016002/FT_1151016002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1151016002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-evolocumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: la consulta se completó y devolvió un único registro, que corresponde a la interacción farmacológica con la diana (PCSK9), no a una interacción con otro medicamento. No se identificaron interacciones con otros fármacos.
@@ -119,6 +134,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «las tres vigentes» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de REPATHA 140 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA | Sección con fuente añadida | [REPATHA 140 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151016002/FT_1151016002.html) |
 
 <!-- review:end log -->
 

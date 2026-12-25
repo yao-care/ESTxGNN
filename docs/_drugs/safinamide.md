@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 721
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Safinamide"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration"]
 description: "Safinamide: nueva indicación predicha, Encefalitis subaguda de Rasmussen (Rasmussen subacute encephalitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -99,6 +99,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-safinamide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SAFINAMIDA VIVANTA 50 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG (número de registro 90441), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Safinamida está indicada para el tratamiento de pacientes adultos con enfermedad de Parkinson (EP) idiopática como tratamiento complementario a una dosis estable de levodopa (L-dopa) sola o en combinación con otros medicamentos antiparkinsonianos, en pacientes en fase media o avanzada con fluctuaciones.
+
+Fuente: [SAFINAMIDA VIVANTA 50 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90441/FT_90441.html), sección 4.1 Indicaciones terapéuticas; número de registro 90441; ficha técnica actualizada: 2025-07-08; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-safinamide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: la consulta se completó y registró una única entrada, que corresponde a la diana farmacológica del fármaco (MAO-B, gen *MAOB*), no a una interacción con otro medicamento. No se identificaron interacciones con otros fármacos con nivel de gravedad asignado.
@@ -128,6 +140,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «5 de las 20 autorizaciones vigentes» eliminado (lista parcial; se conserva el resto) | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SAFINAMIDA VIVANTA 50 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | Sección con fuente añadida | [SAFINAMIDA VIVANTA 50 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90441/FT_90441.html) |
 
 <!-- review:end log -->
 

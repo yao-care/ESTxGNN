@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 418
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "insulin degludec"
 predicted_indications: ["autoimmune oophoritis", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome"]
 description: "Insulin Degludec: nueva indicación predicha, Autoimmune oophoritis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 3; autorizadas no comercializadas: 5)"
@@ -134,6 +134,18 @@ Las autorizaciones de la tabla son del titular Novo Nordisk A/S; XULTOPHY 100 U/
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-insulin_degludec-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRESIBA 100 UNIDADES/ML PENFILL SOLUCION INYECTABLE EN CARTUCHO (número de registro 1120807007), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de diabetes mellitus en adultos, adolescentes y niños a partir de 1 año.
+
+Fuente: [TRESIBA 100 UNIDADES/ML PENFILL SOLUCION INYECTABLE EN CARTUCHO — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1120807007/FT_1120807007.html), sección 4.1 Indicaciones terapéuticas; número de registro 1120807007; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-insulin_degludec-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: se identificaron 351 posibles interacciones. Entre las más relevantes (nivel moderado) figuran:
@@ -172,6 +184,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
 | 2026-12-01 | «todas monocomponente» → XULTOPHY y RYZODEG son combinaciones; «las dos restantes» (fuera de la tabla anterior) eliminado | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRESIBA 100 UNIDADES/ML PENFILL SOLUCION INYECTABLE EN CARTUCHO | Sección con fuente añadida | [TRESIBA 100 UNIDADES/ML PENFILL SOLUCION INYECTABLE EN CARTUCHO — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1120807007/FT_1120807007.html) |
 
 <!-- review:end log -->
 

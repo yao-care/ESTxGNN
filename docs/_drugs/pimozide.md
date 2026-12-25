@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 638
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Pimozide"
 predicted_indications: ["trichotillomania", "manic bipolar affective disorder", "insomnia (disease)", "major affective disorder", "attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "Malan overgrowth syndrome", "attention deficit hyperactivity disorder, inattentive type", "agoraphobia", "benign paroxysmal torticollis of infancy"]
 description: "Pimozide: nueva indicación predicha, Tricotilomanía (trichotillomania) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -104,6 +104,20 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-pimozide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ORAP FUERTE 4 mg COMPRIMIDOS (número de registro 49504), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Orap/Orap Fuerte está indicado en el tratamiento de:
+> - psicosis agudas y crónicas
+> - trastornos de ansiedad (Ver sección 4.2)
+
+Fuente: [ORAP FUERTE 4 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49504/FT_49504.html), sección 4.1 Indicaciones terapéuticas; número de registro 49504; ficha técnica actualizada: 2026-10-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pimozide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el prospecto)**: síndrome de QT largo (incluido el familiar), torsades de pointes, parada cardíaca súbita, enfermedad del sistema de conducción cardíaco, epilepsia, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, deficiencia de potasio, hiperplasia benigna de próstata, glaucoma, síndrome neuroléptico maligno, carcinoma de mama femenino, enfermedad de Alzheimer, y trastornos hematológicos como neutropenia, agranulocitosis, leucopenia y diversas neutropenias congénitas.
@@ -127,6 +141,19 @@ La evidencia es de nivel L3: un único informe clínico pequeño de 1992 y revis
 - Realizar una revisión sistemática de la evidencia en tricotilomanía frente a tratamientos de primera línea (terapia cognitivo-conductual, N-acetilcisteína, ISRS)
 - Diseñar, si se continúa, un estudio piloto controlado con monitorización de ECG, electrolitos y hemograma
 - Evaluar el riesgo de interacciones que prolonguen el QT (p. ej., con inhibidores del CYP3A4 o del CYP2D6)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ORAP FUERTE 4 mg COMPRIMIDOS | Sección con fuente añadida | [ORAP FUERTE 4 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49504/FT_49504.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

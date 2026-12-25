@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 634
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Phenytoin"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia", "beta-ketothiolase deficiency"]
 description: "Phenytoin: nueva indicación predicha, Neoplasia del nervio trigémino (trigeminal nerve neoplasm) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 4)"
@@ -110,6 +110,20 @@ Todas son de principio activo único; 65340 y 65303 (Fenitoína Accord 50 mg/ml 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-phenytoin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FENITOINA ALTAN 50 MG/ ML SOLUCION INYECTABLE (número de registro 65372), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento del status epilepticus de tipo tónico-clónico.
+> - Crisis tónico-clónicas generalizadas y crisis parciales simples o complejas.
+> - Tratamiento y prevención de las convulsiones en neurocirugía.
+
+Fuente: [FENITOINA ALTAN 50 MG/ ML SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65372/FT_65372.html), sección 4.1 Indicaciones terapéuticas; número de registro 65372; ficha técnica actualizada: 2026-08-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-phenytoin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones / enfermedades de precaución (según el grafo de conocimiento, no el prospecto)**:
@@ -149,6 +163,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «Hay una sexta autorización (65303…), revocada» → 65303 incluida en la frase sobre las revocadas | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=363cd347-d25e-42b9-9ce7-30642f3cb353) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FENITOINA ALTAN 50 MG/ ML SOLUCION INYECTABLE | Sección con fuente añadida | [FENITOINA ALTAN 50 MG/ ML SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65372/FT_65372.html) |
 
 <!-- review:end log -->
 

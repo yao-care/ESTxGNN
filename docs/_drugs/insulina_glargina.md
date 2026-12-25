@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00047
 monitor_inn: "Insulin glargine"
 predicted_indications: ["autoimmune oophoritis", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Insulina Glargina: nueva indicación predicha, Ooforitis autoinmune (autoimmune oophoritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 9; autorizadas no comercializadas: 6)"
 ---
 
@@ -93,6 +93,18 @@ Se muestran 10 de 16 autorizaciones con este principio activo en los datos de CI
 
 La insulina glargina cuenta con autorizaciones vigentes en España, y el estado de mercado global es **comercializado**. Las presentaciones incluyen solución inyectable en vial, cartucho y pluma precargada, bajo marcas como Lantus, Toujeo, Semglee, Abasaglar y Ondibta. Los datos locales no recogen el texto de indicación aprobada.
 
+<!-- review:begin es-lsmpc-20261225-insulina_glargina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LANTUS 100 UNIDADES/ML SOLUCION INYECTABLE EN UN CARTUCHO (número de registro 00134006), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de diabetes mellitus en adultos, adolescentes y niños a partir de los 2 años.
+
+Fuente: [LANTUS 100 UNIDADES/ML SOLUCION INYECTABLE EN UN CARTUCHO — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/00134006/FT_00134006.html), sección 4.1 Indicaciones terapéuticas; número de registro 00134006; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-insulina_glargina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. Los datos compilados no incluyen advertencias, contraindicaciones ni interacciones farmacológicas verificadas.
@@ -109,6 +121,19 @@ No existen ensayos clínicos ni literatura que estudien la ooforitis autoinmune 
 - Estudios preclínicos o series de casos que evalúen directamente la ooforitis autoinmune
 - Revisión de las advertencias y contraindicaciones del prospecto de la AEMPS
 - Evaluación de la compatibilidad de vía de administración y de la relevancia clínica antes de considerar cualquier estudio
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LANTUS 100 UNIDADES/ML SOLUCION INYECTABLE EN UN CARTUCHO | Sección con fuente añadida | [LANTUS 100 UNIDADES/ML SOLUCION INYECTABLE EN UN CARTUCHO — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/00134006/FT_00134006.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

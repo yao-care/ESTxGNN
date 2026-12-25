@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB00296
 monitor_inn: "Ropivacaine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis", "dysthymic disorder"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Ropivacaína: nueva indicación predicha, Trastorno de migraña (migraine disorder) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -99,6 +99,21 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ropivacaína-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ROPIVACAINA ALTAN 2 mg/ml SOLUCION PARA PERFUSION EFG (número de registro 75693), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ropivacaína Altan 2 mg/ml está indicada en tratamiento del dolor agudo en adultos y adolescentes mayores de 12 años de edad en:
+> - Perfusión epidural continua o administración en bolo intermitente durante el postoperatorio o en dolor de parto.
+> - Bloqueos periféricos.
+> - Bloqueo nervioso periférico continuo mediante perfusión continua o inyecciones intermitentes en bolo, por ejemplo, tratamiento del dolor post-quirúrgico.
+
+Fuente: [ROPIVACAINA ALTAN 2 mg/ml SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/75693/FT_75693.html), sección 4.1 Indicaciones terapéuticas; número de registro 75693; ficha técnica actualizada: 2026-12-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ropivacaína-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -121,11 +136,12 @@ Existen ensayos y estudios observacionales que abordan directamente la migraña 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Naropin (ropivacaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb6583ff-cde4-4280-aa5b-0bea2b844792) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ROPIVACAINA ALTAN 2 mg/ml SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [ROPIVACAINA ALTAN 2 mg/ml SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/75693/FT_75693.html) |
 
 <!-- review:end log -->
 

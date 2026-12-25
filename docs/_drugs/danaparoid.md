@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 218
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Danaparoid: nueva indicación predicha, Trombastenia de Glanzmann (nivel de evidencia L5). Indicación original: No disponible en la autorización (el texto de indicación está vacío)"
 monitor_inn: "danaparoid"
 predicted_indications: ["Glanzmann thrombasthenia", "primary release disorder of platelets", "pseudo-von Willebrand disease", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "Scott syndrome"]
@@ -99,6 +99,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-danaparoid-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRALEUSIN 750 U ANTI-XA/0,6 ML SOLUCION INYECTABLE Y PARA PERFUSION (número de registro 86436), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Prevención de la trombosis venosa profunda (TVP) en aquellos casos en los que no deba administrarse heparina, incluidos los pacientes con trombocitopenia inducida por heparina (TIH).
+> Tratamiento de trastornos tromboembólicos en pacientes que precisan anticoagulación parenteral urgente por la aparición o antecedentes de TIH.
+
+Fuente: [TRALEUSIN 750 U ANTI-XA/0,6 ML SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86436/FT_86436.html), sección 4.1 Indicaciones terapéuticas; número de registro 86436; ficha técnica actualizada: 2022-04-19; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-danaparoid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 139 interacciones registradas. Entre las de nivel **Mayor** figuran:
@@ -142,6 +155,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «comercializado en España» → consta en CIMA (TRALEUSIN) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRALEUSIN 750 U ANTI-XA/0,6 ML SOLUCION INYECTABLE Y PARA PERFUSION | Sección con fuente añadida | [TRALEUSIN 750 U ANTI-XA/0,6 ML SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86436/FT_86436.html) |
 
 <!-- review:end log -->
 

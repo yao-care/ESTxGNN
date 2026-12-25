@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB01394
 monitor_inn: "Colchicine"
 predicted_indications: ["Plasmodium falciparum malaria", "dermatofibrosarcoma protuberans"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Colchicina: nueva indicación predicha, Malaria por Plasmodium falciparum (Plasmodium falciparum malaria) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 3; autorizadas no comercializadas: 4)"
 ---
 
@@ -91,6 +91,19 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-colchicina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COLCHICINA SEID 0,5 MG COMPRIMIDOS (número de registro 78947), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Adultos
+> Tratamiento de ataques agudos de gota y de la gota crónica, profilaxis de ataques agudos por inicio del tratamiento con movilizadores del ácido úrico, y enfermedad periódica (fiebre mediterránea familiar).
+
+Fuente: [COLCHICINA SEID 0,5 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78947/FT_78947.html), sección 4.1 Indicaciones terapéuticas; número de registro 78947; ficha técnica actualizada: 2026-04-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-colchicina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -107,6 +120,19 @@ La predicción se basa únicamente en el modelo (nivel de evidencia L5), sin ens
 - Estudios preclínicos in vitro de actividad antiplasmodial de la colchicina
 - Revisión de advertencias y contraindicaciones del prospecto de la AEMPS
 - Evaluación de la relación beneficio-riesgo frente a los tratamientos antipalúdicos estándar
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COLCHICINA SEID 0,5 MG COMPRIMIDOS | Sección con fuente añadida | [COLCHICINA SEID 0,5 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78947/FT_78947.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

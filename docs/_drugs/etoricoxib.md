@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 319
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Etoricoxib: nueva indicación predicha, Migraña (trastorno migrañoso) (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "ETORICOXIB"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "ulerythema ophryogenesis", "pulmonary hypertension", "benign prostatic hyperplasia (disease)", "kyphoscoliotic heart disease", "headache disorder", "trigeminal autonomic cephalalgia"]
@@ -112,6 +112,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-etoricoxib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ETORICOXIB KRKA 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 81709), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Etoricoxib Krka está indicado en adultos y adolescentes de 16 años de edad y mayores para el alivio sintomático de la artrosis, la artritis reumatoide (AR), la espondilitis anquilosante y el dolor y signos de inflamación asociados a la artritis gotosa aguda.
+> Etoricoxib Krka está indicado en adultos y adolescentes de 16 años de edad y mayores para el tratamiento a corto plazo del dolor moderado asociado a cirugía dental.
+
+Fuente: [ETORICOXIB KRKA 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81709/FT_81709.html), sección 4.1 Indicaciones terapéuticas; número de registro 81709; ficha técnica actualizada: 2026-05-14; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-etoricoxib-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: la consulta de interacciones se completó y solo devolvió la relación farmacológica con su diana, COX-2 (PTGS2), sin interacciones medicamentosas clínicas con nivel de gravedad asignado.
@@ -148,6 +161,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de principio activo único, comprimidos recubiertos con película)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL416146 (etoricoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416146) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ETORICOXIB KRKA 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [ETORICOXIB KRKA 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81709/FT_81709.html) |
 
 <!-- review:end log -->
 

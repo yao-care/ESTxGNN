@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 421
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "Insulin glulisine"
 predicted_indications: ["thiamine-responsive dysfunction syndrome", "opsismodysplasia", "focal stiff limb syndrome", "classic stiff person syndrome", "autoimmune oophoritis", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy"]
 description: "Insulin Glulisine: nueva indicación predicha, Thiamine-responsive dysfunction syndrome (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 3; autorizadas no comercializadas: 2)"
@@ -123,6 +123,18 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-insulin_glulisine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de APIDRA 100 UNIDADES/ML SOLUCION INYECTABLE EN CARTUCHO (número de registro 04285008), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de diabetes mellitus en adultos, adolescentes y niños a partir de los 6 años, cuando se precise tratamiento con insulina.
+
+Fuente: [APIDRA 100 UNIDADES/ML SOLUCION INYECTABLE EN CARTUCHO — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/04285008/FT_04285008.html), sección 4.1 Indicaciones terapéuticas; número de registro 04285008; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-insulin_glulisine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total; las principales, de nivel moderado, incluyen:
@@ -169,6 +181,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Las cinco autorizaciones están vigentes, son de monofármaco y pertenecen a Sanofi-Aventis Deutschland GmbH" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de APIDRA 100 UNIDADES/ML SOLUCION INYECTABLE EN CARTUCHO | Sección con fuente añadida | [APIDRA 100 UNIDADES/ML SOLUCION INYECTABLE EN CARTUCHO — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/04285008/FT_04285008.html) |
 
 <!-- review:end log -->
 

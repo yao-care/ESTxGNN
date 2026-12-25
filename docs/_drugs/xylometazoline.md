@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 862
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "xylometazoline"
 predicted_indications: ["nasal cavity disease"]
 description: "Xylometazoline: nueva indicación predicha, Enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 9 (comercializadas: 6)"
@@ -102,6 +102,19 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-xylometazoline-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RHINOVÍN KIDS 0,5 MG/ML GOTAS NASALES EN SOLUCIÓN (número de registro 37037), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Rhinovín Kids 0,5 mg/ml gotas nasales en solución: Alivio local temporal de la congestión nasal en niños de 6 a 12 años.
+> Rhinovín 1 mg/ml Solución para pulverización nasal : Alivio local temporal de la congestión nasal en adultos y adolescentes a partir de 12 años.
+
+Fuente: [RHINOVÍN KIDS 0,5 MG/ML GOTAS NASALES EN SOLUCIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/37037/FT_37037.html), sección 4.1 Indicaciones terapéuticas; número de registro 37037; ficha técnica actualizada: 2025-08-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-xylometazoline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): trastorno hipertensivo e hipertensión, diabetes mellitus, cetoacidosis diabética, enfermedad cardíaca y cardiovascular, hipertiroidismo, enfermedad de Graves y tirotoxicosis.
@@ -135,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 9 autorizaciones vigentes en total (todas de fármaco único según el registro); aquí se listan las 5 principales" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RHINOVÍN KIDS 0,5 MG/ML GOTAS NASALES EN SOLUCIÓN | Sección con fuente añadida | [RHINOVÍN KIDS 0,5 MG/ML GOTAS NASALES EN SOLUCIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/37037/FT_37037.html) |
 
 <!-- review:end log -->
 

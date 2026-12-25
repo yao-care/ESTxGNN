@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00257
 monitor_inn: "Clotrimazole"
 predicted_indications: ["acne (disease)", "postmenopausal atrophic vaginitis"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Clotrimazol: nueva indicación predicha, Acné (acne (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -118,6 +118,18 @@ Se muestran las 20 autorizaciones con este principio activo recogidas en los dat
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-clotrimazol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GINE-CANESTEN 500 MG CAPSULA VAGINAL BLANDA (número de registro 78414), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de la candidiasis vulvovaginal no complicada (ver sección 4.4) Deben tenerse en cuenta las recomendaciones oficiales sobre el uso adecuado de agentes antifúngicos.
+
+Fuente: [GINE-CANESTEN 500 MG CAPSULA VAGINAL BLANDA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78414/FT_78414.html), sección 4.1 Indicaciones terapéuticas; número de registro 78414; ficha técnica actualizada: 2026-03-25; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-clotrimazol-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -142,12 +154,11 @@ La predicción del modelo es la única base actual. El único ensayo registrado 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: clotrimazole prescribing information, Padagis US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f57ef51-8202-4d0b-95a8-d2df468b8d9a) |
-| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: clotrimazole prescribing information, Padagis US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f57ef51-8202-4d0b-95a8-d2df468b8d9a) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GINE-CANESTEN 500 MG CAPSULA VAGINAL BLANDA | Sección con fuente añadida | [GINE-CANESTEN 500 MG CAPSULA VAGINAL BLANDA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78414/FT_78414.html) |
 
 <!-- review:end log -->
 

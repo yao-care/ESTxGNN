@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 591
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "oritavancin"
 predicted_indications: ["Bacteroidaceae infectious disease", "ophthalmic herpes zoster", "Mycoplasma pneumoniae pneumonia"]
 description: "Oritavancin: nueva indicación predicha, Enfermedad infecciosa por Bacteroidaceae (Bacteroidaceae infectious disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -97,6 +97,19 @@ Titular de las autorizaciones de la tabla: Menarini International Operations Lux
 
 <!-- review:end es-lic-20261201s-oritavancin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-oritavancin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TENKASI 400 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 115989001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tenkasi está indicado para el tratamiento de las infecciones bacterianas agudas de la piel y tejidos blandos de la piel (ABSSSI por sus siglas en inglés) en adultos y en pacientes pediátricos a partir de 3 meses de edad (ver secciones 4.2, 4.4 y 5.1).
+> Se deben tener en cuenta las recomendaciones oficiales sobre el uso adecuado de los agentes antibacterianos.
+
+Fuente: [TENKASI 400 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/115989001/FT_115989001.html), sección 4.1 Indicaciones terapéuticas; número de registro 115989001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-oritavancin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 38 interacciones en total; a continuación se resumen las principales de las 20 detalladas en los datos compilados:
@@ -130,6 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Orbactiv (oritavancin) prescribing information, Melinta Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff09a726-9f9b-4e30-b509-396781293220) |
 | 2026-12-01 | «ambas, vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TENKASI 400 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [TENKASI 400 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/115989001/FT_115989001.html) |
 
 <!-- review:end log -->
 

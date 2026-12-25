@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 836
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "USTEKINUMAB"
 predicted_indications: ["dermatitis", "neonatal dermatomyositis", "acne keloid", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy", "pityriasis lichenoides", "acute lichenoid pityriasis"]
 description: "Ustekinumab: nueva indicación predicha, Dermatitis (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
@@ -129,6 +129,19 @@ Corresponden al producto de referencia (Stelara) y a varios biosimilares.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-ustekinumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de STELARA 90 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA (número de registro 1080494007), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Psoriasis en placas
+> STELARA está indicado para el tratamiento de la psoriasis en placas, de moderada a grave, en los adultos que no responden, tienen contraindicado o no toleran otros tratamientos sistémicos, incluyendo ciclosporina, metotrexato (MTX) o PUVA (psoraleno y ultravioleta A) (ver sección 5.1).
+
+Fuente: [STELARA 90 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1080494007/FT_1080494007.html), sección 4.1 Indicaciones terapéuticas; número de registro 1080494007; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ustekinumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (100 interacciones registradas; se listan las principales):
@@ -163,6 +176,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de medicamento de un solo principio activo, ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de STELARA 90 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA | Sección con fuente añadida | [STELARA 90 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1080494007/FT_1080494007.html) |
 
 <!-- review:end log -->
 

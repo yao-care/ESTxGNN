@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 429
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Ipilimumab: nueva indicación predicha, Coroideremia (nivel de evidencia L5). Indicación original: Melanoma metastásico"
 monitor_inn: "IPILIMUMAB"
 predicted_indications: ["choroideremia"]
@@ -106,6 +106,19 @@ Las autorizaciones de la tabla corresponden a medicamentos de un único principi
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-ipilimumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de YERVOY 5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 11698001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Melanoma
+> YERVOY en monoterapia o en combinación con nivolumab está indicado para el tratamiento del melanoma avanzado (irresecable o metastásico) en adultos y adolescentes a partir de 12 años de edad (ver sección 4.4).
+
+Fuente: [YERVOY 5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/11698001/FT_11698001.html), sección 4.1 Indicaciones terapéuticas; número de registro 11698001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ipilimumab-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -154,6 +167,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-20 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Yervoy (ipilimumab) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2265ef30-253e-11df-8a39-0800200c9a66) |
 | 2026-12-01 | «Las tres» → todas | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de YERVOY 5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [YERVOY 5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/11698001/FT_11698001.html) |
 
 <!-- review:end log -->
 

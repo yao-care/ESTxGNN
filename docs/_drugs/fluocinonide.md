@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 342
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Fluocinonide"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "alopecia areata", "Quinquaud's folliculitis decalvans", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia antibody deficiency", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome"]
 description: "Fluocinonide: nueva indicación predicha, Alopecia mucinosa (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -93,6 +93,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-fluocinonide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NOVOTER 0,5 MG/G CREMA (número de registro 54036), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Eccema agudo exógeno de leve a moderado (dermatitis de contacto alérgica, dermatitis de contacto irritativa, eccema dishidrótico, eccema vulgar) y eccema endógeno (dermatitis atópica, neurodermatitis), eccema seborreico. Coadyuvante en el tratamiento de la psoriasis.
+
+Fuente: [NOVOTER 0,5 MG/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/54036/FT_54036.html), sección 4.1 Indicaciones terapéuticas; número de registro 54036; ficha técnica actualizada: 2024-07-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fluocinonide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas por el grafo de conocimiento** (no provienen del prospecto): hiperglucemia, diabetes mellitus, cetoacidosis diabética, síndrome de Cushing e hiperfunción de la glándula suprarrenal, así como diversas deficiencias hipofisarias (hipopituitarismo, déficit de hormona del crecimiento, hipogonadismo hipogonadotrópico, síndrome de Kallmann, síndrome de Sheehan) y enfermedad del timo.
@@ -120,11 +132,12 @@ La predicción para alopecia mucinosa tiene un puntaje alto (0,9961), pero no cu
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Fluocinol Pak (fluocinonide) prescribing information, PureTek Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9c88a41-3ff8-78f7-e053-2995a90adb8f) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NOVOTER 0,5 MG/G CREMA | Sección con fuente añadida | [NOVOTER 0,5 MG/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/54036/FT_54036.html) |
 
 <!-- review:end log -->
 

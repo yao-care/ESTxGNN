@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 563
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "nicardipine"
 predicted_indications: ["pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "Braddock syndrome"]
 description: "Nicardipine: nueva indicación predicha, Pulmonary hypertension owing to lung disease and/or hypoxia (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 5)"
@@ -106,6 +106,21 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-nicardipine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VASONASE 1 mg/ml SOLUCIÓN PARA PERFUSIÓN (número de registro 60975), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Nicardipino por vía intravenosa está indicado en el tratamiento de la hipertensión aguda potencialmente mortal, especialmente en caso de:
+> - Hipertensión arterial maligna/encefalopatía hipertensiva
+> - Disección aórtica, cuando el tratamiento con betabloqueantes de acción corta no resulte adecuado, o en combinación con un betabloqueante cuando el agonista beta-adrenérgico en monoterapia no sea eficaz
+> - Preeclampsia grave, cuando no se recomienden o estén contraindicados otros agentes antihipertensivos intravenosos
+
+Fuente: [VASONASE 1 mg/ml SOLUCIÓN PARA PERFUSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60975/FT_60975.html), sección 4.1 Indicaciones terapéuticas; número de registro 60975; ficha técnica actualizada: 2026-05-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-nicardipine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proceden del prospecto):** enfermedad hepática, enfermedad de la vesícula biliar, trastornos hipotensivos, insuficiencia renal, hemorragia intracerebral, infarto cerebral, susceptibilidad a ictus isquémico, trastornos cerebrovasculares, oclusión de arteria cerebral e infarto del tronco encefálico.
@@ -137,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 9 autorizaciones vigentes en total, todas de medicamentos de un solo principio activo; aquí se muestran las 5 principales" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Nicardipine Hydrochloride In Sodium Chloride (nicardipine hydrochloride) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ffe6b6f-b8bc-413f-9bec-7639e9d71d3d) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VASONASE 1 mg/ml SOLUCIÓN PARA PERFUSIÓN | Sección con fuente añadida | [VASONASE 1 mg/ml SOLUCIÓN PARA PERFUSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60975/FT_60975.html) |
 
 <!-- review:end log -->
 

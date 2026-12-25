@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 539
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "modafinil"
 predicted_indications: ["insomnia (disease)"]
 description: "Modafinil: nueva indicación predicha, insomnio (insomnia (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 6; autorizadas no comercializadas: 1)"
@@ -107,6 +107,19 @@ El estado de cada autorización figura en la tabla de Información de Mercado en
 
 <!-- review:end es-lic-20261125-modafinil-1 -->
 
+<!-- review:begin es-lsmpc-20261225-modafinil-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MODIODAL 100 mg COMPRIMIDOS (número de registro 61540), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Modiodal está indicado en adultos para el tratamiento de la somnolencia excesiva asociada a narcolepsia con o sin cataplejia.
+> La somnolencia excesiva se define como la dificultad en mantener la vigilia y un aumento de la probabilidad de quedarse dormido en situaciones inapropiadas.
+
+Fuente: [MODIODAL 100 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61540/FT_61540.html), sección 4.1 Indicaciones terapéuticas; número de registro 61540; ficha técnica actualizada: 2026-12-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-modafinil-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 249 interacciones potenciales. Entre las de nivel moderado figuran omeprazol, esomeprazol, rabeprazol, dexametasona, eliglustat, linagliptina y cisaprida. Entre las de nivel leve figuran hidrocortisona, pioglitazona, aprepitant, triamcinolona, betametasona, cimetidina, claritromicina, saxagliptina y dronabinol.
@@ -136,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Provigil (modafinil) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0391f182-1958-9fef-a944-53b229ce99e7) |
 | 2026-12-01 | Número de autorizaciones eliminado (la suma ya no cuadraba) | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MODIODAL 100 mg COMPRIMIDOS | Sección con fuente añadida | [MODIODAL 100 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61540/FT_61540.html) |
 
 <!-- review:end log -->
 

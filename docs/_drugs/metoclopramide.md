@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 517
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "Metoclopramide"
 predicted_indications: ["gastroduodenitis", "peptic ulcer perforation"]
 description: "Metoclopramide: nueva indicación predicha, Gastroduodenitis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 8; autorizadas no comercializadas: 1)"
@@ -129,6 +129,22 @@ Las autorizaciones de la tabla son de principio activo único. Entre las autoriz
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-metoclopramide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG (número de registro 78556), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Población adulta
+> Metoclopramida Kern Pharma está indicado en adultos para:
+> - Prevención de náuseas y vómitos postoperatorios (NVPO).
+> - Tratamiento sintomático de náuseas y vómitos, incluyendo náuseas y vómitos inducidos por migraña aguda.
+> - Prevención de náuseas y vómitos inducidos por radioterapia (NVIR).
+
+Fuente: [METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78556/FT_78556.html), sección 4.1 Indicaciones terapéuticas; número de registro 78556; ficha técnica actualizada: 2026-08-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-metoclopramide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el prospecto):** enfermedad de Parkinson y trastornos parkinsonianos, discinesia tardía, distonía de torsión, síndrome neuroléptico maligno, epilepsia, feocromocitoma y paraganglioma, hipertensión, porfiria, cirrosis hepática, insuficiencia renal, trastornos de ansiedad y distímicos, úlcera péptica activa, y deficiencias metabólicas raras (déficit de piruvato deshidrogenasa E3 y metahemoglobinemia por déficit de metahemoglobina reductasa).
@@ -164,6 +180,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Reglan (metoclopramide hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397) |
 | 2026-11-24 | «Las tres restantes son» → «Entre las autorizaciones figuran» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «8 vigentes» → sin cifra ni estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG | Sección con fuente añadida | [METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78556/FT_78556.html) |
 
 <!-- review:end log -->
 

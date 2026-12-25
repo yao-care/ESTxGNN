@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 843
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "verapamil"
 predicted_indications: ["obsolete bundle branch block", "malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "periodic paralysis with transient compartment-like syndrome"]
 description: "Verapamil: nueva indicación predicha, Bloqueo de rama (obsolete bundle branch block) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 7 (comercializadas: 6)"
@@ -94,6 +94,23 @@ Se muestran las 7 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-verapamil-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MANIDON RETARD 180 mg COMPRIMIDOS DE LIBERACION PROLONGADA (número de registro 60724), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Verapamilo está indicado en adultos, adolescentes y niños a partir de 6 años en:
+> - Profilaxis y tratamiento de la angina de pecho, incluida la forma vasoespástica (variante de Prinzmetal) y la angina inestable.
+> - Tratamiento de la hipertensión arterial.
+> - Profilaxis de la taquicardia supraventricular paroxística, después del tratamiento por vía intravenosa.
+> - Control de pacientes con flutter y/o fibrilación auricular crónica, excepto cuando se asocien a la existencia de vías accesorias de conducción (síndrome de Wolff-Parkinson-White, síndrome de Lown-Ganong-Levine).
+> - Prevención secundaria post-infarto de miocardio en pacientes sin insuficiencia cardiaca durante la fase aguda.
+
+Fuente: [MANIDON RETARD 180 mg COMPRIMIDOS DE LIBERACION PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60724/FT_60724.html), sección 4.1 Indicaciones terapéuticas; número de registro 60724; ficha técnica actualizada: 2024-06-24; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-verapamil-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas por el grafo de conocimiento** (no proceden del prospecto): bloqueo auriculoventricular, insuficiencia cardíaca, hipotensión, estenosis aórtica, miocardiopatía hipertrófica, taquicardia ventricular, miastenia gravis, enfermedad renal, enfermedad hepática, neutropenia/agranulocitosis y angioedema, entre otras.
@@ -125,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Existen 7 autorizaciones vigentes en total (todas de principio activo único); además de las anteriores figuran Manidon HTA 240 mg (58369) y " | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: verapamil hydrochloride prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c7a54ee0-80c0-4c7e-a6a3-cb60142f860c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MANIDON RETARD 180 mg COMPRIMIDOS DE LIBERACION PROLONGADA | Sección con fuente añadida | [MANIDON RETARD 180 mg COMPRIMIDOS DE LIBERACION PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60724/FT_60724.html) |
 
 <!-- review:end log -->
 

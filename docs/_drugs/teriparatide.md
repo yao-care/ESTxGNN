@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 782
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 monitor_inn: "Teriparatide"
 predicted_indications: ["duodenal ulcer (disease)", "non-syndromic esophageal malformation", "duodenal obstruction", "duodenogastric reflux", "esophageal disease", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "succinyl-CoA:3-ketoacid CoA transferase deficiency", "amenorrhea (disease)"]
 description: "Teriparatide: nueva indicación predicha, Úlcera duodenal (duodenal ulcer (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 19 (comercializadas: 10; autorizadas no comercializadas: 8)"
@@ -111,6 +111,19 @@ Existen además autorizaciones de TERROSA, MOVYMIA, LIVOGIVA, TERIPARATIDA SUN y
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-teriparatide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TETRIDAR 20 MICROGRAMOS/80 MICROLITROS SOLUCION INYECTABLE EN PLUMA PRECARGADA (número de registro 82563), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tetridar está indicado en adultos.
+> Tratamiento de la osteoporosis en mujeres posmenopáusicas y en varones con un aumento del riesgo de fractura (ver sección 5.1). En mujeres posmenopáusicas, se ha demostrado una disminución significativa en la incidencia de fracturas vertebrales y no vertebrales pero no en fracturas de cadera.
+
+Fuente: [TETRIDAR 20 MICROGRAMOS/80 MICROLITROS SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82563/FT_82563.html), sección 4.1 Indicaciones terapéuticas; número de registro 82563; ficha técnica actualizada: 2026-10-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-teriparatide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o condiciones de riesgo según el grafo de conocimiento** (no proceden del texto del prospecto): hipotensión, hipercalcemia, nefrocalcinosis, trastornos del metabolismo del fósforo, osteosarcoma óseo, enfermedad ósea de Paget (incluida la juvenil), osteomalacia, raquitismo, urolitiasis, osteodistrofia renal, osteítis fibrosa e hiperparatiroidismo.
@@ -143,6 +156,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Teriparatida está comercializada en España, con 15 autorizaciones vigentes, todas de medicamentos de un solo principio activo y ninguna canc" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TETRIDAR 20 MICROGRAMOS/80 MICROLITROS SOLUCION INYECTABLE EN PLUMA PRECARGADA | Sección con fuente añadida | [TETRIDAR 20 MICROGRAMOS/80 MICROLITROS SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82563/FT_82563.html) |
 
 <!-- review:end log -->
 

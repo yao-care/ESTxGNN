@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 617
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pegvaliase: nueva indicación predicha, Retinopatía diabética (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "pegvaliase"
 predicted_indications: ["diabetic retinopathy", "severe nonproliferative diabetic retinopathy", "diabetic cataract"]
@@ -122,6 +122,18 @@ Titular de las autorizaciones de la tabla: Biomarin International Limited (de ti
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-pegvaliase-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PALYNZIQ 2,5 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA (número de registro 1191362001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Palynziq está indicado para el tratamiento de pacientes de 16 años o más con fenilcetonuria (FCU) que no tienen un control adecuado de la fenilalanina en sangre (niveles de fenilalanina en sangre superiores a 600 micromol/l) a pesar del tratamiento previo con las opciones de tratamiento disponibles.
+
+Fuente: [PALYNZIQ 2,5 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191362001/FT_1191362001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1191362001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pegvaliase-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 16 interacciones de nivel **moderado**. Corresponden en su mayoría a otros fármacos pegilados o proteínas terapéuticas:
@@ -160,6 +172,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Palynziq (pegvaliase-pqpz) prescribing information, BioMarin Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c) |
 | 2026-12-01 | «comercializada para la fenilcetonuria» → se utiliza en la fenilcetonuria | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «las tres, todas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PALYNZIQ 2,5 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA | Sección con fuente añadida | [PALYNZIQ 2,5 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191362001/FT_1191362001.html) |
 
 <!-- review:end log -->
 

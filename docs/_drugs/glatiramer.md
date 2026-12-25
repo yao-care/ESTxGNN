@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 377
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Glatiramer: nueva indicación predicha, Hemoglobinopatía (nivel de evidencia L5). Indicación original: No disponible en las autorizaciones de AEMPS (el texto de indicación…"
 monitor_inn: "glatiramer"
 predicted_indications: ["hemoglobinopathy"]
@@ -86,6 +86,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-glatiramer-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COPAXONE 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA (número de registro 79515), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Copaxone está indicado para el tratamiento de las formas recurrentes de esclerosis múltiple (EM) (ver sección 5.1 para consultar información importante sobre la población para la que se ha establecido la eficacia).
+> Copaxone no está indicado en la EM progresiva primaria o secundaria.
+
+Fuente: [COPAXONE 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79515/FT_79515.html), sección 4.1 Indicaciones terapéuticas; número de registro 79515; ficha técnica actualizada: 2026-01-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-glatiramer-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificó 1 interacción de nivel **Mayor** con **natalizumab** (fuente: DDInter).
@@ -110,11 +123,12 @@ La predicción se apoya solo en el modelo (nivel L5), sin ensayos clínicos ni e
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Glatopa (glatiramer acetate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0679689e-8930-4d6a-b922-5125082b2716) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COPAXONE 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA | Sección con fuente añadida | [COPAXONE 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79515/FT_79515.html) |
 
 <!-- review:end log -->
 

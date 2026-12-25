@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 423
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Interferon Alfa-2B: nueva indicación predicha, Esclerosis múltiple remitente-recurrente (nivel de evidencia L5). Indicación original: Infección anogenital por virus del papiloma humano"
 monitor_inn: "INTERFERON ALFA-2B"
 predicted_indications: ["relapsing-remitting multiple sclerosis"]
@@ -97,6 +97,18 @@ Se muestran 10 de 16 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-interferon_alfa-2b-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BESREMI 250 MICROGRAMOS/0,5 ML DE SOLUCION PARA INYECCION EN PLUMA PRECARGADA (número de registro 1181352001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Besremi está indicado como monoterapia para el tratamiento de la policitemia vera sin esplenomegalia sintomática en adultos.
+
+Fuente: [BESREMI 250 MICROGRAMOS/0,5 ML DE SOLUCION PARA INYECCION EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181352001/FT_1181352001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1181352001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-interferon_alfa-2b-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -140,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Las cuatro autorizaciones son de medicamento monofármaco, están vigentes y pertenecen a Merck Sharp & Dohme B.V" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BESREMI 250 MICROGRAMOS/0,5 ML DE SOLUCION PARA INYECCION EN PLUMA PRECARGADA | Sección con fuente añadida | [BESREMI 250 MICROGRAMOS/0,5 ML DE SOLUCION PARA INYECCION EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181352001/FT_1181352001.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 210
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cyclopentolate: nueva indicación predicha, Síndrome de la cola de caballo (nivel de evidencia L5). Indicación original: Cicloplejía"
 monitor_inn: "Cyclopentolate"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome"]
@@ -88,6 +88,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-cyclopentolate-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COLIROFTA CICLOPLÉJICO 10 MG/ML COLIRIO EN SOLUCION (número de registro 42117), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Exploración de fondo de ojo y examen de refracción y en cualquier afección en la que se desee un efecto midriático o ciclopléjico o cuando no pueda utilizarse la atropina (procesos inflamatorios del tracto uveal).
+
+Fuente: [COLIROFTA CICLOPLÉJICO 10 MG/ML COLIRIO EN SOLUCION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/42117/FT_42117.html), sección 4.1 Indicaciones terapéuticas; número de registro 42117; ficha técnica actualizada: 2023-10-16; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cyclopentolate-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proceden del prospecto)**: hipertensión y trastornos hipertensivos, diabetes mellitus, cetoacidosis diabética, hiperplasia benigna de próstata, enfermedad cardíaca y cardiovascular, enfermedad coronaria, paro cardíaco súbito, enfermedad de la conducción cardíaca, glaucoma de ángulo cerrado, hipertiroidismo, enfermedad de Graves, tirotoxicosis, arteriosclerosis y aterosclerosis, lesión cerebral, enfermedad cerebral y síndrome de Down.
@@ -114,11 +126,12 @@ La predicción se basa solo en el modelo (nivel L5), sin ensayos ni publicacione
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cyclogyl (cyclopentolate hydrochloride) prescribing information, Alcon Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d008c76-7210-4ace-90fa-7cd22762e12e) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COLIROFTA CICLOPLÉJICO 10 MG/ML COLIRIO EN SOLUCION | Sección con fuente añadida | [COLIROFTA CICLOPLÉJICO 10 MG/ML COLIRIO EN SOLUCION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/42117/FT_42117.html) |
 
 <!-- review:end log -->
 

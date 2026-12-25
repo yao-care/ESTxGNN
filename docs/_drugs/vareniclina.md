@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB01273
 monitor_inn: "Varenicline"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "congenital hypotrichosis milia", "hypotrichosis simplex of the scalp", "diffuse alopecia areata", "alopecia", "open-angle glaucoma", "primary hereditary glaucoma", "headache disorder", "pulmonary hypertension"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Vareniclina: nueva indicación predicha, trastorno de migraña (migraine disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -96,6 +96,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-vareniclina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VARENICLINA CINFA 0,5 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG (número de registro 90477), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Vareniclina cinfa está indicado en adultos para dejar de fumar.
+
+Fuente: [VARENICLINA CINFA 0,5 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90477/FT_90477.html), sección 4.1 Indicaciones terapéuticas; número de registro 90477; ficha técnica actualizada: 2026-10-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vareniclina-1 -->
+
 ## Conclusión y Próximos Pasos
 
 **Decisión: Hold**
@@ -108,6 +120,19 @@ La predicción se basa solo en el modelo computacional; no hay ensayos clínicos
 - Datos detallados del mecanismo de acción
 - Estudios preclínicos o clínicos que evalúen directamente la vareniclina en migraña
 - Evaluación de seguridad (incluida la señal cardiovascular) y de la cefalea como reacción adversa conocida
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VARENICLINA CINFA 0,5 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | Sección con fuente añadida | [VARENICLINA CINFA 0,5 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90477/FT_90477.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

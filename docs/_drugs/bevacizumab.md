@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "BEVACIZUMAB"
 predicted_indications: ["epiglottis neoplasm", "benign neoplasm of tongue", "tumor of testis and paratestis", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "cystic neoplasm", "nasal cavity inverting papilloma", "mesenchymoma", "schwannoma of jugular foramen"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bevacizumab: nueva indicación predicha, Neoplasia de epiglotis (epiglottis neoplasm) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 11; autorizadas no comercializadas: 1)"
 ---
 
@@ -91,6 +91,19 @@ Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-bevacizumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AVASTIN 25 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 04300001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Bevacizumab está indicado en combinación con quimioterapia basada en fluoropirimidinas para el tratamiento de pacientes adultos con carcinoma metastásico de colon o recto.
+> Bevacizumab está indicado en combinación con paclitaxel para el tratamiento en primera línea de pacientes adultos con cáncer de mama metastásico. Para más información sobre el estado del receptor 2 del factor de crecimiento epidérmico humano (HER2), ver sección 5.1.
+
+Fuente: [AVASTIN 25 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/04300001/FT_04300001.html), sección 4.1 Indicaciones terapéuticas; número de registro 04300001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-bevacizumab-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -124,11 +137,12 @@ La predicción para neoplasia de epiglotis se apoya únicamente en el puntaje de
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AVASTIN 25 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [AVASTIN 25 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/04300001/FT_04300001.html) |
 
 <!-- review:end log -->
 

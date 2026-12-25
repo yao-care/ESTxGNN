@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Alimemazine"
 predicted_indications: ["IgE responsiveness, atopic", "nasal cavity disease", "recalcitrant atopic dermatitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alimemazine: nueva indicación predicha, respuesta de IgE atópica (IgE responsiveness, atopic) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -88,6 +88,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-alimemazine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VARIARGIL 40MG/ML GOTAS ORALES EN SOLUCIÓN (número de registro 40002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento sintomático de manifestaciones alérgicas: Rinitis alérgica estacional o perenne. Conjuntivitis alérgica, angioedema y urticaria leve.
+
+Fuente: [VARIARGIL 40MG/ML GOTAS ORALES EN SOLUCIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/40002/FT_40002.html), sección 4.1 Indicaciones terapéuticas; número de registro 40002; ficha técnica actualizada: 2026-06-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-alimemazine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: solo se dispone de información farmacológica sobre el receptor H1 (efectos antihistamínicos y antimuscarínicos observados en tejido bovino); no hay interacciones medicamentosas específicas registradas.
@@ -116,6 +128,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «se comercializa en gotas orales» → figura en CIMA en gotas orales | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VARIARGIL 40MG/ML GOTAS ORALES EN SOLUCIÓN | Sección con fuente añadida | [VARIARGIL 40MG/ML GOTAS ORALES EN SOLUCIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/40002/FT_40002.html) |
 
 <!-- review:end log -->
 

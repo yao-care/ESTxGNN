@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 485
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LORMETAZEPAM"
 predicted_indications: ["alcohol withdrawal delirium", "hallucinogen abuse", "barbiturate abuse", "antidepressant type abuse", "anxiety", "cauda equina syndrome", "anxiety disorder", "benign paroxysmal torticollis of infancy"]
 description: "Lormetazepam: nueva indicación predicha, Delirium por abstinencia alcohólica (alcohol withdrawal delirium) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -94,6 +94,19 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-lormetazepam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LORMETAZEPAM COMBIX 1 MG COMPRIMIDOS EFG (número de registro 91108), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Lormetazepam está indicado para el tratamiento de corta duración del insomnio.
+> Las benzodiazepinas sólo están indicadas para el tratamiento de un trastorno intenso, que limita la actividad del paciente o lo somete a una situación de estrés importante.
+
+Fuente: [LORMETAZEPAM COMBIX 1 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/91108/FT_91108.html), sección 4.1 Indicaciones terapéuticas; número de registro 91108; ficha técnica actualizada: 2026-05-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lormetazepam-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -119,6 +132,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «17 vigentes y 3 canceladas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LORMETAZEPAM COMBIX 1 MG COMPRIMIDOS EFG | Sección con fuente añadida | [LORMETAZEPAM COMBIX 1 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/91108/FT_91108.html) |
 
 <!-- review:end log -->
 

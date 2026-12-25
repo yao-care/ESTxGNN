@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 855
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Vitamin A: nueva indicación predicha, Deficiencia congénita de protrombina (primera predicción del modelo (nivel de evidencia L5). Indicación original: Trastorno por deficiencia vitamínica / deficien…"
 monitor_inn: "Vitamin A"
 predicted_indications: ["congenital prothrombin deficiency", "biotin metabolic disease", "non-syndromic esophageal malformation", "injury", "cell proliferation disorder", "perinatal disease", "segmental odontomaxillary dysplasia", "florid cemento-osseous dysplasia", "disease by subcellular system affected", "radiation or chemically induced disorder"]
@@ -132,6 +132,20 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-vitamin_a-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AUXINA A MASIVA 50.000 UI CAPSULAS BLANDAS (número de registro 24328), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Deficiencia importante de Vitamina A.Los síntomas de deficiencia incluyen, entre otros, trastornos visuales, cutáneos y de las mucosas.
+> Xeroftalmia.
+> Auxina A Masiva 50.000 UI cápsulas está indicado en adultos y adolescentes mayores de 14 años.
+
+Fuente: [AUXINA A MASIVA 50.000 UI CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/24328/FT_24328.html), sección 4.1 Indicaciones terapéuticas; número de registro 24328; ficha técnica actualizada: 2026-06-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vitamin_a-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el prospecto):** enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, úlcera péptica, sarcoidosis, hipercalcemia, nefrocalcinosis, nefrolitiasis, hiperfosfatemia, enfermedad inflamatoria intestinal y colitis ulcerosa, anemia falciforme, anemia hemolítica, hemocromatosis hereditaria, hemosiderosis, enfermedad de Wilson, hiperoxaluria primaria, hipervitaminosis, arteriosclerosis obliterante y gastroenteritis, entre otras.
@@ -154,6 +168,19 @@ La predicción principal (deficiencia congénita de protrombina) es solo una pre
 - Confirmar la relevancia de los ensayos específicos en prematuros (p. ej., NCT01203488) para la enfermedad perinatal.
 - Definir dosis, vía de administración y plan de monitorización de seguridad (hígado, hueso, calcio), en especial en recién nacidos y embarazadas.
 - Evaluar la compatibilidad de vías de administración (pendiente) frente a las formas comercializadas (pomada nasal y cápsulas).
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AUXINA A MASIVA 50.000 UI CAPSULAS BLANDAS | Sección con fuente añadida | [AUXINA A MASIVA 50.000 UI CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/24328/FT_24328.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

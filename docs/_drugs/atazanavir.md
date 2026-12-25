@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "ATAZANAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atazanavir: nueva indicación predicha, Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome) (nivel de evidencia L5). Indicación original: No consta en los datos …"
 ---
 
@@ -93,6 +93,19 @@ Se muestran 10 de 19 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-atazanavir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATAZANAVIR TEVA 300 MG CAPSULAS DURAS EFG (número de registro 80655), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Atazanavir cápsulas, coadministrado con una dosis baja de ritonavir, está indicado para el tratamiento de pacientes adultos y pacientes pediátricos de 6 años de edad y mayores, infectados por el Virus de la Inmunodeficiencia Humana-1 (VIH-1) en combinación con otros medicamentos antirretrovirales (ver sección 4.2).
+> En base a los datos clínicos y virológicos disponibles procedentes de pacientes adultos, no se espera beneficio en pacientes con cepas resistentes a múltiples inhibidores de la proteasa (≥ 4 mutaciones IP).
+
+Fuente: [ATAZANAVIR TEVA 300 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80655/FT_80655.html), sección 4.1 Indicaciones terapéuticas; número de registro 80655; ficha técnica actualizada: 2026-10-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-atazanavir-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: se identificaron 100 interacciones en total. Entre las de nivel mayor figuran famotidina, ranitidina, rabeprazol, omeprazol, loperamida, triamcinolona y budesonida. Entre las de nivel moderado figuran acarbosa, metformina, pioglitazona, hidrocortisona, aprepitant, hidróxido de aluminio y carbonato de calcio.
@@ -116,11 +129,12 @@ La predicción no cuenta con ensayos clínicos ni publicaciones que estudien dir
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATAZANAVIR TEVA 300 MG CAPSULAS DURAS EFG | Sección con fuente añadida | [ATAZANAVIR TEVA 300 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80655/FT_80655.html) |
 
 <!-- review:end log -->
 

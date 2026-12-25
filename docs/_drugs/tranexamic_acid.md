@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 813
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tranexamic acid"
 predicted_indications: ["amenorrhea (disease)"]
 description: "Tranexamic Acid: nueva indicación predicha, Amenorrea (amenorrhea (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 5; autorizadas no comercializadas: 3)"
@@ -101,6 +101,25 @@ Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-tranexamic_acid-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACIDO TRANEXAMICO VIATRIS 100 MG/ML SOLUCION INYECTABLE EFG (número de registro 90522), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> El ácido tranexámico está indicado en adultos y niños mayores de 1 año de edad para la prevención y el tratamiento de hemorragias debidas a la fibrinólisis general o local.
+> Entre las indicaciones específicas se incluyen:
+> - Hemorragia producidas por fibrinólisis general o local, tales como:
+> - - Menorragia y metrorragia.
+> - Hemorragia gastrointestinal.
+> - Trastornos hemorrágicos urinarios, después de cirugía de próstata o procedimientos quirúrgicos del tracto urinario.
+> - Cirugía de oídos, nariz y garganta (adenoidectomía, amigdalectomía, extracciones dentales).
+> - Cirugía ginecológica o trastornos de origen obstétrico.
+
+Fuente: [ACIDO TRANEXAMICO VIATRIS 100 MG/ML SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90522/FT_90522.html), sección 4.1 Indicaciones terapéuticas; número de registro 90522; ficha técnica actualizada: 2026-11-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tranexamic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, trastornos de ansiedad, porfiria, enfermedad hepática y de la vesícula biliar, hiperglucemia y diabetes mellitus (incluida la cetoacidosis diabética), edema cerebral, hipertrigliceridemia e hiperlipidemia, carcinoma de mama femenino, tromboflebitis, migraña, enfermedad coronaria, obesidad, cáncer de endometrio, ictus y trastornos cerebrovasculares.
@@ -134,6 +153,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 10 autorizaciones vigentes (todas de principio activo único)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cyklokapron (tranexamic acid) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACIDO TRANEXAMICO VIATRIS 100 MG/ML SOLUCION INYECTABLE EFG | Sección con fuente añadida | [ACIDO TRANEXAMICO VIATRIS 100 MG/ML SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90522/FT_90522.html) |
 
 <!-- review:end log -->
 

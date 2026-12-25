@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 734
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Silibinin: nueva indicación predicha, Hemoglobinopatía (nivel de evidencia L5). Indicación original: No disponible (los textos de indicación de las autorizaciones están v…"
 monitor_inn: "silibinin"
 predicted_indications: ["hemoglobinopathy", "thrombotic disease", "antithrombin deficiency type 2", "heparin cofactor 2 deficiency", "rheumatoid arthritis", "factor 5 excess with spontaneous thrombosis", "beta-thalassemia with other manifestations", "thrombophilia", "partial deletion of the short arm of chromosome 16", "severe nonproliferative diabetic retinopathy"]
@@ -102,6 +102,18 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-silibinin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SILIBININA VIATRIS 350 mg LIOFILIZADO PARA SOLUCION PARA PERFUSION (número de registro 59430), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de la intoxicación por Amanita phalloides.
+
+Fuente: [SILIBININA VIATRIS 350 mg LIOFILIZADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59430/FT_59430.html), sección 4.1 Indicaciones terapéuticas; número de registro 59430; ficha técnica actualizada: 2025-11-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-silibinin-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -130,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «comercializado en perfusión y cápsulas» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SILIBININA VIATRIS 350 mg LIOFILIZADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [SILIBININA VIATRIS 350 mg LIOFILIZADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59430/FT_59430.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 819
 evidence_level: L3
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "Trazodone"
 predicted_indications: ["obsessive-compulsive disorder", "paranoid personality disorder", "schizotypal personality disorder", "schizoid personality disorder", "histrionic personality disorder (disease)", "benign paroxysmal torticollis of infancy", "agoraphobia", "phobic disorder", "Ohdo syndrome and variants"]
 description: "Trazodone: nueva indicación predicha, Trastorno obsesivo-compulsivo (obsessive-compulsive disorder) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 10 (comercializadas: 4; autorizadas no comercializadas: 4)"
@@ -114,6 +114,20 @@ Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-trazodone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRAZODONA NORMON 100 MG COMPRIMIDOS EFG (número de registro 78585), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> La trazodona está indicada en adultos para:
+> • Episodios depresivos mayores.
+> • Estados mixtos de depresión y ansiedad, con o sin insomnio secundario.
+
+Fuente: [TRAZODONA NORMON 100 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78585/FT_78585.html), sección 4.1 Indicaciones terapéuticas; número de registro 78585; ficha técnica actualizada: 2026-06-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-trazodone-1 -->
+
 ## Consideraciones de Seguridad
 
 Los datos compilados no incluyen advertencias ni contraindicaciones del prospecto. Consultar el prospecto para esas secciones.
@@ -159,6 +173,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 9 autorizaciones vigentes (todas de principio activo único, ninguna cancelada)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: trazodone hydrochloride prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e861818-6e7b-fe6d-e063-6294a90a7768) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRAZODONA NORMON 100 MG COMPRIMIDOS EFG | Sección con fuente añadida | [TRAZODONA NORMON 100 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78585/FT_78585.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 261
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Doravirine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Doravirine: nueva indicación predicha, Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome) (nivel de evidencia L5). Indicación original: No consta en los datos …"
@@ -97,6 +97,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-doravirine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PIFELTRO 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1181332001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Pifeltro está indicado, en combinación con otros medicamentos antirretrovirales, para el tratamiento de adultos y adolescentes a partir de 12 años con un peso de al menos 35 kg infectados por el virus de la inmunodeficiencia humana de tipo 1 (VIH-1) sin evidencia pasada o presente de resistencia a inhibidores de la transcriptasa inversa no nucleósidos (ITINN) (ver las secciones 4.4 y 5.1).
+
+Fuente: [PIFELTRO 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181332001/FT_1181332001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1181332001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-doravirine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 59 interacciones conocidas. Entre las de la muestra compilada destacan:
@@ -130,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Pifeltro (doravirine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff06e5cc-f47a-4779-816b-0e5b13e88a25) |
 | 2026-12-01 | «comercializado en España» → consta en CIMA (PIFELTRO) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PIFELTRO 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [PIFELTRO 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181332001/FT_1181332001.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 521
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "metyrapone"
 predicted_indications: ["exercise-induced malignant hyperthermia", "King-Denborough syndrome", "central core myopathy", "moderate multiminicore disease with hand involvement", "congenital multicore myopathy with external ophthalmoplegia", "myopathy, centronuclear", "familial periodic paralysis", "renal tubular acidosis", "malignant hyperthermia of anesthesia"]
 description: "Metyrapone: nueva indicación predicha, Hipertermia maligna inducida por el ejercicio (nivel de evidencia L5). Indicación original: No disponible en la autorización de la AEMPS (el texto de indicación"
@@ -85,6 +85,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-metyrapone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METOPIRONE 250 MG CAPSULAS BLANDAS (número de registro 79004), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Como prueba diagnóstica para la insuficiencia de ACTH y en el diagnóstico diferencial del síndrome de Cushing ACTH-dependiente.
+> Para el manejo de pacientes con síndrome de Cushing endógeno.
+
+Fuente: [METOPIRONE 250 MG CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79004/FT_79004.html), sección 4.1 Indicaciones terapéuticas; número de registro 79004; ficha técnica actualizada: 2026-03-23; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-metyrapone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proviene del texto del prospecto): enfermedad de Addison, insuficiencia suprarrenal (incluida la primaria crónica), insuficiencia corticosuprarrenal, deficiencia familiar de glucocorticoides, hipoplasia suprarrenal congénita ligada al X, hipoplasia suprarrenal familiar con ausencia de hormona luteinizante hipofisaria, insuficiencia suprarrenal aislada hereditaria por deficiencia parcial de CYP11A1 e hiperplasia suprarrenal congénita.
@@ -112,11 +125,12 @@ La predicción se apoya únicamente en el modelo (L5), sin ensayos ni literatura
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Metopirone (metyrapone) prescribing information, ESTEVE PHARMACEUTICALS, S.A.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4046b167-7a46-8f4a-e063-6394a90a147f) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METOPIRONE 250 MG CAPSULAS BLANDAS | Sección con fuente añadida | [METOPIRONE 250 MG CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79004/FT_79004.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 706
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Risperidone: nueva indicación predicha, Parálisis de la mirada horizontal familiar con escoliosis progresiva (nivel de evidencia L5). Indicación original: Esquizofrenia…"
 monitor_inn: "Risperidone"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "amelocerebrohypohidrotic syndrome", "Phelan-McDermid syndrome", "trichotillomania"]
@@ -106,6 +106,19 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-risperidone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RISPERIDONA FLAS TEVA-RATIOPHARM 1 mg COMPRIMIDOS BUCODISPERSABLES EFG (número de registro 68771), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Risperidona Flas Teva-ratiopharm está indicado en el tratamiento de la esquizofrenia.
+> Risperidona Flas Teva-ratiopharm está indicado en el tratamiento de los episodios maníacos de moderados a graves asociados a los trastornos bipolares.
+
+Fuente: [RISPERIDONA FLAS TEVA-RATIOPHARM 1 mg COMPRIMIDOS BUCODISPERSABLES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/68771/FT_68771.html), sección 4.1 Indicaciones terapéuticas; número de registro 68771; ficha técnica actualizada: 2026-11-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-risperidone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo (según el grafo de conocimiento, no según el texto del prospecto):** el grafo asocia la risperidona con riesgo en las siguientes categorías:
@@ -148,6 +161,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "La risperidona cuenta con 20 autorizaciones vigentes, todas de medicamentos con un único principio activo. No hay autorizaciones canceladas " | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RISPERIDONA FLAS TEVA-RATIOPHARM 1 mg COMPRIMIDOS BUCODISPERSABLES EFG | Sección con fuente añadida | [RISPERIDONA FLAS TEVA-RATIOPHARM 1 mg COMPRIMIDOS BUCODISPERSABLES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/68771/FT_68771.html) |
 
 <!-- review:end log -->
 

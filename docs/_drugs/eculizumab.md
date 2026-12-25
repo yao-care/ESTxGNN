@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 275
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ECULIZUMAB"
 predicted_indications: ["cyclic hematopoiesis", "autosomal recessive severe congenital neutropenia due to JAGN1 deficiency", "X-linked severe congenital neutropenia", "congenital neutropenia-myelofibrosis-nephromegaly syndrome", "adult idiopathic neutropenia", "autosomal recessive severe congenital neutropenia due to CXCR2 deficiency", "primary immunodeficiency syndrome due to p14 deficiency", "autosomal recessive severe congenital neutropenia due to CSF3R deficiency", "severe congenital neutropenia", "primary release disorder of platelets"]
 description: "Eculizumab: nueva indicación predicha, Hematopoyesis cíclica (cyclic hematopoiesis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)"
@@ -83,6 +83,22 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-eculizumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SOLIRIS 300 mg CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 07393001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Soliris está indicado en adultos y niños para el tratamiento de:
+> - Hemoglobinuria paroxística nocturna (HPN).
+> La evidencia de beneficio clínico se ha demostrado en pacientes con hemólisis, con uno o más síntomas clínicos indicativos de una alta actividad de la enfermedad, independientemente de los antecedentes de transfusiones (ver sección 5.1).
+> - Síndrome hemolítico urémico atípico (SHUa) (ver sección 5.1).
+> - Miastenia gravis generalizada (MGg) refractaria en pacientes de 6 años de edad o más con anticuerpos positivos frente a receptores de la acetilcolina (AChR) (ver sección 5.1).
+
+Fuente: [SOLIRIS 300 mg CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/07393001/FT_07393001.html), sección 4.1 Indicaciones terapéuticas; número de registro 07393001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-eculizumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 4 interacciones de nivel menor con distintas formulaciones de inmunoglobulina G humana (intravenosa, subcutánea, intramuscular, e intravenosa y subcutánea).
@@ -106,11 +122,12 @@ La predicción se apoya exclusivamente en el puntaje del modelo (nivel L5), sin 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Soliris (eculizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SOLIRIS 300 mg CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [SOLIRIS 300 mg CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/07393001/FT_07393001.html) |
 
 <!-- review:end log -->
 

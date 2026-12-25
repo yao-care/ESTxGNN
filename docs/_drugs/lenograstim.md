@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 460
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lenograstim: nueva indicación predicha, Trastorno de liberación primaria de plaquetas (nivel de evidencia L5). Indicación original: No disponible en los datos de las autorizaciones de AEMPS (texto de…"
 monitor_inn: "LENOGRASTIM"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease", "severe nonproliferative diabetic retinopathy"]
@@ -95,6 +95,21 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-lenograstim-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GRANOCYTE 13 MILLONES DE UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE O PERFUSION (número de registro 60672), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Granocyte® está indicado en adultos, adolescentes y niños mayores de 2 años de edad para:
+> - La reducción de la duración de la neutropenia en pacientes (con neoplasia maligna no mieloide) sometidos a terapia mieloablativa seguida de trasplante de médula ósea en pacientes con elevado riesgo de neutropenia grave prolongada.
+> - La reducción de la duración de la neutropenia grave y complicaciones asociadas en pacientes sometidos a un tratamiento quimioterápico citotóxico que se asocia con incidencia elevada de neutropenia febril.
+> - Movilización de células progenitoras de sangre periférica (PBPCs) tanto en pacientes como en donantes sanos.
+
+Fuente: [GRANOCYTE 13 MILLONES DE UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE O PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60672/FT_60672.html), sección 4.1 Indicaciones terapéuticas; número de registro 60672; ficha técnica actualizada: 2022-08-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lenograstim-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -123,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2109128 (lenograstim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109128) |
 | 2026-12-01 | «no comercializado; solo canceladas» → remite a la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GRANOCYTE 13 MILLONES DE UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE O PERFUSION | Sección con fuente añadida | [GRANOCYTE 13 MILLONES DE UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE O PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60672/FT_60672.html) |
 
 <!-- review:end log -->
 

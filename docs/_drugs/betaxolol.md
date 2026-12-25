@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 100
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Betaxolol: usos conocidos y estado de comercialización en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -82,6 +82,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-betaxolol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BETOPTIC SUSPENSIÓN 2,5 MG/ML COLIRIO EN SUSPENSIÓN (número de registro 61015), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Reducción de la presión intraocular (PIO) elevada en pacientes con glaucoma crónico de ángulo abierto o con hipertensión ocular. Se puede utilizar solo o en combinación con otros fármacos que disminuyen la PIO.
+
+Fuente: [BETOPTIC SUSPENSIÓN 2,5 MG/ML COLIRIO EN SUSPENSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61015/FT_61015.html), sección 4.1 Indicaciones terapéuticas; número de registro 61015; ficha técnica actualizada: 2022-10-31; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-betaxolol-1 -->
+
 ## Consideraciones de Seguridad
 
 Los datos de advertencias y contraindicaciones del prospecto no están disponibles en los datos compilados. Se recomienda consultar el prospecto de AEMPS.
@@ -92,6 +104,18 @@ Los datos de advertencias y contraindicaciones del prospecto no están disponibl
   - Leves: ácido acetilsalicílico, hidróxido de aluminio, attapulgita.
 
 ---
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BETOPTIC SUSPENSIÓN 2,5 MG/ML COLIRIO EN SUSPENSIÓN | Sección con fuente añadida | [BETOPTIC SUSPENSIÓN 2,5 MG/ML COLIRIO EN SUSPENSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61015/FT_61015.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

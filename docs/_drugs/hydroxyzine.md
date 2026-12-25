@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 399
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Hydroxyzine"
 predicted_indications: ["rosacea conjunctivitis"]
 description: "Hydroxyzine: nueva indicación predicha, Rosacea conjunctivitis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 5)"
@@ -97,6 +97,19 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-hydroxyzine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HIDROXIZINA BLUEFISH 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 80887), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento sintomático de la ansiedad en los adultos.
+> Tratamiento sintomático del prurito en adultos y niños ≥ 6 años.
+
+Fuente: [HIDROXIZINA BLUEFISH 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80887/FT_80887.html), sección 4.1 Indicaciones terapéuticas; número de registro 80887; ficha técnica actualizada: 2025-04-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-hydroxyzine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proviene del texto del prospecto): hipertensión, epilepsia, enfermedad hepática, enfermedad de la vesícula biliar, hipotiroidismo, hipertiroidismo, úlcera péptica, glaucoma de ángulo abierto y de ángulo cerrado, trastornos psicóticos y otros trastornos mentales, diabetes mellitus y cetoacidosis diabética, hiperplasia prostática benigna, abuso o dependencia de sustancias, enfermedad coronaria, infarto de miocardio, parada cardíaca súbita, enfermedad de la conducción cardíaca, enfermedad cardiovascular y hemoglobinopatías.
@@ -124,6 +137,18 @@ La predicción es mecanísticamente plausible, pero equivale esencialmente a una
 | Indicación predicha | Puntaje TxGNN | Nivel de evidencia | Recomendación |
 |------|------|------|------|
 | Conjuntivitis rosácea | 0.9970 | L5 | Hold; solo predicción computacional, relevancia mecanística débil |
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HIDROXIZINA BLUEFISH 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [HIDROXIZINA BLUEFISH 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80887/FT_80887.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

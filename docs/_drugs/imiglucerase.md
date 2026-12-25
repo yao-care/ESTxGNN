@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 408
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "imiglucerase"
 predicted_indications: ["Hurler syndrome", "Scheie syndrome", "benign neoplasm of adrenal gland", "autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease"]
 description: "Imiglucerase: nueva indicación predicha, Síndrome de Hurler (Hurler syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -83,6 +83,23 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-imiglucerase-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEREZYME 400 UNIDADES POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 97053003), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cerezyme (imiglucerasa) está indicado para el uso como terapia de sustitución enzimática a largo plazo en pacientes con un diagnóstico confirmado de enfermedad de Gaucher no neuropática (Tipo 1) o neuropática crónica (Tipo 3) que presentan manifestaciones no neurológicas clínicamente importantes de la enfermedad.
+> Las manifestaciones no neurológicas de la enfermedad de Gaucher incluyen una o más de las siguientes afecciones:
+> - anemia tras exclusión de otras causas, tales como déficit de hierro;
+> - trombocitopenia;
+> - enfermedad ósea tras exclusión de otras causas, tales como déficit de Vitamina D;
+> - hepatomegalia o esplenomegalia.
+
+Fuente: [CEREZYME 400 UNIDADES POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/97053003/FT_97053003.html), sección 4.1 Indicaciones terapéuticas; número de registro 97053003; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-imiglucerase-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificó 1 interacción de nivel moderado con **miglustat** (fuente: DDInter).
@@ -105,6 +122,19 @@ No existen ensayos clínicos y la única publicación es una revisión general s
 ---
 
 **Nota sobre otras predicciones:** las demás indicaciones predichas (síndrome de Scheie, neoplasia benigna de glándula suprarrenal, síndrome de ictiosis autosómica con curso fatal y enfermedad por depósito de ésteres de colesterol) tampoco cuentan con ensayos clínicos y tienen niveles de evidencia L4–L5, por lo que también se recomienda **Hold**.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEREZYME 400 UNIDADES POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [CEREZYME 400 UNIDADES POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/97053003/FT_97053003.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

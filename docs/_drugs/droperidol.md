@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 269
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Droperidol: nueva indicación predicha, Síndrome de Tourette (nivel de evidencia L5). Indicación original: No disponible en los datos de las autorizaciones de la AEMPS"
 monitor_inn: "DROPERIDOL"
 predicted_indications: ["Tourette syndrome", "trichotillomania", "manic bipolar affective disorder", "attention deficit hyperactivity disorder, inattentive type", "nephrogenic syndrome of inappropriate antidiuresis", "attention deficit-hyperactivity disorder", "headache disorder", "common cold", "hypertrichosis (disease)", "specific developmental disorder"]
@@ -105,6 +105,19 @@ Todas son formas inyectables, lo que es poco práctico para el tratamiento crón
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-droperidol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DROPERIDOL AGUETTANT 2,5 MG/ML SOLUCION INYECTABLE EFG (número de registro 90791), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Prevención y tratamiento de náuseas y vómitos post-operatorios (NVPO) en adultos y, de segunda línea, en niños (2 a 11 años) y adolescentes (12 a 18 años).
+> Prevención de náuseas y vómitos inducidos por la morfina y sus derivados durante la analgesia controlada por el paciente (ACP) en el postoperatorio en adultos.
+
+Fuente: [DROPERIDOL AGUETTANT 2,5 MG/ML SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90791/FT_90791.html), sección 4.1 Indicaciones terapéuticas; número de registro 90791; ficha técnica actualizada: 2025-11-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-droperidol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Advertencia principal**: riesgo de prolongación del intervalo QT (advertencia de caja negra), que limita el uso crónico.
@@ -152,6 +165,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Las cinco autorizaciones están vigentes y son de monofármaco" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1108 (droperidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1108) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DROPERIDOL AGUETTANT 2,5 MG/ML SOLUCION INYECTABLE EFG | Sección con fuente añadida | [DROPERIDOL AGUETTANT 2,5 MG/ML SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90791/FT_90791.html) |
 
 <!-- review:end log -->
 

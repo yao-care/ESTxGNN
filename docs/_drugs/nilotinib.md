@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 566
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Nilotinib: nueva indicación predicha, Dermatofibrosarcoma protuberans (nivel de evidencia L5). Indicación original: Leucemia mieloide crónica, BCR-ABL1 positivo"
 monitor_inn: "NILOTINIB"
 predicted_indications: ["dermatofibrosarcoma protuberans"]
@@ -101,6 +101,21 @@ Todas las autorizaciones son de principio activo único. El texto de indicación
 
 <!-- review:end es-lic-20261124b-nilotinib-1 -->
 
+<!-- review:begin es-lsmpc-20261225-nilotinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NILOTINIB ZENTIVA 200 MG CAPSULAS DURAS EFG (número de registro 90290), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Nilotinib Zentiva está indicado para el tratamiento de:
+> - pacientes adultos y pediátricos con leucemia mieloide crónica (LMC) cromosoma Filadelfia positivo, de nuevo diagnóstico, en fase crónica,
+> - pacientes adultos con LMC cromosoma Filadelfia positivo en fase crónica y en fase acelerada, con resistencia o intolerancia a un tratamiento previo, incluido imatinib. No se dispone de datos de eficacia en pacientes con LMC en crisis blástica,
+> - pacientes pediátricos con LMC cromosoma Filadelfia positivo, en fase crónica, con resistencia o intolerancia a un tratamiento previo, incluido imatinib.
+
+Fuente: [NILOTINIB ZENTIVA 200 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90290/FT_90290.html), sección 4.1 Indicaciones terapéuticas; número de registro 90290; ficha técnica actualizada: 2026-07-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-nilotinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -152,6 +167,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NILOTINIB ZENTIVA 200 MG CAPSULAS DURAS EFG | Sección con fuente añadida | [NILOTINIB ZENTIVA 200 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90290/FT_90290.html) |
 
 <!-- review:end log -->
 

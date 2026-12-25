@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB06271
 monitor_inn: "Sulodexide"
 predicted_indications: ["Glanzmann thrombasthenia", "primary release disorder of platelets", "pseudo-von Willebrand disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Sulodexida: nueva indicación predicha, Trombastenia de Glanzmann (Glanzmann thrombasthenia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 2)"
 ---
 
@@ -85,6 +85,21 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-sulodexida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATERINA 25 MG CÁPSULAS BLANDAS (número de registro 90202), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Aterina está indicado en adultos para:
+> - Tratamiento de la insuficiencia venosa crónica.
+> - Tratamiento de la úlcera venosa crónica.
+> - Tratamiento sintomático de la claudicación intermitente en la enfermedad arterial periférica oclusiva (estadio II).
+
+Fuente: [ATERINA 25 MG CÁPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90202/FT_90202.html), sección 4.1 Indicaciones terapéuticas; número de registro 90202; ficha técnica actualizada: 2025-09-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sulodexida-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Riesgo de sangrado**: por su actividad anticoagulante, la sulodexida podría agravar el sangrado en una población que ya presenta un trastorno hemorrágico como la trombastenia de Glanzmann.
@@ -103,6 +118,19 @@ La predicción se basa solo en el modelo, sin ensayos ni literatura sobre esta e
 - Prospecto de la AEMPS con advertencias y contraindicaciones
 - Estudios preclínicos o de literatura que evalúen directamente la sulodexida en esta enfermedad
 - Evaluación específica del riesgo hemorrágico antes de considerar cualquier estudio clínico
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATERINA 25 MG CÁPSULAS BLANDAS | Sección con fuente añadida | [ATERINA 25 MG CÁPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90202/FT_90202.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

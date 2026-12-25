@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Aripiprazole"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "Phelan-McDermid syndrome", "amelocerebrohypohidrotic syndrome", "distal 17p13.3 microdeletion syndrome", "trichotillomania", "Malan overgrowth syndrome", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aripiprazole: nueva indicación predicha, Gaze palsy, familial horizontal, with progressive scoliosis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -117,6 +117,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-aripiprazole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ARIZOL 5 MG COMPRIMIDOS EFG (número de registro 79448), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Aripiprazol está indicado en el tratamiento de la esquizofrenia en adultos y adolescentes de 15 años o más.
+> Aripiprazol está indicado para el tratamiento de los episodios maníacos de moderados a severos en pacientes con trastorno bipolar I y en la prevención de nuevos episodios maníacos en adultos que presentaron episodios predominantemente maníacos y que respondieron al tratamiento con aripiprazol (ver sección 5.1).
+
+Fuente: [ARIZOL 5 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79448/FT_79448.html), sección 4.1 Indicaciones terapéuticas; número de registro 79448; ficha técnica actualizada: 2026-12-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-aripiprazole-1 -->
+
 ## Consideraciones de Seguridad
 
 Los datos compilados no incluyen advertencias ni contraindicaciones del prospecto. Consultar el prospecto para información de seguridad detallada.
@@ -137,6 +150,19 @@ Varios ensayos de Fase 3 completados, controlados con placebo y de gran tamaño,
 - Completar los datos de mecanismo de acción desde DrugBank
 - Definir un plan de monitoreo metabólico, cardiovascular y neurológico (glucemia, lípidos, peso, acatisia, síntomas extrapiramidales)
 - Confirmar la situación regulatoria de la indicación adyuvante en depresión mayor en España
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ARIZOL 5 MG COMPRIMIDOS EFG | Sección con fuente añadida | [ARIZOL 5 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79448/FT_79448.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

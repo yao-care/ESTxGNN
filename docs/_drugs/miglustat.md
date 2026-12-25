@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 529
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MIGLUSTAT"
 predicted_indications: ["autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease", "Krabbe disease", "metachromatic leukodystrophy", "Wolman disease with hypolipoproteinemia and acanthocytosis", "encephalopathy due to prosaposin deficiency", "Tay-Sachs disease", "benign neoplasm of adrenal gland", "recessive X-linked ichthyosis", "fatty acid hydroxylase-associated neurodegeneration"]
 description: "Miglustat: nueva indicación predicha, Autosomal ichthyosis syndrome with fatal disease course (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 7 (comercializadas: 7)"
@@ -114,6 +114,18 @@ Todas las autorizaciones son de principio activo único.
 
 <!-- review:end es-lic-20261124b-miglustat-1 -->
 
+<!-- review:begin es-lsmpc-20261225-miglustat-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MIGLUSTAT WAYMADE 100 MG CAPSULAS EFG (número de registro 90992), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Miglustat Waymade está indicado en el tratamiento oral de pacientes adultos con la enfermedad de Gaucher tipo 1 leve o moderada. Miglustat Waymade se utilizará únicamente en aquellos casos en los que no sea adecuado el tratamiento enzimático sustitutivo (ver secciones 4.4 y 5.1).
+
+Fuente: [MIGLUSTAT WAYMADE 100 MG CAPSULAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90992/FT_90992.html), sección 4.1 Indicaciones terapéuticas; número de registro 90992; ficha técnica actualizada: 2026-02-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-miglustat-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proviene del prospecto): enfermedad del sistema nervioso periférico, neuropatía periférica y enfermedad con función renal alterada.
@@ -151,6 +163,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Yargesa (miglustat) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b371dfe-e2b0-47fe-b677-a7bde7149f87) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MIGLUSTAT WAYMADE 100 MG CAPSULAS EFG | Sección con fuente añadida | [MIGLUSTAT WAYMADE 100 MG CAPSULAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90992/FT_90992.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 16
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acetaminophen: usos conocidos y situación de mercado en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -101,12 +101,36 @@ Se muestran las 20 autorizaciones con este principio activo recogidas en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-acetaminophen-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PARACETAMOL VIR 1 g COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 81874), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento está indicado en adultos y adolescentes a partir de 15 años para el alivio sintomático del dolor leve o moderado, y en estados febriles.
+
+Fuente: [PARACETAMOL VIR 1 g COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81874/FT_81874.html), sección 4.1 Indicaciones terapéuticas; número de registro 81874; ficha técnica actualizada: 2026-10-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-acetaminophen-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): insuficiencia hepática, enfermedad hepática, enfermedad de la vesícula biliar, cirrosis hepática, encefalopatía hepática y coma hepático.
 - **Interacciones farmacológicas**: la consulta se completó con 3 registros, que corresponden a dianas farmacológicas (TRPV4, COX-1 y COX-2) y no a interacciones con otros fármacos con nivel de gravedad definido.
 
 Para las advertencias y contraindicaciones oficiales, consultar el prospecto.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PARACETAMOL VIR 1 g COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [PARACETAMOL VIR 1 g COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81874/FT_81874.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

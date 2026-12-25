@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 199
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Clonidine"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "Tourette syndrome", "obesity disorder", "hypervitaminosis", "proximal 16p11.2 microdeletion syndrome", "migraine disorder", "manic bipolar affective disorder"]
 description: "Clonidine: nueva indicación predicha, Faciodigitogenital syndrome (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -101,6 +101,18 @@ Titular: Glenwood GmbH Pharmazeutische Erzeugnisse. Autorización de tipo monof�
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-clonidine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CATAPRESAN 0,150 mg COMPRIMIDOS (número de registro 50669), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertensión arterial en todas sus formas.
+
+Fuente: [CATAPRESAN 0,150 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/50669/FT_50669.html), sección 4.1 Indicaciones terapéuticas; número de registro 50669; ficha técnica actualizada: 2023-05-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-clonidine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proceden del prospecto):** se asocian, entre otras, insuficiencia hepática, pancreatitis, lupus eritematoso sistémico, gota, anuria, hipotensión, infarto de miocardio e isquemia miocárdica, enfermedades de la conducción cardíaca, parada cardíaca súbita, insuficiencia respiratoria, diabetes mellitus tipo 1 y 2, cetoacidosis diabética, trastornos de la coagulación, trastornos de ansiedad y distimia, así como alteraciones del calcio, fósforo y potasio.
@@ -134,6 +146,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Qlonilik (clonidine hydrochloride) prescribing information, CMP Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd) |
 | 2026-12-01 | «autorización vigente» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CATAPRESAN 0,150 mg COMPRIMIDOS | Sección con fuente añadida | [CATAPRESAN 0,150 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/50669/FT_50669.html) |
 
 <!-- review:end log -->
 

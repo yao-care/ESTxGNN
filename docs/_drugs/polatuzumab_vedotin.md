@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 649
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Polatuzumab Vedotin: nueva indicación predicha, Carcinoma de mama HER2 positivo (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (el texto de indicación de las…"
 monitor_inn: "polatuzumab vedotin"
 predicted_indications: ["HER2 positive breast carcinoma"]
@@ -104,6 +104,19 @@ Titular: Roche Registration GmbH.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-polatuzumab_vedotin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de POLIVY 140 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 1191388001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Polivy en combinación con rituximab, ciclofosfamida, doxorubicina, y prednisona (R-CHP) está indicado para el tratamiento de pacientes adultos con lifoma B difuso de células grandes (LBDCG) que no han recibido tratamiento previo.
+> Polivy en combinación con bendamustina y rituximab está indicado para el tratamiento de pacientes adultos con linfoma B difuso de células grandes (LBDCG) en recaída o /refractario que no sean candidatos a un trasplante de células madre hematopoyéticas.
+
+Fuente: [POLIVY 140 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191388001/FT_1191388001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1191388001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-polatuzumab_vedotin-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -150,6 +163,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Polivy (polatuzumab vedotin) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=20a16ab2-f338-4abb-9dcd-254bd949a2bc) |
 | 2026-12-01 | «Ambas» → todas | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de POLIVY 140 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [POLIVY 140 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191388001/FT_1191388001.html) |
 
 <!-- review:end log -->
 

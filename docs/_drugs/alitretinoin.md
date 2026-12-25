@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 38
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alitretinoin: nueva indicación predicha, Amenorrea (nivel de evidencia L5). Indicación original: No disponible en los datos de autorización (el texto de indicación es…"
 monitor_inn: "alitretinoin"
 predicted_indications: ["amenorrhea (disease)", "acne (disease)", "atypical coarctation of aorta", "pregnancy associated osteoporosis", "aortic malformation", "postmenopausal osteoporosis", "autosomal dominant neovascular inflammatory vitreoretinopathy", "breast fibrocystic disease", "benign mammary dysplasia", "Worth syndrome"]
@@ -95,6 +95,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-alitretinoin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALITRETINOINA IFC 30 MG CAPSULAS BLANDAS EFG (número de registro 84058), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alitretinoína IFC está indicada en adultos con eccema crónico grave de las manos que no responde al tratamiento con corticosteroides tópicos potentes.
+> Los pacientes cuyo eccema tenga características predominantemente hiperqueratolíticas, tienen más probabilidad de responder al tratamiento que aquellos en los que el eccema se presenta como eccema dishidrótico (ver sección 5.1).
+
+Fuente: [ALITRETINOINA IFC 30 MG CAPSULAS BLANDAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84058/FT_84058.html), sección 4.1 Indicaciones terapéuticas; número de registro 84058; ficha técnica actualizada: 2026-08-12; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-alitretinoin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no del prospecto)**: el grafo de conocimiento asocia el fármaco con contraindicación en micosis fungoide y variantes, linfoma cutáneo primario de células T, micosis fungoide foliculotropa, reticulosis pagetoide localizada y enfermedad de la piel laxa granulomatosa.
@@ -122,6 +135,19 @@ La predicción para amenorrea se basa solo en el modelo (L5), sin ensayos ni lit
 ---
 
 **Nota sobre otras predicciones:** entre las otras indicaciones predichas, el **acné** es la única con respaldo indirecto (nivel L4, dos revisiones generales sobre retinoides en dermatología, sin estudios específicos de alitretinoína). Sin embargo, también quedó en decisión Hold por la teratogenicidad y la existencia de retinoides alternativos ya establecidos.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALITRETINOINA IFC 30 MG CAPSULAS BLANDAS EFG | Sección con fuente añadida | [ALITRETINOINA IFC 30 MG CAPSULAS BLANDAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84058/FT_84058.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

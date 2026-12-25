@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Benzocaine"
 predicted_indications: ["papillary conjunctivitis"]
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 description: "Benzocaine: nueva indicación predicha, conjuntivitis papilar (papillary conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 5)"
 ---
 
@@ -91,6 +91,19 @@ Se muestran las 8 autorizaciones con este principio activo en los datos de CIMA 
 
 Los productos registrados son de administración bucal o gingival; no hay formulaciones oftálmicas entre ellos.
 
+<!-- review:begin es-lsmpc-20261225-benzocaine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HURRICAINE 200 mg/g GEL BUCAL (número de registro 59360), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio local del dolor dental y de la mucosa oral, para adultos y niños a partir de 6 años
+> .
+
+Fuente: [HURRICAINE 200 mg/g GEL BUCAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59360/FT_59360.html), sección 4.1 Indicaciones terapéuticas; número de registro 59360; ficha técnica actualizada: 2026-05-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-benzocaine-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. Los datos compilados no incluyen advertencias, contraindicaciones ni interacciones farmacológicas del prospecto.
@@ -108,6 +121,19 @@ La predicción se basa únicamente en el modelo TxGNN (nivel L5), sin ensayos ni
 - Evaluación de seguridad ocular (toxicidad corneal, sensibilización por contacto)
 - Una formulación oftálmica adecuada, ya que las autorizaciones actuales son solo bucales o gingivales
 - Revisión del prospecto de la AEMPS para advertencias y contraindicaciones
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HURRICAINE 200 mg/g GEL BUCAL | Sección con fuente añadida | [HURRICAINE 200 mg/g GEL BUCAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59360/FT_59360.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

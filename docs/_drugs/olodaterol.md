@@ -3,7 +3,7 @@ layout: default
 title: Olodaterol
 parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 587
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "OLODATEROL"
 description: "Olodaterol: usos conocidos y estado de mercado en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
@@ -60,6 +60,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-olodaterol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de STRIVERDI RESPIMAT 2,5 MICROGRAMOS SOLUCION PARA INHALACION (número de registro 78253), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Striverdi Respimat está indicado como tratamiento broncodilatador de mantenimiento en pacientes con enfermedad pulmonar obstructiva crónica (EPOC).
+
+Fuente: [STRIVERDI RESPIMAT 2,5 MICROGRAMOS SOLUCION PARA INHALACION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78253/FT_78253.html), sección 4.1 Indicaciones terapéuticas; número de registro 78253; ficha técnica actualizada: 2024-12-23; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-olodaterol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones potenciales, todas las mostradas de nivel moderado. Algunas de las principales son:
@@ -71,6 +83,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 Para advertencias y contraindicaciones, consultar el prospecto.
 
 ---
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de STRIVERDI RESPIMAT 2,5 MICROGRAMOS SOLUCION PARA INHALACION | Sección con fuente añadida | [STRIVERDI RESPIMAT 2,5 MICROGRAMOS SOLUCION PARA INHALACION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78253/FT_78253.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

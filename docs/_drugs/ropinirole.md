@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 712
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Ropinirole"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "retinal dystrophy with or without extraocular anomalies", "schizophrenia", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "atypical glycine encephalopathy", "myopia 26, X-linked, female-limited", "Charcot-Marie-Tooth disease, demyelinating, type 1G"]
 description: "Ropinirole: nueva indicación predicha, Attention deficit-hyperactivity disorder (nivel de evidencia L3). En España, autorizaciones de la AEMPS: al menos 20"
@@ -106,6 +106,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ropinirole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ADARTREL 0.5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 67921), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> ADARTREL está indicado para el tratamiento sintomático del Síndrome de Piernas Inquietas idiopático de moderado a grave (ver sección 5.1).
+
+Fuente: [ADARTREL 0.5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67921/FT_67921.html), sección 4.1 Indicaciones terapéuticas; número de registro 67921; ficha técnica actualizada: 2026-10-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ropinirole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no del prospecto)**: atrofia multisistémica, síndrome de taquicardia postural ortostática, hipotensión ortostática, trastornos hipotensivos, discinesia inducida por fármacos, insuficiencia hepática, trastorno psicótico, trastorno esquizofreniforme, trastorno esquizoafectivo y trastorno mental.
@@ -139,6 +151,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes en total, todas de monofármaco, con formas de comprimido recubierto y de liberación prolongada de varios labo" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ADARTREL 0.5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [ADARTREL 0.5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67921/FT_67921.html) |
 
 <!-- review:end log -->
 

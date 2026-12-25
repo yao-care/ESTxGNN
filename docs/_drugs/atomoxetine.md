@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Atomoxetine"
 predicted_indications: ["specific developmental disorder", "faciodigitogenital syndrome", "chondromyxoid fibroma", "trichotillomania", "restless legs syndrome", "manic bipolar affective disorder", "Tourette syndrome", "transient tic disorder", "cerebellar ataxia", "autosomal dominant cerebellar ataxia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atomoxetine: nueva indicación predicha, Trastorno específico del desarrollo (specific developmental disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -101,6 +101,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-atomoxetine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATOMOXETINA CINFA 60 MG CAPSULAS DURAS EFG (número de registro 82445), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Atomoxetina está indicado en el tratamiento del trastorno por déficit de atención con hiperactividad (TDAH) en niños a partir de los 6 años, en adolescentes y en adultos como parte de un programa completo de tratamiento. El tratamiento se debe iniciar por un especialista en el tratamiento del TDAH, tales como pediatras, psiquiatras infantiles o psiquiatras. El diagnóstico debiera realizarse de acuerdo con los criterios actuales de DSM o las directrices incluidas en CIE.
+
+Fuente: [ATOMOXETINA CINFA 60 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82445/FT_82445.html), sección 4.1 Indicaciones terapéuticas; número de registro 82445; ficha técnica actualizada: 2026-09-14; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-atomoxetine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Condiciones que requieren precaución** (según los datos compilados, no extraídas del texto del prospecto): hipertensión y otros trastornos cardiovasculares (infarto de miocardio, ictus, enfermedad coronaria, trastornos de la conducción cardíaca, parada cardíaca súbita, hipotensión ortostática), epilepsia, trastorno bipolar y otros trastornos psicóticos o afectivos mayores, enfermedad hepática y de la vesícula biliar, hiperbilirrubinemia (incluido el síndrome de Gilbert) y glaucoma de ángulo cerrado.
@@ -120,6 +132,19 @@ La predicción del modelo no tiene respaldo directo. No hay ensayos clínicos y 
 - Obtener estudios clínicos que evalúen directamente esa condición.
 - Complementar los datos del mecanismo de acción y las advertencias y contraindicaciones del prospecto de la AEMPS.
 - Elaborar un plan de seguimiento de seguridad cardiovascular y psiquiátrica para las poblaciones de riesgo.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATOMOXETINA CINFA 60 MG CAPSULAS DURAS EFG | Sección con fuente añadida | [ATOMOXETINA CINFA 60 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82445/FT_82445.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 816
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Trastuzumab Deruxtecan: nueva indicación predicha, Osteoporosis inducida por fármacos (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de …"
 monitor_inn: "trastuzumab deruxtecan"
 predicted_indications: ["drug-induced osteoporosis"]
@@ -103,6 +103,20 @@ Las autorizaciones de la tabla corresponden a monofármaco y su titular es Daiic
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-trastuzumab_deruxtecan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ENHERTU 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 1201508001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cáncer de mama
+> Cáncer de mama HER2-positivo
+> Enhertu en combinación con pertuzumab está indicado para el tratamiento de primera línea de pacientes adultos con cáncer de mama HER2-positivo no resecable o metastásico (para la selección de pacientes basada en biomarcadores, ver sección 4.2).
+
+Fuente: [ENHERTU 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201508001/FT_1201508001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1201508001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-trastuzumab_deruxtecan-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -149,6 +163,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
 | 2026-12-01 | «las tres vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ENHERTU 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [ENHERTU 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201508001/FT_1201508001.html) |
 
 <!-- review:end log -->
 

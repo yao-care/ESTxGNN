@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 278
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "EFMOROCTOCOG ALFA"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia", "Scott syndrome", "acquired coagulation factor deficiency", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "fetal and neonatal alloimmune thrombocytopenia", "thrombotic thrombocytopenic purpura"]
 description: "Efmoroctocog Alfa: nueva indicación predicha, Enfermedad pseudo-von Willebrand (pseudo-von Willebrand disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 11 (comercializadas: 11)"
@@ -98,6 +98,19 @@ Hay autorizaciones de varias dosis (también 2000, 3000 y 4000 UI), todas del ti
 
 <!-- review:end es-lic-20261125-efmoroctocog_alfa-1 -->
 
+<!-- review:begin es-lsmpc-20261225-efmoroctocog_alfa-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Elocta 250 UI polvo y disolvente para solucion inyectable (número de registro 1151046001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento y profilaxis de las hemorragias en pacientes con hemofilia A (deficiencia congénita de factor VIII).
+> ELOCTA se puede usar en todos los grupos de edad.
+
+Fuente: [Elocta 250 UI polvo y disolvente para solucion inyectable — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151046001/FT_1151046001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1151046001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-efmoroctocog_alfa-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -132,6 +145,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL4297945 (efmoroctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297945) |
 | 2026-12-01 | Número de autorizaciones eliminado (ya no coincidía) | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Elocta 250 UI polvo y disolvente para solucion inyectable | Sección con fuente añadida | [Elocta 250 UI polvo y disolvente para solucion inyectable — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151046001/FT_1151046001.html) |
 
 <!-- review:end log -->
 

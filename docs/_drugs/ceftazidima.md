@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00438
 monitor_inn: "Ceftazidime"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "epiglottitis", "gonococcal urethritis", "Ureaplasma urethritis", "blood group incompatibility", "infectious otitis media", "Peptostreptococcus infectious disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ceftazidima: nueva indicación predicha, Hiperamilasemia (hyperamylasemia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -89,6 +89,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 - Entre las autorizaciones listadas hay 14 vigentes de medicamentos con un solo principio activo, 4 canceladas y 2 sin comercializar.
 - Las formas farmacéuticas son polvo para solución inyectable, para perfusión o ambas, algunas con disolvente. Todas son de administración parenteral.
 
+<!-- review:begin es-lsmpc-20261225-ceftazidima-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEFTAZIDIMA SALA 1.000 mg POLVO PARA SOLUCION INYECTABLE EFG (número de registro 67873), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ceftazidima está indicado para el tratamiento de las infecciones que se enumeran a continuación en adultos y niños incluyendo recién nacidos (desde el nacimiento).
+> - Neumonía nosocomial
+> - Infecciones bronco-pulmonares en fibrosis quística
+
+Fuente: [CEFTAZIDIMA SALA 1.000 mg POLVO PARA SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67873/FT_67873.html), sección 4.1 Indicaciones terapéuticas; número de registro 67873; ficha técnica actualizada: 2026-12-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ceftazidima-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -110,12 +124,13 @@ La predicción se apoya solo en el modelo (nivel L5). No hay ensayos clínicos n
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ceftazidime prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=112c5457-8d71-49f5-b531-9761d7d38c93) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ceftazidime prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=112c5457-8d71-49f5-b531-9761d7d38c93) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEFTAZIDIMA SALA 1.000 mg POLVO PARA SOLUCION INYECTABLE EFG | Sección con fuente añadida | [CEFTAZIDIMA SALA 1.000 mg POLVO PARA SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67873/FT_67873.html) |
 
 <!-- review:end log -->
 

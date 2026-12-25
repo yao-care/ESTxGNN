@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 191
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CLOBAZAM"
 predicted_indications: ["febrile infection-related epilepsy syndrome", "perioral myoclonia with absences", "atypical childhood epilepsy with centrotemporal spikes", "photosensitive occipital lobe epilepsy", "cryptogenic late-onset epileptic spasms", "childhood onset epileptic encephalopathy", "benign occipital epilepsy", "early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation", "restless legs syndrome", "polymicrogyria with optic nerve hypoplasia"]
 description: "Clobazam: nueva indicación predicha, Febrile infection-related epilepsy syndrome (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 4 (comercializadas: 4)"
@@ -88,6 +88,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-clobazam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SILOCALM 2 MG/ML SUSPENSION ORAL (número de registro 81523), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Silocalm suspensión oral está indicado en adultos o niños mayores de 2 años para el tratamiento coadyuvante de la epilepsia, que no se controla completamente por el tratamiento convencional con uno o más anticonvulsivantes.
+> Silocalm suspensión oral no debe administrarse a niños de entre 1 mes y 2 años, salvo en situaciones excepcionales, cuando haya una indicación clara de epilepsia.
+
+Fuente: [SILOCALM 2 MG/ML SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81523/FT_81523.html), sección 4.1 Indicaciones terapéuticas; número de registro 81523; ficha técnica actualizada: 2026-05-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-clobazam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (se identificaron 100 interacciones; se muestran las principales):
@@ -117,11 +130,12 @@ El puntaje de TxGNN es alto, pero la evidencia se limita a una serie de casos y 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Onfi (clobazam) prescribing information, Lundbeck Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de03bd69-2dca-459c-93b4-541fd3e9571c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SILOCALM 2 MG/ML SUSPENSION ORAL | Sección con fuente añadida | [SILOCALM 2 MG/ML SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81523/FT_81523.html) |
 
 <!-- review:end log -->
 

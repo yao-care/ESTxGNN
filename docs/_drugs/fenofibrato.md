@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB01039
 monitor_inn: "Fenofibrate"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Fenofibrato: nueva indicación predicha, Deficiencia de la proteína de transferencia de ésteres de colesterol (cholesterol-ester transfer protein deficiency) (nivel de evidencia L5)."
 ---
 
@@ -98,6 +98,21 @@ Se muestran 10 de 15 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-fenofibrato-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FENOFIBRATO TEVA 160 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 72706), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Fenofibrato está indicado como adyuvante a la dieta y otros tratamientos no farmacológicos (por ejemplo, ejercicio, reducción de peso) en los casos siguientes:
+> - Tratamiento de la hipertrigliceridemia grave con o sin niveles bajos de colesterol HDL
+> - Hiperlipidemia mixta cuando el uso de estatinas está contraindicado o no bien tolerado.
+> - Hiperlipidemia mixta en pacientes de elevado riesgo cardiovascular además de una estatina cuando los triglicéridos y el colesterol HDL no se controlan debidamente.
+
+Fuente: [FENOFIBRATO TEVA 160 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/72706/FT_72706.html), sección 4.1 Indicaciones terapéuticas; número de registro 72706; ficha técnica actualizada: 2026-09-30; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fenofibrato-1 -->
+
 ## Conclusión y Próximos Pasos
 
 **Decisión: Hold**
@@ -115,12 +130,13 @@ La predicción del modelo (0,9961) no cuenta con ensayos clínicos ni con estudi
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lipofen (fenofibrate) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=78b789b9-854f-46b9-97f3-a48759a6ff89) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lipofen (fenofibrate) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=78b789b9-854f-46b9-97f3-a48759a6ff89) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FENOFIBRATO TEVA 160 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [FENOFIBRATO TEVA 160 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/72706/FT_72706.html) |
 
 <!-- review:end log -->
 

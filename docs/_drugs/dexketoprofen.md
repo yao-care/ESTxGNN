@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 241
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "dexketoprofen"
 predicted_indications: ["tendinitis", "fibromyalgia", "myositis fibrosa", "idiopathic granulomatous myositis", "rheumatoid arthritis", "migraine disorder", "headache disorder", "migraine with brainstem aura", "exostosis", "congenital hypotrichosis milia"]
 description: "Dexketoprofen: nueva indicación predicha, Tendinitis (nivel de evidencia L5)."
@@ -99,6 +99,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-dexketoprofen-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DEXKETOPROFENO TEVAGEN 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 77866), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento sintomático a corto plazo del dolor agudo de intensidad leve a moderada, tal como dolor musculoesquelético, dismenorrea, odontalgia.
+> Dexketoprofeno Tevagen está indicado en adultos.
+
+Fuente: [DEXKETOPROFENO TEVAGEN 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77866/FT_77866.html), sección 4.1 Indicaciones terapéuticas; número de registro 77866; ficha técnica actualizada: 2026-11-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dexketoprofen-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -127,6 +140,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes, todas de producto único (sin combinaciones) y ninguna cancelada" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL75435 (dexketoprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL75435) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DEXKETOPROFENO TEVAGEN 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [DEXKETOPROFENO TEVAGEN 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77866/FT_77866.html) |
 
 <!-- review:end log -->
 

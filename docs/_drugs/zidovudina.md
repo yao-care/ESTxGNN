@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB00495
 monitor_inn: "Zidovudine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Zidovudina: nueva indicación predicha, síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome) (nivel de evidencia L5)."
 ---
 
@@ -101,6 +101,18 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-zidovudina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZIDOVUDINA ALTAN 2 MG/ML SOLUCION PARA PERFUSION (número de registro 69184), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Zidovudina Altan 2 mg/ml solución para perfusión está indicado para el tratamiento a corto plazo de las manifestaciones graves de la infección producida por el Virus de la Inmunodeficiencia Humana (VIH) en pacientes con Síndrome de Inmunodeficiencia Adquirida (SIDA) que no pueden ser tratados con otras formas orales. Si es posible, Zidovudina Altan 2 mg/ml solución para perfusión no debe utilizarse en monoterapia para esta indicación (ver sección 5.1. Propiedades farmacodinámicas).
+
+Fuente: [ZIDOVUDINA ALTAN 2 MG/ML SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69184/FT_69184.html), sección 4.1 Indicaciones terapéuticas; número de registro 69184; ficha técnica actualizada: 2026-07-08; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-zidovudina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -119,6 +131,19 @@ La literatura apoya un efecto antiviral de la zidovudina en modelos felinos, per
 - Completar los datos del mecanismo de acción (por ejemplo, consultando DrugBank)
 - Definir si el interés está en el ámbito veterinario, donde se requeriría un marco regulatorio distinto, y revisar la evidencia de ensayos controlados en gatos
 - Evaluar el perfil de toxicidad hematológica en la especie de destino
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZIDOVUDINA ALTAN 2 MG/ML SOLUCION PARA PERFUSION | Sección con fuente añadida | [ZIDOVUDINA ALTAN 2 MG/ML SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69184/FT_69184.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

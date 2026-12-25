@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 77
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atosiban: nueva indicación predicha, Glaucoma hereditario primario (nivel de evidencia L5). Indicación original: No disponible en los textos de autorización de la AEMPS (según otras…"
 monitor_inn: "atosiban"
 predicted_indications: ["primary hereditary glaucoma", "open-angle glaucoma", "congenital hypotrichosis milia", "alopecia", "hypotrichosis simplex of the scalp", "vascular disease", "diffuse alopecia areata", "arterial thoracic outlet syndrome", "venous thoracic outlet syndrome", "visceral calciphylaxis"]
@@ -110,6 +110,22 @@ Se muestran 10 de 15 autorizaciones con este principio activo en los datos de CI
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-atosiban-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATOSIBAN ALTAN 6.75 MG/0.9 ML SOLUCION INYECTABLE EFG (número de registro 79315), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Atosiban Altan está indicado para retrasar el parto prematuro inminente, en mujeres adultas embarazadas que presenten:
+> - contracciones uterinas regulares de al menos 30 segundos de duración y con una frecuencia ≥ 4 contracciones cada 30 minutos
+> - dilatación del cuello uterino de 1 a 3 cm (0 a 3 para las nulíparas) y borrado en ≥ 50%
+> - edad gestacional de 24 a 33 semanas completas
+> - frecuencia cardíaca fetal normal
+
+Fuente: [ATOSIBAN ALTAN 6.75 MG/0.9 ML SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79315/FT_79315.html), sección 4.1 Indicaciones terapéuticas; número de registro 79315; ficha técnica actualizada: 2026-07-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-atosiban-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas / farmacología de dianas**: la consulta se completó con 4 registros, todos de interacción con dianas farmacológicas (no con otros fármacos): receptores V1A (AVPR1A), V1B (AVPR1B), V2 (AVPR2) y de oxitocina (OXTR). No se dispone de niveles de gravedad.
@@ -143,6 +159,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se registran 15 autorizaciones vigentes, todas de fármaco único" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL382301 (atosiban): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL382301) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATOSIBAN ALTAN 6.75 MG/0.9 ML SOLUCION INYECTABLE EFG | Sección con fuente añadida | [ATOSIBAN ALTAN 6.75 MG/0.9 ML SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79315/FT_79315.html) |
 
 <!-- review:end log -->
 

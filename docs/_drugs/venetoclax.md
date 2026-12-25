@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 842
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "VENETOCLAX"
 predicted_indications: ["Hodgkins lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Ewing sarcoma", "follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma"]
 description: "Venetoclax: nueva indicación predicha, Hodgkins lymphoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 5)"
@@ -96,6 +96,19 @@ Las autorizaciones de la tabla corresponden a monofármaco, titular Abbvie Deuts
 
 <!-- review:end es-lic-20261201s-venetoclax-1 -->
 
+<!-- review:begin es-lsmpc-20261225-venetoclax-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VENCLYXTO 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 161138002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Venclyxto, en combinación con obinutuzumab, está indicado para el tratamiento de pacientes adultos con leucemia linfocítica crónica (LLC) que no han recibido tratamiento previo (ver sección 5.1).
+> Venclyxto, en combinación con rituximab, está indicado para el tratamiento de pacientes adultos con LLC que han recibido al menos un tratamiento previo.
+
+Fuente: [VENCLYXTO 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/161138002/FT_161138002.html), sección 4.1 Indicaciones terapéuticas; número de registro 161138002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-venetoclax-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -149,6 +162,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-20 | "En los datos compilados para este informe no consta una descripción detallada del mecanismo de acción del fármaco. Esta explicación se basa en el conocimiento general de la clase y en la justificación mecanística asociada a la predicción" replaced with a sourced mechanism-of-action statement | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
 | 2026-12-01 | «las cinco vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VENCLYXTO 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [VENCLYXTO 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/161138002/FT_161138002.html) |
 
 <!-- review:end log -->
 

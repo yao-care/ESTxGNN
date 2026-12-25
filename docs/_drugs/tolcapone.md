@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 803
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Tolcapone"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration", "transaldolase deficiency", "fructose-1,6-bisphosphatase deficiency", "Lewy body dementia", "X-linked intellectual disability-ataxia-apraxia syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "X-linked intellectual disability-cerebellar hypoplasia syndrome", "paralysis agitans, juvenile, of Hunt"]
 description: "Tolcapone: nueva indicación predicha, Encefalitis subaguda de Rasmussen (Rasmussen subacute encephalitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1; autorizadas no comercializadas: 1)"
@@ -103,6 +103,18 @@ Las autorizaciones de la tabla corresponden a monofármacos del titular Viatris 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-tolcapone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TASMAR 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 97044003), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tasmar está indicado en combinación con levodopa/benserazida o levodopa/carbidopa en el tratamiento de pacientes con enfermedad de Parkinson idiopática sensibles a levodopa y con fluctuaciones motoras, que no responden o son intolerantes a otros inhibidores de la catecol-O-metiltransferasa (COMT) (ver sección 5.1). Debido al riesgo de daño hepático agudo, potencialmente mortal, Tasmar no se debe considerar como un tratamiento de primera línea complementario a levodopa/benserazida o levodopa/carbidopa (ver secciones 4.4 y 4.8).
+
+Fuente: [TASMAR 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/97044003/FT_97044003.html), sección 4.1 Indicaciones terapéuticas; número de registro 97044003; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tolcapone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no texto del prospecto)**: enfermedad hepática, enfermedad de la vesícula biliar, melanoma, trastornos hipotensivos, rabdomiólisis, fascitis nodular, discinesia tardía y discinesia lingual-facial-bucal.
@@ -138,6 +150,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tasmar (tolcapone) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736) |
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TASMAR 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [TASMAR 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/97044003/FT_97044003.html) |
 
 <!-- review:end log -->
 

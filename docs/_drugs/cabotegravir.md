@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 131
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cabotegravir: nueva indicación predicha, Artritis reumatoide (nivel de evidencia L5). Indicación original: No disponible en los datos de la licencia (el fármaco es un inhibidor…"
 monitor_inn: "CABOTEGRAVIR"
 predicted_indications: ["rheumatoid arthritis", "sclerosing cholangitis", "bronchitis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "severe nonproliferative diabetic retinopathy"]
@@ -93,6 +93,20 @@ Las autorizaciones de la tabla son de monofármaco y pertenecen a Viiv Healthcar
 
 <!-- review:end es-lic-20261201s-cabotegravir-1 -->
 
+<!-- review:begin es-lsmpc-20261225-cabotegravir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VOCABRIA 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1201481001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Vocabria comprimidos está indicado, en combinación con rilpivirina comprimidos, para el tratamiento a corto plazo de la infección por el virus de la inmunodeficiencia humana tipo 1 (VIH-1) en adultos y adolescentes (de al menos 12 años de edad y con un peso de al menos 35 kg), que están virológicamente suprimidos (ARN del VIH-1 &lt;50 copias/ml) en un tratamiento antirretroviral estable, sin evidencia actual o previa de resistencia a, y sin fracaso virológico previo con, inhibidores de la transcriptasa inversa no nucleósidos (ITINN) e inhibidores de la integrasa (INI) (ver secciones 4.2, 4.4 y 5.1) para:
+> - Inducción oral para evaluar la tolerabilidad de Vocabria y rilpivirina antes de la administración de cabotegravir inyectable más rilpivirina inyectable.
+> - Terapia oral para adultos y adolescentes que no podrán recibir la dosis planificada de cabotegravir inyectable más rilpivirina inyectable.
+
+Fuente: [VOCABRIA 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201481001/FT_1201481001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1201481001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cabotegravir-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (7 interacciones de nivel moderado, según DDInter): carbonato de calcio, hidróxido de aluminio, carbonato de magnesio, hidróxido de magnesio, óxido de magnesio, bicarbonato de sodio y citrato de sodio. Todas corresponden a antiácidos o agentes con cationes polivalentes; conviene revisar en el prospecto la pauta de separación de tomas.
@@ -122,6 +136,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Vocabria (cabotegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66d450fb-cca4-476c-b0c7-c0730e3e4cf3) |
 | 2026-12-01 | «todas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VOCABRIA 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [VOCABRIA 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201481001/FT_1201481001.html) |
 
 <!-- review:end log -->
 

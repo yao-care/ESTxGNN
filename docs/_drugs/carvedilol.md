@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 150
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CARVEDILOL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
 description: "Carvedilol: nueva indicación predicha, Malignant hypertensive renal disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -99,6 +99,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-carvedilol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CARVEDILOL CINFAMED 6,25 mg COMPRIMIDOS EFG (número de registro 65885), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertensión esencial:
+> Carvedilol está indicado en el tratamiento de la hipertensión esencial. Puede utilizarse solo o en combinación con otros fármacos antihipertensivos, especialmente diuréticos del tipo de las tiazidas.
+
+Fuente: [CARVEDILOL CINFAMED 6,25 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65885/FT_65885.html), sección 4.1 Indicaciones terapéuticas; número de registro 65885; ficha técnica actualizada: 2026-09-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-carvedilol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no texto del prospecto)**: insuficiencia hepática, asma (incluidos asma intrínseco y alérgico), bronquitis, enfisema pulmonar y otras enfermedades bronquiales, diabetes mellitus y cetoacidosis diabética, trastornos hipotensivos, enfermedad vascular periférica (claudicación intermitente, enfermedad arterial periférica), bloqueo auriculoventricular, síndrome del seno enfermo (incluida la forma familiar), angina de Prinzmetal, anafilaxia y síndrome del iris flácido intraoperatorio.
@@ -142,6 +155,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de medicamentos con carvedilol como único principio activo)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Coreg (carvedilol) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CARVEDILOL CINFAMED 6,25 mg COMPRIMIDOS EFG | Sección con fuente añadida | [CARVEDILOL CINFAMED 6,25 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65885/FT_65885.html) |
 
 <!-- review:end log -->
 

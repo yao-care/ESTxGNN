@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "ATENOLOL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atenolol: nueva indicación predicha, Enfermedad renal hipertensiva maligna (malignant hypertensive renal disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -105,6 +105,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-atenolol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BLOKIUM 50 mg COMPRIMIDOS (número de registro 56695), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de hipertensión esencial. Angina de pecho. Arritmias cardíacas. Infarto agudo de miocardio.
+
+Fuente: [BLOKIUM 50 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56695/FT_56695.html), sección 4.1 Indicaciones terapéuticas; número de registro 56695; ficha técnica actualizada: 2026-04-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-atenolol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: se registraron 100 interacciones. Entre las de nivel moderado figuran epinefrina, hidrocortisona, hiosciamina, bupropión, triamcinolona, morfina, atropina, betametasona, budesonida y varias sales de calcio. Con ácido acetilsalicílico, hidróxido de aluminio y atapulgita el nivel es menor.
@@ -135,6 +147,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tenormin (atenolol) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a) |
 | 2026-11-24 | «al menos 20 … 15 vigentes y 5 canceladas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «principales autorizaciones vigentes» → principales autorizaciones; estado en la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BLOKIUM 50 mg COMPRIMIDOS | Sección con fuente añadida | [BLOKIUM 50 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56695/FT_56695.html) |
 
 <!-- review:end log -->
 

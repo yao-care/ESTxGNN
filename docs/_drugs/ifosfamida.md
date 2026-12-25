@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB01181
 monitor_inn: "Ifosfamide"
 predicted_indications: ["female breast carcinoma", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "refractory cytopenia of childhood", "severe congenital hypochromic anemia with ringed sideroblasts", "aregenerative anemia", "rhabdomyosarcoma (disease)", "myelodysplastic syndrome", "monocytic leukemia", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ifosfamida: nueva indicación predicha, Carcinoma de mama femenino (female breast carcinoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -101,6 +101,20 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ifosfamida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRONOXAL 1.000 MG POLVO PARA SOLUCIÓN PARA PERFUSIÓN (número de registro 55577), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tronoxal está indicado para pacientes adultos, en monoterapia o en combinación con otros citotóxicos, radioterapia y/o cirugía en:
+> Tumores germinales de testículo
+> Para quimioterapia combinada en pacientes con tumores avanzados en estadios II a IV según la clasificación TNM (seminomas y no seminomas), que no responden o bien responden de manera insuficiente a la quimioterapia inicial o, en primera línea, en pacientes no candidatos a otros regímenes.
+
+Fuente: [TRONOXAL 1.000 MG POLVO PARA SOLUCIÓN PARA PERFUSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55577/FT_55577.html), sección 4.1 Indicaciones terapéuticas; número de registro 55577; ficha técnica actualizada: 2024-07-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ifosfamida-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -129,6 +143,19 @@ Hay estudios de fase 2 directos en cáncer de mama (un ensayo registrado de doce
 - Completar los datos del mecanismo de acción
 - Evaluar la ventaja frente a los tratamientos estándar actuales en cáncer de mama
 - Datos comparativos más recientes que aíslen la contribución de la ifosfamida
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRONOXAL 1.000 MG POLVO PARA SOLUCIÓN PARA PERFUSIÓN | Sección con fuente añadida | [TRONOXAL 1.000 MG POLVO PARA SOLUCIÓN PARA PERFUSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55577/FT_55577.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

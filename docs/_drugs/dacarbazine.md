@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 215
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "Dacarbazine"
 predicted_indications: ["upper aerodigestive tract neoplasm"]
 description: "Dacarbazine: nueva indicación predicha, Neoplasia del tracto aerodigestivo superior (upper aerodigestive tract neoplasm) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 2; autorizadas no comercializadas: 3)"
@@ -98,6 +98,21 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-dacarbazine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DACARBAZINA MEDAC 1000 mg POLVO PARA SOLUCION PARA PERFUSION (número de registro 62334), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Dacarbazina está indicado para el tratamiento de pacientes con melanoma maligno metastatizado.
+> Otras indicaciones para dacarbazina como parte de una quimioterapia combinada son:
+> - enfermedad de Hodgkin avanzada;
+> - sarcomas de partes blandas avanzados en adultos (con excepción del mesotelioma y del sarcoma de Kaposi).
+
+Fuente: [DACARBAZINA MEDAC 1000 mg POLVO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62334/FT_62334.html), sección 4.1 Indicaciones terapéuticas; número de registro 62334; ficha técnica actualizada: 2024-02-14; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dacarbazine-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -132,11 +147,12 @@ La predicción se apoya solo en literatura indirecta (nivel L4), sin ensayos cl�
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL476 (dacarbazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL476) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DACARBAZINA MEDAC 1000 mg POLVO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [DACARBAZINA MEDAC 1000 mg POLVO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62334/FT_62334.html) |
 
 <!-- review:end log -->
 

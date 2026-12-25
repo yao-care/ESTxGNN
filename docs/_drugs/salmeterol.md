@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 724
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 monitor_inn: "SALMETEROL"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome", "atopic eczema"]
 description: "Salmeterol: nueva indicación predicha, malformación respiratoria (respiratory malformation) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4)"
@@ -112,6 +112,19 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-salmeterol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BETAMICAN ACCUHALER 50 microgramos/inhalación POLVO PARA INHALACION (número de registro 59675), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Salmeterol está indicado en el tratamiento regular a largo plazo de la obstrucción reversible de vías respiratorias causada por asma y bronquitis crónica (EPOC).
+> En el asma, salmeterol está indicado en aquellos pacientes tratados con corticoides que requieran además un agonista beta de larga duración, atendiendo a las recomendaciones vigentes sobre el tratamiento del asma.
+
+Fuente: [BETAMICAN ACCUHALER 50 microgramos/inhalación POLVO PARA INHALACION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59675/FT_59675.html), sección 4.1 Indicaciones terapéuticas; número de registro 59675; ficha técnica actualizada: 2021-06-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-salmeterol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (se identificaron 100 interacciones; se muestran las principales):
@@ -145,6 +158,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Autorizaciones vigentes: 9 → 5 de 9 (4 revocadas) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BETAMICAN ACCUHALER 50 microgramos/inhalación POLVO PARA INHALACION | Sección con fuente añadida | [BETAMICAN ACCUHALER 50 microgramos/inhalación POLVO PARA INHALACION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59675/FT_59675.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 815
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "TRASTUZUMAB"
 predicted_indications: ["malignant cutaneous granular cell skin tumor", "ectomesenchymoma", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "kidney pelvis sarcomatoid transitional cell carcinoma", "prostatic urethra urothelial carcinoma"]
 description: "Trastuzumab: nueva indicación predicha, Malignant cutaneous granular cell skin tumor (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 18 (comercializadas: 17; autorizadas no comercializadas: 1)"
@@ -132,6 +132,21 @@ Entre las autorizaciones hay biosimilares como Ontruzant, Kanjinti, Trazimera, H
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-trastuzumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HERCEPTIN 150 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 00145001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cáncer de mama
+> Cáncer de mama metastásico
+> Herceptin está indicado para el tratamiento de pacientes adultos con cáncer de mama metastásico (CMM) HER2 positivo.
+> - en monoterapia para el tratamiento de aquellos pacientes que hayan recibido al menos dos regímenes quimioterápicos para su enfermedad metastásica.
+
+Fuente: [HERCEPTIN 150 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/00145001/FT_00145001.html), sección 4.1 Indicaciones terapéuticas; número de registro 00145001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-trastuzumab-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -177,6 +192,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
 | 2026-12-01 | «17 vigentes» → sin cifra ni estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HERCEPTIN 150 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [HERCEPTIN 150 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/00145001/FT_00145001.html) |
 
 <!-- review:end log -->
 

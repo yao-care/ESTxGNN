@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB01195
 monitor_inn: "Flecainide"
 predicted_indications: ["stroke disorder", "sick sinus syndrome 2, autosomal dominant", "ABri amyloidosis", "sarcoglycanopathy", "Wildervanck syndrome", "macrocephaly, dysmorphic facies, and psychomotor retardation", "duodenal obstruction", "cerebrovascular disorder", "nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Flecainida: nueva indicación predicha, Accidente cerebrovascular (stroke disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 5)"
 ---
 
@@ -103,6 +103,23 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-flecainida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLECAINIDA NORMON 100 MG COMPRIMIDOS EFG (número de registro 79329), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> A. En pacientes con taquicardia supraventricular sin cardiopatía de base, flecainida está indicado en:
+> A.1.Prevención: -
+> - Taquicardia Paroxística Supraventricular (TPSV).
+> - Taquicardia auriculoventricular por reentrada nodal.
+> - Síndrome de Wolf-Parkinson-White y condiciones similares con vías accesorias de conducción anterógrada o retrógrada.
+> - Fibrilación/Flutter supraventriculares paroxísticos sintomáticos, de forma especial la fibrilación auricular paroxística.
+
+Fuente: [FLECAINIDA NORMON 100 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79329/FT_79329.html), sección 4.1 Indicaciones terapéuticas; número de registro 79329; ficha técnica actualizada: 2026-05-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-flecainida-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el análisis de los datos compilados, no el prospecto):** la flecainida está contraindicada en cardiopatía estructural y cardiopatía isquémica. Esto limita su uso en muchos pacientes con ictus.
@@ -121,6 +138,19 @@ Ningún estudio citado aborda directamente el ictus como enfermedad tratada con 
 - Estudios que midan directamente la recurrencia de ictus o eventos cerebrovasculares con flecainida.
 - Datos de mecanismo de acción y de seguridad del prospecto, hoy ausentes en los datos compilados.
 - Análisis de la población de pacientes con ictus en la que el fármaco sería seguro, dadas las contraindicaciones en cardiopatía estructural e isquémica.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLECAINIDA NORMON 100 MG COMPRIMIDOS EFG | Sección con fuente añadida | [FLECAINIDA NORMON 100 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79329/FT_79329.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

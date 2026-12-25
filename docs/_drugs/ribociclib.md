@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 697
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "RIBOCICLIB"
 predicted_indications: ["myeloid leukemia", "thrombocytopenia", "marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets"]
 description: "Ribociclib: nueva indicación predicha, Leucemia mieloide (myeloid leukemia) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 4 (comercializadas: 3; autorizadas no comercializadas: 1)"
@@ -96,6 +96,19 @@ Las autorizaciones de la tabla pertenecen a Novartis Europharm Limited.
 
 <!-- review:end es-lic-20261201s-ribociclib-1 -->
 
+<!-- review:begin es-lsmpc-20261225-ribociclib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KISQALI 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1171221001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cáncer de mama precoz
+> Kisqali en combinación con un inhibidor de la aromatasa está indicado para el tratamiento adyuvante de pacientes con cáncer de mama precoz, positivo para el receptor hormonal (HR), negativo para el receptor 2 del factor de crecimiento epidérmico humano (HER2), con elevado riesgo de recaída (ver los criterios de selección en la sección 5.1).
+
+Fuente: [KISQALI 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171221001/FT_1171221001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1171221001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ribociclib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -140,6 +153,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8) |
 | 2026-12-01 | «las tres vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KISQALI 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [KISQALI 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171221001/FT_1171221001.html) |
 
 <!-- review:end log -->
 

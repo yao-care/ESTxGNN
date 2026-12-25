@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 476
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LISINOPRIL"
 predicted_indications: ["pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "Braddock syndrome", "chronic pulmonary heart disease", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome"]
 description: "Lisinopril: nueva indicación predicha, Pulmonary hypertension with unclear multifactorial mechanism (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -106,6 +106,21 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-lisinopril-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LISINOPRIL CINFA 20 mg COMPRIMIDOS EFG (número de registro 64562), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertensión
+> Tratamiento de la hipertensión.
+> Insuficiencia cardiaca
+> Tratamiento de la insuficiencia cardiaca sintomática.
+
+Fuente: [LISINOPRIL CINFA 20 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64562/FT_64562.html), sección 4.1 Indicaciones terapéuticas; número de registro 64562; ficha técnica actualizada: 2026-11-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lisinopril-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y enfermedades de riesgo (según el grafo de conocimiento, no el prospecto)**: angioedema (adquirido, hereditario o inducido por bloqueadores del sistema renina-angiotensina-aldosterona), enfermedad renal, enfermedad hepática y encefalopatía hepática, pancreatitis, enfermedad de la vesícula biliar, lupus eritematoso sistémico y otras enfermedades del tejido conectivo, diabetes y cetoacidosis diabética, deficiencia de potasio, neutropenia y agranulocitosis, estenosis aórtica, hipotensión, hiperparatiroidismo y enfermedad ósea.
@@ -138,6 +153,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se identificaron 20 autorizaciones vigentes, todas de monofármaco, en forma de comprimido" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Qbrelis (lisinopril) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f6e4e57-a489-4b36-b093-b93865d3717c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LISINOPRIL CINFA 20 mg COMPRIMIDOS EFG | Sección con fuente añadida | [LISINOPRIL CINFA 20 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64562/FT_64562.html) |
 
 <!-- review:end log -->
 

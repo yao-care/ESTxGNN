@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00809
 monitor_inn: "Tropicamide"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Tropicamida: nueva indicación predicha, síndrome de la cola de caballo (cauda equina syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
 ---
 
@@ -98,6 +98,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-tropicamida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MINIMS TROPICAMIDA 10 MG/ML COLIRIO EN SOLUCION EN ENVASE UNIDOSIS (número de registro 88867), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento en forma de colirio está indicado como midriático y ciclopléjico tópico de corta duración, para facilitar exploraciones oftalmológicas (monoterapia y terapia combinada) y cirugías (terapia combinada).
+> Minims Tropicamida está indicado para su uso en adultos (incluidos pacientes de edad avanzada), adolescentes y niños mayores de 6 años.
+
+Fuente: [MINIMS TROPICAMIDA 10 MG/ML COLIRIO EN SOLUCION EN ENVASE UNIDOSIS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88867/FT_88867.html), sección 4.1 Indicaciones terapéuticas; número de registro 88867; ficha técnica actualizada: 2024-01-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tropicamida-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -122,12 +135,13 @@ La predicción no cuenta con ensayos clínicos ni publicaciones que estudien dir
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Mydriacyl (tropicamide) prescribing information, Alcon Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d4f4a2e-eb00-4c65-b3fa-baf5738d468d) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Mydriacyl (tropicamide) prescribing information, Alcon Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d4f4a2e-eb00-4c65-b3fa-baf5738d468d) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MINIMS TROPICAMIDA 10 MG/ML COLIRIO EN SOLUCION EN ENVASE UNIDOSIS | Sección con fuente añadida | [MINIMS TROPICAMIDA 10 MG/ML COLIRIO EN SOLUCION EN ENVASE UNIDOSIS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88867/FT_88867.html) |
 
 <!-- review:end log -->
 

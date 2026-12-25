@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 329
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Fenfluramine"
 predicted_indications: ["proximal 16p11.2 microdeletion syndrome", "hypervitaminosis", "obsolete hypertelorism (disease)", "frontorhiny"]
 description: "Fenfluramine: nueva indicación predicha, Síndrome de microdeleción proximal 16p11.2 (proximal 16p11.2 microdeletion syndrome) (nivel de evidencia L5). Indicación original: No consta en los datos loca…"
@@ -90,6 +90,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-fenfluramine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FINTEPLA 2,2 mg/ml SOLUCION ORAL (número de registro 1201491001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Fintepla está indicado para el tratamiento de las crisis convulsivas asociadas al síndrome de Dravet y al síndrome de Lennox-Gastaut, como tratamiento complementario a otros medicamentos antiepilépticos para pacientes a partir de 2 años de edad.
+
+Fuente: [FINTEPLA 2,2 mg/ml SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201491001/FT_1201491001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1201491001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fenfluramine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proviene del prospecto): hipertensión, hipertensión pulmonar, abuso/dependencia de sustancias, diabetes mellitus tipo 1 y tipo 2, cetoacidosis diabética y glaucoma.
@@ -121,6 +133,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Fintepla (fenfluramine) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d) |
 | 2026-12-01 | «hoy se comercializa para otro uso» → consta en CIMA (FINTEPLA) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FINTEPLA 2,2 mg/ml SOLUCION ORAL | Sección con fuente añadida | [FINTEPLA 2,2 mg/ml SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201491001/FT_1201491001.html) |
 
 <!-- review:end log -->
 

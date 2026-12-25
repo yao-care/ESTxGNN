@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 290
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "enoxaparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive"]
 description: "Enoxaparin: nueva indicación predicha, Trombofilia por deficiencia de proteína C, autosómica recesiva (thrombophilia due to protein C deficiency… (nivel de evidencia L5). Indicación original: No cons…"
@@ -99,6 +99,23 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-enoxaparin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HEPAXANE 2.000 UI (20 MG)/0,2 ML SOLUCION INYECTABLE EN JERINGA PRECARGADA (número de registro 83293), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hepaxane está indicado en adultos para:
+> - la profilaxis de la enfermedad tromboembólica venosa en pacientes quirúrgicos con riesgo moderado o alto, en particular en aquellos sometidos a cirugía ortopédica o cirugía general incluyendo cirugía oncológica.
+> - la profilaxis de la enfermedad tromboembólica venosa en pacientes no quirúrgicos con una enfermedad aguda (como insuficiencia cardiaca aguda, insuficiencia respiratoria, infecciones graves o enfermedades reumáticas) y movilidad reducida con un aumento del riesgo de tromboembolismo venoso.
+> - el tratamiento de la trombosis venosa profunda (TVP) y el embolismo pulmonar (EP), excluyendo el EP que probablemente requiera tratamiento trombolítico o cirugía.
+> - el tratamiento prolongado de la trombosis venosa profunda (TVP) y el embolismo pulmonar (EP) y la prevención de su recurrencia en pacientes con cáncer activo.
+> - la prevención de la formación de coágulos en el circuito de circulación extracorpórea durante la hemodiálisis.
+
+Fuente: [HEPAXANE 2.000 UI (20 MG)/0,2 ML SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83293/FT_83293.html), sección 4.1 Indicaciones terapéuticas; número de registro 83293; ficha técnica actualizada: 2025-09-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-enoxaparin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): insuficiencia hepática, enfermedades hematológicas, trombocitopenia (incluida la trombocitopenia inducida por heparina), trastornos de la coagulación, hemofilia, osteoporosis (incluida la posmenopáusica), colitis ulcerosa y enfermedad inflamatoria intestinal, úlcera péptica activa, enfermedad de las vías biliares, ictericia obstructiva, arteriosclerosis obliterante, déficit de antitrombina III, enfermedades de la retina (retinitis, retinopatía diabética e hipertensiva, catarata diabética), endocarditis infecciosa (incluida la subaguda bacteriana), hemorragia intracraneal e intracerebral, desprendimiento de placenta, trombastenia de Glanzmann y defectos plaquetarios cualitativos.
@@ -141,6 +158,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de medicamentos con un solo principio activo)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HEPAXANE 2.000 UI (20 MG)/0,2 ML SOLUCION INYECTABLE EN JERINGA PRECARGADA | Sección con fuente añadida | [HEPAXANE 2.000 UI (20 MG)/0,2 ML SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83293/FT_83293.html) |
 
 <!-- review:end log -->
 

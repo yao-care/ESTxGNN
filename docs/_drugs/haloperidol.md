@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 390
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "HALOPERIDOL"
 predicted_indications: ["congenital disorder of glycosylation with defective fucosylation", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "myopia X-linked", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "syndromic myopia", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "atypical glycine encephalopathy"]
 description: "Haloperidol: nueva indicación predicha, Congenital disorder of glycosylation with defective fucosylation (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 5; autorizadas no comercializadas: 1)"
@@ -106,6 +106,20 @@ Las autorizaciones de la tabla son de medicamentos de un solo principio activo. 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-haloperidol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HALOPERIDOL ESTEVE 2 mg/ml SOLUCION ORAL (número de registro 58355), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Pacientes adultos de 18 años de edad y mayores
+> - Tratamiento de la esquizofrenia y el trastorno esquizoafectivo.
+> - Tratamiento urgente del síndrome confusional que no responde a terapias no farmacológicas.
+
+Fuente: [HALOPERIDOL ESTEVE 2 mg/ml SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58355/FT_58355.html), sección 4.1 Indicaciones terapéuticas; número de registro 58355; ficha técnica actualizada: 2020-07-09; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-haloperidol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: se registraron unas 100 interacciones. Entre las de nivel **mayor** figuran bupropión, morfina, claritromicina y dolasetrón. Hay además numerosas interacciones de nivel moderado, por ejemplo con famotidina, epinefrina, hidrocortisona, anfotericina B, atropina, loperamida y aprepitant.
@@ -140,6 +154,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
 | 2026-12-01 | «Las cinco» → todas | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HALOPERIDOL ESTEVE 2 mg/ml SOLUCION ORAL | Sección con fuente añadida | [HALOPERIDOL ESTEVE 2 mg/ml SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58355/FT_58355.html) |
 
 <!-- review:end log -->
 

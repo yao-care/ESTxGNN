@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 547
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "nabumetone"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "WHIM syndrome", "rheumatoid nodulosis"]
 description: "Nabumetone: nueva indicación predicha, Displasia acromesomélica, tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (nivel de evidencia L5). Indicación original: No consta en los da…"
@@ -95,6 +95,21 @@ Titular/fabricante: Viatris Healthcare Limited.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-nabumetone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RELIF 1000 MG COMPRIMIDOS DISPERSABLES (número de registro 59395), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Nabumetona está indicada en adultos para el tratamiento de diversas patologías musculoesqueléticas que requieren un tratamiento analgésico y antiinflamatorio tales como:
+> - Osteoartritis aguda y crónica.
+> - Artritis reumatoide aguda y crónica.
+> - Dolencias periarticulares agudas.
+
+Fuente: [RELIF 1000 MG COMPRIMIDOS DISPERSABLES — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59395/FT_59395.html), sección 4.1 Indicaciones terapéuticas; número de registro 59395; ficha técnica actualizada: 2025-02-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-nabumetone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): enfermedad hipertensiva/hipertensión, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, enfermedad ulcerosa péptica (incluida la activa), trastornos de la coagulación, infarto de miocardio, trombosis coronaria, enfermedad cardiovascular y cardiopatía, hemoglobinopatía, abuso/dependencia de sustancias y piouréter.
@@ -129,11 +144,12 @@ La predicción carece de ensayos clínicos, literatura y vínculo mecanístico p
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1070 (nabumetone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1070) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RELIF 1000 MG COMPRIMIDOS DISPERSABLES | Sección con fuente añadida | [RELIF 1000 MG COMPRIMIDOS DISPERSABLES — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59395/FT_59395.html) |
 
 <!-- review:end log -->
 

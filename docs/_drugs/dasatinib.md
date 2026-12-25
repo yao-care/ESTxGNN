@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 225
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 monitor_inn: "DASATINIB"
 predicted_indications: ["Ewing sarcoma", "liposarcoma", "fibromatosis, gingival", "dermatofibrosarcoma protuberans", "ovarian myxoid liposarcoma", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "hamartoma of lung"]
 description: "Dasatinib: nueva indicación predicha, Sarcoma de Ewing (Ewing sarcoma) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
@@ -125,6 +125,21 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-dasatinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DASATINIB COMBIX 70 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG (número de registro 90422), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Dasatinib Combix está indicado en adultos para el tratamiento de:
+> - Leucemia mieloide crónica (LMC) en fase crónica de nuevo diagnóstico cromosoma Filadelfia positivo (Ph+).
+> - Leucemia mieloide crónica (LMC) en fase crónica, acelerada o blástica, con resistencia o intolerancia al tratamiento previo, incluido imatinib.
+> - Leucemia linfoblástica aguda (LLA) cromosoma Filadelfia positivo (Ph+) y crisis blástica linfoide procedente de LMC con resistencia o intolerancia al tratamiento previo.
+
+Fuente: [DASATINIB COMBIX 70 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90422/FT_90422.html), sección 4.1 Indicaciones terapéuticas; número de registro 90422; ficha técnica actualizada: 2025-08-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dasatinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -170,6 +185,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Existen 20 autorizaciones vigentes en total (todas de medicamento con un único principio activo, ninguna cancelada), incluidos genéricos de " | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Sprycel (dasatinib) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4764f37b-c9e6-4ede-bcc2-8a03b7c521df) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DASATINIB COMBIX 70 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | Sección con fuente añadida | [DASATINIB COMBIX 70 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90422/FT_90422.html) |
 
 <!-- review:end log -->
 

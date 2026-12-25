@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 747
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Spironolactone"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia"]
 description: "Spironolactone: nueva indicación predicha, Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 8; autorizadas no comercializadas: 1)"
@@ -92,6 +92,19 @@ Las autorizaciones de la tabla son de principio activo único.
 
 <!-- review:end es-lic-20261124b-spironolactone-1 -->
 
+<!-- review:begin es-lsmpc-20261225-spironolactone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ESPIRONOLACTONA ORION 100 MG COMPRIMIDOS EFG (número de registro 88191), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento de la insuficiencia cardíaca sistólica crónica (clases III-IV de la New York Heart Asssociation (NYHA)) asociado a su tratamiento convencional
+> - Tratamiento de edemas causados por nefrosis cuando otros tratamientos de edemas no tienen efecto y especialmente cuando hay sospecha de hiperaldosteronismo
+
+Fuente: [ESPIRONOLACTONA ORION 100 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88191/FT_88191.html), sección 4.1 Indicaciones terapéuticas; número de registro 88191; ficha técnica actualizada: 2026-10-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-spironolactone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no provienen del texto del prospecto): enfermedad renal, anuria, pancreatitis, lupus eritematoso sistémico (incluido el pediátrico), deficiencia de potasio, diabetes mellitus, cetoacidosis diabética, hiperuricemia, gota, hiperparatiroidismo, osteítis fibrosa, coma hepático, encefalopatía hepática, ictericia neonatal, hipercalcemia, nefrocalcinosis, trastornos del metabolismo del fósforo y piouréter.
@@ -123,6 +136,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
 | 2026-12-01 | Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ESPIRONOLACTONA ORION 100 MG COMPRIMIDOS EFG | Sección con fuente añadida | [ESPIRONOLACTONA ORION 100 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88191/FT_88191.html) |
 
 <!-- review:end log -->
 

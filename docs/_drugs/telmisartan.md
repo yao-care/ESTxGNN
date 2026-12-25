@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 770
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "telmisartan"
 predicted_indications: ["Prinzmetal angina", "brain stem infarction", "ABri amyloidosis", "cerebral artery occlusion", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "intracerebral hemorrhage", "Braddock syndrome"]
 description: "Telmisartan: nueva indicación predicha, Angina de Prinzmetal (Prinzmetal angina) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -114,6 +114,23 @@ Entre las autorizaciones hay genéricos (EFG) de 20, 40 y 80 mg, en comprimido o
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-telmisartan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TELMISARTAN SANDOZ 40 mg COMPRIMIDOS EFG (número de registro 73915), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertensión
+> Tratamiento de la hipertensión esencial en adultos.
+> Prevención cardiovascular
+> Reducción de la morbilidad cardiovascular en adultos con:
+> - enfermedad cardiovascular aterotrombótica manifiesta (antecedentes de enfermedad coronaria, ictus o enfermedad arterial periférica) o
+> - diabetes mellitus tipo 2 con lesión de órgano diana documentada.
+
+Fuente: [TELMISARTAN SANDOZ 40 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/73915/FT_73915.html), sección 4.1 Indicaciones terapéuticas; número de registro 73915; ficha técnica actualizada: 2026-10-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-telmisartan-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no según el prospecto)**: se asocian al fármaco las siguientes condiciones:
@@ -155,6 +172,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Telmisartán está comercializado en España con 20 autorizaciones vigentes, todas de medicamento único (sin combinaciones) y ninguna cancelada" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
 | 2026-11-24 | «El resto son» → «Entre las autorizaciones hay» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TELMISARTAN SANDOZ 40 mg COMPRIMIDOS EFG | Sección con fuente añadida | [TELMISARTAN SANDOZ 40 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/73915/FT_73915.html) |
 
 <!-- review:end log -->
 

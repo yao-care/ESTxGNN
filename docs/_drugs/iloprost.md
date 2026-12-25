@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 405
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Iloprost: nueva indicación predicha, Hipotricosis simple del cuero cabelludo (nivel de evidencia L5). Indicación original: Hipertensión arterial pulmonar"
 monitor_inn: "ILOPROST"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "pulmonary arteriovenous malformation (disease)", "diffuse alopecia areata"]
@@ -94,6 +94,18 @@ Todas las autorizaciones son de monofármaco; el estado de cada una figura en la
 
 <!-- review:end es-lic-20261130-iloprost-1 -->
 
+<!-- review:begin es-lsmpc-20261225-iloprost-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ILOPROST ZENTIVA 10 MICROGRAMOS/ML SOLUCION PARA INHALACION POR NEBULIZADOR (número de registro 86226), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de pacientes adultos con hipertensión pulmonar primaria, clase funcional III de la NYHA, para mejorar la capacidad para realizar ejercicio físico y los síntomas.
+
+Fuente: [ILOPROST ZENTIVA 10 MICROGRAMOS/ML SOLUCION PARA INHALACION POR NEBULIZADOR — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86226/FT_86226.html), sección 4.1 Indicaciones terapéuticas; número de registro 86226; ficha técnica actualizada: 2024-02-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-iloprost-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proceden del prospecto)**: insuficiencia hepática, enfermedad pulmonar obstructiva crónica (incluida la de inicio precoz grave), trastornos hipotensivos, edema pulmonar y enfermedad bronquial.
@@ -138,6 +150,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Aurlumyn (iloprost) prescribing information, BTG International Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34036fc0-6832-d066-e063-6394a90a18a4) |
 | 2026-12-01 | «Las cinco … están vigentes» → estado según la tabla (ILOPROST ZENTIVA 20 µg/ml suspendida) | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/rest/medicamento?nregistro=86227) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ILOPROST ZENTIVA 10 MICROGRAMOS/ML SOLUCION PARA INHALACION POR NEBULIZADOR | Sección con fuente añadida | [ILOPROST ZENTIVA 10 MICROGRAMOS/ML SOLUCION PARA INHALACION POR NEBULIZADOR — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86226/FT_86226.html) |
 
 <!-- review:end log -->
 

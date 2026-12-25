@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB01196
 monitor_inn: "Estramustine"
 predicted_indications: ["fibroma of prostate", "Brenner tumor", "benign reproductive system neoplasm", "prostate leiomyoma", "benign prostate phyllodes tumor", "female breast carcinoma", "HIV infectious disease", "breast fibrocystic disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Estramustina: nueva indicación predicha, fibroma de próstata (fibroma of prostate) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0)"
 ---
 
@@ -84,6 +84,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 Esta única autorización figura como cancelada.
 
+<!-- review:begin es-lsmpc-20261225-estramustina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ESTRACYT 140 mg CAPSULAS DURAS (número de registro 54190), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento del carcinoma de próstata en estadios avanzados, especialmente en casos refractarios al tratamiento hormonal con tumores pobremente diferenciados.
+
+Fuente: [ESTRACYT 140 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/54190/FT_54190.html), sección 4.1 Indicaciones terapéuticas; número de registro 54190; ficha técnica actualizada: 2022-02-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-estramustina-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -110,6 +122,19 @@ La predicción se basa solo en el modelo (L5), sin ensayos ni publicaciones sobr
 - Datos oficiales del mecanismo de acción
 - Advertencias y contraindicaciones del prospecto de AEMPS para el cribado de seguridad
 - Una justificación de riesgo-beneficio para un fármaco citotóxico en una lesión benigna
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ESTRACYT 140 mg CAPSULAS DURAS | Sección con fuente añadida | [ESTRACYT 140 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/54190/FT_54190.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

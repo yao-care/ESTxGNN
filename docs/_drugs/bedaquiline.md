@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Bedaquiline"
 predicted_indications: ["vulvovaginal candidiasis", "fascioliasis", "urea cycle disorder", "esophageal candidiasis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bedaquiline: nueva indicación predicha, Candidiasis vulvovaginal (vulvovaginal candidiasis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1; autorizadas no comercializadas: 1)"
 ---
 
@@ -81,6 +81,18 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-bedaquiline-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SIRTURO 100 MG COMPRIMIDOS (número de registro 113901002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> SIRTURO está indicado en adultos como parte de un tratamiento combinado de la tuberculosis pulmonar multirresistente (MDR-TB) cuando un régimen de tratamiento efectivo no puede instaurarse por motivos de resistencia y tolerabilidad (ver secciones 4.2, 4.4 y 5.1). Se deben seguir las recomendaciones oficiales sobre el uso adecuado de los antibacterianos.
+
+Fuente: [SIRTURO 100 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113901002/FT_113901002.html), sección 4.1 Indicaciones terapéuticas; número de registro 113901002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-bedaquiline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total; las principales de nivel mayor incluyen dexametasona, claritromicina, ácido picosulfúrico, polietilenglicol (3350 con electrolitos), dolasetrón, palonosetrón y sulfato de sodio. Entre las de nivel moderado figuran acarbosa, famotidina, doxiciclina, pioglitazona, loperamida, bupropión, bisacodilo, ácido quenodesoxicólico, minociclina, oxandrolona, oximetolona, tetraciclina y naltrexona.
@@ -99,6 +111,19 @@ La predicción carece de ensayos clínicos y de literatura, no existe un víncul
 - Datos del mecanismo de acción detallado
 - Advertencias y contraindicaciones del prospecto de AEMPS
 - Evaluación de compatibilidad de la vía de administración (actualmente solo comprimidos orales)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SIRTURO 100 MG COMPRIMIDOS | Sección con fuente añadida | [SIRTURO 100 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113901002/FT_113901002.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

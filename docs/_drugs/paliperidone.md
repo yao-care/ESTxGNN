@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 604
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Paliperidone"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "myopia X-linked", "syndromic myopia", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "myopia 26, X-linked, female-limited", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "atypical glycine encephalopathy"]
 description: "Paliperidone: nueva indicación predicha, Distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies) (nivel de evidencia L5). Indicación original: …"
@@ -94,6 +94,19 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-paliperidone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PALIPERIDONA TEVA-RATIOPHARM 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG (número de registro 83112), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Paliperidona está indicado en el tratamiento de la esquizofrenia en adultos y en adolescentes de 15 años de edad en adelante.
+> Paliperidona está indicado en el tratamiento del trastorno esquizoafectivo en adultos.
+
+Fuente: [PALIPERIDONA TEVA-RATIOPHARM 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83112/FT_83112.html), sección 4.1 Indicaciones terapéuticas; número de registro 83112; ficha técnica actualizada: 2025-10-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-paliperidone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de precaución según el grafo de conocimiento** (no proceden del texto del prospecto): síndrome de QT largo (incluida la forma familiar) y torsades de pointes; hipotensión ortostática, trastornos hipotensivos y síndrome de taquicardia postural ortostática; atrofia multisistémica; epilepsia; enfermedades de los ganglios basales y distonías focales; diabetes mellitus, hiperglucemia y cetoacidosis diabética; neutropenia y agranulocitosis; infarto de miocardio y trombosis coronaria; hiperlipidemia, obesidad; enfermedad de Crohn y enfermedad inflamatoria intestinal; carcinoma de mama femenino; insuficiencia renal; deficiencia de potasio; hemoglobinopatías.
@@ -125,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
 | 2026-11-24 | «20 autorizaciones vigentes» → sin cifra | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PALIPERIDONA TEVA-RATIOPHARM 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG | Sección con fuente añadida | [PALIPERIDONA TEVA-RATIOPHARM 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83112/FT_83112.html) |
 
 <!-- review:end log -->
 

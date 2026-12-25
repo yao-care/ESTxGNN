@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 603
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Palbociclib: nueva indicación predicha, Hipertiroidismo (nivel de evidencia L5). Indicación original: No disponible en los datos de autorización (el texto de indicación es…"
 monitor_inn: "PALBOCICLIB"
 predicted_indications: ["hyperthyroidism", "rheumatoid arthritis", "thrombotic disease", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta"]
@@ -106,6 +106,20 @@ Entre las autorizaciones figura IBRANCE 125 MG comprimidos recubiertos con pelí
 
 <!-- review:end es-lic-20261124-palbociclib-1 -->
 
+<!-- review:begin es-lsmpc-20261225-palbociclib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IBRANCE 75 MG CAPSULAS DURAS (número de registro 1161147001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> IBRANCE está indicado para el tratamiento del cáncer de mama metastásico o localmente avanzado, positivo para el receptor hormonal (RH) y negativo para el receptor 2 del factor de crecimiento epidérmico humano (HER2):
+> - en combinación con un inhibidor de la aromatasa;
+> - en combinación con fulvestrant en mujeres que hayan recibido hormonoterapia previa (ver sección 5.1).
+
+Fuente: [IBRANCE 75 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1161147001/FT_1161147001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1161147001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-palbociclib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -147,6 +161,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ibrance (palbociclib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792) |
 | 2026-11-24 | Eliminado: «no listada por el límite de cinco»; «Hay una sexta autorización» → «Entre las autorizaciones figura» | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IBRANCE 75 MG CAPSULAS DURAS | Sección con fuente añadida | [IBRANCE 75 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1161147001/FT_1161147001.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 851
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Vindesine"
 predicted_indications: ["ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction", "neuroblastoma", "retroperitoneal neoplasm"]
 description: "Vindesine: nueva indicación predicha, Ganglioneuroblastoma (ganglioneuroblastoma (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0)"
@@ -113,6 +113,22 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-vindesine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ENISON 5 MG POLVO PARA SOLUCIoN INYECTABLE (número de registro 55626), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Enison, sulfato de vindesina, está indicado para el tratamiento paliativo de los siguientes procesos:
+> - Leucemias agudas infantiles resistente a otras terapias.
+> - Crisis blásticas de leucemia mieloide crónica.
+> - Carcinoma de mama avanzado y melanoma maligno que no responden a otras formas de terapia.
+> - Otros tumores en los que se ha apreciado actividad terapéutica.
+
+Fuente: [ENISON 5 MG POLVO PARA SOLUCIoN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55626/FT_55626.html), sección 4.1 Indicaciones terapéuticas; número de registro 55626; ficha técnica actualizada: 2022-01-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vindesine-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -147,6 +163,19 @@ Para ganglioneuroblastoma solo existe la predicción del modelo (L5), sin ensayo
 - Obtener datos del mecanismo de acción desde DrugBank
 - Comparar vindesina frente a vincristina en neuroblastoma/ganglioneuroblastoma, con revisión sistemática y datos específicos de ganglioneuroblastoma
 - Plan de monitoreo de seguridad para población pediátrica (neurotoxicidad, mielosupresión)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ENISON 5 MG POLVO PARA SOLUCIoN INYECTABLE | Sección con fuente añadida | [ENISON 5 MG POLVO PARA SOLUCIoN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55626/FT_55626.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

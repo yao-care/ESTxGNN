@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Lidocaine"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "papillary conjunctivitis", "rosacea conjunctivitis", "exposure keratitis", "atopic conjunctivitis", "conjunctival disorder", "nephrotic syndrome", "non-human animal disease", "tinea corporis", "sporadic idiopathic steroid-resistant nephrotic syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lidocaine: nueva indicación predicha, Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -92,6 +92,18 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-lidocaine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LIDOCAINA NORMON 50 mg/ml SOLUCION INYECTABLE EFG (número de registro 69209), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento está indicado para su suo en anestesia por infiltración, anestesia regional intravenosa, bloqueo de nervios y anestesia epidural.
+
+Fuente: [LIDOCAINA NORMON 50 mg/ml SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69209/FT_69209.html), sección 4.1 Indicaciones terapéuticas; número de registro 69209; ficha técnica actualizada: 2026-04-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lidocaine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones registradas en el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, insuficiencia hepática, epilepsia, enfermedad renal, cirrosis hepática, glaucoma de ángulo abierto, insuficiencia suprarrenal, hipotiroidismo, queratitis por herpes simple, infección por varicela zóster, dermatitis atópica, osteoporosis, trastornos psicóticos y esquizoafectivos, infecciones fúngicas, dermatofitosis, déficit de potasio y gastritis, entre otras.
@@ -126,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
 | 2026-11-24 | «(al menos 20)» eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LIDOCAINA NORMON 50 mg/ml SOLUCION INYECTABLE EFG | Sección con fuente añadida | [LIDOCAINA NORMON 50 mg/ml SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69209/FT_69209.html) |
 
 <!-- review:end log -->
 

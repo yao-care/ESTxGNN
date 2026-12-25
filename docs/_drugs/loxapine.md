@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 489
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Loxapine"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "syndromic myopia", "atypical glycine encephalopathy"]
 description: "Loxapine: nueva indicación predicha, Retinal dystrophy with or without extraocular anomalies (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1; autorizadas no comercializadas: 1)"
@@ -106,6 +106,18 @@ Las autorizaciones de la tabla corresponden al titular Ferrer Internacional S.A.
 
 <!-- review:end es-lic-20261201s-loxapine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-loxapine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ADASUVE 9,1 MG POLVO PARA INHALACION (UNIDOSIS) (número de registro 113823002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> ADASUVE está indicado para el control rápido de la agitación de leve a moderada en pacientes adultos con esquizofrenia o trastorno bipolar. Los pacientes deben recibir tratamiento regular inmediatamente después de controlar los síntomas de agitación aguda.
+
+Fuente: [ADASUVE 9,1 MG POLVO PARA INHALACION (UNIDOSIS) — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113823002/FT_113823002.html), sección 4.1 Indicaciones terapéuticas; número de registro 113823002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-loxapine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo (según el grafo de conocimiento, no según el prospecto):** epilepsia, hiperplasia benigna de próstata, abuso o dependencia de sustancias, carcinoma de mama femenino, enfermedad cardiovascular, cardiopatía, glaucoma, síndrome neuroléptico maligno, enfermedad de Alzheimer, discinesia tardía, discinesia linguo-facial-bucal e hiperprolactinemia (incluidas las formas familiar y adquirida, y el tumor hipofisario productor de prolactina).
@@ -151,6 +163,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: loxapine prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e412c36-66b0-444b-833b-cea79976844e) |
 | 2026-12-01 | «ambas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «formulación inhalada comercializada» → consta en CIMA (ADASUVE) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ADASUVE 9,1 MG POLVO PARA INHALACION (UNIDOSIS) | Sección con fuente añadida | [ADASUVE 9,1 MG POLVO PARA INHALACION (UNIDOSIS) — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113823002/FT_113823002.html) |
 
 <!-- review:end log -->
 

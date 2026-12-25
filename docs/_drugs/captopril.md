@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "CAPTOPRIL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Captopril: nueva indicación predicha, hipertensión renal maligna (malignant hypertensive renal disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -101,6 +101,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-captopril-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CAPTOPRIL CINFA 50 mg COMPRIMIDOS EFG (número de registro 62305), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertensión: captopril está indicado en el tratamiento de la hipertensión.
+> Insuficiencia cardíaca: captopril está indicado en el tratamiento de la insuficiencia cardíaca crónica con reducción de la función ventricular sistólica, en combinación con diuréticos y, cuando sea apropiado, con digitálicos y betabloqueantes.
+
+Fuente: [CAPTOPRIL CINFA 50 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62305/FT_62305.html), sección 4.1 Indicaciones terapéuticas; número de registro 62305; ficha técnica actualizada: 2026-10-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-captopril-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (nivel moderado, entre otras): hidrocortisona, dexametasona, betametasona, triamcinolona, budesonida, metformina, alogliptina, canagliflozina, dapagliflozina, empagliflozina, ertugliflozina, exenatida, bupropión, morfina, ácido acetilsalicílico, dronabinol, clorpropamida y acetohexamida. Con nivel menor: hidróxido de aluminio y carbonato de calcio. Se identificaron 100 interacciones en total; aquí se muestran las primeras 20.
@@ -130,6 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: captopril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ccbffd30-4b21-4522-bdb8-abba8d592017) |
 | 2026-11-24 | «20 … 6 vigentes y 14 canceladas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CAPTOPRIL CINFA 50 mg COMPRIMIDOS EFG | Sección con fuente añadida | [CAPTOPRIL CINFA 50 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62305/FT_62305.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 354
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Folic Acid: nueva indicación predicha, Enfermedad metabólica de la biotina (nivel de evidencia L5). Indicación original: Deficiencia de vitaminas / anemia por deficiencia de ácido fólico (se…"
 monitor_inn: "Folic acid"
 predicted_indications: ["biotin metabolic disease"]
@@ -108,6 +108,19 @@ Se muestran las 8 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-folic_acid-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACIDO FOLICO QUALIGEN 5 MG COMPRIMIDOS (número de registro 84087), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Prevención y tratamiento de la deficiencia de ácido fólico en mujeres embarazadas como prevención de defectos en el tubo neural (espina bífida, anencefalia, encefalocele) y otros defectos congénitos, especialmente en mujeres con antecedentes de hijo ó feto con estas deficiencias en el tubo neural, durante cuatro semanas antes de la concepción y los tres primeros meses de gestación.
+> - Tratamiento del déficit de ácido fólico que cursa en procesos como anemias megaloblásticas, alcoholismo, síndromes de malabsorción
+
+Fuente: [ACIDO FOLICO QUALIGEN 5 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84087/FT_84087.html), sección 4.1 Indicaciones terapéuticas; número de registro 84087; ficha técnica actualizada: 2026-02-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-folic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proviene del prospecto)**: el modelo asocia el fármaco con contraindicaciones en enfermedades como anemia hemolítica, enfermedad renal, diabetes mellitus, cetoacidosis diabética, úlcera péptica, enfermedad inflamatoria intestinal, colitis ulcerosa, hemocromatosis hereditaria, enfermedad de Wilson, nefrolitiasis, hipercalcemia, hiperparatiroidismo, sarcoidosis, anemia falciforme, hiperoxaluria primaria y trastorno bipolar, entre otras. Estas asociaciones requieren verificación con la ficha técnica, ya que algunas parecen reflejar relaciones de clase y no contraindicaciones propias del ácido fólico.
@@ -142,6 +155,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Existen 7 autorizaciones vigentes en total (todas de monofármaco); aquí se muestran las 5 principales" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Quiofic (folic acid) prescribing information, Solubiomix, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b868b314-591d-458b-be82-2bcd0b73cce1) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACIDO FOLICO QUALIGEN 5 MG COMPRIMIDOS | Sección con fuente añadida | [ACIDO FOLICO QUALIGEN 5 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84087/FT_84087.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 647
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pixantrone: nueva indicación predicha, Catarata diabética (nivel de evidencia L5). Indicación original: No disponible en la autorización de AEMPS (el texto de indicación est…"
 monitor_inn: "pixantrone"
 predicted_indications: ["diabetic cataract"]
@@ -100,6 +100,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-pixantrone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PIXUVRI 29 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 112764001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Pixuvri está indicado como monoterapia para el tratamiento de pacientes adultos con linfomas no hodgkinianos (LNH) de linfocitos B agresivos, multirrecidivantes o resistentes al tratamiento. No se ha establecido el beneficio del tratamiento con pixantrona en pacientes cuando se utiliza como quimioterapia de quinta línea o más en pacientes refractarios al tratamiento anterior.
+
+Fuente: [PIXUVRI 29 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/112764001/FT_112764001.html), sección 4.1 Indicaciones terapéuticas; número de registro 112764001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pixantrone-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -142,6 +154,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL167731 (pixantrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL167731) |
 | 2026-12-01 | «no comercializado; solo canceladas» → remite a la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PIXUVRI 29 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [PIXUVRI 29 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/112764001/FT_112764001.html) |
 
 <!-- review:end log -->
 

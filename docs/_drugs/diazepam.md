@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 245
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DIAZEPAM"
 predicted_indications: ["insomnia (disease)", "cauda equina syndrome", "sleep disorder, initiating and maintaining sleep", "attention deficit hyperactivity disorder, inattentive type", "barbiturate abuse", "hallucinogen abuse", "antidepressant type abuse", "specific developmental disorder", "attention deficit-hyperactivity disorder", "obsolete neurogenic bladder (disease)"]
 description: "Diazepam: nueva indicación predicha, Insomnio (insomnia (disease)) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
@@ -103,6 +103,20 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-diazepam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DIAZEPAM VIR 10 MG COMPRIMIDOS EFG (número de registro 82223), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ansiedad
+> Las benzodiazepinas sólo están indicadas para el tratamiento de un trastorno intenso, que limita la actividad del paciente o lo somete a una situación de estrés importante.
+> Por vía oral diazepam está indicado para la supresión sintomática de la ansiedad, la agitación y la tensión psíquica debidas a estados psiconeuróticos y trastornos situacionales transitorios.
+
+Fuente: [DIAZEPAM VIR 10 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82223/FT_82223.html), sección 4.1 Indicaciones terapéuticas; número de registro 82223; ficha técnica actualizada: 2026-09-08; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-diazepam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 100 interacciones. Entre las principales:
@@ -137,6 +151,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «De las 20…, 18 vigentes y 2 canceladas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DIAZEPAM VIR 10 MG COMPRIMIDOS EFG | Sección con fuente añadida | [DIAZEPAM VIR 10 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82223/FT_82223.html) |
 
 <!-- review:end log -->
 

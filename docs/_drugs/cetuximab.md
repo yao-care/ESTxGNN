@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 168
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CETUXIMAB"
 predicted_indications: ["bronchial adenomas/carcinoids childhood", "chondroid hamartoma", "ductal or ductular proliferation", "non-seminomatous lesion", "tumor of testis and paratestis", "odontogenic cyst", "thyroglossal duct cyst", "epiglottis neoplasm", "cystic neoplasm", "pre-malignant neoplasm"]
 description: "Cetuximab: nueva indicación predicha, Bronchial adenomas/carcinoids childhood (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -98,6 +98,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-cetuximab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ERBITUX 5 MG/ML SOLUCION PARA PERFUSION (número de registro 04281003), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Erbitux está indicado para el tratamiento de pacientes con cáncer colorrectal metastásico, con expresión del receptor del factor de crecimiento epidérmico (EGFR), con gen RAS de tipo nativo
+> - En combinación con quimioterapia basada en irinotecán.
+
+Fuente: [ERBITUX 5 MG/ML SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/04281003/FT_04281003.html), sección 4.1 Indicaciones terapéuticas; número de registro 04281003; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cetuximab-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -134,6 +147,19 @@ La indicación principal predicha solo cuenta con la puntuación del modelo (L5)
 - Evidencia preclínica o clínica específica en carcinoides bronquiales (expresión de EGFR en el tejido tumoral).
 - Priorizar, como líneas alternativas de investigación, la revisión de resultados de NCT01192087 y PMID 18804410 (carcinomas de glándulas salivales) y de NCT00524017 (lesiones premalignas aerodigestivas).
 - Valorar un plan de monitoreo de seguridad, dadas las reacciones cutáneas y a la perfusión asociadas a cetuximab.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ERBITUX 5 MG/ML SOLUCION PARA PERFUSION | Sección con fuente añadida | [ERBITUX 5 MG/ML SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/04281003/FT_04281003.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

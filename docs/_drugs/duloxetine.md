@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 270
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Duloxetine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "obsessive-compulsive disorder", "histrionic personality disorder (disease)", "paranoid personality disorder", "schizoid personality disorder", "schizotypal personality disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type"]
 description: "Duloxetine: nueva indicación predicha, Benign paroxysmal torticollis of infancy (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -117,6 +117,21 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-duloxetine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DULOXETINA CINFAMED 120 MG CAPSULAS DURAS GASTRORRESISTENTES (número de registro 88002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento del trastorno depresivo mayor.
+> Tratamiento del trastorno de ansiedad generalizada.
+> duloxetina cinfamed está indicado en adultos.
+> Para más información ver sección 5.1.
+
+Fuente: [DULOXETINA CINFAMED 120 MG CAPSULAS DURAS GASTRORRESISTENTES — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88002/FT_88002.html), sección 4.1 Indicaciones terapéuticas; número de registro 88002; ficha técnica actualizada: 2026-09-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-duloxetine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proviene del prospecto):** hipertensión, hipotensión ortostática, atrofia multisistémica, síndrome de taquicardia ortostática postural, epilepsia, trastorno bipolar, trastorno afectivo mayor, enfermedad hepática (incluidos cirrosis, hígado graso y hepatitis), enfermedad de la vesícula biliar, hiperglucemia, abuso/dependencia de sustancias, trastornos de la coagulación, glaucoma de ángulo cerrado, síndrome neuroléptico maligno, síndrome de secreción inadecuada de ADH (incluida la forma nefrogénica) y síndrome serotoninérgico.
@@ -148,6 +163,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes en total (todas de principio activo único, ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DULOXETINA CINFAMED 120 MG CAPSULAS DURAS GASTRORRESISTENTES | Sección con fuente añadida | [DULOXETINA CINFAMED 120 MG CAPSULAS DURAS GASTRORRESISTENTES — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88002/FT_88002.html) |
 
 <!-- review:end log -->
 

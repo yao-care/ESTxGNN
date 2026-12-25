@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 246
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "dibotermin alfa"
 predicted_indications: ["esotropia", "HER2 positive breast carcinoma", "normal breast-like subtype of breast carcinoma", "progesterone-receptor positive breast cancer", "breast tumor luminal A or B", "progesterone-receptor negative breast cancer", "non-syndromic esophageal malformation", "multifocal choroiditis", "atypical coarctation of aorta"]
 description: "Dibotermin Alfa: nueva indicación predicha, Esotropía (esotropia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -95,6 +95,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-dibotermin_alfa-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de INDUCTOS 1,5 MG/ML POLVO, DISOLVENTE Y MATRIZ PARA MATRIZ DE IMPLANTACIÓN (número de registro 02226001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> InductOs está indicado en la fusión intersomática lumbar de un único nivel como sustituto del injerto de hueso autógeno en adultos con discopatía degenerativa que han sido sometidos a tratamiento no quirúrgico durante al menos 6 meses.
+> InductOs está indicado en el tratamiento de fracturas agudas de tibia en adultos, como adyuvante al tratamiento estándar consistente en la reducción de la fractura abierta y la fijación de clavos intramedulares no fresados.
+
+Fuente: [INDUCTOS 1,5 MG/ML POLVO, DISOLVENTE Y MATRIZ PARA MATRIZ DE IMPLANTACIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/02226001/FT_02226001.html), sección 4.1 Indicaciones terapéuticas; número de registro 02226001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dibotermin_alfa-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -121,11 +134,12 @@ La predicción para esotropía se basa únicamente en el modelo (L5), sin ensayo
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2109171 (dibotermin alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109171) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de INDUCTOS 1,5 MG/ML POLVO, DISOLVENTE Y MATRIZ PARA MATRIZ DE IMPLANTACIÓN | Sección con fuente añadida | [INDUCTOS 1,5 MG/ML POLVO, DISOLVENTE Y MATRIZ PARA MATRIZ DE IMPLANTACIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/02226001/FT_02226001.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 672
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pseudoephedrine: nueva indicación predicha, Enfermedad de la cavidad nasal (nivel de evidencia L5). Indicación original: Rinitis alérgica"
 monitor_inn: "pseudoephedrine"
 predicted_indications: ["nasal cavity disease", "allergic urticaria"]
@@ -119,6 +119,18 @@ Hay autorizaciones vigentes; el medicamento está comercializado.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-pseudoephedrine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RESPIDINA 120 MG COMPRIMIDOS DE LIBERACION PROLONGADA (número de registro 82731), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio local y temporal de la congestión nasal asociada a rinitis, resfriado común y gripe para adultos y adolescentes a partir de 12 años.
+
+Fuente: [RESPIDINA 120 MG COMPRIMIDOS DE LIBERACION PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82731/FT_82731.html), sección 4.1 Indicaciones terapéuticas; número de registro 82731; ficha técnica actualizada: 2024-04-19; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pseudoephedrine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, enfermedad coronaria, insuficiencia cardíaca congestiva, accidente cerebrovascular y trastornos cerebrovasculares, epilepsia, hipertrofia prostática benigna, hipotiroidismo, diabetes mellitus y cetoacidosis diabética, insuficiencia y enfermedad hepática, enfermedad renal, EPOC, úlcera gástrica o péptica, enfermedad inflamatoria intestinal, pancreatitis, enfermedad de la vesícula biliar, trastornos de la coagulación, dependencia de sustancias, entre otras.
@@ -152,6 +164,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «12 autorizaciones vigentes en total» → sin cifra | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RESPIDINA 120 MG COMPRIMIDOS DE LIBERACION PROLONGADA | Sección con fuente añadida | [RESPIDINA 120 MG COMPRIMIDOS DE LIBERACION PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82731/FT_82731.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 512
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Methotrexate"
 predicted_indications: ["pulmonary blastoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "Hodgkins lymphoma", "rhabdomyosarcoma (disease)", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
 description: "Methotrexate: nueva indicación predicha, Pulmonary blastoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -131,6 +131,22 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-methotrexate-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METOJECT PEN 30 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA (número de registro 78631), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Metoject PEN está indicado para el tratamiento de:
+> - la artritis reumatoide activa en pacientes adultos,
+> - formas poliartríticas de artritis idiopática juvenil activa severa, cuando la respuesta a los antiinflamatorios no esteroideos (AINE) no ha sido adecuada,
+> - la psoriasis moderada a grave en pacientes adultos que son candidatos a tratamiento sistémico, y la artritis psoriásica grave en adultos,
+> - la enfermedad de Crohn leve a moderada, solo o en combinación con corticosteroides, en pacientes adultos refractarios o intolerantes a tiopurinas.
+
+Fuente: [METOJECT PEN 30 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78631/FT_78631.html), sección 4.1 Indicaciones terapéuticas; número de registro 78631; ficha técnica actualizada: 2026-11-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-methotrexate-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -189,6 +205,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes (todas de medicamento con un único principio activo, ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METOJECT PEN 30 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA | Sección con fuente añadida | [METOJECT PEN 30 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78631/FT_78631.html) |
 
 <!-- review:end log -->
 

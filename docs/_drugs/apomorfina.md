@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00714
 monitor_inn: "Apomorphine"
 predicted_indications: ["polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "congenital disorder of glycosylation with defective fucosylation", "retinal dystrophy with or without extraocular anomalies", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "schizophrenia", "myopia X-linked", "atypical glycine encephalopathy", "myopia 26, X-linked, female-limited", "syndromic myopia", "hydranencephaly (disease)"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Apomorfina: nueva indicación predicha, Polimicrogiria perisilviana con hipoplasia cerebelosa y artrogriposis (polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis) (nivel de evidencia L5)."
 ---
 
@@ -91,6 +91,18 @@ Se muestran 10 de 16 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-apomorfina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de APODEV 5 MG/ML SOLUCIÓN PARA PERFUSIÓN EFG (número de registro 88396), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de las fluctuaciones motoras (fenómenos "on-off") en pacientes con enfermedad de Parkinson que no están suficientemente controlados con la medicación antiparkinsoniana oral.
+
+Fuente: [APODEV 5 MG/ML SOLUCIÓN PARA PERFUSIÓN EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88396/FT_88396.html), sección 4.1 Indicaciones terapéuticas; número de registro 88396; ficha técnica actualizada: 2026-11-30; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-apomorfina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -107,6 +119,19 @@ La predicción no cuenta con ensayos clínicos ni literatura, y no existe un ví
 - Estudios preclínicos que respalden la hipótesis
 - Información de seguridad del prospecto (advertencias y contraindicaciones) para el análisis de seguridad
 - Evaluación de la compatibilidad de las vías de administración disponibles
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de APODEV 5 MG/ML SOLUCIÓN PARA PERFUSIÓN EFG | Sección con fuente añadida | [APODEV 5 MG/ML SOLUCIÓN PARA PERFUSIÓN EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88396/FT_88396.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

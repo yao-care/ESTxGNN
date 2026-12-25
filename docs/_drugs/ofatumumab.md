@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 4
 monitor_inn: "OFATUMUMAB"
 predicted_indications: ["follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma", "Langerhans cell histiocytosis"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Ofatumumab: nueva indicación predicha, Linfoma folicular (follicular lymphoma) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1; autorizadas no comercializadas: 1)"
 ---
 
@@ -112,6 +112,18 @@ Las autorizaciones corresponden a un único principio activo (titular: Novartis 
 
 <!-- review:end es-lic-20261125-ofatumumab-1 -->
 
+<!-- review:begin es-lsmpc-20261225-ofatumumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KESIMPTA 20 mg SOLUCION INYECTABLE EN PLUMA PRECARGADA (número de registro 121532003), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Kesimpta está indicado para el tratamiento de pacientes adultos con formas recurrentes de esclerosis múltiple (EMR) con enfermedad activa definida por características clínicas o de imagen (ver sección 5.1).
+
+Fuente: [KESIMPTA 20 mg SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/121532003/FT_121532003.html), sección 4.1 Indicaciones terapéuticas; número de registro 121532003; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ofatumumab-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -160,6 +172,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | Singular → plural (se añade una importación paralela) | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-25 | Singular → plural | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KESIMPTA 20 mg SOLUCION INYECTABLE EN PLUMA PRECARGADA | Sección con fuente añadida | [KESIMPTA 20 mg SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/121532003/FT_121532003.html) |
 
 <!-- review:end log -->
 

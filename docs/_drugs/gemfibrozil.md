@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 373
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "gemfibrozil"
 predicted_indications: ["rheumatoid arthritis", "multiple endocrine neoplasia", "HIV infectious disease", "hypoalphalipoproteinemia", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "methemoglobinemia, alpha type", "sclerosing cholangitis", "methemoglobin reductase deficiency"]
 description: "Gemfibrozil: nueva indicación predicha, Artritis reumatoide (rheumatoid arthritis) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 8 (comercializadas: 8)"
@@ -111,6 +111,21 @@ Se muestran las 8 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-gemfibrozil-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LOPID 900 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 61026), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Lopid está indicado como complemento de la dieta y otro tratamiento no farmacológico (como ejercicio, pérdida de peso) para lo siguiente:
+> - Tratamiento de hipertrigliceridemia grave con o sin colesterol HDL bajo.
+> - Hiperlipidemia mixta cuando las estatinas están contraindicadas o no se toleran.
+> - Hipercolesterolemia primaria cuando las estatinas están contraindicadas o no se toleran.
+
+Fuente: [LOPID 900 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61026/FT_61026.html), sección 4.1 Indicaciones terapéuticas; número de registro 61026; ficha técnica actualizada: 2025-12-18; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-gemfibrozil-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): enfermedad hepática, enfermedad de la vesícula biliar, colelitiasis, colecistolitiasis, coledocolitiasis, colangitis biliar primaria, trombocitopenia, anemia (incluida la macrocítica), leucopenia, insuficiencia renal y síndrome de Reynolds.
@@ -155,6 +170,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: gemfibrozil prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5501438d-5247-4f2a-8e15-085276d01725) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número de autorizaciones | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LOPID 900 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [LOPID 900 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/61026/FT_61026.html) |
 
 <!-- review:end log -->
 

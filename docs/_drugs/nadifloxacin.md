@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 548
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nadifloxacin: nueva indicación predicha, Malaria (nivel de evidencia L5). Indicación original: Acné (según la base de conocimiento del modelo"
 monitor_inn: "nadifloxacin"
 predicted_indications: ["malaria"]
@@ -94,6 +94,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-nadifloxacin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NADIXA 1% CREMA (número de registro 64291), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento tópico de las formas inflamatorias leves o moderadas del acné vulgaris (acné papulopustular, grado I-II).
+
+Fuente: [NADIXA 1% CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64291/FT_64291.html), sección 4.1 Indicaciones terapéuticas; número de registro 64291; ficha técnica actualizada: 2024-11-11; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-nadifloxacin-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. No se encontraron interacciones farmacológicas registradas en los datos compilados.
@@ -121,6 +133,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «comercializada en crema» → consta en CIMA en crema | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «formulado y comercializado» → formulado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NADIXA 1% CREMA | Sección con fuente añadida | [NADIXA 1% CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64291/FT_64291.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 584
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 monitor_inn: "Olanzapine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia"]
 description: "Olanzapine: nueva indicación predicha, Torticolis paroxistica benigna de la infancia (benign paroxysmal torticollis of infancy) (nivel de evidencia L5). Indicación original: No consta en los datos lo…"
@@ -110,6 +110,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-olanzapine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OLANZAPINA MABO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 71333), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Olanzapina está indicada en el tratamiento de la esquizofrenia.
+> Olanzapina es efectiva en el mantenimiento de la mejoría clínica durante el tratamiento de continuación en los pacientes que muestran una respuesta terapéutica inicial.
+
+Fuente: [OLANZAPINA MABO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/71333/FT_71333.html), sección 4.1 Indicaciones terapéuticas; número de registro 71333; ficha técnica actualizada: 2026-10-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-olanzapine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo (segun el grafo de conocimiento, no del prospecto)**: hipotension ortostatica y trastornos hipotensivos, insuficiencia y enfermedad hepatica, cirrosis, epilepsia, diabetes mellitus, hiperglucemia y cetoacidosis diabetica, hiperlipidemia e hipertrigliceridemia, obesidad, neutropenia y agranulocitosis, hiperplasia prostatica benigna, enfermedad de la vesicula biliar, trastornos de la coagulacion, carcinoma de mama femenino, y enfermedad cerebrovascular (ictus, infarto cerebral) o cardiovascular (infarto de miocardio, trombosis coronaria).
@@ -143,6 +156,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de medicamentos de un solo principio activo)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-20 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OLANZAPINA MABO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [OLANZAPINA MABO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/71333/FT_71333.html) |
 
 <!-- review:end log -->
 

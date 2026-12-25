@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 344
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "fluorometholone"
 predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", "otitis externa", "infective urethral stricture", "post-infectious syndrome", "punctate epithelial keratoconjunctivitis", "infection-related hemolytic uremic syndrome", "Chagas cardiomyopathy", "glaucomatocyclitic crisis"]
 description: "Fluorometholone: nueva indicación predicha, Postinfectious vasculitis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 2)"
@@ -105,6 +105,19 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-fluorometholone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ISOPTO FLUCON 1 MG/ML COLIRIO EN SUSPENSION (número de registro 56132), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Isopto Flucon está indicado en el tratamiento de procesos inflamatorios no infecciosos del segmento anterior del ojo, córnea y conjuntivas palpebral y bulbar que responden a corticosteroides.
+> Por sus peculiares características se recomienda especialmente en procesos que requieren el uso de corticosteroides por un tiempo más prolongado de lo habitual.
+
+Fuente: [ISOPTO FLUCON 1 MG/ML COLIRIO EN SUSPENSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56132/FT_56132.html), sección 4.1 Indicaciones terapéuticas; número de registro 56132; ficha técnica actualizada: 2025-09-18; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fluorometholone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): queratitis por virus del herpes simple, glaucoma de ángulo abierto, hipertensión ocular, infecciones oculares (incluidas fúngicas, virales y tuberculosis ocular), conjuntivitis infecciosa, diabetes mellitus, cetoacidosis diabética, porfiria y trastornos del metabolismo de porfirinas, deficiencia de G6PD, enfermedad de depósito de glucógeno, cistinuria, galactosemia y pigmentación corneal.
@@ -131,11 +144,12 @@ La predicción para vasculitis postinfecciosa tiene un puntaje alto en el modelo
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Fluorometholone Ophthalmic Suspension (fluorometholone) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7988a3b-e432-4d42-a8d2-63ca017e6a01) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ISOPTO FLUCON 1 MG/ML COLIRIO EN SUSPENSION | Sección con fuente añadida | [ISOPTO FLUCON 1 MG/ML COLIRIO EN SUSPENSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56132/FT_56132.html) |
 
 <!-- review:end log -->
 

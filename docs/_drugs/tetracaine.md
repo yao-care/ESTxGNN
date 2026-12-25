@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 785
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Tetracaine"
 predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "bronchitis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "acne keloid", "hydroa vacciniforme, familial", "amyopathic dermatomyositis", "cauda equina syndrome", "irritable bowel syndrome"]
 description: "Tetracaine: nueva indicación predicha, Acrodermatitis crónica atrófica (acrodermatitis chronica atrophicans) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 2)"
@@ -83,6 +83,18 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-tetracaine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LUBRISTESIC 7,5 mg/g POMADA (número de registro 14534), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Lubricante y anestésico de superficie para sondajes en general, cistoscopias, ureteroscopias, etc.
+
+Fuente: [LUBRISTESIC 7,5 mg/g POMADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/14534/FT_14534.html), sección 4.1 Indicaciones terapéuticas; número de registro 14534; ficha técnica actualizada: 2025-03-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tetracaine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): epilepsia, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, enfermedad cardíaca y cardiovascular, paro cardíaco súbito, trastornos de la conducción cardíaca, insuficiencia respiratoria, miastenia gravis y enfermedades de la unión neuromuscular, deficiencia de butirilcolinesterasa, hipertiroidismo (enfermedad de Graves, tirotoxicosis) y enfermedades oculares inflamatorias o infecciosas (uveítis, enfermedades del iris y del cuerpo ciliar, conjuntivitis).
@@ -112,11 +124,12 @@ La predicción es solo del modelo (L5), sin ensayos ni literatura, y no existe u
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: tetracaine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01fba5f8-a60a-444c-9abd-299540b8815a) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LUBRISTESIC 7,5 mg/g POMADA | Sección con fuente añadida | [LUBRISTESIC 7,5 mg/g POMADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/14534/FT_14534.html) |
 
 <!-- review:end log -->
 

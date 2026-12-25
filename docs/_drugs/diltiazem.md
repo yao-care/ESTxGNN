@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 252
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Diltiazem: usos conocidos y situación de mercado en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -101,12 +101,36 @@ Se muestran las 20 autorizaciones con este principio activo recogidas en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-diltiazem-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DILTIWAS RETARD 120 MG CÁPSULAS DURAS DE LIBERACIÓN PROLONGADA (número de registro 60091), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento y profilaxis de la cardiopatía isquémica.
+
+Fuente: [DILTIWAS RETARD 120 MG CÁPSULAS DURAS DE LIBERACIÓN PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60091/FT_60091.html), sección 4.1 Indicaciones terapéuticas; número de registro 60091; ficha técnica actualizada: 2025-09-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-diltiazem-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no texto del prospecto)**: enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, angioedema (incluidas las formas adquirida, hereditaria y la inducida por bloqueadores del sistema renina-angiotensina-aldosterona), neutropenia, agranulocitosis, estenosis aórtica, trastornos hipotensivos, miocardiopatía hipertrófica, obstrucción de la arteria renal, taquicardia ventricular, bloqueo auriculoventricular, síndrome de Wolff-Parkinson-White, síndrome de Lown-Ganong-Levine y síndrome del seno enfermo, entre otras.
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones; entre las mostradas, la de **mayor gravedad es con loperamida (Mayor)**. Las demás son de nivel moderado, entre ellas hidrocortisona, pioglitazona, bupropión, aprepitant, triamcinolona, morfina, ácido acetilsalicílico, dexametasona, betametasona, budesonida, canagliflozina y diversas sales de calcio.
 
 Para las advertencias y contraindicaciones oficiales, consultar el prospecto.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DILTIWAS RETARD 120 MG CÁPSULAS DURAS DE LIBERACIÓN PROLONGADA | Sección con fuente añadida | [DILTIWAS RETARD 120 MG CÁPSULAS DURAS DE LIBERACIÓN PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60091/FT_60091.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

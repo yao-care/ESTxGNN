@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 801
 evidence_level: L3
 indication_count: 5
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 monitor_inn: "TOCILIZUMAB"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease"]
 description: "Tocilizumab: nueva indicación predicha, Espondilitis anquilosante (ankylosing spondylitis) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 14 (comercializadas: 13; autorizadas no comercializadas: 1)"
@@ -114,6 +114,21 @@ Entre las autorizaciones figuran los biosimilares Tyenne (Fresenius Kabi) y Avto
 
 <!-- review:end es-lic-20261124b-tocilizumab-1 -->
 
+<!-- review:begin es-lsmpc-20261225-tocilizumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ROACTEMRA 20 mg/ml, CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 08492001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Artritis reumatoide (RA)
+> RoActemra está indicado, en combinación con metotrexato (MTX), para:
+> - el tratamiento de AR grave, activa y progresiva en adultos no tratados previamente con MTX.
+> - el tratamiento de la AR activa de moderada a grave en pacientes adultos con respuesta inadecuada o intolerancia a un tratamiento previo con uno o más fármacos antirreumáticos modificadores de la enfermedad (FAMEs) o con antagonistas del factor de necrosis tumoral (TNF).
+
+Fuente: [ROACTEMRA 20 mg/ml, CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/08492001/FT_08492001.html), sección 4.1 Indicaciones terapéuticas; número de registro 08492001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tocilizumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones potenciales. Entre las principales:
@@ -154,6 +169,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número; «Las demás corresponden a» → «Entre las autorizaciones figuran» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ROACTEMRA 20 mg/ml, CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [ROACTEMRA 20 mg/ml, CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/08492001/FT_08492001.html) |
 
 <!-- review:end log -->
 

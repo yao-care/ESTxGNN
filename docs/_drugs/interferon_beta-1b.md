@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 424
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Interferon Beta-1B: nueva indicación predicha, Leucemia de células pilosas (nivel de evidencia L5). Indicación original: Esclerosis múltiple remitente-recurrente"
 monitor_inn: "INTERFERON BETA-1B"
 predicted_indications: ["hairy cell leukemia", "autoimmune disease of central nervous system"]
@@ -105,6 +105,21 @@ Los titulares son Bayer AG / Bayer Pharma AG (Betaferon) y Novartis Europharm Li
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-interferon_beta-1b-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BETAFERON 250 microgramos/ml, POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE (número de registro 95003005), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Betaferon está indicado para el tratamiento de:
+> - Pacientes que presentan un único episodio desmielinizante, con un proceso inflamatorio activo, si es lo suficientemente grave como para justificar un tratamiento con corticosteroides intravenosos, si se han excluido otros diagnósticos, y si se determina que hay un riesgo elevado de desarrollar esclerosis múltiple clínicamente definida (ver sección 5.1).
+> - Pacientes con esclerosis múltiple remitente-recidivante y dos o más recaídas en los dos últimos años.
+> - Pacientes con esclerosis múltiple secundaria progresiva que presentan enfermedad activa, demostrada por la aparición de recaídas.
+
+Fuente: [BETAFERON 250 microgramos/ml, POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/95003005/FT_95003005.html), sección 4.1 Indicaciones terapéuticas; número de registro 95003005; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-interferon_beta-1b-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 100 interacciones. Entre las primeras 20 listadas, la de mayor gravedad es:
@@ -139,6 +154,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Las 5 autorizaciones están vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Betaseron (interferon beta-1b) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66311f74-0472-4fa3-848a-06002ca0def5) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BETAFERON 250 microgramos/ml, POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE | Sección con fuente añadida | [BETAFERON 250 microgramos/ml, POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/95003005/FT_95003005.html) |
 
 <!-- review:end log -->
 

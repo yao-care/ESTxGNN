@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 615
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "pegaspargase"
 predicted_indications: ["pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "follicular lymphoma", "methylcobalamin deficiency type cblE", "lymphoid neoplasm", "Hodgkins lymphoma", "blast phase chronic myelogenous leukemia, BCR-ABL1 positive"]
 description: "Pegaspargase: nueva indicación predicha, Pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1; autorizadas no comercializadas: 1)"
@@ -131,6 +131,18 @@ Las autorizaciones de la tabla pertenecen a Les Laboratoires Servier.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-pegaspargase-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ONCASPAR 750 U/ML POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION (número de registro 1151070002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Oncaspar está indicado como parte del tratamiento antineoplásico combinado de la leucemia linfoblástica aguda (LLA) en pacientes pediátricos desde recién nacidos hasta adolescentes de 18 años de edad, así como en pacientes adultos.
+
+Fuente: [ONCASPAR 750 U/ML POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151070002/FT_1151070002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1151070002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pegaspargase-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -177,6 +189,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Oncaspar (pegaspargase) prescribing information, Servier Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac7b6a6f-6ddb-48c6-8088-d8a8e3fea6ce) |
 | 2026-12-01 | «ambas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ONCASPAR 750 U/ML POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION | Sección con fuente añadida | [ONCASPAR 750 U/ML POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151070002/FT_1151070002.html) |
 
 <!-- review:end log -->
 

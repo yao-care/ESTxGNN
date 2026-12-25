@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 688
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Regadenoson: nueva indicación predicha, Anafilaxia (nivel de evidencia L5). Indicación original: No disponible en la autorización de AEMPS (uso diagnóstico en MPI seg…"
 monitor_inn: "regadenoson"
 predicted_indications: ["anaphylaxis", "food-dependent exercise-induced anaphylaxis", "esotropia", "pseudoallergy"]
@@ -88,6 +88,21 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-regadenoson-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Rapiscan 400mcg solucion inyectable (número de registro 110643001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento es únicamente para uso diagnóstico.
+> Rapiscan es un vasodilatador coronario selectivo para ser utilizado en adultos como agente de la prueba de esfuerzo farmacológica para:
+> - realizar estudios de imagen de perfusión miocárdica (MPI) con radionúclidos en pacientes que no pueden someterse a una adecuada prueba de esfuerzo con ejercicio.
+> - la medición de la reserva fraccional de flujo (FFR) de una estenosis única de la arteria coronaria durante la angiografía coronaria invasiva, cuando no está previsto realizar mediciones repetidas de la FFR (ver secciones 4.2 y 5.1).
+
+Fuente: [Rapiscan 400mcg solucion inyectable — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/110643001/FT_110643001.html), sección 4.1 Indicaciones terapéuticas; número de registro 110643001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-regadenoson-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proviene del prospecto):** el grafo de conocimiento TxGNN (PrimeKG) asocia el fármaco con contraindicaciones en las siguientes áreas:
@@ -111,6 +126,19 @@ La predicción se basa exclusivamente en el modelo (nivel L5), sin ensayos clín
 - Estudios preclínicos que evalúen el efecto de la activación de A2A sobre mastocitos y modelos de anafilaxia, considerando la seguridad hemodinámica.
 - Revisión sistemática de la literatura sobre agonistas A2A en enfermedades alérgicas.
 - Evaluar la compatibilidad de la vía de administración y de la pauta (bolo único frente a necesidad terapéutica).
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Rapiscan 400mcg solucion inyectable | Sección con fuente añadida | [Rapiscan 400mcg solucion inyectable — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/110643001/FT_110643001.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

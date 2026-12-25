@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Vincristine"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Vincristine: nueva indicación predicha, Anomalías vertebrales con disfunción endocrina y de linfocitos T variable (nivel de evidencia L5). Indicación original: Leucemia linfoblástica aguda"
 ---
 
@@ -85,6 +85,25 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 Ambas autorizaciones corresponden a medicamentos con vincristina como único principio activo.
 
+<!-- review:begin es-lsmpc-20261225-vincristine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINCRISTINA PFIZER 1 mg/ml SOLUCION INYECTABLE EFG (número de registro 62378), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> El sulfato de vincristina está indicado solo o en combinación con otros fármacos antitumorales para el tratamiento de:
+> - Leucemia aguda.
+> - Linfomas malignos, incluyendo: enfermedad de Hodgkin, linfomas no Hodgkin (tipos linfocítico, de células mixtas, histiocíticos, no diferenciado, nodular y difuso).
+> - Rabdomiosarcoma.
+> - Neuroblastoma.
+> - Tumor de Wilms.
+> - Sarcoma osteogénico.
+> - Micosis fungoides.
+
+Fuente: [VINCRISTINA PFIZER 1 mg/ml SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62378/FT_62378.html), sección 4.1 Indicaciones terapéuticas; número de registro 62378; ficha técnica actualizada: 2025-05-12; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vincristine-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -116,6 +135,19 @@ No existe ningún ensayo clínico ni publicación sobre esta indicación (nivel 
 - Datos detallados del mecanismo de acción (MOA)
 - Una evaluación de seguridad, dado el perfil citotóxico y neurotóxico del fármaco en una población probablemente pediátrica
 - Revisar otras predicciones del modelo para la vincristina con más literatura. Un ejemplo es la neoplasia retroperitoneal, cuya evidencia disponible consiste en series y casos de regímenes combinados
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINCRISTINA PFIZER 1 mg/ml SOLUCION INYECTABLE EFG | Sección con fuente añadida | [VINCRISTINA PFIZER 1 mg/ml SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62378/FT_62378.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

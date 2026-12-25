@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 623
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "pentosan polysulfate"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease"]
 description: "Pentosan Polysulfate: nueva indicación predicha, Trastorno de liberación primaria de las plaquetas (primary release disorder of platelets) (nivel de evidencia L5). Indicación original: No consta en l…"
@@ -97,6 +97,18 @@ Varias de ellas son formulaciones tópicas o rectales (cremas y pomadas).
 
 <!-- review:end es-lic-20261105-pentosan_polysulfate-1 -->
 
+<!-- review:begin es-lsmpc-20261225-pentosan_polysulfate-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de THROMBOCID 1mg/g POMADA (número de registro 32762), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento local sintomático de los trastornos venosos superficiales como pesadez y tirantez en piernas con varices en adultos y de hematomas superficiales producidos por golpes, en adultos y niños mayores de 1 año.
+
+Fuente: [THROMBOCID 1mg/g POMADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/32762/FT_32762.html), sección 4.1 Indicaciones terapéuticas; número de registro 32762; ficha técnica actualizada: 2026-10-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pentosan_polysulfate-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no texto del prospecto)**: enfermedad hepática, enfermedad de la vesícula biliar, trombocitopenia, trastornos de la coagulación sanguínea, hemofilia y trombocitopenia inducida por heparina.
@@ -127,6 +139,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Nota: existen 8 autorizaciones vigentes en total (todas de principio activo único); se muestran las 5 principales" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Elmiron (pentosan polysulfate sodium) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ba651e-3d8a-11df-8fbe-119855d89593) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de THROMBOCID 1mg/g POMADA | Sección con fuente añadida | [THROMBOCID 1mg/g POMADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/32762/FT_32762.html) |
 
 <!-- review:end log -->
 

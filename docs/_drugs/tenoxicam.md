@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "TENOXICAM"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "headache disorder", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "trigeminal autonomic cephalalgia", "alopecia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tenoxicam: nueva indicación predicha, Brachydactyly-syndactyly syndrome (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1)"
 ---
 
@@ -89,6 +89,20 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-tenoxicam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de REUTENOX 20 mg COMPRIMIDOS RECUBIERTOS (número de registro 58665), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Reutenox está indicado en el tratamiento sintomático de las siguientes afecciones inflamatorias y degenerativas dolorosas del aparato locomotor:
+> - Terapia de larga duración: reumatismos inflamatorios crónicos (artritis reumatoide, osteoartritis, espondilartritis anquilosante y afecciones relacionadas). Ciertas artrosis dolorosas e invalidantes.
+> - Terapia de duración breve: cuadros agudos de afecciones reumáticas periarticulares (tendinitis, bursitis, periartritis de hombro o cadera, síndrome hombro-mano, distorsiones, distensiones, etc.). Agudizaciones de las artrosis.
+
+Fuente: [REUTENOX 20 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58665/FT_58665.html), sección 4.1 Indicaciones terapéuticas; número de registro 58665; ficha técnica actualizada: 2021-12-09; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tenoxicam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Señal de seguridad relacionada:** una publicación de 1997 (PMID 9303679) describe un caso de alopecia secundaria a tenoxicam, como posible reacción adversa no descrita previamente. Esto va en contra de la predicción de beneficio para alopecia.
@@ -121,6 +135,19 @@ La predicción de trastorno de cefalea es plausible a nivel de clase de AINE y c
 - Texto de indicación de las autorizaciones españolas para confirmar los usos aprobados.
 - Si se prosigue, revisar la señal de alopecia como posible reacción adversa.
 - Descartar las predicciones de enfermedades congénitas raras y de alopecia por falta de respaldo.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de REUTENOX 20 mg COMPRIMIDOS RECUBIERTOS | Sección con fuente añadida | [REUTENOX 20 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58665/FT_58665.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "CALCITRIOL"
 predicted_indications: ["obsolete vitamin D deficiency", "renal tubular acidosis", "acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "hereditary hypophosphatemic rickets"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Calcitriol: nueva indicación predicha, Deficiencia de vitamina D obsoleta (obsolete vitamin D deficiency) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 3)"
 ---
 
@@ -83,6 +83,25 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-calcitriol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ROCALTROL 0,50 mcg CAPSULAS BLANDAS (número de registro 55974), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Rocaltrol está indicado, en general, en todas las enfermedades relacionadas con incapacidad de síntesis renal del calcitriol, tales como:
+> - Osteodistrofia renal, en pacientes con insuficiencia renal crónica y más si están sometidos a hemodiálisis.
+> - Hipoparatiroidismo postquirúrgico.
+> - Hipoparatiroidismo idiopático.
+> - Pseudohipoparatiroidismo.
+> - Raquitismo dependiente de la vitamina D.
+> - Raquitismo hipofosfatémico resistente a la vitamina D.
+> - Osteomalacia
+
+Fuente: [ROCALTROL 0,50 mcg CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55974/FT_55974.html), sección 4.1 Indicaciones terapéuticas; número de registro 55974; ficha técnica actualizada: 2021-09-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-calcitriol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total. Entre las principales:
@@ -106,11 +125,12 @@ La predicción carece de ensayos clínicos y literatura, la enfermedad está mar
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: calcitriol prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=45f78bbe-4bbc-404d-a061-ead3db50908e) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ROCALTROL 0,50 mcg CAPSULAS BLANDAS | Sección con fuente añadida | [ROCALTROL 0,50 mcg CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55974/FT_55974.html) |
 
 <!-- review:end log -->
 

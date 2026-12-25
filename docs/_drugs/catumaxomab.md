@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 153
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CATUMAXOMAB"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "drug-induced osteoporosis", "diabetic retinopathy"]
 description: "Catumaxomab: nueva indicación predicha, Retinopatía diabética no proliferativa grave (severe nonproliferative diabetic retinopathy) (nivel de evidencia L5). Indicación original: No consta en los dato…"
@@ -109,6 +109,18 @@ KORJUNY corresponde a Atnahs Pharma Netherlands y REMOVAB a Fresenius Biotech. S
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-catumaxomab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KORJUNY 10 MICROGRAMOS CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 1241826001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Korjuny está indicado para el tratamiento intraperitoneal de la ascitis maligna en adultos con carcinomas positivos para la molécula de adhesión de células epiteliales (EpCAM), que no son candidatos a terapia sistémica contra el cáncer.
+
+Fuente: [KORJUNY 10 MICROGRAMOS CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1241826001/FT_1241826001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1241826001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-catumaxomab-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -154,6 +166,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "comercializado en España" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | Eliminado: "Las cuatro autorizaciones están vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2108581 (catumaxomab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108581) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KORJUNY 10 MICROGRAMOS CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [KORJUNY 10 MICROGRAMOS CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1241826001/FT_1241826001.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 307
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Esketamine"
 predicted_indications: ["agoraphobia", "benign paroxysmal torticollis of infancy"]
 description: "Esketamine: nueva indicación predicha, Agorafobia (agoraphobia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -93,6 +93,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-esketamine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SPRAVATO 28 MG SOLUCION PARA PULVERIZACION NASAL (número de registro 1191410001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Spravato, en combinación con un ISRS o IRSN, está indicado en adultos con trastorno depresivo mayor resistente al tratamiento, que no han respondido al menos a dos tratamientos diferentes con antidepresivos en el episodio depresivo moderado o grave actual.
+> Spravato, administrado de forma conjunta con terapia antidepresiva oral, está indicado en adultos con un episodio de trastorno depresivo mayor de moderado a grave, como tratamiento agudo a corto plazo, para la rápida reducción de los síntomas depresivos, los cuales de acuerdo al criterio clínico constituyen una emergencia psiquiátrica.
+
+Fuente: [SPRAVATO 28 MG SOLUCION PARA PULVERIZACION NASAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191410001/FT_1191410001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1191410001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-esketamine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): enfermedad vascular y malformación/hemangioma arteriovenoso.
@@ -125,11 +138,12 @@ La segunda predicción del modelo, **tortícolis paroxística benigna de la infa
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Spravato (esketamine hydrochloride) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SPRAVATO 28 MG SOLUCION PARA PULVERIZACION NASAL | Sección con fuente añadida | [SPRAVATO 28 MG SOLUCION PARA PULVERIZACION NASAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191410001/FT_1191410001.html) |
 
 <!-- review:end log -->
 

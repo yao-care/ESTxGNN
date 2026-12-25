@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 235
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "desmopressin"
 predicted_indications: ["congenital prothrombin deficiency", "inherited thrombophilia", "Glanzmann thrombasthenia", "primary release disorder of platelets", "Scott syndrome", "flood factor deficiency"]
 description: "Desmopressin: nueva indicación predicha, Deficiencia congénita de protrombina (congenital prothrombin deficiency) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -98,6 +98,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-desmopressin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MINURIN FLAS 240 microgramos LIOFILIZADO ORAL (número de registro 68269), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Minurin Flas está indicado para:
+> - Tratamiento de la diabetes insípida central.
+> Tratamiento de la enuresis primaria nocturna en pacientes (mayores de 5 años) con capacidad normal de concentrar la orina.
+
+Fuente: [MINURIN FLAS 240 microgramos LIOFILIZADO ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/68269/FT_68269.html), sección 4.1 Indicaciones terapéuticas; número de registro 68269; ficha técnica actualizada: 2026-11-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-desmopressin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o enfermedades de riesgo según el grafo de conocimiento** (no proviene del texto del prospecto): hipertensión, enfermedad coronaria, insuficiencia renal, fibrosis quística, polidipsia, polidipsia/diabetes insípida dipsogénica, intoxicación por agua, rinitis alérgica o vasomotora, faringitis, resfriado común e infecciones respiratorias.
@@ -138,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de monofármaco)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ddavp (desmopressin acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MINURIN FLAS 240 microgramos LIOFILIZADO ORAL | Sección con fuente añadida | [MINURIN FLAS 240 microgramos LIOFILIZADO ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/68269/FT_68269.html) |
 
 <!-- review:end log -->
 

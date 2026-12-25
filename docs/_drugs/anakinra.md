@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "ANAKINRA"
 predicted_indications: ["extracutaneous mastocytoma", "hepatic infarction", "aggressive systemic mastocytosis", "hepatic veno-occlusive disease", "peliosis hepatis", "oligoarticular juvenile idiopathic arthritis without anti-nuclear antibodies", "oligoarticular juvenile idiopathic arthritis with anti-nuclear antibodies", "pyogenic autoinflammatory syndrome", "unclassified autoinflammatory syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Anakinra: nueva indicación predicha, mastocitoma extracutáneo (extracutaneous mastocytoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -88,6 +88,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-anakinra-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KINERET 100 mg/0,67 ml solucion inyectable en jeringa precargada (número de registro 102203006), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Artritis reumatoide (AR)
+> Kineret está indicado en adultos para el tratamiento de los signos y síntomas de la AR en combinación con metotrexato, en aquellos pacientes que no hayan respondido bien a la administración de metotrexato solo.
+
+Fuente: [KINERET 100 mg/0,67 ml solucion inyectable en jeringa precargada — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/102203006/FT_102203006.html), sección 4.1 Indicaciones terapéuticas; número de registro 102203006; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-anakinra-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (100 interacciones identificadas; se muestran las principales):
@@ -119,6 +132,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Kineret (anakinra) prescribing information, Swedish Orphan Biovitrum AB (publ)](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9d74915-6606-4570-9c52-c4001d3177de) |
 | 2026-12-01 | «se comercializa en España» → figura en CIMA (KINERET) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KINERET 100 mg/0,67 ml solucion inyectable en jeringa precargada | Sección con fuente añadida | [KINERET 100 mg/0,67 ml solucion inyectable en jeringa precargada — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/102203006/FT_102203006.html) |
 
 <!-- review:end log -->
 

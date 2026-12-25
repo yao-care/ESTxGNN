@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 299
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Eptifibatide"
 predicted_indications: ["rheumatoid arthritis", "sickle cell-hemoglobin d disease syndrome", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "sickle cell-hemoglobin c disease syndrome", "sickle cell-hemoglobin E disease syndrome", "sickle cell-beta-thalassemia disease syndrome", "hemoglobinopathy", "female breast carcinoma", "beta-thalassemia with other manifestations", "partial deletion of the short arm of chromosome 16"]
 description: "Eptifibatide: nueva indicación predicha, Artritis reumatoide (rheumatoid arthritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 0; autorizadas no comercializadas: 2)"
@@ -93,6 +93,19 @@ Los titulares son Accord Healthcare S.L.U. y Glaxosmithkline (Ireland) Limited.
 
 <!-- review:end es-lic-20261105-eptifibatide-1 -->
 
+<!-- review:begin es-lsmpc-20261225-eptifibatide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EPTIFIBATIDA ACCORD 0,75 MG/ML SOLUCION PARA PERFUSION EFG (número de registro 1151065001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Eptifibatida Accord está orientado para su empleo con ácido acetilsalicílico y heparina no fraccionada.
+> Eptifibatida Accord está indicado para la prevención del infarto de miocardio precoz en adultos con angina inestable o infarto de miocardio sin onda Q en los que el último episodio de dolor torácico haya ocurrido dentro de las 24 horas y con cambios en el electrocardiograma (ECG) y/o con las enzimas cardíacas elevadas.
+
+Fuente: [EPTIFIBATIDA ACCORD 0,75 MG/ML SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151065001/FT_1151065001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1151065001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-eptifibatide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Enfermedades asociadas a contraindicación (según el grafo de conocimiento, no según el prospecto)**: trombocitopenia, trastornos de la coagulación e insuficiencia renal.
@@ -124,6 +137,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Las cuatro autorizaciones son de monofármaco y están vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EPTIFIBATIDA ACCORD 0,75 MG/ML SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [EPTIFIBATIDA ACCORD 0,75 MG/ML SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151065001/FT_1151065001.html) |
 
 <!-- review:end log -->
 

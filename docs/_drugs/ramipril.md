@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 680
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RAMIPRIL"
 predicted_indications: ["pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "Braddock syndrome", "brain stem infarction", "Prinzmetal angina", "intracerebral hemorrhage", "ABri amyloidosis", "cerebral artery occlusion"]
 description: "Ramipril: nueva indicación predicha, Pulmonary hypertension owing to lung disease and/or hypoxia (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -108,6 +108,25 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ramipril-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACOVIL 10 mg COMPRIMIDOS (número de registro 65104), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento de la hipertensión.
+> - Prevención cardiovascular: reducción de la morbilidad y mortalidad cardiovascular en pacientes con:
+> - enfermedad cardiovascular aterotrombótica manifiesta (antecedentes de cardiopatía coronaria, ictus o enfermedad vascular periférica), o
+> - diabetes con como mínimo un factor de riesgo cardiovascular (ver sección 5.1).
+> - Tratamiento de la enfermedad renal:
+> - Nefropatía glomerular diabética incipiente que esta definida por la presencia de microalbuminuria,
+> - Nefropatía glomerular diabética manifiesta que esta definida por la macroproteinuria en pacientes con como mínimo un factor de riesgo cardiovascular (ver sección 5.1),
+> - Nefropatía glomerular no diabética manifiesta que esta definida por la macroproteinuria =3 g/día (ver sección 5.1).
+
+Fuente: [ACOVIL 10 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65104/FT_65104.html), sección 4.1 Indicaciones terapéuticas; número de registro 65104; ficha técnica actualizada: 2026-12-11; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ramipril-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el texto del prospecto)**: enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, lupus eritematoso sistémico (incluido el pediátrico), neutropenia, agranulocitosis, angioedema hereditario (incluido el asociado a deficiencia de C1 inhibidor), trastornos hipotensivos, enfermedades del tejido conectivo, enfermedades óseas y cartilaginosas, obstrucción de la arteria renal, esclerodermia (localizada y sistémica) y piónefrosis/pioureter.
@@ -141,6 +160,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes en total (todas de principio activo único); aquí se muestran las 5 principales" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ramipril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=245d3580-77c6-4c0f-b324-c8514b792c59) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACOVIL 10 mg COMPRIMIDOS | Sección con fuente añadida | [ACOVIL 10 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65104/FT_65104.html) |
 
 <!-- review:end log -->
 

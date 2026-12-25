@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "ATEZOLIZUMAB"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atezolizumab: nueva indicación predicha, Adenocarcinoma del ligamento uterino (nivel de evidencia L5). Indicación original: Carcinoma de células transicionales"
 ---
 
@@ -99,6 +99,21 @@ Se muestran 10 de 11 autorizaciones con este principio activo en los datos de CI
 
 Titular: Roche Registration GmbH.
 
+<!-- review:begin es-lsmpc-20261225-atezolizumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TECENTRIQ 1200 MG CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 1171220001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Carcinoma urotelial (CU)
+> Tecentriq en monoterapia está indicado para el tratamiento de pacientes adultos con CU localmente avanzado o metastásico:
+> - después de quimioterapia previa que contenga platino o
+> - en los que no son considerados aptos para el tratamiento con cisplatino y cuyos tumores tengan una expresión de PDL1 ≥ 5% (ver sección 5.1).
+
+Fuente: [TECENTRIQ 1200 MG CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171220001/FT_1171220001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1171220001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-atezolizumab-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -140,6 +155,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número de autorizaciones | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TECENTRIQ 1200 MG CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [TECENTRIQ 1200 MG CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171220001/FT_1171220001.html) |
 
 <!-- review:end log -->
 

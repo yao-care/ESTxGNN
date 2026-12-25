@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB06769
 monitor_inn: "Bendamustine"
 predicted_indications: ["mantle cell lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Hodgkins lymphoma", "small intestinal Burkitt lymphoma", "small intestinal mucosa-associated lymphoid tissue lymphoma", "thyroid gland mucosa-associated lymphoid tissue lymphoma", "breast mucosa-associated lymphoid tissue lymphoma", "tonsillar lymphoma", "MALT lymphoma", "relapsing-remitting multiple sclerosis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Bendamustina: nueva indicación predicha, linfoma de células del manto (mantle cell lymphoma) (nivel de evidencia L1). En España, autorizaciones de la AEMPS: 14 (comercializadas: 9)"
 ---
 
@@ -114,6 +114,19 @@ Se muestran 10 de 14 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-bendamustina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BENDAMUSTINA HIKMA 2,5 MG/ML POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG (número de registro 84770), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de primera línea de la leucemia linfocítica crónica (estadio B o C de Binet) en pacientes en los que no es adecuada una quimioterapia combinada con fludarabina.
+> Tratamiento en monoterapia en pacientes con linfomas no-Hodgkin indolentes que hayan progresado durante o en los 6 meses siguientes a un tratamiento con rituximab o un tratamiento que contenga rituximab.
+
+Fuente: [BENDAMUSTINA HIKMA 2,5 MG/ML POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84770/FT_84770.html), sección 4.1 Indicaciones terapéuticas; número de registro 84770; ficha técnica actualizada: 2025-10-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-bendamustina-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -142,6 +155,19 @@ Existen varios ensayos de Fase 3 completados (por ejemplo, BRIGHT y el estudio d
 - Obtener las advertencias y contraindicaciones del prospecto, actualmente ausentes en los datos compilados
 - Datos detallados del mecanismo de acción (MOA)
 - Plan de monitoreo de mielosupresión, infecciones y segundas neoplasias, con ajuste de dosis por edad y función renal
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BENDAMUSTINA HIKMA 2,5 MG/ML POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [BENDAMUSTINA HIKMA 2,5 MG/ML POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84770/FT_84770.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

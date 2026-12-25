@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 371
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "GEFITINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "hamartoma of lung", "lung benign neoplasm", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome", "pulmonary sulcus neoplasm", "lung germ cell tumor", "junctional epidermolysis bullosa"]
 description: "Gefitinib: nueva indicación predicha, Fibromatosis gingival (fibromatosis, gingival) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 11 (comercializadas: 2; autorizadas no comercializadas: 3)"
@@ -110,6 +110,18 @@ Se muestran 10 de 11 autorizaciones con este principio activo en los datos de CI
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-gefitinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GEFITINIB TEVA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 83851), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Gefitinib está indicado en monoterapia para el tratamiento de pacientes adultos con cáncer de pulmón no microcítico (CPNM) localmente avanzado o metastásico con mutaciones activadoras de EGFR‑TK (ver sección 4.4).
+
+Fuente: [GEFITINIB TEVA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83851/FT_83851.html), sección 4.1 Indicaciones terapéuticas; número de registro 83851; ficha técnica actualizada: 2024-03-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-gefitinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -157,6 +169,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 11 autorizaciones vigentes (todas de medicamentos con un único principio activo; no hay autorizaciones canceladas)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Iressa (gefitinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=827d60e8-7e07-41b7-c28b-49ef1c4a5a41) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GEFITINIB TEVA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [GEFITINIB TEVA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83851/FT_83851.html) |
 
 <!-- review:end log -->
 

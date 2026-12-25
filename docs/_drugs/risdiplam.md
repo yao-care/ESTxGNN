@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 705
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Risdiplam: nueva indicación predicha, Acné (nivel de evidencia L5). Indicación original: Atrofia muscular espinal (según el perfil conocido del fármaco"
 monitor_inn: "RISDIPLAM"
 predicted_indications: ["acne (disease)"]
@@ -90,6 +90,18 @@ Titular: Roche Registration GmbH.
 
 <!-- review:end es-lic-20261201s-risdiplam-1 -->
 
+<!-- review:begin es-lsmpc-20261225-risdiplam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EVRYSDI 0,75 mg/ml POLVO PARA SOLUCION ORAL (número de registro 1211531001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Evrysdi está indicado para el tratamiento de la atrofia muscular espinal (AME) 5q en pacientes con un diagnóstico clínico de AME Tipo 1, Tipo 2 o Tipo 3, o que tienen entre una y cuatro copias del gen SMN2.
+
+Fuente: [EVRYSDI 0,75 mg/ml POLVO PARA SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211531001/FT_1211531001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1211531001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-risdiplam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (2 interacciones de nivel moderado):
@@ -122,6 +134,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Evrysdi (risdiplam) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eceb9a99-7191-4be5-87c3-0102707cf98e) |
 | 2026-12-01 | «ambas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EVRYSDI 0,75 mg/ml POLVO PARA SOLUCION ORAL | Sección con fuente añadida | [EVRYSDI 0,75 mg/ml POLVO PARA SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211531001/FT_1211531001.html) |
 
 <!-- review:end log -->
 

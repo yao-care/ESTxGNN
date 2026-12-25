@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB06700
 monitor_inn: "Desvenlafaxine"
 predicted_indications: ["obsessive-compulsive disorder", "paranoid personality disorder", "schizoid personality disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "Ohdo syndrome and variants", "benign paroxysmal torticollis of infancy", "agoraphobia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Desvenlafaxina: nueva indicación predicha, Trastorno obsesivo-compulsivo (obsessive-compulsive disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 14)"
 ---
 
@@ -98,6 +98,18 @@ Se muestran 10 de 16 autorizaciones con este principio activo en los datos de CI
 
 La desvenlafaxina figura como **comercializada** en España. Las autorizaciones registradas son todas de medicamentos con un solo principio activo, en comprimidos de liberación prolongada de 50 mg y 100 mg. De ellas, 14 están vigentes y 2 están canceladas. Hay marcas originales y numerosos genéricos (EFG) de varios laboratorios.
 
+<!-- review:begin es-lsmpc-20261225-desvenlafaxina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DESVENLAFAXINA ALTER 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG (número de registro 86688), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento del trastorno depresivo mayor (TDM) en adultos.
+
+Fuente: [DESVENLAFAXINA ALTER 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86688/FT_86688.html), sección 4.1 Indicaciones terapéuticas; número de registro 86688; ficha técnica actualizada: 2026-12-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-desvenlafaxina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -114,6 +126,19 @@ La predicción tiene un puntaje alto (0.9991), pero no hay ensayos clínicos y n
 - Datos detallados del mecanismo de acción, incluida su afinidad por los transportadores de serotonina y noradrenalina.
 - Las advertencias y contraindicaciones del prospecto, para completar la evaluación de seguridad.
 - Si hubiera señales favorables, un ensayo clínico exploratorio de fase 2 con medidas estándar de gravedad del trastorno.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DESVENLAFAXINA ALTER 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG | Sección con fuente añadida | [DESVENLAFAXINA ALTER 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86688/FT_86688.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

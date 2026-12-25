@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 217
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "dalteparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets", "pseudo-von Willebrand disease", "atypical hemolytic-uremic syndrome with thrombomodulin anomaly", "neuropathy, painful"]
 description: "Dalteparin: nueva indicación predicha, Trombofilia por deficiencia de proteína C, autosómica recesiva (thrombophilia due to protein C deficiency… (nivel de evidencia L5). Indicación original: No cons…"
@@ -95,6 +95,19 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-dalteparin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FRAGMIN 18.000 UI/0,72 ml, SOLUCION INYECTABLE EN JERINGAS PRECARGADAS (número de registro 62158), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento de la trombosis venosa profunda con o sin embolia pulmonar (Fragmin 5.000 UI/0,2 ml, Fragmin 7.500 UI/0,3 ml, Fragmin 10.000 UI/0,4 ml, Fragmin 12.500 UI/0,5 ml, Fragmin 15.000 UI/0,6 ml y Fragmin 18.000 UI/0,72 ml en jeringas precargadas).
+> - Prevención de los coágulos del sistema extracorpóreo durante la hemodiálisis y hemofiltración en los enfermos con insuficiencia renal crónica (Fragmin 5.000 UI/0,2 ml en jeringas precargadas).
+
+Fuente: [FRAGMIN 18.000 UI/0,72 ml, SOLUCION INYECTABLE EN JERINGAS PRECARGADAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62158/FT_62158.html), sección 4.1 Indicaciones terapéuticas; número de registro 62158; ficha técnica actualizada: 2026-06-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dalteparin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no texto del prospecto)**: enfermedades hemorrágicas y de la coagulación (hemofilia, trombocitopenia, trombocitopenia inducida por heparina, trombastenia de Glanzmann, defectos plaquetarios cualitativos, enfermedad hematológica, trastorno de la coagulación sanguínea, déficit de antitrombina III); hemorragia intracraneal e intracerebral; desprendimiento prematuro de placenta; úlcera péptica activa; colitis ulcerosa y enfermedad inflamatoria intestinal; insuficiencia hepática; enfermedad de las vías biliares e ictericia obstructiva; endocarditis infecciosa (incluida la subaguda bacteriana); enfermedades retinianas (retinopatía diabética y retinopatía hipertensiva, retinitis, catarata diabética); osteoporosis (incluida la posmenopáusica); arteriosclerosis obliterante.
@@ -128,6 +141,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se listan 5 de las 9 autorizaciones vigentes (todas de Pfizer S.L.; los textos de indicación aprobada no están disponibles en los datos comp" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Fragmin (dalteparin sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FRAGMIN 18.000 UI/0,72 ml, SOLUCION INYECTABLE EN JERINGAS PRECARGADAS | Sección con fuente añadida | [FRAGMIN 18.000 UI/0,72 ml, SOLUCION INYECTABLE EN JERINGAS PRECARGADAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62158/FT_62158.html) |
 
 <!-- review:end log -->
 

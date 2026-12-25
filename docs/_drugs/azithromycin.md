@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Azithromycin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague", "congenital hematological disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Azithromycin: nueva indicación predicha, síndrome de hiperviscosidad policlonal (polyclonal hyperviscosity syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -97,6 +97,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-azithromycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZITROMAX 250 mg POLVO PARA SUSPENSION ORAL EN SOBRE (número de registro 59620), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Zitromax está indicado para el tratamiento de las siguientes infecciones (ver las secciones 4.4 y 5.1)
+> Pacientes pediátricos de 6 meses de edad o mayores que pesen menos de 45 kg
+> - Amigdalitis y faringitis estreptocócica aguda
+
+Fuente: [ZITROMAX 250 mg POLVO PARA SUSPENSION ORAL EN SOBRE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59620/FT_59620.html), sección 4.1 Indicaciones terapéuticas; número de registro 59620; ficha técnica actualizada: 2026-11-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-azithromycin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: los datos compilados solo recogen interacciones farmacológicas con dianas (receptor de motilina y TAS2R4), sin interacciones con otros medicamentos de relevancia clínica.
@@ -126,6 +140,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
 | 2026-11-24 | «13 vigentes según los datos locales» eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZITROMAX 250 mg POLVO PARA SUSPENSION ORAL EN SOBRE | Sección con fuente añadida | [ZITROMAX 250 mg POLVO PARA SUSPENSION ORAL EN SOBRE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59620/FT_59620.html) |
 
 <!-- review:end log -->
 

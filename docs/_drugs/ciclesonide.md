@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 178
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Ciclesonide"
 predicted_indications: ["atopic eczema", "2-hydroxyethyl methacrylate sensitization", "dermatitis, atopic", "bronchitis", "contact dermatitis"]
 description: "Ciclesonide: nueva indicación predicha, Eccema atópico (atopic eczema) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1; autorizadas no comercializadas: 1)"
@@ -90,6 +90,18 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ciclesonide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALVESCO 160 microgramos/INHALACION SOLUCION PARA INHALACION EN ENVASE A PRESION (número de registro 70372), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alvesco está indicado en el tratamiento de control del asma persistente en adultos y adolescentes (de 12 años en adelante).
+
+Fuente: [ALVESCO 160 microgramos/INHALACION SOLUCION PARA INHALACION EN ENVASE A PRESION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70372/FT_70372.html), sección 4.1 Indicaciones terapéuticas; número de registro 70372; ficha técnica actualizada: 2026-10-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ciclesonide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (relaciones fármaco-enfermedad, no texto del prospecto): queratitis por virus del herpes simple, insuficiencia suprarrenal, enfermedad de Addison, osteoporosis (incluida la posmenopáusica), infecciones fúngicas, dermatofitosis, hipertensión ocular, glaucoma e infecciones parasitarias.
@@ -111,6 +123,19 @@ La predicción del modelo es muy alta (0.9996), pero no existe ningún ensayo cl
 - Evaluar la compatibilidad de la vía de administración (la presentación comercializada es solo inhalatoria; el eccema requeriría formulación tópica o sistémica).
 - Realizar una búsqueda sistemática de literatura preclínica y clínica sobre ciclesonida en dermatitis atópica.
 - Caracterizar la seguridad de la exposición cutánea y el riesgo de sensibilización por reactividad cruzada.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALVESCO 160 microgramos/INHALACION SOLUCION PARA INHALACION EN ENVASE A PRESION | Sección con fuente añadida | [ALVESCO 160 microgramos/INHALACION SOLUCION PARA INHALACION EN ENVASE A PRESION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70372/FT_70372.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

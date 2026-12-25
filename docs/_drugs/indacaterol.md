@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 413
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Indacaterol: nueva indicación predicha, Síndrome nefrogénico de antidiuresis inapropiada (nivel de evidencia L5). Indicación original: No consta en los textos de autorización de AEMPS (uso conocido: …"
 monitor_inn: "INDACATEROL"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "headache disorder", "trigeminal autonomic cephalalgia", "paratenonitis", "calcific tendinitis", "hypertrichosis (disease)", "bronchial disease", "myositis", "anaphylaxis", "Ambras type hypertrichosis universalis congenita"]
@@ -93,6 +93,18 @@ Se muestran 5 de 12 autorizaciones con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-indacaterol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ONBREZ BREEZHALER 150 microgramos POLVO PARA INHALACION (CAPSULA DURA) (número de registro 09593002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Onbrez Breezhaler está indicado para el tratamiento broncodilatador de mantenimiento de la obstrucción de las vías respiratorias en pacientes adultos con enfermedad pulmonar obstructiva crónica (EPOC).
+
+Fuente: [ONBREZ BREEZHALER 150 microgramos POLVO PARA INHALACION (CAPSULA DURA) — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/09593002/FT_09593002.html), sección 4.1 Indicaciones terapéuticas; número de registro 09593002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-indacaterol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Enfermedades de precaución según el grafo de conocimiento** (relaciones fármaco-enfermedad de TxGNN/PrimeKG, no texto del prospecto): hipertensión, síndrome de QT largo (incluido el familiar), epilepsia, hiperglucemia, diabetes mellitus, cetoacidosis diabética, déficit de potasio, parada cardíaca súbita, enfermedad de la conducción cardíaca, tirotoxicosis/hipertiroidismo, enfermedad de Graves y enfermedad coronaria.
@@ -124,6 +136,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | "12 autorizaciones vigentes" → 12 autorizaciones (2 comercializadas, 6 autorizadas no comercializadas, 4 revocadas) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ONBREZ BREEZHALER 150 microgramos POLVO PARA INHALACION (CAPSULA DURA) | Sección con fuente añadida | [ONBREZ BREEZHALER 150 microgramos POLVO PARA INHALACION (CAPSULA DURA) — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/09593002/FT_09593002.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 599
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "oxytetracycline"
 predicted_indications: ["chronic rhinosinusitis", "chronic ethmoidal sinusitis", "paranasal sinus neoplasm (disease)", "punctate epithelial keratoconjunctivitis", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "otitis externa"]
 description: "Oxytetracycline: nueva indicación predicha, Chronic rhinosinusitis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 4; autorizadas no comercializadas: 1)"
@@ -95,6 +95,19 @@ Las autorizaciones son de Farmasierra Laboratorios S.L., salvo DEXABIOX (Horus P
 
 <!-- review:end es-lic-20261124-oxytetracycline-1 -->
 
+<!-- review:begin es-lsmpc-20261225-oxytetracycline-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TERRAMICINA 10 MG/G POMADA OFTÁLMICA (número de registro 41198), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento está indicado en adultos y niños mayores de 12 años para el tratamiento de infecciones causadas por organismos susceptibles a oxitetraciclina, cuando estén localizadas en el ojo, como;
+> - Blefaritis.
+
+Fuente: [TERRAMICINA 10 MG/G POMADA OFTÁLMICA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/41198/FT_41198.html), sección 4.1 Indicaciones terapéuticas; número de registro 41198; ficha técnica actualizada: 2026-12-23; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-oxytetracycline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Enfermedades asociadas a contraindicación (según el grafo de conocimiento, no el texto del prospecto):** enfermedad renal, insuficiencia renal, uremia, glomerulonefritis, enfermedad hepática, enfermedad de la vesícula biliar, colitis por *Clostridium difficile*, enterocolitis necrosante perinatal, deficiencia de G6PD, insuficiencia respiratoria, deficiencia de potasio, fibrilación auricular, bloqueo auriculoventricular, síndrome de Adams-Stokes, síndrome de Wolff-Parkinson-White, piouréter, enfermedad por depósito de glucógeno, cistinuria y galactosemia. Estas asociaciones deben verificarse con el prospecto oficial.
@@ -131,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1517 (oxytetracycline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1517) |
 | 2026-12-01 | «productos de un solo principio activo» → solo 1 es monofármaco; las demás son combinaciones | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TERRAMICINA 10 MG/G POMADA OFTÁLMICA | Sección con fuente añadida | [TERRAMICINA 10 MG/G POMADA OFTÁLMICA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/41198/FT_41198.html) |
 
 <!-- review:end log -->
 

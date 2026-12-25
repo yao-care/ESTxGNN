@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 788
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tezacaftor: nueva indicación predicha, Infección por VIH (nivel de evidencia L5). Indicación original: Fibrosis quística"
 monitor_inn: "tezacaftor"
 predicted_indications: ["HIV infectious disease", "leprosy", "multiple endocrine neoplasia"]
@@ -103,6 +103,18 @@ Todas las autorizaciones son del titular Vertex Pharmaceuticals (Ireland) Limite
 
 <!-- review:end es-lic-20261124b-tezacaftor-1 -->
 
+<!-- review:begin es-lsmpc-20261225-tezacaftor-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALYFTREK 50 MG/20 MG/4 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1251943001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alyftrek comprimidos está indicado para el tratamiento de la fibrosis quística (FQ) en personas a partir de 6 años de edad con al menos una mutación que no sea de Clase I en el gen regulador de la conductancia transmembrana de la fibrosis quística (CFTR) (ver las secciones 4.2 y 5.1).
+
+Fuente: [ALYFTREK 50 MG/20 MG/4 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1251943001/FT_1251943001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1251943001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tezacaftor-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: la consulta se completó y solo registra una interacción de tipo farmacológico con la diana CFTR, que corresponde a su mecanismo de acción y no a una interacción clínica relevante con otros fármacos.
@@ -132,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Alyftrek (vanzacaftor, tezacaftor, and deutivacaftor) prescribing information, Vertex Pharmaceuticals Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e635909-c6fd-4f0d-ae77-cdff03653a20) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número; «las restantes» → «entre ellas» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALYFTREK 50 MG/20 MG/4 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [ALYFTREK 50 MG/20 MG/4 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1251943001/FT_1251943001.html) |
 
 <!-- review:end log -->
 

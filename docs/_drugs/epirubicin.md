@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 297
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "epirubicin"
 predicted_indications: ["primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "small cell lung carcinoma", "pulmonary blastoma", "lung mixed small cell and squamous cell carcinoma", "myeloid leukemia", "upper aerodigestive tract neoplasm"]
 description: "Epirubicin: nueva indicación predicha, linfoma pulmonar primario (primary pulmonary lymphoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 4; autorizadas no comercializadas: 1)"
@@ -96,6 +96,24 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-epirubicin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EPIRUBICINA TEVA 2 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG (número de registro 70763), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> La epirubicina se emplea en el tratamiento de diversas condiciones neoplásicas, incluyendo:
+> - Carcinoma de mama
+> - Carcinoma gástrico
+> Se ha demostrado que la epirubicina administrada intravesicalmente es beneficiosa en el tratamiento de:
+> - Carcinoma de las células papilares de transición de la vejiga
+> - Carcinoma in situ
+> - Profilaxis intravesical de las recurrencias de carcinoma de vejiga superficial después de la resección transuretral.
+
+Fuente: [EPIRUBICINA TEVA 2 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70763/FT_70763.html), sección 4.1 Indicaciones terapéuticas; número de registro 70763; ficha técnica actualizada: 2026-09-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-epirubicin-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -124,6 +142,18 @@ No hay ensayos clínicos ni estudios que evalúen epirubicina en linfoma pulmona
 - Comparación con los regímenes estándar basados en doxorrubicina (R-CHP/R-CHOP)
 - Datos detallados del mecanismo de acción
 - Información de seguridad del prospecto, en particular cardiotoxicidad y mielosupresión
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EPIRUBICINA TEVA 2 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG | Sección con fuente añadida | [EPIRUBICINA TEVA 2 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70763/FT_70763.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

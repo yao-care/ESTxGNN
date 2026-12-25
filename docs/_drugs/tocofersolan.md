@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 802
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tocofersolan: nueva indicación predicha, Amenorrea (nivel de evidencia L5). Indicación original: No disponible en los datos de la autorización de AEMPS"
 monitor_inn: "tocofersolan"
 predicted_indications: ["amenorrhea (disease)", "acne (disease)"]
@@ -92,6 +92,18 @@ Las autorizaciones de la tabla corresponden a monofármaco y pertenecen a Record
 
 <!-- review:end es-lic-20261201s-tocofersolan-1 -->
 
+<!-- review:begin es-lsmpc-20261225-tocofersolan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VEDROP 50 MG/ML EN SOLUCION ORAL (número de registro 09533002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Vedrop está indicado en el tratamiento de déficit de vitamina E producido por la malabsorción intestinal en pacientes pediátricos con colestasis congénita crónica o colestasis hereditaria crónica, desde el nacimiento (en los recién nacidos a término) hasta los 18 años de edad.
+
+Fuente: [VEDROP 50 MG/ML EN SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/09533002/FT_09533002.html), sección 4.1 Indicaciones terapéuticas; número de registro 09533002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tocofersolan-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -121,6 +133,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2108106 (tocofersolan): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108106) |
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VEDROP 50 MG/ML EN SOLUCION ORAL | Sección con fuente añadida | [VEDROP 50 MG/ML EN SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/09533002/FT_09533002.html) |
 
 <!-- review:end log -->
 

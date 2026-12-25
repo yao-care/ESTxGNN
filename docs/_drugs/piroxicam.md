@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 644
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PIROXICAM"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "WHIM syndrome", "rheumatoid nodulosis", "juvenile idiopathic arthritis"]
 description: "Piroxicam: nueva indicación predicha, Colobomatous microphthalmia-rhizomelic dysplasia syndrome (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 1)"
@@ -115,6 +115,19 @@ Entre las autorizaciones hay formulaciones tópicas (geles y crema): SASULEN 5 m
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-piroxicam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SALVACAM 5mg/g GEL (número de registro 58986), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Salvacam está indicado en adultos y niños mayores de 12 años para el alivio local del
+> dolor y de la inflamación leve y ocasional.
+
+Fuente: [SALVACAM 5mg/g GEL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58986/FT_58986.html), sección 4.1 Indicaciones terapéuticas; número de registro 58986; ficha técnica actualizada: 2024-04-19; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-piroxicam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Condiciones de riesgo asociadas (grafo de conocimiento, no texto del prospecto):** el grafo asocia piroxicam con contraindicación o precaución en las siguientes condiciones:
@@ -157,6 +170,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 9 autorizaciones vigentes (todas de principio activo único)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: piroxicam prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41425352-2a59-43ef-bccc-f8cc69e72be4) |
 | 2026-11-24 | «Las demás autorizaciones corresponden a» → «Entre las autorizaciones hay» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SALVACAM 5mg/g GEL | Sección con fuente añadida | [SALVACAM 5mg/g GEL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58986/FT_58986.html) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00973
 monitor_inn: "Ezetimibe"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ezetimiba: nueva indicación predicha, Deficiencia de la proteína de transferencia de ésteres de colesterol (cholesterol-ester transfer protein deficiency) (nivel de evidencia L5)."
 ---
 
@@ -97,6 +97,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 Ezetimiba figura como **comercializado** en España. La lista disponible puede ser parcial, ya que se identificaron al menos 20 autorizaciones.
 
+<!-- review:begin es-lsmpc-20261225-ezetimiba-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EZETIMIBA SANDOZ 10 MG COMPRIMIDOS EFG (número de registro 77541), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipercolesterolemia primaria
+> Ezetimiba, administrado de forma concomitante con un inhibidor de la HMG-CoA reductasa (estatina), está indicado como tratamiento adyuvante a la dieta en pacientes con hipercolesterolemia primaria (familiar heterocigótica y no familiar), que no están controlados adecuadamente con una estatina sola.
+
+Fuente: [EZETIMIBA SANDOZ 10 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77541/FT_77541.html), sección 4.1 Indicaciones terapéuticas; número de registro 77541; ficha técnica actualizada: 2024-06-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ezetimiba-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -113,6 +126,19 @@ Ningún estudio citado aborda directamente la deficiencia de CETP, por lo que el
 - Datos preclínicos o mecanísticos que respalden un beneficio específico en esta condición.
 - Datos de mecanismo de acción verificados a partir de fuentes oficiales.
 - Revisión de advertencias y contraindicaciones en el prospecto autorizado en España.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EZETIMIBA SANDOZ 10 MG COMPRIMIDOS EFG | Sección con fuente añadida | [EZETIMIBA SANDOZ 10 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77541/FT_77541.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

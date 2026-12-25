@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00121
 monitor_inn: "Biotin"
 predicted_indications: ["dyspepsia", "gastroparesis (disease)"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Biotina: nueva indicación predicha, Dispepsia (dyspepsia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 2; autorizadas no comercializadas: 2)"
 ---
 
@@ -99,6 +99,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 La biotina cuenta con autorizaciones vigentes como monofármaco, en comprimidos y en solución inyectable, de Laboratorio Reig Jofre, S.A.
 
+<!-- review:begin es-lsmpc-20261225-biotina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MEDEBIOTIN FUERTE SOLUCION INYECTABLE (número de registro 34236), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de los estados carenciales de biotina o cuando existe un aumento de las necesidades de esta vitamina, en adultos y niños.
+> La deficiencia de biotina puede producir síntomas de dermatitis seborreica, alopecia o glositis. Las necesidades pueden estar aumentadas en casos como pacientes en tratamiento prolongado con antiepilépticos y en alimentación parenteral no complementada convenientemente.
+
+Fuente: [MEDEBIOTIN FUERTE SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/34236/FT_34236.html), sección 4.1 Indicaciones terapéuticas; número de registro 34236; ficha técnica actualizada: 2019-03-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-biotina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -116,6 +129,19 @@ La predicción se apoya únicamente en el modelo (L5). No hay ensayos clínicos,
 - Identificar una hipótesis biológica que relacione la biotina con la fisiopatología de la dispepsia.
 - Realizar una búsqueda bibliográfica dirigida a la biotina como intervención en la dispepsia.
 - Verificar en el prospecto la posible interferencia de la biotina, sobre todo en dosis altas, con determinados análisis de laboratorio.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MEDEBIOTIN FUERTE SOLUCION INYECTABLE | Sección con fuente añadida | [MEDEBIOTIN FUERTE SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/34236/FT_34236.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

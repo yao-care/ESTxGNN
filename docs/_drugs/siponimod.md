@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 739
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Siponimod: nueva indicación predicha, Hipertensión pulmonar (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (el texto de indicación de las…"
 monitor_inn: "SIPONIMOD"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura", "Prinzmetal angina", "rheumatoid arthritis", "atrophoderma vermiculata"]
@@ -115,6 +115,18 @@ Titular de todas las autorizaciones: Novartis Europharm Limited.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-siponimod-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MAYZENT 0,25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1191414001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Mayzent está indicado para el tratamiento de pacientes adultos con esclerosis múltiple secundaria progresiva (EMSP) con enfermedad activa definida por brotes o por características de imagen típicas de actividad inflamatoria (ver sección 5.1).
+
+Fuente: [MAYZENT 0,25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191414001/FT_1191414001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1191414001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-siponimod-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total. Entre las que se muestran, muchas son de nivel **Mayor**:
@@ -154,6 +166,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Mayzent (siponimod) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44492772-5aed-4627-bd85-e8e89f308bb3) |
 | 2026-11-25 | «las tres» → todas | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MAYZENT 0,25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [MAYZENT 0,25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191414001/FT_1191414001.html) |
 
 <!-- review:end log -->
 

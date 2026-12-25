@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 403
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "IDELALISIB"
 predicted_indications: ["mantle cell lymphoma", "Hodgkins lymphoma", "myeloid leukemia", "chronic myelogenous leukemia, BCR-ABL1 positive", "small intestinal Burkitt lymphoma", "colon adenocarcinoma"]
 description: "Idelalisib: nueva indicación predicha, Linfoma de células del manto (mantle cell lymphoma) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -116,6 +116,20 @@ Titular: Gilead Sciences Ireland Unlimited Company.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-idelalisib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Zydelig 100 mg comprimidos recubiertos con pelicula (número de registro 114938001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Zydelig está indicado en combinación con rituximab para el tratamiento de los pacientes adultos con leucemia linfocítica crónica (LLC):
+> - que han recibido al menos un tratamiento anterior (ver sección 4.4), o bien
+> - como tratamiento de primera línea en presencia de deleción en 17p o mutación de TP53 en pacientes que no son adecuados para recibir ningún otro tratamiento (ver sección 4.4).
+
+Fuente: [Zydelig 100 mg comprimidos recubiertos con pelicula — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/114938001/FT_114938001.html), sección 4.1 Indicaciones terapéuticas; número de registro 114938001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-idelalisib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -155,11 +169,12 @@ Aunque el puntaje del modelo es alto y existe un racional mecanístico plausible
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Zydelig (idelalisib) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efbdafa9-d18c-4e85-b4a2-1e620fc74e50) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Zydelig 100 mg comprimidos recubiertos con pelicula | Sección con fuente añadida | [Zydelig 100 mg comprimidos recubiertos con pelicula — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/114938001/FT_114938001.html) |
 
 <!-- review:end log -->
 

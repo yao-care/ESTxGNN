@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 701
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Rilpivirine"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Rilpivirine: nueva indicación predicha, Simian immunodeficiency virus infection (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -89,6 +89,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-rilpivirine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EDURANT 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 11736001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> EDURANT, en combinación con otros medicamentos antirretrovirales, está indicado para el tratamiento de la infección por el virus de la inmunodeficiencia humana de tipo 1 (VIH-1) en pacientes a partir de 12 años de edad con una carga viral ≤ 100.000 copias/ml que no han recibido tratamiento antirretroviral previamente (naïve).
+> Se debe usar una prueba de resistencias genotípicas como guía para la utilización de EDURANT (ver secciones 4.4 y 5.1).
+
+Fuente: [EDURANT 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/11736001/FT_11736001.html), sección 4.1 Indicaciones terapéuticas; número de registro 11736001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-rilpivirine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del texto del prospecto): síndrome de QT largo (incluido el familiar), torsades de pointes, insuficiencia hepática, hepatopatía, hígado graso y esteatohepatitis no alcohólica, enfermedad renal, síndrome de Fanconi, acidosis láctica, hepatitis B crónica, enfermedad de la vesícula biliar, obesidad (incluida la monogénica), hipofosfatemia, osteomalacia, raquitismo y fractura patológica.
@@ -115,11 +128,12 @@ La predicción se basa solo en estudios preclínicos en animales y una revisión
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EDURANT 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [EDURANT 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/11736001/FT_11736001.html) |
 
 <!-- review:end log -->
 

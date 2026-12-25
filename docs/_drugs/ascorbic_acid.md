@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Ascorbic acid"
 predicted_indications: ["non-syndromic esophageal malformation", "esophageal disease", "congenital prothrombin deficiency", "injury", "biotin metabolic disease", "florid cemento-osseous dysplasia", "perinatal disease", "segmental odontomaxillary dysplasia", "disease by subcellular system affected"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ascorbic Acid: nueva indicación predicha, Malformación esofágica no sindrómica (non-syndromic esophageal malformation) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1; autorizadas no comercializadas: 1)"
 ---
 
@@ -89,6 +89,18 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ascorbic_acid-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LAROSCORBINE 1000 mg/5 ml SOLUCION INYECTABLE (número de registro 17536), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de estados graves de deficiencia de vitamina C, cuando la administración oral no es factible o en casos de malabsorción, en adultos y adolescentes a partir de 14 años.
+
+Fuente: [LAROSCORBINE 1000 mg/5 ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/17536/FT_17536.html), sección 4.1 Indicaciones terapéuticas; número de registro 17536; ficha técnica actualizada: 2025-11-25; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ascorbic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 25 interacciones en total. Entre las de nivel moderado figuran anfetamina, dextroanfetamina, lisdexanfetamina, metanfetamina, benzfetamina, hidróxido de aluminio, bortezomib y deferoxamina. Las de nivel menor incluyen paclitaxel, cisplatino, doxorrubicina, etinilestradiol, pseudoefedrina, efedrina, flecainida, flufenazina, indinavir y mexiletina.
@@ -115,6 +127,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ascorbic acid prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0b683f8-189b-4a3f-9ffe-f91df6d798b6) |
 | 2026-12-01 | «comercializado; 1 de 2» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LAROSCORBINE 1000 mg/5 ml SOLUCION INYECTABLE | Sección con fuente añadida | [LAROSCORBINE 1000 mg/5 ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/17536/FT_17536.html) |
 
 <!-- review:end log -->
 

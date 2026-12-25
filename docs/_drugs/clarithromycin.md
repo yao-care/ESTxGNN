@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 187
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 description: "Clarithromycin: nueva indicación predicha, hiperamilasemia (nivel de evidencia L5). Indicación original: Infecciones bacterianas (otitis media infecciosa…"
 monitor_inn: "Clarithromycin"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility"]
@@ -107,6 +107,24 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-clarithromycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CLARITROMICINA KRKA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 81714), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Claritromicina Krka está indicada en el tratamiento de las siguientes infecciones bacterianas en adultos y adolescentes de 12 años de edad y mayores, cuando estén causadas por microorganismos sensibles a la claritromicina (ver secciones 4.4 y 5.1):
+> - Faringitis bacteriana.
+> - Neumonía adquirida en la comunidad de leve a moderada.
+> - Sinusitis bacteriana aguda (adecuadamente diagnosticada).
+> - Reagudización de bronquitis crónica.
+> - Infecciones de la piel y tejidos blandos de gravedad leve a moderada.
+> - Erradicación de Helicobacter pylori en pacientes adultos, con ulceras asociadas a Helicobacter pylori, en combinación con un régimen terapéutico antibacteriano adecuado y un medicamento para la curación de úlceras (ver sección 4.2).
+
+Fuente: [CLARITROMICINA KRKA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81714/FT_81714.html), sección 4.1 Indicaciones terapéuticas; número de registro 81714; ficha técnica actualizada: 2026-03-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-clarithromycin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): síndrome de QT largo, torsades de pointes, taquicardia ventricular (incluida la polimórfica catecolaminérgica), insuficiencia hepática, enfermedad hepática, colestasis, porfiria, enfermedad renal, enfermedad de la vesícula biliar, osteoporosis, fractura ósea, colitis por *Clostridium difficile*, enterocolitis necrotizante perinatal, miastenia gravis y mononucleosis infecciosa.
@@ -145,6 +163,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de medicamentos de un solo principio activo; ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: clarithromycin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba216276-b0bd-420a-9e0d-090bdfcc2460) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CLARITROMICINA KRKA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [CLARITROMICINA KRKA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/81714/FT_81714.html) |
 
 <!-- review:end log -->
 

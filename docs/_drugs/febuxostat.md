@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 326
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "FEBUXOSTAT"
 predicted_indications: ["hypouricemia, renal", "hypoxanthine guanine phosphoribosyltransferase partial deficiency", "Lesch-Nyhan syndrome"]
 description: "Febuxostat: nueva indicación predicha, Hipouricemia renal (hypouricemia, renal) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: al menos 20"
@@ -106,6 +106,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-febuxostat-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GOTARIC 80 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 84140), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de la hiperuricemia crónica en situaciones en las que ya se ha producido depósito de urato (incluyendo los antecedentes o la presencia de tofos y/o artritis gotosa).
+> Este producto está indicado en adultos.
+
+Fuente: [GOTARIC 80 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84140/FT_84140.html), sección 4.1 Indicaciones terapéuticas; número de registro 84140; ficha técnica actualizada: 2026-06-12; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-febuxostat-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones relacionadas en el grafo de conocimiento** (no provienen del prospecto): ictus, trastorno cerebrovascular, infarto cerebral, infarto de miocardio, trombosis coronaria y hemoglobinopatía.
@@ -138,6 +151,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas monofármaco, ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Uloric (febuxostat) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GOTARIC 80 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [GOTARIC 80 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84140/FT_84140.html) |
 
 <!-- review:end log -->
 

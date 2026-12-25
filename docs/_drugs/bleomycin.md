@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "bleomycin"
 predicted_indications: ["cauda equina neoplasm", "adult astrocytic tumour", "primary pulmonary lymphoma", "pulmonary blastoma", "well-differentiated fetal adenocarcinoma of the lung"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bleomycin: nueva indicación predicha, Neoplasia de la cauda equina (cauda equina neoplasm) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1)"
 ---
 
@@ -90,6 +90,24 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- review:end es-lic-20261201s-bleomycin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-bleomycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BLEOMICINA VIATRIS 15.000 UI (PH EUR) = 15 U (USP) POLVO PARA SOLUCION INYECTABLE (número de registro 49313), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> La administración de bleomicina casi siempre tiene lugar en combinación con otros medicamentos citostáticos y/o con radioterapia.
+> Bleomicina está indicada para el tratamiento de:
+> - Carcinoma de células escamosas (CCE) de cabeza y cuello, genitales externos y cuello del útero.
+> - Linfoma de Hodgkin.
+> - Linfoma no Hodgkin de malignidad intermedia o alta en adultos.
+> - Carcinoma testicular (seminoma y no seminoma).
+> - Terapia intrapleural de derrame pleural maligno.
+
+Fuente: [BLEOMICINA VIATRIS 15.000 UI (PH EUR) = 15 U (USP) POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49313/FT_49313.html), sección 4.1 Indicaciones terapéuticas; número de registro 49313; ficha técnica actualizada: 2024-05-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-bleomycin-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -130,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Bleomycin (bleomycin sulfate) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=640602f9-a7df-46f0-a9b1-19c471008bee) |
 | 2026-12-01 | «una vigente y otra cancelada» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BLEOMICINA VIATRIS 15.000 UI (PH EUR) = 15 U (USP) POLVO PARA SOLUCION INYECTABLE | Sección con fuente añadida | [BLEOMICINA VIATRIS 15.000 UI (PH EUR) = 15 U (USP) POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49313/FT_49313.html) |
 
 <!-- review:end log -->
 

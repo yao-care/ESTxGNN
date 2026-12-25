@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 279
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "EFTRENONACOG ALFA"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia"]
 description: "Eftrenonacog Alfa: nueva indicación predicha, Enfermedad pseudo-von Willebrand (pseudo-von Willebrand disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 5)"
@@ -93,6 +93,19 @@ Titular: Swedish Orphan Biovitrum AB (publ). Las autorizaciones de la tabla corr
 
 <!-- review:end es-lic-20261201s-eftrenonacog_alfa-1 -->
 
+<!-- review:begin es-lsmpc-20261225-eftrenonacog_alfa-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALPROLIX 250 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE (número de registro 1161098001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento y profilaxis de las hemorragias en pacientes con hemofilia B (deficiencia congénita de factor IX).
+> ALPROLIX se puede usar en todos los grupos de edad.
+
+Fuente: [ALPROLIX 250 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1161098001/FT_1161098001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1161098001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-eftrenonacog_alfa-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. No se identificaron interacciones farmacológicas en los datos compilados.
@@ -127,6 +140,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL4594598 (eftrenonacog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594598) |
 | 2026-12-01 | «las cinco vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALPROLIX 250 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE | Sección con fuente añadida | [ALPROLIX 250 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1161098001/FT_1161098001.html) |
 
 <!-- review:end log -->
 

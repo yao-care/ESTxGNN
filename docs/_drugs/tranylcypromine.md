@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 814
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tranylcypromine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "Ohdo syndrome and variants", "agoraphobia", "blepharophimosis - intellectual disability syndrome, Ohdo type", "neurotic disorder", "ligneous conjunctivitis", "Keppen-Lubinsky syndrome"]
 description: "Tranylcypromine: nueva indicación predicha, Tortícolis paroxística benigna de la infancia (benign paroxysmal torticollis of infancy) (nivel de evidencia L5). Indicación original: No consta en los dat…"
@@ -109,6 +109,20 @@ Las autorizaciones de la tabla son de monofármaco y pertenecen a Aristo Pharma 
 
 <!-- review:end es-lic-20261201s-tranylcypromine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-tranylcypromine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRANILCIPROMINA ARISTO 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 88524), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tranilcipromina está indicado en adultos para el tratamiento de episodios de trastorno depresivo mayor en adultos:
+> - cuando no se ha conseguido una respuesta adecuada al tratamiento apropiado con 2 principios activos antidepresivos convencionales (incluidos los antidepresivos tricíclicos) o
+> - cuando dichos principios activos convencionales están contraindicados o no son tolerados por el paciente.
+
+Fuente: [TRANILCIPROMINA ARISTO 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88524/FT_88524.html), sección 4.1 Indicaciones terapéuticas; número de registro 88524; ficha técnica actualizada: 2026-08-19; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tranylcypromine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no provienen del prospecto): hipertensión y otros trastornos hipertensivos, enfermedad cardiovascular y coronaria, parada cardíaca súbita, trastornos de la conducción cardíaca, hipotensión ortostática, atrofia multisistémica, epilepsia, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, diabetes mellitus y cetoacidosis diabética, trastorno bipolar, abuso o dependencia de sustancias, feocromocitoma y paraganglioma, hipertiroidismo y enfermedad de Graves, entre otras.
@@ -141,6 +155,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Parnate (tranylcypromine sulfate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b72d8187-dfcc-4ea0-b5e9-c0be95b69a27) |
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRANILCIPROMINA ARISTO 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [TRANILCIPROMINA ARISTO 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88524/FT_88524.html) |
 
 <!-- review:end log -->
 

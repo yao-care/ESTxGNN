@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Almasilate"
 predicted_indications: ["gastroduodenitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Almasilate: nueva indicación predicha, gastroduodenitis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0)"
 ---
 
@@ -87,6 +87,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-almasilate-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DOLCOPIN 1 g POLVO PARA SUSPENSION ORAL (número de registro 52255), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio y tratamiento sintomático de la acidez y ardor de estómago en adultos y niños mayores de 12 años.
+
+Fuente: [DOLCOPIN 1 g POLVO PARA SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/52255/FT_52255.html), sección 4.1 Indicaciones terapéuticas; número de registro 52255; ficha técnica actualizada: 2018-06-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-almasilate-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -120,6 +132,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Almasilato es un antiácido que se comercializa en España en forma de polvo para suspensión oral" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «autorización cancelada» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DOLCOPIN 1 g POLVO PARA SUSPENSION ORAL | Sección con fuente añadida | [DOLCOPIN 1 g POLVO PARA SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/52255/FT_52255.html) |
 
 <!-- review:end log -->
 

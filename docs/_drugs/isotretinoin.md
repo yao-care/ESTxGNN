@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 435
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 monitor_inn: "Isotretinoin"
 predicted_indications: ["malignant hypertensive renal disease"]
 description: "Isotretinoin: nueva indicación predicha, Malignant hypertensive renal disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -109,6 +109,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-isotretinoin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLEXRESAN 10 mg CAPSULAS BLANDAS (número de registro 66160), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Formas graves de acné (por ejemplo, acné nodular o conglobata o acné con riesgo de cicatrización permanente) resistente a los ciclos adecuados de tratamiento convencional con preparados antibacterianos por vía general y por vía tópica.
+
+Fuente: [FLEXRESAN 10 mg CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66160/FT_66160.html), sección 4.1 Indicaciones terapéuticas; número de registro 66160; ficha técnica actualizada: 2026-11-11; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-isotretinoin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): trastornos de ansiedad, trastornos neuróticos y distímicos, trastornos psicóticos y mentales, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, pancreatitis, angioedema (incluido el hereditario), enfermedad inflamatoria intestinal, osteoporosis, lupus eritematoso sistémico, diabetes mellitus y cetoacidosis diabética, neutropenia y agranulocitosis, deficiencia de potasio y trastorno hipotensivo. Es relevante que figuren enfermedad renal y trastorno hipotensivo en relación con las indicaciones predichas.
@@ -140,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas son monofármaco, en cápsula blanda)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLEXRESAN 10 mg CAPSULAS BLANDAS | Sección con fuente añadida | [FLEXRESAN 10 mg CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66160/FT_66160.html) |
 
 <!-- review:end log -->
 

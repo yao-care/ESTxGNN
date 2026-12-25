@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 530
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Milrinone: nueva indicación predicha, Alopecia (nivel de evidencia L5). Indicación original: Insuficiencia cardiaca congestiva (según datos farmacológicos"
 monitor_inn: "milrinone"
 predicted_indications: ["alopecia", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "headache disorder", "migraine disorder", "migraine with brainstem aura", "trigeminal autonomic cephalalgia", "acute pulmonary heart disease"]
@@ -95,6 +95,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-milrinone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COROTROPE 1 mg/ml SOLUCIÓN INYECTABLE (número de registro 58849), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Corotrope está indicado para el tratamiento a corto plazo de la insuficiencia cardiaca congestiva aguda.
+> En población pediátrica Corotrope está indicado para el tratamiento a corto plazo (hasta 35 horas) de la insuficiencia cardiaca congestiva grave que no responde al tratamiento de mantenimiento convencional (glicósidos, diuréticos, vasodilatadores y/o inhibidores de la enzima convertidora de angiotensina (IECA)), y para el tratamiento a corto plazo (hasta 35 horas) de pacientes pediátricos con insuficiencia cardiaca aguda, incluyendo estados de bajo gasto después de cirugía cardiaca.
+
+Fuente: [COROTROPE 1 mg/ml SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58849/FT_58849.html), sección 4.1 Indicaciones terapéuticas; número de registro 58849; ficha técnica actualizada: 2023-01-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-milrinone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas por el grafo de conocimiento** (relaciones fármaco-enfermedad del grafo de conocimiento, no texto del prospecto): enfermedad renal, piouréter, trastornos hipotensivos, infarto de miocardio, trombosis coronaria, hemoglobinopatía, paro cardiaco súbito, enfermedad del sistema de conducción cardiaco, estenosis de la válvula pulmonar y miocardiopatía hipertrófica (incluida la familiar).
@@ -118,6 +131,19 @@ La predicción para alopecia se basa únicamente en el modelo (L5), sin ensayos 
 - Una comparación con alternativas ya establecidas (minoxidil, inhibidores de JAK).
 
 **Nota:** Entre las demás predicciones para milrinona, **insuficiencia cardiaca congestiva** y **enfermedad cardiaca pulmonar aguda** tienen evidencia de nivel L2 (decisión "Proceed with Guardrails"). Ambas se sitúan dentro del ámbito cardiovascular donde el fármaco ya se usa. La predicción para **trastorno de cefalea** (L4) se apoya solo en informes de casos de síndrome de vasoconstricción cerebral reversible (SVCR), no en cefaleas primarias.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COROTROPE 1 mg/ml SOLUCIÓN INYECTABLE | Sección con fuente añadida | [COROTROPE 1 mg/ml SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58849/FT_58849.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

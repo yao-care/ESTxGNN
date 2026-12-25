@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 684
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rasagiline: nueva indicación predicha, Neurodegeneración asociada a PLA2G6 (nivel de evidencia L5). Indicación original: Enfermedad de Parkinson (y síndromes parkinsonianos relacionados)"
 monitor_inn: "Rasagiline"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis"]
@@ -115,6 +115,18 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-rasagiline-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RASAGILINA ABABOR 1 MG COMPRIMIDOS EFG (número de registro 80878), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Rasagilina Ababor está indicado en adultos para el tratamiento de la enfermedad idiopática de Parkinson (PD) en monoterapia (sin levodopa) o en terapia coadyuvante (con levodopa) en pacientes con fluctuaciones de final de dosis.
+
+Fuente: [RASAGILINA ABABOR 1 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80878/FT_80878.html), sección 4.1 Indicaciones terapéuticas; número de registro 80878; ficha técnica actualizada: 2026-05-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-rasagiline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones/condiciones de precaución según el grafo de conocimiento** (no proceden del prospecto): hipertensión, atrofia multisistémica, síndrome de taquicardia postural ortostática, hipotensión ortostática, discinesia inducida por fármacos, epilepsia, trastorno bipolar, trastorno afectivo mayor, enfermedad hepática, enfermedad de la vesícula biliar, melanoma, feocromocitoma, paraganglioma simpático y varios cánceres (duodeno, intestino delgado, corazón, glándula suprarrenal).
@@ -148,6 +160,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes, todas de medicamentos con un solo principio activo (comprimidos)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RASAGILINA ABABOR 1 MG COMPRIMIDOS EFG | Sección con fuente añadida | [RASAGILINA ABABOR 1 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80878/FT_80878.html) |
 
 <!-- review:end log -->
 

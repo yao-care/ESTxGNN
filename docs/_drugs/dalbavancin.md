@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 216
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "dalbavancin"
 predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "otitis externa", "ophthalmic herpes zoster", "infectious mononucleosis", "orbital cellulitis"]
 description: "Dalbavancin: nueva indicación predicha, Postinfectious vasculitis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 6; autorizadas no comercializadas: 3)"
@@ -97,6 +97,19 @@ Entre las autorizaciones figuran también Dalbavancina Sala y Dalbavancina Teva.
 
 <!-- review:end es-lic-20261124b-dalbavancin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-dalbavancin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DALBAVANCINA DR. REDDYS 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG (número de registro 91307), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Dalbavancina Dr. Reddys está indicado para el tratamiento de infecciones bacterianas agudas de la piel y de los tejidos blandos de la piel en pacientes adultos y pediátricos desde el nacimiento (ver las secciones 4.4 y 5.1).
+> Se debe prestar atención a las directrices oficiales sobre el uso apropiado de agentes antibacterianos.
+
+Fuente: [DALBAVANCINA DR. REDDYS 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/91307/FT_91307.html), sección 4.1 Indicaciones terapéuticas; número de registro 91307; ficha técnica actualizada: 2026-06-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dalbavancin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (3 interacciones de nivel moderado):
@@ -129,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Dalvance (dalbavancin) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b4674d8-4d1e-4728-8465-d42ada33fa5c) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DALBAVANCINA DR. REDDYS 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [DALBAVANCINA DR. REDDYS 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/91307/FT_91307.html) |
 
 <!-- review:end log -->
 

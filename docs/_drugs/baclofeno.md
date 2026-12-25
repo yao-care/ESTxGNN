@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00181
 monitor_inn: "Baclofen"
 predicted_indications: ["attention deficit-hyperactivity disorder", "nicotine dependence"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Baclofeno: nueva indicación predicha, Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder) (nivel de evidencia L5)."
 ---
 
@@ -104,6 +104,20 @@ Se muestran 10 de 16 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-baclofeno-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LIORESAL 25 mg COMPRIMIDOS (número de registro 52181), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Adultos
+> Tratamiento de la espasticidad en esclerosis múltiple, lesionados medulares y otras enfermedades cerebrales de etiología vascular, neoplásicas, degenerativas o desconocida.
+> Población pediátrica
+
+Fuente: [LIORESAL 25 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/52181/FT_52181.html), sección 4.1 Indicaciones terapéuticas; número de registro 52181; ficha técnica actualizada: 2026-06-18; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-baclofeno-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -120,6 +134,19 @@ No hay ensayos clínicos ni estudios publicados que evalúen baclofeno en TDAH. 
 - Datos del mecanismo de acción detallado (por ejemplo, desde DrugBank)
 - Revisión de advertencias y contraindicaciones del prospecto de AEMPS, aún pendiente
 - Evaluación del perfil de seguridad en población pediátrica y adulta con TDAH, incluyendo sedación y efectos sobre la atención
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LIORESAL 25 mg COMPRIMIDOS | Sección con fuente añadida | [LIORESAL 25 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/52181/FT_52181.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

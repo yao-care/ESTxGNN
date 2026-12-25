@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 738
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "simvastatin"
 predicted_indications: ["brain stem infarction", "cholesterol-ester transfer protein deficiency", "HIV infectious disease", "ABri amyloidosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Simvastatin: nueva indicación predicha, Brain stem infarction (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -128,6 +128,19 @@ Se muestran solo las 5 primeras.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-simvastatin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SIMVASTATINA TEVA-RATIO 40 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 66857), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipercolesterolemia
+> Tratamiento de la hipercolesterolemia primaria o dislipidemia mixta, como tratamiento complementario a la dieta, cuando la respuesta a la dieta y a otros tratamientos no farmacológicos (p. ej. ejercicio, reducción de peso) es inadecuada.
+
+Fuente: [SIMVASTATINA TEVA-RATIO 40 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66857/FT_66857.html), sección 4.1 Indicaciones terapéuticas; número de registro 66857; ficha técnica actualizada: 2026-11-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-simvastatin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o condiciones de precaución según el grafo de conocimiento (no es texto de prospecto):** enfermedad hepática, pancreatitis, miopatía y enfermedades musculares, rabdomiólisis, diabetes mellitus y cetoacidosis diabética, hiperglucemia, gota, enfermedad de la vesícula biliar, trombocitopenia, úlcera péptica, trastornos de la coagulación, hipotensión, síndrome coronario agudo, infarto de miocardio, enfermedad arterial coronaria, abuso de sustancias, entre otras.
@@ -171,6 +184,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes en total, todas de monofármaco y ninguna cancelada" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SIMVASTATINA TEVA-RATIO 40 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [SIMVASTATINA TEVA-RATIO 40 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66857/FT_66857.html) |
 
 <!-- review:end log -->
 

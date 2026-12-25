@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB01132
 monitor_inn: "Pioglitazone"
 predicted_indications: ["opsismodysplasia", "classic stiff person syndrome", "focal stiff limb syndrome", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Pioglitazona: nueva indicación predicha, opsismodisplasia (opsismodysplasia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -92,6 +92,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-pioglitazona-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PIOGLITAZONA AUROVITAS 30 MG COMPRIMIDOS EFG (número de registro 83047), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Pioglitazona está indicada como tratamiento de segunda o tercera línea de tratamiento de la diabetes mellitus tipo 2, tal y como se describe a continuación:
+> En monoterapia:
+> - en pacientes adultos (particularmente aquéllos con sobrepeso), en los que no se logra un control adecuado con dieta y ejercicio y que no pueden recibir metformina por contraindicaciones o intolerancia.
+
+Fuente: [PIOGLITAZONA AUROVITAS 30 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83047/FT_83047.html), sección 4.1 Indicaciones terapéuticas; número de registro 83047; ficha técnica actualizada: 2024-05-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pioglitazona-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. En los datos compilados no se registraron interacciones farmacológicas.
@@ -113,12 +127,13 @@ La predicción se basa únicamente en un puntaje del modelo (0,9959), sin ensayo
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PIOGLITAZONA AUROVITAS 30 MG COMPRIMIDOS EFG | Sección con fuente añadida | [PIOGLITAZONA AUROVITAS 30 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83047/FT_83047.html) |
 
 <!-- review:end log -->
 

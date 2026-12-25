@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 289
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Enfortumab Vedotin: nueva indicación predicha, Lepra (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (el texto de indicación de las…"
 monitor_inn: "enfortumab vedotin"
 predicted_indications: ["leprosy", "multiple endocrine neoplasia", "cytomegalovirus infection", "candidiasis", "cerebral infarction", "HIV infectious disease", "homozygous familial hypercholesterolemia", "malignant catarrh", "infectious bovine rhinotracheitis"]
@@ -93,6 +93,19 @@ Titular: Astellas Pharma Europe B.V. Las autorizaciones de la tabla son de medic
 
 <!-- review:end es-lic-20261201s-enfortumab_vedotin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-enfortumab_vedotin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PADCEV 20 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 1211615001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cáncer de vejiga músculo invasivo (CVMI)
+> Padcev, en combinación con pembrolizumab, como tratamiento neoadyuvante y continuado después de la cistectomía radical como tratamiento adyuvante, está indicado para el tratamiento de pacientes adultos con cáncer de vejiga músculo invasivo (CVMI) resecable.
+
+Fuente: [PADCEV 20 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211615001/FT_1211615001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1211615001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-enfortumab_vedotin-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -135,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Padcev Ejfv (enfortumab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5631d3e-4604-4363-8f20-11dfc5a4a8ed) |
 | 2026-12-01 | «las 5 vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PADCEV 20 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [PADCEV 20 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211615001/FT_1211615001.html) |
 
 <!-- review:end log -->
 

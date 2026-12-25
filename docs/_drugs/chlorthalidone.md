@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 176
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Chlorthalidone"
 predicted_indications: ["primary hereditary glaucoma", "open-angle glaucoma", "malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease", "acute pulmonary heart disease", "congenital hypotrichosis milia"]
 description: "Chlorthalidone: nueva indicación predicha, Glaucoma hereditario primario (primary hereditary glaucoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 1; autorizadas no comercializadas: 3)"
@@ -86,6 +86,23 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-chlorthalidone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HIGROTONA 50 mg comprimidos (número de registro 45843), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento está indicado en adultos para:
+> - Tratamiento de la hipertensión arterial, como monoterapia o en combinación con otros agentes antihipertensivos.
+> - Tratamiento de edema de origen específico:
+> - Edema debido a insuficiencia renal.
+> - Ascitis debida a cirrosis hepática en pacientes estables bajo estrecho control médico.
+> - Tratamiento de diabetes insípida.
+
+Fuente: [HIGROTONA 50 mg comprimidos — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/45843/FT_45843.html), sección 4.1 Indicaciones terapéuticas; número de registro 45843; ficha técnica actualizada: 2025-09-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-chlorthalidone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): insuficiencia hepática, enfermedad renal, anuria, gota, hiperuricemia, déficit de potasio, hipercalcemia, nefrocalcinosis, alteraciones del metabolismo del fósforo, diabetes mellitus (incluida la tipo 2), lupus eritematoso sistémico, asma, psoriasis, pancreatitis, úlcera péptica, epilepsia, trastornos de ansiedad y neuróticos, infarto de miocardio, parada cardíaca súbita y hemoglobinopatías.
@@ -112,11 +129,12 @@ La predicción para glaucoma hereditario primario se basa solo en el modelo (L5)
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Thalitone (chlorthalidone) prescribing information, Casper Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc5a0299-115b-4e60-bb3f-c75a95c51c15) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HIGROTONA 50 mg comprimidos | Sección con fuente añadida | [HIGROTONA 50 mg comprimidos — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/45843/FT_45843.html) |
 
 <!-- review:end log -->
 

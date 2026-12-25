@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 7
 monitor_inn: "Betamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Betamethasone: nueva indicación predicha, Mucinosis folicular (alopecia mucinosa) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 10 (comercializadas: 9)"
 ---
 
@@ -107,6 +107,18 @@ Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-betamethasone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DIPRODERM 0,5 mg/g SOLUCION CUTANEA (número de registro 55118), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento local de las manifestaciones inflamatorias y pruriginosas de las dermatosis que responden a los corticosteroides, tales como: formas agudas de dermatitis de contacto alérgica, dermatitis de contacto irritativa, eccema numular y eccema dishidrótico. Dermatitis atópica, neurodermatitis. Dermatitis seborreica, psoriasis, dermatitis exfoliativa, dermatitis por estasis, liquen plano.
+
+Fuente: [DIPRODERM 0,5 mg/g SOLUCION CUTANEA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55118/FT_55118.html), sección 4.1 Indicaciones terapéuticas; número de registro 55118; ficha técnica actualizada: 2025-10-16; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-betamethasone-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -134,6 +146,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número de autorizaciones | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «9 vigentes y 1 cancelada» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DIPRODERM 0,5 mg/g SOLUCION CUTANEA | Sección con fuente añadida | [DIPRODERM 0,5 mg/g SOLUCION CUTANEA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55118/FT_55118.html) |
 
 <!-- review:end log -->
 

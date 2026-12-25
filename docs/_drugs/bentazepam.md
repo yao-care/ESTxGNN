@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 96
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "BENTAZEPAM"
 predicted_indications: ["insomnia (disease)", "alcohol withdrawal delirium", "hallucinogen abuse", "barbiturate abuse", "antidepressant type abuse", "sleep disorder, initiating and maintaining sleep"]
 description: "Bentazepam: nueva indicación predicha, insomnio (insomnia (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0)"
@@ -87,6 +87,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-bentazepam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TIADIPONA (número de registro 55464), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Estados de ansiedad asociados o no a trastornos funcionales u orgánicos, incluyendo alteraciones del comportamiento psíquico como inquietud, temor, nerviosismo, irritabilidad, fobia social, trastorno por estrés post-traumático.
+> Las benzodiazepinas sólo están indicadas para el tratamiento de un trastorno intenso, que limita la actividad del paciente o lo somete a una situación de estrés importante.
+
+Fuente: [TIADIPONA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55464/FT_55464.html), sección 4.1 Indicaciones terapéuticas; número de registro 55464; ficha técnica actualizada: 2020-09-25; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-bentazepam-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. No se identificaron interacciones farmacológicas en los datos compilados para este informe.
@@ -120,6 +133,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «solo canceladas; única cancelada» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «única autorización cancelada» → eliminado; se mantiene falta de datos de seguridad | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TIADIPONA | Sección con fuente añadida | [TIADIPONA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55464/FT_55464.html) |
 
 <!-- review:end log -->
 

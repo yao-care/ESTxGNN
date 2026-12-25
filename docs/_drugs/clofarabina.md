@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB00631
 monitor_inn: "Clofarabine"
 predicted_indications: ["myeloid leukemia", "ganglioneuroblastoma (disease)", "neuroblastoma", "vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm", "blast phase chronic myelogenous leukemia, BCR-ABL1 positive", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Clofarabina: nueva indicación predicha, leucemia mieloide (myeloid leukemia) (nivel de evidencia L1). En España, autorizaciones de la AEMPS: 10 (comercializadas: 1; autorizadas no comercializadas: 2)"
 ---
 
@@ -115,6 +115,18 @@ Se muestran 5 de 10 autorizaciones con este principio activo en los datos de CIM
 
 Se muestran 5 de las 10 autorizaciones.
 
+<!-- review:begin es-lsmpc-20261225-clofarabina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CLOFARABINA TEVA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG (número de registro 82208), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de la leucemia linfoblástica aguda (LLA) en pacientes pediátricos que han presentado una recidiva o son refractarios al tratamiento tras haber recibido un mínimo de dos regímenes de tratamiento previos y para los que no existe ninguna otra opción terapéutica con la que se prevea una respuesta duradera. La seguridad y eficacia del fármaco se han evaluado en estudios con pacientes ≤ 21 años de edad en el momento del diagnóstico inicial (ver sección 5.1).
+
+Fuente: [CLOFARABINA TEVA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82208/FT_82208.html), sección 4.1 Indicaciones terapéuticas; número de registro 82208; ficha técnica actualizada: 2026-10-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-clofarabina-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -149,12 +161,13 @@ Existen dos ensayos de Fase 3 completados con clofarabina en leucemia mieloide a
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: clofarabine prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26b2de66-6518-49ab-820e-492454cbc873) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: clofarabine prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26b2de66-6518-49ab-820e-492454cbc873) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CLOFARABINA TEVA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [CLOFARABINA TEVA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82208/FT_82208.html) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "fosfomycin"
 predicted_indications: ["uterine inflammatory disease", "xanthogranulomatous pyelonephritis", "epiglottitis", "urogenital tuberculosis", "laryngitis", "polyclonal hyperviscosity syndrome", "hyperamylasemia", "pyelitis"]
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 description: "Fosfomycin: nueva indicación predicha, Uterine inflammatory disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -102,6 +102,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-fosfomycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOSFOMICINA FARMALIDER 3 G GRANULADO PARA SOLUCION ORAL EFG (número de registro 77795), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Fosfomicina Farmalider está indicado para (ver sección 5.1):
+> - el tratamiento de la cistitis aguda no complicada en mujeres adultas y adolescentes.
+> Se deben tener en cuenta las recomendaciones oficiales sobre el uso adecuado de antibióticos.
+
+Fuente: [FOSFOMICINA FARMALIDER 3 G GRANULADO PARA SOLUCION ORAL EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77795/FT_77795.html), sección 4.1 Indicaciones terapéuticas; número de registro 77795; ficha técnica actualizada: 2026-07-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fosfomycin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones registradas en el grafo de conocimiento** (no proceden del texto del prospecto): enfermedad renal, piouréter, colitis por *Clostridium difficile* y enterocolitis necrotizante perinatal.
@@ -135,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «se muestran 5 autorizaciones vigentes» → estado en la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOSFOMICINA FARMALIDER 3 G GRANULADO PARA SOLUCION ORAL EFG | Sección con fuente añadida | [FOSFOMICINA FARMALIDER 3 G GRANULADO PARA SOLUCION ORAL EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77795/FT_77795.html) |
 
 <!-- review:end log -->
 

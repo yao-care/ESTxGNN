@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00218
 monitor_inn: "Moxifloxacin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "congenital hematological disorder", "hematopoietic and lymphoid system neoplasm"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Moxifloxacino: nueva indicación predicha, Síndrome de hiperviscosidad policlonal (polyclonal hyperviscosity syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -93,6 +93,22 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 La lista de autorizaciones puede ser parcial (se registran al menos 20). Las presentaciones incluyen comprimidos recubiertos con película, colirio en solución y solución para perfusión.
 
+<!-- review:begin es-lsmpc-20261225-moxifloxacino-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ERELAN 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 83756), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Erelan 400 mg comprimidos está indicado para el tratamiento de las siguientes infecciones bacterianas en pacientes con 18 años en adelante, causadas por microorganismos sensibles a moxifloxacino (ver secciones 4.4, 4.8 y 5.1).
+> Moxifloxacino debe utilizarse solamente cuando no se considera apropiado el uso de otros agentes antibacterianos que son habitualmente recomendados para el tratamiento inicial de estas infecciones o cuando éstos han fracasado en la resolución de la infección:
+> - Sinusitis bacteriana aguda (adecuadamente diagnosticada)
+> - Exacerbación aguda de la enfermedad pulmonar obstructiva crónica incluyendo bronquitis crónica. En exacerbación aguda de la enfermedad pulmonar obstructiva crónica, Erelan sólo se debe utilizar cuando no se considere apropiado el uso de otros antibacterianos recomendados de forma habitual para el tratamiento de estas infecciones
+> - Neumonía adquirida en la comunidad, excepto casos graves
+
+Fuente: [ERELAN 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83756/FT_83756.html), sección 4.1 Indicaciones terapéuticas; número de registro 83756; ficha técnica actualizada: 2026-12-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-moxifloxacino-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -114,11 +130,12 @@ La predicción carece de ensayos clínicos, literatura y vínculo mecanístico p
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: moxifloxacin hydrochloride prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=815d71cf-02de-4190-9bd1-3fdc67ef0f06) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ERELAN 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [ERELAN 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83756/FT_83756.html) |
 
 <!-- review:end log -->
 

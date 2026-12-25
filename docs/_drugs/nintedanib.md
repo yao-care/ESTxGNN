@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 568
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "NINTEDANIB"
 predicted_indications: ["dermatofibrosarcoma protuberans", "liposarcoma", "ovarian myxoid liposarcoma"]
 description: "Nintedanib: nueva indicación predicha, Dermatofibrosarcoma protuberans (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -101,6 +101,19 @@ Las autorizaciones recogidas para este informe son de medicamentos con un único
 
 <!-- review:end es-lic-20261124b-nintedanib-1 -->
 
+<!-- review:begin es-lsmpc-20261225-nintedanib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NINTEDANIB CINFA 100 MG CAPSULAS BLANDAS EFG (número de registro 90483), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Nintedanib está indicado en adultos para tratar la fibrosis pulmonar idiopática (FPI).
+> Nintedanib también está indicado en adultos para el tratamiento de otras enfermedades pulmonares intersticiales (EPI) fibrosantes crónicas con un fenotipo progresivo (ver sección 5.1).
+
+Fuente: [NINTEDANIB CINFA 100 MG CAPSULAS BLANDAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90483/FT_90483.html), sección 4.1 Indicaciones terapéuticas; número de registro 90483; ficha técnica actualizada: 2026-12-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-nintedanib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -144,6 +157,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Nintedanib Capsules, 100 Mg And 150 Mg (nintedanib) prescribing information, EXELAN PHARMACEUTICALS INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60d8104e-cb6c-4f4f-8159-95ed57346ffa) |
 | 2026-12-01 | «5 de las 20 autorizaciones vigentes» eliminado (lista parcial; se conserva el resto) | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NINTEDANIB CINFA 100 MG CAPSULAS BLANDAS EFG | Sección con fuente añadida | [NINTEDANIB CINFA 100 MG CAPSULAS BLANDAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90483/FT_90483.html) |
 
 <!-- review:end log -->
 

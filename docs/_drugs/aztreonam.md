@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "AZTREONAM"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "gonococcal urethritis", "Ureaplasma urethritis", "blood group incompatibility", "premalignant hematological system disease", "epiglottitis", "monoclonal gammopathy", "xanthogranulomatous pyelonephritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aztreonam: nueva indicación predicha, hiperamilasemia (hyperamylasemia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
 ---
 
@@ -88,6 +88,25 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-aztreonam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AZACTAM 1g POLVO PARA SOLUCION INYECTABLE (número de registro 57781), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Azactam está indicado en el tratamiento de las siguientes infecciones causadas por microorganismos sensibles (ver sección 5.1):
+> - Infecciones del tracto urinario (complicadas y no complicadas) incluyendo pielonefritis, cistitis inicial y recurrente) y bacteriuria asintomática.
+> - Infecciones del tracto respiratorio inferior, incluyendo neumonía y bronquitis. En el tratamiento de exacerbaciones pulmonares agudas en pacientes con fibrosis quística, generalmente se nota una mejora clínica.
+> - Infecciones de la piel y de los tejidos blandos incluyendo aquellas asociadas con heridas post-operatorias, úlceras y quemaduras.
+> - Infecciones de los huesos y las articulaciones.
+> - Infecciones intraabdominales, incluyendo peritonitis.
+> - Infecciones ginecológicas, incluyendo enfermedad inflamatoria pélvica, endometritis y celulitis pélvica.
+> - Gonorrea (infecciones urogenitales o anorrectales no complicadas por cepas de N. gonorrhoeae que produzcan o no betalactamasas).
+
+Fuente: [AZACTAM 1g POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/57781/FT_57781.html), sección 4.1 Indicaciones terapéuticas; número de registro 57781; ficha técnica actualizada: 2025-07-31; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-aztreonam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se han identificado 27 interacciones en total. Las de nivel moderado incluyen ácido picosulfúrico, dicumarol y warfarina (posible efecto sobre la anticoagulación; se recomienda vigilancia). Otras interacciones registradas, sin nivel de gravedad clasificado, incluyen vancomicina, amikacina, anfotericina B, tacrolimus, heparina, metronidazol y fluconazol, entre otros.
@@ -117,6 +136,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: aztreonam prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d4500795-3b07-4a7d-b432-73cafbb3dbc6) |
 | 2026-12-01 | «comercializado en inyectable e inhalado» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AZACTAM 1g POLVO PARA SOLUCION INYECTABLE | Sección con fuente añadida | [AZACTAM 1g POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/57781/FT_57781.html) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00635
 monitor_inn: "Prednisone"
 predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "prolapse of lacrimal gland"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Prednisona: nueva indicación predicha, Alopecia areata (nivel de evidencia L3). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -105,6 +105,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-prednisona-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PREDNISONA KERN PHARMA 30 mg COMPRIMIDOS EFG (número de registro 70108), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento se utiliza para tratar patologías que requieran tratamiento sistémico con glucocorticoides. Éstas incluyen, dependiendo del tipo y severidad:
+> Tratamiento sustitutivo en insuficiencia adrenal incluyendo enfermedad de Addison, insuficiencia pituitaria anterior, condiciones de estrés después de un tratamiento a largo plazo con corticoides y síndrome adrenogenital (después del período de crecimiento).
+
+Fuente: [PREDNISONA KERN PHARMA 30 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70108/FT_70108.html), sección 4.1 Indicaciones terapéuticas; número de registro 70108; ficha técnica actualizada: 2026-03-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-prednisona-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. Los estudios revisados señalan recaídas tras la retirada y efectos adversos sistémicos de los corticoides a largo plazo (por ejemplo acné, obesidad, opacidades del cristalino e hipertensión).
@@ -126,12 +139,13 @@ Existe plausibilidad mecanística y experiencia clínica publicada con prednison
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PREDNISONA KERN PHARMA 30 mg COMPRIMIDOS EFG | Sección con fuente añadida | [PREDNISONA KERN PHARMA 30 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70108/FT_70108.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 731
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SELUMETINIB"
 predicted_indications: ["familial generalized lentiginosis", "gastrocutaneous syndrome", "rhabdoid tumor", "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome", "acromelanosis", "Moynahan syndrome", "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome", "osteopathia striata-pigmentary dermopathy-white forelock syndrome", "peripheral nerve schwannoma", "trigeminal schwannoma"]
 description: "Selumetinib: nueva indicación predicha, Lentiginosis generalizada familiar (familial generalized lentiginosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 2; autorizadas no comercializadas: 2)"
@@ -114,6 +114,18 @@ Titular: AstraZeneca AB. Las autorizaciones de la tabla son de monofármaco.
 
 <!-- review:end es-lic-20261201s-selumetinib-1 -->
 
+<!-- review:begin es-lsmpc-20261225-selumetinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KOSELUGO 10 mg CAPSULAS DURAS (número de registro 1211552001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Koselugo en monoterapia está indicado para el tratamiento de pacientes adultos y pediátricos a partir de 3 años de edad con neurofibromatosis de tipo 1 (NF1) que presenten neurofibromas plexiformes (NP) sintomáticos e inoperables.
+
+Fuente: [KOSELUGO 10 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211552001/FT_1211552001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1211552001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-selumetinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -154,6 +166,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Koselugo (selumetinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7d042c61-f28f-4ab5-ab10-d7558c0d49ff) |
 | 2026-12-01 | «las cuatro vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KOSELUGO 10 mg CAPSULAS DURAS | Sección con fuente añadida | [KOSELUGO 10 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211552001/FT_1211552001.html) |
 
 <!-- review:end log -->
 

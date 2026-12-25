@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 396
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "hydromorphone"
 predicted_indications: ["pharyngitis", "allergic urticaria", "nasal cavity disease", "acute laryngopharyngitis", "headache disorder", "trigeminal autonomic cephalalgia"]
 description: "Hydromorphone: nueva indicación predicha, Faringitis (pharyngitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 7)"
@@ -101,6 +101,18 @@ Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-hydromorphone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EDUNIX 2,6 MG/ML SOLUCION ORAL (número de registro 90236), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento está indicado para el tratamiento del dolor intenso.
+
+Fuente: [EDUNIX 2,6 MG/ML SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90236/FT_90236.html), sección 4.1 Indicaciones terapéuticas; número de registro 90236; ficha técnica actualizada: 2026-11-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-hydromorphone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el texto del prospecto)**: insuficiencia hepática y renal, epilepsia, insuficiencia respiratoria, insuficiencia suprarrenal (incluida la enfermedad de Addison), hipotiroidismo, enfermedad inflamatoria intestinal y colitis ulcerosa, hiperplasia prostática benigna, trastornos hipotensivos, paro cardíaco súbito, enfermedad de la conducción cardíaca, enfermedad de la vesícula biliar, estreñimiento, y trastornos por uso de sustancias o dependencia de fármacos.
@@ -129,6 +141,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 13 autorizaciones vigentes (todas de monofármaco, ninguna cancelada)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Dilaudid (hydromorphone hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9eebd88a-5632-460f-b7b6-26c8a180540d) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EDUNIX 2,6 MG/ML SOLUCION ORAL | Sección con fuente añadida | [EDUNIX 2,6 MG/ML SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90236/FT_90236.html) |
 
 <!-- review:end log -->
 

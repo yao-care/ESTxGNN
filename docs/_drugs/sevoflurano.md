@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB01236
 monitor_inn: "Sevoflurane"
 predicted_indications: ["Prinzmetal angina", "Tourette syndrome", "fibromyalgia", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "migraine disorder", "inclusion body myositis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Sevoflurano: nueva indicación predicha, Angina de Prinzmetal (Prinzmetal angina) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 3; autorizadas no comercializadas: 1)"
 ---
 
@@ -85,6 +85,18 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-sevoflurano-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SEVOFLURANO PIRAMAL 100% LIQUIDO PARA INHALACION DEL VAPOR EFG (número de registro 74985), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Inducción y mantenimiento de la anestesia general en adultos y pacientes pediátricos de todas las edades, incluidos neonatos a término (ver sección 4.2 para más detalles según la edad).
+
+Fuente: [SEVOFLURANO PIRAMAL 100% LIQUIDO PARA INHALACION DEL VAPOR EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/74985/FT_74985.html), sección 4.1 Indicaciones terapéuticas; número de registro 74985; ficha técnica actualizada: 2026-12-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sevoflurano-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. En los datos compilados no se encontraron interacciones farmacológicas registradas.
@@ -106,12 +118,13 @@ La predicción se apoya únicamente en el puntaje del modelo TxGNN, sin ensayos 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200694 (sevoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200694) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200694 (sevoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200694) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SEVOFLURANO PIRAMAL 100% LIQUIDO PARA INHALACION DEL VAPOR EFG | Sección con fuente añadida | [SEVOFLURANO PIRAMAL 100% LIQUIDO PARA INHALACION DEL VAPOR EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/74985/FT_74985.html) |
 
 <!-- review:end log -->
 

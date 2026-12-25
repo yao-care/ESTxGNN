@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB01076
 monitor_inn: "Atorvastatin"
 predicted_indications: ["HIV infectious disease", "brain stem infarction", "cholesterol-ester transfer protein deficiency", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Atorvastatina: nueva indicación predicha, Infección por VIH (HIV infectious disease) (nivel de evidencia L1). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -118,6 +118,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-atorvastatina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATORVASTATINA DAVURGAMA 60 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA (número de registro 89944), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipercolesterolemia
+> Atorvastatina Davurgama está indicado como tratamiento adicional a la dieta en la reducción de niveles elevados de colesterol total (C-total), colesterol LDL (C-LDL), apoproteina B y triglicéridos en adultos, adolescentes y niños a partir de 10 años con hipercolesterolemia primaria incluyendo la hipercolesterolemia familiar (variante heterocigótica) o hiperlipidemia combinada (mixta) (Correspondiente a los tipos IIa y IIb de la clasificación de Fredrickson), cuando la respuesta obtenida con la dieta u otras medidas no farmacológicas ha sido inadecuada.
+
+Fuente: [ATORVASTATINA DAVURGAMA 60 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89944/FT_89944.html), sección 4.1 Indicaciones terapéuticas; número de registro 89944; ficha técnica actualizada: 2026-10-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-atorvastatina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -141,11 +154,12 @@ Existen varios ensayos de Fase 2 y Fase 3 en pacientes con VIH, algunos completa
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: atorvastatin calcium prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1914264b-4c95-4066-91ca-b5c91d8b741e) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATORVASTATINA DAVURGAMA 60 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA | Sección con fuente añadida | [ATORVASTATINA DAVURGAMA 60 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89944/FT_89944.html) |
 
 <!-- review:end log -->
 

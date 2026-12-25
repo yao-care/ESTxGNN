@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 506
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Mercaptopurine"
 predicted_indications: ["myeloid leukemia", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "pulmonary blastoma", "Hodgkins lymphoma", "primary pulmonary lymphoma", "small cell lung carcinoma", "well-differentiated fetal adenocarcinoma of the lung"]
 description: "Mercaptopurine: nueva indicación predicha, leucemia mieloide (myeloid leukemia) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 5 (comercializadas: 3; autorizadas no comercializadas: 1)"
@@ -108,6 +108,20 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-mercaptopurine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MERCAPTOPURINA QUALIX 50 MG COMPRIMIDOS EFG (número de registro 85931), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Mercaptopurina Qualix está indicado para el tratamiento de la leucemia aguda en adultos, adolescentes y niños. Puede utilizarse para:
+> • Leucemia linfoblástica aguda (LLA)
+> • Leucemia promielocítica aguda (LPA) / leucemia mielógena aguda M3 (LMA M3).
+
+Fuente: [MERCAPTOPURINA QUALIX 50 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85931/FT_85931.html), sección 4.1 Indicaciones terapéuticas; número de registro 85931; ficha técnica actualizada: 2026-08-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-mercaptopurine-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -137,6 +151,18 @@ Existe un respaldo plausible para el uso de mercaptopurina en leucemia mieloide,
 - Datos oficiales de seguridad (advertencias y contraindicaciones del prospecto) y del mecanismo de acción.
 - Plan de monitorización hematológica y hepática, con valoración del genotipo de NUDT15/TPMT.
 - Definir la población diana (por ejemplo, pacientes no candidatos a trasplante o de edad avanzada).
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MERCAPTOPURINA QUALIX 50 MG COMPRIMIDOS EFG | Sección con fuente añadida | [MERCAPTOPURINA QUALIX 50 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85931/FT_85931.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

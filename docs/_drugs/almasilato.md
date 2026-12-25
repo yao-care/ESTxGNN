@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB13595
 monitor_inn: "Almasilate"
 predicted_indications: ["gastroduodenitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Almasilato: nueva indicación predicha, Gastroduodenitis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0)"
 ---
 
@@ -85,6 +85,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 La única autorización registrada en los datos está cancelada. Corresponde a una presentación de un solo principio activo, en polvo para suspensión oral.
 
+<!-- review:begin es-lsmpc-20261225-almasilato-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DOLCOPIN 1 g POLVO PARA SUSPENSION ORAL (número de registro 52255), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio y tratamiento sintomático de la acidez y ardor de estómago en adultos y niños mayores de 12 años.
+
+Fuente: [DOLCOPIN 1 g POLVO PARA SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/52255/FT_52255.html), sección 4.1 Indicaciones terapéuticas; número de registro 52255; ficha técnica actualizada: 2018-06-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-almasilato-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -103,6 +115,19 @@ La predicción es mecanísticamente plausible, pero no cuenta con ensayos clíni
 - Revisar la seguridad del aporte de aluminio y magnesio, en particular en pacientes con insuficiencia renal, así como las posibles interacciones por alteración de la absorción de otros fármacos.
 - Averiguar el motivo de la cancelación de la autorización y valorar la viabilidad de disponer de nuevo del producto en España.
 - Valorar si esta predicción aporta una novedad real, dado que la gastroduodenitis pertenece al ámbito digestivo en el que habitualmente se emplean los antiácidos.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DOLCOPIN 1 g POLVO PARA SUSPENSION ORAL | Sección con fuente añadida | [DOLCOPIN 1 g POLVO PARA SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/52255/FT_52255.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

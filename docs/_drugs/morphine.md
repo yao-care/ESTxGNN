@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 543
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Morphine"
 predicted_indications: ["myofascial pain syndrome", "manic bipolar affective disorder", "Tourette syndrome", "restless legs syndrome", "attention deficit hyperactivity disorder, inattentive type", "migraine disorder", "trichotillomania", "methemoglobinemia", "migraine with brainstem aura", "specific developmental disorder"]
 description: "Morphine: nueva indicación predicha, Síndrome de dolor miofascial (myofascial pain syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -105,6 +105,21 @@ Hay autorizaciones vigentes y otras canceladas; la lista mostrada es parcial.
 
 <!-- review:end es-lic-20261124c-morphine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-morphine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MORFINA SERRA 10 MG/ML SOLUCION INYECTABLE (número de registro 37473), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Está indicado en:
+> - Tratamiento de dolor intenso.
+> - Tratamiento de dolor asociado a infarto de miocardio
+> - La morfina es el medicamento de elección en el tratamiento de insomnio producido por dolor intenso.
+
+Fuente: [MORFINA SERRA 10 MG/ML SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/37473/FT_37473.html), sección 4.1 Indicaciones terapéuticas; número de registro 37473; ficha técnica actualizada: 2026-09-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-morphine-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -132,6 +147,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
 | 2026-11-24 | «15 vigentes y 5 canceladas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MORFINA SERRA 10 MG/ML SOLUCION INYECTABLE | Sección con fuente añadida | [MORFINA SERRA 10 MG/ML SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/37473/FT_37473.html) |
 
 <!-- review:end log -->
 

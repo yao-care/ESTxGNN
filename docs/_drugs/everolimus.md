@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 321
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "EVEROLIMUS"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "prostate embryonal rhabdomyosarcoma"]
 description: "Everolimus: nueva indicación predicha, Liposarcoma (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
@@ -117,6 +117,19 @@ También existe una presentación de comprimido dispersable (VOTUBIA 5 mg).
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-everolimus-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EVEROLIMUS ACCORD 5 MG COMPRIMIDOS EFG (número de registro 83446), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cáncer de mama avanzado con receptor hormonal positivo
+> Everolimus está indicado para el tratamiento del cáncer de mama avanzado, con receptor hormonal positivo, HER2/neu negativo, en combinación con exemestano, en mujeres posmenopáusicas que no tengan una enfermedad visceral sintomática, después de recurrencia o progresión a un inhibidor de la aromatasa no esteroideo.
+
+Fuente: [EVEROLIMUS ACCORD 5 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83446/FT_83446.html), sección 4.1 Indicaciones terapéuticas; número de registro 83446; ficha técnica actualizada: 2025-10-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-everolimus-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -167,6 +180,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de principio activo único)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EVEROLIMUS ACCORD 5 MG COMPRIMIDOS EFG | Sección con fuente añadida | [EVEROLIMUS ACCORD 5 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83446/FT_83446.html) |
 
 <!-- review:end log -->
 

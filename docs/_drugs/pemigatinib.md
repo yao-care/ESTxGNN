@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 620
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pemigatinib: nueva indicación predicha, Neoplasia endocrina múltiple (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (el texto de indicación de las…"
 monitor_inn: "PEMIGATINIB"
 predicted_indications: ["multiple endocrine neoplasia", "amenorrhea (disease)", "HER2 positive breast carcinoma", "cytomegalovirus infection", "malignant catarrh", "infectious bovine rhinotracheitis", "amyotrophic lateral sclerosis", "amyotrohpic lateral sclerosis type 22", "axial spondylometaphyseal dysplasia"]
@@ -104,6 +104,18 @@ Titular: Incyte Biosciences Distribution B.V.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-pemigatinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PEMAZYRE 4,5 mg COMPRIMIDOS (número de registro 1211535001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Pemazyre en monoterapia está indicado para el tratamiento de adultos con colangiocarcinoma localmente avanzado o metastásico con fusión o reordenación del receptor del factor de crecimiento de fibroblastos 2 (FGFR2) que hayan experimentado progresión después de, al menos, una línea anterior de tratamiento sistémico.
+
+Fuente: [PEMAZYRE 4,5 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211535001/FT_1211535001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1211535001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pemigatinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -158,6 +170,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Pemazyre (pemigatinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4) |
 | 2026-12-01 | «se comercializa con tres vigentes» → consta en CIMA (PEMAZYRE) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PEMAZYRE 4,5 mg COMPRIMIDOS | Sección con fuente añadida | [PEMAZYRE 4,5 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211535001/FT_1211535001.html) |
 
 <!-- review:end log -->
 

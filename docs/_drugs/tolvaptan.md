@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 804
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tolvaptan"
 predicted_indications: ["renal-hepatic-pancreatic dysplasia", "karyomegalic interstitial nephritis", "thoracic malformation", "Joubert syndrome with renal defect", "adult familial nephronophthisis-spastic quadriparesia syndrome", "Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature"]
 description: "Tolvaptan: nueva indicación predicha, Renal-hepatic-pancreatic dysplasia (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -109,6 +109,18 @@ Todas las autorizaciones recogidas para este informe son de monofármaco; entre 
 
 <!-- review:end es-lic-20261124b-tolvaptan-1 -->
 
+<!-- review:begin es-lsmpc-20261225-tolvaptan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TOLVAPTAN TEVA 30 MG + TOLVAPTAN TEVA 90 MG COMPRIMIDOS EFG (número de registro 84997), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tolvaptán Teva está indicado para ralentizar la progresión del desarrollo de quistes y la insuficiencia renal asociada a poliquistosis renal autosómica dominante (PQRAD) en adultos con enfermedad renal crónica (ERC) en estadio 1 a 4 al inicio del tratamiento y con signos de enfermedad de progresión rápida (ver sección 5.1).
+
+Fuente: [TOLVAPTAN TEVA 30 MG + TOLVAPTAN TEVA 90 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84997/FT_84997.html), sección 4.1 Indicaciones terapéuticas; número de registro 84997; ficha técnica actualizada: 2026-06-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tolvaptan-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el prospecto)**: insuficiencia hepática, cirrosis hepática, abuso o dependencia de sustancias, úlcera péptica activa y enfermedades desmielinizantes.
@@ -145,6 +157,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «20 autorizaciones vigentes en total» eliminado; «de los titulares» → «entre los titulares figuran» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TOLVAPTAN TEVA 30 MG + TOLVAPTAN TEVA 90 MG COMPRIMIDOS EFG | Sección con fuente añadida | [TOLVAPTAN TEVA 30 MG + TOLVAPTAN TEVA 90 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84997/FT_84997.html) |
 
 <!-- review:end log -->
 

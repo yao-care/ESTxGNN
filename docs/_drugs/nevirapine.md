@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 562
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Nevirapine"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Nevirapine: nueva indicación predicha, Infección por el virus de la inmunodeficiencia simia (simian immunodeficiency virus infection) (nivel de evidencia L4). Indicación original: No consta en los da…"
@@ -110,6 +110,19 @@ Se muestran 10 de 14 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-nevirapine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NEVIRAPINA NORMON 200 MG COMPRIMIDOS EFG (número de registro 76844), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Nevirapina Normon está indicado en combinación con otros medicamentos antirretrovirales para el tratamiento de adultos, adolescentes y niños de cualquier edad infectados por VIH-1 (ver sección 4.2).
+> La mayor parte de la experiencia con nevirapina es en combinación con inhibidores nucleósidos de la transcriptasa inversa. La selección del tratamiento posterior a nevirapina se debe basar en la experiencia clínica y en los tests de resistencia (ver sección 5.1).
+
+Fuente: [NEVIRAPINA NORMON 200 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/76844/FT_76844.html), sección 4.1 Indicaciones terapéuticas; número de registro 76844; ficha técnica actualizada: 2026-04-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-nevirapine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o enfermedades de riesgo según el grafo de conocimiento** (no proceden del texto del prospecto): insuficiencia hepática, enfermedad hepática, enfermedad de la vesícula biliar, exantema, infección por virus de la hepatitis C (aguda y crónica), infección crónica por virus de la hepatitis B, rabdomiólisis, fascitis nodular, lesión hepática inducida por fármacos, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y síndrome de Lyell.
@@ -141,6 +154,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 14 autorizaciones vigentes (todas de principio activo único)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NEVIRAPINA NORMON 200 MG COMPRIMIDOS EFG | Sección con fuente añadida | [NEVIRAPINA NORMON 200 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/76844/FT_76844.html) |
 
 <!-- review:end log -->
 

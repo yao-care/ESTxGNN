@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 581
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "Octreotide"
 predicted_indications: ["vulvar inverted follicular keratosis", "seborrheic keratosis"]
 description: "Octreotide: nueva indicación predicha, Queratosis folicular invertida vulvar (vulvar inverted follicular keratosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 19 (comercializadas: 9; autorizadas no comercializadas: 6)"
@@ -99,6 +99,18 @@ Se muestran 10 de 19 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-octreotide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OCTREOTIDA SUN 100 MICROGRAMOS/ML SOLUCION INYECTABLE EFG (número de registro 74584), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Control sintomático y reducción de los niveles plasmáticos de la hormona de crecimiento (GH) y de IGF-1 en pacientes con acromegalia que no están controlados de forma adecuada con la cirugía o la radioterapia. La octreotida también está indicada en pacientes con agromegalia que no son candidatos adecuados o no están predispuestos a la cirugía, o en el periodo intermedio hasta que la radioterapia sea completamente eficaz.
+
+Fuente: [OCTREOTIDA SUN 100 MICROGRAMOS/ML SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/74584/FT_74584.html), sección 4.1 Indicaciones terapéuticas; número de registro 74584; ficha técnica actualizada: 2025-03-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-octreotide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones / condiciones de precaución según el grafo de conocimiento** (no proceden del texto del prospecto): hiperglucemia, diabetes mellitus, cetoacidosis diabética, hipoglucemia, hipotiroidismo, mixedema, hipotiroidismo congénito, cirrosis hepática, enfermedad hepática, enfermedad de la vesícula biliar, colelitiasis, colecistolitiasis, coledocolitiasis, íleo, obstrucción intestinal, paro cardíaco súbito, enfermedad de la conducción cardíaca, insuficiencia renal, uremia y deficiencia de vitamina B12.
@@ -130,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 16 autorizaciones vigentes (todas de principio activo único)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Sandostatin (octreotide acetate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OCTREOTIDA SUN 100 MICROGRAMOS/ML SOLUCION INYECTABLE EFG | Sección con fuente añadida | [OCTREOTIDA SUN 100 MICROGRAMOS/ML SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/74584/FT_74584.html) |
 
 <!-- review:end log -->
 

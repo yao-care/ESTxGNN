@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB01101
 monitor_inn: "Capecitabine"
 predicted_indications: ["gastric adenocarcinoma and proximal polyposis of the stomach"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Capecitabina: nueva indicación predicha, Adenocarcinoma gástrico y poliposis proximal del estómago (gastric adenocarcinoma and proximal polyposis of the stomach) (nivel de evidencia L5)."
 ---
 
@@ -92,6 +92,23 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-capecitabina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CAPECITABINA PHARMAKERN 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 76109), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Capecitabina Pharmakern está indicado para el tratamiento de:
+> - para el tratamiento adyuvante tras cirugía en pacientes con cáncer de colon estadio III (estadio C de Dukes) (ver sección 5.1).
+> - cáncer colorrectal metastásico (ver sección 5.1).
+> - tratamiento en primera línea del cáncer gástrico avanzado en combinación con un régimen que incluya platino (ver sección 5.1).
+> - en combinación con docetaxel (ver sección 5.1) para el tratamiento de pacientes con cáncer de mama localmente avanzado o metastásico tras fallo de quimioterapia citotóxica. La terapia previa debe haber incluido una antraciclina.
+> - en monoterapia para el tratamiento de pacientes con cáncer de mama localmente avanzado o metastásico tras fallo a taxanos y a un régimen quimioterápico que incluya una antraciclina o bien para aquellos pacientes en los que no esté indicada una terapia posterior con antraciclinas.
+
+Fuente: [CAPECITABINA PHARMAKERN 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/76109/FT_76109.html), sección 4.1 Indicaciones terapéuticas; número de registro 76109; ficha técnica actualizada: 2026-10-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-capecitabina-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -123,12 +140,13 @@ La predicción se apoya solo en el modelo (puntaje 0,9994), sin ensayos clínico
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CAPECITABINA PHARMAKERN 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [CAPECITABINA PHARMAKERN 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/76109/FT_76109.html) |
 
 <!-- review:end log -->
 

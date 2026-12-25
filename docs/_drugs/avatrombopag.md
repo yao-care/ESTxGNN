@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "AVATROMBOPAG"
 predicted_indications: ["marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets", "transient neonatal thrombocytopenia", "dense granule disease", "amyotrophic lateral sclerosis", "bilateral parasagittal parieto-occipital polymicrogyria", "lower motor neuron syndrome with late-adult onset", "Mills syndrome", "monomelic amyotrophy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Avatrombopag: nueva indicación predicha, Macrotrombocitopenia con insuficiencia de la válvula mitral (marcothrombocytopenia with mitral valve insufficiency) (nivel de evidencia L5). Indicación origin…"
 ---
 
@@ -82,6 +82,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-avatrombopag-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DOPTELET 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1191373), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Doptelet está indicado para el tratamiento de la trombocitopenia grave en pacientes adultos con enfermedades hepáticas crónicas que tengan programada una intervención invasiva.
+> Doptelet está indicado para el tratamiento de la trombocitopenia inmune primaria (PTI) crónica en pacientes adultos que son refractarios a otros tratamientos (p. ej., corticosteroides, inmunoglobulinas).
+
+Fuente: [DOPTELET 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191373/FT_1191373.html), sección 4.1 Indicaciones terapéuticas; número de registro 1191373; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-avatrombopag-1 -->
+
 ## Consideraciones de Seguridad
 
 Entre las interacciones farmacológicas, se identificaron 52 en total. Entre las de gravedad mayor figuran:
@@ -104,6 +117,19 @@ La predicción no cuenta con ensayos clínicos ni literatura que estudien direct
 - Advertencias y contraindicaciones del prospecto de la AEMPS.
 - Evidencia clínica o publicaciones que estudien directamente esta enfermedad.
 - Revisión de las interacciones farmacológicas de nivel mayor antes de cualquier uso exploratorio.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DOPTELET 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [DOPTELET 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191373/FT_1191373.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

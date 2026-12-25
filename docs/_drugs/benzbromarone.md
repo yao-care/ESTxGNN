@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "benzbromarone"
 predicted_indications: ["hypouricemia, renal"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Benzbromarone: nueva indicación predicha, hipouricemia renal (hypouricemia, renal) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -101,6 +101,21 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-benzbromarone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de URINORM 100 mg COMPRIMIDOS (número de registro 49386), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Urinorm es un medicamento hepatotóxico y, por tanto, está indicado únicamente en pacientes que no respondan o no toleren el tratamiento con alopurinol en alguna de las siguientes situaciones:
+> - Pacientes con gota severa (gota poliarticular o gota tofácea) en los que es imprescindible el control de la hiperuricemia.
+> - Hiperuricemia en pacientes con insuficiencia renal con aclaramiento de creatinina superior a 20 ml/min.
+> - Hiperuricemia en pacientes con trasplante renal.
+
+Fuente: [URINORM 100 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49386/FT_49386.html), sección 4.1 Indicaciones terapéuticas; número de registro 49386; ficha técnica actualizada: 2023-03-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-benzbromarone-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -130,6 +145,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL388590 (benzbromarone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL388590) |
 | 2026-12-01 | «se comercializa en comprimidos» → figura en CIMA en comprimidos | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de URINORM 100 mg COMPRIMIDOS | Sección con fuente añadida | [URINORM 100 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49386/FT_49386.html) |
 
 <!-- review:end log -->
 

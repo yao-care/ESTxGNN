@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 283
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 monitor_inn: "ELTROMBOPAG"
 predicted_indications: ["HIV infectious disease"]
 description: "Eltrombopag: nueva indicación predicha, Infección por VIH (HIV infectious disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -103,6 +103,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-eltrombopag-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ELTROMBOPAG KERN PHARMA 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG (número de registro 89802), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Eltrombopag está indicado en pacientes adultos para el tratamiento de la trombocitopenia inmune primaria (PTI) que son refractarios a otros tratamientos (por ejemplo, corticosteroides, inmunoglobulinas) (ver las secciones 4.2 y 5.1).
+> Eltrombopag está indicado en pacientes pediátricos de 1 año o más de edad para el tratamiento de la trombocitopenia inmune primaria (PTI) de 6 meses o más de duración desde el diagnóstico y que son refractarios a otros tratamientos (por ejemplo, corticosteroides, inmunoglobulinas) (ver las secciones 4.2 y 5.1).
+
+Fuente: [ELTROMBOPAG KERN PHARMA 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89802/FT_89802.html), sección 4.1 Indicaciones terapéuticas; número de registro 89802; ficha técnica actualizada: 2026-11-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-eltrombopag-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (100 registradas; principales):
@@ -126,11 +139,12 @@ Ningún estudio citado evalúa el tratamiento de la infección por VIH; la evide
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ELTROMBOPAG KERN PHARMA 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | Sección con fuente añadida | [ELTROMBOPAG KERN PHARMA 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89802/FT_89802.html) |
 
 <!-- review:end log -->
 

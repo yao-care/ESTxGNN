@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 590
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 monitor_inn: "Omeprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Omeprazole: nueva indicación predicha, Duodenal obstruction (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -109,6 +109,25 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-omeprazole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OMEPRAZOL CINFA 20 mg CAPSULAS DURAS GASTRORRESISTENTES EFG (número de registro 63983), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Omeprazol cápsulas está indicado para:
+> Adultos
+> - Tratamiento de úlceras duodenales.
+> - Prevención de la recidiva de úlceras duodenales.
+> - Tratamiento de úlceras gástricas.
+> - Prevención de la recidiva de úlceras gástricas.
+> - En combinación con antibióticos apropiados, erradicación de Helicobacter pylori (H. Pylori) en úlceras pépticas.
+> - Tratamiento de úlceras gástricas y duodenales asociadas a los AINEs.
+
+Fuente: [OMEPRAZOL CINFA 20 mg CAPSULAS DURAS GASTRORRESISTENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html), sección 4.1 Indicaciones terapéuticas; número de registro 63983; ficha técnica actualizada: 2026-11-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-omeprazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del prospecto): insuficiencia hepática, enfermedad hepática, enfermedad de la vesícula biliar, insuficiencia cardíaca congestiva, osteoporosis, osteoporosis posmenopáusica, fractura ósea y gastritis atrófica crónica.
@@ -141,6 +160,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes en total, todas de omeprazol como principio activo único" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Prilosec (omeprazole magnesium) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OMEPRAZOL CINFA 20 mg CAPSULAS DURAS GASTRORRESISTENTES EFG | Sección con fuente añadida | [OMEPRAZOL CINFA 20 mg CAPSULAS DURAS GASTRORRESISTENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html) |
 
 <!-- review:end log -->
 

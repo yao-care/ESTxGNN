@@ -4,7 +4,7 @@ title: Rabeprazol
 parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 897
 drugbank_id: DB01129
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Rabeprazol: usos conocidos y estado de mercado en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 indication_count: 0
@@ -65,9 +65,40 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-rabeprazol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RABEPRAZOL STADA 10 MG COMPRIMIDOS GASTRORRESISTENTES EFG (número de registro 75440), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Rabeprazol comprimidos está indicado en el tratamiento:
+> - de la úlcera duodenal activa
+> - de la úlcera gástrica activa benigna
+> - de la enfermedad por reflujo gastroesofágico sintomática erosiva o ulcerativa (ERGE)
+> - a largo plazo de la enfermedad por reflujo gastroesofágico (tratamiento de mantenimiento de la ERGE)
+> - tratamiento sintomático de la enfermedad por reflujo gastroesofágico moderada o muy grave (ERGE sintomática)
+> - del síndrome de Zollinger-Ellison
+> - combinado con regímenes terapéuticos antibacterianos adecuados para la erradicación del Helicobácter pylori en pacientes con úlcera péptica. Ver sección 4.2
+
+Fuente: [RABEPRAZOL STADA 10 MG COMPRIMIDOS GASTRORRESISTENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/75440/FT_75440.html), sección 4.1 Indicaciones terapéuticas; número de registro 75440; ficha técnica actualizada: 2026-12-11; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-rabeprazol-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RABEPRAZOL STADA 10 MG COMPRIMIDOS GASTRORRESISTENTES EFG | Sección con fuente añadida | [RABEPRAZOL STADA 10 MG COMPRIMIDOS GASTRORRESISTENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/75440/FT_75440.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 197
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Clomipramine"
 predicted_indications: ["anxiety disorder", "benign paroxysmal torticollis of infancy", "schizoid personality disorder", "paranoid personality disorder", "histrionic personality disorder (disease)", "schizotypal personality disorder", "agoraphobia", "attention deficit-hyperactivity disorder"]
 description: "Clomipramine: nueva indicación predicha, Trastorno de ansiedad (anxiety disorder) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 4 (comercializadas: 4)"
@@ -115,6 +115,23 @@ Las autorizaciones de la tabla son de medicamentos de un solo principio activo y
 
 <!-- review:end es-lic-20261201s-clomipramine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-clomipramine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ANAFRANIL 75 MG COMPRIMIDOS DE LIBERACIÓN PROLONGADA (número de registro 57568), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Adultos:
+> - Depresión de cualquier etiología, sintomatología y gravedad.
+> - Trastorno obsesivo-compulsivo.
+> - Fobias.
+> - Crisis de angustia (panic attacks).
+> - Síndrome de narcolepsia con crisis de cataplejía.
+
+Fuente: [ANAFRANIL 75 MG COMPRIMIDOS DE LIBERACIÓN PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/57568/FT_57568.html), sección 4.1 Indicaciones terapéuticas; número de registro 57568; ficha técnica actualizada: 2026-11-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-clomipramine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo (según el grafo de conocimiento, no el prospecto)**: epilepsia, trastorno bipolar en fase maníaca, enfermedad hepática, enfermedad de la vesícula biliar, abuso o dependencia de sustancias, hipertermia maligna, feocromocitoma y paraganglioma simpático, cáncer de duodeno, intestino delgado, corazón y glándula suprarrenal, glaucoma, hipertiroidismo (enfermedad de Graves, tirotoxicosis) y neuroblastoma.
@@ -154,6 +171,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Anafranil (clomipramine hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4074b555-7635-41a9-809d-fae3b3610059) |
 | 2026-12-01 | «todas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ANAFRANIL 75 MG COMPRIMIDOS DE LIBERACIÓN PROLONGADA | Sección con fuente añadida | [ANAFRANIL 75 MG COMPRIMIDOS DE LIBERACIÓN PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/57568/FT_57568.html) |
 
 <!-- review:end log -->
 

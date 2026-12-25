@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 411
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "IMIQUIMOD"
 predicted_indications: ["pre-malignant neoplasm", "benign neoplasm of buccal mucosa", "cervical neuroblastoma", "odontogenic cyst", "benign neoplasm of tongue", "nasopharyngeal teratoma", "cystic neoplasm", "inner ear neoplasm", "neoplasm of major salivary gland", "schwannoma of jugular foramen"]
 description: "Imiquimod: nueva indicación predicha, Neoplasia premaligna (pre-malignant neoplasm) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 4; autorizadas no comercializadas: 1)"
@@ -110,6 +110,21 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-imiquimod-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IMUNOCARE 50 MG/G CREMA (número de registro 78406), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Imiquimod crema está indicado para el tratamiento tópico de:
+> • Verrugas genitales y perianales externas (condiloma acuminado) en adultos.
+> • Pequeños carcinomas basocelulares superficiales (CBCs) en adultos.
+> • Queratósis actínicas clínicamente típicas, no hiperqueratósicas y no hipertróficas (QA) de la cara y cuero cabelludo en pacientes adultos inmunocompetentes, cuando el tamaño y el número de lesiones limita la eficacia y/o aceptación de la crioterapia y otras opciones de tratamiento tópico están contraindicadas o son menos apropiadas.
+
+Fuente: [IMUNOCARE 50 MG/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78406/FT_78406.html), sección 4.1 Indicaciones terapéuticas; número de registro 78406; ficha técnica actualizada: 2026-12-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-imiquimod-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): trastornos asociados a fotosensibilidad (respuesta fotoparoxística, enfermedad por fotosensibilidad, quemadura solar), enfermedad autoinmune y enfermedad de injerto contra huésped.
@@ -135,6 +150,19 @@ El mecanismo (activación de TLR7) es sólido y coherente con las indicaciones y
 - Plan de vigilancia de seguridad, especialmente en mucosas, pacientes con enfermedad autoinmune, inmunosuprimidos y exposición solar.
 
 **Nota sobre otras predicciones:** las demás indicaciones del modelo tienen evidencia más débil. La neoplasia benigna de mucosa bucal y el quiste odontogénico quedan como preguntas de investigación, y el resto (neuroblastoma cervical, teratoma nasofaríngeo, entre otras) se mantienen en espera (Hold) por falta de evidencia.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IMUNOCARE 50 MG/G CREMA | Sección con fuente añadida | [IMUNOCARE 50 MG/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78406/FT_78406.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

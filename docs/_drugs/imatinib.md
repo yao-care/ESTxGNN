@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 406
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "IMATINIB"
 predicted_indications: ["heart fibrosarcoma", "fibroblastic neoplasm", "conventional fibrosarcoma", "kidney fibrosarcoma", "low grade fibromyxoid sarcoma", "liposarcoma", "liver fibrosarcoma", "autosomal recessive familial Mediterranean fever", "ovarian myxoid liposarcoma", "familial rhabdoid tumor"]
 description: "Imatinib: nueva indicación predicha, Heart fibrosarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -111,6 +111,24 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-imatinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IMATINIB SANDOZ 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 80784), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Imatinib está indicado para el tratamiento de:
+> - adultos y pacientes pediátricos con leucemia mieloide crónica (LMC), cromosoma Filadelfia positivo (Ph +) (bcr-abl) de diagnóstico reciente para los que no se considera como tratamiento de primera línea el trasplante de médula ósea,
+> - adultos y pacientes pediátricos con LMC Ph+ en fase crónica tras el fallo del tratamiento con interferón-alfa, o en fase acelerada o crisis blástica,
+> - pacientes adultos y pediátricos con leucemia linfoblástica aguda cromosoma Filadelfia positivo (LLA Ph+) de diagnóstico reciente, integrado con quimioterapia,
+> - pacientes adultos con LLA Ph+ refractaria o en recaída, como monoterapia,
+> - pacientes adultos con síndromes mielodisplásicos/mieloproliferativos (SMD/SMP) asociados con el reordenamiento del gen del receptor del factor de crecimiento derivado de las plaquetas (PDGFR),
+> - pacientes adultos con síndrome hipereosinofílico (SHE) avanzado y/o leucemia eosinofílica crónica (LEC) con reordenación de FIP1L1-PDGFRα.
+
+Fuente: [IMATINIB SANDOZ 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80784/FT_80784.html), sección 4.1 Indicaciones terapéuticas; número de registro 80784; ficha técnica actualizada: 2026-10-16; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-imatinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -156,6 +174,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes en total (todas de monofármaco), incluidas presentaciones en comprimidos y cápsulas duras; arriba se muestran" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IMATINIB SANDOZ 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [IMATINIB SANDOZ 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80784/FT_80784.html) |
 
 <!-- review:end log -->
 

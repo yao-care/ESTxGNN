@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 791
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "thiopental"
 predicted_indications: ["trichotillomania", "Prinzmetal angina", "migraine disorder", "Tourette syndrome", "migraine with brainstem aura", "obsolete bundle branch block", "substance abuse/dependence", "nephrogenic syndrome of inappropriate antidiuresis"]
 description: "Thiopental: nueva indicación predicha, Tricotilomanía (trichotillomania) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -80,6 +80,25 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-thiopental-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TIOBARBITAL B. BRAUN 1 G POLVO PARA SOLUCION INYECTABLE (número de registro 18329), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> El tiopental está indicado en adultos:
+> - Para la inducción y mantenimiento de la anestesia general:
+> a) en combinación con otros agentes que se usan en la anestesia general
+> b) como agente anestésico único en intervenciones quirúrgicas de corta duración
+> - En el control de estados convulsivos:
+> a) como adyuvante en el control de estados convulsivos, incluyendo entre otros los causados durante o después de la anestesia por inhalación, anestesia local o debida a otras causas
+> b) para inducir el coma anestésico durante el estatus epiléptico refractario
+> - Para la inducción y mantenimiento del coma barbitúrico destinado a reducir la presión intracraneal en pacientes con hipertensión intracraneal aguda en los que hayan fallado las medidas terapéuticas iniciales.
+
+Fuente: [TIOBARBITAL B. BRAUN 1 G POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/18329/FT_18329.html), sección 4.1 Indicaciones terapéuticas; número de registro 18329; ficha técnica actualizada: 2022-02-25; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-thiopental-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones sugeridas por el grafo de conocimiento** (no provienen del texto del prospecto): enfermedad renal e insuficiencia renal, uremia, enfermedad hepática, enfermedad de la vesícula biliar, asma (intrínseca y alérgica), trastornos hipotensivos, anemia, insuficiencia suprarrenal (incluida la enfermedad de Addison y la hiperplasia suprarrenal congénita), miastenia gravis y enfermedades de la unión neuromuscular, porfiria (variegata y aguda intermitente), mixedema e hipotiroidismo.
@@ -112,11 +131,12 @@ La predicción para tricotilomanía no tiene ensayos clínicos ni literatura, ca
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TIOBARBITAL B. BRAUN 1 G POLVO PARA SOLUCION INYECTABLE | Sección con fuente añadida | [TIOBARBITAL B. BRAUN 1 G POLVO PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/18329/FT_18329.html) |
 
 <!-- review:end log -->
 

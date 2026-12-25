@@ -8,7 +8,7 @@ indication_count: 7
 drugbank_id: DB12131
 monitor_inn: "Vinpocetine"
 predicted_indications: ["coronary artery disease", "myocardial ischemia", "anomalous left coronary artery from the pulmonary artery", "lissencephaly", "alexia", "respiratory malformation", "Rienhoff syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Vinpocetina: nueva indicación predicha, Enfermedad de la arteria coronaria (coronary artery disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
 ---
 
@@ -89,6 +89,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-vinpocetina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINPOCETINA COVEX 10 MG COMPRIMIDOS (número de registro 85430), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de los síntomas de deterioro cognitivo relacionados con patología vascular cerebral.
+> Antes de empezar el tratamiento deberá descartarse enfermedad degenerativa de causa no vascular (enfermedad de Alzheimer).
+
+Fuente: [VINPOCETINA COVEX 10 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85430/FT_85430.html), sección 4.1 Indicaciones terapéuticas; número de registro 85430; ficha técnica actualizada: 2020-09-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vinpocetina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -105,6 +118,19 @@ No hay ensayos clínicos ni estudios que evalúen directamente la enfermedad de 
 - Datos detallados del mecanismo de acción
 - Advertencias y contraindicaciones del prospecto de la AEMPS para el cribado de seguridad
 - Evaluación de interacciones farmacológicas relevantes en población cardiovascular
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINPOCETINA COVEX 10 MG COMPRIMIDOS | Sección con fuente añadida | [VINPOCETINA COVEX 10 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85430/FT_85430.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

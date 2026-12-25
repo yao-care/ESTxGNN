@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 827
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Triflusal: nueva indicación predicha, Exceso de factor V con trombosis espontánea (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "TRIFLUSAL"
 predicted_indications: ["factor 5 excess with spontaneous thrombosis", "heparin cofactor 2 deficiency", "antithrombin deficiency type 2", "thrombophilia", "rheumatoid arthritis"]
@@ -109,6 +109,22 @@ Entre las autorizaciones figuran también Triflusal Abamed, Triflusal Cinfa, Dis
 
 <!-- review:end es-lic-20261105-triflusal-1 -->
 
+<!-- review:begin es-lsmpc-20261225-triflusal-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRIFLUSAL CINFA 300 mg CAPSULAS DURAS EFG (número de registro 68201), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Profilaxis secundaria, tras un primer episodio isquémico coronario o cerebrovascular, de:
+> - Infarto de miocardio.
+> - Angina estable o inestable.
+> - Accidente cerebrovascular no hemorrágico transitorio o permanente.
+> - Reducción de la oclusión del injerto después de realizar un bypass coronario.
+
+Fuente: [TRIFLUSAL CINFA 300 mg CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/68201/FT_68201.html), sección 4.1 Indicaciones terapéuticas; número de registro 68201; ficha técnica actualizada: 2026-10-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-triflusal-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -136,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «Las restantes corresponden a» → «figuran también»; estado de Triflusal Farmalider y Triflusal Aristo | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRIFLUSAL CINFA 300 mg CAPSULAS DURAS EFG | Sección con fuente añadida | [TRIFLUSAL CINFA 300 mg CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/68201/FT_68201.html) |
 
 <!-- review:end log -->
 

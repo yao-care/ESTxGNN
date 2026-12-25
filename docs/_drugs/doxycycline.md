@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 265
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "doxycycline"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "exposure keratitis", "chronic gingivitis"]
 description: "Doxycycline: nueva indicación predicha, Queratoconjuntivitis epitelial punctata (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 14 (comercializadas: 8)"
@@ -95,6 +95,25 @@ Se muestran 5 de 14 autorizaciones con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-doxycycline-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VIBRACINA 10 mg/ml SUSPENSIÓN ORAL (número de registro 46554), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Vibracina está indicado en adultos, adolescentes y niños mayores de 8 años para el tratamiento de las siguientes infecciones (ver secciones 4.2, 4.4 y 5.1):
+> - Neumonía atípica causada por Mycoplasma pneumoniae y por Chlamydiophylla pneumoniae.
+> - Psitacosis.
+> - Uretritis, cervicitis y proctitis no gonocócicas no complicadas.
+> - Linfogranuloma venéreo.
+> - Granuloma inguinal (donovanosis).
+> - Enfermedad inflamatoria pélvica.
+> - Orquiepididimitis aguda.
+
+Fuente: [VIBRACINA 10 mg/ml SUSPENSIÓN ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/46554/FT_46554.html), sección 4.1 Indicaciones terapéuticas; número de registro 46554; ficha técnica actualizada: 2026-10-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-doxycycline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no provienen del prospecto): colitis por *Clostridium difficile*, enterocolitis necrosante perinatal y discinesia esofágica.
@@ -130,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "El estado de mercado es "Comercializado", con 14 autorizaciones vigentes (14 de producto único, 0 combinaciones, 0 canceladas)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Doxycyclate Hyclate (doxycycline hyclate) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4dc319c1-b7ef-40e4-9e66-fb24cfdefea8) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VIBRACINA 10 mg/ml SUSPENSIÓN ORAL | Sección con fuente añadida | [VIBRACINA 10 mg/ml SUSPENSIÓN ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/46554/FT_46554.html) |
 
 <!-- review:end log -->
 

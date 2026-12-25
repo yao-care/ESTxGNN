@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 631
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "Phenobarbital"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia", "beta-ketothiolase deficiency"]
 description: "Phenobarbital: nueva indicación predicha, Neoplasia del nervio trigémino (trigeminal nerve neoplasm) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 3; autorizadas no comercializadas: 1)"
@@ -99,6 +99,18 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-phenobarbital-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LUMINALETAS 15 MG COMPRIMIDOS (número de registro 3275), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de la epilepsia: crisis generalizadas tónico-clónicas y crisis parciales simples.
+
+Fuente: [LUMINALETAS 15 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/3275/FT_3275.html), sección 4.1 Indicaciones terapéuticas; número de registro 3275; ficha técnica actualizada: 2025-07-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-phenobarbital-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proceden del prospecto):** insuficiencia y enfermedad hepática, enfermedad renal, porfiria (incluida la porfiria hereditaria), enfermedad pulmonar obstructiva crónica, trombocitopenia, hipotiroidismo/mixedema, hiperglucemia, lupus eritematoso sistémico, úlcera gástrica/péptica y gastritis, hipertensión, enfermedad de la vesícula biliar, y trastornos de ansiedad, neuróticos, distímicos y psicóticos.
@@ -124,11 +136,12 @@ La predicción para neoplasia del nervio trigémino carece de ensayos clínicos,
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Sezaby (phenobarbital sodium) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8c7d0402-4977-4c25-bc4b-11db91339e9a) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LUMINALETAS 15 MG COMPRIMIDOS | Sección con fuente añadida | [LUMINALETAS 15 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/3275/FT_3275.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 508
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 monitor_inn: "Mesalazine"
 predicted_indications: ["congenital hypotrichosis with juvenile macular dystrophy", "osteoarthritis", "rheumatoid arthritis", "seborrheic keratosis", "vulvar inverted follicular keratosis", "pseudoachondroplasia"]
 description: "Mesalazine: nueva indicación predicha, Hipotricosis congénita con distrofia macular juvenil (congenital hypotrichosis with juvenile macular dystrophy) (nivel de evidencia L5). Indicación original: No…"
@@ -111,6 +111,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-mesalazine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PENTASA 4 G GRANULADO DE LIBERACION PROLONGADA (número de registro 79555), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Colitis ulcerosa leve a moderada.
+
+Fuente: [PENTASA 4 G GRANULADO DE LIBERACION PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79555/FT_79555.html), sección 4.1 Indicaciones terapéuticas; número de registro 79555; ficha técnica actualizada: 2026-08-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-mesalazine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones/enfermedades de riesgo (según el grafo de conocimiento, no según prospecto):** enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, neutropenia, agranulocitosis, anemia (incluida la macrocítica), estenosis pilórica, nefrosis lipoidea, nefritis intersticial y piouréter.
@@ -150,6 +162,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de principio activo único)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lialda (mesalamine) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3098a080-be86-4265-9818-7fc4beab77b7) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PENTASA 4 G GRANULADO DE LIBERACION PROLONGADA | Sección con fuente añadida | [PENTASA 4 G GRANULADO DE LIBERACION PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79555/FT_79555.html) |
 
 <!-- review:end log -->
 

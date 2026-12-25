@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 477
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Lomitapide: nueva indicación predicha, Macrotrombocitopenia con insuficiencia de la válvula mitral (nivel de evidencia L5). Indicación original: Hipercolesterolemia familiar homocigota (el texto de i…"
 monitor_inn: "Lomitapide"
 predicted_indications: ["marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets", "dense granule disease", "transient neonatal thrombocytopenia", "thrombocytopenia", "primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "platelet storage pool deficiency"]
@@ -104,6 +104,19 @@ Las autorizaciones de la tabla son de principio activo único. Los datos compila
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-lomitapide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LOJUXTA 5 MG CAPSULAS DURAS (número de registro 113851001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Lojuxta está indicado como complemento a una dieta baja en grasas y a otros medicamentos hipolipemiantes con o sin aféresis de lipoproteínas de baja densidad (LDL) para el tratamiento de pacientes adultos y pediátricos de 5 años de edad o más con hipercolesterolemia familiar homocigótica (HoFH).
+> Se obtendrá la confirmación genética de HoFH, siempre que sea posible. Se deben excluir otras formas de hiperlipoproteinemia primaria y las causas secundarias de la hipercolesterolemia (p. ej., síndrome nefrótico, hipotiroidismo).
+
+Fuente: [LOJUXTA 5 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113851001/FT_113851001.html), sección 4.1 Indicaciones terapéuticas; número de registro 113851001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lomitapide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Advertencias Principales**: lomitapida tiene una advertencia de hepatotoxicidad (acumulación de grasa hepática y elevación de transaminasas). También se ha señalado un riesgo teratogénico y la escasez de datos pediátricos.
@@ -138,6 +151,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «Las tres» → todas | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LOJUXTA 5 MG CAPSULAS DURAS | Sección con fuente añadida | [LOJUXTA 5 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113851001/FT_113851001.html) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB00927
 monitor_inn: "Famotidine"
 predicted_indications: ["duodenal obstruction", "abnormality of glucagon secretion", "multiple endocrine neoplasia", "acne (disease)"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Famotidina: nueva indicación predicha, obstrucción duodenal (duodenal obstruction) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 9; autorizadas no comercializadas: 4)"
 ---
 
@@ -92,6 +92,18 @@ Se muestran 5 de 13 autorizaciones con este principio activo en los datos de CIM
 
 Hay 13 autorizaciones en total; la tabla muestra solo las 5 principales.
 
+<!-- review:begin es-lsmpc-20261225-famotidina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FAMOTIDINA ARISTO 40 mg COMPRIMIDOS EFG (número de registro 63713), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Famotidina está indicada en úlcera duodenal, úlcera gástrica benigna, síndromes hipersecretores tales como el síndrome Zollinger-Ellison, y en la terapia de mantenimiento para reducir la recidiva de la úlcera duodenal y gástrica benigna. Tratamiento sintomático de la enfermedad por reflujo gastroesofágico que no ha respondido a las medidas higiénico-dietéticas y a los antiácidos. Esofagitis por reflujo gastroesofágico.
+
+Fuente: [FAMOTIDINA ARISTO 40 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63713/FT_63713.html), sección 4.1 Indicaciones terapéuticas; número de registro 63713; ficha técnica actualizada: 2025-11-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-famotidina-1 -->
+
 ## Conclusión y Próximos Pasos
 
 **Decisión: Hold**
@@ -104,6 +116,19 @@ La predicción se apoya solo en el modelo: no hay ensayos clínicos ni estudios 
 - Datos del mecanismo de acción y análisis de su vínculo con la nueva indicación
 - Información de seguridad del prospecto de la AEMPS (advertencias y contraindicaciones), actualmente no disponible
 - Definir si existe algún subgrupo (por ejemplo, estenosis de origen ulceroso) donde la supresión ácida tenga sentido clínico
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FAMOTIDINA ARISTO 40 mg COMPRIMIDOS EFG | Sección con fuente añadida | [FAMOTIDINA ARISTO 40 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63713/FT_63713.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

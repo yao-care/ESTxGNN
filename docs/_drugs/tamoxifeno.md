@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00675
 monitor_inn: "Tamoxifen"
 predicted_indications: ["mammary Paget disease", "Ehrlich tumor carcinoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Tamoxifeno: nueva indicación predicha, Enfermedad de Paget mamaria (mammary Paget disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4; autorizadas no comercializadas: 2)"
 ---
 
@@ -104,6 +104,18 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-tamoxifeno-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TAMOXIFENO CINFA 20 mg COMPRIMIDOS EFG (número de registro 63774), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tamoxifeno está indicado en el tratamiento del cáncer de mama.
+
+Fuente: [TAMOXIFENO CINFA 20 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63774/FT_63774.html), sección 4.1 Indicaciones terapéuticas; número de registro 63774; ficha técnica actualizada: 2026-10-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tamoxifeno-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -129,6 +141,19 @@ Ningún estudio citado evalúa directamente el tamoxifeno en la enfermedad de Pa
 - Datos de mecanismo de acción detallados y análisis del estado de receptores hormonales en la enfermedad de Paget mamaria.
 - Estudios clínicos o series que evalúen el tamoxifeno específicamente en esta enfermedad.
 - Advertencias y contraindicaciones extraídas del prospecto de la AEMPS para completar la evaluación de seguridad.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TAMOXIFENO CINFA 20 mg COMPRIMIDOS EFG | Sección con fuente añadida | [TAMOXIFENO CINFA 20 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63774/FT_63774.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

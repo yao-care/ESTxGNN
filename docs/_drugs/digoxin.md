@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 250
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Digoxin"
 predicted_indications: ["Prinzmetal angina", "duodenal obstruction", "duodenal ulcer (disease)", "duodenogastric reflux", "hypoalphalipoproteinemia"]
 description: "Digoxin: nueva indicación predicha, Angina de Prinzmetal (Prinzmetal angina) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 4)"
@@ -86,6 +86,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-digoxin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LANACORDIN PEDIATRICO (número de registro 34755), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Insuficiencia cardíaca:
+> Lanacordin Pediátrico está indicado en el tratamiento de insuficiencia cardíaca crónica donde el problema principal es la disfunción sistólica. El mayor beneficio terapéutico se obtiene en pacientes con dilatación ventricular.
+
+Fuente: [LANACORDIN PEDIATRICO — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/34755/FT_34755.html), sección 4.1 Indicaciones terapéuticas; número de registro 34755; ficha técnica actualizada: 2026-10-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-digoxin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no del prospecto)**: enfermedad renal, deficiencia de potasio, hipercalcemia, nefrocalcinosis, alteraciones del metabolismo del fósforo, infarto de miocardio, trombosis coronaria, cor pulmonale, síndrome de Wolff-Parkinson-White, síndrome del seno enfermo (incluida la forma familiar), fibrilación ventricular, miocardiopatía hipertrófica (incluida la familiar), miocardiopatía restrictiva, bloqueo auriculoventricular, hipotiroidismo (incluido el congénito) y mixedema, miocarditis, pericarditis constrictiva, hemoglobinopatía y piuria ureteral.
@@ -110,11 +123,12 @@ La predicción se basa únicamente en el modelo (nivel L5): no hay ensayos clín
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lanoxin (digoxin) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ec84cac-6ecc-43dc-8006-6ccc029e2707) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LANACORDIN PEDIATRICO | Sección con fuente añadida | [LANACORDIN PEDIATRICO — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/34755/FT_34755.html) |
 
 <!-- review:end log -->
 

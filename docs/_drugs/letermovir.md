@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 462
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Letermovir: nueva indicación predicha, Candidiasis vulvovaginal (nivel de evidencia L5). Indicación original: Infección por citomegalovirus"
 monitor_inn: "LETERMOVIR"
 predicted_indications: ["vulvovaginal candidiasis"]
@@ -93,6 +93,19 @@ Las autorizaciones de la tabla pertenecen a Merck Sharp & Dohme B.V.
 
 <!-- review:end es-lic-20261201s-letermovir-1 -->
 
+<!-- review:begin es-lsmpc-20261225-letermovir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PREVYMIS 240 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1171245001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> PREVYMIS está indicado para la profilaxis de la reactivación del citomegalovirus (CMV) y de la enfermedad causada por este virus en pacientes adultos y pediátricos con un peso de al menos 15 kg que sean seropositivos para el CMV \[R+\] receptores de un trasplante alogénico de células madre hematopoyéticas (TCMH).
+> PREVYMIS está indicado para la profilaxis de la enfermedad por CMV en pacientes adultos y pediátricos con un peso de al menos 40 kg CMV-seronegativos que han recibido un trasplante de riñón de un donante CMV-seropositivo \[D+/R-\].
+
+Fuente: [PREVYMIS 240 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171245001/FT_1171245001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1171245001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-letermovir-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total. Entre las mostradas, destacan las de nivel **mayor** con:
@@ -135,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Prevymis (letermovir) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b49df80-be4f-47e0-a0b7-123f3e69395b) |
 | 2026-12-01 | «todas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PREVYMIS 240 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [PREVYMIS 240 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171245001/FT_1171245001.html) |
 
 <!-- review:end log -->
 

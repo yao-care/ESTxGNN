@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 598
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "oxymetazoline"
 predicted_indications: ["nasal cavity disease", "headache disorder"]
 description: "Oxymetazoline: nueva indicación predicha, Enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -105,6 +105,18 @@ Entre las autorizaciones hay también una presentación pediátrica en gotas nas
 
 <!-- review:end es-lic-20261105-oxymetazoline-1 -->
 
+<!-- review:begin es-lsmpc-20261225-oxymetazoline-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RINOXFREN 0,5 MG/ML SOLUCION PARA PULVERIZACION NASAL (número de registro 82918), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio local y temporal de la congestión nasal para adultos y niños a partir de 6 años.
+
+Fuente: [RINOXFREN 0,5 MG/ML SOLUCION PARA PULVERIZACION NASAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82918/FT_82918.html), sección 4.1 Indicaciones terapéuticas; número de registro 82918; ficha técnica actualizada: 2026-10-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-oxymetazoline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o precauciones según el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión arterial, diabetes mellitus y cetoacidosis diabética, hiperplasia benigna de próstata, cardiopatías (enfermedad cardiovascular, enfermedad coronaria), arteriosclerosis y aterosclerosis, glaucoma de ángulo cerrado, hipertiroidismo (enfermedad de Graves, tirotoxicosis), enfermedades infecciosas oculares y conjuntivitis, y trastornos de la visión/ceguera.
@@ -137,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «Entre las restantes» → «Entre las autorizaciones» | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Rhofade (oxymetazoline hydrochloride) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34298db6-647d-480d-88a8-dc53258a5164) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RINOXFREN 0,5 MG/ML SOLUCION PARA PULVERIZACION NASAL | Sección con fuente añadida | [RINOXFREN 0,5 MG/ML SOLUCION PARA PULVERIZACION NASAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82918/FT_82918.html) |
 
 <!-- review:end log -->
 

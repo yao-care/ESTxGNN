@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 312
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Etelcalcetide"
 predicted_indications: ["hyperphosphatemia (disease)", "esophageal varices with bleeding", "esophageal varices without bleeding", "varicose disease"]
 description: "Etelcalcetide: nueva indicación predicha, hiperfosfatemia (hyperphosphatemia (disease)) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)"
@@ -90,6 +90,18 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-etelcalcetide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PARSABIV 2,5 MG SOLUCION INYECTABLE (número de registro 1161142002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Parsabiv está indicado para el tratamiento del hiperparatiroidismo secundario (HPTS) en pacientes adultos con insuficiencia renal crónica (IRC) sometidos a hemodiálisis.
+
+Fuente: [PARSABIV 2,5 MG SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1161142002/FT_1161142002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1161142002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-etelcalcetide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: solo se identificó la interacción farmacológica con su diana, el receptor sensor de calcio (CaSR), sin nivel de gravedad asignado.
@@ -108,6 +120,18 @@ La única evidencia que estudia directamente la hiperfosfatemia es preclínica (
 - Datos detallados del mecanismo de acción
 - Advertencias y contraindicaciones del prospecto de la AEMPS
 - Confirmación de que el efecto aporta valor más allá del control de la PTH
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PARSABIV 2,5 MG SOLUCION INYECTABLE | Sección con fuente añadida | [PARSABIV 2,5 MG SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1161142002/FT_1161142002.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

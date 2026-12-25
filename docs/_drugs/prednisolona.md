@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00860
 monitor_inn: "Prednisolone"
 predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia antibody deficiency", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "prolapse of lacrimal gland"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Prednisolona: nueva indicación predicha, Alopecia areata (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 4 (comercializadas: 4)"
 ---
 
@@ -97,6 +97,22 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-prednisolona-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PAIDOCORT 3 MG/ML SOLUCION ORAL (número de registro 84003), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Paidocort está indicado en el tratamiento de enfermedades inflamatorias y autoinmunes, en adultos y niños a partir de 1 mes:
+> - Asma bronquial.
+> - Alteraciones alérgicas e inflamatorias.
+> - Artritis reumatoide y otras colagenopatías.
+> - Dermatitis y dermatosis (eczema subagudo y crónico, psoriasis, pénfigo, etc.).
+
+Fuente: [PAIDOCORT 3 MG/ML SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84003/FT_84003.html), sección 4.1 Indicaciones terapéuticas; número de registro 84003; ficha técnica actualizada: 2026-04-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-prednisolona-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. Como referencia de la literatura revisada, los corticosteroides sistémicos se asocian con recaída al suspenderlos y con efectos adversos que pueden obligar a interrumpir el tratamiento.
@@ -119,12 +135,13 @@ Existe un ensayo aleatorizado controlado con placebo de prednisolona oral en pul
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PAIDOCORT 3 MG/ML SOLUCION ORAL | Sección con fuente añadida | [PAIDOCORT 3 MG/ML SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84003/FT_84003.html) |
 
 <!-- review:end log -->
 

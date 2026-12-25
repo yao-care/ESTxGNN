@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 338
 evidence_level: L3
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Flecainide"
 predicted_indications: ["stroke disorder", "sick sinus syndrome 2, autosomal dominant", "ABri amyloidosis", "sarcoglycanopathy", "Wildervanck syndrome", "macrocephaly, dysmorphic facies, and psychomotor retardation", "duodenal obstruction", "cerebrovascular disorder", "nephrogenic syndrome of inappropriate antidiuresis"]
 description: "Flecainide: nueva indicación predicha, Ictus (stroke disorder) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 6 (comercializadas: 5)"
@@ -110,6 +110,23 @@ Entre las autorizaciones figura también APOCARD 10 mg/ml solución inyectable (
 
 <!-- review:end es-lic-20261105-flecainide-1 -->
 
+<!-- review:begin es-lsmpc-20261225-flecainide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLECAINIDA NORMON 100 MG COMPRIMIDOS EFG (número de registro 79329), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> A. En pacientes con taquicardia supraventricular sin cardiopatía de base, flecainida está indicado en:
+> A.1.Prevención: -
+> - Taquicardia Paroxística Supraventricular (TPSV).
+> - Taquicardia auriculoventricular por reentrada nodal.
+> - Síndrome de Wolf-Parkinson-White y condiciones similares con vías accesorias de conducción anterógrada o retrógrada.
+> - Fibrilación/Flutter supraventriculares paroxísticos sintomáticos, de forma especial la fibrilación auricular paroxística.
+
+Fuente: [FLECAINIDA NORMON 100 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79329/FT_79329.html), sección 4.1 Indicaciones terapéuticas; número de registro 79329; ficha técnica actualizada: 2026-05-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-flecainide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no texto del prospecto)**: enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, déficit de potasio, infarto de miocardio, trombosis coronaria, hemoglobinopatía, bloqueo auriculoventricular, síndrome del seno enfermo (incluida la forma familiar) y piouréter.
@@ -143,6 +160,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «Existe además una sexta autorización» → «figura también» | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: flecainide acetate prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee9595d5-08a1-4529-9215-ddc3c7f929c4) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLECAINIDA NORMON 100 MG COMPRIMIDOS EFG | Sección con fuente añadida | [FLECAINIDA NORMON 100 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79329/FT_79329.html) |
 
 <!-- review:end log -->
 

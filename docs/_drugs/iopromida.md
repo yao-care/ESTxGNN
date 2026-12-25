@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB09156
 monitor_inn: "Iopromide"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "brachyolmia", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "alopecia", "myosclerosis", "hemoglobinopathy", "pseudoachondroplasia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Iopromida: nueva indicación predicha, Osteoartritis (osteoarthritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)"
 ---
 
@@ -85,6 +85,25 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-iopromida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ULTRAVIST 370 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION (número de registro 59614), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento es únicamente para uso diagnóstico
+> Ultravist 370 mg/ml está indicado para:
+> - realce del contraste en la tomografía computarizada (TC)
+> - arteriografía convencional, incluyendo la angiocardiografía
+> - flebografía de extremidades
+> - angiografía por sustracción digital (ASD)
+> - urografía intravenosa
+> - mamografía con contraste en mujeres adultas para evaluar y detectar lesiones de mama conocidas o sospechadas, como complemento de la mamografía (con o sin ecografía) o como alternativa a la resonancia magnética (RM) cuando la RM está contraindicada o no está disponible.
+
+Fuente: [ULTRAVIST 370 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59614/FT_59614.html), sección 4.1 Indicaciones terapéuticas; número de registro 59614; ficha técnica actualizada: 2026-09-14; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-iopromida-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -105,12 +124,13 @@ No existen ensayos clínicos ni publicaciones que estudien la iopromida en osteo
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ultravist (iopromide) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df917c3a-59a2-4ed1-8470-8a5394c73325) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ultravist (iopromide) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df917c3a-59a2-4ed1-8470-8a5394c73325) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ULTRAVIST 370 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION | Sección con fuente añadida | [ULTRAVIST 370 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59614/FT_59614.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 306
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Erythromycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "lymphogranuloma venereum", "necrotizing ulcerative gingivitis"]
 description: "Erythromycin: nueva indicación predicha, Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). Indicación original: No consta en los datos locale"
@@ -99,6 +99,19 @@ Se muestran 10 de 15 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-erythromycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PANTOMICINA 100mg/ml GRANULADO PARA SUSPENSION ORAL (número de registro 58767), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Pantomicina está indicada en el tratamiento de las siguientes infecciones en adultos y niños neonatos a niños de hasta 18 años de edad. (Ver sección 4.4 y sección 5.1)
+> - Faringitis/amigdalitis causada por S. pyogenes sólo en aquellos casos en los que no es posible el tratamiento con betalactámicos
+
+Fuente: [PANTOMICINA 100mg/ml GRANULADO PARA SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58767/FT_58767.html), sección 4.1 Indicaciones terapéuticas; número de registro 58767; ficha técnica actualizada: 2025-11-08; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-erythromycin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el prospecto)**: síndrome de QT largo (incluido el familiar) y torsades de pointes; porfiria; enfermedad renal; enfermedad hepática y de la vesícula biliar; enfermedad hematológica; colitis por *Clostridium difficile*; dermatitis y dermatitis exfoliativa; miastenia gravis y enfermedades de la unión neuromuscular; anemia por deficiencia de ácido fólico; trastornos auditivos.
@@ -129,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 15 autorizaciones vigentes (todas de principio activo único)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ery-Tab (erythromycin) prescribing information, Arbor Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fda44eb6-7901-4b80-ba0b-216f6cacf3fd) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PANTOMICINA 100mg/ml GRANULADO PARA SUSPENSION ORAL | Sección con fuente añadida | [PANTOMICINA 100mg/ml GRANULADO PARA SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58767/FT_58767.html) |
 
 <!-- review:end log -->
 

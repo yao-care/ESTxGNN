@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 437
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Itraconazole"
 predicted_indications: ["pneumocystosis"]
 description: "Itraconazole: nueva indicación predicha, Pneumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 11)"
@@ -114,6 +114,20 @@ Existe una presentación intravenosa (perfusión), además de las cápsulas.
 
 <!-- review:end es-lic-20261105-itraconazole-1 -->
 
+<!-- review:begin es-lsmpc-20261225-itraconazole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ITRAGERM 50 MG CAPSULAS DURAS (número de registro 77459), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Itragerm 50 mg cápsulas duras está indicado -si el tratamiento tópico no es efectivo o no es adecuado- para el tratamiento de las siguientes infecciones fúngicas:
+> - Dermatomicosis (p. ej., tiña corporal, tiña inguinal, tiña del pie, tiña de la mano, tiña ungueal)
+> - Pitiriasis versicolor.
+
+Fuente: [ITRAGERM 50 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77459/FT_77459.html), sección 4.1 Indicaciones terapéuticas; número de registro 77459; ficha técnica actualizada: 2026-12-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-itraconazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): síndrome de QT largo (incluida la forma familiar) y torsades de pointes; insuficiencia cardíaca congestiva, miocardiopatías y cardiopatía isquémica o coronaria; enfermedad hepática y daño hepático inducido por fármacos; enfermedad renal e insuficiencia renal; enfermedad pulmonar obstructiva crónica; neuropatía periférica; hipopotasemia (déficit de potasio); pérdida de audición y trastornos visuales.
@@ -147,6 +161,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "En total hay 13 autorizaciones vigentes (todas de medicamentos con un único principio activo); aquí se muestran 5" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ITRAGERM 50 MG CAPSULAS DURAS | Sección con fuente añadida | [ITRAGERM 50 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77459/FT_77459.html) |
 
 <!-- review:end log -->
 

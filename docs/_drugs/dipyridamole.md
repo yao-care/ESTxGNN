@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "dipyridamole"
 predicted_indications: ["sick sinus syndrome 2, autosomal dominant", "sarcoglycanopathy", "Wildervanck syndrome", "macrocephaly, dysmorphic facies, and psychomotor retardation", "lateral sinus thrombosis", "cavernous sinus thrombosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dipyridamole: nueva indicación predicha, Sick sinus syndrome 2, autosomal dominant (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -87,6 +87,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-dipyridamole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PERSANTIN 100 mg COMPRIMIDOS RECUBIERTOS (número de registro 56981), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Prevención del tromboembolismo, en combinación con anticoagulantes orales, en pacientes con implantes de válvulas cardíacas mecánicas.
+
+Fuente: [PERSANTIN 100 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56981/FT_56981.html), sección 4.1 Indicaciones terapéuticas; número de registro 56981; ficha técnica actualizada: 2021-03-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dipyridamole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 321 interacciones en total. Las de nivel moderado incluyen dexfenfluramina, sibutramina y fenfluramina. Otras interacciones registradas, sin nivel de gravedad definido, incluyen ácido acetilsalicílico, cimetidina, omeprazol, pantoprazol, lansoprazol, metformina, glimepirida, morfina y simvastatina.
@@ -116,6 +128,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: dipyridamole prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=226099e2-70bb-4b9b-bb52-c20fbca2aec5) |
 | 2026-12-01 | «comercializado en España» → consta en CIMA (PERSANTIN) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PERSANTIN 100 mg COMPRIMIDOS RECUBIERTOS | Sección con fuente añadida | [PERSANTIN 100 mg COMPRIMIDOS RECUBIERTOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56981/FT_56981.html) |
 
 <!-- review:end log -->
 

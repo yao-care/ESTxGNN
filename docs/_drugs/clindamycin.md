@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 189
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 monitor_inn: "Clindamycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "non-human animal disease", "neurotrophic keratopathy", "epidemic keratoconjunctivitis", "postmenopausal atrophic vaginitis"]
 description: "Clindamycin: nueva indicación predicha, Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 12)"
@@ -117,6 +117,21 @@ Existen presentaciones orales, inyectables, vaginales y cutáneas (gel, solució
 
 <!-- review:end es-lic-20261105-clindamycin-2 -->
 
+<!-- review:begin es-lsmpc-20261225-clindamycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DALACIN 300 mg CAPSULAS DURAS (número de registro 58783), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> 4.1 Indicaciones terapéuticas
+> Clindamicina está indicada en el tratamiento de las siguientes infecciones graves causadas por microorganismos sensibles (ver secciones 4.4 y 5.1).
+> Adultos
+> - Neumonía adquirida en la comunidad causada por Staphylococcus aureus.
+
+Fuente: [DALACIN 300 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58783/FT_58783.html), sección 4.1 Indicaciones terapéuticas; número de registro 58783; ficha técnica actualizada: 2026-11-18; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-clindamycin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o enfermedades de precaución según el grafo de conocimiento** (no proviene del prospecto): insuficiencia hepática, enfermedad de Crohn, enfermedad inflamatoria intestinal, colitis ulcerosa, colitis por *Clostridium difficile*, enfermedad diarreica, enterocolitis necrosante perinatal, dermatitis (atópica y exfoliativa), quemadura solar y candidiasis vulvovaginal.
@@ -150,6 +165,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 16 autorizaciones vigentes (los textos de indicación aprobada no están disponibles en los datos compilados)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | Eliminado: "Las 16 autorizaciones son de medicamentos con clindamicina como único principio activo, y todas están vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cleocin Hydrochloride (clindamycin hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df9a2a41-b132-4f43-8940-b2d773b1369a) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DALACIN 300 mg CAPSULAS DURAS | Sección con fuente añadida | [DALACIN 300 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58783/FT_58783.html) |
 
 <!-- review:end log -->
 

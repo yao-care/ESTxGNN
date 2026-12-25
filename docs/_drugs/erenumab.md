@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 302
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 description: "Erenumab: usos conocidos y estado de comercialización en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -84,6 +84,18 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-erenumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AIMOVIG 70 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA (número de registro 1181293001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Aimovig está indicado para la profilaxis de la migraña en adultos con al menos 4 días de migraña al mes.
+
+Fuente: [AIMOVIG 70 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181293001/FT_1181293001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1181293001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-erenumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: la consulta de interacciones se completó y solo identificó la relación farmacológica con su diana, el receptor de CGRP. No se han registrado interacciones con otros fármacos.
@@ -91,6 +103,18 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 Para el resto de información de seguridad (advertencias y contraindicaciones), consultar el prospecto.
 
 Como referencia, la literatura compilada incluye análisis de seguridad cardiovascular en pacientes con aura (sin señales descritas en los resúmenes disponibles) y un estudio de cohortes reciente sobre riesgo de glaucoma con inhibidores de CGRP que merece seguimiento.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AIMOVIG 70 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA | Sección con fuente añadida | [AIMOVIG 70 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181293001/FT_1181293001.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

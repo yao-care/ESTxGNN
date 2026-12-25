@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Buprenorphine"
 predicted_indications: ["acute intermittent porphyria", "lingual-facial-buccal dyskinesia", "chronic tic disorder", "continuous spikes and waves during sleep", "extrapyramidal and movement disease", "benign shuddering attacks"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Buprenorphine: nueva indicación predicha, porfiria aguda intermitente (acute intermittent porphyria) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -101,6 +101,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-buprenorphine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FELIBEN 52,5 microgramos/HORA PARCHES TRANSDERMICOS. (número de registro 70805), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Dolor moderado a severo oncológico y dolor severo que no responda a analgésicos no opioides.
+> Feliben no es idóneo para el tratamiento del dolor agudo.
+
+Fuente: [FELIBEN 52,5 microgramos/HORA PARCHES TRANSDERMICOS. — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70805/FT_70805.html), sección 4.1 Indicaciones terapéuticas; número de registro 70805; ficha técnica actualizada: 2026-11-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-buprenorphine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas / farmacología**: la buprenorfina actúa sobre el receptor opioide μ (OPRM1) y el receptor opioide κ (OPRK1).
@@ -129,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «al menos 20 autorizaciones» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FELIBEN 52,5 microgramos/HORA PARCHES TRANSDERMICOS. | Sección con fuente añadida | [FELIBEN 52,5 microgramos/HORA PARCHES TRANSDERMICOS. — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70805/FT_70805.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 746
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Sotatercept: nueva indicación predicha, Leucemia linfoblástica aguda (nivel de evidencia L5). Indicación original: No disponible (el texto de indicación de las autorizaciones AEMPS est…"
 monitor_inn: "SOTATERCEPT"
 predicted_indications: ["acute lymphoblastic leukemia (disease)", "severe nonproliferative diabetic retinopathy", "diabetic retinopathy", "drug-induced osteoporosis", "diabetic cataract", "HER2 positive breast carcinoma", "transitional cell carcinoma", "prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma", "infiltrating bladder urothelial carcinoma sarcomatoid variant"]
@@ -80,6 +80,18 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-sotatercept-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de WINREVAIR 45 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE (número de registro 1241850001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Winrevair, en combinación con otros tratamientos para la hipertensión arterial pulmonar (HAP), está indicado para el tratamiento de la HAP en pacientes adultos en clase funcional (CF) II, III, y IV de la OMS (ver sección 5.1).
+
+Fuente: [WINREVAIR 45 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1241850001/FT_1241850001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1241850001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sotatercept-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -99,6 +111,19 @@ La predicción para leucemia linfoblástica aguda se basa solo en el modelo (L5)
 - Realizar una revisión bibliográfica dirigida y estudios preclínicos que respalden un vínculo mecanístico con la leucemia linfoblástica aguda.
 - Valorar otras predicciones del modelo con mayor plausibilidad biológica, como la osteoporosis inducida por fármacos (señalización de activina en el remodelado óseo), que también requiere verificación bibliográfica. Las predicciones de carcinoma urotelial forman un grupo correlacionado y no deben considerarse apoyo independiente.
 - Evaluar el riesgo hemorrágico/vascular antes de considerar usos oftalmológicos.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de WINREVAIR 45 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE | Sección con fuente añadida | [WINREVAIR 45 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1241850001/FT_1241850001.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

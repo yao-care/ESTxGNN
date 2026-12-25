@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "arsenic trioxide"
 predicted_indications: ["unclassified myelodysplastic syndrome", "refractory cytopenia of childhood", "severe congenital hypochromic anemia with ringed sideroblasts", "aregenerative anemia", "partial deletion of the long arm of chromosome 5", "myelodysplastic syndrome", "Ewing sarcoma", "dermatofibrosarcoma protuberans", "liposarcoma", "ovarian myxoid liposarcoma"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Arsenic Trioxide: nueva indicación predicha, Síndrome mielodisplásico no clasificado (unclassified myelodysplastic syndrome) (nivel de evidencia L5). Indicación original: No consta en los datos local…"
 ---
 
@@ -87,6 +87,19 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-arsenic_trioxide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRIOXIDO DE ARSENICO STADA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG (número de registro 85727), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Trióxido de arsénico está indicado en la inducción de la remisión y consolidación en pacientes adultos con:
+> ? Leucemia promielocítica aguda (LPA) de riesgo bajo a intermedio de nuevo diagnóstico (recuento de leucocitos ≤10 x 103/µl) en combinación con ácido all-trans-retinoico (ATRA)
+
+Fuente: [TRIOXIDO DE ARSENICO STADA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85727/FT_85727.html), sección 4.1 Indicaciones terapéuticas; número de registro 85727; ficha técnica actualizada: 2023-10-30; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-arsenic_trioxide-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -119,11 +132,12 @@ La predicción tiene un puntaje TxGNN muy alto (0,9993), pero no hay ningún ens
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Trisenox (arsenic trioxide) prescribing information, Cephalon, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=101fc347-d0ad-4aee-8b06-9feb187fd741) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRIOXIDO DE ARSENICO STADA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [TRIOXIDO DE ARSENICO STADA 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85727/FT_85727.html) |
 
 <!-- review:end log -->
 

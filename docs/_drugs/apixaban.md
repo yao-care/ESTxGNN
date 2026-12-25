@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 60
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "apixaban"
 predicted_indications: ["migraine disorder"]
 description: "Apixaban: nueva indicación predicha, trastorno de migraña (migraine disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -103,6 +103,20 @@ Los datos locales solo recogen parte de las autorizaciones, por lo que esta list
 
 <!-- review:end es-lic-20261124c-apixaban-1 -->
 
+<!-- review:begin es-lsmpc-20261225-apixaban-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AKADASAY 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 90238), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Adultos
+> Prevención del tromboembolismo venoso (TEV) en pacientes adultos sometidos a cirugía electiva de reemplazo de cadera o rodilla.
+> Prevención del ictus y de la embolia sistémica en pacientes adultos con fibrilación auricular no‑valvular (FANV) con uno o más factores de riesgo tales como ictus o ataque isquémico transitorio (AIT) previos; edad ≥ 75 años; hipertensión; diabetes mellitus o insuficiencia cardiaca sintomática (≥ Clase 2 escala NYHA).
+
+Fuente: [AKADASAY 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90238/FT_90238.html), sección 4.1 Indicaciones terapéuticas; número de registro 90238; ficha técnica actualizada: 2026-12-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-apixaban-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registran 324 interacciones. Entre las de nivel mayor figuran el ácido acetilsalicílico, cobicistat, deferasirox, ibritumomab tiuxetán y tositumomab. Entre las de nivel moderado figuran aprepitant, claritromicina, clotrimazol, dexametasona, miconazol y rolapitant, entre otras.
@@ -129,6 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Eliquis (apixaban) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25) |
 | 2026-11-24 | «al menos 20 … solo una figura como vigente y comercializada (Eliquis)» → hay varias comercializadas; sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AKADASAY 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [AKADASAY 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90238/FT_90238.html) |
 
 <!-- review:end log -->
 

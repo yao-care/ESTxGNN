@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB01006
 monitor_inn: "Letrozole"
 predicted_indications: ["nipple carcinoma", "Ehrlich tumor carcinoma", "breast fibrocystic disease", "benign mammary dysplasia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Letrozol: nueva indicación predicha, carcinoma del pezón (nipple carcinoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -101,6 +101,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-letrozol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LETROZOL TEVA-RATIOPHARM 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 72500), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento adyuvante del cáncer de mama temprano invasivo con receptor hormonal positivo en mujeres posmenopáusicas.
+> - Tratamiento adyuvante de continuación del cáncer de mama invasivo hormonodependiente en mujeres posmenopáusicas que hayan recibido con anterioridad una terapia adyuvante estándar con tamoxifeno durante 5 años.
+
+Fuente: [LETROZOL TEVA-RATIOPHARM 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/72500/FT_72500.html), sección 4.1 Indicaciones terapéuticas; número de registro 72500; ficha técnica actualizada: 2026-09-30; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-letrozol-1 -->
+
 ## Citotoxicidad
 
 Letrozol es un fármaco antineoplásico, pero no se dispone de datos de citotoxicidad en los datos compilados. Consultar las advertencias y precauciones del prospecto.
@@ -122,12 +135,13 @@ No existen ensayos clínicos y las publicaciones disponibles son casos clínicos
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LETROZOL TEVA-RATIOPHARM 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [LETROZOL TEVA-RATIOPHARM 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/72500/FT_72500.html) |
 
 <!-- review:end log -->
 

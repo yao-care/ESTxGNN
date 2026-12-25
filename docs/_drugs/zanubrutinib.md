@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 864
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ZANUBRUTINIB"
 predicted_indications: ["myeloid leukemia", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "retroperitoneal neoplasm", "Ewing sarcoma", "neuroblastoma"]
 description: "Zanubrutinib: nueva indicación predicha, Leucemia mieloide (myeloid leukemia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 2; autorizadas no comercializadas: 2)"
@@ -107,6 +107,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 Titular: Beone Medicines Ireland Limited.
 
+<!-- review:begin es-lsmpc-20261225-zanubrutinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BRUKINSA 160 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1211576002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> BRUKINSA en monoterapia está indicado para el tratamiento de pacientes adultos con macroglobulinemia de Waldenström (MW) que han recibido al menos una terapia previa o como tratamiento de primera línea en pacientes que no son aptos para quimioinmunoterapia.
+> BRUKINSA en monoterapia está indicado para el tratamiento de pacientes adultos con linfoma de la zona marginal (LZM) que han recibido al menos una terapia previa con anticuerpos anti-CD20.
+
+Fuente: [BRUKINSA 160 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211576002/FT_1211576002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1211576002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-zanubrutinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -147,6 +160,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
 | 2026-12-01 | «las cuatro vigentes» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BRUKINSA 160 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [BRUKINSA 160 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1211576002/FT_1211576002.html) |
 
 <!-- review:end log -->
 

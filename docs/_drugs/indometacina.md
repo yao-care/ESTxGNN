@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00328
 monitor_inn: "Indomethacin"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "WHIM syndrome", "brachyolmia-amelogenesis imperfecta syndrome", "brachyolmia", "myosclerosis", "juvenile idiopathic arthritis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "rheumatoid nodulosis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Indometacina: nueva indicación predicha, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 8)"
 ---
 
@@ -89,6 +89,19 @@ Se muestran 5 de 10 autorizaciones con este principio activo en los datos de CIM
 
 Hay 10 autorizaciones en total (8 vigentes y 2 canceladas); aquí se muestran solo las 5 principales.
 
+<!-- review:begin es-lsmpc-20261225-indometacina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de INACID 100 mg SUPOSITORIOS (número de registro 41723), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento de los estadíos activos en enfermedades reumáticas crónicas inflamatorias tales como: artritis reumatoide, espondilitis anquilosante y osteoartritis.
+> - Tratamiento sintomático del ataque agudo de gota.
+
+Fuente: [INACID 100 mg SUPOSITORIOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/41723/FT_41723.html), sección 4.1 Indicaciones terapéuticas; número de registro 41723; ficha técnica actualizada: 2024-02-19; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-indometacina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -109,12 +122,13 @@ La predicción no cuenta con ningún ensayo clínico, publicación ni vínculo m
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Indocin (indomethacin) prescribing information, Zyla Life Sciences US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73878376-1d24-423b-9f37-3666e83c95da) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Indocin (indomethacin) prescribing information, Zyla Life Sciences US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73878376-1d24-423b-9f37-3666e83c95da) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de INACID 100 mg SUPOSITORIOS | Sección con fuente añadida | [INACID 100 mg SUPOSITORIOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/41723/FT_41723.html) |
 
 <!-- review:end log -->
 

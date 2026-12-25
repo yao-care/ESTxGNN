@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 224
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DASABUVIR"
 predicted_indications: ["hepatitis B virus infection", "hepatitis E virus infection", "hepatitis A virus infection", "hepatitis, viral, animal", "Omsk hemorrhagic fever"]
 description: "Dasabuvir: nueva indicación predicha, infección por el virus de la hepatitis B (hepatitis B virus infection) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0)"
@@ -97,6 +97,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- review:end es-lic-20261201s-dasabuvir-1 -->
 
+<!-- review:begin es-lsmpc-20261225-dasabuvir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EXVIERA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 114983001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Exviera está indicado en combinación con otros medicamentos para el tratamiento de la hepatitis C crónica (HCC) en adultos (ver secciones 4.2, 4.4 y 5.1).
+> Para conocer la actividad específica frente al genotipo del virus de la hepatitis C (VHC), ver secciones 4.4 y 5.1.
+
+Fuente: [EXVIERA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/114983001/FT_114983001.html), sección 4.1 Indicaciones terapéuticas; número de registro 114983001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dasabuvir-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificó 1 interacción de nivel moderado, con abiraterona.
@@ -127,6 +140,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «única autorización cancelada» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL3544985 (dasabuvir sodium monohydrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544985) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EXVIERA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [EXVIERA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/114983001/FT_114983001.html) |
 
 <!-- review:end log -->
 

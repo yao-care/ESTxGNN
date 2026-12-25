@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 799
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tivozanib: nueva indicación predicha, Carcinoma endocervical (nivel de evidencia L5). Indicación original: Carcinoma de células renales (carcinoma renal de células claras…"
 monitor_inn: "TIVOZANIB"
 predicted_indications: ["endocervical carcinoma", "uterine ligament adenocarcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "cervical adenosquamous carcinoma, glassy cell variant", "uterine ligament endometrioid adenocarcinoma", "uterine ligament mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma", "cervical mucinous adenocarcinoma, minimal deviation variant"]
@@ -104,6 +104,18 @@ Las autorizaciones de la tabla pertenecen a Recordati Netherlands B.V.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-tivozanib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOTIVDA 890 MICROGRAMOS CAPSULAS DURAS (número de registro 1171215001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Fotivda está indicado para el tratamiento de primera línea de pacientes adultos con carcinoma de células renales (CCR) avanzado y para pacientes adultos que nunca hayan recibido inhibidores del VEGFR ni de la vía mTOR, tras la progresión de la enfermedad después de un tratamiento previo con terapia con citocinas para CCR avanzado.
+
+Fuente: [FOTIVDA 890 MICROGRAMOS CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171215001/FT_1171215001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1171215001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tivozanib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -152,6 +164,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Fotivda (tivozanib) prescribing information, AVEO Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de77155c-ecf2-4f15-9758-21d271449d83) |
 | 2026-12-01 | «ambas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOTIVDA 890 MICROGRAMOS CAPSULAS DURAS | Sección con fuente añadida | [FOTIVDA 890 MICROGRAMOS CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171215001/FT_1171215001.html) |
 
 <!-- review:end log -->
 

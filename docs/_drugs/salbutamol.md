@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 722
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SALBUTAMOL"
 predicted_indications: ["papillary conjunctivitis", "nasal cavity disease", "pharyngitis", "acute laryngopharyngitis", "anaphylaxis", "common cold", "atopic conjunctivitis", "anorectal stricture"]
 description: "Salbutamol: nueva indicación predicha, Conjuntivitis papilar (papillary conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 15 (comercializadas: 9; autorizadas no comercializadas: 2)"
@@ -107,6 +107,20 @@ Las formas farmacéuticas autorizadas incluyen inhalación (suspensión en envas
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-salbutamol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VENTOLIN 100 microgramos/INHALACIÓN SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN (número de registro 53010), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ventolin 100 microgramos/inhalación suspensión para inhalación en envase a presión está indicado en adultos, adolescentes y niños de 4 a 11 años (para niños menores de 4 años ver secciones 4.2 y 5.1) en los siguientes casos:
+> - Medicación de rescate en el asma leve, moderada o grave siempre que no retrase la implantación y uso regular de la terapia corticosteroidea inhalada.
+> - Profilaxis de broncoespasmo inducido por ejercicio físico o antes de exponerse a un estímulo alergénico conocido e inevitable.
+
+Fuente: [VENTOLIN 100 microgramos/INHALACIÓN SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/53010/FT_53010.html), sección 4.1 Indicaciones terapéuticas; número de registro 53010; ficha técnica actualizada: 2026-12-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-salbutamol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o condiciones de precaución según el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, síndrome de QT largo (incluido el familiar), epilepsia, déficit de potasio, diabetes mellitus, cetoacidosis diabética, hiperplasia benigna de próstata, hipertensión ocular, acidosis (incluida la metabólica), paro cardíaco súbito, enfermedad de la conducción cardíaca, glaucoma de ángulo cerrado, hipertiroidismo (enfermedad de Graves, tirotoxicosis), obstrucción del cuello vesical, isquemia miocárdica y enfermedad coronaria.
@@ -143,6 +157,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 15 autorizaciones vigentes, todas de salbutamol como principio activo único y ninguna cancelada" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VENTOLIN 100 microgramos/INHALACIÓN SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN | Sección con fuente añadida | [VENTOLIN 100 microgramos/INHALACIÓN SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/53010/FT_53010.html) |
 
 <!-- review:end log -->
 

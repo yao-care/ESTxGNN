@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 589
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "OMALIZUMAB"
 predicted_indications: ["bronchitis", "atopic eczema", "dermatitis", "bronchial neoplasm (disease)", "acne keloid", "acrodermatitis chronica atrophicans", "hydroa vacciniforme, familial", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease"]
 description: "Omalizumab: nueva indicación predicha, Bronquitis (bronchitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 8; autorizadas no comercializadas: 1)"
@@ -101,6 +101,20 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-omalizumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de XOLAIR 75 MG SOLUCION INYECTABLE (número de registro 05319005), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Asma alérgica
+> Xolair está indicado en adultos, adolescentes y niños (de 6 a &lt;12 años de edad).
+> El tratamiento con Xolair deberá ser considerado únicamente para pacientes con asma mediada de forma convincente por IgE (inmunoglobulina E) (ver sección 4.2).
+
+Fuente: [XOLAIR 75 MG SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/05319005/FT_05319005.html), sección 4.1 Indicaciones terapéuticas; número de registro 05319005; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-omalizumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (8 registros en total):
@@ -120,6 +134,18 @@ Ningún estudio disponible evalúa directamente omalizumab en bronquitis. El ún
 - Estudios clínicos que evalúen omalizumab directamente en bronquitis, definiendo el fenotipo (por ejemplo, bronquitis eosinofílica o crónica).
 - Datos detallados del mecanismo de acción y su relación con la bronquitis.
 - Revisión de la ficha técnica de la AEMPS para completar advertencias y contraindicaciones.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de XOLAIR 75 MG SOLUCION INYECTABLE | Sección con fuente añadida | [XOLAIR 75 MG SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/05319005/FT_05319005.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 4
 monitor_inn: "AXITINIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "angiolipoma", "familial spontaneous pneumothorax"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Axitinib: nueva indicación predicha, liposarcoma (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 9 (comercializadas: 9)"
 ---
 
@@ -92,6 +92,18 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-axitinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AXITINIB TEVA 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 89675), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Axitinib Teva está indicado en el tratamiento de pacientes adultos con carcinoma avanzado de células renales (CCR) tras fracaso a un tratamiento previo con sunitinib o citoquinas.
+
+Fuente: [AXITINIB TEVA 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89675/FT_89675.html), sección 4.1 Indicaciones terapéuticas; número de registro 89675; ficha técnica actualizada: 2026-10-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-axitinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -124,6 +136,19 @@ La única evidencia es un estudio preclínico en liposarcoma mixoide, sin ensayo
 - Datos detallados del mecanismo de acción
 - Advertencias y contraindicaciones extraídas del prospecto de la AEMPS para completar el cribado de seguridad
 - Plan de manejo de interacciones, en especial con inhibidores o inductores potentes de CYP3A4 (p. ej., claritromicina, dexametasona)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AXITINIB TEVA 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [AXITINIB TEVA 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89675/FT_89675.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

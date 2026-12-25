@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "pentoxyverine"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pentoxyverine: nueva indicación predicha, Enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -88,6 +88,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 Titular: Opella Healthcare Spain S.L. 
 
+<!-- review:begin es-lsmpc-20261225-pentoxyverine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BISOLVON CALMATOS 2,13 MG/ML SOLUCION ORAL (número de registro 85498), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Bisolvon Calmatos está indicado en adultos y niños a partir de 6 años para el tratamiento sintomático de la tos no productiva (tos seca).
+
+Fuente: [BISOLVON CALMATOS 2,13 MG/ML SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85498/FT_85498.html), sección 4.1 Indicaciones terapéuticas; número de registro 85498; ficha técnica actualizada: 2026-01-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pentoxyverine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones registradas en el grafo de conocimiento (no proceden de la ficha técnica):** hipertensión, enfermedad pulmonar obstructiva crónica, pancreatitis, enfermedad ulcerosa péptica, trastornos psicóticos y otros trastornos mentales (esquizoafectivo, esquizofreniforme), diabetes mellitus y cetoacidosis diabética, hiperplasia prostática benigna, rabdomiólisis, enfermedad coronaria e infarto de miocardio, aterosclerosis, hemoglobinopatía, hipertensión ocular, glaucoma de ángulo cerrado, acidosis metabólica, parada cardíaca súbita y enfermedades de la conducción cardíaca. Deben verificarse en la ficha técnica oficial.
@@ -123,6 +135,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | Eliminado: "no" | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | Eliminado: "y el producto autorizado no está comercializado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BISOLVON CALMATOS 2,13 MG/ML SOLUCION ORAL | Sección con fuente añadida | [BISOLVON CALMATOS 2,13 MG/ML SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85498/FT_85498.html) |
 
 <!-- review:end log -->
 

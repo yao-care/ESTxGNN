@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 699
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "rifampicin"
 predicted_indications: ["conjunctivitis", "multiple endocrine neoplasia", "acne (disease)", "conjunctivitis (disease)", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acute contagious conjunctivitis", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome"]
 description: "Rifampicin: nueva indicación predicha, Conjuntivitis (conjunctivitis) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 7 (comercializadas: 7)"
@@ -115,6 +115,19 @@ Se muestran las 7 autorizaciones con este principio activo en los datos de CIMA 
 
 Ninguna de estas presentaciones es una formulación oftálmica. Un uso en conjuntivitis requeriría una formulación tópica ocular.
 
+<!-- review:begin es-lsmpc-20261225-rifampicin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RIMACTAN 300 mg CAPSULAS DURAS (número de registro 49034), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tuberculosis (todas las formas) en adultos, adolescentes, niños y lactantes de al menos 3 meses de edad:
+> La duración del tratamiento, así como la elección de los medicamentos antituberculosos en el régimen, se hará siguiendo las recomendaciones oficiales para el tratamiento de la tuberculosis activa y de la tuberculosis latente.
+
+Fuente: [RIMACTAN 300 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49034/FT_49034.html), sección 4.1 Indicaciones terapéuticas; número de registro 49034; ficha técnica actualizada: 2026-08-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-rifampicin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registran 256 interacciones, y las principales mostradas son de nivel moderado. Entre ellas figuran omeprazol, rabeprazol, metformina, pioglitazona, canagliflozina, clorpropamida, dexametasona, betametasona, hidrocortisona, triamcinolona, claritromicina, doxiciclina, metronidazol, bupropión, morfina y aprepitant. La rifampicina es un inductor enzimático potente, por lo que puede reducir la exposición a otros fármacos administrados por vía sistémica.
@@ -145,6 +158,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «se listan las autorizaciones … como único principio activo» → la tabla incluye también combinaciones | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «7 vigentes; ninguna cancelada» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RIMACTAN 300 mg CAPSULAS DURAS | Sección con fuente añadida | [RIMACTAN 300 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49034/FT_49034.html) |
 
 <!-- review:end log -->
 

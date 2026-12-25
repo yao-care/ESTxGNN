@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB09056
 monitor_inn: "Amorolfine"
 predicted_indications: ["drug-induced osteoporosis", "disease of retroperitoneum", "disease of uterine broad ligament", "lumbar spinal stenosis", "celiac trunk compression syndrome", "abdominal cystic lymphangioma", "abdominal ectopic pregnancy", "sacrum chordoma", "lymph node palisaded myofibroblastoma", "urethral disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Amorolfina: nueva indicación predicha, Osteoporosis inducida por fármacos (drug-induced osteoporosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 7; autorizadas no comercializadas: 1)"
 ---
 
@@ -91,6 +91,19 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-amorolfina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMOROLFINA TEVA 50mg/ml BARNIZ DE UÑAS MEDICAMENTOSO (número de registro 74631), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Onicomicosis causadas por dermatófitos, levaduras y mohos sin afectar la matriz de la uña.
+> Se debe tener en cuenta las recomendaciones oficiales sobre el uso adecuado de agentes antifúngicos.
+
+Fuente: [AMOROLFINA TEVA 50mg/ml BARNIZ DE UÑAS MEDICAMENTOSO — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/74631/FT_74631.html), sección 4.1 Indicaciones terapéuticas; número de registro 74631; ficha técnica actualizada: 2026-10-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-amorolfina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -107,6 +120,19 @@ La predicción se basa únicamente en el modelo (nivel L5), sin ensayos, publica
 - Estudios preclínicos que evalúen un posible efecto sobre el metabolismo óseo
 - Revisión de las advertencias y contraindicaciones del prospecto de la AEMPS
 - Evaluación de la compatibilidad de vía de administración, dado que solo existe formulación tópica ungueal
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMOROLFINA TEVA 50mg/ml BARNIZ DE UÑAS MEDICAMENTOSO | Sección con fuente añadida | [AMOROLFINA TEVA 50mg/ml BARNIZ DE UÑAS MEDICAMENTOSO — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/74631/FT_74631.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

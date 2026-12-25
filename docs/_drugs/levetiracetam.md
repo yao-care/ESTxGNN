@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 463
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LEVETIRACETAM"
 predicted_indications: ["beta-ketothiolase deficiency"]
 description: "Levetiracetam: nueva indicación predicha, Beta-ketothiolase deficiency (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -124,6 +124,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 La presentación intravenosa (concentrado para perfusión) es relevante para el estado epiléptico, que requiere administración parenteral.
 
+<!-- review:begin es-lsmpc-20261225-levetiracetam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVETIRACETAM TARBIS FARMA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 86140), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Levetiracetam está indicado como monoterapia en el tratamiento de las crisis de inicio parcial con o sin generalización secundaria en adultos y adolescentes de 16 años de edad o mayores con un nuevo diagnóstico de epilepsia.
+> Levetiracetam está indicado como terapia concomitante
+
+Fuente: [LEVETIRACETAM TARBIS FARMA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86140/FT_86140.html), sección 4.1 Indicaciones terapéuticas; número de registro 86140; ficha técnica actualizada: 2026-08-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-levetiracetam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y enfermedades de riesgo (grafo de conocimiento, no texto del prospecto):** ansiedad, trastornos neuróticos, trastorno distímico, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, trastornos psicóticos, esquizofreniforme y esquizoafectivo, trastorno mental, neutropenia, agranulocitosis, leucopenia, pancitopenia y trastorno de despersonalización.
@@ -162,6 +175,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas monofármaco)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Keppra (levetiracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6d5784d-abf9-45fe-ac5a-d5c53bd50f7e) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVETIRACETAM TARBIS FARMA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [LEVETIRACETAM TARBIS FARMA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86140/FT_86140.html) |
 
 <!-- review:end log -->
 

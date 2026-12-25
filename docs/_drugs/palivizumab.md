@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 605
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PALIVIZUMAB"
 predicted_indications: ["benign neoplasm of tongue", "epiglottis neoplasm", "cervical neuroblastoma", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "tumor of testis and paratestis", "cystic neoplasm", "schwannoma of jugular foramen", "mesenchymoma", "thyroglossal duct cyst"]
 description: "Palivizumab: nueva indicación predicha, Benign neoplasm of tongue (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 0; autorizadas no comercializadas: 2)"
@@ -102,6 +102,21 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-palivizumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SYNAGIS 50 mg/0,5 ml SOLUCION INYECTABLE (número de registro 199117003), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Synagis está indicado para la prevención de las enfermedades graves del tracto respiratorio inferior que requieren hospitalización, producidas por el virus respiratorio sincitial (VRS) en niños con alto riesgo de enfermedad por VRS:
+> - Niños nacidos a las 35 semanas o menos de gestación y menores de 6 meses de edad al inicio de la estación de riesgo de infección por VRS.
+> - Niños menores de 2 años de edad que hayan requerido tratamiento para la displasia broncopulmonar durante los últimos 6 meses.
+> - Niños menores de 2 años de edad y con cardiopatía congénita hemodinámicamente significativa.
+
+Fuente: [SYNAGIS 50 mg/0,5 ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/199117003/FT_199117003.html), sección 4.1 Indicaciones terapéuticas; número de registro 199117003; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-palivizumab-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -132,6 +147,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Las cuatro autorizaciones están vigentes, son de fármaco único y pertenecen a AstraZeneca AB" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1201586 (palivizumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201586) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SYNAGIS 50 mg/0,5 ml SOLUCION INYECTABLE | Sección con fuente añadida | [SYNAGIS 50 mg/0,5 ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/199117003/FT_199117003.html) |
 
 <!-- review:end log -->
 

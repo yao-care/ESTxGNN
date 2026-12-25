@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB00967
 monitor_inn: "Desloratadine"
 predicted_indications: ["nasal cavity disease", "recalcitrant atopic dermatitis", "IgE responsiveness, atopic", "rosacea conjunctivitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Desloratadina: nueva indicación predicha, enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -95,6 +95,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-desloratadina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DESLORATADINA PENSA 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 84496), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Desloratadina Pensa está indicada en adultos y adolescentes a partir de 12 años de edad para el alivio de los síntomas asociados con:
+> ? rinitis alérgica (ver sección 5.1)
+> ? urticaria (ver sección 5.1)
+
+Fuente: [DESLORATADINA PENSA 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84496/FT_84496.html), sección 4.1 Indicaciones terapéuticas; número de registro 84496; ficha técnica actualizada: 2026-08-18; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-desloratadina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -111,6 +125,19 @@ No hay ensayos clínicos ni estudios que evalúen directamente la desloratadina 
 - Confirmar si la indicación predicha ya está cubierta por la ficha técnica
 - Completar los datos del mecanismo de acción
 - Buscar estudios clínicos o revisiones sobre desloratadina en rinitis alérgica y otras enfermedades de la cavidad nasal
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DESLORATADINA PENSA 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [DESLORATADINA PENSA 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84496/FT_84496.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -8,7 +8,7 @@ indication_count: 7
 drugbank_id: DB00753
 monitor_inn: "Isoflurane"
 predicted_indications: ["Prinzmetal angina", "Tourette syndrome", "manic bipolar affective disorder", "trichotillomania", "dysthymic disorder", "nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Isoflurano: nueva indicación predicha, Angina de Prinzmetal (Prinzmetal angina) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
 ---
 
@@ -82,6 +82,18 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-isoflurano-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SEDACONDA 100 % LIQUIDO PARA INHALACION DEL VAPOR (número de registro 86293), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento está indicado para la sedación de pacientes adultos con ventilación mecánica y pacientes pediátricos a partir de 3 años de edad durante su ingreso en cuidados intensivos.
+
+Fuente: [SEDACONDA 100 % LIQUIDO PARA INHALACION DEL VAPOR — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86293/FT_86293.html), sección 4.1 Indicaciones terapéuticas; número de registro 86293; ficha técnica actualizada: 2025-06-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-isoflurano-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. No se encontraron interacciones farmacológicas en los datos compilados, pero la ausencia de datos no implica ausencia de riesgo. La anestesia general requiere entorno hospitalario y monitorización, y la hipertermia maligna es un riesgo conocido de los anestésicos halogenados.
@@ -103,12 +115,13 @@ No existe ningún ensayo ni publicación que estudie directamente la angina de P
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1256 (isoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1256 (isoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SEDACONDA 100 % LIQUIDO PARA INHALACION DEL VAPOR | Sección con fuente añadida | [SEDACONDA 100 % LIQUIDO PARA INHALACION DEL VAPOR — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86293/FT_86293.html) |
 
 <!-- review:end log -->
 

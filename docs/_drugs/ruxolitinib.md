@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 718
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "RUXOLITINIB"
 predicted_indications: ["uterine corpus perivascular epithelioid cell tumor", "benign PEComa", "lymphangiomyoma", "lymphangioleiomyomatosis", "liposarcoma", "familial rhabdoid tumor", "lung PEComa", "ovarian myxoid liposarcoma", "hemophagocytic syndrome associated with an infection", "acquired hemophagocytic lymphohistiocytosis associated with malignant disease"]
 description: "Ruxolitinib: nueva indicación predicha, Uterine corpus perivascular epithelioid cell tumor (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -101,6 +101,19 @@ Entre las autorizaciones figura OPZELURA 15 MG/G CREMA (Incyte Biosciences Distr
 
 <!-- review:end es-lic-20261124b-ruxolitinib-1 -->
 
+<!-- review:begin es-lsmpc-20261225-ruxolitinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de JAKAVI 5 MG COMPRIMIDOS (número de registro 112773005), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Mielofibrosis (MF)
+> Jakavi está indicado para el tratamiento de la esplenomegalia o los síntomas relacionados con la enfermedad en pacientes adultos con mielofibrosis primaria (también conocida como mielofibrosis idiopática crónica), mielofibrosis secundaria a policitemia vera o mielofibrosis secundaria a trombocitemia esencial.
+
+Fuente: [JAKAVI 5 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/112773005/FT_112773005.html), sección 4.1 Indicaciones terapéuticas; número de registro 112773005; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ruxolitinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -144,6 +157,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
 | 2026-11-24 | «Existe además una sexta autorización» → «Entre las autorizaciones figura» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de JAKAVI 5 MG COMPRIMIDOS | Sección con fuente añadida | [JAKAVI 5 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/112773005/FT_112773005.html) |
 
 <!-- review:end log -->
 

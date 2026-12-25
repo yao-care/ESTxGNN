@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 787
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tetryzoline"
 predicted_indications: ["nasal cavity disease"]
 description: "Tetryzoline: nueva indicación predicha, Enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 11 (comercializadas: 7; autorizadas no comercializadas: 2)"
@@ -98,6 +98,18 @@ Se muestran 10 de 11 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-tetryzoline-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VISPRING 500 microgramos/ml COLIRIO EN SOLUCION EN ENVASE UNIDOSIS (número de registro 69030), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Vispring está indicado para el alivio sintomático temporal de la congestión conjuntival leve en adultos y niños mayores de 6 años debida a: humo, viento, agua clorada, luz y otros agentes irritativos.
+
+Fuente: [VISPRING 500 microgramos/ml COLIRIO EN SOLUCION EN ENVASE UNIDOSIS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69030/FT_69030.html), sección 4.1 Indicaciones terapéuticas; número de registro 69030; ficha técnica actualizada: 2025-03-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tetryzoline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones asociadas en el grafo de conocimiento** (no proceden del prospecto): diabetes mellitus, cetoacidosis diabética, enfermedad cardiovascular, cardiopatía, hipertiroidismo, enfermedad de Graves y tirotoxicosis.
@@ -129,6 +141,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se listan 5 de las 11 autorizaciones vigentes (todas de principio activo único, forma farmacéutica colirio en solución)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VISPRING 500 microgramos/ml COLIRIO EN SOLUCION EN ENVASE UNIDOSIS | Sección con fuente añadida | [VISPRING 500 microgramos/ml COLIRIO EN SOLUCION EN ENVASE UNIDOSIS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69030/FT_69030.html) |
 
 <!-- review:end log -->
 

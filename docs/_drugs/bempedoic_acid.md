@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 91
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bempedoic Acid: nueva indicación predicha, Hipertiroidismo (nivel de evidencia L5). Indicación original: Hipercolesterolemia (conocimiento general"
 monitor_inn: "bempedoic acid"
 predicted_indications: ["hyperthyroidism", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "malignant catarrh", "infectious bovine rhinotracheitis", "cytomegalovirus infection", "hyperthyroxinemia", "drug-induced osteoporosis", "multiple endocrine neoplasia", "pregnancy associated osteoporosis"]
@@ -102,6 +102,21 @@ Las autorizaciones de la tabla pertenecen a Daiichi Sankyo Europe GmbH.
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-bempedoic_acid-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NILEMDO 180 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1201425002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipercolesterolemia y dislipidemia mixta
+> Nilemdo está indicado en adultos con hipercolesterolemia primaria (familiar heterocigótica y no familiar) o dislipidemia mixta, como adyuvante a la dieta:
+> - en combinación con una estatina o una estatina con otros tratamientos para la reducción de los lípidos en pacientes que no puedan alcanzar sus objetivos de colesterol de lipoproteínas de baja densidad (C-LDL) con la dosis máxima tolerada de una estatina (ver las secciones 4.2, 4.3 y 4.4), o
+> - en monoterapia o en combinación con otros tratamientos para la reducción de los lípidos en pacientes intolerantes a las estatinas o en los que esté contraindicada una estatina.
+
+Fuente: [NILEMDO 180 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201425002/FT_1201425002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1201425002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-bempedoic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas:** se consultaron las bases de datos de interacciones y se registraron 23 interacciones en total; en los datos compilados se detallan 20.
@@ -133,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «ambas vigentes» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NILEMDO 180 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [NILEMDO 180 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201425002/FT_1201425002.html) |
 
 <!-- review:end log -->
 

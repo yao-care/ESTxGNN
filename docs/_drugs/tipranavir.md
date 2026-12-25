@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 798
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TIPRANAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "fibroma of prostate", "Brenner tumor", "benign reproductive system neoplasm", "benign prostate phyllodes tumor"]
 description: "Tipranavir: nueva indicación predicha, Simian immunodeficiency virus infection (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 0; autorizadas no comercializadas: 1)"
@@ -88,6 +88,18 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-tipranavir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de APTIVUS 250 MG CAPSULAS BLANDAS (número de registro 05315001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Aptivus, coadministrado con dosis bajas de ritonavir, está indicado para el tratamiento antirretroviral combinado de la infección por VIH-1 en adultos y adolescentes de 12 años en adelante con una superficie corporal (SC) ≥1,3 m2 o un peso ≥36 kg y con virus resistente a múltiples inhibidores de la proteasa ampliamente pretratados. Aptivus sólo debe utilizarse como parte de una pauta activa de combinación de antirretrovirales en pacientes sin otras opciones terapéuticas.
+
+Fuente: [APTIVUS 250 MG CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/05315001/FT_05315001.html), sección 4.1 Indicaciones terapéuticas; número de registro 05315001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tipranavir-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y enfermedades de riesgo (según el grafo de conocimiento, no del prospecto)**: enfermedad y fallo hepático, enfermedad de la vesícula biliar, hiperglucemia, diabetes mellitus, cetoacidosis diabética, infección crónica por virus de la hepatitis B y C, trastornos de la coagulación, hemofilia, hipertrigliceridemia, hiperbilirrubinemia (incluido el síndrome de Gilbert), lesiones/traumatismos, neoplasias cerebrales y hemorragia intracraneal.
@@ -120,6 +132,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Ambas autorizaciones están vigentes y corresponden a Boehringer Ingelheim International GmbH" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL222559 (tipranavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL222559) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de APTIVUS 250 MG CAPSULAS BLANDAS | Sección con fuente añadida | [APTIVUS 250 MG CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/05315001/FT_05315001.html) |
 
 <!-- review:end log -->
 

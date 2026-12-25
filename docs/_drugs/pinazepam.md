@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 639
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PINAZEPAM"
 predicted_indications: ["insomnia (disease)", "alcohol withdrawal delirium", "antidepressant type abuse", "hallucinogen abuse", "barbiturate abuse", "sleep disorder, initiating and maintaining sleep"]
 description: "Pinazepam: nueva indicación predicha, insomnio (insomnia (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 0)"
@@ -92,6 +92,19 @@ Titular de las autorizaciones de la tabla: Meiji Pharma Spain S.A.
 
 <!-- review:end es-lic-20261201s-pinazepam-1 -->
 
+<!-- review:begin es-lsmpc-20261225-pinazepam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DUNA 10 mg cápsulas duras (número de registro 53886), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ansiedad: En todos los estados de ansiedad y tensión de origen psiconeurótico, depresivo, involutivo o psicosomático.
+> Las benzodiazepinas sólo están indicadas para el tratamiento de un trastorno intenso, que limita la actividad del paciente o lo somete a una situación de estrés importante.
+
+Fuente: [DUNA 10 mg cápsulas duras — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/53886/FT_53886.html), sección 4.1 Indicaciones terapéuticas; número de registro 53886; ficha técnica actualizada: 2021-02-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pinazepam-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -127,6 +140,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «tres canceladas; ninguna vigente» → solo titular | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «no hay vigentes» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DUNA 10 mg cápsulas duras | Sección con fuente añadida | [DUNA 10 mg cápsulas duras — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/53886/FT_53886.html) |
 
 <!-- review:end log -->
 

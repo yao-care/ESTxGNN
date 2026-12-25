@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 507
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MEROPENEM"
 predicted_indications: ["bacterial arthritis", "epiglottitis", "laryngitis", "paratyphoid fever", "Lyme disease", "gonococcal urethritis", "Ureaplasma urethritis"]
 description: "Meropenem: nueva indicación predicha, artritis bacteriana (bacterial arthritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -109,6 +109,25 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-meropenem-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MEROPENEM KABI 500 mg POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG (número de registro 72610), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Meropenem Kabi está indicado para el tratamiento de las siguientes infecciones en adultos y niños mayores de 3 meses (ver secciones 4.4 y 5.1):
+> - Neumonía grave, incluyendo neumonía adquirida en el hospital y asociada a ventilación.
+> - Infecciones broncopulmonares en fibrosis quística
+> - Infecciones complicadas del tracto urinario
+> - Infecciones complicadas intra-abdominales
+> - Infecciones intra- y post-parto
+> - Infecciones complicadas de la piel y tejidos blandos
+> - Meningitis bacteriana aguda
+
+Fuente: [MEROPENEM KABI 500 mg POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/72610/FT_72610.html), sección 4.1 Indicaciones terapéuticas; número de registro 72610; ficha técnica actualizada: 2026-08-14; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-meropenem-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registran 14 interacciones. Las de nivel mayor son con bupropión, iohexol e iopamidol. Las de nivel moderado incluyen ácido picosulfúrico, polietilenglicol con electrolitos, nitisinona, sulfato de sodio, lindano, etinilestradiol, alpelisib, encorafenib, ácido micofenólico, pemetrexed y teriflunomida.
@@ -138,6 +157,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: meropenem prescribing information, Civica, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0075b72-c3cc-f844-e053-2a95a90a417f) |
 | 2026-11-24 | «6 vigentes y 7 canceladas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MEROPENEM KABI 500 mg POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG | Sección con fuente añadida | [MEROPENEM KABI 500 mg POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/72610/FT_72610.html) |
 
 <!-- review:end log -->
 

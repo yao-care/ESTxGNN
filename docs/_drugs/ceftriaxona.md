@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB01212
 monitor_inn: "Ceftriaxone"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "chronic otitis media"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ceftriaxona: nueva indicación predicha, Hiperamilasemia (hyperamylasemia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -98,6 +98,25 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 Ceftriaxona figura como **comercializada** en España. Hay autorizaciones vigentes de varios titulares. Los preparados son polvos, con o sin disolvente, para solución inyectable o para perfusión.
 
+<!-- review:begin es-lsmpc-20261225-ceftriaxona-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEFTRIAXONA SALA 1 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG (número de registro 64951), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> La ceftriaxona está indicada en el tratamiento de las siguientes infecciones en adultos y niños, incluidos neonatos a término (desde el nacimiento):
+> - Meningitis bacteriana
+> - Neumonía adquirida en la comunidad
+> - Neumonía nosocomial
+> - Otitis media aguda
+> - Infección intraabdominal
+> - Infección complicada del tracto urinario (incluyendo la pielonefritis)
+> - Infección ósea y articular
+
+Fuente: [CEFTRIAXONA SALA 1 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64951/FT_64951.html), sección 4.1 Indicaciones terapéuticas; número de registro 64951; ficha técnica actualizada: 2026-12-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ceftriaxona-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. En los datos compilados no constan advertencias ni contraindicaciones del prospecto, y no se registraron interacciones farmacológicas.
@@ -119,12 +138,13 @@ La predicción tiene un puntaje TxGNN alto (0,9939), pero ningún ensayo ni publ
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEFTRIAXONA SALA 1 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG | Sección con fuente añadida | [CEFTRIAXONA SALA 1 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64951/FT_64951.html) |
 
 <!-- review:end log -->
 

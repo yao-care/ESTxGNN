@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 708
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 monitor_inn: "rivaroxaban"
 predicted_indications: ["rheumatoid arthritis", "gout", "HIV infectious disease", "brachydactyly-syndactyly syndrome"]
 description: "Rivaroxaban: nueva indicación predicha, Artritis reumatoide (rheumatoid arthritis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -108,6 +108,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-rivaroxaban-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RIVAROXABAN CINFA 15 MG CAPSULAS DURAS EFG (número de registro 89712), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Adultos
+> Prevención del ictus y de la embolia sistémica en pacientes adultos con fibrilación auricular no valvular, con uno o más factores de riesgo, como por ejemplo, insuficiencia cardiaca congestiva, hipertensión, edad ≥ 75 años, diabetes mellitus, ictus o ataque isquémico transitorio previos.
+
+Fuente: [RIVAROXABAN CINFA 15 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89712/FT_89712.html), sección 4.1 Indicaciones terapéuticas; número de registro 89712; ficha técnica actualizada: 2026-10-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-rivaroxaban-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento del modelo** (no proceden del texto del prospecto): insuficiencia hepática, enfermedad renal, piouréter, enfermedad hepática, enfermedad de la vesícula biliar y trastornos de la coagulación sanguínea.
@@ -162,6 +175,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Hay 20 autorizaciones vigentes en total (todas de medicamentos de un solo principio activo); aquí se muestran las 5 primeras" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RIVAROXABAN CINFA 15 MG CAPSULAS DURAS EFG | Sección con fuente añadida | [RIVAROXABAN CINFA 15 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89712/FT_89712.html) |
 
 <!-- review:end log -->
 

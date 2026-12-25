@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 755
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Sulthiame: nueva indicación predicha, Síndrome de la cola de caballo (cauda equina syndrome) (nivel de evidencia L5). Indicación original: No disponible en los datos de la autorización de AEMPS"
 monitor_inn: "sulthiame"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome", "neurocirculatory asthenia", "anaphylaxis", "food-dependent exercise-induced anaphylaxis", "familial mitral valve prolapse", "mitral valve prolapse (disease)", "MVP1", "autonomic nervous system disease"]
@@ -111,6 +111,18 @@ Titular: Desitin Arzneimittel GmbH. Autorización de tipo monofármaco.
 
 <!-- review:end es-lic-20261201s-sulthiame-1 -->
 
+<!-- review:begin es-lsmpc-20261225-sulthiame-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OSPOLOT 20 MG/ML SUSPENSIÓN ORAL (número de registro 89631), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Para el tratamiento de la EA-PCT (epilepsia autolimitada con picos centrotemporales) (antes llamada epilepsia rolándica) en niños y adolescentes mayores de 3 años no respondedores/intolerantes a otros tratamientos o sin otras alternativas terapéuticas.
+
+Fuente: [OSPOLOT 20 MG/ML SUSPENSIÓN ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89631/FT_89631.html), sección 4.1 Indicaciones terapéuticas; número de registro 89631; ficha técnica actualizada: 2026-11-24; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sulthiame-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -143,6 +155,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "comercializado en España como suspensión oral (OSPOLOT 20 mg/ml)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL328560 (sulthiame): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL328560) |
 | 2026-12-01 | «autorización vigente» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OSPOLOT 20 MG/ML SUSPENSIÓN ORAL | Sección con fuente añadida | [OSPOLOT 20 MG/ML SUSPENSIÓN ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89631/FT_89631.html) |
 
 <!-- review:end log -->
 

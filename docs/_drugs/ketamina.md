@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB01221
 monitor_inn: "Ketamine"
 predicted_indications: ["headache disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ketamina: nueva indicación predicha, Trastorno de cefalea (headache disorder) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -104,6 +104,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ketamina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KETOLAR 50 mg/ml SOLUCION INYECTABLE (número de registro 47034), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> KETOLAR está indicado como anestésico en intervenciones diagnósticas y quirúrgicas que no requieran relajación muscular. Aunque la ketamina es más apropiada para intervenciones cortas, también se puede utilizar para intervenciones de mayor duración mediante el empleo de dosis adicionales. La ketamina está indicada para inducir la anestesia antes de administrar otros agentes anestésicos generales. La ketamina también está indicada para complementar a otros agentes anestésicos de menor potencia como el óxido nitroso.
+
+Fuente: [KETOLAR 50 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/47034/FT_47034.html), sección 4.1 Indicaciones terapéuticas; número de registro 47034; ficha técnica actualizada: 2024-03-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ketamina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -126,12 +138,13 @@ Hay un ensayo de Fase 3 completado (THINK) y otros ensayos que estudian directam
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KETOLAR 50 mg/ml SOLUCION INYECTABLE | Sección con fuente añadida | [KETOLAR 50 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/47034/FT_47034.html) |
 
 <!-- review:end log -->
 

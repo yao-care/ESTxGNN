@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 208
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Crizotinib: nueva indicación predicha, Fibromatosis gingival (nivel de evidencia L5). Indicación original: Carcinoma de pulmón no microcítico / cáncer de pulmón (según la base…"
 monitor_inn: "CRIZOTINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "lung germ cell tumor", "pulmonary sulcus neoplasm", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
@@ -91,6 +91,23 @@ Las autorizaciones de la tabla pertenecen a Pfizer Europe MA EEIG y son de monof
 
 <!-- review:end es-lic-20261201s-crizotinib-1 -->
 
+<!-- review:begin es-lsmpc-20261225-crizotinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de XALKORI 200 MG CAPSULAS DURAS (número de registro 112793001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> XALKORI en monoterapia está indicado para:
+> - El tratamiento de primera línea de adultos con cáncer de pulmón no microcítico (CPNM) avanzado, positivo para la quinasa del linfoma anaplásico (ALK).
+> - El tratamiento de adultos con cáncer de pulmón no microcítico (CPNM) avanzado, positivo para la quinasa del linfoma anaplásico (ALK), previamente tratado.
+> - El tratamiento de adultos con cáncer de pulmón no microcítico (CPNM) avanzado, positivo para ROS1.
+> - El tratamiento de pacientes pediátricos (de ≥ 1 a &lt; 18 años de edad) con linfoma anaplásico de células grandes (LACG) sistémico en recaída o refractario, positivo para la quinasa del linfoma anaplásico (ALK).
+> - El tratamiento de pacientes pediátricos (de ≥ 1 a &lt; 18 años de edad) con tumor miofibroblástico inflamatorio (TMI) irresecable recurrente o refractario, positivo para la quinasa del linfoma anaplásico (ALK).
+
+Fuente: [XALKORI 200 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/112793001/FT_112793001.html), sección 4.1 Indicaciones terapéuticas; número de registro 112793001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-crizotinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -132,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
 | 2026-12-01 | «todas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de XALKORI 200 MG CAPSULAS DURAS | Sección con fuente añadida | [XALKORI 200 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/112793001/FT_112793001.html) |
 
 <!-- review:end log -->
 

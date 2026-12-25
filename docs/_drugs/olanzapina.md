@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00334
 monitor_inn: "Olanzapine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Olanzapina: nueva indicación predicha, Tortícolis paroxística benigna de la infancia (benign paroxysmal torticollis of infancy) (nivel de evidencia L5)."
 ---
 
@@ -93,6 +93,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 Olanzapina tiene autorizaciones de comercialización en España, todas de medicamentos de un solo principio activo. Las formas farmacéuticas incluyen comprimidos, comprimidos recubiertos con película, comprimidos bucodispersables y cápsulas duras. El total es de al menos 20, por lo que la lista puede ser parcial. El detalle de las autorizaciones lo incorpora el programa del sitio.
 
+<!-- review:begin es-lsmpc-20261225-olanzapina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OLANZAPINA MABO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 71333), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Olanzapina está indicada en el tratamiento de la esquizofrenia.
+> Olanzapina es efectiva en el mantenimiento de la mejoría clínica durante el tratamiento de continuación en los pacientes que muestran una respuesta terapéutica inicial.
+
+Fuente: [OLANZAPINA MABO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/71333/FT_71333.html), sección 4.1 Indicaciones terapéuticas; número de registro 71333; ficha técnica actualizada: 2026-10-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-olanzapina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -116,12 +129,13 @@ La predicción se apoya solo en el modelo, sin ensayos clínicos ni literatura (
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OLANZAPINA MABO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [OLANZAPINA MABO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/71333/FT_71333.html) |
 
 <!-- review:end log -->
 

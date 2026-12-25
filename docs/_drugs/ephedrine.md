@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 294
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "ephedrine"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
 description: "Ephedrine: nueva indicación predicha, Enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 14 (comercializadas: 12; autorizadas no comercializadas: 2)"
@@ -102,6 +102,18 @@ Las autorizaciones son en su mayoría de composición simple; HEMOAL y HEMOAL FO
 
 <!-- review:end es-lic-20261124-ephedrine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-ephedrine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EFEDRINA FRESENIUS KABI 30 MG/ML SOLUCION INYECTABLE (número de registro 89573), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de la hipotensión por anestesia espinal, epidural y general en adultos y niños (mayores de 12 años).
+
+Fuente: [EFEDRINA FRESENIUS KABI 30 MG/ML SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89573/FT_89573.html), sección 4.1 Indicaciones terapéuticas; número de registro 89573; ficha técnica actualizada: 2025-12-09; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ephedrine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, insuficiencia cardíaca congestiva, epilepsia, EPOC, trastornos de ansiedad, trastornos psicóticos y esquizoafectivos, hipotiroidismo, glaucoma de ángulo abierto, úlcera gástrica y péptica, enfermedad inflamatoria intestinal, porfiria, enfermedad hepática y renal, pancreatitis, enfermedad de la vesícula biliar y trombocitopenia, entre otras.
@@ -133,6 +145,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Emerphed Pfs (ephedrine sulfate) prescribing information, Nexus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14601778-93ac-43ec-b66b-5a942317133f) |
 | 2026-11-24 | «todas de composición simple» → 3 son combinaciones | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EFEDRINA FRESENIUS KABI 30 MG/ML SOLUCION INYECTABLE | Sección con fuente añadida | [EFEDRINA FRESENIUS KABI 30 MG/ML SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89573/FT_89573.html) |
 
 <!-- review:end log -->
 

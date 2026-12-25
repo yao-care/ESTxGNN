@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00281
 monitor_inn: "Lidocaine"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "papillary conjunctivitis", "rosacea conjunctivitis", "exposure keratitis", "atopic conjunctivitis", "conjunctival disorder", "nephrotic syndrome", "non-human animal disease", "tinea corporis", "sporadic idiopathic steroid-resistant nephrotic syndrome"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Lidocaína: nueva indicación predicha, Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -88,6 +88,18 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-lidocaína-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LIDOCAINA NORMON 50 mg/ml SOLUCION INYECTABLE EFG (número de registro 69209), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento está indicado para su suo en anestesia por infiltración, anestesia regional intravenosa, bloqueo de nervios y anestesia epidural.
+
+Fuente: [LIDOCAINA NORMON 50 mg/ml SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69209/FT_69209.html), sección 4.1 Indicaciones terapéuticas; número de registro 69209; ficha técnica actualizada: 2026-04-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lidocaína-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -104,6 +116,19 @@ La predicción no tiene respaldo de ensayos ni de literatura para esta enfermeda
 - Datos detallados del mecanismo de acción
 - Revisión de advertencias y contraindicaciones del prospecto de la AEMPS, en especial sobre el efecto en la cicatrización del epitelio corneal
 - Evaluación de la vía de administración oftálmica necesaria frente a las formas disponibles
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LIDOCAINA NORMON 50 mg/ml SOLUCION INYECTABLE EFG | Sección con fuente añadida | [LIDOCAINA NORMON 50 mg/ml SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69209/FT_69209.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

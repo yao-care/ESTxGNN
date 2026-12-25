@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 449
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Landiolol: nueva indicación predicha, Discinesia lingual-facial-bucal (nivel de evidencia L5). Indicación original: No disponible en la autorización de AEMPS (el texto de indicación est…"
 monitor_inn: "LANDIOLOL"
 predicted_indications: ["lingual-facial-buccal dyskinesia", "chronic tic disorder", "psychogenic movement disorders", "benign shuddering attacks", "extrapyramidal and movement disease", "primary orthostatic tremor"]
@@ -82,6 +82,20 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-landiolol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RAPIBLOC 300 MG POLVO PARA SOLUCION PARA PERFUSION (número de registro 89271), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Landiolol está indicado en adultos para:
+> - Taquicardia supraventricular y para el control rápido de la frecuencia ventricular en pacientes con fibrilación auricular o aleteo auricular en circunstancias perioperatorias, posoperatorias u otras circunstancias en las que es deseable el control a corto plazo de la frecuencia ventricular con un agente de acción corta.
+> - Taquicardia sinusal no compensatoria donde, a juicio del médico, la frecuencia cardíaca rápida requiere una intervención específica.
+
+Fuente: [RAPIBLOC 300 MG POLVO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89271/FT_89271.html), sección 4.1 Indicaciones terapéuticas; número de registro 89271; ficha técnica actualizada: 2026-10-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-landiolol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas / Farmacología:** los datos registran su acción sobre el receptor adrenérgico β1 (ADRB1) y, con mucha menor afinidad, sobre el β2 (ADRB2). No se dispone de interacciones con otros fármacos con nivel de gravedad asignado.
@@ -113,6 +127,19 @@ La predicción se basa únicamente en el modelo computacional, sin ensayos clín
 - Texto de la indicación aprobada en la autorización española
 - Estudios preclínicos o de mecanismo que justifiquen un vínculo con trastornos del movimiento
 - Evaluación de la compatibilidad de la vía de administración (intravenosa) con las indicaciones propuestas
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RAPIBLOC 300 MG POLVO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [RAPIBLOC 300 MG POLVO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89271/FT_89271.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

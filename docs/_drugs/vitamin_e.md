@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 856
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Vitamin E"
 predicted_indications: ["inborn disorder of bilirubin metabolism", "bilirubin metabolism disease", "hereditary North American Indian childhood cirrhosis", "drug-induced liver injury", "microvillus inclusion disease", "hyperbiliverdinemia", "Navajo neurohepatopathy", "nevus of Ito", "adult-onset multiple mitochondrial DNA deletion syndrome due to DGUOK deficiency", "mitochondrial DNA depletion syndrome, hepatocerebral form"]
 description: "Vitamin E: nueva indicación predicha, Inborn disorder of bilirubin metabolism (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 3)"
@@ -98,6 +98,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-vitamin_e-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AUXINA E-400 UI CAPSULAS BLANDAS (número de registro 62277), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Prevención y tratamiento de deficiencia de vitamina E, en enfermedades con síndrome de malabsorción que cursen con esteatorrea: resecciones gastrointestinales, enfermedad celíaca.
+> - Fibrosis quística.
+
+Fuente: [AUXINA E-400 UI CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62277/FT_62277.html), sección 4.1 Indicaciones terapéuticas; número de registro 62277; ficha técnica actualizada: 2026-10-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vitamin_e-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total; las 20 primeras analizadas incluyen:
@@ -120,6 +133,19 @@ La predicción se apoya solo en el puntaje del modelo (L5): no hay ensayos clín
 - Revisión de la literatura específica sobre vitamina E en trastornos de la bilirrubina y colestasis hereditaria, preferiblemente estudios controlados.
 - Aclarar si el objetivo es soporte nutricional o un efecto modificador de la enfermedad.
 - Como contexto, otras predicciones del modelo tienen aún menos respaldo: la de enfermedad hepática inducida por fármacos (rank 4, L4) se apoya solo en estudios preclínicos, y la del nevus de Ito (rank 8) parece un falso positivo.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AUXINA E-400 UI CAPSULAS BLANDAS | Sección con fuente añadida | [AUXINA E-400 UI CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62277/FT_62277.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

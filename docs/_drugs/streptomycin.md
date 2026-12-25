@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 748
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Streptomycin"
 predicted_indications: ["conjunctivitis", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "otitis externa", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "Lyme disease", "infectious otitis interna"]
 description: "Streptomycin: nueva indicación predicha, Conjuntivitis (conjunctivitis) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -91,6 +91,23 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-streptomycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SULFATO DE ESTREPTOMICINA REIG JOFRE 1 G POLVO PARA SOLUCIÓN INYECTABLE (número de registro 16129), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Sulfato de estreptomicina Reig Jofre está indicado para el tratamiento de las siguientes infecciones en adultos y niños mayores de 1 mes:
+> - Tratamiento de la tuberculosis multirresistente (asociado a otros fármacos antituberculosos).
+> - Brucelosis, en combinación con otros antimicrobianos.
+> - Peste.
+> - Tularemia.
+> - Tratamiento alternativo de la endocarditis por enterococos (en asociación con otros antimicrobianos).
+
+Fuente: [SULFATO DE ESTREPTOMICINA REIG JOFRE 1 G POLVO PARA SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/16129/FT_16129.html), sección 4.1 Indicaciones terapéuticas; número de registro 16129; ficha técnica actualizada: 2026-10-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-streptomycin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones** (asociaciones del grafo de conocimiento, no texto del prospecto): enfermedad renal, hipercalcemia, nefrocalcinosis, trastornos del metabolismo del fósforo, vértigo de origen central, miastenia gravis, enfermedades de la unión neuromuscular y parkinsonismo/enfermedad de Parkinson.
@@ -120,11 +137,12 @@ La predicción se apoya solo en puntaje computacional y en literatura indirecta,
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SULFATO DE ESTREPTOMICINA REIG JOFRE 1 G POLVO PARA SOLUCIÓN INYECTABLE | Sección con fuente añadida | [SULFATO DE ESTREPTOMICINA REIG JOFRE 1 G POLVO PARA SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/16129/FT_16129.html) |
 
 <!-- review:end log -->
 

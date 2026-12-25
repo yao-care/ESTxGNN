@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 740
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SIROLIMUS"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "uterine corpus perivascular epithelioid cell tumor", "benign PEComa", "lung PEComa", "vulva sarcoma"]
 description: "Sirolimus: nueva indicación predicha, Liposarcoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 5 (comercializadas: 4; autorizadas no comercializadas: 1)"
@@ -95,6 +95,18 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-sirolimus-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RAPAMUNE 1 mg/ml SOLUCION ORAL (número de registro 01171001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Rapamune está indicado para la profilaxis del rechazo de órganos en pacientes adultos que presentan de bajo a moderado riesgo inmunológico, sometidos a un trasplante renal. Se recomienda que Rapamune se utilice inicialmente en combinación con ciclosporina microemulsión y corticosteroides durante un periodo de 2 a 3 meses. Rapamune puede mantenerse como terapia de mantenimiento con corticosteroides solo si la ciclosporina microemulsión puede interrumpirse progresivamente (ver secciones 4.2 y 5.1).
+
+Fuente: [RAPAMUNE 1 mg/ml SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/01171001/FT_01171001.html), sección 4.1 Indicaciones terapéuticas; número de registro 01171001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sirolimus-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (se registraron 100 interacciones; ejemplos principales):
@@ -118,11 +130,12 @@ No hay ningún estudio publicado que pruebe sirolimus en liposarcoma. El único 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Fyarro (sirolimus) prescribing information, Aadi Bioscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9bb784-53e2-46f9-a65d-1c6c2a230eaf) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RAPAMUNE 1 mg/ml SOLUCION ORAL | Sección con fuente añadida | [RAPAMUNE 1 mg/ml SOLUCION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/01171001/FT_01171001.html) |
 
 <!-- review:end log -->
 

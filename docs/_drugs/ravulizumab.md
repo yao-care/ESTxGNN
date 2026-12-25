@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 686
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RAVULIZUMAB"
 predicted_indications: ["autosomal recessive severe congenital neutropenia due to G6PC3 deficiency", "cyclic hematopoiesis", "primary hyperoxaluria", "severe congenital neutropenia", "autosomal recessive severe congenital neutropenia due to CXCR2 deficiency", "primary immunodeficiency syndrome due to p14 deficiency", "pseudo-von Willebrand disease", "X-linked severe congenital neutropenia", "primary release disorder of platelets", "megaloblastic anemia (disease)"]
 description: "Ravulizumab: nueva indicación predicha, Neutropenia congénita grave autosómica recesiva por deficiencia de G6PC3 (autosomal recessive severe congenital neutrop… (nivel de evidencia L5). Indicación or…"
@@ -83,6 +83,21 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ravulizumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ULTOMIRIS 300 mg/3 ml CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 1191371002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hemoglobinuria paroxística nocturna (HPN)
+> Ultomiris está indicado en el tratamiento de pacientes adultos y pediátricos con un peso corporal igual o superior a 10 kg con HPN:
+> - en pacientes con hemólisis con síntomas clínicos indicativos de una alta actividad de la enfermedad;
+> - en pacientes que están clínicamente estables tras haber sido tratados con eculizumab durante al menos los últimos 6 meses.
+
+Fuente: [ULTOMIRIS 300 mg/3 ml CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191371002/FT_1191371002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1191371002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ravulizumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (grafo de conocimiento)**: infección meningocócica. Este dato procede de las relaciones fármaco-enfermedad del grafo de conocimiento, no del texto del prospecto.
@@ -108,11 +123,12 @@ La predicción se basa exclusivamente en el modelo (nivel L5), sin ensayos clín
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ultomiris (ravulizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ULTOMIRIS 300 mg/3 ml CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [ULTOMIRIS 300 mg/3 ml CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191371002/FT_1191371002.html) |
 
 <!-- review:end log -->
 

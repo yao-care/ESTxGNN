@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 366
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "fusidic acid"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "parasitic eyelid infestation"]
 description: "Fusidic Acid: nueva indicación predicha, Queratitis por exposición (exposure keratitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 14 (comercializadas: 9; autorizadas no comercializadas: 3)"
@@ -104,6 +104,22 @@ Se muestran 10 de 14 autorizaciones con este principio activo en los datos de CI
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-fusidic_acid-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FUCIDINE 20 mg/g CREMA (número de registro 58016), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Fucidine crema está indicado en el tratamiento a corto plazo de las siguientes infecciones cutáneas superficiales en adultos y niños (ver sección 5.1.):
+> • impétigo y dermatosis impetiginizada:
+> - en el tratamiento local de formas localizadas con un pequeño número de lesiones,
+> - en el tratamiento local combinado con un tratamiento antibiótico sistémico adecuado para formas más extensas.
+> • desinfección de zonas microbianas cutáneo-mucosas, en portadores de estafilococos y en pacientes con infecciones recurrentes por estafilococos, concretamente forunculosis.
+
+Fuente: [FUCIDINE 20 mg/g CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58016/FT_58016.html), sección 4.1 Indicaciones terapéuticas; número de registro 58016; ficha técnica actualizada: 2026-11-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fusidic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (relaciones fármaco-enfermedad, no texto del prospecto): insuficiencia hepática, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, queratitis por herpes simple, glaucoma (incluido el de ángulo abierto), hipertensión ocular, diabetes mellitus, cetoacidosis diabética, fibrilación auricular, miastenia gravis, colitis (incluida la asociada a *Clostridium difficile*), conjuntivitis, infecciones oculares, bloqueo auriculoventricular y síndrome de Wolff-Parkinson-White, entre otras. Varias de ellas podrían corresponder a los componentes corticoides de las asociaciones y no al ácido fusídico en sí, por lo que deben verificarse con el prospecto.
@@ -144,6 +160,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 13 autorizaciones vigentes (todas de medicamentos de un solo principio activo en el registro; varias son asociaciones c" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL374975 (fusidic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL374975) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FUCIDINE 20 mg/g CREMA | Sección con fuente añadida | [FUCIDINE 20 mg/g CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/58016/FT_58016.html) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 7
 monitor_inn: "ABATACEPT"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Abatacept: nueva indicación predicha, espondilitis anquilosante (ankylosing spondylitis) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)"
 ---
 
@@ -97,6 +97,21 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-abatacept-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ORENCIA 250 mg POLVO PARA CONCENTRADO PARA SOL. PARA PERFUSION (número de registro 07389001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Artritis reumatoide
+> ORENCIA, en combinación con metotrexato, está indicado para:
+> - el tratamiento de la artritis reumatoide (AR) activa de moderada a grave en pacientes adultos con respuesta inadecuada a un tratamiento previo con uno o más fármacos antirreumáticos modificadores de la enfermedad (FAMEs) incluyendo metotrexato (MTX) o un inhibidor del factor de necrosis tumoral (TNF)‑alfa.
+> - el tratamiento de la enfermedad progresiva y con alta actividad en pacientes adultos con artritis reumatoide no tratados previamente con metotrexato.
+
+Fuente: [ORENCIA 250 mg POLVO PARA CONCENTRADO PARA SOL. PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/07389001/FT_07389001.html), sección 4.1 Indicaciones terapéuticas; número de registro 07389001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-abatacept-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: se identificaron 73 interacciones en total. Entre las de nivel mayor figuran adalimumab, baricitinib, certolizumab pegol y la vacuna BCG de cepa viva. Hay además interacciones de nivel moderado con otros inmunosupresores y biológicos (por ejemplo anakinra, azatioprina, alemtuzumab, canakinumab y roflumilast) y con varias vacunas vivas. Con las sales de zinc las interacciones son de nivel menor. En general, conviene evitar combinar con otros biológicos inmunosupresores y con vacunas vivas.
@@ -114,6 +129,19 @@ La única evidencia directa es un estudio piloto pequeño, abierto y sin control
 - Un ensayo controlado con placebo en espondilitis anquilosante que justifique la hipótesis frente a los inhibidores de TNF, IL-17 e IL-23
 - Datos del mecanismo de acción y de las advertencias y contraindicaciones del prospecto de AEMPS
 - Evaluación de la seguridad y de las interacciones, sobre todo con otros biológicos y vacunas vivas
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ORENCIA 250 mg POLVO PARA CONCENTRADO PARA SOL. PARA PERFUSION | Sección con fuente añadida | [ORENCIA 250 mg POLVO PARA CONCENTRADO PARA SOL. PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/07389001/FT_07389001.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

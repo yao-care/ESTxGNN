@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB06802
 monitor_inn: "Nepafenac"
 predicted_indications: ["eye disease", "optic papillitis", "hypotrichosis simplex of the scalp", "seborrheic keratosis", "von Hippel anomaly", "congenital hypotrichosis milia", "mcpherson robertson cammarano syndrome", "lagophthalmos", "vulvar inverted follicular keratosis", "vitreous detachment"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Nepafenaco: nueva indicación predicha, Enfermedad ocular (eye disease) (nivel de evidencia L1). En España, autorizaciones de la AEMPS: 8 (comercializadas: 4; autorizadas no comercializadas: 4)"
 ---
 
@@ -116,6 +116,20 @@ Se muestran 5 de 8 autorizaciones con este principio activo en los datos de CIMA
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-nepafenaco-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NEVANAC 1 mg/ml COLIRIO EN SUSPENSION (número de registro 07433001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> NEVANAC 1 mg/ml está indicado en adultos para:
+> - Prevención y tratamiento del dolor y de la inflamación postoperatorios asociados a cirugía de catarata.
+> - Reducción del riesgo de edema macular postoperatorio asociado a la cirugía de catarata en pacientes diabéticos (ver sección 5.1).
+
+Fuente: [NEVANAC 1 mg/ml COLIRIO EN SUSPENSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/07433001/FT_07433001.html), sección 4.1 Indicaciones terapéuticas; número de registro 07433001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-nepafenaco-1 -->
+
 ## Consideraciones de Seguridad
 
 Los datos compilados no incluyen advertencias ni contraindicaciones del prospecto, y no se encontraron interacciones farmacológicas registradas. Consultar el prospecto para la información de seguridad.
@@ -136,6 +150,19 @@ Hay varios ensayos de fase 3 completados, con cientos o miles de participantes, 
 - Completar los datos del mecanismo de acción desde una fuente farmacológica de referencia.
 - Concretar las afecciones oculares específicas que se quieren evaluar, en lugar de la categoría general.
 - Definir precauciones para pacientes con riesgo corneal, como los que tienen enfermedades de la superficie ocular o cirugía reciente.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NEVANAC 1 mg/ml COLIRIO EN SUSPENSION | Sección con fuente añadida | [NEVANAC 1 mg/ml COLIRIO EN SUSPENSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/07433001/FT_07433001.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

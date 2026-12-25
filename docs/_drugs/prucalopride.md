@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 671
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Prucalopride: nueva indicación predicha, Hipoalfalipoproteinemia (nivel de evidencia L5). Indicación original: Trastorno de estreñimiento (estreñimiento crónico)"
 monitor_inn: "Prucalopride"
 predicted_indications: ["hypoalphalipoproteinemia", "homozygous familial hypercholesterolemia", "duodenal ulcer (disease)", "oral candidiasis", "obsolete familial combined hyperlipidemia", "amyloidosis (disease)", "strongyloidiasis", "HIV infectious disease", "primary amyloidosis", "acquired amyloid peripheral neuropathy"]
@@ -92,6 +92,18 @@ Los titulares de las autorizaciones de la tabla son Takeda Pharmaceuticals Inter
 
 <!-- review:end es-lic-20261125-prucalopride-1 -->
 
+<!-- review:begin es-lsmpc-20261225-prucalopride-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RESOLOR 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 09581001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Resolor está indicado para el tratamiento sintomático del estreñimiento crónico en adultos en los cuales los laxantes no proporcionan un alivio adecuado.
+
+Fuente: [RESOLOR 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/09581001/FT_09581001.html), sección 4.1 Indicaciones terapéuticas; número de registro 09581001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-prucalopride-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): colitis ulcerosa, enfermedad inflamatoria intestinal y perforación intestinal.
@@ -121,6 +133,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «Ambas … titular Takeda» → todas; se añade Tarbis Farma | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RESOLOR 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [RESOLOR 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/09581001/FT_09581001.html) |
 
 <!-- review:end log -->
 

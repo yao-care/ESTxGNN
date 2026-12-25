@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00514
 monitor_inn: "Dextromethorphan"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Dextrometorfano: nueva indicación predicha, Enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -92,6 +92,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-dextrometorfano-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NOTUS ANTITUSIVO 10 MG PASTILLAS PARA CHUPAR SABOR MIEL - LIMON (número de registro 77424), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento sintomático la tos improductiva (tos irritativa, tos nerviosa) para adultos y adolescentes a partir de 12 años.
+
+Fuente: [NOTUS ANTITUSIVO 10 MG PASTILLAS PARA CHUPAR SABOR MIEL - LIMON — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77424/FT_77424.html), sección 4.1 Indicaciones terapéuticas; número de registro 77424; ficha técnica actualizada: 2026-11-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dextrometorfano-1 -->
+
 ## Conclusión y Próximos Pasos
 
 **Decisión: Hold**
@@ -104,6 +116,19 @@ La predicción no cuenta con ningún ensayo clínico ni publicación, no hay una
 - Datos detallados del mecanismo de acción (por ejemplo, desde DrugBank)
 - Estudios preclínicos o de mecanismo que evalúen una posible relación con la patología nasal
 - Evaluación de la compatibilidad de vías de administración y de la similitud con la indicación original
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NOTUS ANTITUSIVO 10 MG PASTILLAS PARA CHUPAR SABOR MIEL - LIMON | Sección con fuente añadida | [NOTUS ANTITUSIVO 10 MG PASTILLAS PARA CHUPAR SABOR MIEL - LIMON — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77424/FT_77424.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

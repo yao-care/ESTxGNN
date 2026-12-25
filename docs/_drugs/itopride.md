@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 436
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Itopride"
 predicted_indications: ["small bowel Crohn disease", "venous insufficiency (disease)", "achlorhydria", "hiatus hernia (disease)"]
 description: "Itopride: nueva indicación predicha, Enfermedad de Crohn del intestino delgado (small bowel Crohn disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0; autorizadas no comercializadas: 1)"
@@ -90,6 +90,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-itopride-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PROGIT 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 86657), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de los síntomas digestivos de la dispepsia funcional causada por una motilidad gastrointestinal reducida.
+> El medicamento está destinado a los adultos.
+
+Fuente: [PROGIT 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86657/FT_86657.html), sección 4.1 Indicaciones terapéuticas; número de registro 86657; ficha técnica actualizada: 2026-03-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-itopride-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -107,6 +120,19 @@ La predicción se apoya únicamente en el puntaje del modelo (nivel L5), sin ens
 - Revisión sistemática de la literatura preclínica y clínica sobre procinéticos o agonismo colinérgico en enfermedad inflamatoria intestinal
 - Evaluación de riesgos en pacientes con estenosis u obstrucción intestinal
 - Si se prioriza otra indicación, definir un criterio de valoración clínico claro (p. ej., aclorhidria o hernia de hiato con síntomas de dispepsia o reflujo), ya que parecen más plausibles a nivel sintomático
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PROGIT 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [PROGIT 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86657/FT_86657.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

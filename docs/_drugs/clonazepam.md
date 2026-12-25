@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 198
 evidence_level: L3
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CLONAZEPAM"
 predicted_indications: ["restless legs syndrome", "insomnia (disease)", "trigeminal nerve neoplasm"]
 description: "Clonazepam: nueva indicación predicha, Síndrome de piernas inquietas (restless legs syndrome) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 10 (comercializadas: 8; autorizadas no comercializadas: 2)"
@@ -122,6 +122,21 @@ Las autorizaciones de la tabla son de principio activo único. Entre ellas hay u
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-clonazepam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CLONAZEPAM BIOMED 2 MG COMPRIMIDOS EFG (número de registro 79769), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> La mayoría de las formas clínicas de la epilepsia del lactante y del niño, especialmente:
+> - el pequeño mal típico o atípico,
+> - las crisis tónico-clónicas generalizadas, primarias o secundarias.
+> Clonazepam Biomed está igualmente indicado en las epilepsias del adulto y las crisis focales, así como en el "status" epiléptico en todas sus manifestaciones clínicas.
+
+Fuente: [CLONAZEPAM BIOMED 2 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79769/FT_79769.html), sección 4.1 Indicaciones terapéuticas; número de registro 79769; ficha técnica actualizada: 2026-10-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-clonazepam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el texto del prospecto)**: insuficiencia hepática y enfermedad hepática, enfermedad renal, porfiria, glaucoma de ángulo abierto y de ángulo cerrado, apnea obstructiva del sueño, insuficiencia respiratoria, síndrome de hipoventilación central congénita, y trastornos por abuso o dependencia de sustancias.
@@ -160,6 +175,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Klonopin (clonazepam) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1) |
 | 2026-12-01 | Eliminado: descripción de la tabla anterior y número; «Entre las restantes» → «Entre ellas» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CLONAZEPAM BIOMED 2 MG COMPRIMIDOS EFG | Sección con fuente añadida | [CLONAZEPAM BIOMED 2 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79769/FT_79769.html) |
 
 <!-- review:end log -->
 

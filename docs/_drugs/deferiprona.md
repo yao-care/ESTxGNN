@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB08826
 monitor_inn: "Deferiprone"
 predicted_indications: ["hepatic porphyria", "hepatopulmonary syndrome", "early-onset familial noncirrhotic portal hypertension", "hepatoportal sclerosis", "primitive portal vein thrombosis", "idiopathic copper-associated cirrhosis", "pyruvate kinase deficiency of red cells", "pyropoikilocytosis, hereditary"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Deferiprona: nueva indicación predicha, Porfiria hepática (hepatic porphyria) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
 ---
 
@@ -87,6 +87,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-deferiprona-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FERRIPROX 500 mg COMPRIMIDOS CON CUBIERTA PELICULAR (número de registro 99108001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ferriprox en monoterapia está indicado en el tratamiento de la sobrecarga de hierro en pacientes que presentan talasemia mayor cuando el tratamiento quelante actual está contraindicado o es inadecuado.
+> Ferriprox en combinación con otro quelante (ver sección 4.4) está indicado en pacientes con talasemia mayor cuando el tratamiento en monoterapia con cualquier otro quelante del hierro resulta ineficaz, o cuando la prevención o el tratamiento de las consecuencias potencialmente mortales de la sobrecarga de hierro (principalmente sobrecarga cardíaca) justifica la corrección rápida o intensiva (ver sección 4.2).
+
+Fuente: [FERRIPROX 500 mg COMPRIMIDOS CON CUBIERTA PELICULAR — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/99108001/FT_99108001.html), sección 4.1 Indicaciones terapéuticas; número de registro 99108001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-deferiprona-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -108,12 +121,13 @@ La predicción tiene un puntaje TxGNN alto (0,9920), pero solo cuenta con dos es
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ferriprox (deferiprone) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=946718ff-df43-1baa-74d1-e5bcfbe8ad86) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ferriprox (deferiprone) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=946718ff-df43-1baa-74d1-e5bcfbe8ad86) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FERRIPROX 500 mg COMPRIMIDOS CON CUBIERTA PELICULAR | Sección con fuente añadida | [FERRIPROX 500 mg COMPRIMIDOS CON CUBIERTA PELICULAR — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/99108001/FT_99108001.html) |
 
 <!-- review:end log -->
 

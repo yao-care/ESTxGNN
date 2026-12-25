@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Fluvastatin"
 predicted_indications: ["HIV infectious disease", "cholesterol-ester transfer protein deficiency", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "fibroma of prostate"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fluvastatin: nueva indicación predicha, Infección por VIH (nivel de evidencia L5). Indicación original: Arteriosclerosis, aterosclerosis e hiperlipidemia combinada familiar"
 ---
 
@@ -105,6 +105,19 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-fluvastatin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLUVASTATINA TEVA 20 mg CAPSULAS DURAS EFG (número de registro 69981), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Dislipidemia
+> Tratamiento de adultos con hipercolesterolemia primaria o dislipemia mixta, como tratamiento adjunto a la dieta, cuando la respuesta a la dieta y a otras medidas no farmacológicas (p.ej. ejercicio físico y reducción de peso) no ha sido suficiente.
+
+Fuente: [FLUVASTATINA TEVA 20 mg CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69981/FT_69981.html), sección 4.1 Indicaciones terapéuticas; número de registro 69981; ficha técnica actualizada: 2026-09-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fluvastatin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o enfermedades de precaución registradas en el grafo de conocimiento** (no proceden del texto del prospecto): enfermedad hepática, enfermedad de la vesícula biliar, miopatía, enfermedad muscular, enfermedad del músculo esquelético, parálisis periódica familiar, trastornos hipotensivos, abuso o dependencia de sustancias, rabdomiólisis, fascitis nodular y lesiones.
@@ -135,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Fluvastatin Sodium Er (fluvastatin sodium) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ab4296c-87c2-4c64-b218-d620eef51310) |
 | 2026-11-24 | «hay al menos 20 autorizaciones» → sin cifras (se conserva el número de filas de la tabla) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLUVASTATINA TEVA 20 mg CAPSULAS DURAS EFG | Sección con fuente añadida | [FLUVASTATINA TEVA 20 mg CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69981/FT_69981.html) |
 
 <!-- review:end log -->
 

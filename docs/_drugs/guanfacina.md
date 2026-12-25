@@ -8,7 +8,7 @@ indication_count: 7
 drugbank_id: DB01018
 monitor_inn: "Guanfacine"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "manic bipolar affective disorder", "restless legs syndrome", "Tourette syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Guanfacina: nueva indicación predicha, Síndrome faciodigitogenital (faciodigitogenital syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 11 (comercializadas: 11)"
 ---
 
@@ -93,6 +93,19 @@ Se muestran 10 de 11 autorizaciones con este principio activo en los datos de CI
 
 Los datos compilados muestran 11 autorizaciones vigentes de producto de un solo principio activo, todas en forma de comprimido de liberación prolongada (Intuniv, de Takeda, y Paxneury, de Neuraxpharm, en varias dosis). El texto de indicación aprobada no está registrado en los datos locales.
 
+<!-- review:begin es-lsmpc-20261225-guanfacina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Intuniv 1mg comprimidos de liberacion prolongada (número de registro 1151040002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Intuniv está indicado para el tratamiento del trastorno por déficit de atención e hiperactividad (TDAH) en niños y adolescentes de 6 a 17 años cuando los estimulantes no son adecuados, no se toleran o han mostrado ser ineficaces.
+> Intuniv se debe utilizar como parte de un programa de tratamiento integral del TDAH que generalmente incluye medidas psicológicas, educacionales y sociales.
+
+Fuente: [Intuniv 1mg comprimidos de liberacion prolongada — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151040002/FT_1151040002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1151040002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-guanfacina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -108,6 +121,19 @@ La predicción carece de ensayos clínicos y de literatura, y no hay un vínculo
 - Datos del mecanismo de acción (MOA) y revisión del prospecto en AEMPS (advertencias y contraindicaciones)
 - Revisión de literatura específica sobre guanfacina en el síndrome de Aarskog-Scott y sus manifestaciones conductuales
 - Estudios preclínicos o series de casos que respalden una hipótesis de eficacia antes de plantear un ensayo clínico
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Intuniv 1mg comprimidos de liberacion prolongada | Sección con fuente añadida | [Intuniv 1mg comprimidos de liberacion prolongada — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151040002/FT_1151040002.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

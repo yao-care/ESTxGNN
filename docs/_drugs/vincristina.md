@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00541
 monitor_inn: "Vincristine"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Vincristina: nueva indicación predicha, anomalías vertebrales y disfunción endocrina y de linfocitos T variable (vertebral anomalies and variable endocrine and T-cell dysfunction) (nivel de evidencia L5)."
 ---
 
@@ -84,6 +84,25 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-vincristina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINCRISTINA PFIZER 1 mg/ml SOLUCION INYECTABLE EFG (número de registro 62378), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> El sulfato de vincristina está indicado solo o en combinación con otros fármacos antitumorales para el tratamiento de:
+> - Leucemia aguda.
+> - Linfomas malignos, incluyendo: enfermedad de Hodgkin, linfomas no Hodgkin (tipos linfocítico, de células mixtas, histiocíticos, no diferenciado, nodular y difuso).
+> - Rabdomiosarcoma.
+> - Neuroblastoma.
+> - Tumor de Wilms.
+> - Sarcoma osteogénico.
+> - Micosis fungoides.
+
+Fuente: [VINCRISTINA PFIZER 1 mg/ml SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62378/FT_62378.html), sección 4.1 Indicaciones terapéuticas; número de registro 62378; ficha técnica actualizada: 2025-05-12; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vincristina-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -115,12 +134,13 @@ La predicción se basa solo en el modelo, sin ensayos clínicos ni publicaciones
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: vincristine sulfate prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22e4c8e-dbe1-4d4b-a026-e1812974071c) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: vincristine sulfate prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22e4c8e-dbe1-4d4b-a026-e1812974071c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINCRISTINA PFIZER 1 mg/ml SOLUCION INYECTABLE EFG | Sección con fuente añadida | [VINCRISTINA PFIZER 1 mg/ml SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62378/FT_62378.html) |
 
 <!-- review:end log -->
 

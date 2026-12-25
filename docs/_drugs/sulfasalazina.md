@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB00795
 monitor_inn: "Sulfasalazine"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital hypotrichosis with juvenile macular dystrophy", "osteoarthritis", "WHIM syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Sulfasalazina: nueva indicación predicha, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -81,6 +81,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-sulfasalazina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SALAZOPYRINA 500 MG COMPRIMIDOS (número de registro 39681), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de los episodios agudos y mantenimiento de la remisión de la colitis ulcerosa. Tratamiento de la enfermedad de Crohn activa.
+
+Fuente: [SALAZOPYRINA 500 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/39681/FT_39681.html), sección 4.1 Indicaciones terapéuticas; número de registro 39681; ficha técnica actualizada: 2022-12-16; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sulfasalazina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -96,6 +108,19 @@ La predicción carece de ensayos clínicos, de literatura y de un mecanismo plau
 - Datos del mecanismo de acción (MOA) y un vínculo biológico plausible con la patología de esta enfermedad
 - Estudios preclínicos que respalden la hipótesis
 - Información de seguridad del prospecto de la AEMPS (advertencias y contraindicaciones)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SALAZOPYRINA 500 MG COMPRIMIDOS | Sección con fuente añadida | [SALAZOPYRINA 500 MG COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/39681/FT_39681.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

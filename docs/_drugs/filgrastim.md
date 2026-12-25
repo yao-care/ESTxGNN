@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 336
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "FILGRASTIM"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "hemorrhagic disorder due to a constitutional thrombocytopenia", "bleeding diathesis due to a collagen receptor defect", "C1 inhibitor deficiency", "serpinopathy with toxic serpin polymerization", "fetal and neonatal alloimmune thrombocytopenia", "platelet-type bleeding disorder"]
 description: "Filgrastim: nueva indicación predicha, Trastorno de liberación primaria de las plaquetas (primary release disorder of platelets) (nivel de evidencia L5). Indicación original: No consta en los datos l…"
@@ -108,6 +108,19 @@ Entre las autorizaciones figuran las marcas Zarzio, Nivestim, Accofil, Ratiogras
 
 <!-- review:end es-lic-20261124b-filgrastim-2 -->
 
+<!-- review:begin es-lsmpc-20261225-filgrastim-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NEUPOGEN 30 MU (0,6 mg/ml) SOLUCION INYECTABLE EN JERINGA PRECARGADA (número de registro 64314), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Neupogen está indicado para reducir la duración de la neutropenia y la incidencia de neutropenia febril en pacientes tratados con quimioterapia citotóxica convencional con enfermedades malignas (con la excepción de leucemia mieloide crónica y síndromes mielodisplásicos) y en la reducción de la duración de la neutropenia en los pacientes sometidos a tratamiento mieloablativo seguido de trasplante de médula ósea y que se considere presenten un mayor riesgo de experimentar neutropenia grave prolongada.
+> La eficacia y seguridad de Neupogen es similar en adultos y en niños que están recibiendo quimioterapia citotóxica.
+
+Fuente: [NEUPOGEN 30 MU (0,6 mg/ml) SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64314/FT_64314.html), sección 4.1 Indicaciones terapéuticas; número de registro 64314; ficha técnica actualizada: 2026-08-12; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-filgrastim-1 -->
+
 ## Citotoxicidad
 
 No aplica: filgrastim es un factor de crecimiento hematopoyético, no un fármaco antineoplásico citotóxico.
@@ -144,6 +157,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
 | 2026-11-24 | «20 autorizaciones vigentes» eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | «Las 20 autorizaciones corresponden a» → «Entre las autorizaciones figuran»; también Tevagrastim | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NEUPOGEN 30 MU (0,6 mg/ml) SOLUCION INYECTABLE EN JERINGA PRECARGADA | Sección con fuente añadida | [NEUPOGEN 30 MU (0,6 mg/ml) SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64314/FT_64314.html) |
 
 <!-- review:end log -->
 

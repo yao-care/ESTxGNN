@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "cefditoren"
 predicted_indications: ["rheumatoid arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cefditoren: nueva indicación predicha, Artritis reumatoide (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (el texto de indicación de las…"
 ---
 
@@ -84,6 +84,24 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-cefditoren-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SPECTRACEF 400 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 65973), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> SPECTRACEF está indicado en el tratamiento de las siguientes infecciones producidas por
+> microorganismos sensibles (ver sección 5.1.):
+> • Faringoamigdalitis aguda
+> • Sinusitis maxilar aguda
+> • Exacerbación aguda de bronquitis crónica
+> • Neumonía adquirida en la comunidad, leve a moderada
+> • Infecciones no complicadas de piel y tejidos blandos, tales como celulitis, heridas infectadas,
+
+Fuente: [SPECTRACEF 400 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65973/FT_65973.html), sección 4.1 Indicaciones terapéuticas; número de registro 65973; ficha técnica actualizada: 2026-04-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-cefditoren-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 27 interacciones, todas de nivel moderado (los datos compilados detallan 20). Las principales son:
@@ -104,6 +122,19 @@ La predicción se apoya solo en el puntaje del modelo (nivel L5), sin ensayos cl
 - Completar los datos del mecanismo de acción desde DrugBank.
 - Realizar una revisión de la literatura y de registros de ensayos sobre cefditoreno (o cefalosporinas) en artritis reumatoide.
 - Evaluar estudios preclínicos que justifiquen una hipótesis inmunomoduladora o de microbioma antes de considerar estudios clínicos.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SPECTRACEF 400 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [SPECTRACEF 400 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65973/FT_65973.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

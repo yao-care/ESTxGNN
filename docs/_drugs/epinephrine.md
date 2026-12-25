@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 296
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 monitor_inn: "epinephrine"
 predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respiratory malformation"]
 description: "Epinephrine: nueva indicación predicha, Enfermedad pulmonar obstructiva (obstructive lung disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -135,6 +135,18 @@ Entre las autorizaciones figuran plumas autoinyectables (Anapen, Altellus, Jext 
 
 <!-- review:end es-lic-20261124b-epinephrine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-epinephrine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ANAPEN 0,30 mg/0,3 ml SOLUCION INYECTABLE EN JERINGA PRECARGADA (número de registro 75409), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Indicado para el tratamiento de emergencia de las reacciones alérgicas graves (anafilaxia) causadas por cacahuetes u otros alimentos, medicamentos, mordeduras o picaduras de insectos y a otros alérgenos, así como la provocada por el ejercicio o la anafilaxia idiopática.
+
+Fuente: [ANAPEN 0,30 mg/0,3 ml SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/75409/FT_75409.html), sección 4.1 Indicaciones terapéuticas; número de registro 75409; ficha técnica actualizada: 2026-11-19; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-epinephrine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, enfermedad cardiovascular y cardiopatía, infarto de miocardio, enfermedad coronaria, fibrilación auricular, trastornos de la conducción cardíaca, parada cardíaca súbita, diabetes mellitus y cetoacidosis diabética, hipertiroidismo, glaucoma de ángulo cerrado, insuficiencia hepática y renal, epilepsia, hiperplasia prostática benigna, miastenia gravis, insuficiencia respiratoria, entre otras.
@@ -165,6 +177,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de medicamentos con un solo principio activo)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | «Las 15 autorizaciones restantes» → «Entre las autorizaciones»; Emerade revocada | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ANAPEN 0,30 mg/0,3 ml SOLUCION INYECTABLE EN JERINGA PRECARGADA | Sección con fuente añadida | [ANAPEN 0,30 mg/0,3 ml SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/75409/FT_75409.html) |
 
 <!-- review:end log -->
 

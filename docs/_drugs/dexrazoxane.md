@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 243
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dexrazoxane: nueva indicación predicha, Colangitis esclerosante (nivel de evidencia L5). Indicación original: No disponible en los datos de autorización compilados"
 monitor_inn: "dexrazoxane"
 predicted_indications: ["sclerosing cholangitis", "bronchitis", "paratyphoid fever", "conjunctivitis", "epiglottitis", "peritonitis", "laryngitis", "urinary tract infection (disease)", "pyelonephritis", "cystitis"]
@@ -106,6 +106,18 @@ Las autorizaciones de la tabla son de medicamentos de principio activo único y 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-dexrazoxane-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CARDIOXANE 500 mg POLVO PARA SOLUCION PARA PERFUSION (número de registro 67673), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cardioxane está indicado en adultos para la prevención de la cardiotoxicidad crónica acumulativa causada por el uso de antraciclinas en pacientes con cáncer de mama avanzado y/o metastásico que han recibido tratamiento con una dosis acumulativa previa de 300 mg/m2 de doxorubicina o una dosis acumulativa previa de 540 mg/m2 de epirubicina, cuando se requiera un tratamiento adicional con antraciclinas.
+
+Fuente: [CARDIOXANE 500 mg POLVO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67673/FT_67673.html), sección 4.1 Indicaciones terapéuticas; número de registro 67673; ficha técnica actualizada: 2024-12-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dexrazoxane-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -171,6 +183,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: dexrazoxane prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7c01089-85f5-40aa-b679-f53a425b4d68) |
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «comercializado (Cardioxane y Savene)» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CARDIOXANE 500 mg POLVO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [CARDIOXANE 500 mg POLVO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67673/FT_67673.html) |
 
 <!-- review:end log -->
 

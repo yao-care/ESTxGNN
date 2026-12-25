@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 595
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Oxcarbazepine"
 predicted_indications: ["restless legs syndrome"]
 description: "Oxcarbazepine: nueva indicación predicha, Restless legs syndrome (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 15 (comercializadas: 13)"
@@ -123,6 +123,18 @@ Entre las autorizaciones hay genéricos de Cinfa, Viatris, Towa (Pensa), Tecnime
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-oxcarbazepine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OXCARBAZEPINA PENSA 300 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG (número de registro 77769), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Oxcarbazepina Pensa está indicado para el tratamiento de las crisis epilépticas parciales con o sin generalización secundaria con crisis tónico-clónicas. Oxcarbazepina está indicado para ser utilizado en monoterapia o en terapia combinada en adultos y niños de 6 años o mayores.
+
+Fuente: [OXCARBAZEPINA PENSA 300 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77769/FT_77769.html), sección 4.1 Indicaciones terapéuticas; número de registro 77769; ficha técnica actualizada: 2026-02-19; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-oxcarbazepine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): trastorno de ansiedad, trastorno neurótico, trastorno distímico, insuficiencia renal, síndrome de secreción inadecuada de ADH y síndrome nefrogénico de antidiuresis inapropiada.
@@ -157,6 +169,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «El resto corresponde a» → «Entre las autorizaciones hay»; los de Teva revocados | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Trileptal (oxcarbazepine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c5c86c8-ab7f-4fcf-bc1b-5a0b1fd0691b) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OXCARBAZEPINA PENSA 300 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | Sección con fuente añadida | [OXCARBAZEPINA PENSA 300 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77769/FT_77769.html) |
 
 <!-- review:end log -->
 

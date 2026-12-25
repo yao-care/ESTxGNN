@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 826
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "trifarotene"
 predicted_indications: ["zinc, elevated plasma", "pyogenic arthritis-pyoderma gangrenosum-acne syndrome"]
 description: "Trifarotene: nueva indicación predicha, Zinc plasmático elevado (zinc, elevated plasma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -83,6 +83,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-trifarotene-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AKLIEF 50 MICROGRAMOS/G CREMA (número de registro 85017), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Aklief está indicado para el tratamiento cutáneo de acné vulgar en la cara, en el pechoy/o en la espalda en pacientes mayores de 12 años, en presencia de numerosos comedones, pápulas y pústulas.
+
+Fuente: [AKLIEF 50 MICROGRAMOS/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85017/FT_85017.html), sección 4.1 Indicaciones terapéuticas; número de registro 85017; ficha técnica actualizada: 2026-11-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-trifarotene-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas:** la consulta se completó y devolvió 3 registros, todos de tipo farmacológico (sin nivel de gravedad asignado), correspondientes a la unión del trifaroteno a los receptores del ácido retinoico RAR-α, RAR-β y RAR-γ. No son interacciones medicamentosas clínicas con otros fármacos. Los datos indican que, por su alta inestabilidad metabólica, la exposición sistémica con uso tópico sería limitada.
@@ -106,11 +118,12 @@ La predicción para zinc plasmático elevado se basa únicamente en el modelo (L
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Aklief (trifarotene) prescribing information, Galderma Laboratories, L.P.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=62d910db-85a6-4696-b69b-4bd2f3080cfc) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AKLIEF 50 MICROGRAMOS/G CREMA | Sección con fuente añadida | [AKLIEF 50 MICROGRAMOS/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85017/FT_85017.html) |
 
 <!-- review:end log -->
 

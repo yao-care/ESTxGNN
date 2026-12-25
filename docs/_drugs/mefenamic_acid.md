@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 500
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "mefenamic acid"
 predicted_indications: ["headache disorder", "trigeminal autonomic cephalalgia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "migraine disorder", "migraine with brainstem aura"]
 description: "Mefenamic Acid: nueva indicación predicha, Trastorno de cefalea (headache disorder) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -99,6 +99,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-mefenamic_acid-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COSLAN 250 MG CAPSULAS DURAS (número de registro 39520), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> El ácido mefenámico tiene acción analgésica, anti-inflamatoria y antipirética, por lo que Coslan está indicado en el tratamiento de procesos dolorosos agudos de intensidad leve a moderada así como manifestaciones inflamatorias y estados febriles de cualquier etiología. Dismenorrea y menorragia. Tratamiento sintomático de la artritis reumatoide.
+
+Fuente: [COSLAN 250 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/39520/FT_39520.html), sección 4.1 Indicaciones terapéuticas; número de registro 39520; ficha técnica actualizada: 2024-11-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-mefenamic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según relaciones fármaco-enfermedad recopiladas para este informe, no texto del prospecto)**: hipertensión, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, úlcera péptica activa, trastornos de la coagulación sanguínea, infarto de miocardio, trombosis coronaria, hemoglobinopatías y enfermedad cardiovascular en general.
@@ -135,6 +147,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: mefenamic acid prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d15733a9-d5fd-4d5f-86ce-e7ed8c706c7f) |
 | 2026-12-01 | «se comercializa en cápsulas» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «analgésico comercializado» → ya se utiliza como analgésico | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COSLAN 250 MG CAPSULAS DURAS | Sección con fuente añadida | [COSLAN 250 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/39520/FT_39520.html) |
 
 <!-- review:end log -->
 

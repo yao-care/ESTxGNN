@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Amiodarone"
 predicted_indications: ["catecholaminergic polymorphic ventricular tachycardia", "incessant infant ventricular tachycardia", "obsolete bundle branch block", "rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "heparin cofactor 2 deficiency", "trichotillomania", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "gout"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amiodarone: nueva indicación predicha, Taquicardia ventricular polimórfica catecolaminérgica (catecholaminergic polymorphic ventricular tachycardia) (nivel de evidencia L5)."
 ---
 
@@ -104,6 +104,21 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-amiodarone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRANGOREX 150 mg / 3 ml SOLUCION INYECTABLE (número de registro 54723), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de las arritmias graves citadas a continuación, cuando no respondan a otros antiarrítmicos o cuando los fármacos alternativos no se toleren:
+> - Taquiarritmias asociadas con el síndrome de Wolff-Parkinson-White.
+> - Prevención de la recidiva de la fibrilación y "flutter" auricular.
+> - Todos los tipos de taquiarritmias de naturaleza paroxística incluyendo: taquicardias supraventricular, nodal y ventricular, fibrilación ventricular.
+
+Fuente: [TRANGOREX 150 mg / 3 ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/54723/FT_54723.html), sección 4.1 Indicaciones terapéuticas; número de registro 54723; ficha técnica actualizada: 2024-11-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-amiodarone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas / farmacología**: en los datos compilados figuran interacciones farmacológicas con el receptor muscarínico M5, el canal de potasio Kv1.7 y el canal de sodio Nav1.5.
@@ -133,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3) |
 | 2026-12-01 | «4; 3 vigentes, 1 cancelada» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRANGOREX 150 mg / 3 ml SOLUCION INYECTABLE | Sección con fuente añadida | [TRANGOREX 150 mg / 3 ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/54723/FT_54723.html) |
 
 <!-- review:end log -->
 

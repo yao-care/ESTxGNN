@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "CALCIFEDIOL"
 predicted_indications: ["renal tubular acidosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Calcifediol: nueva indicación predicha, Renal tubular acidosis (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 5; autorizadas no comercializadas: 6)"
 ---
 
@@ -91,6 +91,19 @@ Se muestran 10 de 12 autorizaciones con este principio activo en los datos de CI
 
 Calcifediol está comercializado en España, con 12 autorizaciones registradas de productos de un solo principio activo (cápsulas blandas, cápsulas blandas de liberación prolongada, gotas orales y solución oral). Entre las marcas figuran Hidroferol, Vitode Semanal, Rayaldee y varios genéricos EFG de Normon y Faes Farma.
 
+<!-- review:begin es-lsmpc-20261225-calcifediol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HIDROFEROL 0,266 MG CAPSULAS BLANDAS (número de registro 80095), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de la deficiencia de vitamina D (niveles de 25(OH)D &lt; 25 nmol/l) en adultos.
+> Prevención de la deficiencia de vitamina D en adultos con riesgos identificados, tales como pacientes con síndrome de malabsorción, enfermedad renal crónica-enfermedad mineral ósea (ERC-EMO) u otros riesgos identificados.
+
+Fuente: [HIDROFEROL 0,266 MG CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80095/FT_80095.html), sección 4.1 Indicaciones terapéuticas; número de registro 80095; ficha técnica actualizada: 2025-06-23; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-calcifediol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (57 registradas; se destacan las de nivel mayor):
@@ -117,11 +130,12 @@ La predicción tiene un puntaje alto, pero carece de ensayos clínicos y de lite
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Rayaldee (calcifediol) prescribing information, OPKO Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a95effd-32a5-46b6-a30e-7f4f9bf8cc77) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HIDROFEROL 0,266 MG CAPSULAS BLANDAS | Sección con fuente añadida | [HIDROFEROL 0,266 MG CAPSULAS BLANDAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80095/FT_80095.html) |
 
 <!-- review:end log -->
 

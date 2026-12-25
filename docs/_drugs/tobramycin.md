@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 800
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Tobramycin"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "epidemic keratoconjunctivitis"]
 description: "Tobramycin: nueva indicación predicha, Queratitis por exposición (exposure keratitis) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 18 (comercializadas: 10)"
@@ -106,6 +106,19 @@ Se muestran 10 de 18 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-tobramycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TOBRAMICINA ALTAN 300 MG/5 ML SOLUCION PARA INHALACION POR NEBULIZADOR (número de registro 84187), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> 4.1 Indicaciones terapéuticas
+> Tobramicina está indicado en pacientes de 6 años de edad o mayores, con fibrosis quística (FQ) para tratamiento de larga duración de las infecciones pulmonares crónicas debidas a Pseudomonas aeruginosa.
+
+Fuente: [TOBRAMICINA ALTAN 300 MG/5 ML SOLUCION PARA INHALACION POR NEBULIZADOR — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84187/FT_84187.html), sección 4.1 Indicaciones terapéuticas; número de registro 84187; ficha técnica actualizada: 2026-10-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tobramycin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no del prospecto)**: enfermedad renal, miastenia gravis y otras enfermedades de la unión neuromuscular, enfermedad de Parkinson, glaucoma y glaucoma de ángulo abierto, hipertensión ocular, queratitis por herpes simple, infecciones oculares fúngicas y virales, diabetes mellitus, colitis por *Clostridium difficile*, entre otras.
@@ -139,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 18 autorizaciones vigentes (todas de principio activo único), con formas oftálmicas, inyectables, de perfusión y de inhalación" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TOBRAMICINA ALTAN 300 MG/5 ML SOLUCION PARA INHALACION POR NEBULIZADOR | Sección con fuente añadida | [TOBRAMICINA ALTAN 300 MG/5 ML SOLUCION PARA INHALACION POR NEBULIZADOR — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/84187/FT_84187.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 575
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Norfloxacin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "punctate epithelial keratoconjunctivitis", "premalignant hematological system disease", "diffuse scleroderma", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague"]
 description: "Norfloxacin: nueva indicación predicha, Síndrome de hiperviscosidad policlonal (polyclonal hyperviscosity syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4)"
@@ -97,6 +97,24 @@ Entre las autorizaciones figura también Chibroxin 3 mg/ml colirio en solución 
 
 <!-- review:end es-lic-20261105-norfloxacin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-norfloxacin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NORFLOXACINO SANDOZ 400 mg COMPRIMIDOS EFG (número de registro 62622), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Norfloxacino está indicado para el tratamiento de las siguientes infecciones causadas por bacterias aerobias sensibles al norfloxacino (ver secciones 4.2 y 5.1):
+> - cistitis aguda no complicada, en esta indicación norfloxacino solo se debe utilizar cuando no se considere apropiado el uso de otros antibacterianos recomendados de forma habitual para el tratamiento de estas infecciones,
+> - prostatitis bacteriana,
+> - orquiepididimitis, casos causados por Neisseria gonorrhoeae sensible,
+> - uretritis incluidos casos causados por Neisseria gonorrhoeae sensible,
+> - infecciones del tracto urinario complicadas (excepto pielonefritis complicada),
+> - cistitis aguda complicada.
+
+Fuente: [NORFLOXACINO SANDOZ 400 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62622/FT_62622.html), sección 4.1 Indicaciones terapéuticas; número de registro 62622; ficha técnica actualizada: 2025-06-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-norfloxacin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): síndrome de QT largo (incluido el familiar), torsades de pointes, insuficiencia hepática, enfermedad hepática y cirrosis, enfermedad renal, epilepsia, trastornos psiquiátricos (ansiedad, psicosis, esquizoafectivo, trastorno distímico, entre otros), trombocitopenia, anemia, diabetes mellitus y cetoacidosis diabética, déficit de potasio, neuropatía periférica, tendinitis y otras afecciones tendinosas, y rabdomiólisis.
@@ -125,6 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Nota: se muestran 5 de las 9 autorizaciones vigentes (todas de principio activo único)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL9 (norfloxacin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL9) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NORFLOXACINO SANDOZ 400 mg COMPRIMIDOS EFG | Sección con fuente añadida | [NORFLOXACINO SANDOZ 400 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62622/FT_62622.html) |
 
 <!-- review:end log -->
 

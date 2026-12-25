@@ -8,7 +8,7 @@ indication_count: 7
 drugbank_id: DB01130
 monitor_inn: "Prednicarbate"
 predicted_indications: ["vulvar inverted follicular keratosis", "lichen planus pigmentosus", "hypertrophic lichen planus", "annular atrophic lichen planus", "lichen planus pemphigoides", "2-hydroxyethyl methacrylate sensitization", "primary cutaneous B-cell lymphoma"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Prednicarbato: nueva indicación predicha, Queratosis folicular invertida vulvar (vulvar inverted follicular keratosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 8 (comercializadas: 6)"
 ---
 
@@ -89,6 +89,18 @@ Se muestran 5 de 8 autorizaciones con este principio activo en los datos de CIMA
 
 Se muestran 5 de las 8 autorizaciones; 6 están vigentes y 2 canceladas.
 
+<!-- review:begin es-lsmpc-20261225-prednicarbato-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PEITEL 2,5 MG/G CREMA (número de registro 60372), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Peitel está indicado para el tratamiento sintomático de afecciones cutáneas inflamatorias que responden al tratamiento tópico con corticosteriodes, como la dermatitis atópica y la psoriasis (excluyendo la psoriasis en placas extensas).
+
+Fuente: [PEITEL 2,5 MG/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60372/FT_60372.html), sección 4.1 Indicaciones terapéuticas; número de registro 60372; ficha técnica actualizada: 2024-11-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-prednicarbato-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -110,12 +122,13 @@ La predicción se apoya solo en el modelo y en razonamiento de clase farmacológ
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200386 (prednicarbate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200386) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200386 (prednicarbate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200386) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PEITEL 2,5 MG/G CREMA | Sección con fuente añadida | [PEITEL 2,5 MG/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60372/FT_60372.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 689
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "REGORAFENIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "clear cell renal carcinoma", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "renal cell carcinoma associated with neuroblastoma", "unclassified renal cell carcinoma", "childhood kidney cell carcinoma", "vulva sarcoma"]
 description: "Regorafenib: nueva indicación predicha, Liposarcoma (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -99,6 +99,21 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-regorafenib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de STIVARGA 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 113858002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Stivarga está indicado como monoterapia para el tratamiento de pacientes adultos con:
+> - cáncer colorrectal (CCR) metastásico que han sido previamente tratados con las terapias disponibles o no se les considera candidatos adecuados a dichas terapias. Esto incluye quimioterapia basada en fluoropirimidinas, terapia anti-VEGF y terapia anti-EGFR (ver sección 5.1).
+> - tumores del estroma gastrointestinal (gastrointestinal stromal tumors, GIST) irresecables o metastásicos que progresaron durante el tratamiento previo con imatinib y sunitinib o son intolerantes al mismo.
+> - carcinoma hepatocelular (CHC) que hayan sido previamente tratados con sorafenib.
+
+Fuente: [STIVARGA 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113858002/FT_113858002.html), sección 4.1 Indicaciones terapéuticas; número de registro 113858002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-regorafenib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -134,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «una autorización vigente» → consta en CIMA (STIVARGA) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de STIVARGA 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [STIVARGA 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113858002/FT_113858002.html) |
 
 <!-- review:end log -->
 

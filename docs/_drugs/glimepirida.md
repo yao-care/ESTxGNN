@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00222
 monitor_inn: "Glimepiride"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Glimepirida: nueva indicación predicha, Síndrome de la extremidad rígida focal (focal stiff limb syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -94,6 +94,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-glimepirida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GLIMEPIRIDA SANDOZ 4 mg COMPRIMIDOS EFG (número de registro 67058), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Glimepirida está indicado en el tratamiento de la diabetes mellitus tipo 2, cuando la dieta, el ejercicio físico y la reducción de peso por si solos no son adecuados.
+
+Fuente: [GLIMEPIRIDA SANDOZ 4 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67058/FT_67058.html), sección 4.1 Indicaciones terapéuticas; número de registro 67058; ficha técnica actualizada: 2025-09-18; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-glimepirida-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -110,6 +122,19 @@ No existe ningún ensayo clínico ni publicación que estudie glimepirida en el 
 - Advertencias y contraindicaciones extraídas del prospecto de la AEMPS
 - Estudios preclínicos o series de casos que examinen un posible efecto en trastornos del espectro de la persona rígida
 - Evaluación de si la asociación del modelo refleja solo la comorbilidad con diabetes autoinmune
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GLIMEPIRIDA SANDOZ 4 mg COMPRIMIDOS EFG | Sección con fuente añadida | [GLIMEPIRIDA SANDOZ 4 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67058/FT_67058.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

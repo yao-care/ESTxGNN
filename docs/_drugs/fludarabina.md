@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB01073
 monitor_inn: "Fludarabine"
 predicted_indications: ["plasma cell myeloma", "hyperthyroidism", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "indolent plasma cell myeloma", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "brain small vessel disease 1 with or without ocular anomalies", "myelodysplastic syndrome", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "diabetic nephropathy"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Fludarabina: nueva indicación predicha, Mieloma de células plasmáticas (plasma cell myeloma) (nivel de evidencia L3). En España, autorizaciones de la AEMPS: 5 (comercializadas: 3)"
 ---
 
@@ -115,6 +115,19 @@ Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA 
 
 La fludarabina está **comercializada** en España. Hay autorizaciones vigentes de medicamentos con fludarabina como único principio activo, en concentrado para solución inyectable y para perfusión y en comprimidos recubiertos. El detalle de cada autorización lo incorpora el programa del sitio a partir de los registros locales.
 
+<!-- review:begin es-lsmpc-20261225-fludarabina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLUDARABINA TEVA 25 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION O INYECCION EFG (número de registro 69052), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de leucemia linfocítica crónica de células B (LLC) en pacientes adultos con suficiente reserva medular.
+> El tratamiento en primera línea con fludarabina debe instaurarse sólo en pacientes adultos con enfermedad avanzada, estadios de Rai III/IV (estadio de Binet C), o en estadios de Rai I/II (estadío de Binet A/B) si el paciente presenta síntomas relacionados con la enfermedad o evidencia de enfermedad progresiva.
+
+Fuente: [FLUDARABINA TEVA 25 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION O INYECCION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69052/FT_69052.html), sección 4.1 Indicaciones terapéuticas; número de registro 69052; ficha técnica actualizada: 2026-09-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fludarabina-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -155,12 +168,13 @@ Hay un volumen considerable de ensayos y cohortes en mieloma en los que la fluda
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLUDARABINA TEVA 25 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION O INYECCION EFG | Sección con fuente añadida | [FLUDARABINA TEVA 25 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION O INYECCION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/69052/FT_69052.html) |
 
 <!-- review:end log -->
 

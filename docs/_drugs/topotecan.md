@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 806
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "topotecan"
 predicted_indications: ["female breast carcinoma", "adult germ cell tumor"]
 description: "Topotecan: nueva indicación predicha, Carcinoma de mama femenino (female breast carcinoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 3; autorizadas no comercializadas: 2)"
@@ -113,6 +113,20 @@ Las otras corresponden a Topotecan Farmalider (1 mg y 4 mg), Topotecan Hospira 4
 
 <!-- review:end es-lic-20261105-topotecan-1 -->
 
+<!-- review:begin es-lsmpc-20261225-topotecan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TOPOTECAN ACCORD 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 76570), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Topotecán en monoterapia está indicado para el tratamiento de:
+> • pacientes con carcinoma de ovario metastásico después del fracaso del tratamiento de primera línea o posterior.
+> • pacientes con carcinoma microcítico de pulmón \[CPMC\] recidivante para los que el re-tratamiento con la pauta terapéutica de primera línea no se considera apropiado (ver sección 5.1).
+
+Fuente: [TOPOTECAN ACCORD 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/76570/FT_76570.html), sección 4.1 Indicaciones terapéuticas; número de registro 76570; ficha técnica actualizada: 2025-11-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-topotecan-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -157,6 +171,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 9 autorizaciones vigentes en total (todas de monofármaco); la tabla muestra las 5 principales" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Hycamtin (topotecan) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b23b46f5-c276-47f5-8bbd-940680b3f579) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TOPOTECAN ACCORD 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [TOPOTECAN ACCORD 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/76570/FT_76570.html) |
 
 <!-- review:end log -->
 

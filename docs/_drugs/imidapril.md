@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 407
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "IMIDAPRIL"
 predicted_indications: ["pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "Braddock syndrome"]
 description: "Imidapril: nueva indicación predicha, Pulmonary hypertension owing to lung disease and/or hypoxia (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 9)"
@@ -105,6 +105,18 @@ Entre las autorizaciones hay genéricos (EFG) de Neuraxpharm (Qualigen y Asibila
 
 <!-- review:end es-lic-20261105-imidapril-1 -->
 
+<!-- review:begin es-lsmpc-20261225-imidapril-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HIPERTENE 20 mg COMPRIMIDOS (número de registro 63427), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertene está indicado para el tratamiento de la hipertensión esencial en adultos.
+
+Fuente: [HIPERTENE 20 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63427/FT_63427.html), sección 4.1 Indicaciones terapéuticas; número de registro 63427; ficha técnica actualizada: 2026-07-06; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-imidapril-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: la consulta se completó y devolvió un único registro, relativo a la diana farmacológica de imidapril (la enzima convertidora de angiotensina, ACE), sin nivel de gravedad asignado. No se identificaron interacciones con otros fármacos.
@@ -136,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «El resto corresponde a» → «Entre las autorizaciones hay»; Asibilan revocada | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de HIPERTENE 20 mg COMPRIMIDOS | Sección con fuente añadida | [HIPERTENE 20 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63427/FT_63427.html) |
 
 <!-- review:end log -->
 

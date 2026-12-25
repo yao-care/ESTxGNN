@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "acarbose"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acarbose: nueva indicación predicha, Síndrome de la extremidad rígida focal (focal stiff limb syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 4; autorizadas no comercializadas: 4)"
 ---
 
@@ -83,6 +83,18 @@ Se muestran 10 de 12 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-acarbose-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACARBOSA TECNIGEN 100 mg COMPRIMIDOS (número de registro 70452), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Diabetes del adulto en la que el tratamiento dietético resulta insuficiente o como coadyuvante al tratamiento con sulfonilureas, metformina o insulina.
+
+Fuente: [ACARBOSA TECNIGEN 100 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70452/FT_70452.html), sección 4.1 Indicaciones terapéuticas; número de registro 70452; ficha técnica actualizada: 2024-03-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-acarbose-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 371 interacciones en la consulta realizada. Entre las de nivel moderado figuran acetazolamida, salbutamol, aloe vera (hoja), alpelisib, amprenavir, aripiprazol, asenapina, atazanavir, bedaquilina, bendroflumetiazida, benzfetamina y betametasona. Entre las de nivel menor figuran albiglutida, alclometasona (tópica), ácido lipoico, amcinonida y anisindiona.
@@ -100,6 +112,19 @@ No hay ensayos clínicos ni literatura sobre acarbosa en el síndrome de la extr
 - Datos detallados del mecanismo de acción y una hipótesis mecanística concreta frente a la patología neuroinmune
 - Estudios preclínicos o clínicos que evalúen directamente esta enfermedad
 - Revisión del prospecto para completar la información de advertencias y contraindicaciones
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ACARBOSA TECNIGEN 100 mg COMPRIMIDOS | Sección con fuente añadida | [ACARBOSA TECNIGEN 100 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70452/FT_70452.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

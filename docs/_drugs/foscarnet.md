@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 358
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "FOSCARNET"
 predicted_indications: ["autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies", "rheumatoid arthritis", "diabetic nephropathy"]
 description: "Foscarnet: nueva indicación predicha, Síndrome de hematuria familiar autosómico dominante con tortuosidad arteriolar retiniana y contracturas (autosomal domi… (nivel de evidencia L5). Indicación orig…"
@@ -85,6 +85,19 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-foscarnet-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOSCARNET KABI 24 MG/ML SOLUCION PARA PERFUSION EFG (número de registro 85153), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento de las infecciones por citomegalovirus (CMV) en receptores de trasplante de células madre hematopoyéticas (HSCT), para los que no se puede considerar el uso de ganciclovir.
+> - Tratamiento de inducción y mantenimiento en la retinitis por citomegalovirus (CMV) en pacientes con infección por SIDA.
+
+Fuente: [FOSCARNET KABI 24 MG/ML SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85153/FT_85153.html), sección 4.1 Indicaciones terapéuticas; número de registro 85153; ficha técnica actualizada: 2026-11-11; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-foscarnet-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proceden del prospecto):** síndrome de QT largo (incluida la forma familiar), torsades de pointes, epilepsia, enfermedad renal, déficit de potasio, neutropenia y agranulocitosis (incluidas formas congénitas), hipercalcemia, nefrocalcinosis, trastornos del metabolismo del fósforo (hiperfosfatemia e hipofosfatemia) y anemia.
@@ -108,11 +121,12 @@ La predicción se basa únicamente en el modelo (nivel L5), sin ensayos ni liter
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Foscavir (foscarnet sodium) prescribing information, Clinigen Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=90e3da4e-3b1f-428b-99ca-e4bed1c80028) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOSCARNET KABI 24 MG/ML SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [FOSCARNET KABI 24 MG/ML SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85153/FT_85153.html) |
 
 <!-- review:end log -->
 

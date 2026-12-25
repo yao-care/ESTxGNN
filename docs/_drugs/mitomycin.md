@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 535
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "mitomycin"
 predicted_indications: ["solid pseudopapillary carcinoma of pancreas", "osteoclastic giant cell tumor of pancreas", "pancreatic carcinoma with mixed differentiation", "mixed ductal-endocrine carcinoma of pancreas", "undifferentiated pancreatic carcinoma", "pancreatic intraductal papillary-mucinous neoplasm", "pancreatic acinar cell cystadenocarcinoma"]
 description: "Mitomycin: nueva indicación predicha, Carcinoma pseudopapilar sólido de páncreas (solid pseudopapillary carcinoma of pancreas) (nivel de evidencia L5)."
@@ -99,6 +99,21 @@ Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-mitomycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MITOMICINA ACCORD 20 MG POLVO PARA SOLUCION INTRAVESICAL Y PARA SOLUCION INYECTABLE (número de registro 80513), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Mitomicina se utiliza en el tratamiento paliativo de neoplasias malignas.
+> Mitomicina se administra por vía intravenosa en monoquimioterapia o en poliquimioterapia citostática en adultos con:
+> - Carcinoma gástrico metastásico avanzado
+> - Cáncer de mama metastásico y/o avanzado
+
+Fuente: [MITOMICINA ACCORD 20 MG POLVO PARA SOLUCION INTRAVESICAL Y PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80513/FT_80513.html), sección 4.1 Indicaciones terapéuticas; número de registro 80513; ficha técnica actualizada: 2026-03-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-mitomycin-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -143,6 +158,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Mutamycin (mitomycin) prescribing information, Accord BioPharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbf0f6ba-3a53-4791-9a85-5c6b271eeb8e) |
 | 2026-12-01 | «comercializada; 2 vigentes y 3 canceladas» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MITOMICINA ACCORD 20 MG POLVO PARA SOLUCION INTRAVESICAL Y PARA SOLUCION INYECTABLE | Sección con fuente añadida | [MITOMICINA ACCORD 20 MG POLVO PARA SOLUCION INTRAVESICAL Y PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80513/FT_80513.html) |
 
 <!-- review:end log -->
 

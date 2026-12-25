@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 380
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "glucagon"
 predicted_indications: ["irritable bowel syndrome"]
 description: "Glucagon: nueva indicación predicha, Síndrome del intestino irritable (irritable bowel syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -103,6 +103,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-glucagon-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GLUCAGEN HYPOKIT 1 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE (número de registro 59327), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Indicación terapéutica
+> GlucaGen está indicado para el tratamiento de las reacciones hipoglucémicas graves, que pueden presentarse en el tratamiento de niños y adultos con diabetes mellitus que reciben insulina.
+
+Fuente: [GLUCAGEN HYPOKIT 1 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59327/FT_59327.html), sección 4.1 Indicaciones terapéuticas; número de registro 59327; ficha técnica actualizada: 2022-12-13; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-glucagon-1 -->
+
 ## Consideraciones de Seguridad
 
 **Interacciones Farmacológicas:** se identificaron 25 interacciones, todas de nivel menor entre las mostradas. Incluyen la warfarina y numerosos betabloqueantes (acebutolol, atenolol, betaxolol, bisoprolol, carvedilol, labetalol, metoprolol, nadolol, pindolol, propranolol, sotalol, timolol, esmolol y carteolol, entre otros, incluidas formulaciones oftálmicas).
@@ -132,6 +145,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
 | 2026-12-01 | «comercializada en inyectable y polvo nasal» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GLUCAGEN HYPOKIT 1 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE | Sección con fuente añadida | [GLUCAGEN HYPOKIT 1 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59327/FT_59327.html) |
 
 <!-- review:end log -->
 

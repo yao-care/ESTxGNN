@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00810
 monitor_inn: "Biperiden"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration", "transaldolase deficiency", "fructose-1,6-bisphosphatase deficiency", "progressive supranuclear palsy-corticobasal syndrome", "paralysis agitans, juvenile, of Hunt", "Lewy body dementia", "attention deficit-hyperactivity disorder", "X-linked intellectual disability-ataxia-apraxia syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Biperideno: nueva indicación predicha, Encefalitis subaguda de Rasmussen (Rasmussen subacute encephalitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)"
 ---
 
@@ -87,6 +87,20 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 Las tres autorizaciones son de monofármaco y están vigentes.
 
+<!-- review:begin es-lsmpc-20261225-biperideno-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AKINETON 5MG/ML SOLUCIÓN INYECTABLE (número de registro 28994), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> ?
+> - Síndromes Parkinsonianos, especialmente con sintomatología de rigidez muscular y temblor;
+> - Sintomatología extrapiramidal, como distonía aguda, acatisia y síndrome parkinsoniano, provocada por neurolépticos y fármacos de acción similar.
+
+Fuente: [AKINETON 5MG/ML SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/28994/FT_28994.html), sección 4.1 Indicaciones terapéuticas; número de registro 28994; ficha técnica actualizada: 2019-07-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-biperideno-1 -->
+
 ## Conclusión y Próximos Pasos
 
 **Decisión: Hold**
@@ -104,12 +118,13 @@ No existe ningún ensayo clínico ni publicación que estudie biperideno en la e
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AKINETON 5MG/ML SOLUCIÓN INYECTABLE | Sección con fuente añadida | [AKINETON 5MG/ML SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/28994/FT_28994.html) |
 
 <!-- review:end log -->
 

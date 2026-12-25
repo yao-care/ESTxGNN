@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "almotriptan"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Almotriptan: nueva indicación predicha, Atrofodermia vermiculada (atrophoderma vermiculata) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -88,6 +88,18 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 La lista muestra solo las cinco primeras autorizaciones; existen más productos con licencia vigente.
 
+<!-- review:begin es-lsmpc-20261225-almotriptan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALMOTRIPTAN VIR 12,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 78763), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento agudo de la fase de cefalea de las crisis de migraña con o sin aura.
+
+Fuente: [ALMOTRIPTAN VIR 12,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78763/FT_78763.html), sección 4.1 Indicaciones terapéuticas; número de registro 78763; ficha técnica actualizada: 2026-10-08; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-almotriptan-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 56 interacciones en total. Las de nivel mayor incluyen dexfenfluramina, dolasetrón, fenfluramina, granisetrón, lorcaserina, ondansetrón, palonosetrón y sibutramina. Las de nivel moderado incluyen aprepitant, claritromicina y morfina.
@@ -112,11 +124,12 @@ La predicción carece de ensayos clínicos, de literatura y de un vínculo mecan
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: almotriptan prescribing information, Ajanta Pharma USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa380c4-c885-4743-85bf-88819ae68645) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALMOTRIPTAN VIR 12,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [ALMOTRIPTAN VIR 12,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78763/FT_78763.html) |
 
 <!-- review:end log -->
 

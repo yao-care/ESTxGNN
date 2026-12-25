@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00575
 monitor_inn: "Clonidine"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "Tourette syndrome", "obesity disorder", "hypervitaminosis", "proximal 16p11.2 microdeletion syndrome", "migraine disorder", "manic bipolar affective disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Clonidina: nueva indicación predicha, Síndrome faciodigitogenital (faciodigitogenital syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -75,6 +75,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-clonidina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CATAPRESAN 0,150 mg COMPRIMIDOS (número de registro 50669), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertensión arterial en todas sus formas.
+
+Fuente: [CATAPRESAN 0,150 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/50669/FT_50669.html), sección 4.1 Indicaciones terapéuticas; número de registro 50669; ficha técnica actualizada: 2023-05-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-clonidina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -91,6 +103,19 @@ La predicción para el síndrome faciodigitogenital no cuenta con ensayos clíni
 - Revisión de literatura básica o preclínica que respalde un vínculo biológico.
 - Información de seguridad completa del prospecto de la AEMPS (advertencias y contraindicaciones), pendiente de obtener.
 - Evaluación de compatibilidad de vía de administración y de la población diana.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CATAPRESAN 0,150 mg COMPRIMIDOS | Sección con fuente añadida | [CATAPRESAN 0,150 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/50669/FT_50669.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

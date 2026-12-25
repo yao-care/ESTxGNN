@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 483
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LORAZEPAM"
 predicted_indications: ["trigeminal nerve neoplasm"]
 description: "Lorazepam: nueva indicación predicha, Neoplasia del nervio trigémino (trigeminal nerve neoplasm) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -96,6 +96,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-lorazepam-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LORAZEPAM MACURE 4 MG/ML SOLUCIÓN INYECTABLE EFG (número de registro 88360), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento está indicado en adultos y adolescentes mayores de 12 años:
+> - Como premedicación, antes de intervenciones quirúrgicas o antes de procedimientos diagnósticos.
+> - Para el tratamiento sintomático de la ansiedad y tensión patológica en pacientes que, por algún motivo, no pueden tomar medicación oral.
+
+Fuente: [LORAZEPAM MACURE 4 MG/ML SOLUCIÓN INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88360/FT_88360.html), sección 4.1 Indicaciones terapéuticas; número de registro 88360; ficha técnica actualizada: 2026-12-09; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lorazepam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): insuficiencia hepática, enfermedad hepática, encefalopatía hepática y coma hepático; enfermedad renal; porfiria; glaucoma de ángulo abierto y de ángulo cerrado; síndrome de apnea del sueño, síndrome de hipoventilación central congénita e insuficiencia respiratoria; trastornos relacionados con sustancias y abuso/dependencia de sustancias; enfermedad de la vesícula biliar.
@@ -124,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de principio activo único):" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Loreev Xr (lorazepam) prescribing information, Almatica Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=227734c1-bf01-9607-73ea-5a1f38a89bd9) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LORAZEPAM MACURE 4 MG/ML SOLUCIÓN INYECTABLE EFG | Sección con fuente añadida | [LORAZEPAM MACURE 4 MG/ML SOLUCIÓN INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88360/FT_88360.html) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB09083
 monitor_inn: "Ivabradine"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ivabradina: nueva indicación predicha, hipertricosis (hypertrichosis (disease)) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -86,6 +86,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ivabradina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IVABRADINA PENSA 7,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 82127), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento sintomático de la angina de pecho crónica estable
+> Ivabradina está indicada en el tratamiento sintomático de la angina de pecho estable crónica en
+> adultos con enfermedad coronaria con ritmo sinusal normal y frecuencia cardíaca ≥ 70 lpm.
+
+Fuente: [IVABRADINA PENSA 7,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82127/FT_82127.html), sección 4.1 Indicaciones terapéuticas; número de registro 82127; ficha técnica actualizada: 2022-12-31; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ivabradina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -102,6 +116,19 @@ La predicción no cuenta con ensayos clínicos ni literatura, carece de un vínc
 - Revisión de las advertencias y contraindicaciones del prospecto de AEMPS
 - Estudios o series de casos que evalúen directamente la hipertricosis (hypertrichosis (disease)) con ivabradina
 - Evaluación de si la señal corresponde a un efecto adverso y no a un beneficio terapéutico
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IVABRADINA PENSA 7,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [IVABRADINA PENSA 7,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82127/FT_82127.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

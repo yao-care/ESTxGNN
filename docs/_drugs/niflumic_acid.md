@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 564
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Niflumic Acid: nueva indicación predicha, Enfermedad de Raynaud (nivel de evidencia L5). Indicación original: No disponible en la autorización de AEMPS (referencia externa: artrit…"
 monitor_inn: "niflumic acid"
 predicted_indications: ["Raynaud disease", "Prinzmetal angina", "headache disorder", "trigeminal autonomic cephalalgia", "brain small vessel disease 1 with or without ocular anomalies", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "diabetic nephropathy", "migraine disorder"]
@@ -100,6 +100,25 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-niflumic_acid-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NIFLACTOL 250 mg CAPSULAS (número de registro 49818), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Las indicaciones, basadas en la actividad antiinflamatoria del ácido niflúmico, están limitadas a:
+> - Tratamiento sintomático prolongado:
+> - de trastornos reumáticos inflamatorios crónicos, especialmente artritis reumatoide,
+> - de ciertas artrosis dolorosas e incapacitantes;
+> - Tratamiento sintomático breve de episodios agudos:
+> - de artrosis
+> - de reumatismo no-articular, por ejemplo tendinitis, bursitis;
+> - Tratamiento sintomático del dolor asociado a inflamación en procesos
+
+Fuente: [NIFLACTOL 250 mg CAPSULAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49818/FT_49818.html), sección 4.1 Indicaciones terapéuticas; número de registro 49818; ficha técnica actualizada: 2024-04-16; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-niflumic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas y dianas**: los datos compilados no recogen interacciones con otros medicamentos, sino interacciones farmacológicas con dianas moleculares (8 registros): KNa1.2 (KCNT2), TRPA1, TRPC4, Kv7.1 (KCNQ1), ClC-1, ClC-Ka, ClC-Kb y CaCC (ANO1). No se dispone de datos de afinidad en dianas humanas.
@@ -148,6 +167,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «comercializado en cápsulas» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NIFLACTOL 250 mg CAPSULAS | Sección con fuente añadida | [NIFLACTOL 250 mg CAPSULAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/49818/FT_49818.html) |
 
 <!-- review:end log -->
 

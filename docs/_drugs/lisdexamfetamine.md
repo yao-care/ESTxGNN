@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 475
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "lisdexamfetamine"
 predicted_indications: ["specific developmental disorder", "faciodigitogenital syndrome", "chondromyxoid fibroma", "autosomal dominant cerebellar ataxia", "cerebellar ataxia", "spinocerebellar degeneration with slow eye movements", "trichotillomania", "transient tic disorder", "narcolepsy"]
 description: "Lisdexamfetamine: nueva indicación predicha, Trastorno específico del desarrollo (specific developmental disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -99,6 +99,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-lisdexamfetamine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ELVANSE ADULTOS 70 MG CAPSULAS DURAS (número de registro 82338), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Elvanse Adultos está indicado como parte de un programa de tratamiento integral para el Trastorno por Déficit de Atención - Hiperactividad (TDAH) en adultos con síntomas de TDAH preexistentes en la infancia.
+> El tratamiento debe estar bajo la supervisión de un especialista en trastornos del comportamiento. El diagnóstico debe estar basado en la historia y evaluación completas del paciente según los criterios de DSM o las directrices de CIE vigentes. No se puede establecer el diagnóstico únicamente con la presencia de uno o más síntomas.
+
+Fuente: [ELVANSE ADULTOS 70 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82338/FT_82338.html), sección 4.1 Indicaciones terapéuticas; número de registro 82338; ficha técnica actualizada: 2026-11-24; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lisdexamfetamine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no texto del prospecto)**: hipertensión, epilepsia, trastorno bipolar, trastornos psicóticos y esquizoafectivos, enfermedad mental en general, enfermedad coronaria, infarto de miocardio, ictus y trastornos cerebrovasculares, aterosclerosis, parada cardíaca súbita, enfermedades de la conducción cardíaca, glaucoma, hipertiroidismo (enfermedad de Graves, tirotoxicosis), trastornos por consumo de sustancias, hemoglobinopatías y trastornos de la visión.
@@ -130,6 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 19 autorizaciones vigentes (todas de medicamentos de un solo principio activo, ninguna cancelada)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ELVANSE ADULTOS 70 MG CAPSULAS DURAS | Sección con fuente añadida | [ELVANSE ADULTOS 70 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82338/FT_82338.html) |
 
 <!-- review:end log -->
 

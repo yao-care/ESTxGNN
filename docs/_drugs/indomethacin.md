@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 415
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Indomethacin"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "WHIM syndrome", "brachyolmia-amelogenesis imperfecta syndrome", "brachyolmia", "myosclerosis", "juvenile idiopathic arthritis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "rheumatoid nodulosis"]
 description: "Indomethacin: nueva indicación predicha, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 8)"
@@ -99,6 +99,19 @@ Entre las autorizaciones figuran Inacid 25 mg cápsulas, Inacid Retard 75 mg, Fl
 
 <!-- review:end es-lic-20261105-indomethacin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-indomethacin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de INACID 100 mg SUPOSITORIOS (número de registro 41723), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento de los estadíos activos en enfermedades reumáticas crónicas inflamatorias tales como: artritis reumatoide, espondilitis anquilosante y osteoartritis.
+> - Tratamiento sintomático del ataque agudo de gota.
+
+Fuente: [INACID 100 mg SUPOSITORIOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/41723/FT_41723.html), sección 4.1 Indicaciones terapéuticas; número de registro 41723; ficha técnica actualizada: 2024-02-19; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-indomethacin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el prospecto)**: hipertensión, epilepsia, úlcera gástrica y úlcera péptica activa, úlcera duodenal, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, trombocitopenia, trastornos de la coagulación, asma (intrínseca y alérgica), infarto de miocardio, enfermedad cardiovascular, colitis ulcerosa y enfermedad inflamatoria intestinal, enterocolitis necrosante, hemorragia intracerebral, hemoglobinopatías, trastornos de ansiedad y neuróticos, distimia, discinesia esofágica, piouréter y enfermedades infecciosas.
@@ -129,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «Las demás corresponden a» → «Entre las autorizaciones figuran» | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Indocin (indomethacin) prescribing information, Zyla Life Sciences US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73878376-1d24-423b-9f37-3666e83c95da) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de INACID 100 mg SUPOSITORIOS | Sección con fuente añadida | [INACID 100 mg SUPOSITORIOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/41723/FT_41723.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 516
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Methylprednisolone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
 description: "Methylprednisolone: nueva indicación predicha, Alopecia mucinosa (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -88,6 +88,18 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-methylprednisolone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ISZEMA 1 MG/G EMULSION CUTANEA (número de registro 82969), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Eccema agudo exógeno de leve a moderado (dermatitis de contacto alérgica, dermatitis de contacto irritativa, eccema numular, eccema dishidrótico, eccema vulgar) y eccema endógeno (dermatitis atópica, neurodermatitis), eccema seborreico con inflamación severa.
+
+Fuente: [ISZEMA 1 MG/G EMULSION CUTANEA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82969/FT_82969.html), sección 4.1 Indicaciones terapéuticas; número de registro 82969; ficha técnica actualizada: 2026-12-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-methylprednisolone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas / dianas**: la metilprednisolona se une al receptor de glucocorticoides (NR3C1) y al canal TRPC5.
@@ -106,6 +118,18 @@ La predicción carece de ensayos clínicos y publicaciones sobre esta enfermedad
 - Datos del mecanismo de acción y de las advertencias y contraindicaciones del prospecto
 - Evaluación de la vía de administración más adecuada (tópica, intralesional o sistémica)
 - Estudios clínicos o series de casos que evalúen directamente esta enfermedad
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ISZEMA 1 MG/G EMULSION CUTANEA | Sección con fuente añadida | [ISZEMA 1 MG/G EMULSION CUTANEA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82969/FT_82969.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

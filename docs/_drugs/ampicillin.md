@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Ampicillin"
 predicted_indications: ["laryngitis", "Ureaplasma urethritis", "chronic rhinosinusitis", "chronic ethmoidal sinusitis", "gingivitis", "paranasal sinus neoplasm (disease)", "bacterial arthritis", "conjunctivitis", "pericoronitis"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Ampicillin: nueva indicación predicha, laringitis (laryngitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 8; autorizadas no comercializadas: 5)"
 ---
 
@@ -103,6 +103,24 @@ Se muestran 10 de 13 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ampicillin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMPICILINA ANTIBIOTICE 500 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN (número de registro 89096), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> La ampicilina está indicada para el tratamiento de las siguientes infecciones en adultos y niños (ver sección 5.1):
+> - Exacerbación aguda de la bronquitis crónica.
+> - Pielonefritis.
+> - Meningitis bacteriana.
+> - Neumonía adquirida en la comunidad cuando la penicilina G no ha dado el efecto deseado o es inadecuada por otros motivos.
+> - Infecciones intraabdominales.
+> - Bacteriemia que se produce en asociación con, o se sospecha que está asociada con, cualquiera de las infecciones enumeradas anteriormente.
+
+Fuente: [AMPICILINA ANTIBIOTICE 500 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89096/FT_89096.html), sección 4.1 Indicaciones terapéuticas; número de registro 89096; ficha técnica actualizada: 2026-06-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ampicillin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 61 interacciones. Las de nivel moderado incluyen doxiciclina, minociclina, tetraciclina, kanamicina, balsalazida, lansoprazol, dexlansoprazol y ácido picosulfúrico. Claritromicina figura como interacción menor.
@@ -118,6 +136,19 @@ La predicción tiene un puntaje alto, pero no existe ningún ensayo clínico ni 
 - Estudios clínicos que evalúen ampicilina en laringitis bacteriana definida (diferenciada de la viral)
 - Datos del mecanismo de acción y de resistencia local en los patógenos laríngeos relevantes
 - Información de seguridad del prospecto (advertencias y contraindicaciones) de las autorizaciones españolas
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMPICILINA ANTIBIOTICE 500 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN | Sección con fuente añadida | [AMPICILINA ANTIBIOTICE 500 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89096/FT_89096.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

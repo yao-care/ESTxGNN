@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 542
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MOROCTOCOG ALFA"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "acquired coagulation factor deficiency", "Scott syndrome", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "flood factor deficiency"]
 description: "Moroctocog Alfa: nueva indicación predicha, Trastorno de liberación primaria de las plaquetas (primary release disorder of platelets) (nivel de evidencia L5). Indicación original: No consta en los da…"
@@ -108,6 +108,19 @@ Todas las autorizaciones son de Pfizer Europe MA EEIG.
 
 <!-- review:end es-lic-20261124b-moroctocog_alfa-1 -->
 
+<!-- review:begin es-lsmpc-20261225-moroctocog_alfa-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de REFACTO AF 3000 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EN JERINGA PRECARGADA (número de registro 99103005), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento y profilaxis de episodios hemorrágicos en pacientes con hemofilia A (déficit congénito de factor VIII).
+> ReFacto AF es adecuado para su uso en adultos y niños de todas las edades, incluso recién nacidos.
+
+Fuente: [REFACTO AF 3000 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/99103005/FT_99103005.html), sección 4.1 Indicaciones terapéuticas; número de registro 99103005; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-moroctocog_alfa-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -136,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2109137 (moroctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109137) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de REFACTO AF 3000 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EN JERINGA PRECARGADA | Sección con fuente añadida | [REFACTO AF 3000 UI POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/99103005/FT_99103005.html) |
 
 <!-- review:end log -->
 

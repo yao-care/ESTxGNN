@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00909
 monitor_inn: "Zonisamide"
 predicted_indications: ["Tourette syndrome", "trichotillomania", "methemoglobinemia, alpha type", "methemoglobinemia", "Prinzmetal angina", "methemoglobin reductase deficiency", "manic bipolar affective disorder", "fibromyalgia", "conjunctivitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Zonisamida: nueva indicación predicha, Síndrome de Tourette (Tourette syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -94,6 +94,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 Zonisamida está comercializada en España. Hay al menos 20 autorizaciones registradas, de las cuales 15 están vigentes y 5 canceladas; la lista puede ser parcial. Todas son de medicamentos de un solo principio activo, en cápsulas duras y comprimidos. Entre los productos vigentes figuran Zonegran, Nyzol y varios genéricos (EFG).
 
+<!-- review:begin es-lsmpc-20261225-zonisamida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZONISAMIDA CINFAMED 100 MG CAPSULAS DURAS EFG (número de registro 80882), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Zonisamida está indicado como:
+> - monoterapia en el tratamiento de las crisis parciales, con o sin generalización secundaria, en adultos con epilepsia recién diagnosticada (ver sección 5.1)
+> - tratamiento concomitante en el tratamiento de las crisis parciales, con o sin generalización secundaria, en adultos, adolescentes y niños de 6 años y mayores.
+
+Fuente: [ZONISAMIDA CINFAMED 100 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80882/FT_80882.html), sección 4.1 Indicaciones terapéuticas; número de registro 80882; ficha técnica actualizada: 2026-11-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-zonisamida-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -110,6 +124,19 @@ La predicción para el síndrome de Tourette se basa únicamente en el puntaje d
 - Revisión sistemática de la literatura sobre zonisamida en trastornos de tics y síndrome de Tourette
 - Estudios preclínicos o ensayos piloto que evalúen eficacia y tolerabilidad en esta población
 - Información de seguridad del prospecto de la AEMPS (advertencias y contraindicaciones)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZONISAMIDA CINFAMED 100 MG CAPSULAS DURAS EFG | Sección con fuente añadida | [ZONISAMIDA CINFAMED 100 MG CAPSULAS DURAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80882/FT_80882.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

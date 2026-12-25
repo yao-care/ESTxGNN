@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 334
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Fibrinogen Human: nueva indicación predicha, Hemoglobinopatía (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "fibrinogen human"
 predicted_indications: ["hemoglobinopathy"]
@@ -119,6 +119,20 @@ Entre las autorizaciones figuran adhesivos tisulares, combinaciones con trombina
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-fibrinogen_human-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RIASTAP 2 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN (número de registro 90939), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de hemorragias en pacientes con hipo o afibrinogenemia congénita con tendencia al sangrado.
+> 4.2 Posología y forma de administración
+> El tratamiento debe iniciarse bajo la supervisión de un médico con experiencia en el tratamiento de trastornos de la coagulación.
+
+Fuente: [RIASTAP 2 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90939/FT_90939.html), sección 4.1 Indicaciones terapéuticas; número de registro 90939; ficha técnica actualizada: 2026-02-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fibrinogen_human-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificó 1 interacción de nivel **Mayor** con **carfilzomib** (fuente: DDInter).
@@ -152,6 +166,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se listan 5 de las 12 autorizaciones vigentes (todas de tipo monofármaco)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | «Las restantes autorizaciones» → «Entre las autorizaciones» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RIASTAP 2 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN | Sección con fuente añadida | [RIASTAP 2 G POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/90939/FT_90939.html) |
 
 <!-- review:end log -->
 

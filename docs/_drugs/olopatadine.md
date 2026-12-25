@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 588
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Olopatadine"
 predicted_indications: ["rosacea conjunctivitis"]
 description: "Olopatadine: nueva indicación predicha, Conjuntivitis rosácea (rosacea conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 3; autorizadas no comercializadas: 5)"
@@ -101,6 +101,18 @@ Entre las autorizaciones figuran también presentaciones adicionales de Opatanol
 
 <!-- review:end es-lic-20261124-olopatadine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-olopatadine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de APADIN 1 MG/ML COLIRIO EN SOLUCION (número de registro 80808), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de los signos y síntomas oculares de la conjuntivitis alérgica estacional.
+
+Fuente: [APADIN 1 MG/ML COLIRIO EN SOLUCION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80808/FT_80808.html), sección 4.1 Indicaciones terapéuticas; número de registro 80808; ficha técnica actualizada: 2023-06-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-olopatadine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proceden del prospecto)**: enfermedad del tracto respiratorio inferior, enfermedad de los senos paranasales, enfermedad de la cavidad nasal y enfermedad del tracto respiratorio superior. Deben interpretarse con cautela, ya que no están confirmadas por el texto de la ficha técnica.
@@ -133,6 +145,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "Se identificaron 9 autorizaciones vigentes (todas de monofármaco, ninguna cancelada)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
 | 2026-11-24 | «Las otras autorizaciones» → «Entre las autorizaciones figuran también» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de APADIN 1 MG/ML COLIRIO EN SOLUCION | Sección con fuente añadida | [APADIN 1 MG/ML COLIRIO EN SOLUCION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80808/FT_80808.html) |
 
 <!-- review:end log -->
 

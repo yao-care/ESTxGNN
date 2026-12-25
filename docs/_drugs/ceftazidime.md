@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Ceftazidime"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "epiglottitis", "gonococcal urethritis", "Ureaplasma urethritis", "blood group incompatibility", "infectious otitis media", "Peptostreptococcus infectious disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ceftazidime: nueva indicación predicha, Hiperamilasemia (hyperamylasemia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -93,6 +93,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 Ceftazidima se encuentra comercializada en España, con presentaciones genéricas (EFG) en polvo para solución inyectable y/o para perfusión, así como en polvo con disolvente. Los registros disponibles pueden ser parciales; el detalle de autorizaciones se incorpora por separado a partir de los registros oficiales.
 
+<!-- review:begin es-lsmpc-20261225-ceftazidime-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEFTAZIDIMA SALA 1.000 mg POLVO PARA SOLUCION INYECTABLE EFG (número de registro 67873), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ceftazidima está indicado para el tratamiento de las infecciones que se enumeran a continuación en adultos y niños incluyendo recién nacidos (desde el nacimiento).
+> - Neumonía nosocomial
+> - Infecciones bronco-pulmonares en fibrosis quística
+
+Fuente: [CEFTAZIDIMA SALA 1.000 mg POLVO PARA SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67873/FT_67873.html), sección 4.1 Indicaciones terapéuticas; número de registro 67873; ficha técnica actualizada: 2026-12-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ceftazidime-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 100 interacciones. Las de nivel moderado incluyen:
@@ -116,6 +130,19 @@ La predicción no tiene ensayos clínicos ni literatura que la apoyen y carece d
 - Estudios preclínicos o clínicos que evalúen directamente esta condición
 - Datos detallados del mecanismo de acción y de las advertencias del prospecto
 - Revisión de seguridad en poblaciones específicas (por ejemplo, con insuficiencia renal) si se retomara la hipótesis
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CEFTAZIDIMA SALA 1.000 mg POLVO PARA SOLUCION INYECTABLE EFG | Sección con fuente añadida | [CEFTAZIDIMA SALA 1.000 mg POLVO PARA SOLUCION INYECTABLE EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67873/FT_67873.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 501
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Megestrol acetate"
 predicted_indications: ["hereditary breast ovarian cancer syndrome", "borderline epithelial tumor of ovary", "uterine carcinosarcoma", "placenta cancer", "ovarian clear cell adenocarcinoma", "ovarian cancer", "malignant dysgerminomatous germ cell tumor of ovary"]
 description: "Megestrol Acetate: nueva indicación predicha, Hereditary breast ovarian cancer syndrome (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 3; autorizadas no comercializadas: 1)"
@@ -97,6 +97,18 @@ Entre las autorizaciones figura BOREA 160 mg granulado para suspensión oral en 
 
 <!-- review:end es-lic-20261105-megestrol_acetate-1 -->
 
+<!-- review:begin es-lsmpc-20261225-megestrol_acetate-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MAYGACE ALTAS DOSIS 40 mg/ml SUSPENSION ORAL (número de registro 60783), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Maygace Altas Dosis 40 mg/ml suspensión oral está indicado en el tratamiento de la anorexia-caquexia, o una significativa pérdida de peso inexplicable tanto en pacientes diagnosticados con el Síndrome de Inmunodeficiencia Adquirida (SIDA), como la asociada a pacientes con neoplasia avanzada.
+
+Fuente: [MAYGACE ALTAS DOSIS 40 mg/ml SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60783/FT_60783.html), sección 4.1 Indicaciones terapéuticas; número de registro 60783; ficha técnica actualizada: 2025-03-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-megestrol_acetate-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -138,6 +150,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «Hay una sexta autorización vigente» → «Entre las autorizaciones vigentes figura» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: megestrol acetate prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc921d5-e423-4379-a345-151e87d13651) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MAYGACE ALTAS DOSIS 40 mg/ml SUSPENSION ORAL | Sección con fuente añadida | [MAYGACE ALTAS DOSIS 40 mg/ml SUSPENSION ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60783/FT_60783.html) |
 
 <!-- review:end log -->
 

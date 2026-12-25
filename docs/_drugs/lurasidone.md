@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 491
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "lurasidone"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia X-linked", "syndromic myopia", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
 description: "Lurasidone: nueva indicación predicha, Retinal dystrophy with or without extraocular anomalies (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 17 (comercializadas: 12; autorizadas no comercializadas: 5)"
@@ -111,6 +111,18 @@ Las autorizaciones son de principio activo único, de laboratorios como Cinfa, A
 
 <!-- review:end es-lic-20261201s-lurasidone-1 -->
 
+<!-- review:begin es-lsmpc-20261225-lurasidone-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LURASIDONA CINFA 74 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG (número de registro 89814), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Lurasidona está indicado para el tratamiento de la esquizofrenia en adultos y adolescentes de 13 años de edad y mayores.
+
+Fuente: [LURASIDONA CINFA 74 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89814/FT_89814.html), sección 4.1 Indicaciones terapéuticas; número de registro 89814; ficha técnica actualizada: 2026-09-30; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lurasidone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo según el grafo de conocimiento** (no proviene del texto del prospecto): hipotensión ortostática, atrofia multisistémica, síndrome de taquicardia postural ortostática, insuficiencia y enfermedad hepática, epilepsia, enfermedad de la vesícula biliar, hiperglucemia, diabetes mellitus, cetoacidosis diabética, neutropenia, agranulocitosis, leucopenia, hiperlipidemia (incluida la familiar), enfermedad cerebrovascular, ictus, infarto cerebral, accidente isquémico transitorio, insuficiencia vertebrobasilar, insuficiencia renal, síndrome neuroléptico maligno, discinesia tardía y otras discinesias, e hiperprolactinemia (incluido el tumor hipofisario productor de prolactina).
@@ -140,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8) |
 | 2026-12-01 | «17 vigentes» → sin cifra ni estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LURASIDONA CINFA 74 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | Sección con fuente añadida | [LURASIDONA CINFA 74 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89814/FT_89814.html) |
 
 <!-- review:end log -->
 

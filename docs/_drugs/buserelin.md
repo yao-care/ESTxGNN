@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 127
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Buserelin: nueva indicación predicha, Hipertricosis (nivel de evidencia L5). Indicación original: Cáncer de próstata (según la información farmacológica compilada"
 monitor_inn: "buserelin"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality"]
@@ -98,6 +98,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-buserelin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SUPREFACT 1 mg/ml SOLUCION INYECTABLE (número de registro 57011), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento del carcinoma prostático hormono-dependiente avanzado; sin embargo, no es aplicable después de orquiectomía bilateral (puesto que no se obtendría ninguna reducción ulterior de los niveles de testosterona).
+> En la mujer desensibilización pituitaria para la preparación de la inducción de la ovulación, administrado en asociación con gonadotropinas.
+
+Fuente: [SUPREFACT 1 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/57011/FT_57011.html), sección 4.1 Indicaciones terapéuticas; número de registro 57011; ficha técnica actualizada: 2025-10-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-buserelin-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -122,11 +135,12 @@ La predicción carece de ensayos clínicos y de respaldo mecanístico; la única
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL2110824 (buserelin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2110824) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SUPREFACT 1 mg/ml SOLUCION INYECTABLE | Sección con fuente añadida | [SUPREFACT 1 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/57011/FT_57011.html) |
 
 <!-- review:end log -->
 

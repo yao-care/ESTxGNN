@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 839
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "Vancomycin"
 predicted_indications: ["diffuse scleroderma", "paratyphoid fever", "salmonellosis", "congenital analbuminemia", "polyclonal hyperviscosity syndrome", "hyperamylasemia", "typhoid fever", "blood group incompatibility", "streptococcal pneumonia", "premalignant hematological system disease"]
 description: "Vancomycin: nueva indicación predicha, Esclerodermia difusa (diffuse scleroderma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 7; autorizadas no comercializadas: 3)"
@@ -105,6 +105,25 @@ Se muestran 10 de 12 autorizaciones con este principio activo en los datos de CI
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-vancomycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VANCOMICINA SALA 1.000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG (número de registro 67283), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Administración intravenosa
+> La vancomicina está indicada en todos los grupos de edad para el tratamiento de las siguientes infecciones (ver secciones 4.2, 4.4 y 5.1.):
+> - Infecciones complicadas de la piel y los tejidos blandos (IPPBc)
+> - Infecciones en los huesos y las articulaciones
+> - Neumonía adquirida en la comunidad (NAC)
+> - Neumonía intrahospitalaria, incluyendo la neumonía asociada a la ventilación mecánica (NAV)
+> - Endocarditis infecciosa
+> - Bacteriemia que se produce en asociación, o se sospecha que se asocia con, cualquiera de las infecciones anteriores.
+
+Fuente: [VANCOMICINA SALA 1.000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67283/FT_67283.html), sección 4.1 Indicaciones terapéuticas; número de registro 67283; ficha técnica actualizada: 2026-11-30; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vancomycin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones / condiciones de riesgo (según el grafo de conocimiento, no el prospecto)**: enfermedad renal, piouréter, neutropenia, agranulocitosis, trastornos de la audición y enfermedades del sistema auditivo.
@@ -142,6 +161,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 10 autorizaciones vigentes, todas de principio activo único" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VANCOMICINA SALA 1.000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [VANCOMICINA SALA 1.000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67283/FT_67283.html) |
 
 <!-- review:end log -->
 

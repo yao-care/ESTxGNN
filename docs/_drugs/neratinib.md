@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 560
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Neratinib: usos conocidos y situación de mercado en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -85,6 +85,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-neratinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NERLYNX 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1181311001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Nerlynx está indicado en adultos para el tratamiento adyuvante extendido de cáncer de mama en estadio inicial con receptor hormonal positivo y sobreexpresión/amplificación de HER2, que hayan finalizado el tratamiento adyuvante a base de trastuzumab hace menos de un año.
+
+Fuente: [NERLYNX 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181311001/FT_1181311001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1181311001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-neratinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -104,6 +116,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
   - De gravedad menor: naloxegol y fidaxomicina.
 
 La información sobre advertencias y contraindicaciones no está disponible en los datos compilados; consultar el prospecto para completar la información de seguridad.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NERLYNX 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [NERLYNX 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1181311001/FT_1181311001.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

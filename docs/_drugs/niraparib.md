@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 569
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "NIRAPARIB"
 predicted_indications: ["epiglottis neoplasm", "cystic neoplasm", "benign neoplasm of hypopharynx", "benign neoplasm of tongue", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "tumor of testis and paratestis", "inner ear neoplasm", "pre-malignant neoplasm", "schwannoma of jugular foramen"]
 description: "Niraparib: nueva indicación predicha, Epiglottis neoplasm (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 2; autorizadas no comercializadas: 1)"
@@ -101,6 +101,20 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-niraparib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZEJULA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1171235006), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Zejula está indicado:
+> - como tratamiento de mantenimiento en monoterapia de pacientes adultas con cáncer de ovario epitelial avanzado (estadios FIGO III y IV) de alto grado, trompas de Falopio o peritoneal primario que están en respuesta (completa o parcial) tras completar una primera línea de quimioterapia basada en platino.
+> - como tratamiento de mantenimiento en monoterapia de pacientes adultas con cáncer de ovario epitelial seroso de alto grado, trompas de Falopio o peritoneal primario, en recaída, sensible a platino, que están en respuesta (completa o parcial) a la quimioterapia basada en platino.
+
+Fuente: [ZEJULA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171235006/FT_1171235006.html), sección 4.1 Indicaciones terapéuticas; número de registro 1171235006; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-niraparib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -146,11 +160,12 @@ La candidata "neoplasia quística" tiene solo evidencia de fase 2 en curso (sin 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ZEJULA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [ZEJULA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171235006/FT_1171235006.html) |
 
 <!-- review:end log -->
 

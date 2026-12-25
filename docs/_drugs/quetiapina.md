@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB01224
 monitor_inn: "Quetiapine"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "congenital disorder of glycosylation with defective fucosylation", "hydranencephaly (disease)", "distal 17p13.3 microdeletion syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia X-linked", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "trichotillomania", "syndromic myopia", "myopia 26, X-linked, female-limited"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Quetiapina: nueva indicación predicha, distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies) (nivel de evidencia L5)."
 ---
 
@@ -100,6 +100,23 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-quetiapina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de QUETIAPINA CINFA 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 72883), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Quetiapina está indicado para:
+> - El tratamiento de la esquizofrenia.
+> - El tratamiento del trastorno bipolar:
+> - - Para el tratamiento de los episodios maníacos de moderados a graves en el trastorno bipolar.
+> - Para el tratamiento de los episodios depresivos mayores en el trastorno bipolar.
+> - Para la prevención de la recurrencia de episodios maníacos o depresivos en pacientes con trastorno bipolar que previamente han respondido al tratamiento con quetiapina.
+
+Fuente: [QUETIAPINA CINFA 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/72883/FT_72883.html), sección 4.1 Indicaciones terapéuticas; número de registro 72883; ficha técnica actualizada: 2026-10-07; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-quetiapina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -127,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
 | 2026-12-22 | Título de informe duplicado eliminado | Corregido | [Generación de informes de TxGNN (página de este sitio)](https://estxgnn.yao.care/drugs/quetiapina/) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de QUETIAPINA CINFA 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [QUETIAPINA CINFA 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/72883/FT_72883.html) |
 
 <!-- review:end log -->
 

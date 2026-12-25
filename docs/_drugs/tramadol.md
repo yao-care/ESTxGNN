@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 809
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TRAMADOL"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "juvenile idiopathic arthritis", "juvenile arthritis due to defect in LACC1", "rheumatoid nodulosis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis"]
 description: "Tramadol: nueva indicación predicha, Acromesomelic dysplasia, Hunter-Thompson type (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -93,6 +93,18 @@ Se muestran 5 de al menos 20 autorizaciones con este principio activo en los dat
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-tramadol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRAMADOL NORMON 100 MG CAPSULAS DURAS (número de registro 85977), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento del dolor moderado a intenso en adultos y adolescentes a partir de 12 años.
+
+Fuente: [TRAMADOL NORMON 100 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85977/FT_85977.html), sección 4.1 Indicaciones terapéuticas; número de registro 85977; ficha técnica actualizada: 2026-12-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tramadol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, insuficiencia hepática, enfermedad hepática y cirrosis, epilepsia, trastornos de ansiedad, abuso o dependencia de sustancias, síndrome de abstinencia (incluida la abstinencia alcohólica), insuficiencia respiratoria, intoxicación por paracetamol, síndrome serotoninérgico, hipertensión intracraneal y seudotumor cerebral, diabetes y cetoacidosis diabética, hiperlipidemia, enfermedad de la vesícula biliar, síndrome de Wernicke-Korsakoff e infecciones del sistema nervioso central.
@@ -123,6 +135,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se registran 20 autorizaciones vigentes, todas de medicamentos con tramadol como único principio activo" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TRAMADOL NORMON 100 MG CAPSULAS DURAS | Sección con fuente añadida | [TRAMADOL NORMON 100 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/85977/FT_85977.html) |
 
 <!-- review:end log -->
 

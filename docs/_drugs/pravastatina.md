@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB00175
 monitor_inn: "Pravastatin"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "hypoalphalipoproteinemia", "cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Pravastatina: nueva indicación predicha, Infección por VIH (HIV infectious disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -116,6 +116,19 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 La pravastatina figura como **comercializada** en España. Hay varias autorizaciones vigentes de medicamentos con pravastatina como único principio activo, todas en forma de comprimidos. Otras autorizaciones aparecen canceladas o sin comercialización efectiva. El listado de autorizaciones consultado puede ser parcial.
 
+<!-- review:begin es-lsmpc-20261225-pravastatina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRAVASTATINA TEVA-RATIO 40 mg COMPRIMIDOS EFG (número de registro 74542), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipercolesterolemia
+> Tratamiento de la hipercolesterolemia primaria o dislipemia mixta, junto con la dieta, cuando la respuesta a la dieta y a otros tratamientos no farmacológicos (p. ej., ejercicio, reducción de peso) es inadecuada.
+
+Fuente: [PRAVASTATINA TEVA-RATIO 40 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/74542/FT_74542.html), sección 4.1 Indicaciones terapéuticas; número de registro 74542; ficha técnica actualizada: 2026-10-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pravastatina-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: no hay interacciones registradas en la base de datos consultada. Los ensayos y la literatura sí documentan interacciones con antirretrovirales, en especial con inhibidores de la proteasa. Por ejemplo, darunavir/ritonavir puede aumentar los niveles de pravastatina, y la variabilidad depende en parte de polimorfismos del transportador SLCO1B1.
@@ -140,12 +153,13 @@ Los ensayos y publicaciones disponibles estudian la pravastatina en personas con
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: pravastatin sodium prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6ca01de3-a0f9-4cfb-b36a-723c7c42e2a4) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: pravastatin sodium prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6ca01de3-a0f9-4cfb-b36a-723c7c42e2a4) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRAVASTATINA TEVA-RATIO 40 mg COMPRIMIDOS EFG | Sección con fuente añadida | [PRAVASTATINA TEVA-RATIO 40 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/74542/FT_74542.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 629
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "PERTUZUMAB"
 predicted_indications: ["ectomesenchymoma", "malignant cutaneous granular cell skin tumor", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma"]
 description: "Pertuzumab: nueva indicación predicha, Ectomesenchymoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 5; autorizadas no comercializadas: 4)"
@@ -97,6 +97,21 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-pertuzumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PERJETA 420 MG CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 113813001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cáncer de mama precoz
+> Perjeta está indicado en combinación con trastuzumab y quimioterapia en:
+> - el tratamiento neoadyuvante de pacientes adultos con cáncer de mama HER2-positivo, localmente avanzado, inflamatorio, o en estadio temprano con alto riesgo de recaída (ver sección 5.1)
+> - el tratamiento adyuvante de pacientes adultos con cáncer de mama precoz HER2-positivo con alto riesgo de recaída (ver sección 5.1)
+
+Fuente: [PERJETA 420 MG CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113813001/FT_113813001.html), sección 4.1 Indicaciones terapéuticas; número de registro 113813001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pertuzumab-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -140,6 +155,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
 | 2026-11-25 | Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PERJETA 420 MG CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [PERJETA 420 MG CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113813001/FT_113813001.html) |
 
 <!-- review:end log -->
 

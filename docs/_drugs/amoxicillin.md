@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Amoxicillin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amoxicillin: nueva indicación predicha, Síndrome de hiperviscosidad policlonal (polyclonal hyperviscosity syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -99,6 +99,25 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-amoxicillin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMOXICILINA ARDINE 500 mg COMPRIMIDOS EFG (número de registro 53623), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Amoxicilina Ardine está indicado para el tratamiento de las siguientes infecciones en adultos y niños (ver secciones 4.2, 4.4 y 5.1):
+> - Sinusitis bacteriana aguda.
+> - Otitis media aguda
+> - Amigdalitis y faringitis estreptocócica aguda
+> - Exacerbación aguda de bronquitis crónica
+> - Neumonía adquirida en la comunidad
+> - Cistitis aguda
+> - Bacteriuria asintomática en el embarazo
+
+Fuente: [AMOXICILINA ARDINE 500 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/53623/FT_53623.html), sección 4.1 Indicaciones terapéuticas; número de registro 53623; ficha técnica actualizada: 2026-08-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-amoxicillin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas** (100 registradas; principales):
@@ -130,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: amoxicillin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e9274c-c02e-44d9-8cc5-17536ef03a77) |
 | 2026-11-24 | «al menos 20 autorizaciones» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMOXICILINA ARDINE 500 mg COMPRIMIDOS EFG | Sección con fuente añadida | [AMOXICILINA ARDINE 500 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/53623/FT_53623.html) |
 
 <!-- review:end log -->
 

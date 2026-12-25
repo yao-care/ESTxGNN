@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 325
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "Famotidine"
 predicted_indications: ["duodenal obstruction", "abnormality of glucagon secretion", "multiple endocrine neoplasia", "acne (disease)"]
 description: "Famotidine: nueva indicación predicha, Duodenal obstruction (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 9; autorizadas no comercializadas: 4)"
@@ -104,6 +104,18 @@ Se muestran 5 de 13 autorizaciones con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-famotidine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FAMOTIDINA ARISTO 40 mg COMPRIMIDOS EFG (número de registro 63713), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Famotidina está indicada en úlcera duodenal, úlcera gástrica benigna, síndromes hipersecretores tales como el síndrome Zollinger-Ellison, y en la terapia de mantenimiento para reducir la recidiva de la úlcera duodenal y gástrica benigna. Tratamiento sintomático de la enfermedad por reflujo gastroesofágico que no ha respondido a las medidas higiénico-dietéticas y a los antiácidos. Esofagitis por reflujo gastroesofágico.
+
+Fuente: [FAMOTIDINA ARISTO 40 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63713/FT_63713.html), sección 4.1 Indicaciones terapéuticas; número de registro 63713; ficha técnica actualizada: 2025-11-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-famotidine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones / enfermedades de precaución (según el grafo de conocimiento, no según el prospecto):** enfermedad renal y función renal alterada, enfermedad hepática, enfermedad de la vesícula biliar, sarcoidosis, hiperparatiroidismo, hipercalcemia, nefrolitiasis y nefrocalcinosis, trastornos del metabolismo del fósforo, diarrea, estreñimiento, lesiones óseas metastásicas líticas y cáncer o neoplasia gástrica (incluidos adenocarcinoma difuso, linitis plástica y carcinoma gástrico).
@@ -131,11 +143,12 @@ No hay ensayos clínicos registrados y la literatura es escasa, con solo dos est
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Pepcid (famotidine) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a06502d9-7903-4f37-833e-e5763d502def) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FAMOTIDINA ARISTO 40 mg COMPRIMIDOS EFG | Sección con fuente añadida | [FAMOTIDINA ARISTO 40 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/63713/FT_63713.html) |
 
 <!-- review:end log -->
 

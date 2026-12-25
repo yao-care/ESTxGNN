@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ADALIMUMAB"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Adalimumab: nueva indicación predicha, hipermovilidad del cóccix (hypermobility of coccyx) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -99,6 +99,21 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-adalimumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Humira 40mg solucion inyectable en jeringa precargada (número de registro 103256013), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Artritis reumatoide
+> Humira en combinación con metotrexato, está indicado para:
+> - el tratamiento de la artritis reumatoide activa moderada a grave en pacientes adultos, cuando la respuesta a fármacos antirreumáticos modificadores de la enfermedad incluyendo metotrexato haya sido insuficiente.
+> - el tratamiento de la artritis reumatoide activa, grave y progresiva en adultos no tratados previamente con metotrexato.
+
+Fuente: [Humira 40mg solucion inyectable en jeringa precargada — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/103256013/FT_103256013.html), sección 4.1 Indicaciones terapéuticas; número de registro 103256013; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-adalimumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total. Entre las principales:
@@ -130,6 +145,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
 | 2026-11-24 | «8 autorizaciones vigentes y 4 canceladas» → sin cifras (solo correspondían a parte de los datos) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Humira 40mg solucion inyectable en jeringa precargada | Sección con fuente añadida | [Humira 40mg solucion inyectable en jeringa precargada — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/103256013/FT_103256013.html) |
 
 <!-- review:end log -->
 

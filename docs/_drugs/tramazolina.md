@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB13064
 monitor_inn: "Tramazoline"
 predicted_indications: ["allergic urticaria", "nasal cavity disease", "rosacea conjunctivitis", "cold urticaria", "headache disorder", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Tramazolina: nueva indicación predicha, urticaria alérgica (allergic urticaria) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
 ---
 
@@ -83,6 +83,18 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-tramazolina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RHINOSPRAY EUCALIPTUS 1,18 mg/ ml SOLUCION PARA PULVERIZACION NASAL (número de registro 56731), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio local y temporal de la congestión nasal en adultos y niños a partir de 6 años.
+
+Fuente: [RHINOSPRAY EUCALIPTUS 1,18 mg/ ml SOLUCION PARA PULVERIZACION NASAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56731/FT_56731.html), sección 4.1 Indicaciones terapéuticas; número de registro 56731; ficha técnica actualizada: 2026-01-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tramazolina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. En los datos compilados no se identificaron interacciones farmacológicas registradas.
@@ -100,6 +112,19 @@ La predicción se apoya solo en el modelo, sin ensayos clínicos ni literatura, 
 - Realizar una búsqueda sistemática de literatura y ensayos sobre urticaria alérgica
 - Evaluar la compatibilidad de la vía de administración (nasal frente a la necesaria en urticaria)
 - Valorar la plausibilidad biológica frente a la vía de los mastocitos antes de cualquier estudio preclínico
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RHINOSPRAY EUCALIPTUS 1,18 mg/ ml SOLUCION PARA PULVERIZACION NASAL | Sección con fuente añadida | [RHINOSPRAY EUCALIPTUS 1,18 mg/ ml SOLUCION PARA PULVERIZACION NASAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56731/FT_56731.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

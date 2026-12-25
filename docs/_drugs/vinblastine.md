@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 848
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Vinblastine"
 predicted_indications: ["rhabdomyosarcoma (disease)", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "parameningeal embryonal rhabdomyosarcoma", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "liver sarcoma", "monocytic leukemia", "neuroblastoma", "ganglioneuroblastoma (disease)"]
 description: "Vinblastine: nueva indicación predicha, rabdomiosarcoma (rhabdomyosarcoma (disease)) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
@@ -88,6 +88,20 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-vinblastine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINBLASTINA STADA 10 MG POLVO PARA SOLUCIÓN INYECTABLE (número de registro 37275), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Vinblastina a veces se administra en monoterapia, pero por lo general se utiliza en combinación con otros fármacos citotóxicos y / o radioterapia para los siguientes tumores malignos:
+> I. Neoplasias que responden frecuentemente:
+> Enfermedad de Hodgkin generalizada (fases III y IV, modificación de Ann Arbor del sistema de clasificación de Rye).
+
+Fuente: [VINBLASTINA STADA 10 MG POLVO PARA SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/37275/FT_37275.html), sección 4.1 Indicaciones terapéuticas; número de registro 37275; ficha técnica actualizada: 2026-09-08; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vinblastine-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -118,6 +132,18 @@ El puntaje de predicción es alto (0,9986), pero la evidencia directa en rabdomi
 - Datos estructurados del mecanismo de acción.
 - Información de advertencias y contraindicaciones del prospecto de la AEMPS.
 - Plan de monitoreo de seguridad hematológica y neurológica, especialmente en población pediátrica.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VINBLASTINA STADA 10 MG POLVO PARA SOLUCIÓN INYECTABLE | Sección con fuente añadida | [VINBLASTINA STADA 10 MG POLVO PARA SOLUCIÓN INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/37275/FT_37275.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

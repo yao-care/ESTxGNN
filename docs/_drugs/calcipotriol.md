@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 134
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Calcipotriol: nueva indicación predicha, Queratosis seborreica (seborrheic keratosis) (nivel de evidencia L3). Indicación original: No disponible en los datos regulatorios (el texto de indicación de …"
 monitor_inn: "CALCIPOTRIOL"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -106,6 +106,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-calcipotriol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DAIVONEX 50 MICROGRAMOS/G CREMA (número de registro 60944), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Daivonex crema está indicado para el tratamiento tópico de la psoriasis en placas (psoriasis vulgaris).
+
+Fuente: [DAIVONEX 50 MICROGRAMOS/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60944/FT_60944.html), sección 4.1 Indicaciones terapéuticas; número de registro 60944; ficha técnica actualizada: 2022-03-11; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-calcipotriol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no según prospecto):** se asocian con calcipotriol enfermedades como hipercalcemia, trastornos del metabolismo del calcio y del fósforo, nefrocalcinosis, hipervitaminosis, calcinosis y calcifilaxia, insuficiencia suprarrenal y enfermedad de Addison, atrofia cutánea, telangiectasia, enfermedades vasculares periféricas, y diversas ictiosis, además de enfermedad de Darier, pseudoxantoma elástico y psoriasis en gotas.
@@ -156,6 +168,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «comercializado en crema» → consta en CIMA en crema | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DAIVONEX 50 MICROGRAMOS/G CREMA | Sección con fuente añadida | [DAIVONEX 50 MICROGRAMOS/G CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60944/FT_60944.html) |
 
 <!-- review:end log -->
 

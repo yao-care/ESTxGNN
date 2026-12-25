@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 137
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Candesartan: nueva indicación predicha, Trastorno de migraña (nivel de evidencia L2). Indicación original: Hipertensión (según datos farmacológicos"
 monitor_inn: "candesartan"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "pulmonary hypertension", "Prinzmetal angina", "kyphoscoliotic heart disease", "atrophoderma vermiculata", "ulerythema ophryogenesis", "benign prostatic hyperplasia (disease)", "alopecia"]
@@ -119,6 +119,21 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-candesartan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CANDESARTAN AUROVITAS 8 MG COMPRIMIDOS EFG (número de registro 83182), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Candesartán Aurovitas está indicado en:
+> - El tratamiento de la hipertensión primaria en adultos.
+> - El tratamiento de la hipertensión en niños y adolescentes de 6 a &lt;18 años.
+> El tratamiento de pacientes adultos con insuficiencia cardiaca y deterioro de la función sistólica ventricular izquierda (fracción de eyección ventricular izquierda ≤ 40 %) cuando no se toleran los inhibidores de la enzima convertidora de angiotensina, o como terapia adicional a los IECA en pacientes con insuficiencia cardiaca sintomática, a pesar del tratamiento óptimo, cuando el paciente no tolera los antagonistas de los receptores de mineralocorticoides (ver secciones 4.2, 4.4, 4.5 y 5.1).
+
+Fuente: [CANDESARTAN AUROVITAS 8 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83182/FT_83182.html), sección 4.1 Indicaciones terapéuticas; número de registro 83182; ficha técnica actualizada: 2026-10-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-candesartan-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: la consulta no identificó interacciones medicamentosas propiamente dichas; solo se registró la farmacología de la diana (receptor AT1).
@@ -157,6 +172,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de monofármaco, ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: candesartan prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7eb297cb-ef1b-44e0-a49d-03727100579e) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CANDESARTAN AUROVITAS 8 MG COMPRIMIDOS EFG | Sección con fuente añadida | [CANDESARTAN AUROVITAS 8 MG COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/83182/FT_83182.html) |
 
 <!-- review:end log -->
 

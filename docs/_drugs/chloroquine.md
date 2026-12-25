@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 173
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 monitor_inn: "Chloroquine"
 predicted_indications: ["rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "rheumatoid nodulosis", "juvenile chronic polyarthritis", "juvenile idiopathic arthritis"]
 description: "Chloroquine: nueva indicación predicha, Artritis idiopática juvenil poliarticular con factor reumatoide positivo (rheumatoid factor-positive polyarticular juve… (nivel de evidencia L5). Indicación or…"
@@ -84,6 +84,20 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-chloroquine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RESOCHIN 155 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA (número de registro 15797), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Profilaxis y tratamiento del paludismo, excepto cepas resistentes.
+> - Artritis reumatoidea, incluyendo la forma juvenil y espondiloartritis.
+> - Conectivopatías y enfermedades del colágeno, tales como lupus eritematoso sistémico, esclerodermia, sarcoidosis, actinodermatosis, rosácea y dermatitis herpetiforme maligna.
+
+Fuente: [RESOCHIN 155 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/15797/FT_15797.html), sección 4.1 Indicaciones terapéuticas; número de registro 15797; ficha técnica actualizada: 2022-03-16; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-chloroquine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del texto del prospecto): epilepsia, porfiria (incluida la hereditaria), enfermedad hepática, enfermedad de la vesícula biliar, enfermedades oculares y de la retina (retinitis, escotoma, trastornos visuales, ceguera), trastornos auditivos, psoriasis y parapsoriasis, neutropenia, agranulocitosis, leucopenia, anemia (incluida la macrocítica), deficiencia de G6PD, enfermedad por depósito de glucógeno, cistinuria, galactosemia y abuso o dependencia de sustancias.
@@ -110,11 +124,12 @@ Aunque el puntaje de TxGNN es alto y el mecanismo es plausible por su cercanía 
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: chloroquine phosphate prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06c69e2b-211b-4746-9f3a-f86d36520570) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RESOCHIN 155 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA | Sección con fuente añadida | [RESOCHIN 155 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/15797/FT_15797.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 583
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ofloxacin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague", "congenital hematological disorder", "punctate epithelial keratoconjunctivitis"]
 description: "Ofloxacin: nueva indicación predicha, Síndrome de hiperviscosidad policlonal (polyclonal hyperviscosity syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4)"
@@ -95,6 +95,18 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ofloxacin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OFLOXACINO ALTAN 2 MG/ML SOLUCION PARA PERFUSION EFG (número de registro 67741), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ofloxacino Altan está indicado para el tratamiento de las siguientes infecciones en pacientes adultos (ver secciones 4.4 y 5.1). Se debe prestar especial atención a la información disponible sobre la resistencia bacteriana a ofloxacino antes de iniciar el tratamiento.
+
+Fuente: [OFLOXACINO ALTAN 2 MG/ML SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67741/FT_67741.html), sección 4.1 Indicaciones terapéuticas; número de registro 67741; ficha técnica actualizada: 2026-04-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ofloxacin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del prospecto): síndrome de QT largo (incluido el familiar), torsades de pointes, epilepsia, insuficiencia hepática y renal, tendinitis, miastenia gravis, neuropatía periférica, rabdomiólisis, diabetes mellitus y cetoacidosis diabética, trombocitopenia, leucopenia, anemia, colitis por *Clostridium difficile*, entre otras.
@@ -126,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 9 autorizaciones vigentes (todas de principio activo único)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ofloxacin Otic (ofloxacin) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42366170-e536-46a1-9735-d76e5820a9de) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OFLOXACINO ALTAN 2 MG/ML SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [OFLOXACINO ALTAN 2 MG/ML SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67741/FT_67741.html) |
 
 <!-- review:end log -->
 

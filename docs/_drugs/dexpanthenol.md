@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 242
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "dexpanthenol"
 predicted_indications: ["anorectal stricture", "imperforate anus", "anal polyp", "vulvar inverted follicular keratosis", "proctitis", "exanthem (disease)", "punctate epithelial keratoconjunctivitis"]
 description: "Dexpanthenol: nueva indicación predicha, Estenosis anorrectal (anorectal stricture) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 2)"
@@ -113,6 +113,19 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-dexpanthenol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BEPANMED 500 mg/2 ml, SOLUCION INYECTABLE (número de registro 17466), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Bepanmed está indicado en estados de deficiencia de ácido pantoténico, que puedan producir casos como los siguientes:
+> Atonía intestinal que causa distensión abdominal en el postoperatorio por retraso en la reanudación de la motilidad intestinal o en caso de íleo paralítico.
+
+Fuente: [BEPANMED 500 mg/2 ml, SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/17466/FT_17466.html), sección 4.1 Indicaciones terapéuticas; número de registro 17466; ficha técnica actualizada: 2026-09-16; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dexpanthenol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): hemofilia.
@@ -135,6 +148,19 @@ La predicción para estenosis anorrectal se basa únicamente en el modelo (nivel
 - Realizar una revisión sistemática de la literatura sobre dexpanthenol en estenosis anorrectal y patología de la mucosa anorrectal
 - Evaluar la compatibilidad de la vía de administración (la forma inyectable y la nasal disponibles pueden no ser adecuadas para uso anorrectal)
 - Valorar, como alternativa de mayor evidencia, la indicación de exantema/dermatitis, apoyada en un ensayo de Fase 3, tras confirmar la condición y los resultados de ese ensayo
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BEPANMED 500 mg/2 ml, SOLUCION INYECTABLE | Sección con fuente añadida | [BEPANMED 500 mg/2 ml, SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/17466/FT_17466.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

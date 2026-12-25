@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB04884
 monitor_inn: "Dapoxetine"
 predicted_indications: ["migraine disorder", "dysthymic disorder", "migraine with brainstem aura"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Dapoxetina: nueva indicación predicha, Trastorno de migraña (migraine disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
 ---
 
@@ -87,6 +87,24 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-dapoxetina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRILIGY 60 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 70875), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Priligy está indicado en el tratamiento de la eyaculación precoz (EP) en varones adultos de 18 a 64 años de edad.
+> Priligy debe prescribirse únicamente a pacientes que cumplan todos los criterios siguientes:
+> - Un tiempo de latencia eyaculatoria intravaginal (TLEI) de menos de 2 minutos; y
+> - Eyaculación con estimulación sexual mínima antes, durante o poco después de la penetración, y antes de lo que le gustaría al paciente, de forma persistente o recurrente; y
+> - Angustia personal marcada o dificultad interpersonal a consecuencia de la EP; y
+> - Escaso control de la eyaculación; y
+> - Antecedentes de eyaculación precoz en la mayor parte de las relaciones sexuales en los 6 últimos meses.
+
+Fuente: [PRILIGY 60 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70875/FT_70875.html), sección 4.1 Indicaciones terapéuticas; número de registro 70875; ficha técnica actualizada: 2025-12-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-dapoxetina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -103,6 +121,19 @@ La predicción se apoya únicamente en el modelo, sin ensayos clínicos ni estud
 - Revisión sistemática de la literatura sobre ISRS y dapoxetina en migraña
 - Información de seguridad del prospecto de la AEMPS (advertencias y contraindicaciones)
 - Evaluación de la plausibilidad clínica antes de plantear estudios exploratorios
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRILIGY 60 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [PRILIGY 60 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/70875/FT_70875.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

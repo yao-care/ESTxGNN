@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 451
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Lansoprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Lansoprazole: nueva indicación predicha, Duodenal obstruction (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -101,6 +101,21 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-lansoprazole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ESTOMIL 15 mg CAPSULAS DURAS GASTRORRESISTENTES EFG (número de registro 62316), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento de la úlcera duodenal y gástrica.
+> - Tratamiento de la esofagitis por reflujo.
+> - Profilaxis de la esofagitis por reflujo.
+> - Erradicación de Helicobacter pylori (H. pylori), en combinación con los antibióticos apropiados para el tratamiento de úlceras asociadas a H. pylori.
+
+Fuente: [ESTOMIL 15 mg CAPSULAS DURAS GASTRORRESISTENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62316/FT_62316.html), sección 4.1 Indicaciones terapéuticas; número de registro 62316; ficha técnica actualizada: 2026-12-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lansoprazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas por el grafo de conocimiento** (no proceden del prospecto, deben verificarse): hipertensión, síndrome de QT largo, torsades de pointes, insuficiencia hepática, porfirias, enfermedad renal, enfermedad de la vesícula biliar, insuficiencia cardíaca congestiva, osteoporosis, trastornos de coagulación, ictus e infarto de miocardio, anemias, colitis por *Clostridium difficile*, miastenia gravis, entre otras.
@@ -133,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de medicamentos monocomponente)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ESTOMIL 15 mg CAPSULAS DURAS GASTRORRESISTENTES EFG | Sección con fuente añadida | [ESTOMIL 15 mg CAPSULAS DURAS GASTRORRESISTENTES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62316/FT_62316.html) |
 
 <!-- review:end log -->
 

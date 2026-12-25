@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 812
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TRANDOLAPRIL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "chronic pulmonary heart disease"]
 description: "Trandolapril: nueva indicación predicha, Malignant hypertensive renal disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -93,6 +93,18 @@ Las autorizaciones de la tabla son de monofármaco y pertenecen a Viatris Health
 
 <!-- review:end es-lic-20261201s-trandolapril-1 -->
 
+<!-- review:begin es-lsmpc-20261225-trandolapril-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GOPTEN 2 mg CAPSULAS DURAS (número de registro 59985), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipertensión arterial. Infarto de miocardio con disfunción ventricular izquierda (con o sin insuficiencia cardíaca).
+
+Fuente: [GOPTEN 2 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59985/FT_59985.html), sección 4.1 Indicaciones terapéuticas; número de registro 59985; ficha técnica actualizada: 2025-06-11; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-trandolapril-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones / condiciones de riesgo según el grafo de conocimiento** (no proceden del texto del prospecto): enfermedad renal, enfermedad hepática, angioedema (incluido el hereditario, el adquirido y el inducido por bloqueadores del sistema renina-angiotensina-aldosterona), neutropenia y agranulocitosis, estenosis aórtica, miocardiopatía hipertrófica, obstrucción de la arteria renal, trastornos hipotensivos, miastenia gravis, taquicardia ventricular, bloqueo auriculoventricular e insuficiencia cardíaca, entre otras.
@@ -123,6 +135,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: trandolapril prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8143a6cf-dadc-4ef7-a8db-d16d7150ad34) |
 | 2026-12-01 | «ambas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GOPTEN 2 mg CAPSULAS DURAS | Sección con fuente añadida | [GOPTEN 2 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59985/FT_59985.html) |
 
 <!-- review:end log -->
 

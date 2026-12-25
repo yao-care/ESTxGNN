@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 365
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Fulvestrant: nueva indicación predicha, Infección por VIH (nivel de evidencia L4). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "FULVESTRANT"
 predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acne (disease)", "brachydactyly-syndactyly syndrome", "hemoglobinopathy", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
@@ -99,6 +99,22 @@ Se muestran 10 de 18 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-fulvestrant-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FULVESTRANT STADAFARMA 250 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG (número de registro 88722), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Fulvestrant está indicado:
+> - en monoterapia para el tratamiento de mujeres posmenopáusicas con cáncer de mama localmente
+> avanzado o metastásico y con receptor de estrógeno positivo:
+> - no tratadas previamente con terapia endocrina, o
+> - cuya enfermedad ha recidivado durante o después del tratamiento adyuvante
+
+Fuente: [FULVESTRANT STADAFARMA 250 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88722/FT_88722.html), sección 4.1 Indicaciones terapéuticas; número de registro 88722; ficha técnica actualizada: 2026-11-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-fulvestrant-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -140,6 +156,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 17 autorizaciones vigentes (todas de medicamento monofármaco)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FULVESTRANT STADAFARMA 250 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG | Sección con fuente añadida | [FULVESTRANT STADAFARMA 250 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88722/FT_88722.html) |
 
 <!-- review:end log -->
 

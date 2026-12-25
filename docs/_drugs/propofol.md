@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 669
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PROPOFOL"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "Prinzmetal angina", "nephrogenic syndrome of inappropriate antidiuresis", "Tourette syndrome"]
 description: "Propofol: nueva indicación predicha, Migraña (migraine disorder) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: 19 (comercializadas: 8; autorizadas no comercializadas: 4)"
@@ -112,6 +112,20 @@ Se muestran 10 de 19 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-propofol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DIPRIVAN 20 mg/ml EMULSION PARA PERFUSION (número de registro 60744), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Diprivan 20 mg/ml es un anestésico intravenoso general de acción corta, indicado para,
+> - La inducción y mantenimiento de la anestesia general en adultos y niños mayores de 3 años de edad.
+> - La sedación para intervenciones quirúrgicas y técnicas diagnósticas, solo o en combinación con anestesia local o regional en adultos y niños mayores de 3 años de edad.
+
+Fuente: [DIPRIVAN 20 mg/ml EMULSION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60744/FT_60744.html), sección 4.1 Indicaciones terapéuticas; número de registro 60744; ficha técnica actualizada: 2026-04-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-propofol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no proceden del prospecto)**: epilepsia, trastornos hipotensivos, insuficiencia respiratoria, arteriosclerosis intracraneal, trastornos hereditarios del metabolismo lipídico e hiperlipidemia familiar.
@@ -150,6 +164,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 19 autorizaciones vigentes (todas de medicamento único)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Diprivan (propofol) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3105799-a4b6-f3f4-e6e2-b2b29bbdb538) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DIPRIVAN 20 mg/ml EMULSION PARA PERFUSION | Sección con fuente añadida | [DIPRIVAN 20 mg/ml EMULSION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60744/FT_60744.html) |
 
 <!-- review:end log -->
 

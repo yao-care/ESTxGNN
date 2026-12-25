@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "IOVERSOL"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "brachyolmia", "hemoglobinopathy", "brachyolmia-amelogenesis imperfecta syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "myosclerosis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "alopecia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ioversol: nueva indicación predicha, Osteoartritis (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 ---
 
@@ -99,6 +99,22 @@ Entre las autorizaciones figuran 58469 (OPTIRAY 320 mg/ml), 60713 y 58468; el es
 
 <!-- review:end es-lic-20261124b-ioversol-1 -->
 
+<!-- review:begin es-lsmpc-20261225-ioversol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OPTIRAY 350 mg/ml SOLUCION INYECTABLE (número de registro 62069), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Este medicamento es únicamente para uso diagnóstico.
+> Optiray 350 mg/ml solución inyectable está indicado en adultos para:
+> - Arteriografía periférica, visceral y renal, aortografía y ventriculografía izquierda, arteriografía coronaria. Utilizando las técnicas convencionales o la técnica por sustracción digital intraarterial e intravenosa.
+> - Flebografía y urografía intravenosa.
+> - Tomografía computarizada (TAC) craneal y tomografía computarizada (TAC) de cuerpo completo.
+
+Fuente: [OPTIRAY 350 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62069/FT_62069.html), sección 4.1 Indicaciones terapéuticas; número de registro 62069; ficha técnica actualizada: 2026-11-24; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ioversol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total. Entre las principales, de nivel **Mayor**: metformina, anfotericina B (incluidas las formulaciones lipídica, de sulfato de colesterilo y liposomal), mesalazina, balsalazida, olsalazina, sulfasalazina, vancomicina, kanamicina, neomicina, estreptomicina y polimixina B. De nivel **Moderado**: manitol. Con nivel sin clasificar: atropina, famotidina, ácido acetilsalicílico, morfina y omeprazol.
@@ -126,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Optiray 320 (ioversol) prescribing information, Liebel-Flarsheim Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6cb6ca5f-b249-49b0-a9eb-8aa583da7c74) |
 | 2026-12-01 | Eliminado: descripción de la tabla anterior; «las otras 3 son» → «Entre las autorizaciones figuran» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OPTIRAY 350 mg/ml SOLUCION INYECTABLE | Sección con fuente añadida | [OPTIRAY 350 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62069/FT_62069.html) |
 
 <!-- review:end log -->
 

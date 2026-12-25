@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 771
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "temoporfin"
 predicted_indications: ["nasopharyngeal teratoma", "odontogenic cyst", "pre-malignant neoplasm", "epiglottis neoplasm", "tumor of testis and paratestis", "cystic neoplasm", "benign neoplasm of floor of mouth", "benign neoplasm of tongue", "benign neoplasm of hypopharynx", "cervical neuroblastoma"]
 description: "Temoporfin: nueva indicación predicha, Teratoma nasofaríngeo (nasopharyngeal teratoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 4 (comercializadas: 0; autorizadas no comercializadas: 4)"
@@ -111,6 +111,18 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 Titular de las autorizaciones: Biolitec Pharma Limited.
 
+<!-- review:begin es-lsmpc-20261225-temoporfin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOSCAN 4 mg/ml SOLUCION INYECTABLE (número de registro 01197002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Foscan está indicado para el tratamiento paliativo de pacientes con carcinoma avanzado de células escamosas en la cabeza y el cuello, que hayan fracasado a terapias anteriores y resulten inadecuados para radioterapia, cirugía o quimioterapia sistémica.
+
+Fuente: [FOSCAN 4 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/01197002/FT_01197002.html), sección 4.1 Indicaciones terapéuticas; número de registro 01197002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-temoporfin-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -152,6 +164,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL500576 (temoporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL500576) |
 | 2026-12-01 | «las cuatro vigentes» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOSCAN 4 mg/ml SOLUCION INYECTABLE | Sección con fuente añadida | [FOSCAN 4 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/01197002/FT_01197002.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 412
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Inclisiran: nueva indicación predicha, Deficiencia de potasio (potassium deficiency disease) (nivel de evidencia L5). Indicación original: No disponible en los datos de las autorizaciones de la AEMPS"
 monitor_inn: "inclisiran"
 predicted_indications: ["potassium deficiency disease", "esophageal disease", "atypical coarctation of aorta", "migraine disorder", "non-syndromic esophageal malformation", "migraine with brainstem aura", "aortic malformation", "esophageal ulcer", "Raynaud disease"]
@@ -90,6 +90,20 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 Titular: Novartis Europharm Limited.
 
+<!-- review:begin es-lsmpc-20261225-inclisiran-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEQVIO 284 mg SOLUCION INYECTABLE EN JERINGA PRECARGADA (número de registro 1201494001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Leqvio está indicado en adultos con hipercolesterolemia primaria (heterocigótica familiar y no familiar) o dislipidemia mixta, como adyuvante de la dieta, y en pacientes pediátricos a partir de 12 años con hipercolesterolemia heterocigótica familiar (HFHe):
+> - en combinación con una estatina o una estatina y otros tratamientos hipolipemiantes en pacientes que no consiguen alcanzar los objetivos de C-LDL con la dosis máxima tolerada de una estatina o,
+> - sola o en combinación con otros tratamientos hipolipemiantes en pacientes que son intolerantes a las estatinas, o para aquellos para los que las estatinas están contraindicadas.
+
+Fuente: [LEQVIO 284 mg SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201494001/FT_1201494001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1201494001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-inclisiran-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -118,6 +132,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Leqvio (inclisiran) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44) |
 | 2026-12-01 | «comercializado como LEQVIO» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEQVIO 284 mg SOLUCION INYECTABLE EN JERINGA PRECARGADA | Sección con fuente añadida | [LEQVIO 284 mg SOLUCION INYECTABLE EN JERINGA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201494001/FT_1201494001.html) |
 
 <!-- review:end log -->
 

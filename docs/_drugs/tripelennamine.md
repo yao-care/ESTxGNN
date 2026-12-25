@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 829
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tripelennamine"
 predicted_indications: ["nasal cavity disease", "recalcitrant atopic dermatitis"]
 description: "Tripelennamine: nueva indicación predicha, Nasal cavity disease (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1)"
@@ -84,6 +84,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-tripelennamine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RELEPOST 20 MG/G BARRA CUTANEA (número de registro 88786), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio temporal del prurito, dolor o escozor debido a picaduras de insectos o por el contacto de medusas u ortigas, o picor por irritaciones leves de la piel.
+> .
+
+Fuente: [RELEPOST 20 MG/G BARRA CUTANEA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88786/FT_88786.html), sección 4.1 Indicaciones terapéuticas; número de registro 88786; ficha técnica actualizada: 2024-03-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-tripelennamine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el prospecto)**: hipertensión arterial, úlcera péptica, hiperplasia prostática benigna, hipertensión ocular, glaucoma de ángulo cerrado, hipertiroidismo (enfermedad de Graves, tirotoxicosis) y obstrucción del cuello vesical.
@@ -117,11 +130,12 @@ La predicción es mecanísticamente plausible, pero está muy próxima a una ind
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200769 (tripelennamine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200769) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RELEPOST 20 MG/G BARRA CUTANEA | Sección con fuente añadida | [RELEPOST 20 MG/G BARRA CUTANEA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/88786/FT_88786.html) |
 
 <!-- review:end log -->
 

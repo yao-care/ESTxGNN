@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 350
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "flurbiprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "hypermobility of coccyx"]
 description: "Flurbiprofen: nueva indicación predicha, Displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (nivel de evidencia L5)."
@@ -112,6 +112,18 @@ En los datos de CIMA (AEMPS) figuran pastillas para chupar, soluciones para pulv
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-flurbiprofen-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de STREFEN SPRAY 8,75 MG/DOSIS SOLUCION PARA PULVERIZACION BUCAL SABOR MENTA (número de registro 79428), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Strefen spray sabor menta está indicado para el alivio sintomático del dolor de garganta agudo en adultos y adolescentes a partir de 12 años.
+
+Fuente: [STREFEN SPRAY 8,75 MG/DOSIS SOLUCION PARA PULVERIZACION BUCAL SABOR MENTA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79428/FT_79428.html), sección 4.1 Indicaciones terapéuticas; número de registro 79428; ficha técnica actualizada: 2026-08-17; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-flurbiprofen-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el prospecto):** hipertensión, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, enfermedad ulcerosa péptica (incluida la activa), trastornos de la coagulación, infarto de miocardio, trombosis coronaria, hemoglobinopatías, enfermedad cardiovascular y cardiopatía, abuso o dependencia de sustancias y piouréter.
@@ -146,6 +158,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Flurbiprofeno tiene 20 autorizaciones vigentes (todas de medicamentos con un único principio activo, ninguna cancelada)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lurbiro (flurbiprofen) prescribing information, IPG Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7ebf7427-eaae-4035-a6b2-0ea6381e8763) |
 | 2026-12-01 | «presentaciones comercializadas: pastillas, pulverización y enjuague» → figuran en CIMA; sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de STREFEN SPRAY 8,75 MG/DOSIS SOLUCION PARA PULVERIZACION BUCAL SABOR MENTA | Sección con fuente añadida | [STREFEN SPRAY 8,75 MG/DOSIS SOLUCION PARA PULVERIZACION BUCAL SABOR MENTA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/79428/FT_79428.html) |
 
 <!-- review:end log -->
 

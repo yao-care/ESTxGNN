@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 440
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ketoconazole"
 predicted_indications: ["acne (disease)"]
 description: "Ketoconazole: nueva indicación predicha, Acné (acne (disease)) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 15 (comercializadas: 8; autorizadas no comercializadas: 1)"
@@ -109,6 +109,22 @@ Se muestran 10 de 15 autorizaciones con este principio activo en los datos de CI
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-ketoconazole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KETOISDIN 20mg/g CREMA (número de registro 57684), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Ketoisdin crema está indicado en adultos en el tratamiento de las siguientes infecciones fúngicas superficiales (ver secciones 4.4 y 5.1):
+> - candidiasis cutáneas,
+> - pityriasis versicolor,
+> - dermatitis seborreica,
+> - tinea cruris, tinea corporis, tinea pedis y tinea manuum.
+
+Fuente: [KETOISDIN 20mg/g CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/57684/FT_57684.html), sección 4.1 Indicaciones terapéuticas; número de registro 57684; ficha técnica actualizada: 2026-08-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ketoconazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no provienen del prospecto): síndrome de QT largo (incluida la forma familiar) y torsades de pointes, enfermedad hepática, enfermedad de la vesícula biliar, insuficiencia suprarrenal y enfermedad de Addison, atrofia cutánea, telangiectasia (incluida la telangiectasia hemorrágica hereditaria), enfermedad capilar, enfermedad vascular periférica (claudicación intermitente, enfermedad arterial periférica) y aclorhidria.
@@ -141,6 +157,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 15 autorizaciones vigentes. Todas son monofármaco, ninguna está cancelada, y entre ellas hay cremas, geles y óvulos vag" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de KETOISDIN 20mg/g CREMA | Sección con fuente añadida | [KETOISDIN 20mg/g CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/57684/FT_57684.html) |
 
 <!-- review:end log -->
 

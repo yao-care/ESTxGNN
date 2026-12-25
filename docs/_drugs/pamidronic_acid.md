@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 607
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "pamidronic acid"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection"]
 description: "Pamidronic Acid: nueva indicación predicha, Infección por VIH (HIV infectious disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 3)"
@@ -93,6 +93,19 @@ Las autorizaciones de la tabla son de monofármaco y pertenecen a Pfizer S.L.
 
 <!-- review:end es-lic-20261201s-pamidronic_acid-1 -->
 
+<!-- review:begin es-lsmpc-20261225-pamidronic_acid-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PAMIDRONATO HOSPIRA 9 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 64947), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de hipercalcemia de etiología tumoral.
+> Prevención de afecciones óseas (fracturas patológicas, compresión espinal, radiación o cirugía ósea, hipercalcemia) en pacientes con cáncer de mama con metástasis ósea o mieloma múltiple con lesiones óseas, además del tratamiento específico del tumor.
+
+Fuente: [PAMIDRONATO HOSPIRA 9 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64947/FT_64947.html), sección 4.1 Indicaciones terapéuticas; número de registro 64947; ficha técnica actualizada: 2024-11-15; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-pamidronic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones / enfermedades de riesgo según el grafo de conocimiento** (no proceden del texto del prospecto): enfermedad renal, piouréter, deficiencia de potasio, hipercalcemia, nefrocalcinosis, trastornos del metabolismo del fósforo, periodontitis, osteonecrosis de la mandíbula e hipofosfatemia.
@@ -130,6 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «las tres vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL3989401 (pamidronate disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989401) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PAMIDRONATO HOSPIRA 9 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [PAMIDRONATO HOSPIRA 9 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64947/FT_64947.html) |
 
 <!-- review:end log -->
 

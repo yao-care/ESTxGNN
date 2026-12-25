@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 733
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Sertraline"
 predicted_indications: ["schizoid personality disorder", "paranoid personality disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "benign paroxysmal torticollis of infancy", "dependent personality disorder", "narcissistic personality disorder"]
 description: "Sertraline: nueva indicación predicha, Trastorno esquizoide de la personalidad (schizoid personality disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -100,6 +100,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-sertraline-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SERTRALINA TEVA-RATIO 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 66070), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Sertralina está indicada en el tratamiento de:
+> Episodios depresivos mayores. Prevención de reaparición de episodios depresivos mayores.
+> Trastorno de angustia, con o sin agorafobia.
+
+Fuente: [SERTRALINA TEVA-RATIO 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66070/FT_66070.html), sección 4.1 Indicaciones terapéuticas; número de registro 66070; ficha técnica actualizada: 2026-11-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sertraline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: la consulta de interacciones se completó, pero solo devolvió información farmacológica sobre la unión de la sertralina a su diana (SERT), sin interacciones con otros fármacos ni nivel de gravedad.
@@ -128,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «al menos 20 … 16 vigentes y 4 canceladas» → sin cifras | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SERTRALINA TEVA-RATIO 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [SERTRALINA TEVA-RATIO 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66070/FT_66070.html) |
 
 <!-- review:end log -->
 

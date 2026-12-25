@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "ALPROSTADIL"
 predicted_indications: ["aortic malformation", "congenital tricuspid stenosis", "congenital valvular dysplasia", "straddling or overriding tricuspid valve", "tricuspid valve prolapse (disease)", "anomaly of the tricuspid subvalvular apparatus", "double outlet right ventricle with atrioventricular septal defect, pulmonary stenosis, heterotaxy", "heart septal defect", "endemic goiter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alprostadil: nueva indicación predicha, malformación aórtica (aortic malformation) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 7)"
 ---
 
@@ -110,6 +110,19 @@ Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-alprostadil-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALPROSTADIL ALTAN 20 MICROGRAMOS POLVO PARA SOLUCION PARA PERFUSION EFG (número de registro 77909), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alprostadil está indicado en adultos para el tratamiento de la enfermedad arterial periférica oclusiva en estadios III y IV (clasificación de Leriche-Fontaine), en pacientes que no son candidatos a revascularización o en quienes esta ha fracasado, y cuando una terapia de dilatación del lumen no es posible o no ha tenido éxito, excluyendo a los pacientes que sí son candidatos a amputación primaria.
+> No se recomienda la administración intravenosa en el estadio IV de la enfermedad oclusiva crónica.
+
+Fuente: [ALPROSTADIL ALTAN 20 MICROGRAMOS POLVO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77909/FT_77909.html), sección 4.1 Indicaciones terapéuticas; número de registro 77909; ficha técnica actualizada: 2026-04-10; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-alprostadil-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Enfermedades en las que se ha descrito contraindicación o precaución (no proviene del texto del prospecto):** síndrome de dificultad respiratoria del recién nacido y agudo, trastornos hipotensivos, trastornos de la coagulación, anemia falciforme y hemoglobinopatías, enfermedad pulmonar, mieloma múltiple, leucemias, policitemia, trombocitosis, priapismo, estenosis uretral, enfermedad de Peyronie, balanitis y uretritis, estenosis pilórica.
@@ -140,6 +153,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Caverject (alprostadil) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a295fc1e-d82c-4f44-bc2d-a552bf594c98) |
 | 2026-12-01 | «siete de diez vigentes» → remite al Resumen y la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALPROSTADIL ALTAN 20 MICROGRAMOS POLVO PARA SOLUCION PARA PERFUSION EFG | Sección con fuente añadida | [ALPROSTADIL ALTAN 20 MICROGRAMOS POLVO PARA SOLUCION PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77909/FT_77909.html) |
 
 <!-- review:end log -->
 

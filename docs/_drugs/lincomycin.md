@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 472
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "lincomycin"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia"]
 description: "Lincomycin: nueva indicación predicha, Hiperamilasemia (hyperamylasemia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 0)"
@@ -96,6 +96,25 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-lincomycin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LINCOCIN 500 MG CAPSULAS DURAS (número de registro 41290), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Lincocin está indicado en el tratamiento de las siguientes infecciones graves causadas por microorganismos sensibles (ver secciones 4.2, 4.4 y 5.1):
+> Adultos
+> - Neumonía adquirida en la comunidad causada por Staphylococcus aureus.
+> - Neumonía por aspiración.
+> - Empiema (adquirido en la comunidad).
+> - Absceso pulmonar.
+> - Faringoamigdalitis causada por estreptocco del grupo A (S. pyogenes).
+> - Infecciones de la piel y tejidos blandos (complicadas y no complicadas).
+
+Fuente: [LINCOCIN 500 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/41290/FT_41290.html), sección 4.1 Indicaciones terapéuticas; número de registro 41290; ficha técnica actualizada: 2024-11-05; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-lincomycin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no provienen del texto del prospecto): insuficiencia hepática, colitis por *Clostridium difficile*, enterocolitis necrotizante perinatal, colitis, enfermedad del sistema digestivo y enfermedad intestinal.
@@ -122,11 +141,12 @@ La predicción se basa solo en el puntaje del modelo (L5), sin ensayos ni litera
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lincocin (lincomycin hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c01906fa-2c73-4c13-9765-2fd06628d263) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LINCOCIN 500 MG CAPSULAS DURAS | Sección con fuente añadida | [LINCOCIN 500 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/41290/FT_41290.html) |
 
 <!-- review:end log -->
 

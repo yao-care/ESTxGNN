@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 233
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DENOSUMAB"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
 description: "Denosumab: nueva indicación predicha, Retinopatía diabética no proliferativa grave (severe nonproliferative diabetic retinopathy) (nivel de evidencia L5). Indicación original: No consta en los datos …"
@@ -112,6 +112,19 @@ Entre las autorizaciones figuran otros biosimilares y presentaciones de 60 mg y 
 
 <!-- review:end es-lic-20261124b-denosumab-2 -->
 
+<!-- review:begin es-lsmpc-20261225-denosumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de XGEVA 120 mg SOLUCION INYECTABLE (número de registro 11703001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Prevención de eventos relacionados con el esqueleto (fractura patológica, radioterapia ósea, compresión de la médula espinal o cirugía ósea) en adultos con neoplasias avanzadas con afectación ósea (ver sección 5.1).
+> Tratamiento de adultos y adolescentes con el esqueleto maduro con tumor de células gigantes de hueso no resecable o cuando la resección quirúrgica implique morbilidad grave.
+
+Fuente: [XGEVA 120 mg SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/11703001/FT_11703001.html), sección 4.1 Indicaciones terapéuticas; número de registro 11703001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-denosumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total; las principales son de nivel **moderado** e incluyen:
@@ -148,6 +161,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
 | 2026-11-24 | «5 de las 20 autorizaciones vigentes» eliminado (lista parcial) | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | «Las 15 autorizaciones restantes» → «Entre las autorizaciones» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de XGEVA 120 mg SOLUCION INYECTABLE | Sección con fuente añadida | [XGEVA 120 mg SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/11703001/FT_11703001.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 379
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Glimepiride"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
 description: "Glimepiride: nueva indicación predicha, Síndrome de la extremidad rígida focal (focal stiff limb syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -101,6 +101,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-glimepiride-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GLIMEPIRIDA SANDOZ 4 mg COMPRIMIDOS EFG (número de registro 67058), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Glimepirida está indicado en el tratamiento de la diabetes mellitus tipo 2, cuando la dieta, el ejercicio físico y la reducción de peso por si solos no son adecuados.
+
+Fuente: [GLIMEPIRIDA SANDOZ 4 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67058/FT_67058.html), sección 4.1 Indicaciones terapéuticas; número de registro 67058; ficha técnica actualizada: 2025-09-18; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-glimepiride-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, insuficiencia cardíaca congestiva, hipopituitarismo y déficits hormonales hipofisarios, hipogonadismo hipogonadotrópico (incluido el síndrome de Kallmann), síndrome de Sheehan, enfermedad del timo, osteoporosis (incluida la posmenopáusica) y enfermedades infecciosas.
@@ -132,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de principio activo único, forma farmacéutica comprimido)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Glimepiride 3 Mg (glimepiride) prescribing information, Lifsa Drugs LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51157849-7990-4a8b-ae50-eda1baf93cfa) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GLIMEPIRIDA SANDOZ 4 mg COMPRIMIDOS EFG | Sección con fuente añadida | [GLIMEPIRIDA SANDOZ 4 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/67058/FT_67058.html) |
 
 <!-- review:end log -->
 

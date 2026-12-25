@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 149
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 description: "Carteolol: usos conocidos y estado de comercialización en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -87,6 +87,19 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-carteolol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ARTEOPTIC 2% COLIRIO DE LIBERACION PROLONGADA (número de registro 66366), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Hipertensión intraocular.
+> - Glaucoma crónico de ángulo abierto.
+
+Fuente: [ARTEOPTIC 2% COLIRIO DE LIBERACION PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66366/FT_66366.html), sección 4.1 Indicaciones terapéuticas; número de registro 66366; ficha técnica actualizada: 2024-05-31; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-carteolol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no el prospecto)**: bronquitis, asma (incluidos asma intrínseco y alérgico), enfisema pulmonar, diabetes mellitus, cetoacidosis diabética, miastenia gravis y enfermedades de la unión neuromuscular, bloqueo auriculoventricular, insuficiencia cardíaca (incluida la congestiva) y anafilaxia.
@@ -97,6 +110,18 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
   Entre las de gravedad moderada figuran corticoides (hidrocortisona, dexametasona, betametasona, triamcinolona, budesonida), anticolinérgicos (atropina, hiosciamina, metescopolamina, diciclomina), bupropión, cimetidina, canagliflozina, dapagliflozina, clorpropamida y sales de calcio. Las de gravedad menor incluyen ácido acetilsalicílico y óxido de magnesio.
 
 Las advertencias y contraindicaciones del prospecto de la AEMPS no estaban disponibles; consultar el prospecto para la información de seguridad oficial.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ARTEOPTIC 2% COLIRIO DE LIBERACION PROLONGADA | Sección con fuente añadida | [ARTEOPTIC 2% COLIRIO DE LIBERACION PROLONGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66366/FT_66366.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 725
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "sapropterin"
 predicted_indications: ["disorder of tyrosine metabolism", "teratogenic Pierre Robin syndrome"]
 description: "Sapropterin: nueva indicación predicha, Trastorno del metabolismo de la tirosina (disorder of tyrosine metabolism) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 6; autorizadas no comercializadas: 4)"
@@ -99,6 +99,19 @@ Se muestran 5 de 10 autorizaciones con este principio activo en los datos de CIM
 
 La lista muestra las cinco autorizaciones principales; el texto de indicación aprobada no figura en los datos locales.
 
+<!-- review:begin es-lsmpc-20261225-sapropterin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SAPROPTERINA TEVA 100 MG COMPRIMIDOS SOLUBLES EFG (número de registro 87916), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Sapropterina Teva está indicado para el tratamiento de la hiperfenilalaninemia (HPA) en pacientes adultos y pediátricos de cualquier edad, que sufren fenilcetonuria (PKU), que han mostrado responder a este tipo
+> de tratamiento (ver sección 4.2).
+
+Fuente: [SAPROPTERINA TEVA 100 MG COMPRIMIDOS SOLUBLES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/87916/FT_87916.html), sección 4.1 Indicaciones terapéuticas; número de registro 87916; ficha técnica actualizada: 2026-10-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-sapropterin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 21 interacciones de nivel moderado. Las principales corresponden a:
@@ -127,11 +140,12 @@ La predicción carece de ensayos clínicos y de literatura que estudie directame
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Zelvysia (sapropterin dihydrochloride) prescribing information, Aucta Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8de84882-dd24-46f2-8416-5e492d4275d1) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SAPROPTERINA TEVA 100 MG COMPRIMIDOS SOLUBLES EFG | Sección con fuente añadida | [SAPROPTERINA TEVA 100 MG COMPRIMIDOS SOLUBLES EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/87916/FT_87916.html) |
 
 <!-- review:end log -->
 

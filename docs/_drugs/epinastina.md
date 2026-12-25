@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00751
 monitor_inn: "Epinastine"
 predicted_indications: ["rosacea conjunctivitis", "allergic urticaria"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Epinastina: nueva indicación predicha, Conjuntivitis rosácea (rosacea conjunctivitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 0)"
 ---
 
@@ -85,6 +85,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 Todas las autorizaciones registradas en España para epinastina están canceladas y no hay ninguna vigente. La forma farmacéutica registrada es colirio en solución. El texto de la indicación aprobada no consta en los datos locales.
 
+<!-- review:begin es-lsmpc-20261225-epinastina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RELESTAT 0,5 mg/ml COLIRIO EN SOLUCION (número de registro 65574), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento de los síntomas de la conjuntivitis alérgica estacional.
+
+Fuente: [RELESTAT 0,5 mg/ml COLIRIO EN SOLUCION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65574/FT_65574.html), sección 4.1 Indicaciones terapéuticas; número de registro 65574; ficha técnica actualizada: 2025-06-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-epinastina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -101,6 +113,19 @@ La predicción no cuenta con ensayos clínicos ni publicaciones que estudien dir
 - Estudios preclínicos o clínicos que evalúen directamente epinastina en esta enfermedad.
 - Información de seguridad obtenida del prospecto de la AEMPS, hoy no disponible en los datos compilados.
 - Confirmar el contexto regulatorio y la disponibilidad de una formulación oftálmica, dado que todas las autorizaciones están canceladas.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RELESTAT 0,5 mg/ml COLIRIO EN SOLUCION | Sección con fuente añadida | [RELESTAT 0,5 mg/ml COLIRIO EN SOLUCION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65574/FT_65574.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

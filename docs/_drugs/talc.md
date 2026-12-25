@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 761
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Talc: nueva indicación predicha, Enfermedad trombótica (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (la autorización no incluye tex…"
 monitor_inn: "talc"
 predicted_indications: ["thrombotic disease", "exostosis", "rheumatoid arthritis", "bronchitis", "heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "vein disease", "fibromyalgia", "myositis fibrosa"]
@@ -122,6 +122,19 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-talc-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMNIOLINA POMADA (número de registro 32958), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Prevención y tratamiento de la dermatitis del área del pañal y prevención de las escoceduras e irritaciones en otras zonas de roce con la ropa u otras zonas de la piel.
+> Amniolina pomada está indicada en niños y adultos incontinentes.
+
+Fuente: [AMNIOLINA POMADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/32958/FT_32958.html), sección 4.1 Indicaciones terapéuticas; número de registro 32958; ficha técnica actualizada: 2016-10-24; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-talc-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: no se encontraron interacciones en la consulta realizada.
@@ -155,6 +168,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Steritalc 2G (talc) prescribing information, Novatech SA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c94e51d9-beef-4b06-e053-2a95a90a754a) |
 | 2026-12-01 | «se comercializa como polvo cutáneo» → consta en CIMA en pomada y polvo cutáneo | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «Casen Recordati, autorización vigente» → eliminado; titulares en la tabla | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMNIOLINA POMADA | Sección con fuente añadida | [AMNIOLINA POMADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/32958/FT_32958.html) |
 
 <!-- review:end log -->
 

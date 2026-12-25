@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 174
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Chlorpromazine"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "congenital disorder of glycosylation with defective fucosylation", "myopia X-linked", "syndromic myopia", "hydranencephaly (disease)", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia 26, X-linked, female-limited", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "atypical glycine encephalopathy"]
 description: "Chlorpromazine: nueva indicación predicha, Distrofia retiniana con o sin anomalías extraoculares (retinal dystrophy with or without extraocular anomalies) (nivel de evidencia L5). Indicación original…"
@@ -94,6 +94,19 @@ Las autorizaciones de la tabla son de medicamentos de un solo principio activo y
 
 <!-- review:end es-lic-20261201s-chlorpromazine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-chlorpromazine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LARGACTIL 40mg/ml GOTAS ORALES EN SOLUCION (número de registro 23661), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Estados de agitación psicomotriz: psicosis agudas, crisis maniacas, accesos delirantes, síndromes confusionales, procesos psicogeriátricos, etc.
+> - Procesos psicóticos: esquizofrenia, síndromes delirantes crónicos.
+
+Fuente: [LARGACTIL 40mg/ml GOTAS ORALES EN SOLUCION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/23661/FT_23661.html), sección 4.1 Indicaciones terapéuticas; número de registro 23661; ficha técnica actualizada: 2023-09-18; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-chlorpromazine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del texto del prospecto, por lo que deben verificarse): síndrome de QT largo (incluido el familiar), torsades de pointes, parada cardíaca súbita, enfermedad de la conducción cardíaca, infarto de miocardio, hipotensión ortostática, síndrome de taquicardia postural ortostática, atrofia multisistémica, epilepsia, enfermedades de los ganglios basales, distonía focal de la mano, blefaroespasmo, enfermedad hepática, enfermedad de la vesícula biliar, trombocitopenia, neutropenia, agranulocitosis, leucopenia, anemias (incluida la macrocítica), hemoglobinopatías, hiperglucemia, obesidad, hiperplasia benigna de próstata, carcinoma de mama femenino y abuso o dependencia de sustancias.
@@ -125,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: chlorpromazine prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bd02d051-2a34-4cd3-a137-b965c0381267) |
 | 2026-12-01 | «todas vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LARGACTIL 40mg/ml GOTAS ORALES EN SOLUCION | Sección con fuente añadida | [LARGACTIL 40mg/ml GOTAS ORALES EN SOLUCION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/23661/FT_23661.html) |
 
 <!-- review:end log -->
 

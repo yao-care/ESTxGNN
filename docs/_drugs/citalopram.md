@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 184
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CITALOPRAM"
 predicted_indications: ["obsessive-compulsive disorder", "paranoid personality disorder", "schizoid personality disorder", "histrionic personality disorder (disease)", "schizotypal personality disorder"]
 description: "Citalopram: nueva indicación predicha, Trastorno obsesivo-compulsivo (obsessive-compulsive disorder) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
@@ -112,6 +112,21 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-citalopram-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CITALOPRAM COMBIX 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 66263), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Episodios depresivos mayores.
+> Tratamiento preventivo de las recaídas/recurrencias de la depresión.
+> Trastorno de angustia con o sin agorafobia.
+> Trastorno obsesivo compulsivo (TOC).
+
+Fuente: [CITALOPRAM COMBIX 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66263/FT_66263.html), sección 4.1 Indicaciones terapéuticas; número de registro 66263; ficha técnica actualizada: 2026-04-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-citalopram-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y enfermedades de riesgo (según el grafo de conocimiento, no según el texto del prospecto)**: síndrome de QT largo (incluida la forma familiar), torsades de pointes, epilepsia, trastorno bipolar y trastorno afectivo mayor, enfermedad hepática, enfermedad de la vesícula biliar, déficit de potasio, trastornos de la coagulación, enfermedad cardíaca y cardiovascular, síndrome neuroléptico maligno, síndrome de secreción inadecuada de ADH (incluida la forma nefrogénica) y síndrome serotoninérgico.
@@ -156,6 +171,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se muestran 5 de las 20 autorizaciones vigentes (todas de medicamentos de un único principio activo)" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CITALOPRAM COMBIX 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [CITALOPRAM COMBIX 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/66263/FT_66263.html) |
 
 <!-- review:end log -->
 

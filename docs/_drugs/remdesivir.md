@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 691
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Remdesivir: nueva indicación predicha, Neoplasia endocrina múltiple (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (los textos de indicación de la…"
 monitor_inn: "REMDESIVIR"
 predicted_indications: ["multiple endocrine neoplasia", "HIV infectious disease", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "homozygous familial hypercholesterolemia"]
@@ -97,6 +97,20 @@ Ambas autorizaciones corresponden a Gilead Sciences Ireland Unlimited Company y 
 
 <!-- review:end es-lic-20261124-remdesivir-1 -->
 
+<!-- review:begin es-lsmpc-20261225-remdesivir-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VEKLURY 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 1201459002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Veklury está indicado para el tratamiento de la enfermedad por coronavirus 2019 (COVID-19) en:
+> - pacientes adultos y pediátricos (de al menos 4 semanas de edad y que pesen al menos 3 kg) con neumonía que requieren oxígeno suplementario (oxígeno de alto o bajo flujo u otra ventilación no invasiva al inicio del tratamiento)
+> - pacientes adultos y pediátricos (que pesen al menos 40 kg) que no requieren oxígeno suplementario y que presentan un riesgo más alto de evolucionar a COVID-19 grave (ver sección 5.1).
+
+Fuente: [VEKLURY 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201459002/FT_1201459002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1201459002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-remdesivir-1 -->
+
 ## Consideraciones de Seguridad
 
 **Interacciones Farmacológicas**: la consulta de interacciones se completó y devolvió 100 interacciones registradas. Las primeras 20 mostradas son todas de nivel moderado, entre ellas: acarbosa, doxiciclina, pioglitazona, anfotericina B (y su complejo lipídico), bupropión, mesalazina, balsalazida, ácido quenodesoxicólico, claritromicina, minociclina, oxandrolona, oximetolona, tetraciclina, vancomicina, kanamicina, naltrexona, levofloxacino, neomicina y olsalazina.
@@ -128,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Veklury (remdesivir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0978fa8-53ff-4ca2-82a7-567fd3e958ca) |
 | 2026-11-24 | «ambas vigentes» → 1201459001 revocada | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «comercializado como Veklury» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VEKLURY 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [VEKLURY 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1201459002/FT_1201459002.html) |
 
 <!-- review:end log -->
 

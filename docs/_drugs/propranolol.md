@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 670
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PROPRANOLOL"
 predicted_indications: ["distal myopathy, Tateyama type", "congenital myopathy with excess of thin filaments", "chondroma", "cirrhotic cardiomyopathy"]
 description: "Propranolol: nueva indicación predicha, Miopatía distal tipo Tateyama (distal myopathy, Tateyama type) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 11 (comercializadas: 11)"
@@ -109,6 +109,21 @@ Todas las autorizaciones son de principio activo único; entre ellas figuran Pro
 
 <!-- review:end es-lic-20261124b-propranolol-1 -->
 
+<!-- review:begin es-lsmpc-20261225-propranolol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PROPRANOLOL TARBIS 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 89692), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Angina de pecho.
+> - Hipertensión.
+> - Profilaxis a largo plazo del infarto de miocardio tras la recuperación de un infarto agudo de miocardio.
+> - Cardiomiopatía obstructiva hipertrófica.
+
+Fuente: [PROPRANOLOL TARBIS 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89692/FT_89692.html), sección 4.1 Indicaciones terapéuticas; número de registro 89692; ficha técnica actualizada: 2026-05-22; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-propranolol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): bronquitis, trastornos de ansiedad, enfermedad renal, pancreatitis, enfermedad hepática, enfermedad de la vesícula biliar, lupus eritematoso sistémico, miopatía y enfermedades musculares, parálisis periódica familiar, diabetes mellitus, cetoacidosis diabética, gota, hiperparatiroidismo, encefalopatía hepática, anuria, miastenia gravis, entre otras.
@@ -144,6 +159,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Inderal Xl (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac196ff5-9215-402b-bc57-69aa87f8bade) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número; «Las restantes» → «entre ellas» | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PROPRANOLOL TARBIS 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [PROPRANOLOL TARBIS 40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/89692/FT_89692.html) |
 
 <!-- review:end log -->
 

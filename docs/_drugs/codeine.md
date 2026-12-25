@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 205
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Codeine"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia", "allergic urticaria"]
 description: "Codeine: nueva indicación predicha, Enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 4)"
@@ -103,6 +103,18 @@ Entre las autorizaciones figura una revocada (20709, Fludan Codeína 10 mg/5 ml 
 
 <!-- review:end es-lic-20261112-codeine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-codeine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CODEISAN 1,26 mg/ml JARABE (número de registro 5255), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento sintomático de la tos improductiva.
+
+Fuente: [CODEISAN 1,26 mg/ml JARABE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/5255/FT_5255.html), sección 4.1 Indicaciones terapéuticas; número de registro 5255; ficha técnica actualizada: 2026-11-20; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-codeine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, insuficiencia hepática y hepatopatía, epilepsia, insomnio, EPOC, trastornos de ansiedad y neuróticos, distimia, porfiria, enfermedad renal, pancreatitis, enfermedad de la vesícula biliar, trombocitopenia, hipotiroidismo/mixedema, úlcera péptica, enfermedad inflamatoria intestinal, gastritis, trastornos psicóticos y esquizoafectivos, y dermatitis herpetiforme.
@@ -138,6 +150,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "Las 6 autorizaciones son de monofármaco y están vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | «Hay una sexta autorización vigente» → figura una revocada (20709) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CODEISAN 1,26 mg/ml JARABE | Sección con fuente añadida | [CODEISAN 1,26 mg/ml JARABE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/5255/FT_5255.html) |
 
 <!-- review:end log -->
 

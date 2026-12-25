@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB01167
 monitor_inn: "Itraconazole"
 predicted_indications: ["pneumocystosis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Itraconazol: nueva indicación predicha, neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 13 (comercializadas: 11)"
 ---
 
@@ -101,6 +101,20 @@ Se muestran 5 de 13 autorizaciones con este principio activo en los datos de CIM
 
 Se muestran 5 de las 13 autorizaciones registradas (11 vigentes y 2 canceladas).
 
+<!-- review:begin es-lsmpc-20261225-itraconazol-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ITRAGERM 50 MG CAPSULAS DURAS (número de registro 77459), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Itragerm 50 mg cápsulas duras está indicado -si el tratamiento tópico no es efectivo o no es adecuado- para el tratamiento de las siguientes infecciones fúngicas:
+> - Dermatomicosis (p. ej., tiña corporal, tiña inguinal, tiña del pie, tiña de la mano, tiña ungueal)
+> - Pitiriasis versicolor.
+
+Fuente: [ITRAGERM 50 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77459/FT_77459.html), sección 4.1 Indicaciones terapéuticas; número de registro 77459; ficha técnica actualizada: 2026-12-04; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-itraconazol-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -117,6 +131,19 @@ La predicción se apoya solo en el modelo: no hay ensayos clínicos y ninguna pu
 - Datos detallados del mecanismo de acción y una justificación de por qué podría actuar en un organismo con poco ergosterol
 - Revisión del prospecto de la AEMPS para obtener advertencias, contraindicaciones e interacciones
 - Comparación con los tratamientos y profilaxis habituales de la neumocistosis antes de plantear cualquier ensayo clínico
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ITRAGERM 50 MG CAPSULAS DURAS | Sección con fuente añadida | [ITRAGERM 50 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/77459/FT_77459.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

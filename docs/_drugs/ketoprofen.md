@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 441
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ketoprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "WHIM syndrome", "juvenile arthritis due to defect in LACC1"]
 description: "Ketoprofen: nueva indicación predicha, Displasia acromesomélica, tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (nivel de evidencia L5). Indicación original: No consta en los da…"
@@ -97,6 +97,18 @@ Entre las autorizaciones figuran también FASTUM 50 mg cápsulas duras, ORUDIS R
 
 <!-- review:end es-lic-20261105-ketoprofen-1 -->
 
+<!-- review:begin es-lsmpc-20261225-ketoprofen-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FASTUM 25 mg/g GEL (número de registro 56387), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Afecciones dolorosas, flogísticas o traumáticas, de las articulaciones, tendones, ligamentos y músculos (artritis, periartritis, artrosinovitis, tendinitis, tenosinovitis, bursitis, contusiones, distorsiones, luxaciones, lesiones meniscales de la rodilla, tortícolis, lumbalgias).
+
+Fuente: [FASTUM 25 mg/g GEL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56387/FT_56387.html), sección 4.1 Indicaciones terapéuticas; número de registro 56387; ficha técnica actualizada: 2026-04-23; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-ketoprofen-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones (según el grafo de conocimiento, no texto de prospecto)**: hipertensión, insuficiencia hepática, enfermedad renal, úlcera péptica (incluida la activa), trastornos de la coagulación, infarto de miocardio, trombosis coronaria, hemoglobinopatía y enfermedad cardiovascular o cardíaca en general.
@@ -129,6 +141,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «Las restantes son» → «figuran también»; estado de ORUDIS RETARD y KETOPROFENO DOMPE | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Orudis (ketoprofen) prescribing information, Allegis Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=47d0b808-7142-c7a9-e063-6394a90a6e0d) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FASTUM 25 mg/g GEL | Sección con fuente añadida | [FASTUM 25 mg/g GEL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/56387/FT_56387.html) |
 
 <!-- review:end log -->
 

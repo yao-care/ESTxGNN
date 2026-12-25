@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 282
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "eletriptan"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis", "sciatic neuropathy"]
 description: "Eletriptan: nueva indicación predicha, Atrophoderma vermiculata (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 10 (comercializadas: 8)"
@@ -106,6 +106,18 @@ Se muestran las 10 autorizaciones con este principio activo en los datos de CIMA
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-eletriptan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RELPAX 40 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 64125), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Relpax está indicado para el tratamiento agudo de la fase de cefalea de los ataques de migraña, con o sin aura, para adultos.
+
+Fuente: [RELPAX 40 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64125/FT_64125.html), sección 4.1 Indicaciones terapéuticas; número de registro 64125; ficha técnica actualizada: 2024-05-29; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-eletriptan-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, enfermedad coronaria, infarto de miocardio, isquemia miocárdica, angina de Prinzmetal, ictus y trastornos cerebrovasculares, accidente isquémico transitorio, isquemia cerebral, insuficiencia vertebrobasilar, enfermedad vascular periférica, enfermedad de Raynaud, enfermedad isquémica intestinal, insuficiencia y enfermedad hepática, síndrome serotoninérgico, migraña hemipléjica familiar o esporádica, entre otras.
@@ -137,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 10 autorizaciones vigentes (todas de principio activo único)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Relpax (eletriptan hydrobromide) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a501dbd-3ea8-47e4-9fcb-07035b8c8c9e) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RELPAX 40 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [RELPAX 40 mg COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/64125/FT_64125.html) |
 
 <!-- review:end log -->
 

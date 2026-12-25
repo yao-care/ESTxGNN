@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "carboplatin"
 predicted_indications: ["rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "adult germ cell tumor", "cervical mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "endometrial mucinous adenocarcinoma", "villoglandular endometrial endometrioid adenocarcinoma", "endometrial mixed adenocarcinoma", "extrahepatic bile duct mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Carboplatin: nueva indicación predicha, Adenocarcinoma mucinoso de recto (rectum mucinous adenocarcinoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 6 (comercializadas: 5)"
 ---
 
@@ -68,6 +68,22 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin es-lsmpc-20261225-carboplatin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CARBOPLATINO TEVA 10 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 65108), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Carboplatino está indicado en el tratamiento de
+> 1. Carcinoma Ovárico Avanzado de origen epitelial en:
+> - tratamiento de elección
+> - tratamiento de segunda línea, después de que otros tratamientos hayan fallado.
+> 2. Carcinoma de células pequeñas de pulmón asociado a otros tratamientos quimioterápicos.
+
+Fuente: [CARBOPLATINO TEVA 10 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65108/FT_65108.html), sección 4.1 Indicaciones terapéuticas; número de registro 65108; ficha técnica actualizada: 2026-09-28; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-carboplatin-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -123,11 +139,12 @@ La predicción se apoya solo en el puntaje del modelo (0,9928), sin ensayos clí
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CARBOPLATINO TEVA 10 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [CARBOPLATINO TEVA 10 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65108/FT_65108.html) |
 
 <!-- review:end log -->
 

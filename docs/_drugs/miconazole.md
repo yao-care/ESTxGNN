@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 524
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Miconazole"
 predicted_indications: ["acne (disease)"]
 description: "Miconazole: nueva indicación predicha, acné (acne (disease)) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 3 (comercializadas: 2)"
@@ -95,6 +95,18 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- review:end es-lic-20261201s-miconazole-1 -->
 
+<!-- review:begin es-lsmpc-20261225-miconazole-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DAKTARIN 20 MG/G GEL ORAL (número de registro 55962), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Daktarin está indicado en el tratamiento de la candidiasis orofaríngea y esofágica en adultos, niños y lactantes de 4 meses de edad y mayores (ver secciones 4.3 y 4.4).
+
+Fuente: [DAKTARIN 20 MG/G GEL ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55962/FT_55962.html), sección 4.1 Indicaciones terapéuticas; número de registro 55962; ficha técnica actualizada: 2026-06-30; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-miconazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Posibles enfermedades de precaución**: enfermedad hepática y enfermedad de la vesícula biliar.
@@ -124,6 +136,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «2 vigentes y 1 cancelada» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DAKTARIN 20 MG/G GEL ORAL | Sección con fuente añadida | [DAKTARIN 20 MG/G GEL ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/55962/FT_55962.html) |
 
 <!-- review:end log -->
 

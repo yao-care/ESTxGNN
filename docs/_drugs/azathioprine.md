@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Azathioprine"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "WHIM syndrome", "granulomatous disease, chronic, autosomal recessive, 5", "osteoarthritis", "granulomatous disease with defect in neutrophil chemotaxis", "acromesomelic dysplasia, Hunter-Thompson type"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Azathioprine: nueva indicación predicha, Síndrome de microftalmía colobomatosa con displasia rizomélica (colobomatous microphthalmia-rhizomelic dysplasia syndro… (nivel de evidencia L5). Indicación o…"
 ---
 
@@ -93,6 +93,19 @@ La azatioprina está comercializada en España en comprimidos (incluidos comprim
 
 <!-- review:end es-lic-20261124b-azathioprine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-azathioprine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IMMUFALK 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 78164), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Immufalk está indicado, en tratamientos inmunosupresores como adyuvante de otros inmunosupresores que constituyen el pilar del tratamiento (inmunosupresión básica).
+> Immufalk comprimidos está indicado, asociado a otros corticoides o agentes inmunosupresores, en la profilaxis del rechazo en pacientes con trasplantes alogénicos de riñón, hígado, corazón, pulmón o páncreas. También reduce las necesidades de corticosteroides de las personas que reciben trasplantes renales.
+
+Fuente: [IMMUFALK 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78164/FT_78164.html), sección 4.1 Indicaciones terapéuticas; número de registro 78164; ficha técnica actualizada: 2026-01-02; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-azathioprine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 100 interacciones. Las de nivel moderado incluyen mesalazina, balsalazida, olsalazina y sulfasalazina. Las de nivel leve incluyen acetato, gluconato y sulfato de zinc. Hay además interacciones de gravedad no clasificada con fármacos como anfotericina B, ácido acetilsalicílico, metformina, omeprazol y doxiciclina, entre otros.
@@ -120,6 +133,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1542 (azathioprine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1542) |
 | 2026-11-24 | «comercializada … en polvo para solución inyectable» → la presentación inyectable está revocada | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IMMUFALK 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [IMMUFALK 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/78164/FT_78164.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 608
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Panitumumab: nueva indicación predicha, Osteoporosis inducida por fármacos (nivel de evidencia L5). Indicación original: Neoplasia maligna metastásica de colon (según la base de conocimiento…"
 monitor_inn: "PANITUMUMAB"
 predicted_indications: ["drug-induced osteoporosis", "severe nonproliferative diabetic retinopathy"]
@@ -94,6 +94,21 @@ Titular: Amgen Europe B.V.
 
 <!-- review:end es-lic-20261105-panitumumab-1 -->
 
+<!-- review:begin es-lsmpc-20261225-panitumumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VECTIBIX 20 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION (número de registro 07423001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Vectibix está indicado para el tratamiento de pacientes adultos con carcinoma colorrectal metastásico (CCRm) con RAS no mutado (wild-type):
+> - en primera línea en combinación con FOLFOX o FOLFIRI.
+> - en segunda línea en combinación con FOLFIRI en pacientes que han recibido primera línea con quimioterapia basada en fluoropirimidinas (excepto irinotecán).
+> - en monoterapia tras el fracaso de regímenes de quimioterapia que contengan fluoropirimidina, oxaliplatino e irinotecán.
+
+Fuente: [VECTIBIX 20 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/07423001/FT_07423001.html), sección 4.1 Indicaciones terapéuticas; número de registro 07423001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-panitumumab-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -137,6 +152,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Las tres autorizaciones son vigentes y de principio activo único" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Vectibix (panitumumab) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e0fa4bca-f245-4d92-ae29-b0c630a315c2) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VECTIBIX 20 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | Sección con fuente añadida | [VECTIBIX 20 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/07423001/FT_07423001.html) |
 
 <!-- review:end log -->
 

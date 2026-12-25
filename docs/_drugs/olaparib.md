@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 585
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Olaparib: usos conocidos y estado de comercialización en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -87,6 +87,21 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-olaparib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LYNPARZA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 114959002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Cáncer de ovario
+> Lynparza está indicado como monoterapia para el:
+> - tratamiento de mantenimiento de pacientes adultas con cáncer de ovario epitelial de alto grado avanzado (estadios FIGO III y IV) con mutación BRCA1/2 (germinal y/o somática), de trompa de Falopio o peritoneal primario, que están en respuesta (completa o parcial) tras haber completado una primera línea de quimioterapia basada en platino.
+> - tratamiento de mantenimiento de pacientes adultas con cáncer de ovario epitelial de alto grado, trompa de Falopio, o peritoneal primario, en recaída, sensible a platino, que están en respuesta (completa o parcial) a quimioterapia basada en platino.
+
+Fuente: [LYNPARZA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/114959002/FT_114959002.html), sección 4.1 Indicaciones terapéuticas; número de registro 114959002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-olaparib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -107,6 +122,18 @@ Se muestran las 6 autorizaciones con este principio activo en los datos de CIMA 
   Entre las de gravedad moderada figuran metformina, alosetrón, bupropión, cimetidina, miconazol, clotrimazol, glibenclamida, ondansetrón, repaglinida, rosuvastatina y simvastatina, entre otras. Las interacciones con claritromicina, aprepitant y miconazol son compatibles con un efecto sobre el metabolismo hepático (CYP3A), pero este punto debe confirmarse en el prospecto.
 
 Para advertencias y contraindicaciones, consultar el prospecto, ya que no se dispone de esos datos en la información compilada.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LYNPARZA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [LYNPARZA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/114959002/FT_114959002.html) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

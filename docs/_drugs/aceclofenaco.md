@@ -8,7 +8,7 @@ indication_count: 7
 drugbank_id: DB06736
 monitor_inn: "Aceclofenac"
 predicted_indications: ["brachyolmia-amelogenesis imperfecta syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "hypermobility of coccyx", "Kummell disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Aceclofenaco: nueva indicación predicha, Síndrome de braquiolmia-amelogénesis imperfecta (brachyolmia-amelogenesis imperfecta syndrome) (nivel de evidencia L5)."
 ---
 
@@ -90,6 +90,18 @@ Se muestran 5 de 16 autorizaciones con este principio activo en los datos de CIM
 
 El listado puede no incluir todas las autorizaciones existentes. Los datos locales no recogen el texto de indicación aprobada para estos productos.
 
+<!-- review:begin es-lsmpc-20261225-aceclofenaco-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AIRTAL DIFUCREM 15 mg/g CREMA (número de registro 60191), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento sintomático del dolor e inflamación asociados a traumatismos y trastornos musculoesqueléticos tales como tendinitis, tenosinovitis, esguinces, luxaciones, periartritis, distensiones, lumbago y tortícolis.
+
+Fuente: [AIRTAL DIFUCREM 15 mg/g CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60191/FT_60191.html), sección 4.1 Indicaciones terapéuticas; número de registro 60191; ficha técnica actualizada: 2025-04-25; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-aceclofenaco-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -107,6 +119,19 @@ La predicción se apoya solo en el puntaje del modelo. No existen ensayos clíni
 - Búsqueda sistemática de literatura y registros de ensayos que estudien directamente esta enfermedad.
 - Evaluación de la plausibilidad biológica con expertos en displasias esqueléticas y trastornos del esmalte dental.
 - Valoración de la seguridad del uso de AINE en esta población antes de plantear cualquier estudio.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AIRTAL DIFUCREM 15 mg/g CREMA | Sección con fuente añadida | [AIRTAL DIFUCREM 15 mg/g CREMA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/60191/FT_60191.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

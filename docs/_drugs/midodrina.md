@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00211
 monitor_inn: "Midodrine"
 predicted_indications: ["variably protease-sensitive prionopathy", "faciodigitogenital syndrome", "attention deficit-hyperactivity disorder", "hypotensive disorder", "attention deficit hyperactivity disorder, inattentive type", "sinoatrial node disease", "monogenic obesity", "specific developmental disorder", "obsolete hypertelorism (disease)", "sinoatrial block"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Midodrina: nueva indicación predicha, Prionopatía variablemente sensible a proteasas (variably protease-sensitive prionopathy) (nivel de evidencia L5)."
 ---
 
@@ -86,6 +86,18 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-midodrina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GUTRON 5 mg COMPRIMIDOS (número de registro 65058), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Gutron está indicado para el tratamiento de la hipotensión ortostática severa debida a disfunciones en el sistema nervioso autónomo, cuando las medidas correctoras no han sido eficaces y otras formas de tratamiento son inadecuadas.
+
+Fuente: [GUTRON 5 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65058/FT_65058.html), sección 4.1 Indicaciones terapéuticas; número de registro 65058; ficha técnica actualizada: 2021-07-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-midodrina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -125,6 +137,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: midodrine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17b24a0b-03e4-4b58-87ab-3d66fec30226) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: midodrine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17b24a0b-03e4-4b58-87ab-3d66fec30226) |
 | 2026-12-22 | Título de informe duplicado eliminado | Corregido | [Generación de informes de TxGNN (página de este sitio)](https://estxgnn.yao.care/drugs/midodrina/) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GUTRON 5 mg COMPRIMIDOS | Sección con fuente añadida | [GUTRON 5 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/65058/FT_65058.html) |
 
 <!-- review:end log -->
 

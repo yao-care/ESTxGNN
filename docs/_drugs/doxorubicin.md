@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 264
 evidence_level: L1
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "doxorubicin"
 predicted_indications: ["Ewing sarcoma", "well-differentiated fetal adenocarcinoma of the lung", "primary pulmonary lymphoma", "pulmonary blastoma", "monocytic leukemia", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "parameningeal embryonal rhabdomyosarcoma", "rhabdomyosarcoma (disease)"]
 description: "Doxorubicin: nueva indicación predicha, Sarcoma de Ewing (Ewing sarcoma) (nivel de evidencia L1). En España, autorizaciones de la AEMPS: 10 (comercializadas: 7; autorizadas no comercializadas: 1)"
@@ -141,6 +141,25 @@ Nota: varios productos son formulaciones liposomales (Caelyx, Myocet, Zolsketil)
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-doxorubicin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FARMIBLASTINA 2 MG/ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN (número de registro 59739), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Farmiblastina está indicada en procesos neoplásicos tales como:
+> - Cáncer de mama en estadíos iniciales (en combinación con otros quimioterápicos y/o cirugía) y en fases avanzadas (como agente único o en terapia combinada).
+> - Sarcomas óseos y/o de partes blandas en fases avanzadas, tales como sarcoma osteogénico y sarcoma de Ewing (como agente único o en terapia combinada).
+> - Carcinoma pulmonar avanzado de células microcíticas y no microcíticas (como agente único o en terapia combinada).
+> - Carcinoma gástrico avanzado (como agente único o en terapia combinada).
+> - Linfomas malignos, tipo enfermedad de Hodgkin y linfomas no Hodgkin en fases avanzadas (como agente único o en terapia combinada)
+> - Cáncer de tiroides en fases avanzadas.
+> - Tumores ginecológicos y genitourinarios en fases avanzadas, como carcinoma de vejiga, carcinoma de testículo, cáncer de ovario, carcinoma prostático, cáncer de endometrio, preferiblemente en terapia combinada.
+
+Fuente: [FARMIBLASTINA 2 MG/ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59739/FT_59739.html), sección 4.1 Indicaciones terapéuticas; número de registro 59739; ficha técnica actualizada: 2025-10-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-doxorubicin-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -190,6 +209,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se muestran 5 de las 10 autorizaciones vigentes (todas monofármaco):" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FARMIBLASTINA 2 MG/ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Sección con fuente añadida | [FARMIBLASTINA 2 MG/ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/59739/FT_59739.html) |
 
 <!-- review:end log -->
 

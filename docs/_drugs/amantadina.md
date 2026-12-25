@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB00915
 monitor_inn: "Amantadine"
 predicted_indications: ["Rasmussen subacute encephalitis", "transaldolase deficiency", "myelitis", "PLA2G6-associated neurodegeneration"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Amantadina: nueva indicación predicha, Encefalitis subaguda de Rasmussen (Rasmussen subacute encephalitis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 1 (comercializadas: 1)"
 ---
 
@@ -81,6 +81,19 @@ Se muestra la única autorización con este principio activo en los datos de CIM
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-amantadina-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMANTADINE LEVEL 100 mg CAPSULAS DURAS (número de registro 44541), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Tratamiento de los síntomas característicos y profilaxis de la gripe A, cuando el virus (Influenza A) está circulando en la comunidad.
+> El uso adecuado de amantadina para la prevención de la gripe se debe determinar caso por caso en función de las circunstancias y la población que necesite protección cuando el virus (Influenza A) está circulando en la comunidad.
+
+Fuente: [AMANTADINE LEVEL 100 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/44541/FT_44541.html), sección 4.1 Indicaciones terapéuticas; número de registro 44541; ficha técnica actualizada: 2025-01-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-amantadina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -97,6 +110,19 @@ La predicción se apoya solo en el modelo (nivel L5), sin ensayos clínicos ni l
 - Obtener datos del mecanismo de acción desde DrugBank.
 - Realizar una revisión de la literatura sobre antagonistas NMDA y excitotoxicidad en la encefalitis de Rasmussen.
 - Evaluar estudios preclínicos o series de casos que justifiquen avanzar a un ensayo clínico.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMANTADINE LEVEL 100 mg CAPSULAS DURAS | Sección con fuente añadida | [AMANTADINE LEVEL 100 mg CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/44541/FT_44541.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

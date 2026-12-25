@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 858
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Vortioxetine"
 predicted_indications: ["neurotic disorder", "benign paroxysmal torticollis of infancy"]
 description: "Vortioxetine: nueva indicación predicha, Trastorno neurótico (neurotic disorder) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: al menos 20"
@@ -113,6 +113,18 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-vortioxetine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Brintellix 10 mg comprimidos recubiertos con pelicula (número de registro 113891010), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Brintellix está indicado para el tratamiento de episodios de depresión mayor en adultos.
+
+Fuente: [Brintellix 10 mg comprimidos recubiertos con pelicula — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113891010/FT_113891010.html), sección 4.1 Indicaciones terapéuticas; número de registro 113891010; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-vortioxetine-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad (advertencias y contraindicaciones). Los datos compilados sobre interacciones corresponden a dianas farmacológicas (SERT y receptores 5-HT), no a interacciones con otros fármacos, por lo que no permiten identificar combinaciones de riesgo.
@@ -142,6 +154,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Trintellix (vortioxetine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bd0107e5-1cb9-4b40-a6af-fa65fcbe6b4e) |
 | 2026-12-01 | «5 de las 20 autorizaciones vigentes» eliminado (lista parcial; se conserva el resto) | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de Brintellix 10 mg comprimidos recubiertos con pelicula | Sección con fuente añadida | [Brintellix 10 mg comprimidos recubiertos con pelicula — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/113891010/FT_113891010.html) |
 
 <!-- review:end log -->
 

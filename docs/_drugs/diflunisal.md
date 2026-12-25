@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 249
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DIFLUNISAL"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "ankylosing spondylitis", "brachyolmia", "hypermobility of coccyx", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "inflammatory spondylopathy"]
 description: "Diflunisal: nueva indicación predicha, Displasia acromesomélica, tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (nivel de evidencia L5). Indicación original: No consta en los da…"
@@ -89,6 +89,18 @@ La autorización es de tipo monofármaco y su titular es Purpose Pharma Internat
 
 <!-- review:end es-lic-20261201s-diflunisal-1 -->
 
+<!-- review:begin es-lsmpc-20261225-diflunisal-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATTROGY 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 1251929001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Attrogy está indicado para el tratamiento de la amiloidosis hereditaria por transtiretina (ATTRh) en pacientes adultos con polineuropatía en estadio 1 o 2.
+
+Fuente: [ATTROGY 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1251929001/FT_1251929001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1251929001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-diflunisal-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión y trastornos hipertensivos, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, úlcera péptica (incluida la activa), trastornos de la coagulación, infarto de miocardio y trombosis coronaria, enfermedad cardiovascular y cardiopatía, hemoglobinopatías y piouréter.
@@ -123,6 +135,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Dolobid (diflunisal) prescribing information, INA Pharmaceutics Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=725234b2-0e23-45c3-a42d-eb4e62273f9b) |
 | 2026-12-01 | «vigente» → eliminado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ATTROGY 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [ATTROGY 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1251929001/FT_1251929001.html) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Acetazolamide"
 predicted_indications: ["exercise-induced malignant hyperthermia", "hypertrophic cardiomyopathy", "congenital myopathy with excess of thin filaments", "hypertrophic cardiomyopathy due to intensive athletic training", "distal myopathy, Tateyama type", "cirrhotic cardiomyopathy", "cardiomyopathy", "intestinal obstruction", "glycogen storage disease due to acid maltase deficiency, late-onset", "unclassified intestinal pseudoobstruction"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Acetazolamide: nueva indicación predicha, Hipertermia maligna inducida por el ejercicio (exercise-induced malignant hyperthermia) (nivel de evidencia L5). Indicación original: No consta en los datos …"
 ---
 
@@ -89,6 +89,22 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-acetazolamide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EDEMOX 250 mg COMPRIMIDOS (número de registro 24408), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Está indicado en:
+> - el tratamiento de edemas asociados a insuficiencia cardíaca congestiva, edemas de origen medicamentoso y otros cuadros de retención hidrosalina. Puede administrarse en asociación con otros diuréticos cuando se necesite actuar a distintos niveles de la nefrona,
+> - el tratamiento adyuvante del glaucoma de ángulo abierto y glaucoma secundario,
+> - el tratamiento preoperatorio del glaucoma agudo de ángulo cerrado,
+> - el tratamiento adyuvante de la epilepsia (petit mal).
+
+Fuente: [EDEMOX 250 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/24408/FT_24408.html), sección 4.1 Indicaciones terapéuticas; número de registro 24408; ficha técnica actualizada: 2024-10-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-acetazolamide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas / farmacología**: los datos compilados muestran que la acetazolamida se une a varias isoenzimas de la anhidrasa carbónica (CA1, CA4, CA7, CA12, CA14 y CA13 de ratón). Son datos de farmacología de dianas, no interacciones con otros medicamentos.
@@ -119,6 +135,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: acetazolamide prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8e48a25-5f6c-4b5a-a5f2-ee87aabea33b) |
 | 2026-12-01 | «se comercializa en comprimidos» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EDEMOX 250 mg COMPRIMIDOS | Sección con fuente añadida | [EDEMOX 250 mg COMPRIMIDOS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/24408/FT_24408.html) |
 
 <!-- review:end log -->
 

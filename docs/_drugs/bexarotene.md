@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 102
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "bexarotene"
 predicted_indications: ["primary cutaneous B-cell lymphoma", "lymphosarcoma"]
 description: "Bexarotene: nueva indicación predicha, Linfoma cutáneo primario de células B (primary cutaneous B-cell lymphoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
@@ -102,6 +102,18 @@ Las autorizaciones de la tabla corresponden a medicamentos de un único principi
 
 <!-- review:end es-lic-20261201s-bexarotene-1 -->
 
+<!-- review:begin es-lsmpc-20261225-bexarotene-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BEXAROTENO CIPLA 75 MG CAPSULAS BLANDAS EFG (número de registro 86479), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Bexaroteno Cipla está indicado en el tratamiento de las manifestaciones cutáneas de pacientes en estadios avanzados de linfoma cutáneo de células T (LCCT) en pacientes adultos resistentes, al menos, a un tratamiento sistémico.
+
+Fuente: [BEXAROTENO CIPLA 75 MG CAPSULAS BLANDAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86479/FT_86479.html), sección 4.1 Indicaciones terapéuticas; número de registro 86479; ficha técnica actualizada: 2026-10-01; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-bexarotene-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -142,6 +154,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «las dos vigentes» → sin estado | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BEXAROTENO CIPLA 75 MG CAPSULAS BLANDAS EFG | Sección con fuente añadida | [BEXAROTENO CIPLA 75 MG CAPSULAS BLANDAS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86479/FT_86479.html) |
 
 <!-- review:end log -->
 

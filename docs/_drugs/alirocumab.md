@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "ALIROCUMAB"
 predicted_indications: ["ichthyosis, X-linked, without steroid sulfatase deficiency", "disorder of other vitamins and cofactors metabolism and transport", "xanthomatosis (disease)", "46,XY disorder of sexual development due to dihydrotestosterone backdoor pathway biosynthesis defect", "cholesterol catabolic process disease", "46,XY disorder of sex development due to a cholesterol synthesis defect", "dappled diaphyseal dysplasia", "neutral lipid storage disease", "3-hydroxyacyl-CoA dehydrogenase deficiency", "spastic paraplegia-optic atrophy-neuropathy and spastic paraplegia-optic atrophy-neuropathy-related disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alirocumab: nueva indicación predicha, ictiosis ligada al cromosoma X, sin deficiencia de esteroide sulfatasa (ichthyosis, X-linked… (nivel de evidencia L5). Indicación original: No consta en los dat…"
 ---
 
@@ -92,6 +92,21 @@ Se muestran las 9 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-alirocumab-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRALUENT 75 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA (número de registro 1151031002), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Hipercolesterolemia primaria y dislipemia mixta
+> Praluent está indicado en adultos con hipercolesterolemia primaria (familiar heterocigótica y no familiar) o dislipidemia mixta, y en pacientes pediátricos de 8 años y mayores con hipercolesterolemia familiar heterocigótica (HFHe), como tratamiento complementario a la dieta:
+> - en combinación con una estatina o una estatina con otros tratamientos hipolipemiantes en pacientes que no consiguen alcanzar sus objetivos de C-LDL con la dosis máxima tolerada de una estatina o,
+> - en monoterapia o en combinación con otros tratamientos hipolipemiantes en pacientes con intolerancia a las estatinas, o en los que se contraindique el uso de una estatina.
+
+Fuente: [PRALUENT 75 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151031002/FT_1151031002.html), sección 4.1 Indicaciones terapéuticas; número de registro 1151031002; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-alirocumab-1 -->
+
 ## Consideraciones de Seguridad
 
 **Interacciones farmacológicas:** la única interacción registrada corresponde a su diana farmacológica, PCSK9 (proproteína convertasa subtilisina/kexina tipo 9), y es de naturaleza farmacológica, no una interacción con otro medicamento.
@@ -109,6 +124,19 @@ La predicción carece de ensayos clínicos y literatura, y no existe un vínculo
 - Una hipótesis biológica que conecte la inhibición de PCSK9 con el metabolismo del sulfato de colesterol en la piel
 - Estudios preclínicos que respalden la plausibilidad de la indicación
 - Datos completos de mecanismo de acción y de seguridad del prospecto (advertencias y contraindicaciones)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PRALUENT 75 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA | Sección con fuente añadida | [PRALUENT 75 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1151031002/FT_1151031002.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

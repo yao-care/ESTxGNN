@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB04339
 monitor_inn: "Carbocisteine"
 predicted_indications: ["gout"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Carbocisteína: nueva indicación predicha, Gota (gout) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -106,6 +106,18 @@ Las formas farmacéuticas registradas son solución oral, granulado para soluci�
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-carbocisteína-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NOTUS MUCOLÍTICO 50 MG/ML SOLUCIÓN ORAL (número de registro 71628), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Alivio sintomático de las afecciones de las vías respiratorias superiores asociadas con producción excesiva de secreción mucosa, como procesos catarrales y gripales en adultos y adolescentes mayores de 12 años.
+
+Fuente: [NOTUS MUCOLÍTICO 50 MG/ML SOLUCIÓN ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/71628/FT_71628.html), sección 4.1 Indicaciones terapéuticas; número de registro 71628; ficha técnica actualizada: 2026-11-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-carbocisteína-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -126,6 +138,19 @@ La predicción se apoya únicamente en el puntaje del modelo (nivel de evidencia
 - Evaluar experimentalmente si hay efecto sobre el urato, la inflamación inducida por cristales de urato o la vía NLRP3.
 - Analizar la compatibilidad entre las vías de administración actuales (oral) y las requeridas para la nueva indicación.
 - Reevaluar la decisión solo si aparecen estudios que investiguen directamente la gota.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NOTUS MUCOLÍTICO 50 MG/ML SOLUCIÓN ORAL | Sección con fuente añadida | [NOTUS MUCOLÍTICO 50 MG/ML SOLUCIÓN ORAL — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/71628/FT_71628.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

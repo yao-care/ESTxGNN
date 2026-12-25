@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 514
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Methylergometrine: nueva indicación predicha, Hipertricosis (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (las autorizaciones no incluyen…"
 monitor_inn: "methylergometrine"
 predicted_indications: ["hypertrichosis (disease)", "pulmonary hypertension", "migraine disorder", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "kyphoscoliotic heart disease", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis"]
@@ -110,6 +110,25 @@ Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA 
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-methylergometrine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METHERGIN 0,2 mg/ml SOLUCION INYECTABLE (número de registro 25658), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Methergín inyectable está indicado en mujeres adultas en el tratamiento de:
+> - Atonía y hemorragias del alumbramiento y del posparto.
+> - Alumbramiento dirigido, maniobra de Credé.
+> - Hemorragias uterinas en el curso de cesáreas.
+> - Subinvolución uterina, loquiómetra.
+> - Hemorragias tardías del parto.
+> - Hemorragias del aborto, abortos iniciados e incompletos.
+> - Legrados.
+
+Fuente: [METHERGIN 0,2 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/25658/FT_25658.html), sección 4.1 Indicaciones terapéuticas; número de registro 25658; ficha técnica actualizada: 2023-08-31; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-methylergometrine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Enfermedades asociadas a contraindicación según el grafo de conocimiento** (no proceden del prospecto): hipertensión, epilepsia, enfermedad renal, piouréter, enfermedad hepática, enfermedad de la vesícula biliar, ictus y trastornos cerebrovasculares, infarto cerebral, arteriosclerosis obliterante y síndrome HELLP.
@@ -143,6 +162,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | «comercializado como Methergin» → consta en CIMA | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METHERGIN 0,2 mg/ml SOLUCION INYECTABLE | Sección con fuente añadida | [METHERGIN 0,2 mg/ml SOLUCION INYECTABLE — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/25658/FT_25658.html) |
 
 <!-- review:end log -->
 

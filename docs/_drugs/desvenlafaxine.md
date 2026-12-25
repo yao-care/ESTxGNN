@@ -5,7 +5,7 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 237
 evidence_level: L4
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Desvenlafaxine: nueva indicación predicha, Trastorno obsesivo-compulsivo (nivel de evidencia L4). Indicación original: Trastorno depresivo mayor"
 monitor_inn: "Desvenlafaxine"
 predicted_indications: ["obsessive-compulsive disorder", "paranoid personality disorder", "schizoid personality disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "Ohdo syndrome and variants", "benign paroxysmal torticollis of infancy", "agoraphobia"]
@@ -111,6 +111,18 @@ Se muestran 5 de 16 autorizaciones con este principio activo en los datos de CIM
 
 ---
 
+<!-- review:begin es-lsmpc-20261225-desvenlafaxine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DESVENLAFAXINA ALTER 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG (número de registro 86688), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento del trastorno depresivo mayor (TDM) en adultos.
+
+Fuente: [DESVENLAFAXINA ALTER 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86688/FT_86688.html), sección 4.1 Indicaciones terapéuticas; número de registro 86688; ficha técnica actualizada: 2026-12-21; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-desvenlafaxine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Condiciones asociadas a contraindicación según el grafo de conocimiento** (no proceden del texto del prospecto): hipertensión, epilepsia, trastorno bipolar, enfermedad hepática, enfermedad de la vesícula biliar, trastornos de la coagulación, hipertrigliceridemia, insuficiencia renal, hipertensión ocular, glaucoma de ángulo cerrado, enfermedad cardiovascular, trastorno cerebrovascular, síndrome neuroléptico maligno, síndrome de secreción inadecuada de ADH, enfermedad pulmonar intersticial y síndrome serotoninérgico.
@@ -144,6 +156,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Hay 16 autorizaciones vigentes, todas de monofármaco y en forma de comprimido de liberación prolongada" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Pristiq Extended-Release (desvenlafaxine succinate) prescribing information, Wyeth Pharmaceuticals LLC, a subsidiary of Pfizer Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DESVENLAFAXINA ALTER 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG | Sección con fuente añadida | [DESVENLAFAXINA ALTER 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/86688/FT_86688.html) |
 
 <!-- review:end log -->
 

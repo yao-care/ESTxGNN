@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 503
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "melphalan"
 predicted_indications: ["female breast carcinoma", "rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "endometrial mucinous adenocarcinoma"]
 description: "Melphalan: nueva indicación predicha, Female breast carcinoma (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4; autorizadas no comercializadas: 3)"
@@ -108,6 +108,19 @@ Entre las autorizaciones figuran también Alkeran 2 mg comprimidos recubiertos, 
 
 <!-- review:end es-lic-20261105-melphalan-1 -->
 
+<!-- review:begin es-lsmpc-20261225-melphalan-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MELFALAN ZENTIVA 50 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG (número de registro 82087), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> - Melfalán Zentiva, a la dosis intravenosa convencional, está indicado en el tratamiento de mieloma múltiple y cáncer de ovario.
+> - Melfalán Zentiva, a dosis altas por vía intravenosa está indicado, con o sin trasplante de células madres hematopoyéticas, para el tratamiento de mieloma múltiple y neuroblastoma en la infancia.
+
+Fuente: [MELFALAN ZENTIVA 50 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82087/FT_82087.html), sección 4.1 Indicaciones terapéuticas; número de registro 82087; ficha técnica actualizada: 2025-07-03; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-melphalan-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -150,6 +163,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | «Las restantes corresponden a» → «figuran también»; Melfalan Medac revocada | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de MELFALAN ZENTIVA 50 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG | Sección con fuente añadida | [MELFALAN ZENTIVA 50 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82087/FT_82087.html) |
 
 <!-- review:end log -->
 

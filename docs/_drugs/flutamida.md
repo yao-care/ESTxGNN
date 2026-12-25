@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB00499
 monitor_inn: "Flutamide"
 predicted_indications: ["fibroma of prostate", "Brenner tumor", "benign reproductive system neoplasm", "prostate leiomyoma", "benign prostate phyllodes tumor", "HIV infectious disease", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Flutamida: nueva indicación predicha, fibroma de próstata (fibroma of prostate) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 3 (comercializadas: 1)"
 ---
 
@@ -87,6 +87,18 @@ Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-flutamida-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLUTAMIDA CINFA 250 mg COMPRIMIDOS EFG (número de registro 62912), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Tratamiento del carcinoma prostático avanzado en el que esté indicado la supresión de los efectos de la testosterona; como tratamiento inicial en asociación con un agonista LHRH; como terapia adyuvante, en pacientes que estén en tratamiento con un agonista LHRH o hayan sido castrados quirúrgicamente.
+
+Fuente: [FLUTAMIDA CINFA 250 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62912/FT_62912.html), sección 4.1 Indicaciones terapéuticas; número de registro 62912; ficha técnica actualizada: 2021-03-25; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-flutamida-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -113,6 +125,19 @@ La predicción principal no cuenta con ensayos clínicos ni literatura que estud
 - Datos de mecanismo de acción detallados (por ejemplo, desde DrugBank)
 - Advertencias y contraindicaciones del prospecto de la AEMPS, actualmente pendientes (bloqueante para el cribado de seguridad)
 - Evaluación del balance beneficio-riesgo hepático frente a un beneficio potencial en una patología benigna
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FLUTAMIDA CINFA 250 mg COMPRIMIDOS EFG | Sección con fuente añadida | [FLUTAMIDA CINFA 250 mg COMPRIMIDOS EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/62912/FT_62912.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

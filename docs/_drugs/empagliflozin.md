@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 287
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 monitor_inn: "Empagliflozin"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia"]
 description: "Empagliflozin: nueva indicación predicha, Focal stiff limb syndrome (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 16 (comercializadas: 2; autorizadas no comercializadas: 14)"
@@ -101,6 +101,19 @@ Todas las autorizaciones son de monofármaco.
 
 <!-- review:end es-lic-20261124b-empagliflozin-1 -->
 
+<!-- review:begin es-lsmpc-20261225-empagliflozin-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de JARDIANCE 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (número de registro 114930005), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Diabetes mellitus tipo 2
+> Jardiance está indicado en adultos y niños a partir de 10 años de edad para el tratamiento de la diabetes mellitus tipo 2 no suficientemente controlada asociado a dieta y ejercicio
+
+Fuente: [JARDIANCE 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/114930005/FT_114930005.html), sección 4.1 Indicaciones terapéuticas; número de registro 114930005; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-empagliflozin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas / farmacología de dianas**: la consulta se completó con 2 resultados, ambos de tipo farmacológico (sin nivel de gravedad asignado): interacción con los cotransportadores sodio-glucosa tipo 1 (SGLT1, gen SLC5A1) y tipo 2 (SGLT2, gen SLC5A2). Son las dianas farmacológicas de empagliflozina y no interacciones con otros fármacos.
@@ -132,6 +145,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Jardiance (empagliflozin) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565) |
 | 2026-11-24 | Eliminado: descripción de la tabla anterior y número de autorizaciones; se conserva el resto | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de JARDIANCE 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | Sección con fuente añadida | [JARDIANCE 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/114930005/FT_114930005.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 458
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Leflunomide"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
 description: "Leflunomide: nueva indicación predicha, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -99,6 +99,20 @@ Se muestran 10 de al menos 20 autorizaciones con este principio activo en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-leflunomide-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEFLUNOMIDA CINFA 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (número de registro 80684), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Leflunomida está indicada para el tratamiento de pacientes adultos con:
+> - artritis reumatoide activa como un “fármaco antirreumático modificador de la enfermedad” (FARME),
+> - artritis psoriásica activa.
+
+Fuente: [LEFLUNOMIDA CINFA 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80684/FT_80684.html), sección 4.1 Indicaciones terapéuticas; número de registro 80684; ficha técnica actualizada: 2026-11-26; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-leflunomide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (no proceden del prospecto): insuficiencia y enfermedad hepática, enfermedad renal, enfermedad de la vesícula biliar, hepatitis B y C crónicas, trombocitopenia, neutropenia (incluidas formas congénitas), agranulocitosis, pancitopenia, anemia, neuropatía periférica, enfermedad pulmonar intersticial, neumocistosis y aspergilosis.
@@ -131,6 +145,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Se listan 5 de las 20 autorizaciones vigentes (todas de principio activo único):" | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Arava (leflunomide) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=320f63f2-fac3-4aee-aff8-85724e00ef52) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEFLUNOMIDA CINFA 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | Sección con fuente añadida | [LEFLUNOMIDA CINFA 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/80684/FT_80684.html) |
 
 <!-- review:end log -->
 

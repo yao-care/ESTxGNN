@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "methionine"
 predicted_indications: ["acne (disease)", "severe nonproliferative diabetic retinopathy", "craniostenosis cataract", "mature cataract", "diabetes mellitus type 2 associated cataract", "nuclear senile cataract", "cortical cataract", "tetanic cataract", "immature cataract", "diabetic cataract"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Methionine: nueva indicación predicha, Acné (enfermedad) (nivel de evidencia L5). Indicación original: No disponible"
 ---
 
@@ -114,6 +114,19 @@ La mayoría de las autorizaciones corresponden a soluciones y emulsiones para pe
 
 <!-- review:end es-lic-20261124-methionine-1 -->
 
+<!-- review:begin es-lsmpc-20261225-methionine-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OMEGAFLEX ESPECIAL EMULSION PARA PERFUSION (número de registro 82104), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> Aporte de energía, ácidos grasos esenciales incluidos los ácidos grasos omega‑3 y omega‑6, aminoácidos, electrolitos y líquidos en el marco de una nutrición parenteral de pacientes en estado de catabolismo entre moderado y grave, cuando la nutrición oral o enteral es imposible, insuficiente o está contraindicada.
+> Omegaflex especial está indicado en adultos, adolescentes y niños mayores de dos años.
+
+Fuente: [OMEGAFLEX ESPECIAL EMULSION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82104/FT_82104.html), sección 4.1 Indicaciones terapéuticas; número de registro 82104; ficha técnica actualizada: 2026-11-27; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-methionine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Relaciones de contraindicación registradas en el grafo de conocimiento** (no proceden del prospecto): hipertensión, enfermedad renal (incluida enfermedad renal crónica y terminal), nefrolitiasis, nefrocalcinosis, hipercalcemia, sarcoidosis, diabetes mellitus, cetoacidosis diabética, enfermedad cardíaca y cardiovascular, hiperlipidemia (incluida la familiar), nefropatía aguda por uratos, intoxicación digitálica, fibrilación ventricular, fenilcetonuria y otros trastornos del metabolismo de la fenilalanina.
@@ -157,6 +170,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "Además, la única autorización en España está cancelada" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-11-24 | «La lista puede considerarse completa (1 autorización)…» → la mayoría son soluciones y emulsiones para perfusión | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
 | 2026-12-01 | «solo una pomada, cancelada» → forma parte de medicamentos con varios principios activos | Corregido | [AEMPS: CIMA, Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html) |
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de OMEGAFLEX ESPECIAL EMULSION PARA PERFUSION | Sección con fuente añadida | [OMEGAFLEX ESPECIAL EMULSION PARA PERFUSION — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/82104/FT_82104.html) |
 
 <!-- review:end log -->
 

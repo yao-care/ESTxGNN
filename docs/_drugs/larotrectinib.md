@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 454
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Larotrectinib: nueva indicación predicha, Neoplasia endocrina múltiple (nivel de evidencia L5). Indicación original: No disponible en los textos de autorización compilados (el fármaco es…"
 monitor_inn: "LAROTRECTINIB"
 predicted_indications: ["multiple endocrine neoplasia", "HER2 positive breast carcinoma"]
@@ -88,6 +88,19 @@ Se muestran las 4 autorizaciones con este principio activo en los datos de CIMA 
 
 <!-- licenses:end -->
 
+<!-- review:begin es-lsmpc-20261225-larotrectinib-1 -->
+
+## Indicaciones autorizadas en España
+
+El texto siguiente está tomado literalmente de la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VITRAKVI 25 MG CAPSULAS DURAS (número de registro 1191385001), publicada por la AEMPS (CIMA). Se refiere a la indicación autorizada en España de este medicamento, no a una predicción de esta página. Otros medicamentos con el mismo principio activo pueden tener una indicación autorizada distinta.
+
+> VITRAKVI en monoterapia está indicado para el tratamiento de pacientes adultos y pediátricos con tumores sólidos que presentan una fusión del gen del receptor de tirosina quinasa neurotrófico (Neurotrophic Tyrosine Receptor Kinase \[NTRK\]),
+> - con una enfermedad localmente avanzada, metastática o cuya resección quirúrgica probablemente genere una elevada morbilidad, y
+
+Fuente: [VITRAKVI 25 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191385001/FT_1191385001.html), sección 4.1 Indicaciones terapéuticas; número de registro 1191385001; ficha técnica actualizada: —; consultado el 2026-12-25.
+
+<!-- review:end es-lsmpc-20261225-larotrectinib-1 -->
+
 ## Citotoxicidad
 
 | Item | Contenido |
@@ -120,6 +133,19 @@ No hay un vínculo mecanístico directo entre la inhibición de TRK y la neoplas
 - Identificar si existen pacientes con neoplasias endocrinas y fusión NTRK confirmada, que sería el único escenario plausible.
 - Evidencia clínica específica (series de casos o resultados por cohorte de NCI-MATCH) en tumores endocrinos con fusión NTRK.
 - Revisión de las interacciones, en especial con inhibidores potentes de CYP3A4 como la claritromicina.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de VITRAKVI 25 MG CAPSULAS DURAS | Sección con fuente añadida | [VITRAKVI 25 MG CAPSULAS DURAS — ficha técnica (AEMPS CIMA)](https://cima.aemps.es/cima/dochtml/ft/1191385001/FT_1191385001.html) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.
