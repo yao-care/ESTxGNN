@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ethambutol. 5 indicaciones predichas."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ethambutol?">
-<strong>Ethambutol</strong> tiene actualmente <strong>26 noticias</strong> y 5 indicaciones predichas.
+<strong>Ethambutol</strong> tiene actualmente <strong>27 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (27)
+
+### [La enfermedad meningocócica es peligrosa porque sus síntomas, como la fiebre y el dolor de cabeza, se pasan por alto fácilmente.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTNNN2VaOVB0eHA1aGJyd0p4SVNkVFFmVVFTZVNEU2lEY3dUR3BlWW9qbkx2ME5SR3hxZDU5MWVXbWVtWGdpLWRjM1JndFBodzd6RlFnamxnR2Z2dzB3WE5LbzRqVjVHa0VXWWJSVUZkR0tVM0tPLWNzVC1nejJ5YVdtQ3FPV1RIMnVsZHZvRWRsR1pjajE3UA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">enfermedad meningocócica</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTNNN2VaOVB0eHA1aGJyd0p4SVNkVFFmVVFTZVNEU2lEY3dUR3BlWW9qbkx2ME5SR3hxZDU5MWVXbWVtWGdpLWRjM1JndFBodzd6RlFnamxnR2Z2dzB3WE5LbzRqVjVHa0VXWWJSVUZkR0tVM0tPLWNzVC1nejJ5YVdtQ3FPV1RIMnVsZHZvRWRsR1pjajE3UA?oc=5)
+
+---
 
 ### [Las cepas de meningococo están desarrollando resistencia a varios tipos de antibióticos.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
 

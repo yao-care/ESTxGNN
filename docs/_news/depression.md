@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre depresión (depression)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre depresión (depression). 24 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre depresión (depression). 25 noticias, 1 medicamentos relacionados."
 permalink: /news/depression/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre depresión (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre depresión (depression)?">
-<strong>depresión (depression)</strong> tiene actualmente <strong>24 noticias</strong> y 1 medicamentos relacionados.
+<strong>depresión (depression)</strong> tiene actualmente <strong>25 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «depresión» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (25)
+
+### [Depresión y corazón: el vínculo genético con la diabetes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlVWUTVYejl6N3Vfd05JOGYwSUlsd1ZmeWlEejhFOU9vTDBrTmlCbTJRZHN5Q3FFNHdBYWhMSHVXbnoyRzhaWWI3RTd6VXhlNnpsUnpySm5CZFNLRUZXSkpqcFBIdjE3TFNIc1pJcHlvdDVPdWpLZGtSNDFzSndMRy0wMjBzeUVWVVJ2a2o5eXNLSDRlUzJnQkIxX05oVEN1TmN3ZkJjMl9JS3Raa0wxOE5yNEZYalVST0FBaVdZUVBmdTTSAcgBQVVfeXFMT2V1Z0VmMTBOS3l5T0k2SXFlbHlFakVxbWdpdGlWcnlRS1FYQ3UyRWx5cTJ4YW92VHZwNmZsQk9IckE2UlRYQjMyZEhtRnpDZ1ZDS09IWkdzNlRib2M3MTJaek8tRXc5a25BenhKc2Y2NkhUdnh1Z3V5eTdjbURtbWFudHNsZmM5blBMTVowVERGZ2JCalhDeW1QLW9YYlR2Vl9Za1lsTlVOVHRZWlhDdGdvYmI2Nk53ZXg2M19vMjVlMXNQelFhakQ?oc=5)
+
+2026-12-24
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlVWUTVYejl6N3Vfd05JOGYwSUlsd1ZmeWlEejhFOU9vTDBrTmlCbTJRZHN5Q3FFNHdBYWhMSHVXbnoyRzhaWWI3RTd6VXhlNnpsUnpySm5CZFNLRUZXSkpqcFBIdjE3TFNIc1pJcHlvdDVPdWpLZGtSNDFzSndMRy0wMjBzeUVWVVJ2a2o5eXNLSDRlUzJnQkIxX05oVEN1TmN3ZkJjMl9JS3Raa0wxOE5yNEZYalVST0FBaVdZUVBmdTTSAcgBQVVfeXFMT2V1Z0VmMTBOS3l5T0k2SXFlbHlFakVxbWdpdGlWcnlRS1FYQ3UyRWx5cTJ4YW92VHZwNmZsQk9IckE2UlRYQjMyZEhtRnpDZ1ZDS09IWkdzNlRib2M3MTJaek8tRXc5a25BenhKc2Y2NkhUdnh1Z3V5eTdjbURtbWFudHNsZmM5blBMTVowVERGZ2JCalhDeW1QLW9YYlR2Vl9Za1lsTlVOVHRZWlhDdGdvYmI2Nk53ZXg2M19vMjVlMXNQelFhakQ?oc=5)
+
+---
 
 ### [Depresión y cansancio después de un ictus: cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
 

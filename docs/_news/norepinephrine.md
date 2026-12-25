@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Norepinephrine. 3 indicaciones predichas."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Norepinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Norepinephrine?">
-<strong>Norepinephrine</strong> tiene actualmente <strong>15 noticias</strong> y 3 indicaciones predichas.
+<strong>Norepinephrine</strong> tiene actualmente <strong>17 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Norepinephrine con l
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (17)
+
+### [Neumología alerta de que los cambios de rutina y las exposiciones navideñas pueden agravar el asma y la EPOC - Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cUxOQXdzMWJFVHhLbHUxWlFrdElMTmtoVUFkSHNkRmNRc28yT2Y1bm1aZHRFTGxXQTRHTG1GSFJWRU1jZHFTRzBpYjVLTGlLeHp5U1JYR3NxekJJRlczaGhxOVJVV2VMOFhrSmRrSFl6QVVVaUFBUkw2SktDZENzdkFhVUhoTkhNVkVrOGtMLW5JTV9mUUM2cWJEYXEtZWFzTmpIelRtLXBJa01ZWU9CeFZTR0pvaUo3NEtaUGF0alJLLTlRQS1mXzF4U19YUXRSanhkX2hrU251aHpCbHBvZmlYeHRUMGk2ZkpySGFFbW9BaW5PT1hoVGFCZF9HbTdMRVA4eVFNRFRORlVycU94YUFXZ3pES0M4WUJIT2RwVkdn0gGjAkFVX3lxTE40djY0Sk93aGJnZFZXNFBLMnRCZi1xNVRJR0ctOHE0OVpGak15M054aktpV0xEdHhCRk5MR2txN1ZxczJUdUYyTWNZMENWRlFBS2lIOUFNQWJrZVVVdV9sVHBTSWZ5aF85ZGxEUDk3LUlaU2V1REFkT0ppczNVdzlnTkFRdjlTd3pOZlJta1pRVWJEWWJqbm4yNEFLcjEwOEpETjlNQkR2UDdzQWVCM3VhS0J2dUhucnlmRmVoR2tfVUVzNzVoUE85S1pDenZtNjNIOUVlRHNfMlhHTTY3dGZVR3FMZEFhMzdfR1k2T0g2ZjEyZzAyYURmVmlsNXJyUkNVVzRKRjRXakgtZTJTbUF2Z1UtLXNrUEpDU3UwTzgteUtFQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">asma</span> <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cUxOQXdzMWJFVHhLbHUxWlFrdElMTmtoVUFkSHNkRmNRc28yT2Y1bm1aZHRFTGxXQTRHTG1GSFJWRU1jZHFTRzBpYjVLTGlLeHp5U1JYR3NxekJJRlczaGhxOVJVV2VMOFhrSmRrSFl6QVVVaUFBUkw2SktDZENzdkFhVUhoTkhNVkVrOGtMLW5JTV9mUUM2cWJEYXEtZWFzTmpIelRtLXBJa01ZWU9CeFZTR0pvaUo3NEtaUGF0alJLLTlRQS1mXzF4U19YUXRSanhkX2hrU251aHpCbHBvZmlYeHRUMGk2ZkpySGFFbW9BaW5PT1hoVGFCZF9HbTdMRVA4eVFNRFRORlVycU94YUFXZ3pES0M4WUJIT2RwVkdn0gGjAkFVX3lxTE40djY0Sk93aGJnZFZXNFBLMnRCZi1xNVRJR0ctOHE0OVpGak15M054aktpV0xEdHhCRk5MR2txN1ZxczJUdUYyTWNZMENWRlFBS2lIOUFNQWJrZVVVdV9sVHBTSWZ5aF85ZGxEUDk3LUlaU2V1REFkT0ppczNVdzlnTkFRdjlTd3pOZlJta1pRVWJEWWJqbm4yNEFLcjEwOEpETjlNQkR2UDdzQWVCM3VhS0J2dUhucnlmRmVoR2tfVUVzNzVoUE85S1pDenZtNjNIOUVlRHNfMlhHTTY3dGZVR3FMZEFhMzdfR1k2T0g2ZjEyZzAyYURmVmlsNXJyUkNVVzRKRjRXakgtZTJTbUF2Z1UtLXNrUEpDU3UwTzgteUtFQQ?oc=5)
+
+---
 
 ### [En condiciones de frío intenso, las personas con enfermedad pulmonar obstructiva crónica (EPOC) se enfrentan al riesgo de insuficiencia respiratoria y muerte.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0ljT2Q5X0hXUGU5TFVQT1BPcGJiTUp2MU0tcnk4NDdMVkpqaHQ5Vk42WXN2Mzc3Z0hiNkhhcGRtcWUwSjZxV3VPODVfTjhKWU5taVZGTzhIYVJUX2ZyVWtkSDZyXy01cWFBOUxVVVpremVMNFVlTko5ZEVXRjZPTlVqUVdzSC1yS0tFNThTd09XUDh0dEFERFV5d29EWExpdA?oc=5)
 
@@ -44,6 +54,16 @@ Esta página combina las indicaciones predichas por IA para Norepinephrine con l
 <span class="news-basis">Relación: “enfermedad pulmonar obstructiva crónica” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0ljT2Q5X0hXUGU5TFVQT1BPcGJiTUp2MU0tcnk4NDdMVkpqaHQ5Vk42WXN2Mzc3Z0hiNkhhcGRtcWUwSjZxV3VPODVfTjhKWU5taVZGTzhIYVJUX2ZyVWtkSDZyXy01cWFBOUxVVVpremVMNFVlTko5ZEVXRjZPTlVqUVdzSC1yS0tFNThTd09XUDh0dEFERFV5d29EWExpdA?oc=5)
+
+---
+
+### [Familia de niño con EPOC, de escasos recursos, apela a la solidaridad en Asunción - Última Hora](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWVluQkdVRnJ4V2kzRHFJV2J2ekRiUmY2RXp3djRqblE3dG9wUnd0c20tNXY4Z1F5Rmxsd3lKTFBVanJIZXhYQV93RV90NTF3TXJMX1dHWFRkYmN5Z1A2WVR6b0ptWFpQbjNPWllSQmxYMGtvSDhGa2JjRFJWVThwVzE1b3lIa3VZZEJ1djlDV3dFQWlNWGN3RDVCVDlEWThtT2RJa2NxZ01Yd9IBtwFBVV95cUxQb1pfWmpyaVBnbWJqdnNPOFBNa3hEZXU4QVRPZzJweEdkU3NFemR3dXJ2SkFxSmNBV3Aza0RGZVRXRFh0S0JhQ2dYNW9RYXV5Z1hjMk5WLW1MSFRyMW41dERNYlBDcnJCYlNRZlhaOHRSam9HRUZWNnRyUDgyTXU3TUVUc25rdnk1cV9QR1RhQzZQSjl1cWxnS0YzNXo5RHV5TzNjU3hJeGk0RnIwUnJfVVhRRWhoMEU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [Última Hora](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWVluQkdVRnJ4V2kzRHFJV2J2ekRiUmY2RXp3djRqblE3dG9wUnd0c20tNXY4Z1F5Rmxsd3lKTFBVanJIZXhYQV93RV90NTF3TXJMX1dHWFRkYmN5Z1A2WVR6b0ptWFpQbjNPWllSQmxYMGtvSDhGa2JjRFJWVThwVzE1b3lIa3VZZEJ1djlDV3dFQWlNWGN3RDVCVDlEWThtT2RJa2NxZ01Yd9IBtwFBVV95cUxQb1pfWmpyaVBnbWJqdnNPOFBNa3hEZXU4QVRPZzJweEdkU3NFemR3dXJ2SkFxSmNBV3Aza0RGZVRXRFh0S0JhQ2dYNW9RYXV5Z1hjMk5WLW1MSFRyMW41dERNYlBDcnJCYlNRZlhaOHRSam9HRUZWNnRyUDgyTXU3TUVUc25rdnk1cV9QR1RhQzZQSjl1cWxnS0YzNXo5RHV5TzNjU3hJeGk0RnIwUnJfVVhRRWhoMEU?oc=5)
 
 ---
 

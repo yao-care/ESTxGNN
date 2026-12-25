@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Capreomycin. 9 indicaciones predichas."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Capreomycin
@@ -150,6 +150,16 @@ Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY21jUU
 <span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
 
 Fuente: [Crónica del Quindio](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZEZ2dmcwM19CUTdvSGVhd1BWQW1kZUNnQ3RqZWtpajl1eGM4bjZnQ3JYLVFwNy02THNzMTdYZktISVk2dWFCRW9VNnBtWnJKR3l5RGNtSGtYb3pUMUhjQWgtT0VpT213NS1hWA?oc=5)
+
+---
+
+### [La enfermedad meningocócica es peligrosa porque sus síntomas, como la fiebre y el dolor de cabeza, se pasan por alto fácilmente.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTNNN2VaOVB0eHA1aGJyd0p4SVNkVFFmVVFTZVNEU2lEY3dUR3BlWW9qbkx2ME5SR3hxZDU5MWVXbWVtWGdpLWRjM1JndFBodzd6RlFnamxnR2Z2dzB3WE5LbzRqVjVHa0VXWWJSVUZkR0tVM0tPLWNzVC1nejJ5YVdtQ3FPV1RIMnVsZHZvRWRsR1pjajE3UA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">enfermedad meningocócica</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTNNN2VaOVB0eHA1aGJyd0p4SVNkVFFmVVFTZVNEU2lEY3dUR3BlWW9qbkx2ME5SR3hxZDU5MWVXbWVtWGdpLWRjM1JndFBodzd6RlFnamxnR2Z2dzB3WE5LbzRqVjVHa0VXWWJSVUZkR0tVM0tPLWNzVC1nejJ5YVdtQ3FPV1RIMnVsZHZvRWRsR1pjajE3UA?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fuente: [Río Negro Ahora](https://news.google.com/rss/articles/CBMiowFBVV95cUxP
 <span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTBaT01mY0t0ckhjM3lyeUZBaDJudjJ4dV9ZdFo5a005UUxFRWstc1RCeXlOZlBHdVpDLVYwa185TUtfdHFVWUlLWjh4TmpwYklYYnkzRUVzWERSZl9yMkkyMWJfVS04eENoenhVbHZwZWczM3lRZEUxT0M4NU9BOE50ekxRX1I0VEJsSHJSRGU4SVQ1LTRyOW5QMThSQ0tGYTNVSFNaMFZMVS1vMDJsRGFaRG8teGxVTzA1UUFyU3MxVEhoc09LdXU0cnJmTjdh0gH0AUFVX3lxTE9fT2owM0ZGRDFzeUV5Z1hrTEJyXzdic2VKd0hlbnQ1UXpuZEUxNnRlN3BvaUhRSlNDSDZtenA3Nlp0SEU0ZWNzMVFJeXdsd0FZOHFaalE2MDZrMGJoSmpCelg2UDd6amNJbnRKU2pkbG9tY0NRbks3cFkwdVlnNENCWHlJZmt0cDFRUjhpbTBZVG51bkYxZTlFTDREazY1blBEbnFETUY0RWU3RGthaXFKNkdUak5LaVpNR3pjVEZ1LTd5UHhzT2lfdU5NT1BiVGZFTW1VVUlXam9JSkN6enV1cUc0R19PUDhGV3VEaE82XzZMdGE?oc=5)
-
----
-
-### [Ante aumento de casos en Chile: CAVEI propone incorporar vacuna contra el meningococo a estudiantes de 8vo básico - ADN Radio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlZjbkQyU2ZjNnptYlhUOGc3UXBENzJJTnVsdWxoUmlOQUEwaFFlMlZaOV94ZVAyeGdSNUQxNmdXRHJ4em1BcXVHeE14aHNqWHRjQlhxLUZreTVvRU05OVdPU1RldUYzVHFVS0NOVWZ4T1VMMVN5T3Y2cGZNWUJHdGstRVRtODhadGhRR1ZxemdNR1lqckJ1YVpldkNhS19tZlV6NURJN3BpSkw2RGVRUkZpN1pFNEhlOFpwQi1KUjEzRXZDUmo5UENNcTRRc1AzNGVHYjd5WW5RR1ZHZTBxSkt30gH2AUFVX3lxTE8zYThlZngxTTVOMUNZZ0lSaDlzOVkyc00yTGxQM25nRlhjNVNhZEtmZVZKZ3VhQTdxRHhMMjFob3Z4MDBrMU1aNUVvYjVQbmFkN0wzaVdRQURkaVRaQ25yNHVIa0wwQnQzbklDMTAwbGNJbHdSUFh0VjU3eVNCZFpsR2NmS1ZSSDZHbEZjbnNWTzlsRGVHd0NlZzR2S3F1cVp0enMyNzhaQ2dhZkUtUDJoWWs5Y01KVmFrVXhtTC05elFzTHN2YllOMVdWc1pIUm9kWWpfUWNIaURhczFpeGhYOEd6TTcxSFJRMndRUlk1M2lQQ2tUdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">meningococo</span>
-
-<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlZjbkQyU2ZjNnptYlhUOGc3UXBENzJJTnVsdWxoUmlOQUEwaFFlMlZaOV94ZVAyeGdSNUQxNmdXRHJ4em1BcXVHeE14aHNqWHRjQlhxLUZreTVvRU05OVdPU1RldUYzVHFVS0NOVWZ4T1VMMVN5T3Y2cGZNWUJHdGstRVRtODhadGhRR1ZxemdNR1lqckJ1YVpldkNhS19tZlV6NURJN3BpSkw2RGVRUkZpN1pFNEhlOFpwQi1KUjEzRXZDUmo5UENNcTRRc1AzNGVHYjd5WW5RR1ZHZTBxSkt30gH2AUFVX3lxTE8zYThlZngxTTVOMUNZZ0lSaDlzOVkyc00yTGxQM25nRlhjNVNhZEtmZVZKZ3VhQTdxRHhMMjFob3Z4MDBrMU1aNUVvYjVQbmFkN0wzaVdRQURkaVRaQ25yNHVIa0wwQnQzbklDMTAwbGNJbHdSUFh0VjU3eVNCZFpsR2NmS1ZSSDZHbEZjbnNWTzlsRGVHd0NlZzR2S3F1cVp0enMyNzhaQ2dhZkUtUDJoWWs5Y01KVmFrVXhtTC05elFzTHN2YllOMVdWc1pIUm9kWWpfUWNIaURhczFpeGhYOEd6TTcxSFJRMndRUlk1M2lQQ2tUdw?oc=5)
 
 ---
 
