@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nitrendipine. 3 indicaciones predichas."
 permalink: /news/nitrendipine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Nitrendipine
@@ -36,6 +36,46 @@ Esta página combina las indicaciones predichas por IA para Nitrendipine con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+---
+
+### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+---
+
+### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+---
+
+### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Ayacucho al Día](https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1ZaNmpGakxNeGRld1luUE11RXRsdmR0dWN2bG9WeEJ4Rm5yZm90MFBaM2lFSWNibUU0dHI0OElWRDdzWHBMUVctN2l5R2NwUjdiN3pJS3JmWFhiSHpjclZKNE4yVzlVNHA1OW15Ri1GOWJDNWgwSF94M091THVKXzl0Zm5tZURpTldpQ0FaYmFnQVpPZHlLOXNWMkY5NmlHMzhKRk5qNVJ6ZDI5aFBIUnRxR3FSRjNsbDlaTjF0clhqRjgxckNPemxZVjA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Ayacucho al Día](https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1ZaNmpGakxNeGRld1luUE11RXRsdmR0dWN2bG9WeEJ4Rm5yZm90MFBaM2lFSWNibUU0dHI0OElWRDdzWHBMUVctN2l5R2NwUjdiN3pJS3JmWFhiSHpjclZKNE4yVzlVNHA1OW15Ri1GOWJDNWgwSF94M091THVKXzl0Zm5tZURpTldpQ0FaYmFnQVpPZHlLOXNWMkY5NmlHMzhKRk5qNVJ6ZDI5aFBIUnRxR3FSRjNsbDlaTjF0clhqRjgxckNPemxZVjA?oc=5)
+
+---
 
 ### [La migraña reclama su lugar en la futura Estrategia Europea de Salud Neurológica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
 
@@ -494,46 +534,6 @@ Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU04
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxOajh3U2ZYNGNSSmFKbkxpTUdCcXhHWTNLYVdTN2NMXzJPX3Q5YXpQb0VkRUVWWFpGQVlPM2ZnS2J4MzVzcTZobVJYMno2SGc2M05QNEFmSXBsRmVKclZ5a3hXU2xPSkYzTDFleEFVLS0telpKN1Z6d3ZFQnNveU0xRmwyUEhsTkxBRW1aMnpMd19kaGJ4VXc?oc=5)
-
----
-
-### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
-
----
-
-### [Un joven de 15 años fue diagnosticado con hipertensión arterial durante un chequeo médico y ahora se encuentra en estado crítico debido a problemas cardíacos.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDV1OV80LWZudEhMdlp6ejlLcHpXMkF2ZTlWSUlhOEF5OHMxaUszeFVIZ3hCenY4QV9SYnp2Wl96T0xZUzFpZ0xORWVHcDNCSDc4aHNvTUVTendTQXRhV3hGYmlQbmxFQWo3MXY2ZnhsYWZmbjRtcGxxY2RTcUprZU9TUnllaUZ1TFVWcFB6SHdDUjFFNUFfUkExZ1Q0blVrQldZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDV1OV80LWZudEhMdlp6ejlLcHpXMkF2ZTlWSUlhOEF5OHMxaUszeFVIZ3hCenY4QV9SYnp2Wl96T0xZUzFpZ0xORWVHcDNCSDc4aHNvTUVTendTQXRhV3hGYmlQbmxFQWo3MXY2ZnhsYWZmbjRtcGxxY2RTcUprZU9TUnllaUZ1TFVWcFB6SHdDUjFFNUFfUkExZ1Q0blVrQldZ?oc=5)
-
----
-
-### [Un joven de 15 años se encuentra en estado crítico debido a la hipertensión.](https://news.google.com/rss/articles/CBMieEFVX3lxTE10UVBWemhUenZtNDJaT1YtUHdtWExfSkpoNjVpN3llS2dXME5ldXZjbTQyQ3p4SXppYThiYXFrYl9MM2NSRFNvOG1IT05hOFc3UWtYQnN1bElaajBLb1BaZTZEclJleGNVdXYwUlNJcUhvb0VjRTdQWg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE10UVBWemhUenZtNDJaT1YtUHdtWExfSkpoNjVpN3llS2dXME5ldXZjbTQyQ3p4SXppYThiYXFrYl9MM2NSRFNvOG1IT05hOFc3UWtYQnN1bElaajBLb1BaZTZEclJleGNVdXYwUlNJcUhvb0VjRTdQWg?oc=5)
-
----
-
-### [Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
 
 ---
 
