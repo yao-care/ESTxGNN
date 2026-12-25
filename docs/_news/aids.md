@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 26 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 28 noticias, 2 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>26 noticias</strong> y 2 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>28 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (28)
+
+### [Salud para todos: Diferencia entre el VIH y el SIDA en el marco del Día Mundial del SIDA - La Jornada Morelos](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5)
+
+2026-12-24
+
+Fuente: [La Jornada Morelos](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5)
+
+---
+
+### [Celecoxib refuerza la eficacia antidepresiva del escitalopram en pacientes con sida - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5)
+
+2026-12-21
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5)
+
+---
 
 ### [El IES Valle del Segura arranca los actos de su 30º Aniversario recordando casi dos décadas de compromiso frente al VIH/SIDA - Murcia Actualidad](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb0pRUGhwSlZHUXRfd2xFMTJGMXR4cXFtaXBTbTRCQnFBczdpWkV0ei1neUQzUlQ4VU1WOTZVVUVKdWZldEgwal9wN1lQWXNVNGdKbWpJRmY0U2F1a0Z3akYycnhfTEg0NkxkY3B6WDZ5NjdvRE9GXzRxeEM5SXRELVR5bi13QndQYUZVRFlFbllVRmJGOS1LWE1wdzM2eDFWLWRpTk05Si1LRS1pSERVeTRtdjZaMGxSNGZSVERnRkluNENTVEI4bFJNS0hJNmNkWVJXZXFSek41SGo0MFZPQzI5NmVwUmVJZ2ozVEVIMlhUckxYcUtGeWgzbFFkSm1abTZORzI1NWtQT0E?oc=5)
 

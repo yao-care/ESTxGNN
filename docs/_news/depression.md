@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre depresión (depression)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre depresión (depression). 27 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre depresión (depression). 29 noticias, 1 medicamentos relacionados."
 permalink: /news/depression/
 last_modified_at: 2026-12-25
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre depresión (depression)?">
-<strong>depresión (depression)</strong> tiene actualmente <strong>27 noticias</strong> y 1 medicamentos relacionados.
+<strong>depresión (depression)</strong> tiene actualmente <strong>29 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «depresión» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (29)
+
+### [Pulsos magnéticos contra la depresión resistente a medicamentos](https://news.google.com/rss/articles/CBMingFBVV95cUxQRFd3REF0ZnBfcHVQSDVjYTU2bjhJU3h4TGxFY1VQRUlCSldrRDJxRlRfNHRJUjVfX2UxN18yUHpsSmFDYmVWdXlzXzRhMkQzOVR4dk9DaXY1MmNKRndnOTdOclVLcWNGeUs0bGVGMWRTZnN1UFVqZExNYlFOZ0VuekVzeWVTcGt6eHhJZTNsR3ZhTXBoM2oxLXlzOG0xQdIBngFBVV95cUxOdmJhdW9zdDlSOEdnN3pYMEF3TEJ1SkhfSlJNWVktd0JnT191aEQ4dTMzOTFycWpOUE1selVQZXlfMHNfVFdWUXM1UktRdXV4d25WU0g5R0VIQnlLRHFOUnp6VV9SQVZYZzBoWHB5NlJhdmpjWTh5SXVnWWRyd05IY19UVHZhVXVkQXNwLWlTb3lzSVljTHBVWlpfQnVFQQ?oc=5)
+
+2026-12-25
+
+Fuente: [MILENIO](https://news.google.com/rss/articles/CBMingFBVV95cUxQRFd3REF0ZnBfcHVQSDVjYTU2bjhJU3h4TGxFY1VQRUlCSldrRDJxRlRfNHRJUjVfX2UxN18yUHpsSmFDYmVWdXlzXzRhMkQzOVR4dk9DaXY1MmNKRndnOTdOclVLcWNGeUs0bGVGMWRTZnN1UFVqZExNYlFOZ0VuekVzeWVTcGt6eHhJZTNsR3ZhTXBoM2oxLXlzOG0xQdIBngFBVV95cUxOdmJhdW9zdDlSOEdnN3pYMEF3TEJ1SkhfSlJNWVktd0JnT191aEQ4dTMzOTFycWpOUE1selVQZXlfMHNfVFdWUXM1UktRdXV4d25WU0g5R0VIQnlLRHFOUnp6VV9SQVZYZzBoWHB5NlJhdmpjWTh5SXVnWWRyd05IY19UVHZhVXVkQXNwLWlTb3lzSVljTHBVWlpfQnVFQQ?oc=5)
+
+---
+
+### [EU evalúa aprobar un medicamento contra la depresión elaborado con hongos alucinógenos](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU2g2V0JrdUdfZHJmQUlCNlEydHQ4QUg4NmwyS21HU2tqcG9DZXVlVVdYOE0xWllMSnFjaFVneFZrMTFhSWZsdHJmZjV5NnBoMm5JcUlfU24xSWMyX3A3cVhnRU42SUUxcDRLLVRNdGFod21xVlFvQUZRcDVIc0tWcTlTcHJUcDE5WFU4eEpZRU5Lbzd3V3BJcXpfdkdfcVlBdl9sdTUyUVBjaW5aQTZwYXJsa25OdmNWT3U1UG5lV2tYaktJWWFhb0FheTE1eERsRGI5LXc3VExfSkNBNmNUWGZiclpuLUlrNjBLX202NVA5Z3M?oc=5)
+
+2026-12-25
+
+Fuente: [Proceso](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU2g2V0JrdUdfZHJmQUlCNlEydHQ4QUg4NmwyS21HU2tqcG9DZXVlVVdYOE0xWllMSnFjaFVneFZrMTFhSWZsdHJmZjV5NnBoMm5JcUlfU24xSWMyX3A3cVhnRU42SUUxcDRLLVRNdGFod21xVlFvQUZRcDVIc0tWcTlTcHJUcDE5WFU4eEpZRU5Lbzd3V3BJcXpfdkdfcVlBdl9sdTUyUVBjaW5aQTZwYXJsa25OdmNWT3U1UG5lV2tYaktJWWFhb0FheTE1eERsRGI5LXc3VExfSkNBNmNUWGZiclpuLUlrNjBLX202NVA5Z3M?oc=5)
+
+---
 
 ### [Depresión y corazón: el vínculo genético con la diabetes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlVWUTVYejl6N3Vfd05JOGYwSUlsd1ZmeWlEejhFOU9vTDBrTmlCbTJRZHN5Q3FFNHdBYWhMSHVXbnoyRzhaWWI3RTd6VXhlNnpsUnpySm5CZFNLRUZXSkpqcFBIdjE3TFNIc1pJcHlvdDVPdWpLZGtSNDFzSndMRy0wMjBzeUVWVVJ2a2o5eXNLSDRlUzJnQkIxX05oVEN1TmN3ZkJjMl9JS3Raa0wxOE5yNEZYalVST0FBaVdZUVBmdTTSAcgBQVVfeXFMT2V1Z0VmMTBOS3l5T0k2SXFlbHlFakVxbWdpdGlWcnlRS1FYQ3UyRWx5cTJ4YW92VHZwNmZsQk9IckE2UlRYQjMyZEhtRnpDZ1ZDS09IWkdzNlRib2M3MTJaek8tRXc5a25BenhKc2Y2NkhUdnh1Z3V5eTdjbURtbWFudHNsZmM5blBMTVowVERGZ2JCalhDeW1QLW9YYlR2Vl9Za1lsTlVOVHRZWlhDdGdvYmI2Nk53ZXg2M19vMjVlMXNQelFhakQ?oc=5)
 

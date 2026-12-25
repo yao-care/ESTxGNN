@@ -1,7 +1,45 @@
 {
-  "generated": "2026-12-25T16:48:40.752552+00:00",
-  "count": 1508,
+  "generated": "2026-12-25T22:06:45.408398+00:00",
+  "count": 1514,
   "news": [
+    {
+      "id": "701cfebe351f",
+      "title": "Pulsos magnéticos contra la depresión resistente a medicamentos",
+      "published": "2026-12-25T20:14:37+00:00",
+      "sources": [
+        {
+          "name": "MILENIO",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFd3REF0ZnBfcHVQSDVjYTU2bjhJU3h4TGxFY1VQRUlCSldrRDJxRlRfNHRJUjVfX2UxN18yUHpsSmFDYmVWdXlzXzRhMkQzOVR4dk9DaXY1MmNKRndnOTdOclVLcWNGeUs0bGVGMWRTZnN1UFVqZExNYlFOZ0VuekVzeWVTcGt6eHhJZTNsR3ZhTXBoM2oxLXlzOG0xQdIBngFBVV95cUxOdmJhdW9zdDlSOEdnN3pYMEF3TEJ1SkhfSlJNWVktd0JnT191aEQ4dTMzOTFycWpOUE1selVQZXlfMHNfVFdWUXM1UktRdXV4d25WU0g5R0VIQnlLRHFOUnp6VV9SQVZYZzBoWHB5NlJhdmpjWTh5SXVnWWRyd05IY19UVHZhVXVkQXNwLWlTb3lzSVljTHBVWlpfQnVFQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "22cc25010ccd",
+      "title": "EU evalúa aprobar un medicamento contra la depresión elaborado con hongos alucinógenos",
+      "published": "2026-12-25T18:55:32+00:00",
+      "sources": [
+        {
+          "name": "Proceso",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU2g2V0JrdUdfZHJmQUlCNlEydHQ4QUg4NmwyS21HU2tqcG9DZXVlVVdYOE0xWllMSnFjaFVneFZrMTFhSWZsdHJmZjV5NnBoMm5JcUlfU24xSWMyX3A3cVhnRU42SUUxcDRLLVRNdGFod21xVlFvQUZRcDVIc0tWcTlTcHJUcDE5WFU4eEpZRU5Lbzd3V3BJcXpfdkdfcVlBdl9sdTUyUVBjaW5aQTZwYXJsa25OdmNWT3U1UG5lV2tYaktJWWFhb0FheTE1eERsRGI5LXc3VExfSkNBNmNUWGZiclpuLUlrNjBLX202NVA5Z3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresión",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "29374290f52e",
       "title": "Salvador Macip, investigador de la Fundación Pasqual Maragall: “Los nuevos fármacos contra el Alzheimer son un cambio de paradigma” - Diari ARA",
@@ -18,111 +56,6 @@
           "name": "alzheimer disease",
           "keyword": "alzheimer",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "58aa779c6069",
-      "title": "Cómo reconocer un ictus en plena comida de Navidad - Diario Sanitario",
-      "published": "2026-12-25T05:33:56+00:00",
-      "sources": [
-        {
-          "name": "Diario Sanitario",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nMkdfX3pwUmdsX0tWcTdSbHZZenhpSDFzRk9MdTlwYkZZVWxKV1F1Y1B4M3A3b0Juc2Ezcm1SWWVpNWhEMHhIWmdWLV9sTjBHTEh6MDNTN0p4dF9lYnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "222b670f610a",
-      "title": "La rigidez muscular que sufren asturianos con ictus, lesiones modulares o esclerosis múltiple se alivia a cien grados bajo cero en el HUCA - La Nueva España",
-      "published": "2026-12-25T03:00:10+00:00",
-      "sources": [
-        {
-          "name": "La Nueva España",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTNKTm12amU2WEpqVVNfY3hMbi1IMHhaTDlRdTRVazFaaG5CMnpJS3FnTFNJdTdnQlowOUdjYVZCN2N6aHg1amlZZXlyY3d0UGUwSW5wc2tsWXpWbWJ4bENiODI3Y2JsQlRVYjNDbUZJdmg0WGNKdVRSZjZwTFhWOFpDcGhob0ttdkFvcXBSaENpNEZBdmRQZnVR0gGfAUFVX3lxTE5yclZoeHZFcE5HTFNUanMzcHVCdW5LQy1NU3UyMjZkLXlRT0NZOWROQXJqalplNlpNS1ZVMkdLQ0ZXOGpGVmRVeHJfaUhRb09MMWJKVDdZbmdvX1pzYnU3UU9VeVhXTFpXVTVLSzE0emNpT2FDRExDbVdFYWhJSHJWdWNlY05pNGxOaWlGNS1HWjk2RV9KcmRMXzBQZEtFUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f0f1529d1114",
-      "title": "7 principios para prevenir un derrame cerebral durante el clima frío.",
-      "published": "2026-12-25T02:13:13+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mRUY4TE14U1NxTE04MkhvVm96MUw4MW90cktYc1Y1aGEtWmV3Z3dja01oR0ZJd2hOTFoxa255SmpBU2s0cHRCT2I4X0NKV0RxYzVTYmIzM05hN3pTWk5oWU1oZUlmLXAwTzZsR3VFaUp2NHNwOTZEOV95MkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "derrame cerebral",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
         }
       ]
     },
@@ -182,136 +115,6 @@
       ]
     },
     {
-      "id": "c0d0758bd423",
-      "title": "La hipertensión que no se controla: encuesta a la comunidad",
-      "published": "2026-12-25T00:24:10+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0JmN2M0V0F1NFVQQWRuQ1plRlBsem5lNUM2NEV0ZkFpNkRfRlZzeVBPRzBmV21BZng2bXprWmF3NERZcmJMRUxnRXdaTjc3dDByRGVtbHJ3aTVoSGFwRW9aeXYwM2xka3dFM0VSanlESExMbmN1WXpmcklwUlFEUFhHMVVqRWE2YnQxeEtKWG5PMm5sYnIw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b8416d20094e",
-      "title": "Hipertensión resistente: qué dicen los documentos españoles",
-      "published": "2026-12-25T00:22:30+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjdIWklTRUFGWEpUNUMtY1FNazlTNllhQ0dvSENFTnR1ZkFQejFTMEU3RlRPQUs4U3JQYzF6dzBXV2poV1huTnhfOVE5Q3pMNUFKb21oX2c3RktjZWc0b2xHVHlrZnJKNENESl83aERNR0s0OWtFOS1TRjNON2JiQkNjV2FtMnNZNGE4dkhPbE5HTWExc1lUOV9aaUVoeUhlaktUOWEtajhEdjQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "615f853cd22b",
-      "title": "Documentos sobre el baxdrostat y la hipertensión resistente",
-      "published": "2026-12-25T00:11:15+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNEZPajU3aXA1NjlUNEdJVGxzblFJekM4MWdNb2l5QUVWRHBzS1lPMEpBQzZsdmprc0MzOTRjLWU1UTB3M3F0NndRS2N2R1hMS0Rjd0wwZHRRVzFOMXY3TnJQNE9QV2pDVUVXUGVJQ0VnRXh5cEZNYkFveW1LRGxmNkJoQlUtNmdEZTdHTXRmcTVPb3BDRXJsbGhMS3FKeDB6cG1keFdkTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "763d883eeaf9",
-      "title": "Hipertensión que no se controla con tres fármacos: qué hacer",
-      "published": "2026-12-24T16:09:16+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXBGRGRSV0dBTDhVNGZUVXZocEtUeFhzRHRyT3NybXFwQzB2YlNiN0MyNmFVbjVYalBMNzdFSWhaVHdnU251X3hDbElaaGFXdXlQb0FzajlLRXQzVFlBYU8ybjF2QUNPZDVTMnlVMGo0enJ3T0dqemdOWU1wRnFpU0tSS3oycmpuYXFZNjV5VUpfLWdXbng0V21pRTd2WjR5QVpITFNLRmd3WXBZN19CRG5B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "a1d85ce374ed",
-      "title": "Vídeos sobre la hipertensión resistente y la aldosterona",
-      "published": "2026-12-24T15:16:51+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT25qOUJXbm0zdVBWLUV1d3ZHV0VYRWZoRkx3Q2V2MEEzdnpDbGxhQXZsdlNxSklyRER3QUI0YWZ5YVgyMFJNaTdtLVloWkYta28wdU43MUZzYXNzR2xFQ3V4ckVGMlZ1RmZ1ZFBCWUhuS1Y2QVlEQW5IR1BseVhWTmpmNnUxUUw0ZUFDQlNKbXBqdGZ4bTVqazJkWmJCYjZSMEFnWHA0WGQtdG8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "a79f2d89c29d",
-      "title": "Signos de alerta temprana de un accidente cerebrovascular",
-      "published": "2026-12-24T13:58:11+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBINnczYVpiVm9zZGR2WU5mTjdLWWlmSkVWeUxQTDFFV2RHWU1lQ0h4eHVCdXVxVkxpWlYtbUJRRU1vUk91cG02ZDdocVBQdTZucG1XY01VVlFaS0ZZMXlETlVIelpxem8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "accidente cerebrovascular",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ec565da259af",
       "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
       "published": "2026-12-24T13:02:39+00:00",
@@ -327,41 +130,6 @@
           "name": "arthritis",
           "keyword": "artritis",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "df60f87ad8c9",
-      "title": "Evento vascular cerebral (EVC) o Ictus, escribe Rodolfo Gálvez Estrada - El Universal",
-      "published": "2026-12-24T12:24:11+00:00",
-      "sources": [
-        {
-          "name": "El Universal",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMlQwNUFpXzRla3lVS3M2Wm15MjI1N1FyVklMWHp5TkFkT1daOHpxVGJoX2R5RGNfVXNTMFB1UnNYVXpXb3VVNFJfNmRId0lra0xPY1RnOXVzMkNnbUJXS2JFcHlYaV9MR01NbDlOZzd1clg0Rll2dmJZM2hiZlVqTVNEZWpNWVk2aHd2bzdXS1VhbFNKWGc4Ni1tWHVwUlFV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
         }
       ]
     },
@@ -566,95 +334,30 @@
       ]
     },
     {
-      "id": "2461557ac4ba",
-      "title": "Aumentan los brotes de gripe estacional, con riesgo de contagio durante las fiestas del Tet: Se recomienda tomar medidas preventivas para evitar la neumonía y la insuficiencia respiratoria.",
-      "published": "2026-12-24T11:17:41+00:00",
+      "id": "53c862d406bd",
+      "title": "Salud para todos: Diferencia entre el VIH y el SIDA en el marco del Día Mundial del SIDA - La Jornada Morelos",
+      "published": "2026-12-24T07:19:49+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEVtNUZHZE8yVnQ0TW9fUV90R0tPajhlXzV1OHJBV2c1cnBUcFdsYlo2UzVrdExLaXZDcGdzVXJSWnliWHhvbFJmNmxDTlNrTGRmekRkekt1SndGNGUxQU93S2txbkdiZnQ0RVhlOWdaLWstb0RCRHpZWDNaMVIyb0VzaGtrZ0Fxa0x6X1pCWHZOVzUxc0tRb2s2NW1hNTJvdkk4RUlJT1c3dVRRRm1MWW9fZEQ1UjlvaWI1V3ZJUQ?oc=5"
+          "name": "La Jornada Morelos",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "insuficiencia respiratoria",
+          "name": "aids",
+          "keyword": "sida",
           "related_drugs": [
             {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
+              "slug": "tinidazol",
+              "name": "Tinidazol",
+              "url": "/drugs/tinidazol/"
             },
             {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "77e6fe813b76",
-      "title": "Rodri Muñoz, militar, tuvo un ictus a los 23 años y estuvo 10 días en coma: “Ahora valoro cosas que antes no, como un plato de comida o el poder comer solo” - La Vanguardia",
-      "published": "2026-12-24T11:05:00+00:00",
-      "sources": [
-        {
-          "name": "La Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQldwRWZjeVBRd2Q5aU1QWmhXLUJwcG5ZN21IT29seUpkeG95YVdhdXRvQmNyNzJhOWVXUkhaXy1TTzBtYWF1bHlWS3V6REhZME1fSmJ4VTI2bWdvWVdDWjRUbmE1VkZQc0EtNlRJcmRPZmpVQU80ODdCUF84djl2TGFDNDNRU0lISUgyY1VkYTVITjRSQ1JLdzhGZWlKUzltLVFlQ3hrZl9zQmZqZHNfdmtRZEVNcjdqYmQ5Z3FLd28xNmJUNVlJWmVVdk5TV1NZLXZlQUFZSzlydUFuMmpOVGZ0MUFyZ9IB6wFBVV95cUxPbXlXSzdfQm1rRlVUaXVKc2FWMVAwRFZGZTJZNGV3U3dURWhDaklGSkxiV1Z6dFVlUmVVRUthYUdFcVJQLTcyX0w0NDlpWVdYdzVhZlVqeXdpSVlLeWpyQjh2R3ZURGtwWWtETk95N0NxWlc1eUVZRWdTeS1NX1dVRDFhc3cwMHI1U3ZrNFYwMzlfVkxnTV9hZnJuNHBUaGlCbW94OXJJd3JtMV96c2ZFYnc0S1VqVTl1MVRYU0VJNGQxYnJkQWxrSTdCb3Vtc2gyc0FiOXZBNFVLSERWc3NsMl94WXhLOVVObWpF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6a1101a985bc",
-      "title": "Revelan la causa de muerte de Frankie Valli: el legendario vocalista de The Four Seasons falleció por neumonía con insuficiencia respiratoria - Ella e Online",
-      "published": "2026-12-24T06:06:46+00:00",
-      "sources": [
-        {
-          "name": "Ella e Online",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQ09RRjB2a3Q0Qjg0S0pQREhKaGlOZ3d3LVZndWJmWlJ6dmtxYnAzelREN2VrbjU1d1BvazhiNW5CVFZXbkp5OURlVFJxa2ZPdHM5WTVJc1pXR3Zzc3IwLUJTWXQ3bm9aOHlTT0wxOWNKXy15X3NTdERFa3ZVLVR6VFJFek1vV1daaFRNQ0duS3EyNFZIbXp3b0FoUEh1Z09ibXR4SmJZUVl1UklwQVM1NmRGeGRuSTNEUWdXQzJLdXYyZWpDSkYweG1EYXdNREVNYURSSGZpS240c2pnclpicWZCUzR6a29yWTNoY0JYdHh5cnlfcUZiTnNobmkwOVN3Ym5neWFwS1Z2U3pJR3RHalFWUUtlODljWmcySENnZ2VmVndJcG8tNQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "insuficiencia respiratoria",
-          "related_drugs": [
-            {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
             }
           ]
         }
@@ -861,6 +564,25 @@
       ]
     },
     {
+      "id": "d477335216a3",
+      "title": "Los nutricionistas explican cómo las personas con diabetes pueden seguir comiendo plátanos.",
+      "published": "2026-12-23T23:54:34+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQzBrWUxEVlF6bzRyMHd0dU9xd1I1RTZfZFlPbzJlcFJaLWgwbjV4QktFNEpCbHFFRndod3gzcl82NldNWXZiUW4zU0g4TjNrdDl2YlFvWTBBazZUTmxBaENGNmM0bmRmUV9uY1VNbnhwNkdQQy00a2cyYUt2c0N3N2VaOGMyOEhYRUkzS0dCcjd2d2l3SmZtUVpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
       "id": "0df93423fa6a",
       "title": "Sanidad quiere acelerar la llegada del fármaco contra el cáncer de páncreas - El Correo",
       "published": "2026-12-23T23:07:52+00:00",
@@ -868,206 +590,6 @@
         {
           "name": "El Correo",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZWMwOWo1UHh5LUZLSUNsNVhyUnVxR0lNR2JiLVhIT01yR3hYc0xFYURXSUlBNTExLUxtbzhGQnpub0FDRTFFa2MzSzNJM183LUZIX2RUUld5LVNUYk0zcUVBbERhcGFFUkFnVWp2NHI2T2RsM216NjZiUzh3WjZhQjgxdXNIX3Jja1FNSkZEVzlJVi0tVlBUdy15YUxqOWhmc1MyZXV2eWZ6eGNKak42Y1JpNzlOZnZUbFHSAb8BQVVfeXFMTVVYLUtyM045TG5iRHN4WXVwXy1GMnFFVmdOejZOUDFfSTAtZ0tWbE9jLUc1anRSVkI5RnUwQ1hjZnlBWDR0eXZpOVF2WUxoNHZRLUVGTXdKeGVxeC1jMldnNmZsbGdjU3A0UmtmUjhnMXVTYXFtTFhkSHlvY0ZCZXFqZkp0UjdISW9QMUdRQTBVcWZHMlhHZHlTX0g3Z1VIYXBpcEE5djBqaV9EeDFIVUQ3bTlnandwOVRRamtrVG8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustina",
-              "name": "Bendamustina",
-              "url": "/drugs/bendamustina/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabina",
-              "name": "Clofarabina",
-              "url": "/drugs/clofarabina/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "Lenalidomida",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazina",
-              "name": "Procarbazina",
-              "url": "/drugs/procarbazina/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastina",
-              "name": "Vinblastina",
-              "url": "/drugs/vinblastina/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbina",
-              "name": "Vinorelbina",
-              "url": "/drugs/vinorelbina/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c51d37656129",
-      "title": "A Miguel Torres le extirparon la cabeza del páncreas por un cáncer que no tenía y ahora reclama 245.000 euros: “He llegado a perder 30 kilos; mi familia no daba un duro por mí” - La Vanguardia",
-      "published": "2026-12-23T19:00:00+00:00",
-      "sources": [
-        {
-          "name": "La Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPQ01BMkxWYkVUb1hTM0hHQVd1ZkotZEpKY3RSa2NqdHdNcXpMdWlYM0xEUTJqZ0FXVDlIRWZ4X0pldjdQZzVMUHpRVlUzWE9FQnJVT3B2MFNvN0YzSGFUb0YxOWNPRDd5RU1jMXlkQ214R0IycU5CWXd5TGNnVkZ5cnhyekVvR2lBMTQ0RzlUMjVQcFp6Y0VndnFzdGtNMEJwNW0yeGlLRk1yZVdpZGNZV2FtaXQyaFVubjQ4SXBWbDEwM0ZDYi1jT0dnNjFRajJIdzYycWs0Rm5OVzk4M05TaFZZUmstNERGQU9WNDd6QjdpbE5ySmhCeE1KMlRXb1ZuT3ZIX2dnY0lqM1dOeGVYTWtVeGltYVc50gGeAkFVX3lxTE03RFBFVmI4NWV3SG5tcXNwOGVjcUtZODlYeGV5WDdQcUR3RkxVc3RqNUktWmRYbXRDV0RScHk1UUpWREJxOEV0RS1HX3I3NTJCdUw5RnBTM3FiM1VBTFVBUlpqQ3RQY0N1bzYxRk9yWk9MMlNWdVNZZ0w3dy1Pa2hnczVKNndldUh1TWpab0hoUTFHUnJwUmR6Q1R1STZPcW10cUgzVndPdDUwRk1SaXJqSVBHNDlSeFA5T2NRMFdJTVVfZE1QWGpvZm5tdEVsRE0xa1hGeG1jM0pFVTE1ZTY2dkhkc2dLNnVRdkRycTMyTlFhLUF4SU44WmU2eGE1RXRHUTdfVDdCRlNCQTZkU1RwNnBOTUc3Rm9HcmpqY3c?oc=5"
         }
       ],
       "keywords": [
@@ -1346,6 +868,51 @@
       ]
     },
     {
+      "id": "5dd917b92f0e",
+      "title": "El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.",
+      "published": "2026-12-23T13:25:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "59b049051dfe",
       "title": "La Junta aprueba el nuevo Plan de Salud hasta 2030 y un acuerdo de medicamentos por 78,3 millones - Objetivo Castilla-La Mancha Noticias",
       "published": "2026-12-23T12:58:58+00:00",
@@ -1450,31 +1017,6 @@
       ]
     },
     {
-      "id": "fe0200492720",
-      "title": "Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Salamanca.",
-      "published": "2026-12-22T20:44:59+00:00",
-      "sources": [
-        {
-          "name": "Tribuna de Salamanca.",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR19CeEttUU0xT1NiczFOVUNFZlpiVkpwUTh2Q3FqN0c5N29LRHlwY1d2SnE4S0U1MEhDTTJrSmZ1X3ZTb0ZLOXB6RjdvNlZReTN5ejNxUFE0S1hTVG1ieExyQi1DYXhuQ0tMTVFYQTJmaVN2aHhpdWxsbXFyeHZJT2I4SDB1YnVIbXhHYVY4b0pVb1lpZkZ6a1REZ0gyeDBOYnFuLVBvc2R2a0dSdEcxRTNJdlBseGhnQWc3X0wxdTNHZW1HTXNPbzdzUHJGQ1JrZmFjZ1h3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ischemic disease",
-          "keyword": "isquemia",
-          "related_drugs": [
-            {
-              "slug": "ticagrelor",
-              "name": "Ticagrelor",
-              "url": "/drugs/ticagrelor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e8f9314aa4d1",
       "title": "Sanidad confirma problemas de suministro de 35 medicamentos para el asma, la hipertensión y otras enfermedades: esta es la lista - El Digital de Albacete",
       "published": "2026-12-22T20:24:17+00:00",
@@ -1496,6 +1038,681 @@
           "name": "asthma",
           "keyword": "asma",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9cb6caed90b6",
+      "title": "Bellvitge crea un equipo multidisciplinar para diagnosticar y tratar el síndrome de congestión pélvica - Redacción Médica",
+      "published": "2026-12-21T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSG55NlBQeGRJYzNKcEJuWFNab1hTT1VFZnJZUFpydUJjU01lZEdtVmNfcUZXNXhBNUtsUkRSWVlycXlqZ0gyRjc1djhWTG1MemJZT25oeGtoNHFsQ096QllsN0VqZWgwU1FuMzNmZ0NWT3dxSFI2U0hQOE9sLUEwYWI3bU5qS3h2a3pUOEVkQmJ5UjZHS2kxbkVDWDJRMHd1bnA3bE92VVc5ajRRdklpWWpTUUF4azU1dmhxNTdJTUNDSEpYWHg1M2c3N0h0UWNnNDhXWENTeGRhQjZyQ0JZZlRKRHE1S0Q1T2ZwSVpzZkJuc29qSV9Gb2xUSEgxeTVwSzU5LUxIWdIBjAJBVV95cUxOSVd3ZDhfb1FNekkxYnBtYTlWSHRaY2VfVU84UTdvTjBEQUJJcVBQdjN1WGhCWE1mS2xhaHdUUWw3YXppSndZR25QcTgxbmJpeUdyT3QyUUxRVEVWN0VyaWFGR2lxdHY3cWRmTnctbVVsRjNJcUZJZDkxdkctS0RkcGpKUFF1cXVZbWlkZHlsTzhPYVBxWWx6eTR3LTRBX2NhLThoWUYxZHV3WTlJZHhxUUhUXzg2OHJjNUpzV3NET2lKcFhNdFNDdVEtekFYR2pyc2JUU0tVYkNKTFZwOFlXS2h2RXVpYzhzSnRsMVFMZ3ZBZUtqdEJvY0FoajRqYTExNHFZZjdtbnlXcEZn?oc=5"
+        },
+        {
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNandOUEFhTU03V2JPa1l6Zk5LQ1hwMTZueHZQWHlsSTFROU93Sk05aEczVmpFWkpBSm1WNWRNYzBUdUwwYlR3NFNkWnpHZnlBcV8zZEhDa0tXanV1MzZUSFJhakU3cm1WVkVoWDdUcC11U25KOXRQMEVxVmVfQjg2SUdFNk42aGRtMzRZNzBhcjlvUVlSUVN1c1NONlcyWjZnZTZ2bHctRUQzZktXOGtNTFZ1Mnp4U2hxZktzbHJGT2Uxbm_SAb4BQVVfeXFMUGlfc0ZqZWdBZl9NTlRTd215WWRXX2FfY0JZSGJHai14QUpCNkpMZGZIeF9fTTRPRF8xMEhsYy1QX0QyMUw0OG1rYWtEclRmQUU0ZjQ1VFRYRTBGczhZSWZ1Nnd6aFpOZ2xDSHVCaEFRc1RpT0tSNERqa1NQZjlkRWowRFBBXy1IOVBKWjMwRzhFZlduSGVna3dSSFZQd2xvNnVSQUF6dzdJWFF4aHFubUhfdmdTNl9kaWZNb1dOdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pelvic varices",
+          "keyword": "síndrome de congestión pélvica",
+          "related_drugs": [
+            {
+              "slug": "bezlotoxumab",
+              "name": "Bezlotoxumab",
+              "url": "/drugs/bezlotoxumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4194b536f297",
+      "title": "Celecoxib refuerza la eficacia antidepresiva del escitalopram en pacientes con sida - IM Médico",
+      "published": "2026-12-21T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "celecoxib",
+          "name": "Celecoxib",
+          "slug": "celecoxib",
+          "url": "/drugs/celecoxib/"
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazol",
+              "name": "Tinidazol",
+              "url": "/drugs/tinidazol/"
+            },
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b73f0fbb363",
+      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "58aa779c6069",
+      "title": "Cómo reconocer un ictus en plena comida de Navidad - Diario Sanitario",
+      "published": "2026-12-25T05:33:56+00:00",
+      "sources": [
+        {
+          "name": "Diario Sanitario",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nMkdfX3pwUmdsX0tWcTdSbHZZenhpSDFzRk9MdTlwYkZZVWxKV1F1Y1B4M3A3b0Juc2Ezcm1SWWVpNWhEMHhIWmdWLV9sTjBHTEh6MDNTN0p4dF9lYnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "222b670f610a",
+      "title": "La rigidez muscular que sufren asturianos con ictus, lesiones modulares o esclerosis múltiple se alivia a cien grados bajo cero en el HUCA - La Nueva España",
+      "published": "2026-12-25T03:00:10+00:00",
+      "sources": [
+        {
+          "name": "La Nueva España",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTNKTm12amU2WEpqVVNfY3hMbi1IMHhaTDlRdTRVazFaaG5CMnpJS3FnTFNJdTdnQlowOUdjYVZCN2N6aHg1amlZZXlyY3d0UGUwSW5wc2tsWXpWbWJ4bENiODI3Y2JsQlRVYjNDbUZJdmg0WGNKdVRSZjZwTFhWOFpDcGhob0ttdkFvcXBSaENpNEZBdmRQZnVR0gGfAUFVX3lxTE5yclZoeHZFcE5HTFNUanMzcHVCdW5LQy1NU3UyMjZkLXlRT0NZOWROQXJqalplNlpNS1ZVMkdLQ0ZXOGpGVmRVeHJfaUhRb09MMWJKVDdZbmdvX1pzYnU3UU9VeVhXTFpXVTVLSzE0emNpT2FDRExDbVdFYWhJSHJWdWNlY05pNGxOaWlGNS1HWjk2RV9KcmRMXzBQZEtFUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f0f1529d1114",
+      "title": "7 principios para prevenir un derrame cerebral durante el clima frío.",
+      "published": "2026-12-25T02:13:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mRUY4TE14U1NxTE04MkhvVm96MUw4MW90cktYc1Y1aGEtWmV3Z3dja01oR0ZJd2hOTFoxa255SmpBU2s0cHRCT2I4X0NKV0RxYzVTYmIzM05hN3pTWk5oWU1oZUlmLXAwTzZsR3VFaUp2NHNwOTZEOV95MkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "derrame cerebral",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0d0758bd423",
+      "title": "La hipertensión que no se controla: encuesta a la comunidad",
+      "published": "2026-12-25T00:24:10+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0JmN2M0V0F1NFVQQWRuQ1plRlBsem5lNUM2NEV0ZkFpNkRfRlZzeVBPRzBmV21BZng2bXprWmF3NERZcmJMRUxnRXdaTjc3dDByRGVtbHJ3aTVoSGFwRW9aeXYwM2xka3dFM0VSanlESExMbmN1WXpmcklwUlFEUFhHMVVqRWE2YnQxeEtKWG5PMm5sYnIw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b8416d20094e",
+      "title": "Hipertensión resistente: qué dicen los documentos españoles",
+      "published": "2026-12-25T00:22:30+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjdIWklTRUFGWEpUNUMtY1FNazlTNllhQ0dvSENFTnR1ZkFQejFTMEU3RlRPQUs4U3JQYzF6dzBXV2poV1huTnhfOVE5Q3pMNUFKb21oX2c3RktjZWc0b2xHVHlrZnJKNENESl83aERNR0s0OWtFOS1TRjNON2JiQkNjV2FtMnNZNGE4dkhPbE5HTWExc1lUOV9aaUVoeUhlaktUOWEtajhEdjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "615f853cd22b",
+      "title": "Documentos sobre el baxdrostat y la hipertensión resistente",
+      "published": "2026-12-25T00:11:15+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNEZPajU3aXA1NjlUNEdJVGxzblFJekM4MWdNb2l5QUVWRHBzS1lPMEpBQzZsdmprc0MzOTRjLWU1UTB3M3F0NndRS2N2R1hMS0Rjd0wwZHRRVzFOMXY3TnJQNE9QV2pDVUVXUGVJQ0VnRXh5cEZNYkFveW1LRGxmNkJoQlUtNmdEZTdHTXRmcTVPb3BDRXJsbGhMS3FKeDB6cG1keFdkTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "763d883eeaf9",
+      "title": "Hipertensión que no se controla con tres fármacos: qué hacer",
+      "published": "2026-12-24T16:09:16+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXBGRGRSV0dBTDhVNGZUVXZocEtUeFhzRHRyT3NybXFwQzB2YlNiN0MyNmFVbjVYalBMNzdFSWhaVHdnU251X3hDbElaaGFXdXlQb0FzajlLRXQzVFlBYU8ybjF2QUNPZDVTMnlVMGo0enJ3T0dqemdOWU1wRnFpU0tSS3oycmpuYXFZNjV5VUpfLWdXbng0V21pRTd2WjR5QVpITFNLRmd3WXBZN19CRG5B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a1d85ce374ed",
+      "title": "Vídeos sobre la hipertensión resistente y la aldosterona",
+      "published": "2026-12-24T15:16:51+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT25qOUJXbm0zdVBWLUV1d3ZHV0VYRWZoRkx3Q2V2MEEzdnpDbGxhQXZsdlNxSklyRER3QUI0YWZ5YVgyMFJNaTdtLVloWkYta28wdU43MUZzYXNzR2xFQ3V4ckVGMlZ1RmZ1ZFBCWUhuS1Y2QVlEQW5IR1BseVhWTmpmNnUxUUw0ZUFDQlNKbXBqdGZ4bTVqazJkWmJCYjZSMEFnWHA0WGQtdG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a79f2d89c29d",
+      "title": "Signos de alerta temprana de un accidente cerebrovascular",
+      "published": "2026-12-24T13:58:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBINnczYVpiVm9zZGR2WU5mTjdLWWlmSkVWeUxQTDFFV2RHWU1lQ0h4eHVCdXVxVkxpWlYtbUJRRU1vUk91cG02ZDdocVBQdTZucG1XY01VVlFaS0ZZMXlETlVIelpxem8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "accidente cerebrovascular",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df60f87ad8c9",
+      "title": "Evento vascular cerebral (EVC) o Ictus, escribe Rodolfo Gálvez Estrada - El Universal",
+      "published": "2026-12-24T12:24:11+00:00",
+      "sources": [
+        {
+          "name": "El Universal",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMlQwNUFpXzRla3lVS3M2Wm15MjI1N1FyVklMWHp5TkFkT1daOHpxVGJoX2R5RGNfVXNTMFB1UnNYVXpXb3VVNFJfNmRId0lra0xPY1RnOXVzMkNnbUJXS2JFcHlYaV9MR01NbDlOZzd1clg0Rll2dmJZM2hiZlVqTVNEZWpNWVk2aHd2bzdXS1VhbFNKWGc4Ni1tWHVwUlFV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2461557ac4ba",
+      "title": "Aumentan los brotes de gripe estacional, con riesgo de contagio durante las fiestas del Tet: Se recomienda tomar medidas preventivas para evitar la neumonía y la insuficiencia respiratoria.",
+      "published": "2026-12-24T11:17:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEVtNUZHZE8yVnQ0TW9fUV90R0tPajhlXzV1OHJBV2c1cnBUcFdsYlo2UzVrdExLaXZDcGdzVXJSWnliWHhvbFJmNmxDTlNrTGRmekRkekt1SndGNGUxQU93S2txbkdiZnQ0RVhlOWdaLWstb0RCRHpZWDNaMVIyb0VzaGtrZ0Fxa0x6X1pCWHZOVzUxc0tRb2s2NW1hNTJvdkk4RUlJT1c3dVRRRm1MWW9fZEQ1UjlvaWI1V3ZJUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insuficiencia respiratoria",
+          "related_drugs": [
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77e6fe813b76",
+      "title": "Rodri Muñoz, militar, tuvo un ictus a los 23 años y estuvo 10 días en coma: “Ahora valoro cosas que antes no, como un plato de comida o el poder comer solo” - La Vanguardia",
+      "published": "2026-12-24T11:05:00+00:00",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQldwRWZjeVBRd2Q5aU1QWmhXLUJwcG5ZN21IT29seUpkeG95YVdhdXRvQmNyNzJhOWVXUkhaXy1TTzBtYWF1bHlWS3V6REhZME1fSmJ4VTI2bWdvWVdDWjRUbmE1VkZQc0EtNlRJcmRPZmpVQU80ODdCUF84djl2TGFDNDNRU0lISUgyY1VkYTVITjRSQ1JLdzhGZWlKUzltLVFlQ3hrZl9zQmZqZHNfdmtRZEVNcjdqYmQ5Z3FLd28xNmJUNVlJWmVVdk5TV1NZLXZlQUFZSzlydUFuMmpOVGZ0MUFyZ9IB6wFBVV95cUxPbXlXSzdfQm1rRlVUaXVKc2FWMVAwRFZGZTJZNGV3U3dURWhDaklGSkxiV1Z6dFVlUmVVRUthYUdFcVJQLTcyX0w0NDlpWVdYdzVhZlVqeXdpSVlLeWpyQjh2R3ZURGtwWWtETk95N0NxWlc1eUVZRWdTeS1NX1dVRDFhc3cwMHI1U3ZrNFYwMzlfVkxnTV9hZnJuNHBUaGlCbW94OXJJd3JtMV96c2ZFYnc0S1VqVTl1MVRYU0VJNGQxYnJkQWxrSTdCb3Vtc2gyc0FiOXZBNFVLSERWc3NsMl94WXhLOVVObWpF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a1101a985bc",
+      "title": "Revelan la causa de muerte de Frankie Valli: el legendario vocalista de The Four Seasons falleció por neumonía con insuficiencia respiratoria - Ella e Online",
+      "published": "2026-12-24T06:06:46+00:00",
+      "sources": [
+        {
+          "name": "Ella e Online",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQ09RRjB2a3Q0Qjg0S0pQREhKaGlOZ3d3LVZndWJmWlJ6dmtxYnAzelREN2VrbjU1d1BvazhiNW5CVFZXbkp5OURlVFJxa2ZPdHM5WTVJc1pXR3Zzc3IwLUJTWXQ3bm9aOHlTT0wxOWNKXy15X3NTdERFa3ZVLVR6VFJFek1vV1daaFRNQ0duS3EyNFZIbXp3b0FoUEh1Z09ibXR4SmJZUVl1UklwQVM1NmRGeGRuSTNEUWdXQzJLdXYyZWpDSkYweG1EYXdNREVNYURSSGZpS240c2pnclpicWZCUzR6a29yWTNoY0JYdHh5cnlfcUZiTnNobmkwOVN3Ym5neWFwS1Z2U3pJR3RHalFWUUtlODljWmcySENnZ2VmVndJcG8tNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insuficiencia respiratoria",
+          "related_drugs": [
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c51d37656129",
+      "title": "A Miguel Torres le extirparon la cabeza del páncreas por un cáncer que no tenía y ahora reclama 245.000 euros: “He llegado a perder 30 kilos; mi familia no daba un duro por mí” - La Vanguardia",
+      "published": "2026-12-23T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPQ01BMkxWYkVUb1hTM0hHQVd1ZkotZEpKY3RSa2NqdHdNcXpMdWlYM0xEUTJqZ0FXVDlIRWZ4X0pldjdQZzVMUHpRVlUzWE9FQnJVT3B2MFNvN0YzSGFUb0YxOWNPRDd5RU1jMXlkQ214R0IycU5CWXd5TGNnVkZ5cnhyekVvR2lBMTQ0RzlUMjVQcFp6Y0VndnFzdGtNMEJwNW0yeGlLRk1yZVdpZGNZV2FtaXQyaFVubjQ4SXBWbDEwM0ZDYi1jT0dnNjFRajJIdzYycWs0Rm5OVzk4M05TaFZZUmstNERGQU9WNDd6QjdpbE5ySmhCeE1KMlRXb1ZuT3ZIX2dnY0lqM1dOeGVYTWtVeGltYVc50gGeAkFVX3lxTE03RFBFVmI4NWV3SG5tcXNwOGVjcUtZODlYeGV5WDdQcUR3RkxVc3RqNUktWmRYbXRDV0RScHk1UUpWREJxOEV0RS1HX3I3NTJCdUw5RnBTM3FiM1VBTFVBUlpqQ3RQY0N1bzYxRk9yWk9MMlNWdVNZZ0w3dy1Pa2hnczVKNndldUh1TWpab0hoUTFHUnJwUmR6Q1R1STZPcW10cUgzVndPdDUwRk1SaXJqSVBHNDlSeFA5T2NRMFdJTVVfZE1QWGpvZm5tdEVsRE0xa1hGeG1jM0pFVTE1ZTY2dkhkc2dLNnVRdkRycTMyTlFhLUF4SU44WmU2eGE1RXRHUTdfVDdCRlNCQTZkU1RwNnBOTUc3Rm9HcmpqY3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustina",
+              "name": "Bendamustina",
+              "url": "/drugs/bendamustina/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabina",
+              "name": "Clofarabina",
+              "url": "/drugs/clofarabina/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "Lenalidomida",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazina",
+              "name": "Procarbazina",
+              "url": "/drugs/procarbazina/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastina",
+              "name": "Vinblastina",
+              "url": "/drugs/vinblastina/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe0200492720",
+      "title": "Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Salamanca.",
+      "published": "2026-12-22T20:44:59+00:00",
+      "sources": [
+        {
+          "name": "Tribuna de Salamanca.",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR19CeEttUU0xT1NiczFOVUNFZlpiVkpwUTh2Q3FqN0c5N29LRHlwY1d2SnE4S0U1MEhDTTJrSmZ1X3ZTb0ZLOXB6RjdvNlZReTN5ejNxUFE0S1hTVG1ieExyQi1DYXhuQ0tMTVFYQTJmaVN2aHhpdWxsbXFyeHZJT2I4SDB1YnVIbXhHYVY4b0pVb1lpZkZ6a1REZ0gyeDBOYnFuLVBvc2R2a0dSdEcxRTNJdlBseGhnQWc3X0wxdTNHZW1HTXNPbzdzUHJGQ1JrZmFjZ1h3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "isquemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
         }
       ]
     },
@@ -2001,25 +2218,6 @@
               "url": "/drugs/micafungin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "3b73f0fbb363",
-      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -2567,51 +2765,6 @@
               "slug": "zonisamida",
               "name": "Zonisamida",
               "url": "/drugs/zonisamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5dd917b92f0e",
-      "title": "El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.",
-      "published": "2026-12-23T13:25:28+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "regadenoson",
-              "name": "Regadenoson",
-              "url": "/drugs/regadenoson/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
             }
           ]
         }

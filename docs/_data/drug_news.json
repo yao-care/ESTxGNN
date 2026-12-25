@@ -623,6 +623,18 @@
       "count": 1
     }
   ],
+  "/drugs/bezlotoxumab/": [
+    {
+      "url": "/news/bezlotoxumab/",
+      "title": "Noticias sobre Bezlotoxumab",
+      "count": 1
+    },
+    {
+      "url": "/news/pelvic-varices/",
+      "title": "Noticias sobre síndrome de congestión pélvica (pelvic varices)",
+      "count": 1
+    }
+  ],
   "/drugs/bicalutamida/": [
     {
       "url": "/news/bicalutamida/",
@@ -1148,6 +1160,13 @@
       "url": "/news/bronchitis/",
       "title": "Noticias sobre bronquitis (bronchitis)",
       "count": 4
+    }
+  ],
+  "/drugs/celecoxib/": [
+    {
+      "url": "/news/celecoxib/",
+      "title": "Noticias sobre Celecoxib",
+      "count": 1
     }
   ],
   "/drugs/cetrorelix/": [
@@ -1715,12 +1734,12 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "Noticias sobre Desvenlafaxine",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/depression/",
       "title": "Noticias sobre depresión (depression)",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/agoraphobia/",
@@ -5261,12 +5280,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Noticias sobre Pioglitazone",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Noticias sobre diabetes (diabetes mellitus)",
-      "count": 49
+      "count": 50
     }
   ],
   "/drugs/piperacillin/": [
@@ -6808,12 +6827,12 @@
     {
       "url": "/news/tinidazol/",
       "title": "Noticias sobre Tinidazol",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -6825,12 +6844,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/vulvar-neoplasm/",
