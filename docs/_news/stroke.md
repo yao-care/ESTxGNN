@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre accidente cerebrovascular (stroke)"
+title: "Noticias sobre derrame cerebral (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre accidente cerebrovascular (stroke). 50 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre derrame cerebral (stroke). 50 noticias, 3 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# Noticias sobre accidente cerebrovascular (stroke)
+# Noticias sobre derrame cerebral (stroke)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre accidente cerebrovascular (stroke)?">
-<strong>accidente cerebrovascular (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre derrame cerebral (stroke)?">
+<strong>derrame cerebral (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «accidente cerebrovascular» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «derrame cerebral» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -33,6 +33,22 @@ Esta página reúne las últimas noticias de salud sobre «accidente cerebrovasc
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El norte de Vietnam sufre un frío intenso: los médicos del hospital Bach Mai advierten que un derrame cerebral puede confundirse fácilmente con un resfriado común.](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
+
+2026-12-25
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
+
+---
+
+### [Signos de alerta temprana de un accidente cerebrovascular](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBINnczYVpiVm9zZGR2WU5mTjdLWWlmSkVWeUxQTDFFV2RHWU1lQ0h4eHVCdXVxVkxpWlYtbUJRRU1vUk91cG02ZDdocVBQdTZucG1XY01VVlFaS0ZZMXlETlVIelpxem8?oc=5)
+
+2026-12-24
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBINnczYVpiVm9zZGR2WU5mTjdLWWlmSkVWeUxQTDFFV2RHWU1lQ0h4eHVCdXVxVkxpWlYtbUJRRU1vUk91cG02ZDdocVBQdTZucG1XY01VVlFaS0ZZMXlETlVIelpxem8?oc=5)
+
+---
 
 ### [El Hospital General Vinh Long ha tratado con éxito su primer caso de accidente cerebrovascular isquémico agudo causado por una obstrucción importante de un vaso sanguíneo.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeUxoZXphcElSaUxfMF84ZXRHcGtPNU5vbTBoVVRyNFdCRWF0YnpqMXJUUURIM2REeXFIRW9QSHlxUFZtOVpiOXBVVldlTDVlcnN5bXB0d3JPNUdaVzEwR0lyVHAxd1YzWGxTTDhGa2YySDM1YWo2b1dzYkx1eGwySGJhc3BQUk4td0FheEVwakEtUUQ5OXhuVHpRWktXX3lFNnM1ZGNfa2E0SmxhcDk1SVg3MWk4azMyZjZkdlMwZno?oc=5)
 
@@ -415,22 +431,6 @@ Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMilwJBVV95cUxOV0
 2026-12-09
 
 Fuente: [Semana](https://news.google.com/rss/articles/CBMirgJBVV95cUxOdHFRcEVLcEpxS1RXdHJUSFdiZTN3YWVwQnk0VDlDNmFqMUlyS2JFclhyeFBOZWxkWV9UcmdoV2NfMFZaTVotSExnVVpJUF9UdVc5R1RqMFZRQWRQcTBmazlFSkloNG5FZHhOcVQxeG5SMFRQeGtYaFJIdTdEZjhyWW1hWEpVMXNaLWV6Ui01c214bTN6QmwybkI1RGdBdmpPdE9LWFdhMjU4YXY2MkJQak5vaEc1UGVmNUl6QkF6YkNkeUI3MUF3Y05zUkFDc0thaENJek1xb1lVVkJkeU5kOTI1VF9BeEptUk1oMUp2UVgzTzlIYm44Z19kSVlQa3FDeWNzYk1NeGpmcDVzZjdYbWI2QmY4TXhzYlR0NFZvdnlGRUg5eFVINnp3d3RzQQ?oc=5)
-
----
-
-### [La tensión de las elecciones lleva a Mario Conde a la UCI por un ictus de hace 3 años e incluso a estar en coma: "Nos jugábamos mucho"](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUJYanNVWFVZNFFMNGV6UGxjdmFmd3hWa29sM0s4U18xOHU0Y0JHNmFXQnlmMTVoTlZkRFVORENvQldQTGN3RGNfOFNzZDVTRWl0aThObTN6ZlM2eUd2bVBELV96QnFTRENkTFRjdUcyUUZFWU5KZlVQVXE2T2QxNUVITHZ0SjNKSEs5YkZpc0k3dVhub3pELWtYUVNMSG1iMFNEV3VPbjRrVkV4SDJuRDJEZS1mcUFVNmVZakF1c0TSAcYBQVVfeXFMUElkV1Z1TDVRSmRoZlNtd1V5QmdnYVU5QlNob09mMExQTG5Eczl0QmJpbkJoQlF5WWJKZjdLRmlfLU1FYjQ3aWk4TFZZV25Gc0RwTkRmRzZLcXBGNTBqR0pBVGJCYWRDc0NrSUhqYlRWLVhyRTk1cG1COXMxNVhYYW5LbjVVbHVHRzduS195ZTc2MndHRlFxNFJ5TndZZWtreTJFcG0tVk5vQ3pfOF92MlFieEpYVlJFWVRzeURXUVp2Y2hqSEZn?oc=5)
-
-2026-12-09
-
-Fuente: [ESdiario](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUJYanNVWFVZNFFMNGV6UGxjdmFmd3hWa29sM0s4U18xOHU0Y0JHNmFXQnlmMTVoTlZkRFVORENvQldQTGN3RGNfOFNzZDVTRWl0aThObTN6ZlM2eUd2bVBELV96QnFTRENkTFRjdUcyUUZFWU5KZlVQVXE2T2QxNUVITHZ0SjNKSEs5YkZpc0k3dVhub3pELWtYUVNMSG1iMFNEV3VPbjRrVkV4SDJuRDJEZS1mcUFVNmVZakF1c0TSAcYBQVVfeXFMUElkV1Z1TDVRSmRoZlNtd1V5QmdnYVU5QlNob09mMExQTG5Eczl0QmJpbkJoQlF5WWJKZjdLRmlfLU1FYjQ3aWk4TFZZV25Gc0RwTkRmRzZLcXBGNTBqR0pBVGJCYWRDc0NrSUhqYlRWLVhyRTk1cG1COXMxNVhYYW5LbjVVbHVHRzduS195ZTc2MndHRlFxNFJ5TndZZWtreTJFcG0tVk5vQ3pfOF92MlFieEpYVlJFWVRzeURXUVp2Y2hqSEZn?oc=5)
-
----
-
-### [Zuriñe Aguirre, CEO de Ysium Medical, alerta sobre la rehabilitación del ictus en Navarra: "La visión tiene que ocupar un lugar central"](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdFZ1ak5Kb3FwMDZEbHpFZ0RWNTBwN2J0WEliRkdlcTZmREFOTm9mcVpjaHo0RUVTajR6REhEWmluaHBzR29MU0ltVG5BQXNHWHpVa0VxN3E3MUNVNm1XUHpqdEpvaU5GVDAzblB6d1Fod3lVNFhUS0xRbC1uclRfQldKY0lBNlFxQ0pMSVFtMy0yc0V1MlROYWxxMFM5bFBqRExWTG5ta2FsVktXRVM5RmFUWDdHTnJRYTFPQXdxVDM0bTZGVmE0QVJxRmtaRlU5eTlzeHRzbUROeXhzZDBTemtfZUw5dUsxNEhXR1hmOVRsQ0IwTVR1dFFYOEN2UdIBgwJBVV95cUxQeWc5Zi00aVM2UWpxYXpZcGUwSmxKa1RGb2M5V3liLWRQTHd5NW9CZTRGUndmSGg5dGpqUWpIakNzNVE3NGtuTkpHZlR2TGt4NnlfelJWZE04TzBVMW5FeW5rUVVsc2xjRjZfM2RNdGlkU2lib0pHSy1RdzNEenVxdWxQcUpLNmdHdW1GYk9teEpYRjVheHFMeDFMdEVWWUp5MldsSUJQTzZLcEh1cDFBbmZITzF5dzdENHFrbk9QeDRSVnIyMWxMOGRuZFJlQXF3Sk43OVppNG9jSG9nWmlYZHdUMElJd2lTemFvV3hwQjI5c2QwZkVDQ3hHMEM4eWlxa2o4?oc=5)
-
-2026-12-09
-
-Fuente: [Navarra.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdFZ1ak5Kb3FwMDZEbHpFZ0RWNTBwN2J0WEliRkdlcTZmREFOTm9mcVpjaHo0RUVTajR6REhEWmluaHBzR29MU0ltVG5BQXNHWHpVa0VxN3E3MUNVNm1XUHpqdEpvaU5GVDAzblB6d1Fod3lVNFhUS0xRbC1uclRfQldKY0lBNlFxQ0pMSVFtMy0yc0V1MlROYWxxMFM5bFBqRExWTG5ta2FsVktXRVM5RmFUWDdHTnJRYTFPQXdxVDM0bTZGVmE0QVJxRmtaRlU5eTlzeHRzbUROeXhzZDBTemtfZUw5dUsxNEhXR1hmOVRsQ0IwTVR1dFFYOEN2UdIBgwJBVV95cUxQeWc5Zi00aVM2UWpxYXpZcGUwSmxKa1RGb2M5V3liLWRQTHd5NW9CZTRGUndmSGg5dGpqUWpIakNzNVE3NGtuTkpHZlR2TGt4NnlfelJWZE04TzBVMW5FeW5rUVVsc2xjRjZfM2RNdGlkU2lib0pHSy1RdzNEenVxdWxQcUpLNmdHdW1GYk9teEpYRjVheHFMeDFMdEVWWUp5MldsSUJQTzZLcEh1cDFBbmZITzF5dzdENHFrbk9QeDRSVnIyMWxMOGRuZFJlQXF3Sk43OVppNG9jSG9nWmlYZHdUMElJd2lTemFvV3hwQjI5c2QwZkVDQ3hHMEM4eWlxa2o4?oc=5)
 
 ---
 

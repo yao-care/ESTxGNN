@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>11 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>12 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [El norte de Vietnam sufre un frío intenso: los médicos del hospital Bach Mai advierten que un derrame cerebral puede confundirse fácilmente con un resfriado común.](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">derrame cerebral</span> <span class="news-indication-tag">resfriado común</span>
+
+<span class="news-basis">Relación: “resfriado común” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
+
+---
 
 ### [Nuevas recomendaciones para tratar las reacciones alérgicas y la anafilaxia en perros y gatos - Diario Veterinario](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVg5cG5XdS1NLUxiMTlZN3FxQVVuZHJORUt6aU5JYVpHbDNNcWtOOW93ZF9lWkVweWxiMVJ1TkdLODhHRVNMaExJbEoyX1NDXzA2aE5RMzl4UTduWk5XVlAyTllYZVZ5NzJMTTRJNHBYUDBiN3JGcnJsSTFnLXFaTGpXWi1pbEpabjZSWVl1Umlmd1dZRVFhcjVKVDI1WkZ1RC1UTDV5aTVOdFE4QXV3Mg?oc=5)
 

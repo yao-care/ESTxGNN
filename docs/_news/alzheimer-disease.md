@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre demencia (alzheimer disease)"
+title: "Noticias sobre alzheimer (alzheimer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre demencia (alzheimer disease). 10 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre alzheimer (alzheimer disease). 11 noticias, 1 medicamentos relacionados."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
-# Noticias sobre demencia (alzheimer disease)
+# Noticias sobre alzheimer (alzheimer disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre demencia (alzheimer disease)?">
-<strong>demencia (alzheimer disease)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre alzheimer (alzheimer disease)?">
+<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «demencia» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «demencia» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [Síndrome de Sanfilippo tipo A: diagnostican a un nene de 5 años con el raro trastorno conocido como el “Alzheimer infantil” - Los Andes](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUDhQTUtZUmlYa2FnQUp3OE1HeXA2WTRTclFyT21kazhFVi0tQmZ6Vk9mMFJUZXFEWXhxMzRGdmRSamZMZ2lKcmV3X0hBWnBmSm9NMkIzMHVZNXl6QzVvR2xOQTFSLTBjX21sQXhvQUFlNV9kaFNsN2dNWTBoQmx1YVFlY0VYQVhEeXVJcVc1UlFLRXlJbG9OaFRfT3g3cW0zYmFVR3lXbU9OQjNVdXp3Vm5LOEhCdEtPUmRNRnp0VzlzUVdCM0YzempUamp0U1cyZ19BUUN2X18xTTZtQU4xN2hGRWZ1XzlzUHZ6RnZfN0o?oc=5)
+
+2026-12-24
+
+Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUDhQTUtZUmlYa2FnQUp3OE1HeXA2WTRTclFyT21kazhFVi0tQmZ6Vk9mMFJUZXFEWXhxMzRGdmRSamZMZ2lKcmV3X0hBWnBmSm9NMkIzMHVZNXl6QzVvR2xOQTFSLTBjX21sQXhvQUFlNV9kaFNsN2dNWTBoQmx1YVFlY0VYQVhEeXVJcVc1UlFLRXlJbG9OaFRfT3g3cW0zYmFVR3lXbU9OQjNVdXp3Vm5LOEhCdEtPUmRNRnp0VzlzUVdCM0YzempUamp0U1cyZ19BUUN2X18xTTZtQU4xN2hGRWZ1XzlzUHZ6RnZfN0o?oc=5)
+
+---
 
 ### [Neumonía, demencia y párkinson: causa de muerte más común](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVdWdDJLeEJrSVlHaFozSnNNamU3Q1VISXpiWFZwZzhUM2Q0NGhzOG1zdTBIZS02VFBNMTE4b3JEZDlBcURrNS1xSTZBY0d1YlVRc3JpSThBN1JEUEhRNGJ5ZmhRNXFjTGZnaFNObVh1QWNsamNvMnFNb0RPb3JQMWVUdHZnM3pjMWdvS2d3a0xGb21Ud0Z3bms1X3pacC1Pb3p4RWxpQVVmb0hTOHBGTEdvUThzQW0yUm1SWHJWd19vZ9IBxwFBVV95cUxOLWZNb1EwUU55RVcxZENJaG1ZbHlFQjVDVEl2RjREeUg2VGVhWWNtU3FDcVFZN2ZxbWp2a0JJYzNTdkV2dEFEZl9qUnBFUm13ZklXNE9STVU3dGZ2R3M4bzdFQ2NTd1E3N1JYaG45ZE5wM2FoZWMyd0d0M1habWtVdUFvWm9DbVNTVzBidjJKdHZ1cEJtcDNJeXR1WF9WMnRlTW1RWnJwcmtRVXlwZ1ZCdmZvci1hSGFwN1lObi0wVnZDSDdkTGhJ?oc=5)
 

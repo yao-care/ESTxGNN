@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ipilimumab. 1 indicaciones predichas."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Ipilimumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ipilimumab?">
-<strong>Ipilimumab</strong> tiene actualmente <strong>2 noticias</strong> y 1 indicaciones predichas.
+<strong>Ipilimumab</strong> tiene actualmente <strong>3 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Ipilimumab con las �
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [La FDA revisará con prioridad la psilocibina de Compass y la terapia contra el melanoma de Moderna y Merck - Yahoo Finanzas](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXVhQzNsclJTemduUHRUVmZMeWJmTGJkamJLU2ZEU3BlaEdfb0dXVnR2TUVIV1ZnSDNLT3dyY2JhQTRabmhrSEQ0MExGRzB3V2l0YzhWRFNlMGpma1ZGQzVjeG91aTZhUFhIeGRvMTk4MXBlR1FPd0hvbzVHVGk1eWhRdnJmM2U0WnBrcHVxamJyWnVTb09MbGlOWXdNX1JF?oc=5)
 
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Ipilimumab con las �
 <span class="news-basis">Relación: “melanoma” → indicación original</span>
 
 Fuente: [Yahoo Finanzas](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXVhQzNsclJTemduUHRUVmZMeWJmTGJkamJLU2ZEU3BlaEdfb0dXVnR2TUVIV1ZnSDNLT3dyY2JhQTRabmhrSEQ0MExGRzB3V2l0YzhWRFNlMGpma1ZGQzVjeG91aTZhUFhIeGRvMTk4MXBlR1FPd0hvbzVHVGk1eWhRdnJmM2U0WnBrcHVxamJyWnVTb09MbGlOWXdNX1JF?oc=5)
+
+---
+
+### [Relación entre el color del iris y el melanoma uveal](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTzd5VlRlZ0pubFdIcmVMVEVFRlVybE1LM2gyVE9VZ0U2YTNXREdfbWN5bHltbG1SLXVMcDFfZEExTV80NjE2TDNGaU5mdElfR0owckhtQ1FUUHFvNjRIRWExczJRS3lQcnRmY181a1hGY055VjR4ODNSM3hTbDJNVDNyVTItTFNwb051bTd2SXVlSVA3YWhZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación original</span>
+
+Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTzd5VlRlZ0pubFdIcmVMVEVFRlVybE1LM2gyVE9VZ0U2YTNXREdfbWN5bHltbG1SLXVMcDFfZEExTV80NjE2TDNGaU5mdElfR0owckhtQ1FUUHFvNjRIRWExczJRS3lQcnRmY181a1hGY055VjR4ODNSM3hTbDJNVDNyVTItTFNwb051bTd2SXVlSVA3YWhZ?oc=5)
 
 ---
 
