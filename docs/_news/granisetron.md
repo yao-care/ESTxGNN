@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Granisetron. 10 indicaciones predichas."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Granisetron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Granisetron?">
-<strong>Granisetron</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
+<strong>Granisetron</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Granisetron con las 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Tomar una ducha fría puede desencadenar una reacción anafiláctica en personas con urticaria por frío.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJfbWpEUmJsU2pGdzl0dUs4ZDJiTXJSVU1SakhiTS1lOE83WWhOU0VYeVl4XzNDb1ZlM0FYSjdNUzNMdHJtR0NIb0ZxRWtzTDIzM0FCRXdNc0VBeXdhRzBuTGFwVlF3TEZDNFBkd0dRUWIxamFRMWpyYjRiSTVhQUxQMlQwb2FNTWdTc2E4b01oSHVNNU9V?oc=5)
+
+2026-12-25 <span class="news-indication-tag">urticaria por frío</span>
+
+<span class="news-basis">Relación: “urticaria por frío” → indicación predicha «urticaria por frío (cold urticaria)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJfbWpEUmJsU2pGdzl0dUs4ZDJiTXJSVU1SakhiTS1lOE83WWhOU0VYeVl4XzNDb1ZlM0FYSjdNUzNMdHJtR0NIb0ZxRWtzTDIzM0FCRXdNc0VBeXdhRzBuTGFwVlF3TEZDNFBkd0dRUWIxamFRMWpyYjRiSTVhQUxQMlQwb2FNTWdTc2E4b01oSHVNNU9V?oc=5)
+
+---
 
 ### [Gripe, bronquitis y bronquiolitis cogen fuerza y golpean ya a los hospitales en puertas de Navidad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZTYWxPbHdBTFpEUXFfSlRsODdIbU1LcU1KUUFjd0xHc1NDcUhFMXUwakZqOVdfZ05HWW5DTmZpMEJZSWN1d1NjRVd5OTB5c1REdmtlMHozbThuUlB1dkVWdjJJSDFnWmhiN1dUT3VVTVNXQjBGVHJsNVZ5SW1ETkNzV2UwbDZMMm5qUEhqd0Y2T2Jfamd3OTBTc1NUQUg4V0NBYWlmTjJ3cGlmeHRSMVpMeGcxTzY1ZmMzUk1mSncwejR4cmI3YmptV2tPcnlUUjkyVHR6QlpMNEc4eGJ0ZDJzWWF2Ujh4V05LSkplVVZRRVBLQWY3MdIB_gFBVV95cUxPOVhSaUhxdDdKZ1psdkVmN3JCRjlxaW16YXJCd3pVYUJXM3NZUXp4aHMyUzBsQ0gtMWFjQ0Z6dnRKU2RjNVdWRDl4cWZMVTlsV3VIVTF0SXI4eVlwLVpkM1Z6VmtLbUlNZ1BSQzBucU5OX2lFTVg1eXZwYXRNQ1VVcWc5b3pOQzVuMWF3MExCNWpjcEhtMnU3T0xkcGhFQWdXdzZlWlBxTXAzN0JnQnQtT09NYVV4WVg2eHdBRWNBV3MyR1RVTUlwWmtDQXFZdWJKMkZLZ3pZbmhzV0NaM0JqQkpMNjZ6M1Vyby1vREdsUTZDYTVXSFFKaHlqYmpsZw?oc=5)
 

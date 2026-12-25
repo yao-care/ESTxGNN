@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre infección urinaria (urinary tract infection)"
+title: "Noticias sobre infecciones urinarias (urinary tract infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre infección urinaria (urinary tract infection). 23 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre infecciones urinarias (urinary tract infection). 25 noticias, 4 medicamentos relacionados."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
-# Noticias sobre infección urinaria (urinary tract infection)
+# Noticias sobre infecciones urinarias (urinary tract infection)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre infección urinaria (urinary tract infection)?">
-<strong>infección urinaria (urinary tract infection)</strong> tiene actualmente <strong>23 noticias</strong> y 4 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre infecciones urinarias (urinary tract infection)?">
+<strong>infecciones urinarias (urinary tract infection)</strong> tiene actualmente <strong>25 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «infección urinaria» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «infecciones urinarias» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,29 @@ Esta página reúne las últimas noticias de salud sobre «infección urinaria»
 </ul>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (25)
+
+### [Hidalgo registra más de 74 mil casos de infecciones urinarias en 2026; mujeres, las más afectadas - El Sol de México](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSWtGTW9DbmI4ZVlBU1dGQmFhYkRZLVQ0MWZFNFJCVkxPLTlYd2ZsOVNKMkFoWHlfTFhRSXFRUmthNHYwd0tVeEVkSVdTRExwekVma05wZDJXTk5Za1pMSlJwR3VFNlNfRjJzRndMZ3FOc0ZzV2RSNllnUHNTX1RrM2EyVGM4UF8xRk5Yd1hwSlpCMVQzV3JTaVpvUW1JQmR2MnFsdGRmbEhISjFXZ1FtLVZraWwtMUIwTTdTN0hfNUJ1RHJ6MkhPcmRHZ0NxRTJfSkI2REEtZTNnbGtySjBEQXk5RmlkOHBFeEx2WXp3dGdfSVk2QTdGdVdlVEM?oc=5)
+
+2026-12-22
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSWtGTW9DbmI4ZVlBU1dGQmFhYkRZLVQ0MWZFNFJCVkxPLTlYd2ZsOVNKMkFoWHlfTFhRSXFRUmthNHYwd0tVeEVkSVdTRExwekVma05wZDJXTk5Za1pMSlJwR3VFNlNfRjJzRndMZ3FOc0ZzV2RSNllnUHNTX1RrM2EyVGM4UF8xRk5Yd1hwSlpCMVQzV3JTaVpvUW1JQmR2MnFsdGRmbEhISjFXZ1FtLVZraWwtMUIwTTdTN0hfNUJ1RHJ6MkhPcmRHZ0NxRTJfSkI2REEtZTNnbGtySjBEQXk5RmlkOHBFeEx2WXp3dGdfSVk2QTdGdVdlVEM?oc=5)
+
+---
 
 ### [Carmen Barbieri recibió el alta médica tras estar internada por una infección urinaria](https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUdIBywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUQ?oc=5)
 
 2026-12-22
 
 Fuente: [Telebajocero](https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUdIBywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUQ?oc=5)
+
+---
+
+### [Carmen Barbieri fue internada de urgencia por una infección urinaria](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTFkV1Ftc2trdmxoUVRyWXVrc1llN1RaTmltV1l2c1hYOGM5QTNoQ1JZbDJpWGQzTkJlWUdHMUZsVWVhRXZQaDB0OUdDMmxzamsta3NLalFXY3B1N21ucVlCZHZ5Wi1NU1oxVkdfQUd1STRRUHhjNzAxVm1jU2dKZjhMTWE3OGpNSTlqY2hDVlU0NnBXNThhQnhZUkVnOEJWLTZFVTM2N0VqYmYxY0twVEZUVENnQ1BO?oc=5)
+
+2026-12-22
+
+Fuente: [BHInfo](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTFkV1Ftc2trdmxoUVRyWXVrc1llN1RaTmltV1l2c1hYOGM5QTNoQ1JZbDJpWGQzTkJlWUdHMUZsVWVhRXZQaDB0OUdDMmxzamsta3NLalFXY3B1N21ucVlCZHZ5Wi1NU1oxVkdfQUd1STRRUHhjNzAxVm1jU2dKZjhMTWE3OGpNSTlqY2hDVlU0NnBXNThhQnhZUkVnOEJWLTZFVTM2N0VqYmYxY0twVEZUVENnQ1BO?oc=5)
 
 ---
 

@@ -47,6 +47,36 @@ Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallH
 
 ---
 
+### [La hipertensión que no se controla: encuesta a la comunidad](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0JmN2M0V0F1NFVQQWRuQ1plRlBsem5lNUM2NEV0ZkFpNkRfRlZzeVBPRzBmV21BZng2bXprWmF3NERZcmJMRUxnRXdaTjc3dDByRGVtbHJ3aTVoSGFwRW9aeXYwM2xka3dFM0VSanlESExMbmN1WXpmcklwUlFEUFhHMVVqRWE2YnQxeEtKWG5PMm5sYnIw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0JmN2M0V0F1NFVQQWRuQ1plRlBsem5lNUM2NEV0ZkFpNkRfRlZzeVBPRzBmV21BZng2bXprWmF3NERZcmJMRUxnRXdaTjc3dDByRGVtbHJ3aTVoSGFwRW9aeXYwM2xka3dFM0VSanlESExMbmN1WXpmcklwUlFEUFhHMVVqRWE2YnQxeEtKWG5PMm5sYnIw?oc=5)
+
+---
+
+### [Hipertensión resistente: qué dicen los documentos españoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjdIWklTRUFGWEpUNUMtY1FNazlTNllhQ0dvSENFTnR1ZkFQejFTMEU3RlRPQUs4U3JQYzF6dzBXV2poV1huTnhfOVE5Q3pMNUFKb21oX2c3RktjZWc0b2xHVHlrZnJKNENESl83aERNR0s0OWtFOS1TRjNON2JiQkNjV2FtMnNZNGE4dkhPbE5HTWExc1lUOV9aaUVoeUhlaktUOWEtajhEdjQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjdIWklTRUFGWEpUNUMtY1FNazlTNllhQ0dvSENFTnR1ZkFQejFTMEU3RlRPQUs4U3JQYzF6dzBXV2poV1huTnhfOVE5Q3pMNUFKb21oX2c3RktjZWc0b2xHVHlrZnJKNENESl83aERNR0s0OWtFOS1TRjNON2JiQkNjV2FtMnNZNGE4dkhPbE5HTWExc1lUOV9aaUVoeUhlaktUOWEtajhEdjQ?oc=5)
+
+---
+
+### [Documentos sobre el baxdrostat y la hipertensión resistente](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNEZPajU3aXA1NjlUNEdJVGxzblFJekM4MWdNb2l5QUVWRHBzS1lPMEpBQzZsdmprc0MzOTRjLWU1UTB3M3F0NndRS2N2R1hMS0Rjd0wwZHRRVzFOMXY3TnJQNE9QV2pDVUVXUGVJQ0VnRXh5cEZNYkFveW1LRGxmNkJoQlUtNmdEZTdHTXRmcTVPb3BDRXJsbGhMS3FKeDB6cG1keFdkTQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNEZPajU3aXA1NjlUNEdJVGxzblFJekM4MWdNb2l5QUVWRHBzS1lPMEpBQzZsdmprc0MzOTRjLWU1UTB3M3F0NndRS2N2R1hMS0Rjd0wwZHRRVzFOMXY3TnJQNE9QV2pDVUVXUGVJQ0VnRXh5cEZNYkFveW1LRGxmNkJoQlUtNmdEZTdHTXRmcTVPb3BDRXJsbGhMS3FKeDB6cG1keFdkTQ?oc=5)
+
+---
+
 ### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
 
 2026-12-24 <span class="news-indication-tag">Migraña</span>
@@ -54,6 +84,26 @@ Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallH
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+---
+
+### [Hipertensión que no se controla con tres fármacos: qué hacer](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXBGRGRSV0dBTDhVNGZUVXZocEtUeFhzRHRyT3NybXFwQzB2YlNiN0MyNmFVbjVYalBMNzdFSWhaVHdnU251X3hDbElaaGFXdXlQb0FzajlLRXQzVFlBYU8ybjF2QUNPZDVTMnlVMGo0enJ3T0dqemdOWU1wRnFpU0tSS3oycmpuYXFZNjV5VUpfLWdXbng0V21pRTd2WjR5QVpITFNLRmd3WXBZN19CRG5B?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXBGRGRSV0dBTDhVNGZUVXZocEtUeFhzRHRyT3NybXFwQzB2YlNiN0MyNmFVbjVYalBMNzdFSWhaVHdnU251X3hDbElaaGFXdXlQb0FzajlLRXQzVFlBYU8ybjF2QUNPZDVTMnlVMGo0enJ3T0dqemdOWU1wRnFpU0tSS3oycmpuYXFZNjV5VUpfLWdXbng0V21pRTd2WjR5QVpITFNLRmd3WXBZN19CRG5B?oc=5)
+
+---
+
+### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT25qOUJXbm0zdVBWLUV1d3ZHV0VYRWZoRkx3Q2V2MEEzdnpDbGxhQXZsdlNxSklyRER3QUI0YWZ5YVgyMFJNaTdtLVloWkYta28wdU43MUZzYXNzR2xFQ3V4ckVGMlZ1RmZ1ZFBCWUhuS1Y2QVlEQW5IR1BseVhWTmpmNnUxUUw0ZUFDQlNKbXBqdGZ4bTVqazJkWmJCYjZSMEFnWHA0WGQtdG8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT25qOUJXbm0zdVBWLUV1d3ZHV0VYRWZoRkx3Q2V2MEEzdnpDbGxhQXZsdlNxSklyRER3QUI0YWZ5YVgyMFJNaTdtLVloWkYta28wdU43MUZzYXNzR2xFQ3V4ckVGMlZ1RmZ1ZFBCWUhuS1Y2QVlEQW5IR1BseVhWTmpmNnUxUUw0ZUFDQlNKbXBqdGZ4bTVqazJkWmJCYjZSMEFnWHA0WGQtdG8?oc=5)
 
 ---
 
@@ -484,56 +534,6 @@ Fuente: [El nuevo rojense](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQ
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [Atresmedia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeTg3VVhhNXpUVTl2SkhYY09UeG9DMHU3d1J6UU85WTlsMGlienN0MGQ2RWZ4VmNlRko3c3IyYk5fVGd6UXREYV9GaDBqOENzNHFiYnlFVTJsTkNIbmtOV1BTMGo5eEpFN0x6MFdPa2tYUUl6cmJvTGVoTlFrajRWMVN6MG15UTVQRkFGS29nbWM3QmwtVTAydDA5ZkMwcTdsU0pLTG4xVTVNS05veWlrSm00NjV6VEhWVmFDTjA1WU5kdHJlQkxYQmNZdE12MW9mbDZPUHAwNDJqR1pfQmZCMzUyMWtiOUHSAecBQVVfeXFMTVhPVXlJNGdocnJlUUVZQk15Xzg3MzlZZlFaWUZrSy0xaVBTY2I3Yk5rVVhNVWZoc3JROXJPVVJod2ZBdFpCZ2ROdDNaNTBCbmVjdHZicUJmTk44MDZNM3FSdlBCV285amlUcnNXbWhGQjg2VnBTbDlqU1Z6TTlBbGwwdFRTVF9QVDUyQVUtLWZRdXlkMGFGRWdXZW14elU3Q3BUTGo5NWplY0hDbHRFajI0ckdldEFCbXd3OGk1NDNkSzluNldlSExJMTR6bmdaaFhqYk80N2xueG1ENWR6UVlzQy1RM1Rr?oc=5)
-
----
-
-### [Mujer fue al médico por dolor de cabeza, le dijeron que era perimenopausia y le recetaron algo para la migraña: ahora no sabe cuánto le queda de vida](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
-
-Fuente: [www.diarioadn.co](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
-
----
-
-### [La Fundación contra la Hipertensión Pulmonar amplía la financiación de PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original; “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
-
-Fuente: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
-
----
-
-### [CIBER refuerza la investigación en hipertensión pulmonar a través de los proyectos PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original; “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
-
-Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
-
----
-
-### [Señalan la deficiencia de potasio como un factor determinante de la hipertensión - IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU04Nk9wTHl4SzFGMGxBT0VMOXlDOVVEMkVZZGI1UzcxbE82aW1jRS1fNmYwOU1SX2hfS2N0eU1hbzFJeXFkd0dXa18zQ1A3TmZ0Tm1qZFRkeExwMUZQeHFZUXY5anlMcWZ3eVQyc1F4LW9sdi1vOGVSX1lMcHp5SVRWQ0QyWFZyLThQZW5MSEpSYjFIYzdpNU1Xb1RlZmlOVE92UjVsamtveE4xU1JEeXRDNG9oZ9IBsAFBVV95cUxQbkJPdHBRZV82UFdPenRPbkVjWWV5Um9JTzhOZTd2cVIxR3VMVXd6U3NkenBLeXJra1JtZWtTd0docXd0Q3BILWVmekhRZXlMWF96X1BiZ1RRclFXd2VvU05TR2VOcjM2WG5kYWZkLTlKQjFWYlRCR3hHbGM0b1hNM2JwYkpRTjlsajhCQ1hDMlZPQkZZWV9TY3ZndXVNNDIxaWJCM2c5WGZNYkg2X0ZQag?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Deficiencia de potasio</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU04Nk9wTHl4SzFGMGxBT0VMOXlDOVVEMkVZZGI1UzcxbE82aW1jRS1fNmYwOU1SX2hfS2N0eU1hbzFJeXFkd0dXa18zQ1A3TmZ0Tm1qZFRkeExwMUZQeHFZUXY5anlMcWZ3eVQyc1F4LW9sdi1vOGVSX1lMcHp5SVRWQ0QyWFZyLThQZW5MSEpSYjFIYzdpNU1Xb1RlZmlOVE92UjVsamtveE4xU1JEeXRDNG9oZ9IBsAFBVV95cUxQbkJPdHBRZV82UFdPenRPbkVjWWV5Um9JTzhOZTd2cVIxR3VMVXd6U3NkenBLeXJra1JtZWtTd0docXd0Q3BILWVmekhRZXlMWF96X1BiZ1RRclFXd2VvU05TR2VOcjM2WG5kYWZkLTlKQjFWYlRCR3hHbGM0b1hNM2JwYkpRTjlsajhCQ1hDMlZPQkZZWV9TY3ZndXVNNDIxaWJCM2c5WGZNYkg2X0ZQag?oc=5)
-
----
-
-### [ALG-801 de AliveGen es designado medicamento huérfano por la Comisión Europea para la hipertensión arterial pulmonar](https://news.google.com/rss/articles/CBMilgFBVV95cUxOajh3U2ZYNGNSSmFKbkxpTUdCcXhHWTNLYVdTN2NMXzJPX3Q5YXpQb0VkRUVWWFpGQVlPM2ZnS2J4MzVzcTZobVJYMno2SGc2M05QNEFmSXBsRmVKclZ5a3hXU2xPSkYzTDFleEFVLS0telpKN1Z6d3ZFQnNveU0xRmwyUEhsTkxBRW1aMnpMd19kaGJ4VXc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxOajh3U2ZYNGNSSmFKbkxpTUdCcXhHWTNLYVdTN2NMXzJPX3Q5YXpQb0VkRUVWWFpGQVlPM2ZnS2J4MzVzcTZobVJYMno2SGc2M05QNEFmSXBsRmVKclZ5a3hXU2xPSkYzTDFleEFVLS0telpKN1Z6d3ZFQnNveU0xRmwyUEhsTkxBRW1aMnpMd19kaGJ4VXc?oc=5)
 
 ---
 

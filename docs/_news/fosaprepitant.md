@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fosaprepitant. 10 indicaciones predichas."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Fosaprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tiene actualmente <strong>23 noticias</strong> y 10 indicaciones predichas.
+<strong>Fosaprepitant</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (25)
 
 ### [Atento, Lepra: River va a fondo por Alex Arce y está dispuesto a pagar la cifra millonaria que pide el azul - Mendoza Today](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkZuNVZ0V054dERyNFFRaVJtV1A4bGtfSG92Nk01LWI1WkZJTEFxdzZ4ODRpTGdrRXR3RUhQR0NSZlVxY08ydHZ1c1BnRzgzYlc1QWZydlF0X0RXb2lRNU1oZnFEOWE0VmJaQzE1Sk44NnVkb3hYd3Q4WnhMN2VhdGFMMVJoRjdyUXNQMHUtZUNaVmRRUE5VTkV1ZFd5ck1aUkFpZmpzMTN0X1NFck1oNkpzb1g4UEVodHBpcHZZdWt0RzdkdU1adWdpbmpRT2FYSWtVck50QXJRWVHSAdQBQVVfeXFMTW5LUWhXYkhUanVVam1JZDJROGNkSW15bnR5cHdhek40NFNuR2p0c1RkM1hZamFoQk0wR3djbmFnTHAwWE9iaVFlMzB1Y3lOVzI5eEpqLWhGLTVzckVwTWJhTGtsSkZBMVgyUkM5ZzVScjZuRFY2MXZJZHVwbzFKd3dFdGZjZnZ3TjRnTkp3SXBRQ2FPY1VhQ1ZHUmZxNkRNb19HbFhOekVkdjkzVGVLNkZ0dUVRQk1KaVlZMktBYmdGMGtXNEljWEJoZ0ZtcnFOYWVKWC0?oc=5)
 
@@ -81,6 +81,26 @@ Fuente: [Diario Vox](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVNjRG
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [MendoVoz](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMVVkbWJWVGg0bFYxOFhweFBlTnE4ZjFlTlh3XzI5T0pVZm9nZHNaZkJXbHhLUTlLQlViNUhmdVJzVGZkZDltbmNqci1hbmNUa0kxd2czQmVsTHkxaDlUZFhTbkdNM0lBbEMtZHJTdFBwUlJCNjg5THQzM0JpTEtsRkI4MmhrTl81dHBZTTV1Ump3R2dsWm55Y2hQWmNyMUJBcWJvMVd5VGNVLWVxY0c5a0g5bmZ0M21ZWkdYdjJBYm1KRXNySjdqdlVuVkROWTFSX2xBNTJPY1Y2UHJjQjZhRHJaZGpaVXYy?oc=5)
+
+---
+
+### [San Luis realizó por primera vez una cirugía de hidatidosis cerebral múltiple en una adolescente - Radio Popular San Luis](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXpUM1RuNjBjMGNES2ZRekFrc05xUEpHZC1UblZ3VVMzYXVjTmZDVWh5RXNEaUNoYWFFTFc1NUpCb1FiSHpTcVZqaF9QaUtBWlJSWlk0T2lkdmlsRGY3T2EwWi1La25mOW5JZmVRVHVDbkRKXzVYOXdFbUYzOWVMOF9ZajdQMkhEd19SZDFnZ1h4SS1kb3RNUHE1TVA4ZnRaMHVZTVdOc2dJeTlfZTFEVGZvZEw5cTJrb2J0bDNvNld4bFNxUGtDanVMLVFKclhjYnVkbEpKbmdJbWNuWVHSAdsBQVVfeXFMTllERFkzZUgxWnRtcDdwNkROYnIwVDhBbGlVcEhBc3o5OWVocktKT0xoTjE4bmhySzhnaVZKUzhRWG14UTlLZWh5b1V3aVYxSG1TRzAtRS1fMXBxZGlTLVc3aGlqTXJXWDRWSkZ2LWg4alBPczM0ZlNEbWZ6WDl4OVJ1XzdPaHQ3amp5UnVGMjByYmNRN2k4NTdaS2p3cGlDSEhJVEJsNUJOTldHdkJDclRsNUJZV0N4LWJ0T1dOSUxiTU13UEJaeEZzT1l6ZHgwazhHRFlFU0tOVWpZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hidatidosis</span>
+
+<span class="news-basis">Relación: “hidatidosis” → indicación predicha «echinococcus granulosus infectious disease» (L5)</span>
+
+Fuente: [Radio Popular San Luis](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXpUM1RuNjBjMGNES2ZRekFrc05xUEpHZC1UblZ3VVMzYXVjTmZDVWh5RXNEaUNoYWFFTFc1NUpCb1FiSHpTcVZqaF9QaUtBWlJSWlk0T2lkdmlsRGY3T2EwWi1La25mOW5JZmVRVHVDbkRKXzVYOXdFbUYzOWVMOF9ZajdQMkhEd19SZDFnZ1h4SS1kb3RNUHE1TVA4ZnRaMHVZTVdOc2dJeTlfZTFEVGZvZEw5cTJrb2J0bDNvNld4bFNxUGtDanVMLVFKclhjYnVkbEpKbmdJbWNuWVHSAdsBQVVfeXFMTllERFkzZUgxWnRtcDdwNkROYnIwVDhBbGlVcEhBc3o5OWVocktKT0xoTjE4bmhySzhnaVZKUzhRWG14UTlLZWh5b1V3aVYxSG1TRzAtRS1fMXBxZGlTLVc3aGlqTXJXWDRWSkZ2LWg4alBPczM0ZlNEbWZ6WDl4OVJ1XzdPaHQ3amp5UnVGMjByYmNRN2k4NTdaS2p3cGlDSEhJVEJsNUJOTldHdkJDclRsNUJZV0N4LWJ0T1dOSUxiTU13UEJaeEZzT1l6ZHgwazhHRFlFU0tOVWpZ?oc=5)
+
+---
+
+### [Histórico: San Luis realizó por primera vez una cirugía de hidatidosis cerebral múltiple - Agencia de Noticias San Luis](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcmFPbTA2bjl5QXlnRWFqRkp6SXU0R3h1WWt2Rm9PWk85TWlvVDk2OVFXX2xFWE11TldHeHA4a3FMUkpQQW15aFoyRldMdHRkd3N0RHJUbk9GMXdwWVotVnFJc2gyZE92YzFnQ2xldmtSdmI3aUI5bGg2UkszUnR3Z0tOaV9nZDV5RE8tbjdBeWY5UW9SQXVBM2tHRkpNOGtxU1ZGQy15OFVNTTlYRHd1eDV2SXRUb1prcGFLdVlzOVpnU3l0WEpCeXFuejY1NUU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hidatidosis</span>
+
+<span class="news-basis">Relación: “hidatidosis” → indicación predicha «echinococcus granulosus infectious disease» (L5)</span>
+
+Fuente: [Agencia de Noticias San Luis](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcmFPbTA2bjl5QXlnRWFqRkp6SXU0R3h1WWt2Rm9PWk85TWlvVDk2OVFXX2xFWE11TldHeHA4a3FMUkpQQW15aFoyRldMdHRkd3N0RHJUbk9GMXdwWVotVnFJc2gyZE92YzFnQ2xldmtSdmI3aUI5bGg2UkszUnR3Z0tOaV9nZDV5RE8tbjdBeWY5UW9SQXVBM2tHRkpNOGtxU1ZGQy15OFVNTTlYRHd1eDV2SXRUb1prcGFLdVlzOVpnU3l0WEpCeXFuejY1NUU?oc=5)
 
 ---
 

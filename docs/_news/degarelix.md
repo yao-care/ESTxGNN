@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Degarelix. 10 indicaciones predichas."
 permalink: /news/degarelix/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Degarelix
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Degarelix?">
-<strong>Degarelix</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Degarelix</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Degarelix con las ú
 <p><a href="{{ '/drugs/degarelix/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Tomar una ducha fría puede desencadenar una reacción anafiláctica en personas con urticaria por frío.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJfbWpEUmJsU2pGdzl0dUs4ZDJiTXJSVU1SakhiTS1lOE83WWhOU0VYeVl4XzNDb1ZlM0FYSjdNUzNMdHJtR0NIb0ZxRWtzTDIzM0FCRXdNc0VBeXdhRzBuTGFwVlF3TEZDNFBkd0dRUWIxamFRMWpyYjRiSTVhQUxQMlQwb2FNTWdTc2E4b01oSHVNNU9V?oc=5)
+
+2026-12-25 <span class="news-indication-tag">urticaria por frío</span>
+
+<span class="news-basis">Relación: “urticaria por frío” → indicación predicha «urticaria por frío (cold urticaria)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJfbWpEUmJsU2pGdzl0dUs4ZDJiTXJSVU1SakhiTS1lOE83WWhOU0VYeVl4XzNDb1ZlM0FYSjdNUzNMdHJtR0NIb0ZxRWtzTDIzM0FCRXdNc0VBeXdhRzBuTGFwVlF3TEZDNFBkd0dRUWIxamFRMWpyYjRiSTVhQUxQMlQwb2FNTWdTc2E4b01oSHVNNU9V?oc=5)
+
+---
 
 ### [Viviendo con hipertricosis, el "síndrome de hombre lobo" que afecta a una sola familia mexicana](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
 

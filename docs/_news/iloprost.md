@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Iloprost. 4 indicaciones predichas."
 permalink: /news/iloprost/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Iloprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Iloprost?">
-<strong>Iloprost</strong> tiene actualmente <strong>31 noticias</strong> y 4 indicaciones predichas.
+<strong>Iloprost</strong> tiene actualmente <strong>36 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,57 @@ Esta página combina las indicaciones predichas por IA para Iloprost con las úl
 <p><a href="{{ '/drugs/iloprost/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (36)
+
+### [La hipertensión que no se controla: encuesta a la comunidad](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0JmN2M0V0F1NFVQQWRuQ1plRlBsem5lNUM2NEV0ZkFpNkRfRlZzeVBPRzBmV21BZng2bXprWmF3NERZcmJMRUxnRXdaTjc3dDByRGVtbHJ3aTVoSGFwRW9aeXYwM2xka3dFM0VSanlESExMbmN1WXpmcklwUlFEUFhHMVVqRWE2YnQxeEtKWG5PMm5sYnIw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0JmN2M0V0F1NFVQQWRuQ1plRlBsem5lNUM2NEV0ZkFpNkRfRlZzeVBPRzBmV21BZng2bXprWmF3NERZcmJMRUxnRXdaTjc3dDByRGVtbHJ3aTVoSGFwRW9aeXYwM2xka3dFM0VSanlESExMbmN1WXpmcklwUlFEUFhHMVVqRWE2YnQxeEtKWG5PMm5sYnIw?oc=5)
+
+---
+
+### [Hipertensión resistente: qué dicen los documentos españoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjdIWklTRUFGWEpUNUMtY1FNazlTNllhQ0dvSENFTnR1ZkFQejFTMEU3RlRPQUs4U3JQYzF6dzBXV2poV1huTnhfOVE5Q3pMNUFKb21oX2c3RktjZWc0b2xHVHlrZnJKNENESl83aERNR0s0OWtFOS1TRjNON2JiQkNjV2FtMnNZNGE4dkhPbE5HTWExc1lUOV9aaUVoeUhlaktUOWEtajhEdjQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjdIWklTRUFGWEpUNUMtY1FNazlTNllhQ0dvSENFTnR1ZkFQejFTMEU3RlRPQUs4U3JQYzF6dzBXV2poV1huTnhfOVE5Q3pMNUFKb21oX2c3RktjZWc0b2xHVHlrZnJKNENESl83aERNR0s0OWtFOS1TRjNON2JiQkNjV2FtMnNZNGE4dkhPbE5HTWExc1lUOV9aaUVoeUhlaktUOWEtajhEdjQ?oc=5)
+
+---
+
+### [Documentos sobre el baxdrostat y la hipertensión resistente](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNEZPajU3aXA1NjlUNEdJVGxzblFJekM4MWdNb2l5QUVWRHBzS1lPMEpBQzZsdmprc0MzOTRjLWU1UTB3M3F0NndRS2N2R1hMS0Rjd0wwZHRRVzFOMXY3TnJQNE9QV2pDVUVXUGVJQ0VnRXh5cEZNYkFveW1LRGxmNkJoQlUtNmdEZTdHTXRmcTVPb3BDRXJsbGhMS3FKeDB6cG1keFdkTQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNEZPajU3aXA1NjlUNEdJVGxzblFJekM4MWdNb2l5QUVWRHBzS1lPMEpBQzZsdmprc0MzOTRjLWU1UTB3M3F0NndRS2N2R1hMS0Rjd0wwZHRRVzFOMXY3TnJQNE9QV2pDVUVXUGVJQ0VnRXh5cEZNYkFveW1LRGxmNkJoQlUtNmdEZTdHTXRmcTVPb3BDRXJsbGhMS3FKeDB6cG1keFdkTQ?oc=5)
+
+---
+
+### [Hipertensión que no se controla con tres fármacos: qué hacer](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXBGRGRSV0dBTDhVNGZUVXZocEtUeFhzRHRyT3NybXFwQzB2YlNiN0MyNmFVbjVYalBMNzdFSWhaVHdnU251X3hDbElaaGFXdXlQb0FzajlLRXQzVFlBYU8ybjF2QUNPZDVTMnlVMGo0enJ3T0dqemdOWU1wRnFpU0tSS3oycmpuYXFZNjV5VUpfLWdXbng0V21pRTd2WjR5QVpITFNLRmd3WXBZN19CRG5B?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXBGRGRSV0dBTDhVNGZUVXZocEtUeFhzRHRyT3NybXFwQzB2YlNiN0MyNmFVbjVYalBMNzdFSWhaVHdnU251X3hDbElaaGFXdXlQb0FzajlLRXQzVFlBYU8ybjF2QUNPZDVTMnlVMGo0enJ3T0dqemdOWU1wRnFpU0tSS3oycmpuYXFZNjV5VUpfLWdXbng0V21pRTd2WjR5QVpITFNLRmd3WXBZN19CRG5B?oc=5)
+
+---
+
+### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT25qOUJXbm0zdVBWLUV1d3ZHV0VYRWZoRkx3Q2V2MEEzdnpDbGxhQXZsdlNxSklyRER3QUI0YWZ5YVgyMFJNaTdtLVloWkYta28wdU43MUZzYXNzR2xFQ3V4ckVGMlZ1RmZ1ZFBCWUhuS1Y2QVlEQW5IR1BseVhWTmpmNnUxUUw0ZUFDQlNKbXBqdGZ4bTVqazJkWmJCYjZSMEFnWHA0WGQtdG8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT25qOUJXbm0zdVBWLUV1d3ZHV0VYRWZoRkx3Q2V2MEEzdnpDbGxhQXZsdlNxSklyRER3QUI0YWZ5YVgyMFJNaTdtLVloWkYta28wdU43MUZzYXNzR2xFQ3V4ckVGMlZ1RmZ1ZFBCWUhuS1Y2QVlEQW5IR1BseVhWTmpmNnUxUUw0ZUFDQlNKbXBqdGZ4bTVqazJkWmJCYjZSMEFnWHA0WGQtdG8?oc=5)
+
+---
 
 ### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dorzolamida. 7 indicaciones predichas."
 permalink: /news/dorzolamida/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Dorzolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamida?">
-<strong>Dorzolamida</strong> tiene actualmente <strong>32 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamida</strong> tiene actualmente <strong>34 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Esta página combina las indicaciones predichas por IA para Dorzolamida con las 
 <p><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (34)
+
+### [Aumentan los brotes de gripe estacional, con riesgo de contagio durante las fiestas del Tet: Se recomienda tomar medidas preventivas para evitar la neumonía y la insuficiencia respiratoria.](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEVtNUZHZE8yVnQ0TW9fUV90R0tPajhlXzV1OHJBV2c1cnBUcFdsYlo2UzVrdExLaXZDcGdzVXJSWnliWHhvbFJmNmxDTlNrTGRmekRkekt1SndGNGUxQU93S2txbkdiZnQ0RVhlOWdaLWstb0RCRHpZWDNaMVIyb0VzaGtrZ0Fxa0x6X1pCWHZOVzUxc0tRb2s2NW1hNTJvdkk4RUlJT1c3dVRRRm1MWW9fZEQ1UjlvaWI1V3ZJUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">insuficiencia respiratoria</span>
+
+<span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEVtNUZHZE8yVnQ0TW9fUV90R0tPajhlXzV1OHJBV2c1cnBUcFdsYlo2UzVrdExLaXZDcGdzVXJSWnliWHhvbFJmNmxDTlNrTGRmekRkekt1SndGNGUxQU93S2txbkdiZnQ0RVhlOWdaLWstb0RCRHpZWDNaMVIyb0VzaGtrZ0Fxa0x6X1pCWHZOVzUxc0tRb2s2NW1hNTJvdkk4RUlJT1c3dVRRRm1MWW9fZEQ1UjlvaWI1V3ZJUQ?oc=5)
+
+---
+
+### [Revelan la causa de muerte de Frankie Valli: el legendario vocalista de The Four Seasons falleció por neumonía con insuficiencia respiratoria - Ella e Online](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQ09RRjB2a3Q0Qjg0S0pQREhKaGlOZ3d3LVZndWJmWlJ6dmtxYnAzelREN2VrbjU1d1BvazhiNW5CVFZXbkp5OURlVFJxa2ZPdHM5WTVJc1pXR3Zzc3IwLUJTWXQ3bm9aOHlTT0wxOWNKXy15X3NTdERFa3ZVLVR6VFJFek1vV1daaFRNQ0duS3EyNFZIbXp3b0FoUEh1Z09ibXR4SmJZUVl1UklwQVM1NmRGeGRuSTNEUWdXQzJLdXYyZWpDSkYweG1EYXdNREVNYURSSGZpS240c2pnclpicWZCUzR6a29yWTNoY0JYdHh5cnlfcUZiTnNobmkwOVN3Ym5neWFwS1Z2U3pJR3RHalFWUUtlODljWmcySENnZ2VmVndJcG8tNQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">insuficiencia respiratoria</span>
+
+<span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
+
+Fuente: [Ella e Online](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQ09RRjB2a3Q0Qjg0S0pQREhKaGlOZ3d3LVZndWJmWlJ6dmtxYnAzelREN2VrbjU1d1BvazhiNW5CVFZXbkp5OURlVFJxa2ZPdHM5WTVJc1pXR3Zzc3IwLUJTWXQ3bm9aOHlTT0wxOWNKXy15X3NTdERFa3ZVLVR6VFJFek1vV1daaFRNQ0duS3EyNFZIbXp3b0FoUEh1Z09ibXR4SmJZUVl1UklwQVM1NmRGeGRuSTNEUWdXQzJLdXYyZWpDSkYweG1EYXdNREVNYURSSGZpS240c2pnclpicWZCUzR6a29yWTNoY0JYdHh5cnlfcUZiTnNobmkwOVN3Ym5neWFwS1Z2U3pJR3RHalFWUUtlODljWmcySENnZ2VmVndJcG8tNQ?oc=5)
+
+---
 
 ### [John Cena continúa recibiendo tratamiento contra la calvicie - Primera Hora](https://news.google.com/rss/articles/CBMivgFBVV95cUxOazRfbkNILUpoUU9kRkh2dU5HZnFGVUw0QjhjeXFMWW12OTZmWTQwdFd2eHBwcDhFUkdSbGE0QzMwUlpCTnN2SE1UY1dITk5SeEJwT2FETzd4MHM4Q2NGbUNCNGUzWVhSQ09WOEJXVlJqYUlEbHVxd0tGb2NRMnNVWDl4azFFelZyUm9Gcm01LUc3TmFjUDZLSm9LZDg1Y3ZCbzlJOHJRR3lCTzlxYVB0TTAwSDJIYUlodmtOS01R?oc=5)
 

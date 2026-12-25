@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexrazoxane. 10 indicaciones predichas."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Dexrazoxane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexrazoxane?">
-<strong>Dexrazoxane</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
+<strong>Dexrazoxane</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Dexrazoxane con las 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (30)
 
 ### [Gripe, bronquitis y bronquiolitis cogen fuerza y golpean ya a los hospitales en puertas de Navidad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZTYWxPbHdBTFpEUXFfSlRsODdIbU1LcU1KUUFjd0xHc1NDcUhFMXUwakZqOVdfZ05HWW5DTmZpMEJZSWN1d1NjRVd5OTB5c1REdmtlMHozbThuUlB1dkVWdjJJSDFnWmhiN1dUT3VVTVNXQjBGVHJsNVZ5SW1ETkNzV2UwbDZMMm5qUEhqd0Y2T2Jfamd3OTBTc1NUQUg4V0NBYWlmTjJ3cGlmeHRSMVpMeGcxTzY1ZmMzUk1mSncwejR4cmI3YmptV2tPcnlUUjkyVHR6QlpMNEc4eGJ0ZDJzWWF2Ujh4V05LSkplVVZRRVBLQWY3MdIB_gFBVV95cUxPOVhSaUhxdDdKZ1psdkVmN3JCRjlxaW16YXJCd3pVYUJXM3NZUXp4aHMyUzBsQ0gtMWFjQ0Z6dnRKU2RjNVdWRDl4cWZMVTlsV3VIVTF0SXI4eVlwLVpkM1Z6VmtLbUlNZ1BSQzBucU5OX2lFTVg1eXZwYXRNQ1VVcWc5b3pOQzVuMWF3MExCNWpjcEhtMnU3T0xkcGhFQWdXdzZlWlBxTXAzN0JnQnQtT09NYVV4WVg2eHdBRWNBV3MyR1RVTUlwWmtDQXFZdWJKMkZLZ3pZbmhzV0NaM0JqQkpMNjZ6M1Vyby1vREdsUTZDYTVXSFFKaHlqYmpsZw?oc=5)
 
@@ -64,6 +64,16 @@ Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cU
 
 ---
 
+### [Hidalgo registra más de 74 mil casos de infecciones urinarias en 2026; mujeres, las más afectadas - El Sol de México](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSWtGTW9DbmI4ZVlBU1dGQmFhYkRZLVQ0MWZFNFJCVkxPLTlYd2ZsOVNKMkFoWHlfTFhRSXFRUmthNHYwd0tVeEVkSVdTRExwekVma05wZDJXTk5Za1pMSlJwR3VFNlNfRjJzRndMZ3FOc0ZzV2RSNllnUHNTX1RrM2EyVGM4UF8xRk5Yd1hwSlpCMVQzV3JTaVpvUW1JQmR2MnFsdGRmbEhISjFXZ1FtLVZraWwtMUIwTTdTN0hfNUJ1RHJ6MkhPcmRHZ0NxRTJfSkI2REEtZTNnbGtySjBEQXk5RmlkOHBFeEx2WXp3dGdfSVk2QTdGdVdlVEM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">infecciones urinarias</span>
+
+<span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSWtGTW9DbmI4ZVlBU1dGQmFhYkRZLVQ0MWZFNFJCVkxPLTlYd2ZsOVNKMkFoWHlfTFhRSXFRUmthNHYwd0tVeEVkSVdTRExwekVma05wZDJXTk5Za1pMSlJwR3VFNlNfRjJzRndMZ3FOc0ZzV2RSNllnUHNTX1RrM2EyVGM4UF8xRk5Yd1hwSlpCMVQzV3JTaVpvUW1JQmR2MnFsdGRmbEhISjFXZ1FtLVZraWwtMUIwTTdTN0hfNUJ1RHJ6MkhPcmRHZ0NxRTJfSkI2REEtZTNnbGtySjBEQXk5RmlkOHBFeEx2WXp3dGdfSVk2QTdGdVdlVEM?oc=5)
+
+---
+
 ### [Carmen Barbieri recibió el alta médica tras estar internada por una infección urinaria](https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUdIBywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">infección urinaria</span>
@@ -71,6 +81,16 @@ Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cU
 <span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
 
 Fuente: [Telebajocero](https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUdIBywFBVV95cUxNR1hlQ2MyeHJRNjlCMGZLY3RqZE5HZGx6eS1xN0RmbW5Pd2htT25rNVJVdkVQTklmZTlmZmhWZWpURTdkb29YWEsxUEpYQjg0NWEydHE0NjlCaTM1dTQxWDVaemQtaDVOT3FkcEl3czJSRFlmdkV1QS1jVVlhMGMxbXJ1aVpVM21ibkxqQ3doaHEya1BTLTdfX0twZVNCdDl1cHlCTEFuc2tXV2tMQThwSVRHelRtSld0Y0piYXp4cHNLcHc2SFhIVThzUQ?oc=5)
+
+---
+
+### [Carmen Barbieri fue internada de urgencia por una infección urinaria](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTFkV1Ftc2trdmxoUVRyWXVrc1llN1RaTmltV1l2c1hYOGM5QTNoQ1JZbDJpWGQzTkJlWUdHMUZsVWVhRXZQaDB0OUdDMmxzamsta3NLalFXY3B1N21ucVlCZHZ5Wi1NU1oxVkdfQUd1STRRUHhjNzAxVm1jU2dKZjhMTWE3OGpNSTlqY2hDVlU0NnBXNThhQnhZUkVnOEJWLTZFVTM2N0VqYmYxY0twVEZUVENnQ1BO?oc=5)
+
+2026-12-22 <span class="news-indication-tag">infección urinaria</span>
+
+<span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [BHInfo](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTFkV1Ftc2trdmxoUVRyWXVrc1llN1RaTmltV1l2c1hYOGM5QTNoQ1JZbDJpWGQzTkJlWUdHMUZsVWVhRXZQaDB0OUdDMmxzamsta3NLalFXY3B1N21ucVlCZHZ5Wi1NU1oxVkdfQUd1STRRUHhjNzAxVm1jU2dKZjhMTWE3OGpNSTlqY2hDVlU0NnBXNThhQnhZUkVnOEJWLTZFVTM2N0VqYmYxY0twVEZUVENnQ1BO?oc=5)
 
 ---
 

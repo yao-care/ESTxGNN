@@ -739,7 +739,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/gout/",
@@ -1002,14 +1002,14 @@
       "count": 50
     },
     {
+      "url": "/news/hypertension/",
+      "title": "Noticias sobre hipertensión (hypertension)",
+      "count": 36
+    },
+    {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre Migraña (migraine disorder)",
       "count": 33
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 31
     },
     {
       "url": "/news/alopecia/",
@@ -1652,6 +1652,11 @@
     {
       "url": "/news/degarelix/",
       "title": "Noticias sobre Degarelix",
+      "count": 2
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre urticaria por frío (cold urticaria)",
       "count": 1
     },
     {
@@ -1778,12 +1783,12 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Noticias sobre Dexrazoxane",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Noticias sobre infección urinaria (urinary tract infection)",
-      "count": 23
+      "title": "Noticias sobre infecciones urinarias (urinary tract infection)",
+      "count": 25
     },
     {
       "url": "/news/bronchitis/",
@@ -1853,12 +1858,29 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Noticias sobre Dihydrocodeine",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 25
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre urticaria por frío (cold urticaria)",
+      "count": 1
+    }
+  ],
+  "/drugs/dimenhydrinate/": [
+    {
+      "url": "/news/dimenhydrinate/",
+      "title": "Noticias sobre Dimenhydrinate",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre urticaria por frío (cold urticaria)",
+      "count": 1
     }
   ],
   "/drugs/diosmin/": [
@@ -1928,7 +1950,7 @@
     {
       "url": "/news/dorzolamida/",
       "title": "Noticias sobre Dorzolamida",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/alopecia/",
@@ -1938,7 +1960,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -1950,7 +1972,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Noticias sobre Dorzolamide",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/alopecia/",
@@ -1960,7 +1982,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -2039,7 +2061,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "Noticias sobre derrame cerebral (stroke)",
+      "title": "Noticias sobre ictus (stroke)",
       "count": 50
     }
   ],
@@ -2587,7 +2609,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "Noticias sobre derrame cerebral (stroke)",
+      "title": "Noticias sobre ictus (stroke)",
       "count": 50
     }
   ],
@@ -2752,7 +2774,7 @@
     {
       "url": "/news/fosaprepitant/",
       "title": "Noticias sobre Fosaprepitant",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/leprosy/",
@@ -2762,7 +2784,7 @@
     {
       "url": "/news/echinococcus-granulosus-infectious-disease/",
       "title": "Noticias sobre hidatidosis (echinococcus granulosus infectious disease)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/intracranial-abscess/",
@@ -2791,12 +2813,12 @@
     {
       "url": "/news/framycetin/",
       "title": "Noticias sobre Framycetin",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Noticias sobre infección urinaria (urinary tract infection)",
-      "count": 23
+      "title": "Noticias sobre infecciones urinarias (urinary tract infection)",
+      "count": 25
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -2935,7 +2957,7 @@
     {
       "url": "/news/granisetron/",
       "title": "Noticias sobre Granisetron",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/bronchitis/",
@@ -2951,6 +2973,11 @@
       "url": "/news/angioedema/",
       "title": "Noticias sobre angioedema",
       "count": 2
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre urticaria por frío (cold urticaria)",
+      "count": 1
     }
   ],
   "/drugs/grazoprevir/": [
@@ -3168,12 +3195,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Noticias sobre Iloprost",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -3901,12 +3928,17 @@
     {
       "url": "/news/meclizine/",
       "title": "Noticias sobre Meclizine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/common-cold/",
       "title": "Noticias sobre resfriado común (common cold)",
       "count": 5
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre urticaria por frío (cold urticaria)",
+      "count": 1
     }
   ],
   "/drugs/medazepam/": [
@@ -4196,12 +4228,12 @@
     {
       "url": "/news/micafungin/",
       "title": "Noticias sobre Micafungin",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Noticias sobre infección urinaria (urinary tract infection)",
-      "count": 23
+      "title": "Noticias sobre infecciones urinarias (urinary tract infection)",
+      "count": 25
     }
   ],
   "/drugs/miconazol/": [
@@ -4474,7 +4506,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/alopecia/",
@@ -4524,7 +4556,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "Noticias sobre derrame cerebral (stroke)",
+      "title": "Noticias sobre ictus (stroke)",
       "count": 50
     }
   ],
@@ -4665,14 +4697,14 @@
       "count": 50
     },
     {
+      "url": "/news/hypertension/",
+      "title": "Noticias sobre hipertensión (hypertension)",
+      "count": 36
+    },
+    {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre Migraña (migraine disorder)",
       "count": 33
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 31
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -6926,24 +6958,34 @@
     {
       "url": "/news/tramazolina/",
       "title": "Noticias sobre Tramazolina",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 25
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre urticaria por frío (cold urticaria)",
+      "count": 1
     }
   ],
   "/drugs/tramazoline/": [
     {
       "url": "/news/tramazoline/",
       "title": "Noticias sobre Tramazoline",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 25
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre urticaria por frío (cold urticaria)",
+      "count": 1
     }
   ],
   "/drugs/tranylcypromine/": [
@@ -7008,12 +7050,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Noticias sobre Treprostinil",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
