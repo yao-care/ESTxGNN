@@ -175,7 +175,12 @@ def pick_excerpt(cfg, section_text):
     junk = cfg.get("junk_re")
     # 換頁後夾著頁首頁尾（MODULE I、rvg …、日期），接下去節錄就不再是原文的連續片段：
     # 只用段落所在的那一頁（有的檔在標題後就換頁，所以取第一個有內容的頁）
-    section_text = next((c for c in section_text.split("\x0c") if len(c.strip()) >= 20), section_text.split("\x0c")[0])
+    # min_page_len（2026-12-25 加，預設 20＝原本的判斷，沒設這個鍵的站行為不變）：有的 PDF 在 4.1 的
+    # 適應症小標後就換頁（EMA 法文 PI 的「Asthme sévère à éosinophiles」＋頁碼），第一頁只有小標、
+    # 沒有內容；門檻調高就會改取下一頁（仍是原文的連續片段）。
+    _min_page = o.get("min_page_len", 20)
+    section_text = next((c for c in section_text.split("\x0c") if len(c.strip()) >= _min_page),
+                        section_text.split("\x0c")[0])
     out, n_sent, total = [], 0, 0
     for line in unwrap(section_text, junk):
         if len(out) >= max_lines:
@@ -219,7 +224,18 @@ def pick_excerpt(cfg, section_text):
         # 「… See WARNINGS & PRECAUTIONS: Special」後面接「Population.」），節錄不要停在半句上。
         while len(out) > 1 and not _ITEM.match(out[-1]) and not re.search(r"[.!?:;]$", out[-1]):
             out.pop()
+    _th = o.get("tail_heading_max")
+    if _th:
+        # 選用（2026-12-25，FR 用；沒設這個鍵的站行為不變）：節錄不要停在「下一個適應症小標」上
+        # （EMA 法文 PI 的 4.1 以小標分段，例「… (voir rubrique 5.1). / Polypose naso-sinusienne」）。
+        # 只丟短的小標，長句子（還沒寫完的正文）照留。
+        while (len(out) > 1 and len(out[-1]) <= _th and not _ITEM.match(out[-1])
+               and not re.search(r"[.!?:;]$", out[-1])):
+            out.pop()
     while len(out) > 1 and out[-1].endswith(":"):   # 不要停在清單引言上
+        # 有 tail_heading_max 的站（FR）：剩下的全是小標時不要再丟，不然整段只剩一個小標。
+        if _th and not any(re.search(r"[.!?]$", x) for x in out[:-1]):
+            break
         out.pop()
     if len(" ".join(out)) < min_total:
         return []
