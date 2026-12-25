@@ -21,7 +21,7 @@
 | 撤回預測 | `src/estxgnn/regulatory/withdrawn.py` | verdict=withdraw 的預測不進證據監測（`scripts/extract_drug_list.py`）、搜尋索引與 FHIR（母目錄 `.claude/rebuild_search_index.py`、`.claude/sync_fhir_levels.py` 會讀本站這支） |
 | 許可證 | `scripts/sync_license_tables.py`（程式表前後有 `<!-- licenses:begin/end -->` 標記，2026-11-24 起）、`snapshots/es_licenses.json.gz`、`scripts/build_license_snapshot.py`、`src/estxgnn/regulatory/licenses.py` | 快照存本藥號碼、事實層與程式表列；gate 依快照驗程式區塊、市場段落表格的號碼歸屬、狀態列與張數列、表格列狀態 |
 | 刪改轉紀錄 | `scripts/reviews_from_edits.py` | 依成分重建刪句後（`scripts/license_rebuild_run.py` 有的話會自動跑）或依 git 前後版本，把正文刪改轉成 correct 紀錄 |
-| 待查清單 | `docs/_data/drug_reviews_uncertain.json`、`scripts/check_original_indications.py` | 原適應症交叉驗證；本站證據包的 CIMA 紀錄沒有適應症文字，可比對 0 頁（程式照實回報） |
+| 待查清單 | `docs/_data/drug_reviews_uncertain.json`、`scripts/check_original_indications.py` | 原適應症交叉驗證；本站**證據包**的 CIMA 紀錄沒有適應症文字，可比對 0 頁（程式照實回報）。注意：這只是證據包沒有，**CIMA 本身有分節 API**，`https://cima.aemps.es/cima/rest/docSegmentado/contenido/1?nregistro=<號>&seccion=4.1` 可直接取得適應症原文（2026-12-25 實測 200；5.1 藥理也取得到），之後做在地仿單區塊時用快照已存的 nregistro 當鍵 |
 | gate | `scripts/check_seo_docs.py` 第 17–20、22 項 | 紀錄都已套用、許可證＝快照（含程式表）、頁首＝本站規則算出的等級、撤回預測沒有對外發布、正文張數＝程式改寫結果 |
 
 原則（同 Tw）：基本事實照主管機關資料更正；模型預測原文不刪不改寫，只加註；證據等級與決策只經重審（rereview → rereview_result）變更。
