@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lomustine. 3 indicaciones predichas."
 permalink: /news/lomustine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Lomustine
@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Lomustine con las ú
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfosarcoma (lymphosarcoma)» (L4)</span>
 
 Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5)
+
+---
+
+### [La FDA de Estados Unidos autoriza un ensayo contra el cáncer con inyecciones de dióxido de cloro al 2%, más concentrado que la lejía industrial - El Confidencial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDE3Z09WMUVhdXkwaDdMQVR2b2FfZjBHZkVnOVpEVDFOcE1iMDB4YjZFenNwZkp3dzJuN0RiSlllUDdXYzRoZXNpbk1fS1FWTWpmTmxPaGxzVjNaVlpMOXhCWnRVNVBtWnE1Y1E2RlkzU0NDZEhNUkFFOWM5MzVOY2psLUNyejJqY3hYMWtlMDJrZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfosarcoma (lymphosarcoma)» (L4)</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDE3Z09WMUVhdXkwaDdMQVR2b2FfZjBHZkVnOVpEVDFOcE1iMDB4YjZFenNwZkp3dzJuN0RiSlllUDdXYzRoZXNpbk1fS1FWTWpmTmxPaGxzVjNaVlpMOXhCWnRVNVBtWnE1Y1E2RlkzU0NDZEhNUkFFOWM5MzVOY2psLUNyejJqY3hYMWtlMDJrZw?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVMzVU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfosarcoma (lymphosarcoma)» (L4)</span>
 
 Fuente: [MariskalRock.com](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa01kNkhxaFBPR1kzOGc5T2tLblFfNzBqXzlBY05VM3Q1LW91Zl85OVltNWRtcWp1T0pQRDZYaVF2b25NOG5xQjcyM1Z1OWZKbzhWNFBJUzJpQ25QTFdQMUhEcDNGUUZtcklQbUJIaTNtbkcxcVRkODhaRmxzRUxCeFZQUGZuYkh6czhrVTdzMGpHaEtKOGFqbUZ1cWIyREhjZFNQREZzTkdFSXJHUVVqYXJSdGVWRmNnR0N6cElZamxZRTBwTFlzRXVqQTluTkxnV19zWU5vRnRhdGtXcWlZazJubzlzYjNoTHRyZ19aZE91RkRPVHFWcENCVWU2Wk9SX3pESEp0VjE?oc=5)
-
----
-
-### [Biomarcadores inflamatorios reflejan la agresividad y el pronóstico del cáncer oral - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU210VnV4cDBzWHlyT0Rtbk42R1ZfZXBGS1RnLVNxWDhVaUhHZzJIQ0w1dnJwSEM2b201X1M0ZTdYakJMWFdGOUpFVnZNX2J6a1RrcWpLa0d6S2tCd2ROMktpTzM3MGozbW1PdXRURVVPOTMyWUl1RTJwMWRXMzEycWNSRVpjU29RbUdvZjlwMkhIRzMyZTJ6a0pqc3FPMmFvaDZvSEtscjRQSHlTVnRyN0VPTmxjZmZUeC1fSnVqQzBvQdIBvAFBVV95cUxQS1VFMUptQ3cxOVRfMGZCSGJpSGtrTVFkazNoTWM0UEFfRkZvdFJUYTZqbjI0M0twaWlBdlh1OWwzOWRodUM0OHdQbVpvSllNZ1RlZG9fYzlnWG5RdWZMRWlaOXo1OWgxdjJCSXJKSWU1N0hUTHBzVU15VzlTeW5Xck1XN195TURYeHd4b3A3UW1RVEhEVkxrVnp6dWxNbWVpenNPNmdNRzJNRWdIQTJ4bzk3ZmUtb3c4V0lLdQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfosarcoma (lymphosarcoma)» (L4)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU210VnV4cDBzWHlyT0Rtbk42R1ZfZXBGS1RnLVNxWDhVaUhHZzJIQ0w1dnJwSEM2b201X1M0ZTdYakJMWFdGOUpFVnZNX2J6a1RrcWpLa0d6S2tCd2ROMktpTzM3MGozbW1PdXRURVVPOTMyWUl1RTJwMWRXMzEycWNSRVpjU29RbUdvZjlwMkhIRzMyZTJ6a0pqc3FPMmFvaDZvSEtscjRQSHlTVnRyN0VPTmxjZmZUeC1fSnVqQzBvQdIBvAFBVV95cUxQS1VFMUptQ3cxOVRfMGZCSGJpSGtrTVFkazNoTWM0UEFfRkZvdFJUYTZqbjI0M0twaWlBdlh1OWwzOWRodUM0OHdQbVpvSllNZ1RlZG9fYzlnWG5RdWZMRWlaOXo1OWgxdjJCSXJKSWU1N0hUTHBzVU15VzlTeW5Xck1XN195TURYeHd4b3A3UW1RVEhEVkxrVnp6dWxNbWVpenNPNmdNRzJNRWdIQTJ4bzk3ZmUtb3c4V0lLdQ?oc=5)
 
 ---
 

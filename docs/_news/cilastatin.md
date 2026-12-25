@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatin. 9 indicaciones predichas."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cilastatin?">
-<strong>Cilastatin</strong> tiene actualmente <strong>12 noticias</strong> y 9 indicaciones predichas.
+<strong>Cilastatin</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Cilastatin con las �
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
 
 ### [Gripe, bronquitis y bronquiolitis cogen fuerza y golpean ya a los hospitales en puertas de Navidad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZTYWxPbHdBTFpEUXFfSlRsODdIbU1LcU1KUUFjd0xHc1NDcUhFMXUwakZqOVdfZ05HWW5DTmZpMEJZSWN1d1NjRVd5OTB5c1REdmtlMHozbThuUlB1dkVWdjJJSDFnWmhiN1dUT3VVTVNXQjBGVHJsNVZ5SW1ETkNzV2UwbDZMMm5qUEhqd0Y2T2Jfamd3OTBTc1NUQUg4V0NBYWlmTjJ3cGlmeHRSMVpMeGcxTzY1ZmMzUk1mSncwejR4cmI3YmptV2tPcnlUUjkyVHR6QlpMNEc4eGJ0ZDJzWWF2Ujh4V05LSkplVVZRRVBLQWY3MdIB_gFBVV95cUxPOVhSaUhxdDdKZ1psdkVmN3JCRjlxaW16YXJCd3pVYUJXM3NZUXp4aHMyUzBsQ0gtMWFjQ0Z6dnRKU2RjNVdWRDl4cWZMVTlsV3VIVTF0SXI4eVlwLVpkM1Z6VmtLbUlNZ1BSQzBucU5OX2lFTVg1eXZwYXRNQ1VVcWc5b3pOQzVuMWF3MExCNWpjcEhtMnU3T0xkcGhFQWdXdzZlWlBxTXAzN0JnQnQtT09NYVV4WVg2eHdBRWNBV3MyR1RVTUlwWmtDQXFZdWJKMkZLZ3pZbmhzV0NaM0JqQkpMNjZ6M1Vyby1vREdsUTZDYTVXSFFKaHlqYmpsZw?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Cilastatin con las �
 <span class="news-basis">Relación: “bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
 
 Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZTYWxPbHdBTFpEUXFfSlRsODdIbU1LcU1KUUFjd0xHc1NDcUhFMXUwakZqOVdfZ05HWW5DTmZpMEJZSWN1d1NjRVd5OTB5c1REdmtlMHozbThuUlB1dkVWdjJJSDFnWmhiN1dUT3VVTVNXQjBGVHJsNVZ5SW1ETkNzV2UwbDZMMm5qUEhqd0Y2T2Jfamd3OTBTc1NUQUg4V0NBYWlmTjJ3cGlmeHRSMVpMeGcxTzY1ZmMzUk1mSncwejR4cmI3YmptV2tPcnlUUjkyVHR6QlpMNEc4eGJ0ZDJzWWF2Ujh4V05LSkplVVZRRVBLQWY3MdIB_gFBVV95cUxPOVhSaUhxdDdKZ1psdkVmN3JCRjlxaW16YXJCd3pVYUJXM3NZUXp4aHMyUzBsQ0gtMWFjQ0Z6dnRKU2RjNVdWRDl4cWZMVTlsV3VIVTF0SXI4eVlwLVpkM1Z6VmtLbUlNZ1BSQzBucU5OX2lFTVg1eXZwYXRNQ1VVcWc5b3pOQzVuMWF3MExCNWpjcEhtMnU3T0xkcGhFQWdXdzZlWlBxTXAzN0JnQnQtT09NYVV4WVg2eHdBRWNBV3MyR1RVTUlwWmtDQXFZdWJKMkZLZ3pZbmhzV0NaM0JqQkpMNjZ6M1Vyby1vREdsUTZDYTVXSFFKaHlqYmpsZw?oc=5)
+
+---
+
+### [Sinusitis persistente que no responde al tratamiento: ¿Cuándo es necesaria la cirugía?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnVfRnY3d1h6bDVFQUU0QWZ2cThGeFZDaFhFN1JnYmdMLUExdXdsTjd3NnZaYmZ2cE82N0V3cnBod09WZ0hmdG9CZkxDa0xsbkswZ3Yya2N3LWpNS2pJTEdpVmJDSERTdDZaOGRvZzFuTnNreXVqN3dhSXFDcS03Wk1ucmh3blRQTnFHdlkwdlVlOUU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnVfRnY3d1h6bDVFQUU0QWZ2cThGeFZDaFhFN1JnYmdMLUExdXdsTjd3NnZaYmZ2cE82N0V3cnBod09WZ0hmdG9CZkxDa0xsbkswZ3Yya2N3LWpNS2pJTEdpVmJDSERTdDZaOGRvZzFuTnNreXVqN3dhSXFDcS03Wk1ucmh3blRQTnFHdlkwdlVlOUU?oc=5)
 
 ---
 

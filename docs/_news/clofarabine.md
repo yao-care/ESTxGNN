@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clofarabine. 8 indicaciones predichas."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Clofarabine
@@ -49,6 +49,16 @@ Esta página combina las indicaciones predichas por IA para Clofarabine con las 
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5)
+
+---
+
+### [La FDA de Estados Unidos autoriza un ensayo contra el cáncer con inyecciones de dióxido de cloro al 2%, más concentrado que la lejía industrial - El Confidencial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDE3Z09WMUVhdXkwaDdMQVR2b2FfZjBHZkVnOVpEVDFOcE1iMDB4YjZFenNwZkp3dzJuN0RiSlllUDdXYzRoZXNpbk1fS1FWTWpmTmxPaGxzVjNaVlpMOXhCWnRVNVBtWnE1Y1E2RlkzU0NDZEhNUkFFOWM5MzVOY2psLUNyejJqY3hYMWtlMDJrZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDE3Z09WMUVhdXkwaDdMQVR2b2FfZjBHZkVnOVpEVDFOcE1iMDB4YjZFenNwZkp3dzJuN0RiSlllUDdXYzRoZXNpbk1fS1FWTWpmTmxPaGxzVjNaVlpMOXhCWnRVNVBtWnE1Y1E2RlkzU0NDZEhNUkFFOWM5MzVOY2psLUNyejJqY3hYMWtlMDJrZw?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Fuente: [Prensa Latina](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSS1
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fuente: [TVN](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUV6VUJOWHRycHkyYnVOYURERXZvVDBXZGNIR0NRXzJ2dkpmaE5IWkFlVEgzMUJrcG82OEFJTDlQMkQtT2dxb3ZEYW9hR1J1VjYtcDN0VGxTY1ppSHdaN3JDZVRXa2N0QkYxUkRWZE4xUUIwRWFKbzEyT3BfZDRvUVlfa2dXcFkxZHhVSUxXRnJzcnk4MGVveUNLeV8yQnNWQkHSAacBQVVfeXFMTWt1Wm1uS3dmOVduYVNVN1I1NGFvZFMyS1YyR2U4TERhNnF5WkJsSmxURm5BX2ZPX3kyX2lTS3FLdUhXTjI5LUpkakdlS25TRnhRTTdhZ0x6eEQzck51cjNyYzdlNlJ5WERtUG96TjlMM25kMXlPWUU4NkJDTjJoOHJlRTJFTHI5Q3RIaXZqdzd6ckJtdnV1MmVxWTZiVzZWbzFMWEtCbDQ?oc=5)
-
----
-
-### [Cáncer oral: detección precoz puede salvar vidas - El Maule Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTE1uY1QtRmJhUTlydUZQYzVyMU1Hb0hvZHFtT1pMcTV5V3UyN0x2S01TbEJ5TzlVVkxkc3AwVHJBT1Z1MTBMWEs5U2xvZEtCa3V6eUxEbnZodG9hNHE0RTdpbFRfZDB4T1Nzb3MyS2EyRUpUWEh1WmRNVE1PNTdaemM?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [El Maule Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTE1uY1QtRmJhUTlydUZQYzVyMU1Hb0hvZHFtT1pMcTV5V3UyN0x2S01TbEJ5TzlVVkxkc3AwVHJBT1Z1MTBMWEs5U2xvZEtCa3V6eUxEbnZodG9hNHE0RTdpbFRfZDB4T1Nzb3MyS2EyRUpUWEh1WmRNVE1PNTdaemM?oc=5) · [Enfoque Digital TV](https://news.google.com/rss/articles/CBMif0FVX3lxTE1JbXJWOXJ2WmZCWW1GMDZfN0FTd1BoRTVHQjZFeGJiSUlJMkZmSmVpRFZNdHhQaVhUUTk0YURRajVFSkp3UzVjNExZamdsRWttcnlWZmFoS2M5NUhkWm1FRHJQTTZiclVXbXNlaDZOVVBXNlJhWFVURzNkNWlwUWc?oc=5)
 
 ---
 

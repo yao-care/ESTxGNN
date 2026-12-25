@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre paludismo (malaria)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre paludismo (malaria). 42 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre paludismo (malaria). 45 noticias, 4 medicamentos relacionados."
 permalink: /news/malaria/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre paludismo (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre paludismo (malaria)?">
-<strong>paludismo (malaria)</strong> tiene actualmente <strong>42 noticias</strong> y 4 medicamentos relacionados.
+<strong>paludismo (malaria)</strong> tiene actualmente <strong>45 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,31 @@ Esta página reúne las últimas noticias de salud sobre «paludismo» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (45)
+
+### [CHIAPAS concentra la transmisión de paludismo en México - El Sol de Chiapas](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0xrSTF0MnFXS01KLVB3aWI3Y21henZndms0MFBOOTNacWVVV1otRDhsWFp2eVVQUy1pTnNtZzNoUVc5QWdDM0lQTzZnWmRzTWNaUVplWGtJQXg1RVF3d1FpUHBUNGJhdEI5VWlkWGM0ZjFfemxjSHBrYVVkVGgxUC1BaFZHZk9oX3dj?oc=5)
+
+2026-12-24
+
+Fuente: [El Sol de Chiapas](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0xrSTF0MnFXS01KLVB3aWI3Y21henZndms0MFBOOTNacWVVV1otRDhsWFp2eVVQUy1pTnNtZzNoUVc5QWdDM0lQTzZnWmRzTWNaUVplWGtJQXg1RVF3d1FpUHBUNGJhdEI5VWlkWGM0ZjFfemxjSHBrYVVkVGgxUC1BaFZHZk9oX3dj?oc=5)
+
+---
+
+### [Paludismo no se ha erradicado; hay decenas de casos - Cuarto Poder - Tu Diario Vivir](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjBVZWJfWFJFY2ZRbjNfZFE5V1NVejVJOFNVN1FTaTZfTzh5YXUwUWJDUkVpZ2s0UFdyZ3oyTVJhMGNjZ3ZOZUtYNG1pRU5QeFJKOEZkeG8xRjlva0hCekZIeWFQNGVRMGlBSldGNVZLYmZvd2JMNXgzVXB3RFJhUWJja0xYcHNMSGpRaUVrdTZRWV9NYXE40gGcAUFVX3lxTFBDUl9LQlQ5ZXlRdHJIY3pzVUV1Zko2RG1pdVN0aUpuVVFJYzRCQThaNjJvY3h1VXJrWlNOaWlLMXlxMVlEQm9tamJvQnJFclNCNFJxcGV3cEtLelNLVHJGai1EMWROalFrN3ctakZVTC15LVFFbEt6Y2JOSlk0a3lnZ3c4Zk9SSzd6QXJQVmxBQ1k1M1hDa2RTZ0VnNA?oc=5)
+
+2026-12-21
+
+Fuente: [Cuarto Poder - Tu Diario Vivir](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjBVZWJfWFJFY2ZRbjNfZFE5V1NVejVJOFNVN1FTaTZfTzh5YXUwUWJDUkVpZ2s0UFdyZ3oyTVJhMGNjZ3ZOZUtYNG1pRU5QeFJKOEZkeG8xRjlva0hCekZIeWFQNGVRMGlBSldGNVZLYmZvd2JMNXgzVXB3RFJhUWJja0xYcHNMSGpRaUVrdTZRWV9NYXE40gGcAUFVX3lxTFBDUl9LQlQ5ZXlRdHJIY3pzVUV1Zko2RG1pdVN0aUpuVVFJYzRCQThaNjJvY3h1VXJrWlNOaWlLMXlxMVlEQm9tamJvQnJFclNCNFJxcGV3cEtLelNLVHJGai1EMWROalFrN3ctakZVTC15LVFFbEt6Y2JOSlk0a3lnZ3c4Zk9SSzd6QXJQVmxBQ1k1M1hDa2RTZ0VnNA?oc=5)
+
+---
+
+### [Trabajan para prevenir paludismo - La Tarde de Reynosa](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZFFvWEw4S1JuVThTNTR0SGFzY3JoVU9iZHZqaFFMZ2tmSDVmN05XeDZRaUlPZm9QbVIzc1Mzei12RE9TTVpCdWZYVUk3M3pxZmdSSFRiWGRPWVF5QXIwS0xyNHlsMHNJbXJGbWt4aGNzbFJkZXlibTFub2phQlR3WNIBhgFBVV95cUxOVUxoN3hTX3cwSVdOTmY1UnNrWldxRmY0ZVZtck04eGluRFdqbDh0NUxfV1N4dnFPX0ROWU5ZZ3M3VEt1a0NNclZnWXhndEFMQUpnYkk4UGRqSlB6bV8zQU9NQlVvVi1pZUFJQjkwZ09Ua1dSTlo5NmNfbFJVQkdvMUlGNUZGdw?oc=5)
+
+2026-12-20
+
+Fuente: [La Tarde de Reynosa](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZFFvWEw4S1JuVThTNTR0SGFzY3JoVU9iZHZqaFFMZ2tmSDVmN05XeDZRaUlPZm9QbVIzc1Mzei12RE9TTVpCdWZYVUk3M3pxZmdSSFRiWGRPWVF5QXIwS0xyNHlsMHNJbXJGbWt4aGNzbFJkZXlibTFub2phQlR3WNIBhgFBVV95cUxOVUxoN3hTX3cwSVdOTmY1UnNrWldxRmY0ZVZtck04eGluRFdqbDh0NUxfV1N4dnFPX0ROWU5ZZ3M3VEt1a0NNclZnWXhndEFMQUpnYkk4UGRqSlB6bV8zQU9NQlVvVi1pZUFJQjkwZ09Ua1dSTlo5NmNfbFJVQkdvMUlGNUZGdw?oc=5)
+
+---
 
 ### [De las 70.000 camas a frenar el paludismo: cómo Ramón Carrillo cambió la salud pública en ocho años - Nuevo Diario Web](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZktJSHBmalAycVNvS3dlQVN2bUMySzU4d1BvckdlNTQyNkVrZ2c1MXlLTUNXeXdici1LWi1jWVFnMmVMNkpyNGV1OFE4NXNrcVQwZFZVeENnby1ELUVZb3ZlSHpmQ0RZZUZnZGxKc1dKZ2dlckVtcnlyeDVuR2xGZV8teXVTMFFnRmI0bW04Vm1mTlRTZEk4MmMtWTRaeTMyeWdiUzdsejk1SGRTSlR6UXZkM1pWZnRFNGZhdGV2T3U2X0RzY3djUnQwYVkwMmZYX3NtVmhJY2lzbFZTd091R3BLVENaUmJQbmxCRC02SnRGV0VMcGc?oc=5)
 
