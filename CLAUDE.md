@@ -198,3 +198,63 @@ CIMA REST 清單（/medicamentos）本身就是完整登錄，含已撤銷（rev
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 56 則、對到 27 則；新聞頁 藥物 66、適應症 10；關鍵字 1157 個（有預測藥物 1151、有原適應症藥物 37；太寬的詞 31 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/fetchers/google_rss.py` 加 `parse_with_retry`（Google News 偶爾整次回空或錯誤頁，最多試 3 次、間隔 20 秒）。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 在地仿單（ficha técnica）區塊：AEMPS CIMA 的 4.1 原文節錄（2026-12-25）
+
+用戶 2026-12-25 決定（NlTxGNN 試點後推來的第二批，另一站是 FRTxGNN）：藥物頁差異化改做**在地資料**。
+既有的作用機轉區塊取自**美國仿單**，各站逐字相同、反而加重跨站重複；西班牙核准的適應症是本站獨有的事實，
+而且頁面原本沒有（快速總覽的原適應症格寫「No consta en los datos locales」）。來源量測見母目錄
+`.claude/LOCAL_SOURCES_20261225.md`。
+
+### 架構（母 repo 共用、本站只放薄殼）
+
+| 層 | 檔案 | 內容 |
+|----|------|------|
+| 共用 | 母 repo `.claude/local_smpc_lib.py`＋adapter `.claude/local_smpc_cima.py` → `tools/txgnn/.claude/`（sync_site_tools.py 同步） | 索引、取段、節錄、區塊產生、紀錄寫入、gate、CLI |
+| 薄殼 | `scripts/build_local_smpc_reviews.py` | 只有一份 `CFG`：adapter 名（`cima`）、語言（es）、段落名稱、從快照取哪個欄位當鍵、頁面文字 |
+
+### 取哪一節：4.1 Indicaciones terapéuticas（不是 5.1）
+
+頁面已經有一個取自美國仿單的作用機轉區塊，CIMA 的 5.1 講的也是作用機轉與藥效學，加上去是重複；
+4.1 是「這個藥在西班牙核准治什麼」，頁面上原本沒有任何地方講，而且各國真的不一樣，是 30 站之間
+最不會重複的一段文字。**不翻譯**：原文本來就是西班牙文，所以 2026-11-19 的「當地語言摘要＋英文原文」
+與 `auto_translate`、譯文 gate 一律不跑，這條線也不相依 claude CLI。
+
+### 來源、鍵與挑選規則
+
+- 索引：`https://cima.aemps.es/cima/rest/medicamentos?pagina=N`（公開 REST、免金鑰，25,601 筆）。
+- 內文：`https://cima.aemps.es/cima/rest/docSegmentado/contenido/1?nregistro=<號>&seccion=4.1`（分節 API，
+  不用切段、不用解 PDF）。出處連人看得懂的 `https://cima.aemps.es/cima/dochtml/ft/<號>/FT_<號>.html`（同一份文件），
+  `--verify` 會從那個網址推回 nregistro 重新取一次。
+- 鍵：`snapshots/es_licenses.json.gz` 的 `own`（nregistro）→ CIMA 清單**完全比對**；對不到就列待查，
+  **不做名稱比對**（母 CLAUDE.md「讀不到資料就停」）。
+- 只用**單一活性主體**（`vtm.nombre` 沒有「+」，去重音後前綴相含收斂）而且有分節 ficha técnica（`docs[].secc`）
+  的產品：複方的 4.1 講的是複方的適應症。候選排序：有效→已上市→仿單新的→登記號（確定性的）。
+- 節錄：照原文 1～4 句、不改寫、不跳句；`<li>` 轉文字時加回「- 」（CIMA 的 4.1 常是「引言：＋一串 <li>」，
+  不加的話節錄會停在第一個項目，ibuprofeno 只剩「發燒」）；`min_len` 200（Nl 試點是 60，同一個理由）。
+
+### 紀錄與 gate
+
+- 紀錄走既有的 `action: section`（id `es-lsmpc-<日期>-<藥>-1`），由 `scripts/apply_drug_reviews.py` 套用。
+- 切段結果（整段 4.1 原文＋來源回應的 sha256）存 `config/local_smpc_sections.json`，gate 用同一支節錄程式
+  重切並重組整個區塊，跟紀錄與頁面逐字比。
+- gate（`scripts/check_seo_docs.py` 第 24 項，函式 `build_local_smpc_reviews.gate_errors`）四條：
+  (1) 紀錄的 nregistro 不在本藥快照的 `own` 裡就擋；(2) 區塊 ≠ 依紀錄的 url＋段落重算的結果就擋；
+  (3) 公開頁沒有區塊也沒列待查就擋；(4) 同一頁兩個同名標題就擋。六種假資料實測都會擋
+  （改編號、手改頁面、改紀錄 markdown、刪紀錄與區塊、插第二個標題、移走段落原文檔）。
+- 查不到的進 `docs/_data/drug_reviews_uncertain.json`（source＝`local smpc`），`searched` 逐筆寫明試過哪個編號。
+
+### 2026-12-25 結果
+
+公開藥物頁 1142：**新區塊 1045（91.5%）**、**列待查 97**（1045＋97＝1142）。
+待查的原因：只有複方 53、沒有分節 ficha técnica 21、不在 CIMA 現行清單 8、兩者兼有 11、
+找到的仿單沒有可用的 4.1 4。鍵的命中率：1142 頁裡 1134 頁（99.3%）的 nregistro 對得到 CIMA 清單的列。
+
+驗證：全量跑不抽樣；另寫一支規則不同的獨立偵測全量掃（引文是否逐字在 4.1 原文裡、編號是否屬本藥、
+是否只引到小標、該有區塊卻沒有、列待查但其實切得出）→ 五項都是 0；待查的 93 筆以另一套判法
+（`vtm` 字串直接數「+」）重算，沒有一筆其實可用；`--verify` 對 CIMA 重新切段 1045 筆不符 0
+（另清掉 15 筆快取真的重新下載，也是 0）；抽樣讀 5 頁成品；`check_seo_docs.py` exit 0；
+母目錄 `full_check.sh ESTxGNN` checker 0、skipped 0、row-status 0。
+
+資料更新後：`python3 scripts/build_local_smpc_reviews.py --cache <目錄>`（新頁才會抓，已有紀錄或已列待查的不重抓），
+再跑 `scripts/apply_drug_reviews.py`。
