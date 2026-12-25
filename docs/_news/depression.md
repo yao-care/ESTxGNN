@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre depresión (depression)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre depresión (depression). 25 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre depresión (depression). 27 noticias, 1 medicamentos relacionados."
 permalink: /news/depression/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre depresión (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre depresión (depression)?">
-<strong>depresión (depression)</strong> tiene actualmente <strong>25 noticias</strong> y 1 medicamentos relacionados.
+<strong>depresión (depression)</strong> tiene actualmente <strong>27 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Esta página reúne las últimas noticias de salud sobre «depresión» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (27)
 
 ### [Depresión y corazón: el vínculo genético con la diabetes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlVWUTVYejl6N3Vfd05JOGYwSUlsd1ZmeWlEejhFOU9vTDBrTmlCbTJRZHN5Q3FFNHdBYWhMSHVXbnoyRzhaWWI3RTd6VXhlNnpsUnpySm5CZFNLRUZXSkpqcFBIdjE3TFNIc1pJcHlvdDVPdWpLZGtSNDFzSndMRy0wMjBzeUVWVVJ2a2o5eXNLSDRlUzJnQkIxX05oVEN1TmN3ZkJjMl9JS3Raa0wxOE5yNEZYalVST0FBaVdZUVBmdTTSAcgBQVVfeXFMT2V1Z0VmMTBOS3l5T0k2SXFlbHlFakVxbWdpdGlWcnlRS1FYQ3UyRWx5cTJ4YW92VHZwNmZsQk9IckE2UlRYQjMyZEhtRnpDZ1ZDS09IWkdzNlRib2M3MTJaek8tRXc5a25BenhKc2Y2NkhUdnh1Z3V5eTdjbURtbWFudHNsZmM5blBMTVowVERGZ2JCalhDeW1QLW9YYlR2Vl9Za1lsTlVOVHRZWlhDdGdvYmI2Nk53ZXg2M19vMjVlMXNQelFhakQ?oc=5)
 
 2026-12-24
 
 Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlVWUTVYejl6N3Vfd05JOGYwSUlsd1ZmeWlEejhFOU9vTDBrTmlCbTJRZHN5Q3FFNHdBYWhMSHVXbnoyRzhaWWI3RTd6VXhlNnpsUnpySm5CZFNLRUZXSkpqcFBIdjE3TFNIc1pJcHlvdDVPdWpLZGtSNDFzSndMRy0wMjBzeUVWVVJ2a2o5eXNLSDRlUzJnQkIxX05oVEN1TmN3ZkJjMl9JS3Raa0wxOE5yNEZYalVST0FBaVdZUVBmdTTSAcgBQVVfeXFMT2V1Z0VmMTBOS3l5T0k2SXFlbHlFakVxbWdpdGlWcnlRS1FYQ3UyRWx5cTJ4YW92VHZwNmZsQk9IckE2UlRYQjMyZEhtRnpDZ1ZDS09IWkdzNlRib2M3MTJaek8tRXc5a25BenhKc2Y2NkhUdnh1Z3V5eTdjbURtbWFudHNsZmM5blBMTVowVERGZ2JCalhDeW1QLW9YYlR2Vl9Za1lsTlVOVHRZWlhDdGdvYmI2Nk53ZXg2M19vMjVlMXNQelFhakQ?oc=5)
+
+---
+
+### [“Si no puedo decidir”: Felipe Zuleta habló de su depresión, el TOC y lo que decidió sobre el final de su vida](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzUwQUNpeHZKOHBrZ0NYU0tESFhWY0xfck1LTzIyR2xBM2twWk9mRHNoeDF6SHhBb0FudGlfSVZsNW1DUU9RT0s4NmwxSHBKTmJHb2o5OVg2OWdPeGFoZmRySk9faHJKU2Q2Z2NRZGJnS1RscFF2VkFZeUdvc2c3UXp2b3F4clBfeFUyTi1ZbXBTVTlfUVZPVk54dkQ1OEFBVW9meWFzVDhCZHNmdWlUTG1jSE9vdFg0MkdRLWh4b05KVDhFRFNna25oaHI?oc=5)
+
+2026-12-23
+
+Fuente: [Colombia.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzUwQUNpeHZKOHBrZ0NYU0tESFhWY0xfck1LTzIyR2xBM2twWk9mRHNoeDF6SHhBb0FudGlfSVZsNW1DUU9RT0s4NmwxSHBKTmJHb2o5OVg2OWdPeGFoZmRySk9faHJKU2Q2Z2NRZGJnS1RscFF2VkFZeUdvc2c3UXp2b3F4clBfeFUyTi1ZbXBTVTlfUVZPVk54dkQ1OEFBVW9meWFzVDhCZHNmdWlUTG1jSE9vdFg0MkdRLWh4b05KVDhFRFNna25oaHI?oc=5)
+
+---
+
+### [Felipe Zuleta se sinceró sobre su lucha contra la depresión y el TOC - Publimetro Colombia](https://news.google.com/rss/articles/CBMihgJBVV95cUxOTzhtVDRaVmNTblBpdlhzWGFuSTd4NHRkbDlmbFk5V2ZMVmJ6X2Y3c1p4bE16WWxSQ0t3aEQ4SzRJZk53bEJVUnV0M2UtVC1kdktMX19CajdMZV9EdGs4QmZOOHItYVEtT0xqOERVcFNtU1RxMkNQMk9SWTZfVzQyRFloU1U5Z3I1UnlFZERZcDBFX2gtaDVMN0lTaXFjYkhzQnpXd2diYkFyR1JiLVE1OFNTdExvSDZIYmxld1FYeWNxclRFV0tfRmRiYWRIR2FaYnZaUXd3eVZ3dzZTcnoxSkJfaDM5YTZyc0ZYWl9rT0UwcDdZMVN0MW8wOGV6NjhhSlc5bG53?oc=5)
+
+2026-12-23
+
+Fuente: [Publimetro Colombia](https://news.google.com/rss/articles/CBMihgJBVV95cUxOTzhtVDRaVmNTblBpdlhzWGFuSTd4NHRkbDlmbFk5V2ZMVmJ6X2Y3c1p4bE16WWxSQ0t3aEQ4SzRJZk53bEJVUnV0M2UtVC1kdktMX19CajdMZV9EdGs4QmZOOHItYVEtT0xqOERVcFNtU1RxMkNQMk9SWTZfVzQyRFloU1U5Z3I1UnlFZERZcDBFX2gtaDVMN0lTaXFjYkhzQnpXd2diYkFyR1JiLVE1OFNTdExvSDZIYmxld1FYeWNxclRFV0tfRmRiYWRIR2FaYnZaUXd3eVZ3dzZTcnoxSkJfaDM5YTZyc0ZYWl9rT0UwcDdZMVN0MW8wOGV6NjhhSlc5bG53?oc=5)
 
 ---
 

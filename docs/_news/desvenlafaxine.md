@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Desvenlafaxine. 8 indicaciones predichas."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Desvenlafaxine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>26 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>28 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (28)
 
 ### [Depresión y corazón: el vínculo genético con la diabetes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlVWUTVYejl6N3Vfd05JOGYwSUlsd1ZmeWlEejhFOU9vTDBrTmlCbTJRZHN5Q3FFNHdBYWhMSHVXbnoyRzhaWWI3RTd6VXhlNnpsUnpySm5CZFNLRUZXSkpqcFBIdjE3TFNIc1pJcHlvdDVPdWpLZGtSNDFzSndMRy0wMjBzeUVWVVJ2a2o5eXNLSDRlUzJnQkIxX05oVEN1TmN3ZkJjMl9JS3Raa0wxOE5yNEZYalVST0FBaVdZUVBmdTTSAcgBQVVfeXFMT2V1Z0VmMTBOS3l5T0k2SXFlbHlFakVxbWdpdGlWcnlRS1FYQ3UyRWx5cTJ4YW92VHZwNmZsQk9IckE2UlRYQjMyZEhtRnpDZ1ZDS09IWkdzNlRib2M3MTJaek8tRXc5a25BenhKc2Y2NkhUdnh1Z3V5eTdjbURtbWFudHNsZmM5blBMTVowVERGZ2JCalhDeW1QLW9YYlR2Vl9Za1lsTlVOVHRZWlhDdGdvYmI2Nk53ZXg2M19vMjVlMXNQelFhakQ?oc=5)
 
@@ -49,6 +49,26 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <span class="news-basis">Relación: “depresión” → indicación original</span>
 
 Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlVWUTVYejl6N3Vfd05JOGYwSUlsd1ZmeWlEejhFOU9vTDBrTmlCbTJRZHN5Q3FFNHdBYWhMSHVXbnoyRzhaWWI3RTd6VXhlNnpsUnpySm5CZFNLRUZXSkpqcFBIdjE3TFNIc1pJcHlvdDVPdWpLZGtSNDFzSndMRy0wMjBzeUVWVVJ2a2o5eXNLSDRlUzJnQkIxX05oVEN1TmN3ZkJjMl9JS3Raa0wxOE5yNEZYalVST0FBaVdZUVBmdTTSAcgBQVVfeXFMT2V1Z0VmMTBOS3l5T0k2SXFlbHlFakVxbWdpdGlWcnlRS1FYQ3UyRWx5cTJ4YW92VHZwNmZsQk9IckE2UlRYQjMyZEhtRnpDZ1ZDS09IWkdzNlRib2M3MTJaek8tRXc5a25BenhKc2Y2NkhUdnh1Z3V5eTdjbURtbWFudHNsZmM5blBMTVowVERGZ2JCalhDeW1QLW9YYlR2Vl9Za1lsTlVOVHRZWlhDdGdvYmI2Nk53ZXg2M19vMjVlMXNQelFhakQ?oc=5)
+
+---
+
+### [“Si no puedo decidir”: Felipe Zuleta habló de su depresión, el TOC y lo que decidió sobre el final de su vida](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzUwQUNpeHZKOHBrZ0NYU0tESFhWY0xfck1LTzIyR2xBM2twWk9mRHNoeDF6SHhBb0FudGlfSVZsNW1DUU9RT0s4NmwxSHBKTmJHb2o5OVg2OWdPeGFoZmRySk9faHJKU2Q2Z2NRZGJnS1RscFF2VkFZeUdvc2c3UXp2b3F4clBfeFUyTi1ZbXBTVTlfUVZPVk54dkQ1OEFBVW9meWFzVDhCZHNmdWlUTG1jSE9vdFg0MkdRLWh4b05KVDhFRFNna25oaHI?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [Colombia.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzUwQUNpeHZKOHBrZ0NYU0tESFhWY0xfck1LTzIyR2xBM2twWk9mRHNoeDF6SHhBb0FudGlfSVZsNW1DUU9RT0s4NmwxSHBKTmJHb2o5OVg2OWdPeGFoZmRySk9faHJKU2Q2Z2NRZGJnS1RscFF2VkFZeUdvc2c3UXp2b3F4clBfeFUyTi1ZbXBTVTlfUVZPVk54dkQ1OEFBVW9meWFzVDhCZHNmdWlUTG1jSE9vdFg0MkdRLWh4b05KVDhFRFNna25oaHI?oc=5)
+
+---
+
+### [Felipe Zuleta se sinceró sobre su lucha contra la depresión y el TOC - Publimetro Colombia](https://news.google.com/rss/articles/CBMihgJBVV95cUxOTzhtVDRaVmNTblBpdlhzWGFuSTd4NHRkbDlmbFk5V2ZMVmJ6X2Y3c1p4bE16WWxSQ0t3aEQ4SzRJZk53bEJVUnV0M2UtVC1kdktMX19CajdMZV9EdGs4QmZOOHItYVEtT0xqOERVcFNtU1RxMkNQMk9SWTZfVzQyRFloU1U5Z3I1UnlFZERZcDBFX2gtaDVMN0lTaXFjYkhzQnpXd2diYkFyR1JiLVE1OFNTdExvSDZIYmxld1FYeWNxclRFV0tfRmRiYWRIR2FaYnZaUXd3eVZ3dzZTcnoxSkJfaDM5YTZyc0ZYWl9rT0UwcDdZMVN0MW8wOGV6NjhhSlc5bG53?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [Publimetro Colombia](https://news.google.com/rss/articles/CBMihgJBVV95cUxOTzhtVDRaVmNTblBpdlhzWGFuSTd4NHRkbDlmbFk5V2ZMVmJ6X2Y3c1p4bE16WWxSQ0t3aEQ4SzRJZk53bEJVUnV0M2UtVC1kdktMX19CajdMZV9EdGs4QmZOOHItYVEtT0xqOERVcFNtU1RxMkNQMk9SWTZfVzQyRFloU1U5Z3I1UnlFZERZcDBFX2gtaDVMN0lTaXFjYkhzQnpXd2diYkFyR1JiLVE1OFNTdExvSDZIYmxld1FYeWNxclRFV0tfRmRiYWRIR2FaYnZaUXd3eVZ3dzZTcnoxSkJfaDM5YTZyc0ZYWl9rT0UwcDdZMVN0MW8wOGV6NjhhSlc5bG53?oc=5)
 
 ---
 

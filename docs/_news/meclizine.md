@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Meclizine. 6 indicaciones predichas."
 permalink: /news/meclizine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Meclizine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Meclizine?">
-<strong>Meclizine</strong> tiene actualmente <strong>4 noticias</strong> y 6 indicaciones predichas.
+<strong>Meclizine</strong> tiene actualmente <strong>5 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Meclizine con las ú
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [El norte de Vietnam sufre un frío intenso: los médicos del hospital Bach Mai advierten que un derrame cerebral puede confundirse fácilmente con un resfriado común.](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">derrame cerebral</span> <span class="news-indication-tag">resfriado común</span>
+
+<span class="news-basis">Relación: “resfriado común” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
+
+---
 
 ### [Gripe o catarro: un médico de familia aclara cómo diferenciarlos y qué errores no cometer con la medicación](https://news.google.com/rss/articles/CBMihAJBVV95cUxOOHFnWjU3QzdLYzA3c2JvZVNzRTZxeE5HWTJDVkIwWk5KN2I3cHRXYW1OTktYeXY1OElFMkpwZEZ2WWtxR2hNQkJoZ1lKU1hPcWJId2lMSUh5REJ4WGp6bkRya0hOTDVtWS00d3pEcVhpLTB3OHUwMWRtcVozdGdWRnpuRUJxcmZ4TFRWY0VpOS1xY0piem5LQjhGeEhqR1F5TF9tZThIQXEyb2lFRmpkcjRtXzZqajFDN0s0QnVBSnZnYkZlQ0diX19KVkV1UmZ5LVRzQVl0NFRZM0J3Q01qN3Bud0lrSUhoazduT3NpaWR5dHo5M21BdW8xTGVCWms5WnFSMtIBigJBVV95cUxQaEcwUTR4WmpOMEd6STJsR1MzenFyaU5SRTJ1NmtxbkMxbmRZU2xmbkgtZzZVYWU1dlRQQXEwZVEyM0NBRXM4bnpBeldnUGVzZHRpZC1fdVM0R053Nmw0SmtyYjgzZWkwN0d0Vk9fRFlUZ2wxR0tQZll1R1pUVDRNM1FSbWRRQVJSVVpGOVlCN2JOcDB4TmZMdTFMM0lsMUs1UnJDZWFfbm0yNkZmNTRYS0J1cU1fZ3ROSWRRNEY0c3ltM3JTaWFMY1k5aW9GRmUwbEM2SHNpV0dEU1RYc0pXRlNFMzNpRTBPYUt0VzkwMC14cW5HU25wb241d3NZTGVVV0NEdG5KdVE3Zw?oc=5)
 
