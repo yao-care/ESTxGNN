@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre mieloma múltiple (plasma cell myeloma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 5 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 6 noticias, 2 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre mieloma múltiple (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre mieloma múltiple (plasma cell myeloma)?">
-<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
+<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «mieloma múltiple» y
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [FDA autoriza una terapia celular de Gilead para pacientes con mieloma múltiple previamente tratados - Diario de Salud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb2YtaXJkWlJfNkFBeWRBN1hHWTk0OHpBMndFS1ZxMXdXdUg4ZFd3SDlIMjhZbnFjdnlZRjloelBxSU16cGk0bWs1eEFoQTZZeGdab0JxLXVPLXBaSG5EZXZyVlVFU2EtOVNaNEJId0l1ZHgzb1NzRVgyRDE2SGdvY3Jwc2Q0Mi1BSElLYzdsSHRkUVdFczhsTU9QV2s0SEhFV05MZExFa1RQc2FXd2xrN09tR1BDdXpuUnZhNEtRN0EzVzJNbUtnZk9xM0ZfaG52emUwRktOX2RUWHBacmc?oc=5)
+
+2026-12-26
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb2YtaXJkWlJfNkFBeWRBN1hHWTk0OHpBMndFS1ZxMXdXdUg4ZFd3SDlIMjhZbnFjdnlZRjloelBxSU16cGk0bWs1eEFoQTZZeGdab0JxLXVPLXBaSG5EZXZyVlVFU2EtOVNaNEJId0l1ZHgzb1NzRVgyRDE2SGdvY3Jwc2Q0Mi1BSElLYzdsSHRkUVdFczhsTU9QV2s0SEhFV05MZExFa1RQc2FXd2xrN09tR1BDdXpuUnZhNEtRN0EzVzJNbUtnZk9xM0ZfaG52emUwRktOX2RUWHBacmc?oc=5)
+
+---
 
 ### [Gilead Sciences y Kite obtienen la aprobación acelerada de la FDA para Zenddmya en mieloma múltiple - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU1Zod1N6WWs1QWpTMUFUckNUMXZzYzZYcmJpTVBPUUtjSmxPSVhrN29jRU9hZnRXN0pTRjRVY0lJSHgxRjEtTERfc3NrT0FoM3YtQ0Qta1pqRkdfVVZ6bHR5ckEzU1Qzd3A0Y0xqb3RfdjRBd3dfVEc1by1zT0UyQXV6LXF5MGFRbkZ3S2Z3RGVKQk9qRHpySU5xZEs1cVNBbkhCMWxpc2lqaVE0Zno3R3R6NFJDeTdQaEtTUWRlZzVjeV8zSzZFamRJdnBJR0VnN3J6YzBmbUJhRjJiQlpsLThnT0czdURhX29j?oc=5)
 

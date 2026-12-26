@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fludarabina. 10 indicaciones predichas."
 permalink: /news/fludarabina/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Fludarabina
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Fludarabina con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [FDA autoriza una terapia celular de Gilead para pacientes con mieloma múltiple previamente tratados - Diario de Salud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb2YtaXJkWlJfNkFBeWRBN1hHWTk0OHpBMndFS1ZxMXdXdUg4ZFd3SDlIMjhZbnFjdnlZRjloelBxSU16cGk0bWs1eEFoQTZZeGdab0JxLXVPLXBaSG5EZXZyVlVFU2EtOVNaNEJId0l1ZHgzb1NzRVgyRDE2SGdvY3Jwc2Q0Mi1BSElLYzdsSHRkUVdFczhsTU9QV2s0SEhFV05MZExFa1RQc2FXd2xrN09tR1BDdXpuUnZhNEtRN0EzVzJNbUtnZk9xM0ZfaG52emUwRktOX2RUWHBacmc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">mieloma múltiple</span>
+
+<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb2YtaXJkWlJfNkFBeWRBN1hHWTk0OHpBMndFS1ZxMXdXdUg4ZFd3SDlIMjhZbnFjdnlZRjloelBxSU16cGk0bWs1eEFoQTZZeGdab0JxLXVPLXBaSG5EZXZyVlVFU2EtOVNaNEJId0l1ZHgzb1NzRVgyRDE2SGdvY3Jwc2Q0Mi1BSElLYzdsSHRkUVdFczhsTU9QV2s0SEhFV05MZExFa1RQc2FXd2xrN09tR1BDdXpuUnZhNEtRN0EzVzJNbUtnZk9xM0ZfaG52emUwRktOX2RUWHBacmc?oc=5)
+
+---
 
 ### [La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas - 20 Minutos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWF
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
 
 Fuente: [El Día de Segovia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGl2ZmVUTVJHNmE4RncxS1RTQnBGMjl0dWVrbm9Qa3N6NUVBTTd1XzZVY25YeEdHazZLNG9zT0xsRmRvM3FNSFA3YmxoSS0wWHY0MEx1Q0tLd2dLeVBzcEVYUm5Xbi1XTUtoNlI1UFBwQlFERXZueHQ0TWpZVHVSMVBaRl9FaGRBSVhjMkw4Q1RpeTJUQ0pnVnpDZkpmaDZ2Mk15M3NvdlhVX3JraDRUS2UyZ3ZYRUZfcURrTVdXUFJUVHBWb1Y4cWdqZVUySGF2RU1N?oc=5)
-
----
-
-### [Mielofibrosis: el extraño cáncer de sangre que puede confundirse con una gripe y es de difícil diagnóstico - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
-
-Fuente: [La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre asma (asthma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre asma (asthma). 14 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre asma (asthma). 15 noticias, 1 medicamentos relacionados."
 permalink: /news/asthma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre asma (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre asma (asthma)?">
-<strong>asma (asthma)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
+<strong>asma (asthma)</strong> tiene actualmente <strong>15 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «asma» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [Estudio con semaglutida apunta a menos crisis de asma, pero no avala un nuevo tratamiento - Diario de Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHNVS1FMdkdmdVcxc05tb1JMZ2xGMWhhNHh6dHpQb3FqUWNQUnlJRzdRcFMzT2k1SlM5QnEwV05xbmRpeXE4RHNsSW9mempISWlram5ZM1h6ck1YUU1TZkxnb05PdjgyZ0RMQXMyb2k4bEVQNXpGaFRsQklZcEFlVlZOSTdGbTNsNS1aVjctQS1ScFhXRFFFb2ViVDcyUm8tOHdaUWtYMUMza3NrSUhiMk5HaFNQVmNHemtOa2drWnBBbWE3TlYxUDdxNmxwSVFsRTZPVA?oc=5)
+
+2026-12-25
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHNVS1FMdkdmdVcxc05tb1JMZ2xGMWhhNHh6dHpQb3FqUWNQUnlJRzdRcFMzT2k1SlM5QnEwV05xbmRpeXE4RHNsSW9mempISWlram5ZM1h6ck1YUU1TZkxnb05PdjgyZ0RMQXMyb2k4bEVQNXpGaFRsQklZcEFlVlZOSTdGbTNsNS1aVjctQS1ScFhXRFFFb2ViVDcyUm8tOHdaUWtYMUMza3NrSUhiMk5HaFNQVmNHemtOa2drWnBBbWE3TlYxUDdxNmxwSVFsRTZPVA?oc=5)
+
+---
 
 ### [Neumología alerta de que los cambios de rutina y las exposiciones navideñas pueden agravar el asma y la EPOC - Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cUxOQXdzMWJFVHhLbHUxWlFrdElMTmtoVUFkSHNkRmNRc28yT2Y1bm1aZHRFTGxXQTRHTG1GSFJWRU1jZHFTRzBpYjVLTGlLeHp5U1JYR3NxekJJRlczaGhxOVJVV2VMOFhrSmRrSFl6QVVVaUFBUkw2SktDZENzdkFhVUhoTkhNVkVrOGtMLW5JTV9mUUM2cWJEYXEtZWFzTmpIelRtLXBJa01ZWU9CeFZTR0pvaUo3NEtaUGF0alJLLTlRQS1mXzF4U19YUXRSanhkX2hrU251aHpCbHBvZmlYeHRUMGk2ZkpySGFFbW9BaW5PT1hoVGFCZF9HbTdMRVA4eVFNRFRORlVycU94YUFXZ3pES0M4WUJIT2RwVkdn0gGjAkFVX3lxTE40djY0Sk93aGJnZFZXNFBLMnRCZi1xNVRJR0ctOHE0OVpGak15M054aktpV0xEdHhCRk5MR2txN1ZxczJUdUYyTWNZMENWRlFBS2lIOUFNQWJrZVVVdV9sVHBTSWZ5aF85ZGxEUDk3LUlaU2V1REFkT0ppczNVdzlnTkFRdjlTd3pOZlJta1pRVWJEWWJqbm4yNEFLcjEwOEpETjlNQkR2UDdzQWVCM3VhS0J2dUhucnlmRmVoR2tfVUVzNzVoUE85S1pDenZtNjNIOUVlRHNfMlhHTTY3dGZVR3FMZEFhMzdfR1k2T0g2ZjEyZzAyYURmVmlsNXJyUkNVVzRKRjRXakgtZTJTbUF2Z1UtLXNrUEpDU3UwTzgteUtFQQ?oc=5)
 

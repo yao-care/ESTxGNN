@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre alzheimer (alzheimer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre alzheimer (alzheimer disease). 12 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre alzheimer (alzheimer disease). 13 noticias, 1 medicamentos relacionados."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre alzheimer (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre alzheimer (alzheimer disease)?">
-<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
+<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer - El Nuevo Diario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcklMaEVCWlhvbldwUWpkVWVpLVkwQV9rZGYxVjRFcnN3V1VEY3BlMGR2LW1OOXBJdXNVY0N6Zmp2ZXRpMGVEY1ptU0liLWJmMjRsRzd5a0RYdE5nbTBoQlZkMG5hMWZhRFRkbTRWandpNkI1QmxSN18tN0NqRG9qc0FBMElzWXVmQzhJNmRieWRTS2RyWGZqU0pBM21hTFVZMkhRM1E1ZWhDWVhCRDg0?oc=5)
+
+2026-12-26
+
+Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcklMaEVCWlhvbldwUWpkVWVpLVkwQV9rZGYxVjRFcnN3V1VEY3BlMGR2LW1OOXBJdXNVY0N6Zmp2ZXRpMGVEY1ptU0liLWJmMjRsRzd5a0RYdE5nbTBoQlZkMG5hMWZhRFRkbTRWandpNkI1QmxSN18tN0NqRG9qc0FBMElzWXVmQzhJNmRieWRTS2RyWGZqU0pBM21hTFVZMkhRM1E1ZWhDWVhCRDg0?oc=5)
+
+---
 
 ### [Salvador Macip, investigador de la Fundación Pasqual Maragall: “Los nuevos fármacos contra el Alzheimer son un cambio de paradigma” - Diari ARA](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkJfWVFGVTF5ZFBYMUE5aVc0UHZ5dENsZmNGTUV3X29CX1ZQN3RxZGNrMTBNb014WmtvVXJJMFdaUUFyWDJnN1RqX292X1ZnRHBEN3lBNXctU0NFSk1FVHQ3TkY1U0EwU3RaVXF4eWN0WVM4dE93WG1Cd1pKWGdOd2t1M29fVlhMNVRrSFgwemJ6d280Mm9uX0J0LUJmOGQ5ckVsN0FTenJxYUt5M1U3NndYMldQdmFwMjN6YzZ3M1Q3cGdqRlFuenJ4bVpLQlNBWVdlSGd0WEpnYV9UUWZmYU9hUFQ2R0hYVXlSbUk4a0ZwWjc3UmpBQmtB?oc=5)
 

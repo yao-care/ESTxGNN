@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Galantamine. 9 indicaciones predichas."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Galantamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>12 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer - El Nuevo Diario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcklMaEVCWlhvbldwUWpkVWVpLVkwQV9rZGYxVjRFcnN3V1VEY3BlMGR2LW1OOXBJdXNVY0N6Zmp2ZXRpMGVEY1ptU0liLWJmMjRsRzd5a0RYdE5nbTBoQlZkMG5hMWZhRFRkbTRWandpNkI1QmxSN18tN0NqRG9qc0FBMElzWXVmQzhJNmRieWRTS2RyWGZqU0pBM21hTFVZMkhRM1E1ZWhDWVhCRDg0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcklMaEVCWlhvbldwUWpkVWVpLVkwQV9rZGYxVjRFcnN3V1VEY3BlMGR2LW1OOXBJdXNVY0N6Zmp2ZXRpMGVEY1ptU0liLWJmMjRsRzd5a0RYdE5nbTBoQlZkMG5hMWZhRFRkbTRWandpNkI1QmxSN18tN0NqRG9qc0FBMElzWXVmQzhJNmRieWRTS2RyWGZqU0pBM21hTFVZMkhRM1E1ZWhDWVhCRDg0?oc=5)
+
+---
 
 ### [Salvador Macip, investigador de la Fundación Pasqual Maragall: “Los nuevos fármacos contra el Alzheimer son un cambio de paradigma” - Diari ARA](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkJfWVFGVTF5ZFBYMUE5aVc0UHZ5dENsZmNGTUV3X29CX1ZQN3RxZGNrMTBNb014WmtvVXJJMFdaUUFyWDJnN1RqX292X1ZnRHBEN3lBNXctU0NFSk1FVHQ3TkY1U0EwU3RaVXF4eWN0WVM4dE93WG1Cd1pKWGdOd2t1M29fVlhMNVRrSFgwemJ6d280Mm9uX0J0LUJmOGQ5ckVsN0FTenJxYUt5M1U3NndYMldQdmFwMjN6YzZ3M1Q3cGdqRlFuenJ4bVpLQlNBWVdlSGd0WEpnYV9UUWZmYU9hUFQ2R0hYVXlSbUk4a0ZwWjc3UmpBQmtB?oc=5)
 
