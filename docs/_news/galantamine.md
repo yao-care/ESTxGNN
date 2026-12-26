@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>14 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
+
+### [Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer - El Sol de México](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2dtcktkNDlHNkRCemVuamdoMkF0em52M2ZUdHFWT2F0b0dNc0Q1TFZxdlJNYzJfOWNHS2h1SzFCNDFySHVGY1FMeEtEUjNDd2ZQRXROWUplLVFWcEtMay1kVGxfU1F1RUpPMnI0Y0J4RTVxR2xVVXctdTFDUEdYQldvN0NEN2R6c2UwNGtHeVVIdjBBa0x3N1g5b0twMWZyZ1I3NVQ0MTNvN2JLMzZOMEJqM3NXUDFBS1hpdUp5MHg4U2U0NTBBMl9BdVRZMm9TQVQxeg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2dtcktkNDlHNkRCemVuamdoMkF0em52M2ZUdHFWT2F0b0dNc0Q1TFZxdlJNYzJfOWNHS2h1SzFCNDFySHVGY1FMeEtEUjNDd2ZQRXROWUplLVFWcEtMay1kVGxfU1F1RUpPMnI0Y0J4RTVxR2xVVXctdTFDUEdYQldvN0NEN2R6c2UwNGtHeVVIdjBBa0x3N1g5b0twMWZyZ1I3NVQ0MTNvN2JLMzZOMEJqM3NXUDFBS1hpdUp5MHg4U2U0NTBBMl9BdVRZMm9TQVQxeg?oc=5)
+
+---
 
 ### [Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer - El Nuevo Diario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcklMaEVCWlhvbldwUWpkVWVpLVkwQV9rZGYxVjRFcnN3V1VEY3BlMGR2LW1OOXBJdXNVY0N6Zmp2ZXRpMGVEY1ptU0liLWJmMjRsRzd5a0RYdE5nbTBoQlZkMG5hMWZhRFRkbTRWandpNkI1QmxSN18tN0NqRG9qc0FBMElzWXVmQzhJNmRieWRTS2RyWGZqU0pBM21hTFVZMkhRM1E1ZWhDWVhCRDg0?oc=5)
 
