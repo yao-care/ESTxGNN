@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ranibizumab. 9 indicaciones predichas."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Ranibizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ranibizumab?">
-<strong>Ranibizumab</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Ranibizumab</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Ranibizumab con las 
 <p><a href="{{ '/drugs/ranibizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Sandoz amplía su cartera de biosimilares oftálmicos con el lanzamiento de ranibizumab en Europa - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzFhZk9xcHB3Z1p2eWMtX3FGcnNLcmpfaTZnejdBSXQyTnZpdmZlZ3NGdHBKUUtlLWNCU2ZodFBfSGNRVk82VWhMTk9HV3ZZM2N0NklRZmotU18tdXhPOWY3dHhoT2hRYkJhN3NzZjRzZDNtcGhtN0tlT19WOHNPdFJKMnhSYlpSc0xkT2d0ZTV5TEM2bThZN3BYZkFjMlV2TEtuU2dFTktQTXFRblRUaW9nWmdiRVhLWm9RSE5IaVfSAbsBQVVfeXFMT29iUTNSRTlSbUJGX2lBRGVCMTNlMHROLWdUdENKNHN3aEhMN0l6NDZuVFNoQXVvaVJYeU4ydnlvSklJNV9ac2FXVkhxQnRfamxFaVo2U20zbnNfQ09OZnpGOFZjTjdWYXBwR2k0UXAtODY2N0hyNktmQmVrMmFES18xUlVnZW1JTVdyVlBKT1VUdDd0Q2ZjNjlPd0pNRDA5T0NOMzg0MDJxZl9vSDNnb3NDOTZNaVFxSkR1Zw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Ranibizumab</span>
+
+<span class="news-basis">Relación: “ranibizumab” → la noticia menciona este medicamento</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzFhZk9xcHB3Z1p2eWMtX3FGcnNLcmpfaTZnejdBSXQyTnZpdmZlZ3NGdHBKUUtlLWNCU2ZodFBfSGNRVk82VWhMTk9HV3ZZM2N0NklRZmotU18tdXhPOWY3dHhoT2hRYkJhN3NzZjRzZDNtcGhtN0tlT19WOHNPdFJKMnhSYlpSc0xkT2d0ZTV5TEM2bThZN3BYZkFjMlV2TEtuU2dFTktQTXFRblRUaW9nWmdiRVhLWm9RSE5IaVfSAbsBQVVfeXFMT29iUTNSRTlSbUJGX2lBRGVCMTNlMHROLWdUdENKNHN3aEhMN0l6NDZuVFNoQXVvaVJYeU4ydnlvSklJNV9ac2FXVkhxQnRfamxFaVo2U20zbnNfQ09OZnpGOFZjTjdWYXBwR2k0UXAtODY2N0hyNktmQmVrMmFES18xUlVnZW1JTVdyVlBKT1VUdDd0Q2ZjNjlPd0pNRDA5T0NOMzg0MDJxZl9vSDNnb3NDOTZNaVFxSkR1Zw?oc=5)
+
+---
 
 ### [Sandoz amplía su cartera de biosimilares oftálmicos con el lanzamiento de ranibizumab en Europa - IM Farmacias](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTm1KbF8yaV9GZ29XaU14aTQwYUY0QXU3ampVTXJMQmhSSElxS2Fxa1BNVzZ6YkZMZFFYZzFER0dmaWNDVjRJaGdpcnNZRmRWSlcwVXhhU3dtZnl2amhGVmNWUFFuRkRrNldUcmRRLXJ2dENucEdsUnF4N2w0M0plTkhGMWpPYjJrMnpFWDhUa3V3VmV1RHdna2hQaDQ2Y1pVZFdhbUVtXzlIZHV0OEt5Vzc1aWnSAa8BQVVfeXFMUG9iby1YbDM0WDhUVXBUTUNfRVNDclEzOGJXY0JCWVlUVGFpRDRTSWRXSWtmaFJES3l6SFljbjJoNHEtWE5GaDNpY0NPWUtIcEx6aG5SU0lrWFNhcEN1d2tnZDJoaVJJbFdwaXVBaUVCZXlncGhBNjVrZV9SZGVyN2pyTHZkZExEVUs5ZVp4Y2FDUzlLZC1rTEthMld0cWtLcnRybkFuY1VtNlJWVV9zbw?oc=5)
 

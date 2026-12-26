@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre alzheimer (alzheimer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre alzheimer (alzheimer disease). 15 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre alzheimer (alzheimer disease). 20 noticias, 1 medicamentos relacionados."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre alzheimer (alzheimer disease)?">
-<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>15 noticias</strong> y 1 medicamentos relacionados.
+<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>20 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,53 @@ Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (20)
 
-### [Cuba otorga registro definitivo a NeuralCIM, medicamento contra el Alzheimer](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYmgwTHpEQ1dHVlN5RWw5RUpIYnVhR1A3cVFBenFxVVQ4VzY4czl3VGJRTEgzZWEtWDZFVkI5R2Nla015a2EybGZLUFlGVmllaHFfNTVQYjVSN3JSZjZxOGM0ZzF5aUJ6VVVsWDBja2RFNEdDQ0ViMUsyaUNCRFFCeGZOZWRrYlJsUkhHMWhwTlQtLUNrb204RFZ3WlByeXpkc1plOTk4WjBzYjl3NGVONnJ4QmM0MlhDTnc?oc=5)
+### [Cuba aprueba medicamento NeuralCIM para tratar el Alzheimer - Diario Primicia](https://news.google.com/rss/articles/CBMihgFBVV95cUxNSFhKWnMxNkFUeDlicms5SlVJVFhGd0RaQUdjR295QWZFa192MjBadlR3NkRiOTM5MWFLeHRMTDlJSDBubkI3MndRUkV6VVVLQ2d0anprYXJJczBDWHZxMC0yRFppNWRGcU1fWjMzVkhpQm5QMmVEcUF5MDl2X1NPNDd6b29Udw?oc=5)
 
 2026-12-26
 
-Fuente: [sdpnoticias](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYmgwTHpEQ1dHVlN5RWw5RUpIYnVhR1A3cVFBenFxVVQ4VzY4czl3VGJRTEgzZWEtWDZFVkI5R2Nla015a2EybGZLUFlGVmllaHFfNTVQYjVSN3JSZjZxOGM0ZzF5aUJ6VVVsWDBja2RFNEdDQ0ViMUsyaUNCRFFCeGZOZWRrYlJsUkhHMWhwTlQtLUNrb204RFZ3WlByeXpkc1plOTk4WjBzYjl3NGVONnJ4QmM0MlhDTnc?oc=5)
+Fuente: [Diario Primicia](https://news.google.com/rss/articles/CBMihgFBVV95cUxNSFhKWnMxNkFUeDlicms5SlVJVFhGd0RaQUdjR295QWZFa192MjBadlR3NkRiOTM5MWFLeHRMTDlJSDBubkI3MndRUkV6VVVLQ2d0anprYXJJczBDWHZxMC0yRFppNWRGcU1fWjMzVkhpQm5QMmVEcUF5MDl2X1NPNDd6b29Udw?oc=5)
+
+---
+
+### [Sensacional avance en la medicina: Cuba aprobó un medicamento contra el Alzheimer - El Argentino Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzh5RW1hZ2JUV0syOXYyT19FUFRwRi1PS09qOXlxWHZNVVR2S2JKcTh2eThJeXQ0VlVxdTlWR3ZNNlBRV0pWVnJXUjJOQWlDekNPeWVoNk1ZbUd2cXJsV2x1Sm5NSG1zUlVnTURtdVBGMzNlSUEtbGNUbkJsbDJJU1dBMVhoM1Z3Mk4xTjFmZmVuOUtFS2JFVHRxZW1Ed0RHZFZLY2plRDdwQUNxU0tubmg3NGhOanJVelZsSHlTVEhFSFE?oc=5)
+
+2026-12-26
+
+Fuente: [El Argentino Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzh5RW1hZ2JUV0syOXYyT19FUFRwRi1PS09qOXlxWHZNVVR2S2JKcTh2eThJeXQ0VlVxdTlWR3ZNNlBRV0pWVnJXUjJOQWlDekNPeWVoNk1ZbUd2cXJsV2x1Sm5NSG1zUlVnTURtdVBGMzNlSUEtbGNUbkJsbDJJU1dBMVhoM1Z3Mk4xTjFmZmVuOUtFS2JFVHRxZW1Ed0RHZFZLY2plRDdwQUNxU0tubmg3NGhOanJVelZsSHlTVEhFSFE?oc=5)
+
+---
+
+### [Cuba aprueba medicamento contra el Alzheimer en medio de crecientes tensiones con Estados Unidos](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1lLdDA1RWprZlU3VzRaMzRrOU9FaEVsNVZYNzR0NUJXWGpwSUdmcU9PN0NWMm9LQy1OdUd6TVgwY0M4WHNNNzNZQTVyUEpRTElTT3JEMTVLc0UtOEZjaWd0X2p5TUVmamhDT0xGR2dXazlUVDRKaHRrRGVpbDk0cXc0WFlYaTVKdEQtWkR3RG5hT0o1c1dpeFkzY0VXUlpldy1BcGNaTUtVTlBDemxNdDNySk9jWFk1TEZReVlhNjRwdw?oc=5)
+
+2026-12-26
+
+Fuente: [julioastillero.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1lLdDA1RWprZlU3VzRaMzRrOU9FaEVsNVZYNzR0NUJXWGpwSUdmcU9PN0NWMm9LQy1OdUd6TVgwY0M4WHNNNzNZQTVyUEpRTElTT3JEMTVLc0UtOEZjaWd0X2p5TUVmamhDT0xGR2dXazlUVDRKaHRrRGVpbDk0cXc0WFlYaTVKdEQtWkR3RG5hT0o1c1dpeFkzY0VXUlpldy1BcGNaTUtVTlBDemxNdDNySk9jWFk1TEZReVlhNjRwdw?oc=5)
+
+---
+
+### [Cuba obtiene registro definitivo para NeuralCim, medicamento contra el Alzheimer - Por Esto!](https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0ExOUdEZ0R1SnFURnFQa09BSDBoSjJIYWFGVDBOSjYxbHVfWEtqWXF2SFhkeS1EV0E3cDVZSWhvMkt2RFR5VXJzb0M3QjctT1JxRGlOYThKMW4xV2hHTjQtdllEWTBSME94a0R5VlI0bU9PY3B4alpvTDRmS24zX0VEeElHTUI1MmlOTU02cmYwbVRwaXNjUXozUXVmSHRNOWdfZGI2ZHRyU3dQRVJkZ1IyNWRiMTlBMmfSAb8BQVVfeXFMT3h5Y1RySTlYRU1hT0dCSXdoVmdoZTRtSkxwZ0ZISnFnb1BGaFFvZ21WY3QzU2xyb2NSMk80OTMyVk1zVjhuWFdwaVFzX0RPZnBZb3Q4MW14S1EtYjRRV3JjMjZnVGxYMWxoWjZsNWd0bTcxcnNxZ25zdmRkN1VrcmVYbGI1S0xyRWlCMEwteVNPMGxqSC0zYlZldnhvYkpMUnBqV2JHTldIV3RoVXRTcjVHdzlwTWRUQnBUamhKVVE?oc=5)
+
+2026-12-26
+
+Fuente: [Por Esto!](https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0ExOUdEZ0R1SnFURnFQa09BSDBoSjJIYWFGVDBOSjYxbHVfWEtqWXF2SFhkeS1EV0E3cDVZSWhvMkt2RFR5VXJzb0M3QjctT1JxRGlOYThKMW4xV2hHTjQtdllEWTBSME94a0R5VlI0bU9PY3B4alpvTDRmS24zX0VEeElHTUI1MmlOTU02cmYwbVRwaXNjUXozUXVmSHRNOWdfZGI2ZHRyU3dQRVJkZ1IyNWRiMTlBMmfSAb8BQVVfeXFMT3h5Y1RySTlYRU1hT0dCSXdoVmdoZTRtSkxwZ0ZISnFnb1BGaFFvZ21WY3QzU2xyb2NSMk80OTMyVk1zVjhuWFdwaVFzX0RPZnBZb3Q4MW14S1EtYjRRV3JjMjZnVGxYMWxoWjZsNWd0bTcxcnNxZ25zdmRkN1VrcmVYbGI1S0xyRWlCMEwteVNPMGxqSC0zYlZldnhvYkpMUnBqV2JHTldIV3RoVXRTcjVHdzlwTWRUQnBUamhKVVE?oc=5) · [sdpnoticias](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYmgwTHpEQ1dHVlN5RWw5RUpIYnVhR1A3cVFBenFxVVQ4VzY4czl3VGJRTEgzZWEtWDZFVkI5R2Nla015a2EybGZLUFlGVmllaHFfNTVQYjVSN3JSZjZxOGM0ZzF5aUJ6VVVsWDBja2RFNEdDQ0ViMUsyaUNCRFFCeGZOZWRrYlJsUkhHMWhwTlQtLUNrb204RFZ3WlByeXpkc1plOTk4WjBzYjl3NGVONnJ4QmM0MlhDTnc?oc=5)
+
+---
+
+### [NeuralCIM, el medicamento cubano contra el Alzheimer, obtuvo su registro sanitario - Segunda cita](https://news.google.com/rss/articles/CBMijAFBVV95cUxONlNuU2c5d1BNNnJBWmFHQkhNRjgxdHBwS1dlLVl4NEFLRVo4bFZjZ3pGdkhTWkRjUllBYjhEX2x5eTA0dDh6WmtsOUZvYnRhMHF2NXZtSmVaOS1qUkxlYTBMMkVPWkR3ZDJOU1hQZXZBS0tDbjdtSWRsUkNGQjFDS01IRzFBMFM1QTZVNg?oc=5)
+
+2026-12-26
+
+Fuente: [Segunda cita](https://news.google.com/rss/articles/CBMijAFBVV95cUxONlNuU2c5d1BNNnJBWmFHQkhNRjgxdHBwS1dlLVl4NEFLRVo4bFZjZ3pGdkhTWkRjUllBYjhEX2x5eTA0dDh6WmtsOUZvYnRhMHF2NXZtSmVaOS1qUkxlYTBMMkVPWkR3ZDJOU1hQZXZBS0tDbjdtSWRsUkNGQjFDS01IRzFBMFM1QTZVNg?oc=5)
+
+---
+
+### [Cuba aprueba NeuralCIM, su medicamento contra el Alzheimer - Diario Socialista](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbGtycFJ6MlhUZkRJVXpoNm13SjdLTC0ya21sU1JOdWFlZUsxanV5SE9aSlpNWWxFazZ2ZWpWTFI1YmxsVDRQWHdfNlpmVVFLTm9SYnJKUlFYZWx2bXBSVTBoQ3hoaGVQQ25ORlBzZEptbUNDeXotQ1RDWENaRzc3enhCbFR5UWpoSFRVcEtMNkRJTGE1elhtbUpyQUZCOEE?oc=5)
+
+2026-12-26
+
+Fuente: [Diario Socialista](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbGtycFJ6MlhUZkRJVXpoNm13SjdLTC0ya21sU1JOdWFlZUsxanV5SE9aSlpNWWxFazZ2ZWpWTFI1YmxsVDRQWHdfNlpmVVFLTm9SYnJKUlFYZWx2bXBSVTBoQ3hoaGVQQ25ORlBzZEptbUNDeXotQ1RDWENaRzc3enhCbFR5UWpoSFRVcEtMNkRJTGE1elhtbUpyQUZCOEE?oc=5)
 
 ---
 
