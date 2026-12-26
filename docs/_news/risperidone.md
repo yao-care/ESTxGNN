@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Risperidone. 4 indicaciones predichas."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Risperidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Risperidone?">
-<strong>Risperidone</strong> tiene actualmente <strong>18 noticias</strong> y 4 indicaciones predichas.
+<strong>Risperidone</strong> tiene actualmente <strong>21 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina las indicaciones predichas por IA para Risperidone con las 
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (21)
 
 ### [Una terapia de ARNm reduce la hiperactividad inducida en ratones en un estudio sobre esquizofrenia](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vQ3pCQTNjOTF5UHMteEtaaVMwVVdLMm93Y01ZQkttWVhuTGlxcXpnUkJMOFlUQ1Rfdk5XZXQ1ZTFnQnNXMVBJUXcxVWRQd0RWREwwVjBIMUR5Z2c5SEhLamNISQ?oc=5)
 
@@ -45,6 +45,36 @@ Esta página combina las indicaciones predichas por IA para Risperidone con las 
 <span class="news-basis">Relación: “esquizofrenia” → indicación original</span>
 
 Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vQ3pCQTNjOTF5UHMteEtaaVMwVVdLMm93Y01ZQkttWVhuTGlxcXpnUkJMOFlUQ1Rfdk5XZXQ1ZTFnQnNXMVBJUXcxVWRQd0RWREwwVjBIMUR5Z2c5SEhLamNISQ?oc=5)
+
+---
+
+### [Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">esquizofrenia</span> <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación original; “trastorno bipolar” → indicación original</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
+
+---
+
+### [Sentencias de pacientes con trastorno bipolar alertan del infradiagnóstico y la discontinuidad asistencial](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmpESDZCSzhUOHBrdm52cmRNdWF2M1BNd1p3Z05HaEVqZjlNc3g2ckw4U1lEOUZKUjlPa0RkZzY0Tkozdzh2dnRkQnE3QVNFQWs2YXRaenVIZXpnQ0kwRmUzSHlxV291WGwwZjZyaXczNHRVb2x6cnlLYkkxMERSRlpBb3J3MjJ0cnRzSWM2TXFzYlNfM29VbF9ESkRiV3UwZXI0Y0ZyRzBXLTAtZlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación original</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmpESDZCSzhUOHBrdm52cmRNdWF2M1BNd1p3Z05HaEVqZjlNc3g2ckw4U1lEOUZKUjlPa0RkZzY0Tkozdzh2dnRkQnE3QVNFQWs2YXRaenVIZXpnQ0kwRmUzSHlxV291WGwwZjZyaXczNHRVb2x6cnlLYkkxMERSRlpBb3J3MjJ0cnRzSWM2TXFzYlNfM29VbF9ESkRiV3UwZXI0Y0ZyRzBXLTAtZlE?oc=5)
+
+---
+
+### [Ari Telch ha rechazado que los problemas con sus vecinos estén relacionados con el trastorno bipolar que padece.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2Zia29rMFNLNjUyV3NaNm9mRjlWbklvaFhxdm9WaDJuZm5STTN3UmNXVUNsNlJkbGZ3X05XenZHNmlJbVdmbkRzMjM0ekFhLVNYaG5CUFBmYUdfbzNYZFNBMXljREFrRzJlaHZkbjd1cmM0WmMxa2tCcEV6V2NpbHl2Q1FISUpPMEhOTVBLanpTbmFwQloySTA3Y191ZE1ET1czRQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación original</span>
+
+Fuente: [anamariacanseco.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2Zia29rMFNLNjUyV3NaNm9mRjlWbklvaFhxdm9WaDJuZm5STTN3UmNXVUNsNlJkbGZ3X05XenZHNmlJbVdmbkRzMjM0ekFhLVNYaG5CUFBmYUdfbzNYZFNBMXljREFrRzJlaHZkbjd1cmM0WmMxa2tCcEV6V2NpbHl2Q1FISUpPMEhOTVBLanpTbmFwQloySTA3Y191ZE1ET1czRQ?oc=5)
 
 ---
 

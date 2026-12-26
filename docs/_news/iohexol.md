@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Iohexol. 2 indicaciones predichas."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Iohexol
@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Iohexol con las últ
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Una joven con ansiedad social explica cómo aguanta las comidas de Navidad: "La gente no se fija en ti tanto como crees" - El HuffPost](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRjhHYllCWEtLeFhXMXMyMllOTGNTV3l5XzdMb1B2LUNKZlB5OUdrN3ROWTZ3RnpSV1lrdGozamkwN2laeFlhX1VhekZkRjlTdlk5LTB0bzA0VGtXdVpmdmNmM3JmX3k1bjJHbldRNUFIYnlKbVZza1JHcnRZaXhnbVNrUG5XQl92QXFLMUlsVUI1S0xVV3psc05iaVBvaGo1Rk8tY2RRNV9KLUdYNGkwWVd5dFdGdDA3RFlURlNEMFpsZ3A4RUZkYnRBVnFxSHZMYUF4QzFsUWVMdzDSAe8BQVVfeXFMUDY3emxiYTg5MXREWkt5Qm8ycl9kRlNuMWlidC1vMXNaRTA4S2prRXpLb09MOEJ2UUk2UjhHUFBHQnFCNW1kNVVzaGxhYTMtemVOYkFHQkx3VTROcWg1MFJXUTBwSjVqVGdhV3BUcmdwYTcydUc0VVBRTlpQb1FySVBrSk01cVdEa0JpNkRXc2pMZ1czV1JYN3c5Y2ZWbktLT3FhVk9oaTJBaW8zTV8wczktWTQxVVN4NDZYU0xBdkw4UjRVdFVpZnk4bFpVc3ptWjRNY1pwanNiM1VQa19mM1dfTjZiSl83UVQzWVgwR2M?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El HuffPost](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRjhHYllCWEtLeFhXMXMyMllOTGNTV3l5XzdMb1B2LUNKZlB5OUdrN3ROWTZ3RnpSV1lrdGozamkwN2laeFlhX1VhekZkRjlTdlk5LTB0bzA0VGtXdVpmdmNmM3JmX3k1bjJHbldRNUFIYnlKbVZza1JHcnRZaXhnbVNrUG5XQl92QXFLMUlsVUI1S0xVV3psc05iaVBvaGo1Rk8tY2RRNV9KLUdYNGkwWVd5dFdGdDA3RFlURlNEMFpsZ3A4RUZkYnRBVnFxSHZMYUF4QzFsUWVMdzDSAe8BQVVfeXFMUDY3emxiYTg5MXREWkt5Qm8ycl9kRlNuMWlidC1vMXNaRTA4S2prRXpLb09MOEJ2UUk2UjhHUFBHQnFCNW1kNVVzaGxhYTMtemVOYkFHQkx3VTROcWg1MFJXUTBwSjVqVGdhV3BUcmdwYTcydUc0VVBRTlpQb1FySVBrSk01cVdEa0JpNkRXc2pMZ1czV1JYN3c5Y2ZWbktLT3FhVk9oaTJBaW8zTV8wczktWTQxVVN4NDZYU0xBdkw4UjRVdFVpZnk4bFpVc3ptWjRNY1pwanNiM1VQa19mM1dfTjZiSl83UVQzWVgwR2M?oc=5)
+
+---
 
 ### [Ansiedad y adicción: el receptor cerebral que se investiga](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5)
 
@@ -93,6 +103,16 @@ Fuente: [https://www.infocop.es/](https://news.google.com/rss/articles/CBMisgFBV
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [www.caib.es](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ3Z5UHVocHA1RnJNdFg4Sk5HbnVWWWxUUVZVdkNsbTRMZlA2RWIxQU55aXoxWWhyeWNnb2ZkNmlQN3VkMGxLUW5BY2owalAzd3RLeHZJRENqZWp4MTRpcXNNWmpiNEc3NDJubmJhQmdrREk2bjUyUW4yaDVMU3hhbnNiOVhRZXk3eWlsa05HSnJLU3VhLWZGOUN5VWRmUm9EamVSZUZyU0NvLWJ4ZUZGeEJBUlVPV0sydjR6Vmk2VkY4WFRGQU90MlgtUm14QXFQSl9PeDFycWJzT3Bs?oc=5)
+
+---
+
+### [Ansiedad y depresión pueden llevar a comportamientos que atenten contra la vida](https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEotSFFoNmM0LW5SZ3BlNGpudFUxdDlkYm0zcTc0RVd1T2psYnFOTlgyRUEtQXJEMW81MVpFYlFSR3MzNlE5UlN3c2pNQzRNNzJEX2ZLZURLNk1EVHdSU2REN0JrQkRYNEJmZThQb1hwcVpvamhVcVZDS1lfdVBzSmhOLVZXM0p3X19SbW9kcjdGUlh5eXNhRnJ0RWRDVHZydlFpeW9ZYmF4RU5ONURKWVh1emZVdktCb1h4QUhWeWd3QWloQXBaNFJQT25pbTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEotSFFoNmM0LW5SZ3BlNGpudFUxdDlkYm0zcTc0RVd1T2psYnFOTlgyRUEtQXJEMW81MVpFYlFSR3MzNlE5UlN3c2pNQzRNNzJEX2ZLZURLNk1EVHdSU2REN0JrQkRYNEJmZThQb1hwcVpvamhVcVZDS1lfdVBzSmhOLVZXM0p3X19SbW9kcjdGUlh5eXNhRnJ0RWRDVHZydlFpeW9ZYmF4RU5ONURKWVh1emZVdktCb1h4QUhWeWd3QWloQXBaNFJQT25pbTg?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95c
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Deia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMNIBpwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMA?oc=5)
-
----
-
-### [Casi uno de cada cuatro jóvenes en Estados Unidos ya tiene un diagnóstico de ansiedad, reveló estudio - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGhVQTZHUm1ZczU1bjBXOUpIVTBTQlh1emRtck9faW9iY01FRUo5TGctbm5nbnEzaWh5TF9POHd2ZkVNUTlFVXloWkNiVC14bkNpTTE4dHJmTzd3VzBzMmc5cVVreVBRcWdVb0FGeUlNX2UzZ1duSGhGeExFaVBIYVkxanNEcFpqTFhpMFkwbHp2eEwyWHRQOFZRSl9DMUdFZkZJNEQ5eDFpZzJINk5pbQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGhVQTZHUm1ZczU1bjBXOUpIVTBTQlh1emRtck9faW9iY01FRUo5TGctbm5nbnEzaWh5TF9POHd2ZkVNUTlFVXloWkNiVC14bkNpTTE4dHJmTzd3VzBzMmc5cVVreVBRcWdVb0FGeUlNX2UzZ1duSGhGeExFaVBIYVkxanNEcFpqTFhpMFkwbHp2eEwyWHRQOFZRSl9DMUdFZkZJNEQ5eDFpZzJINk5pbQ?oc=5)
-
----
-
-### [Casi 1 de cada 4 jóvenes estadounidenses ha sido diagnosticado de ansiedad](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXFDYmRvc3ZfQW5IUkdJazhRS2l0UDQ1YkpIV0swd3NhS1ItX1d3RERmVnBIczF6OGFEQXF4TG9VSFBNTE4yZzFhNmJFMDNkUmRrckM5RVZiZnBBX2NhUjIyOFFoTzNiNUt6aHdFSDJCQUtKaE54RU9mZjJTLVhOSlkxdGtPYW16cFZlaGRKNXFEUzFKSURJcU5iYVFQN1ZNRVpuUENyRnAyM244Uld4anFlRHdiMWPSAdIBQVVfeXFMUFV6U0loeUFqekZjYzhwQjg2TUVVRmtZSDMwRDRoc0VSdG93UExkd09tNFYySmw5OUxzY0k0X3dJd05pRmR1bThhYTZ1SXYtVThoRXBzRWI4SVM2QXNiSTJmdGZ0bnNuZU9WRzVYT1VpN2JtUTZGRjVjdEQ1VTUtbEhlZDVNOVpyTmtkMWpGNmZfWUdSRWRPVURzWlVNdTNBY0xCbzJocHNuZVgtZ25sOVZJVVIyM2x3d3ZkSmVaUUIwZ1ZQOVNpa01zMDJWemhvYVR3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXFDYmRvc3ZfQW5IUkdJazhRS2l0UDQ1YkpIV0swd3NhS1ItX1d3RERmVnBIczF6OGFEQXF4TG9VSFBNTE4yZzFhNmJFMDNkUmRrckM5RVZiZnBBX2NhUjIyOFFoTzNiNUt6aHdFSDJCQUtKaE54RU9mZjJTLVhOSlkxdGtPYW16cFZlaGRKNXFEUzFKSURJcU5iYVFQN1ZNRVpuUENyRnAyM244Uld4anFlRHdiMWPSAdIBQVVfeXFMUFV6U0loeUFqekZjYzhwQjg2TUVVRmtZSDMwRDRoc0VSdG93UExkd09tNFYySmw5OUxzY0k0X3dJd05pRmR1bThhYTZ1SXYtVThoRXBzRWI4SVM2QXNiSTJmdGZ0bnNuZU9WRzVYT1VpN2JtUTZGRjVjdEQ1VTUtbEhlZDVNOVpyTmtkMWpGNmZfWUdSRWRPVURzWlVNdTNBY0xCbzJocHNuZVgtZ25sOVZJVVIyM2x3d3ZkSmVaUUIwZ1ZQOVNpa01zMDJWemhvYVR3?oc=5)
 
 ---
 

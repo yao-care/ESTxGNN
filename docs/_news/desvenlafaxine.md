@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>30 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>32 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (32)
 
 ### [Pulsos magnéticos contra la depresión resistente a medicamentos](https://news.google.com/rss/articles/CBMingFBVV95cUxQRFd3REF0ZnBfcHVQSDVjYTU2bjhJU3h4TGxFY1VQRUlCSldrRDJxRlRfNHRJUjVfX2UxN18yUHpsSmFDYmVWdXlzXzRhMkQzOVR4dk9DaXY1MmNKRndnOTdOclVLcWNGeUs0bGVGMWRTZnN1UFVqZExNYlFOZ0VuekVzeWVTcGt6eHhJZTNsR3ZhTXBoM2oxLXlzOG0xQdIBngFBVV95cUxOdmJhdW9zdDlSOEdnN3pYMEF3TEJ1SkhfSlJNWVktd0JnT191aEQ4dTMzOTFycWpOUE1selVQZXlfMHNfVFdWUXM1UktRdXV4d25WU0g5R0VIQnlLRHFOUnp6VV9SQVZYZzBoWHB5NlJhdmpjWTh5SXVnWWRyd05IY19UVHZhVXVkQXNwLWlTb3lzSVljTHBVWlpfQnVFQQ?oc=5)
 
@@ -112,6 +112,16 @@ Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUF
 
 ---
 
+### [Ansiedad y depresión pueden llevar a comportamientos que atenten contra la vida](https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEotSFFoNmM0LW5SZ3BlNGpudFUxdDlkYm0zcTc0RVd1T2psYnFOTlgyRUEtQXJEMW81MVpFYlFSR3MzNlE5UlN3c2pNQzRNNzJEX2ZLZURLNk1EVHdSU2REN0JrQkRYNEJmZThQb1hwcVpvamhVcVZDS1lfdVBzSmhOLVZXM0p3X19SbW9kcjdGUlh5eXNhRnJ0RWRDVHZydlFpeW9ZYmF4RU5ONURKWVh1emZVdktCb1h4QUhWeWd3QWloQXBaNFJQT25pbTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEotSFFoNmM0LW5SZ3BlNGpudFUxdDlkYm0zcTc0RVd1T2psYnFOTlgyRUEtQXJEMW81MVpFYlFSR3MzNlE5UlN3c2pNQzRNNzJEX2ZLZURLNk1EVHdSU2REN0JrQkRYNEJmZThQb1hwcVpvamhVcVZDS1lfdVBzSmhOLVZXM0p3X19SbW9kcjdGUlh5eXNhRnJ0RWRDVHZydlFpeW9ZYmF4RU5ONURKWVh1emZVdktCb1h4QUhWeWd3QWloQXBaNFJQT25pbTg?oc=5)
+
+---
+
 ### [El apoyo familiar, el mejor escudo frente a la ansiedad y la depresión de los adolescentes trans y no binarios - Radio Latina 107.1](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObF9IV3BsakdSaUt0bUFFYWkydl9tOUJjV0EwVTNXeVJmTkVYTFBpVzZkU2o2NXpXd1BOTy1xWnBwMHNpQ1BUWVRYX0tZbXE1czNIdEdDMzk3REdVSV9RLWxuN3IyLTZPbHBEM3Y5am5XcFlSdTR1bTkyWjNRSDdsWExVclQ2RTVHaEFNY0lVY1JIRU5mWjk1WFR6NlRLdmtJaE5HaXNPakZLSHpKWnRDZGlOODRQM0p5UTNyX2huLXBhOGd4empzUw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">ansiedad</span>
@@ -119,6 +129,16 @@ Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUF
 <span class="news-basis">Relación: “depresión” → indicación original</span>
 
 Fuente: [Radio Latina 107.1](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObF9IV3BsakdSaUt0bUFFYWkydl9tOUJjV0EwVTNXeVJmTkVYTFBpVzZkU2o2NXpXd1BOTy1xWnBwMHNpQ1BUWVRYX0tZbXE1czNIdEdDMzk3REdVSV9RLWxuN3IyLTZPbHBEM3Y5am5XcFlSdTR1bTkyWjNRSDdsWExVclQ2RTVHaEFNY0lVY1JIRU5mWjk1WFR6NlRLdmtJaE5HaXNPakZLSHpKWnRDZGlOODRQM0p5UTNyX2huLXBhOGd4empzUw?oc=5)
+
+---
+
+### [¿Existe la depresión blanca? La verdad sobre la tristeza en Navidad y cómo afrontarla - Desde la Fe](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUViQ00zU0NuWEpzbWRMYk5jbFc1TGhxdXpQUkRSczJlRWYtUXl5NFk4OGktaGpRU2RndzF3d2ZLNEJ4Z3JLcnZtMC12NHM4YjZJMnAwWDRRc0JwYmU4N0Rxc0s3WURwR2xiejBhQVF5OXB1aUVCMXlCd0lJaHBoOVJJaUVuTXRfOWpCNTdBQm1wcjBhSUdKbExaSGhVZ3lwWFNRWllPMjQzc2hoMUd5VDN3NU1QcEhpY3pJQzVhSm5vNTQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [Desde la Fe](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUViQ00zU0NuWEpzbWRMYk5jbFc1TGhxdXpQUkRSczJlRWYtUXl5NFk4OGktaGpRU2RndzF3d2ZLNEJ4Z3JLcnZtMC12NHM4YjZJMnAwWDRRc0JwYmU4N0Rxc0s3WURwR2xiejBhQVF5OXB1aUVCMXlCd0lJaHBoOVJJaUVuTXRfOWpCNTdBQm1wcjBhSUdKbExaSGhVZ3lwWFNRWllPMjQzc2hoMUd5VDN3NU1QcEhpY3pJQzVhSm5vNTQ?oc=5)
 
 ---
 
