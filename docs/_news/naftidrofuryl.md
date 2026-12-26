@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Naftidrofuryl. 1 indicaciones predichas."
 permalink: /news/naftidrofuryl/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Naftidrofuryl
@@ -34,6 +34,16 @@ Esta página combina las indicaciones predichas por IA para Naftidrofuryl con la
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Se advierte de un mayor riesgo de accidente cerebrovascular, infarto y insuficiencia respiratoria durante los días de frío intenso.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+2026-12-26 <span class="news-indication-tag">accidente cerebrovascular</span> <span class="news-indication-tag">insuficiencia respiratoria</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+---
 
 ### [Cómo reconocer un ictus en plena comida de Navidad - Diario Sanitario](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nMkdfX3pwUmdsX0tWcTdSbHZZenhpSDFzRk9MdTlwYkZZVWxKV1F1Y1B4M3A3b0Juc2Ezcm1SWWVpNWhEMHhIWmdWLV9sTjBHTEh6MDNTN0p4dF9lYnc?oc=5)
 
@@ -522,16 +532,6 @@ Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMiygFBVV9
 <span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
 
 Fuente: [Las Provincias](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGZrQjZ1Tmt4QlZya0dYRWItQklaMXdTU3lUc2RpNjZ6TWt3MmdQT0hBdE8wdncwT2xHdWpURVhKZWluZHgwRFo0MDNFZFZieHZHTkVEOVlFTllWQ0t1TDJ0ODVzVGNWT2Z6cW4yMlozNEkyTnJKRGZGWTZGeHViMWlrTGVycVdTbjNMMUI3djhoYW80bVhaOTRyaHNmRjFiR0x5bm9wcGFSVl9mT1NHeF9MRnBBLUXSAbwBQVVfeXFMTlVidy03VjBva0V3S1F4MUQzZXpSS2VVc3RKRkhhWDZCd2VQU3JEYlJnVmZUOXNDX055RFdxQkpVcWhHalJ2X1lId0J6NVZRcWlsRVlBa0V0QzllZzJlSFhzTGR6WGdydHFWejAydEpXZXBQalZBLTJ2YS1WQUdralA3a01ydGtibjVWY1J2VmFnV25KTWNPZWFlRmlzUHdBbC15eUk1QVdLTjdJa1hXWmVHMHJ0WEpZTW4yeW8?oc=5)
-
----
-
-### [La visión, la gran olvidada tras un ictus: "Tiene que ocupar un lugar central en la rehabilitación" - Diario de Navarra](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUzc5bTJLVGd4dnRkaTJLZnNoX0t5aEYyQ0tKQS14MWxrSUZOOXdjMUl5VTBVVHlzM2ZUSHhFeHlGRS0ydEdVTGdORHZZVTl2UFgzRTZaQlRVR3RxNU5xTHhELWNRbmlta1pjMnRfdDF0eGdoSFdQUXBRQW9sOWU4TEpoLUZ3MmRUZ2N0eWFDM25vNHA5eGdBaUt0d0Z4Y2FCa3RDalFoXzU1SjlDOXkzOWJtWGdNbVNUYTNocGE4S25sbVNnQVVYS2dOZ3BZMHpVZmc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
-
-Fuente: [Diario de Navarra](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUzc5bTJLVGd4dnRkaTJLZnNoX0t5aEYyQ0tKQS14MWxrSUZOOXdjMUl5VTBVVHlzM2ZUSHhFeHlGRS0ydEdVTGdORHZZVTl2UFgzRTZaQlRVR3RxNU5xTHhELWNRbmlta1pjMnRfdDF0eGdoSFdQUXBRQW9sOWU4TEpoLUZ3MmRUZ2N0eWFDM25vNHA5eGdBaUt0d0Z4Y2FCa3RDalFoXzU1SjlDOXkzOWJtWGdNbVNUYTNocGE4S25sbVNnQVVYS2dOZ3BZMHpVZmc?oc=5)
 
 ---
 

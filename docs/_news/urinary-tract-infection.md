@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre infecciones urinarias (urinary tract infection)"
+title: "Noticias sobre infección urinaria (urinary tract infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre infecciones urinarias (urinary tract infection). 25 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre infección urinaria (urinary tract infection). 26 noticias, 4 medicamentos relacionados."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# Noticias sobre infecciones urinarias (urinary tract infection)
+# Noticias sobre infección urinaria (urinary tract infection)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre infecciones urinarias (urinary tract infection)?">
-<strong>infecciones urinarias (urinary tract infection)</strong> tiene actualmente <strong>25 noticias</strong> y 4 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre infección urinaria (urinary tract infection)?">
+<strong>infección urinaria (urinary tract infection)</strong> tiene actualmente <strong>26 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «infecciones urinarias» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «infección urinaria» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «infecciones urinarias
 </ul>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
+
+### [¿Una infección urinaria puede provocar confusión mental? La señal que muchos ignoran en adultos mayores](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWRVWnJYY1ppWUJHc1pHWEFnck9Tb0xNd2xfSmxsV1JNVFhQYXhlWGQxX3hXLVNYNEJNZWNIUWdyOHZWbUx2YXNTc2xxVHZ2NmI4Qm10ME4zcEdsR1V3WE1LNks4ZE1laDV6UHdsbmQ1QzFuQ2c2NjNCOC1RNWkxaEgzNTQ1dFJSQVRQWFVTNi1JVU9uYXU4aHlYRllvV1dOc1BCSFBLcUNFMWVvR0NrWUJBMVZMUDlSdkhHblBGREc1c1dUWmp5a3VndVF3blpi?oc=5)
+
+2026-12-26
+
+Fuente: [G5noticias](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWRVWnJYY1ppWUJHc1pHWEFnck9Tb0xNd2xfSmxsV1JNVFhQYXhlWGQxX3hXLVNYNEJNZWNIUWdyOHZWbUx2YXNTc2xxVHZ2NmI4Qm10ME4zcEdsR1V3WE1LNks4ZE1laDV6UHdsbmQ1QzFuQ2c2NjNCOC1RNWkxaEgzNTQ1dFJSQVRQWFVTNi1JVU9uYXU4aHlYRllvV1dOc1BCSFBLcUNFMWVvR0NrWUJBMVZMUDlSdkhHblBGREc1c1dUWmp5a3VndVF3blpi?oc=5)
+
+---
 
 ### [Hidalgo registra más de 74 mil casos de infecciones urinarias en 2026; mujeres, las más afectadas - El Sol de México](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSWtGTW9DbmI4ZVlBU1dGQmFhYkRZLVQ0MWZFNFJCVkxPLTlYd2ZsOVNKMkFoWHlfTFhRSXFRUmthNHYwd0tVeEVkSVdTRExwekVma05wZDJXTk5Za1pMSlJwR3VFNlNfRjJzRndMZ3FOc0ZzV2RSNllnUHNTX1RrM2EyVGM4UF8xRk5Yd1hwSlpCMVQzV3JTaVpvUW1JQmR2MnFsdGRmbEhISjFXZ1FtLVZraWwtMUIwTTdTN0hfNUJ1RHJ6MkhPcmRHZ0NxRTJfSkI2REEtZTNnbGtySjBEQXk5RmlkOHBFeEx2WXp3dGdfSVk2QTdGdVdlVEM?oc=5)
 

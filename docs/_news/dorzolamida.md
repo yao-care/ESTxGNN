@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dorzolamida. 7 indicaciones predichas."
 permalink: /news/dorzolamida/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Dorzolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamida?">
-<strong>Dorzolamida</strong> tiene actualmente <strong>34 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamida</strong> tiene actualmente <strong>35 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Dorzolamida con las 
 <p><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (34)
+## Noticias relacionadas (35)
+
+### [Se advierte de un mayor riesgo de accidente cerebrovascular, infarto y insuficiencia respiratoria durante los días de frío intenso.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+2026-12-26 <span class="news-indication-tag">accidente cerebrovascular</span> <span class="news-indication-tag">insuficiencia respiratoria</span>
+
+<span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+---
 
 ### [Aumentan los brotes de gripe estacional, con riesgo de contagio durante las fiestas del Tet: Se recomienda tomar medidas preventivas para evitar la neumonía y la insuficiencia respiratoria.](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEVtNUZHZE8yVnQ0TW9fUV90R0tPajhlXzV1OHJBV2c1cnBUcFdsYlo2UzVrdExLaXZDcGdzVXJSWnliWHhvbFJmNmxDTlNrTGRmekRkekt1SndGNGUxQU93S2txbkdiZnQ0RVhlOWdaLWstb0RCRHpZWDNaMVIyb0VzaGtrZ0Fxa0x6X1pCWHZOVzUxc0tRb2s2NW1hNTJvdkk4RUlJT1c3dVRRRm1MWW9fZEQ1UjlvaWI1V3ZJUQ?oc=5)
 

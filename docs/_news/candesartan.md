@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Candesartan. 9 indicaciones predichas."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Candesartan
@@ -35,13 +35,33 @@ Esta página combina las indicaciones predichas por IA para Candesartan con las 
 <li>Atrofodermia vermiculada (atrophoderma vermiculata)</li>
 <li>ulerythema ophryogenesis</li>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 calvicie</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5)
+
+---
+
+### [Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón - La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+---
 
 ### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
 
@@ -60,6 +80,16 @@ Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallH
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0JmN2M0V0F1NFVQQWRuQ1plRlBsem5lNUM2NEV0ZkFpNkRfRlZzeVBPRzBmV21BZng2bXprWmF3NERZcmJMRUxnRXdaTjc3dDByRGVtbHJ3aTVoSGFwRW9aeXYwM2xka3dFM0VSanlESExMbmN1WXpmcklwUlFEUFhHMVVqRWE2YnQxeEtKWG5PMm5sYnIw?oc=5)
+
+---
+
+### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZm1aTm5NM1pzNk5FQWZLVVotYXNjMVF4VWsybzFOM2dITzg3RTBZYW5RZ0JNRWxpcGZjQTcxYndXR3JhaWlCMGdERXdFLWVfeFJWM3loSlhaN0xuVERYNlVNelUyRGJ4Y2ZIWThmT3Z6a3BjM25uMmk1S0RCbUoybzBFcVU4WmZ3MGswR2oxTDY0QktzSTk0dEtoZklwbkgxLTdqaWU0MjN1U1k?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZm1aTm5NM1pzNk5FQWZLVVotYXNjMVF4VWsybzFOM2dITzg3RTBZYW5RZ0JNRWxpcGZjQTcxYndXR3JhaWlCMGdERXdFLWVfeFJWM3loSlhaN0xuVERYNlVNelUyRGJ4Y2ZIWThmT3Z6a3BjM25uMmk1S0RCbUoybzBFcVU4WmZ3MGswR2oxTDY0QktzSTk0dEtoZklwbkgxLTdqaWU0MjN1U1k?oc=5)
 
 ---
 
@@ -110,6 +140,16 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXBGRG
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT25qOUJXbm0zdVBWLUV1d3ZHV0VYRWZoRkx3Q2V2MEEzdnpDbGxhQXZsdlNxSklyRER3QUI0YWZ5YVgyMFJNaTdtLVloWkYta28wdU43MUZzYXNzR2xFQ3V4ckVGMlZ1RmZ1ZFBCWUhuS1Y2QVlEQW5IR1BseVhWTmpmNnUxUUw0ZUFDQlNKbXBqdGZ4bTVqazJkWmJCYjZSMEFnWHA0WGQtdG8?oc=5)
+
+---
+
+### [Hipertensión resistente: qué dicen los documentos españoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEp0eGpIT2wzNFBuVVZPZnhNZTBXM3hqakhFN0kwWS1nZjhQNkZMeVY3d0Q0ZG95NlVNVXVEdHRDOG93MWw4Y3JhSU95NUwxaXJuRDB6VkQ3SVFNVHBvdmJTUUJPZWpVR0cyN29fMHFFc2tjTllDcTNEeGFLWUVqZzJkeVoyek5BNWxZb1lpa3BQVGFFYTFMRXduQnozRjVwa3B0VkxFTDJQaG8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEp0eGpIT2wzNFBuVVZPZnhNZTBXM3hqakhFN0kwWS1nZjhQNkZMeVY3d0Q0ZG95NlVNVXVEdHRDOG93MWw4Y3JhSU95NUwxaXJuRDB6VkQ3SVFNVHBvdmJTUUJPZWpVR0cyN29fMHFFc2tjTllDcTNEeGFLWUVqZzJkeVoyek5BNWxZb1lpa3BQVGFFYTFMRXduQnozRjVwa3B0VkxFTDJQaG8?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
 
 Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
-
----
-
-### [Qué factores se vinculan con una recaída de alopecia, según dermatólogos](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
-
----
-
-### [Veradermics, la biotech de la calvicie, vale US$5.300M - El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
-
----
-
-### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
-
-2026-12-15 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
-
----
-
-### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
 
 ---
 

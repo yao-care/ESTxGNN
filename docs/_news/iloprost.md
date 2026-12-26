@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Iloprost. 4 indicaciones predichas."
 permalink: /news/iloprost/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Iloprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Iloprost?">
-<strong>Iloprost</strong> tiene actualmente <strong>36 noticias</strong> y 4 indicaciones predichas.
+<strong>Iloprost</strong> tiene actualmente <strong>40 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Esta página combina las indicaciones predichas por IA para Iloprost con las úl
 <p><a href="{{ '/drugs/iloprost/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (40)
+
+### [Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5)
+
+---
+
+### [Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón - La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+---
 
 ### [La hipertensión que no se controla: encuesta a la comunidad](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0JmN2M0V0F1NFVQQWRuQ1plRlBsem5lNUM2NEV0ZkFpNkRfRlZzeVBPRzBmV21BZng2bXprWmF3NERZcmJMRUxnRXdaTjc3dDByRGVtbHJ3aTVoSGFwRW9aeXYwM2xka3dFM0VSanlESExMbmN1WXpmcklwUlFEUFhHMVVqRWE2YnQxeEtKWG5PMm5sYnIw?oc=5)
 
@@ -45,6 +65,16 @@ Esta página combina las indicaciones predichas por IA para Iloprost con las úl
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0JmN2M0V0F1NFVQQWRuQ1plRlBsem5lNUM2NEV0ZkFpNkRfRlZzeVBPRzBmV21BZng2bXprWmF3NERZcmJMRUxnRXdaTjc3dDByRGVtbHJ3aTVoSGFwRW9aeXYwM2xka3dFM0VSanlESExMbmN1WXpmcklwUlFEUFhHMVVqRWE2YnQxeEtKWG5PMm5sYnIw?oc=5)
+
+---
+
+### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZm1aTm5NM1pzNk5FQWZLVVotYXNjMVF4VWsybzFOM2dITzg3RTBZYW5RZ0JNRWxpcGZjQTcxYndXR3JhaWlCMGdERXdFLWVfeFJWM3loSlhaN0xuVERYNlVNelUyRGJ4Y2ZIWThmT3Z6a3BjM25uMmk1S0RCbUoybzBFcVU4WmZ3MGswR2oxTDY0QktzSTk0dEtoZklwbkgxLTdqaWU0MjN1U1k?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZm1aTm5NM1pzNk5FQWZLVVotYXNjMVF4VWsybzFOM2dITzg3RTBZYW5RZ0JNRWxpcGZjQTcxYndXR3JhaWlCMGdERXdFLWVfeFJWM3loSlhaN0xuVERYNlVNelUyRGJ4Y2ZIWThmT3Z6a3BjM25uMmk1S0RCbUoybzBFcVU4WmZ3MGswR2oxTDY0QktzSTk0dEtoZklwbkgxLTdqaWU0MjN1U1k?oc=5)
 
 ---
 
@@ -85,6 +115,16 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXBGRG
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT25qOUJXbm0zdVBWLUV1d3ZHV0VYRWZoRkx3Q2V2MEEzdnpDbGxhQXZsdlNxSklyRER3QUI0YWZ5YVgyMFJNaTdtLVloWkYta28wdU43MUZzYXNzR2xFQ3V4ckVGMlZ1RmZ1ZFBCWUhuS1Y2QVlEQW5IR1BseVhWTmpmNnUxUUw0ZUFDQlNKbXBqdGZ4bTVqazJkWmJCYjZSMEFnWHA0WGQtdG8?oc=5)
+
+---
+
+### [Hipertensión resistente: qué dicen los documentos españoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEp0eGpIT2wzNFBuVVZPZnhNZTBXM3hqakhFN0kwWS1nZjhQNkZMeVY3d0Q0ZG95NlVNVXVEdHRDOG93MWw4Y3JhSU95NUwxaXJuRDB6VkQ3SVFNVHBvdmJTUUJPZWpVR0cyN29fMHFFc2tjTllDcTNEeGFLWUVqZzJkeVoyek5BNWxZb1lpa3BQVGFFYTFMRXduQnozRjVwa3B0VkxFTDJQaG8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEp0eGpIT2wzNFBuVVZPZnhNZTBXM3hqakhFN0kwWS1nZjhQNkZMeVY3d0Q0ZG95NlVNVXVEdHRDOG93MWw4Y3JhSU95NUwxaXJuRDB6VkQ3SVFNVHBvdmJTUUJPZWpVR0cyN29fMHFFc2tjTllDcTNEeGFLWUVqZzJkeVoyek5BNWxZb1lpa3BQVGFFYTFMRXduQnozRjVwa3B0VkxFTDJQaG8?oc=5)
 
 ---
 

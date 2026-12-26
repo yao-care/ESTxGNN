@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre ictus (stroke)"
+title: "Noticias sobre accidente cerebrovascular (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ictus (stroke). 50 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre accidente cerebrovascular (stroke). 50 noticias, 3 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# Noticias sobre ictus (stroke)
+# Noticias sobre accidente cerebrovascular (stroke)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
-<strong>ictus (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre accidente cerebrovascular (stroke)?">
+<strong>accidente cerebrovascular (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «accidente cerebrovascular» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -33,6 +33,14 @@ Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Se advierte de un mayor riesgo de accidente cerebrovascular, infarto y insuficiencia respiratoria durante los días de frío intenso.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+2026-12-26
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+---
 
 ### [Cómo reconocer un ictus en plena comida de Navidad - Diario Sanitario](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nMkdfX3pwUmdsX0tWcTdSbHZZenhpSDFzRk9MdTlwYkZZVWxKV1F1Y1B4M3A3b0Juc2Ezcm1SWWVpNWhEMHhIWmdWLV9sTjBHTEh6MDNTN0p4dF9lYnc?oc=5)
 
@@ -423,14 +431,6 @@ Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMiygFBVV9
 2026-12-10
 
 Fuente: [Las Provincias](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGZrQjZ1Tmt4QlZya0dYRWItQklaMXdTU3lUc2RpNjZ6TWt3MmdQT0hBdE8wdncwT2xHdWpURVhKZWluZHgwRFo0MDNFZFZieHZHTkVEOVlFTllWQ0t1TDJ0ODVzVGNWT2Z6cW4yMlozNEkyTnJKRGZGWTZGeHViMWlrTGVycVdTbjNMMUI3djhoYW80bVhaOTRyaHNmRjFiR0x5bm9wcGFSVl9mT1NHeF9MRnBBLUXSAbwBQVVfeXFMTlVidy03VjBva0V3S1F4MUQzZXpSS2VVc3RKRkhhWDZCd2VQU3JEYlJnVmZUOXNDX055RFdxQkpVcWhHalJ2X1lId0J6NVZRcWlsRVlBa0V0QzllZzJlSFhzTGR6WGdydHFWejAydEpXZXBQalZBLTJ2YS1WQUdralA3a01ydGtibjVWY1J2VmFnV25KTWNPZWFlRmlzUHdBbC15eUk1QVdLTjdJa1hXWmVHMHJ0WEpZTW4yeW8?oc=5)
-
----
-
-### [La visión, la gran olvidada tras un ictus: "Tiene que ocupar un lugar central en la rehabilitación" - Diario de Navarra](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUzc5bTJLVGd4dnRkaTJLZnNoX0t5aEYyQ0tKQS14MWxrSUZOOXdjMUl5VTBVVHlzM2ZUSHhFeHlGRS0ydEdVTGdORHZZVTl2UFgzRTZaQlRVR3RxNU5xTHhELWNRbmlta1pjMnRfdDF0eGdoSFdQUXBRQW9sOWU4TEpoLUZ3MmRUZ2N0eWFDM25vNHA5eGdBaUt0d0Z4Y2FCa3RDalFoXzU1SjlDOXkzOWJtWGdNbVNUYTNocGE4S25sbVNnQVVYS2dOZ3BZMHpVZmc?oc=5)
-
-2026-12-10
-
-Fuente: [Diario de Navarra](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUzc5bTJLVGd4dnRkaTJLZnNoX0t5aEYyQ0tKQS14MWxrSUZOOXdjMUl5VTBVVHlzM2ZUSHhFeHlGRS0ydEdVTGdORHZZVTl2UFgzRTZaQlRVR3RxNU5xTHhELWNRbmlta1pjMnRfdDF0eGdoSFdQUXBRQW9sOWU4TEpoLUZ3MmRUZ2N0eWFDM25vNHA5eGdBaUt0d0Z4Y2FCa3RDalFoXzU1SjlDOXkzOWJtWGdNbVNUYTNocGE4S25sbVNnQVVYS2dOZ3BZMHpVZmc?oc=5)
 
 ---
 

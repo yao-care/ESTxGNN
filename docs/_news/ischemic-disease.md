@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre isquemia (ischemic disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre isquemia (ischemic disease). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre isquemia (ischemic disease). 7 noticias, 1 medicamentos relacionados."
 permalink: /news/ischemic-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre isquemia (ischemic disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre isquemia (ischemic disease)?">
-<strong>isquemia (ischemic disease)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>isquemia (ischemic disease)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «isquemia» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
 
 ### [Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR19CeEttUU0xT1NiczFOVUNFZlpiVkpwUTh2Q3FqN0c5N29LRHlwY1d2SnE4S0U1MEhDTTJrSmZ1X3ZTb0ZLOXB6RjdvNlZReTN5ejNxUFE0S1hTVG1ieExyQi1DYXhuQ0tMTVFYQTJmaVN2aHhpdWxsbXFyeHZJT2I4SDB1YnVIbXhHYVY4b0pVb1lpZkZ6a1REZ0gyeDBOYnFuLVBvc2R2a0dSdEcxRTNJdlBseGhnQWc3X0wxdTNHZW1HTXNPbzdzUHJGQ1JrZmFjZ1h3?oc=5)
 
 2026-12-22
 
 Fuente: [Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR19CeEttUU0xT1NiczFOVUNFZlpiVkpwUTh2Q3FqN0c5N29LRHlwY1d2SnE4S0U1MEhDTTJrSmZ1X3ZTb0ZLOXB6RjdvNlZReTN5ejNxUFE0S1hTVG1ieExyQi1DYXhuQ0tMTVFYQTJmaVN2aHhpdWxsbXFyeHZJT2I4SDB1YnVIbXhHYVY4b0pVb1lpZkZ6a1REZ0gyeDBOYnFuLVBvc2R2a0dSdEcxRTNJdlBseGhnQWc3X0wxdTNHZW1HTXNPbzdzUHJGQ1JrZmFjZ1h3?oc=5)
+
+---
+
+### [Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Palencia.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2VpanRyVWo4eFQteFFWa0d2X0ZRX25HSXQ2YllZc2EzblZHQ0RtREgxQ2RXYllMeHNKNzdEbXhGZk52NmhfcGZrYlRPcm5FaUpWLUY4MWpveDY2WUhmV0RWUV9kdEdMYy1lQjctR015NlByZTRySjR3aGgyekRoTzAyMkpoNUpiaFFmUHFzaTBoRnlNSGNJeDNFcjNsMzg4cTQ4VmprOUhOZFQ5cVhMQUlrNFVzaVkxb2EzZm44eHgyZDVJQzZhdC1BOVVCU1YtYl90Tw?oc=5)
+
+2026-12-22
+
+Fuente: [Tribuna de Palencia.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2VpanRyVWo4eFQteFFWa0d2X0ZRX25HSXQ2YllZc2EzblZHQ0RtREgxQ2RXYllMeHNKNzdEbXhGZk52NmhfcGZrYlRPcm5FaUpWLUY4MWpveDY2WUhmV0RWUV9kdEdMYy1lQjctR015NlByZTRySjR3aGgyekRoTzAyMkpoNUpiaFFmUHFzaTBoRnlNSGNJeDNFcjNsMzg4cTQ4VmprOUhOZFQ5cVhMQUlrNFVzaVkxb2EzZm44eHgyZDVJQzZhdC1BOVVCU1YtYl90Tw?oc=5)
 
 ---
 

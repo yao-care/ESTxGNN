@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexrazoxane. 10 indicaciones predichas."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Dexrazoxane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexrazoxane?">
-<strong>Dexrazoxane</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
+<strong>Dexrazoxane</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Dexrazoxane con las 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (31)
+
+### [¿Una infección urinaria puede provocar confusión mental? La señal que muchos ignoran en adultos mayores](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWRVWnJYY1ppWUJHc1pHWEFnck9Tb0xNd2xfSmxsV1JNVFhQYXhlWGQxX3hXLVNYNEJNZWNIUWdyOHZWbUx2YXNTc2xxVHZ2NmI4Qm10ME4zcEdsR1V3WE1LNks4ZE1laDV6UHdsbmQ1QzFuQ2c2NjNCOC1RNWkxaEgzNTQ1dFJSQVRQWFVTNi1JVU9uYXU4aHlYRllvV1dOc1BCSFBLcUNFMWVvR0NrWUJBMVZMUDlSdkhHblBGREc1c1dUWmp5a3VndVF3blpi?oc=5)
+
+2026-12-26 <span class="news-indication-tag">infección urinaria</span>
+
+<span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [G5noticias](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWRVWnJYY1ppWUJHc1pHWEFnck9Tb0xNd2xfSmxsV1JNVFhQYXhlWGQxX3hXLVNYNEJNZWNIUWdyOHZWbUx2YXNTc2xxVHZ2NmI4Qm10ME4zcEdsR1V3WE1LNks4ZE1laDV6UHdsbmQ1QzFuQ2c2NjNCOC1RNWkxaEgzNTQ1dFJSQVRQWFVTNi1JVU9uYXU4aHlYRllvV1dOc1BCSFBLcUNFMWVvR0NrWUJBMVZMUDlSdkhHblBGREc1c1dUWmp5a3VndVF3blpi?oc=5)
+
+---
 
 ### [Gripe, bronquitis y bronquiolitis cogen fuerza y golpean ya a los hospitales en puertas de Navidad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZTYWxPbHdBTFpEUXFfSlRsODdIbU1LcU1KUUFjd0xHc1NDcUhFMXUwakZqOVdfZ05HWW5DTmZpMEJZSWN1d1NjRVd5OTB5c1REdmtlMHozbThuUlB1dkVWdjJJSDFnWmhiN1dUT3VVTVNXQjBGVHJsNVZ5SW1ETkNzV2UwbDZMMm5qUEhqd0Y2T2Jfamd3OTBTc1NUQUg4V0NBYWlmTjJ3cGlmeHRSMVpMeGcxTzY1ZmMzUk1mSncwejR4cmI3YmptV2tPcnlUUjkyVHR6QlpMNEc4eGJ0ZDJzWWF2Ujh4V05LSkplVVZRRVBLQWY3MdIB_gFBVV95cUxPOVhSaUhxdDdKZ1psdkVmN3JCRjlxaW16YXJCd3pVYUJXM3NZUXp4aHMyUzBsQ0gtMWFjQ0Z6dnRKU2RjNVdWRDl4cWZMVTlsV3VIVTF0SXI4eVlwLVpkM1Z6VmtLbUlNZ1BSQzBucU5OX2lFTVg1eXZwYXRNQ1VVcWc5b3pOQzVuMWF3MExCNWpjcEhtMnU3T0xkcGhFQWdXdzZlWlBxTXAzN0JnQnQtT09NYVV4WVg2eHdBRWNBV3MyR1RVTUlwWmtDQXFZdWJKMkZLZ3pZbmhzV0NaM0JqQkpMNjZ6M1Vyby1vREdsUTZDYTVXSFFKaHlqYmpsZw?oc=5)
 

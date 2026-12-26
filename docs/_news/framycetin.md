@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Framycetin. 7 indicaciones predichas."
 permalink: /news/framycetin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Framycetin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Framycetin?">
-<strong>Framycetin</strong> tiene actualmente <strong>26 noticias</strong> y 7 indicaciones predichas.
+<strong>Framycetin</strong> tiene actualmente <strong>27 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Framycetin con las �
 <p><a href="{{ '/drugs/framycetin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (27)
+
+### [¿Una infección urinaria puede provocar confusión mental? La señal que muchos ignoran en adultos mayores](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWRVWnJYY1ppWUJHc1pHWEFnck9Tb0xNd2xfSmxsV1JNVFhQYXhlWGQxX3hXLVNYNEJNZWNIUWdyOHZWbUx2YXNTc2xxVHZ2NmI4Qm10ME4zcEdsR1V3WE1LNks4ZE1laDV6UHdsbmQ1QzFuQ2c2NjNCOC1RNWkxaEgzNTQ1dFJSQVRQWFVTNi1JVU9uYXU4aHlYRllvV1dOc1BCSFBLcUNFMWVvR0NrWUJBMVZMUDlSdkhHblBGREc1c1dUWmp5a3VndVF3blpi?oc=5)
+
+2026-12-26 <span class="news-indication-tag">infección urinaria</span>
+
+<span class="news-basis">Relación: “infección urinaria” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
+
+Fuente: [G5noticias](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWRVWnJYY1ppWUJHc1pHWEFnck9Tb0xNd2xfSmxsV1JNVFhQYXhlWGQxX3hXLVNYNEJNZWNIUWdyOHZWbUx2YXNTc2xxVHZ2NmI4Qm10ME4zcEdsR1V3WE1LNks4ZE1laDV6UHdsbmQ1QzFuQ2c2NjNCOC1RNWkxaEgzNTQ1dFJSQVRQWFVTNi1JVU9uYXU4aHlYRllvV1dOc1BCSFBLcUNFMWVvR0NrWUJBMVZMUDlSdkhHblBGREc1c1dUWmp5a3VndVF3blpi?oc=5)
+
+---
 
 ### [Hidalgo registra más de 74 mil casos de infecciones urinarias en 2026; mujeres, las más afectadas - El Sol de México](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSWtGTW9DbmI4ZVlBU1dGQmFhYkRZLVQ0MWZFNFJCVkxPLTlYd2ZsOVNKMkFoWHlfTFhRSXFRUmthNHYwd0tVeEVkSVdTRExwekVma05wZDJXTk5Za1pMSlJwR3VFNlNfRjJzRndMZ3FOc0ZzV2RSNllnUHNTX1RrM2EyVGM4UF8xRk5Yd1hwSlpCMVQzV3JTaVpvUW1JQmR2MnFsdGRmbEhISjFXZ1FtLVZraWwtMUIwTTdTN0hfNUJ1RHJ6MkhPcmRHZ0NxRTJfSkI2REEtZTNnbGtySjBEQXk5RmlkOHBFeEx2WXp3dGdfSVk2QTdGdVdlVEM?oc=5)
 
