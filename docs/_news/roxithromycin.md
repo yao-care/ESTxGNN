@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Roxithromycin. 8 indicaciones predichas."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Roxithromycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Roxithromycin?">
-<strong>Roxithromycin</strong> tiene actualmente <strong>22 noticias</strong> y 8 indicaciones predichas.
+<strong>Roxithromycin</strong> tiene actualmente <strong>25 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Esta página combina las indicaciones predichas por IA para Roxithromycin con la
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (25)
+
+### [Qué dijo el representante de Álex Arce sobre el interés de River por el goleador de la Lepra - MDZ Online](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZybTdPSTh4LTVwTThqVUZ5VzRyWVhzOTdKREhSN1VPMnRqWWNabFdDblA5UWRkeTlpamVGY1NWWWZiZURRUHhIcXllT0w4SFQ5ZG16dVAzYVc0RGxFbV9XZ3JlQTZCcUhPMk1HYnFMWWtBaGVtR1Y1UWdKUFBrUExyeEdnWkxwcy1hZVB3TzE3WFFIQ25TVnp6OWNfeWRrZVUycEpDal94dXViaEhPN1BKVlFXdm53M3BhcVVCTS1XZHdhNjFIelMzcTJEZFhua0VLR0dBbDZGN2hnbTRaYQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZybTdPSTh4LTVwTThqVUZ5VzRyWVhzOTdKREhSN1VPMnRqWWNabFdDblA5UWRkeTlpamVGY1NWWWZiZURRUHhIcXllT0w4SFQ5ZG16dVAzYVc0RGxFbV9XZ3JlQTZCcUhPMk1HYnFMWWtBaGVtR1Y1UWdKUFBrUExyeEdnWkxwcy1hZVB3TzE3WFFIQ25TVnp6OWNfeWRrZVUycEpDal94dXViaEhPN1BKVlFXdm53M3BhcVVCTS1XZHdhNjFIelMzcTJEZFhua0VLR0dBbDZGN2hnbTRaYQ?oc=5)
+
+---
+
+### [“Fue una conversación informal”: el representante de Álex Arce aclaró qué hay entre River y el goleador de la Lepra - Futbol para Todos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkkwTW5INzJPcHZQdS0zeWJEbUhDclB1UFl5NVd1WVZ0aUM5N2J4U3hVci1zLXl5blhHVTRpaUdwREwyYng4Z0dUWWRqN3YyVzV6TjVKMnNtYUV1RmNqamlhdU55RVAtMG4zeTVSRkUwQVZVNXZJTWM3Z0xnQ2xNdVpQVnd2NS1kN3piWEFSYVZzQ3dWeUFySlZkWnctTWR6NXExalBYRUxoLTA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Futbol para Todos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkkwTW5INzJPcHZQdS0zeWJEbUhDclB1UFl5NVd1WVZ0aUM5N2J4U3hVci1zLXl5blhHVTRpaUdwREwyYng4Z0dUWWRqN3YyVzV6TjVKMnNtYUV1RmNqamlhdU55RVAtMG4zeTVSRkUwQVZVNXZJTWM3Z0xnQ2xNdVpQVnd2NS1kN3piWEFSYVZzQ3dWeUFySlZkWnctTWR6NXExalBYRUxoLTA?oc=5)
+
+---
+
+### [Altas, bajas y negociaciones de la Lepra, el Tomba y el Lobo - El Editor Mendoza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUdmY3BhaWxhSDQ5X2c5LUpTUE1kT3Ezb1NBOTE3OV94R0xibF92MExoNmhLVEJLT1hUUXB2aEZiU3NlNHIxX0xNdEF3ejdxek5FamFMSU5PVFhKbEN4dkQ5YWZkYld5WEdLTm5FNTdwUVB1WUFja09GdFNsMUI4ZVZpSnEyc1FhR2NndWVERURMcVd6c1hGblA0b0hHUFNnbHlBN1hVR1RYZUNNRzhNWDYtNnhmSFQ3dkkwMWYyci05Q0ZPUWo5UGl3N3ZldktJWWfSAdcBQVVfeXFMT2p2bGRHVjRLZ2dsSTViWVZ1dEtaVURNWkl1OHBLNkFpaDZGbGNqRF94SlNmSGdYSDQ3MnVWNVdEVXVJeWNlX2JDYy1BcVNISFh5bEs2NmtwaHp1TGtldzVBeTU4eHgtWVdhb2ZSSmZJR2dRTWJHck9JUlJXZ0NGbFlWMnNJckIzelJrOVRDQ2ZRUzdQTy1CeDZDMlZoWDJSTTljOHlwdHRIRmFod2hJT1VkZXVzZ3l1dnQxeWRUcF9yRXlGa0RHd3N2dGpERF9Lb2hycFhBUms?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [El Editor Mendoza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUdmY3BhaWxhSDQ5X2c5LUpTUE1kT3Ezb1NBOTE3OV94R0xibF92MExoNmhLVEJLT1hUUXB2aEZiU3NlNHIxX0xNdEF3ejdxek5FamFMSU5PVFhKbEN4dkQ5YWZkYld5WEdLTm5FNTdwUVB1WUFja09GdFNsMUI4ZVZpSnEyc1FhR2NndWVERURMcVd6c1hGblA0b0hHUFNnbHlBN1hVR1RYZUNNRzhNWDYtNnhmSFQ3dkkwMWYyci05Q0ZPUWo5UGl3N3ZldktJWWfSAdcBQVVfeXFMT2p2bGRHVjRLZ2dsSTViWVZ1dEtaVURNWkl1OHBLNkFpaDZGbGNqRF94SlNmSGdYSDQ3MnVWNVdEVXVJeWNlX2JDYy1BcVNISFh5bEs2NmtwaHp1TGtldzVBeTU4eHgtWVdhb2ZSSmZJR2dRTWJHck9JUlJXZ0NGbFlWMnNJckIzelJrOVRDQ2ZRUzdQTy1CeDZDMlZoWDJSTTljOHlwdHRIRmFod2hJT1VkZXVzZ3l1dnQxeWRUcF9yRXlGa0RHd3N2dGpERF9Lb2hycFhBUms?oc=5)
+
+---
 
 ### [Atento, Lepra: River va a fondo por Alex Arce y está dispuesto a pagar la cifra millonaria que pide el azul - Mendoza Today](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkZuNVZ0V054dERyNFFRaVJtV1A4bGtfSG92Nk01LWI1WkZJTEFxdzZ4ODRpTGdrRXR3RUhQR0NSZlVxY08ydHZ1c1BnRzgzYlc1QWZydlF0X0RXb2lRNU1oZnFEOWE0VmJaQzE1Sk44NnVkb3hYd3Q4WnhMN2VhdGFMMVJoRjdyUXNQMHUtZUNaVmRRUE5VTkV1ZFd5ck1aUkFpZmpzMTN0X1NFck1oNkpzb1g4UEVodHBpcHZZdWt0RzdkdU1adWdpbmpRT2FYSWtVck50QXJRWVHSAdQBQVVfeXFMTW5LUWhXYkhUanVVam1JZDJROGNkSW15bnR5cHdhek40NFNuR2p0c1RkM1hZamFoQk0wR3djbmFnTHAwWE9iaVFlMzB1Y3lOVzI5eEpqLWhGLTVzckVwTWJhTGtsSkZBMVgyUkM5ZzVScjZuRFY2MXZJZHVwbzFKd3dFdGZjZnZ3TjRnTkp3SXBRQ2FPY1VhQ1ZHUmZxNkRNb19HbFhOekVkdjkzVGVLNkZ0dUVRQk1KaVlZMktBYmdGMGtXNEljWEJoZ0ZtcnFOYWVKWC0?oc=5)
 

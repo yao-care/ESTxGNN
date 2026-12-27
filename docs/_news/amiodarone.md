@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amiodarone?">
-<strong>Amiodarone</strong> tiene actualmente <strong>27 noticias</strong> y 9 indicaciones predichas.
+<strong>Amiodarone</strong> tiene actualmente <strong>35 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ Esta página combina las indicaciones predichas por IA para Amiodarone con las �
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (35)
+
+### [La Junta y Cádiz.red impulsan el emprendimiento del alumnado de Primaria a través de 'La Gota Roja' - Europa Press](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFhlLTAyRXZ5SVVMcnc1eWRJY25yVlRCc2N0aDFUZHJaUHVkTHdxMjhDbmpxQXduWkxYeVVjaFRNTDZ2ckJqZFlLajZPa2dPZkxvNF9zNjZMZTVCUi1vQm9MQTBlMm5GVExMY09SWk52YkhycW55SXh6Um9kNFNzaTlCNzB1NFZialpqYVlrTGNUaXVVcThXRmtLWFJVUWVma0VQazlEUWdKTVpheWpSazNPamVRbllzWkFkWXJma3djZVF6Q01DOW1BcGtOdGFKakhvMzNBaUhSUTdGZVNR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFhlLTAyRXZ5SVVMcnc1eWRJY25yVlRCc2N0aDFUZHJaUHVkTHdxMjhDbmpxQXduWkxYeVVjaFRNTDZ2ckJqZFlLajZPa2dPZkxvNF9zNjZMZTVCUi1vQm9MQTBlMm5GVExMY09SWk52YkhycW55SXh6Um9kNFNzaTlCNzB1NFZialpqYVlrTGNUaXVVcThXRmtLWFJVUWVma0VQazlEUWdKTVpheWpSazNPamVRbllzWkFkWXJma3djZVF6Q01DOW1BcGtOdGFKakhvMzNBaUhSUTdGZVNR?oc=5)
+
+---
+
+### [Aumentan préstamos 'gota a gota' en Salamanca; alertan por riesgos - Periódico Correo](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVZ1UnExTDUwX09EOF9IVDFzbUtsakpFZElqTE0waVlBTFM5Qk5xMmhVOUxQcWU1YjljTHRYeXhHUlU0QWZJMGNQTy1DOGxvTGR0YmVGWWVvTDFRNFFJNmpZRC11dkFua1ZRd2dXOWNJUnhwaExJVE1oaW9odFNPaVRiWnp5Y0pBZlhrbmhDTWtjaFdLd3Ytb2tKUmdseGtEdDR0U1lmT2tJM2lPVWxPWnlJVDRDQ1FPMElDSDJRWU9hbTdNbnZN0gHMAUFVX3lxTE9ULTJBZXI3TVlreVgxLU5oalNjaEFRamFxS0k5Z2tYT2UwUVZQRV9BSjVZOFNoVndKcHlDOHVyVHZNZ1ZRTXBxM2xlUF94UmR2SFU1OEh0elg1aExzQkVGZXlrRUFRSjNtOUVIdlVZdUF5UjFfSUtWLWdFNlVtVVJjRWFUaExKUFVRRFpaVmJCRjJjd1RBRFJiYXNTMk5kNFB6dklZbnRGZ0NSZE4zSzVDNE52MTJ1V1pPczhDdVhlQ2hDampsRTlxYTFmNg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Periódico Correo](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVZ1UnExTDUwX09EOF9IVDFzbUtsakpFZElqTE0waVlBTFM5Qk5xMmhVOUxQcWU1YjljTHRYeXhHUlU0QWZJMGNQTy1DOGxvTGR0YmVGWWVvTDFRNFFJNmpZRC11dkFua1ZRd2dXOWNJUnhwaExJVE1oaW9odFNPaVRiWnp5Y0pBZlhrbmhDTWtjaFdLd3Ytb2tKUmdseGtEdDR0U1lmT2tJM2lPVWxPWnlJVDRDQ1FPMElDSDJRWU9hbTdNbnZN0gHMAUFVX3lxTE9ULTJBZXI3TVlreVgxLU5oalNjaEFRamFxS0k5Z2tYT2UwUVZQRV9BSjVZOFNoVndKcHlDOHVyVHZNZ1ZRTXBxM2xlUF94UmR2SFU1OEh0elg1aExzQkVGZXlrRUFRSjNtOUVIdlVZdUF5UjFfSUtWLWdFNlVtVVJjRWFUaExKUFVRRFpaVmJCRjJjd1RBRFJiYXNTMk5kNFB6dklZbnRGZ0NSZE4zSzVDNE52MTJ1V1pPczhDdVhlQ2hDampsRTlxYTFmNg?oc=5)
+
+---
+
+### [«40 grados de calor y no hay una gota de agua»](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbFVMVGtKemNFcjBYaVhYMlBNRnFaRXpZUkNvc3FzWjY5dlQ2ekFpa0hvY2QtTzdsT0FYaFV2WURHV1F5ak1LZGhJMnZTbDJHaE1kaDh1YjAzdkM3anB5RnZPUzF2Y1g1Rll3dzM4Yjh2X0h6TjNsWE84ZmhNUFRhTktnUDFHelNicGY4?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [INFOBER](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbFVMVGtKemNFcjBYaVhYMlBNRnFaRXpZUkNvc3FzWjY5dlQ2ekFpa0hvY2QtTzdsT0FYaFV2WURHV1F5ak1LZGhJMnZTbDJHaE1kaDh1YjAzdkM3anB5RnZPUzF2Y1g1Rll3dzM4Yjh2X0h6TjNsWE84ZmhNUFRhTktnUDFHelNicGY4?oc=5)
+
+---
+
+### [Un plato típico que se consume durante el Tet (Año Nuevo Lunar) puede desencadenar fácilmente ataques de gota en personas que padecen esta afección.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVpxT0FxOWZ3OTQ2emh1c0wzdC1iYUd1cV9yN0lNb1dmWXBVRHp5NTBfX09OYmFPR3l2ZC0wSEZnR0FoUnpoMU5fT0p3NXNaMVdOUnptdkIwbkVrU1pqN21OanNRS1N0SWhaWHI5UVctRkZQUVAyTlJMV2hjSGhmNF9BMDduTTEtbERJeWMxUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVpxT0FxOWZ3OTQ2emh1c0wzdC1iYUd1cV9yN0lNb1dmWXBVRHp5NTBfX09OYmFPR3l2ZC0wSEZnR0FoUnpoMU5fT0p3NXNaMVdOUnptdkIwbkVrU1pqN21OanNRS1N0SWhaWHI5UVctRkZQUVAyTlJMV2hjSGhmNF9BMDduTTEtbERJeWMxUQ?oc=5)
+
+---
+
+### [Techcom Insurance se asocia con el evento de donación de sangre 'Giọt hồng lương y 9' (Gota de Sangre Roja del Médico 9).](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZLZGZsTURLa1RXNFBkbXVGeWJVUGZWUmlaN1FZb3Z1TGdhNVRDd29xMHlESDlwVmVPQ3BZeUNWVmxXR2FFcFc2dWliU0RYMHFTQThpMGpQU0oyM1U0cGNMNkpjMUJlQ18tenRKX1BDSnVmMzlWNV92ck5DNzUxaFFvZy1kMGw4aXIxVmJaT0lIWGlzQ1R2Q1g4VEU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZLZGZsTURLa1RXNFBkbXVGeWJVUGZWUmlaN1FZb3Z1TGdhNVRDd29xMHlESDlwVmVPQ3BZeUNWVmxXR2FFcFc2dWliU0RYMHFTQThpMGpQU0oyM1U0cGNMNkpjMUJlQ18tenRKX1BDSnVmMzlWNV92ck5DNzUxaFFvZy1kMGw4aXIxVmJaT0lIWGlzQ1R2Q1g4VEU?oc=5)
+
+---
+
+### [Lanzamiento del club "Gota de Rojo" para estudiantes de Ca Mau](https://news.google.com/rss/articles/CBMie0FVX3lxTE03cGFPdXA4SXpqUDZNaVYzWmRwQVRpbWZpcHZyNWpMSF9tSXdWbFNJZGJXTmM1VlNhMHZwRFpxRF9xNmJVM3lWOXJ4dkdrUkZ4el9mRHl3aElqeUdMVUY4d0NfS0tmTm1nQ0x4Um9QeDV4LWlaZ3lBUHBNTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE03cGFPdXA4SXpqUDZNaVYzWmRwQVRpbWZpcHZyNWpMSF9tSXdWbFNJZGJXTmM1VlNhMHZwRFpxRF9xNmJVM3lWOXJ4dkdrUkZ4el9mRHl3aElqeUdMVUY4d0NfS0tmTm1nQ0x4Um9QeDV4LWlaZ3lBUHBNTQ?oc=5)
+
+---
+
+### [El valor de la última gota: cuando lo que parece un hecho aislado revela problemas ocultos - Enfoque Digital TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFFBTEI2QkU3eW1Ea0hUS1Bhdkx6Ml9TOEQ3b1FmRmNZUTBudHNxMUlaaFVGSElvVk5sbDJDaW1ZT1pKb2hPamI4R2wyZ0ZzSXBtajJSQUU2R29KclZJN3lzTjJzVWp0dXZ3SVpzcE4wRDdSa1N3Y1FFNVd1bkM5Wjl0bjZSS1pjaHFhZ3Nha2loNUdOZlRLbk52Q3k5b2NBVExULXdESTFWNkE2RkYweWVqUkYxT3M?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Enfoque Digital TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFFBTEI2QkU3eW1Ea0hUS1Bhdkx6Ml9TOEQ3b1FmRmNZUTBudHNxMUlaaFVGSElvVk5sbDJDaW1ZT1pKb2hPamI4R2wyZ0ZzSXBtajJSQUU2R29KclZJN3lzTjJzVWp0dXZ3SVpzcE4wRDdSa1N3Y1FFNVd1bkM5Wjl0bjZSS1pjaHFhZ3Nha2loNUdOZlRLbk52Q3k5b2NBVExULXdESTFWNkE2RkYweWVqUkYxT3M?oc=5)
+
+---
+
+### [La última gota - EL PAÍS](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWkxodXlqWkRkd2xXSHFoVEpOdFlmdUJ6aEx6Q0RVN3pMdGNsM21wU2d6bEpSc0JEWUxLRUpqYXFqd3lJZDFkZ2YteTBWOWJwUnJoWFlIWERFM19uUUg3NTZDVXNRUdIBekFVX3lxTE1oTXJ3TkpjQ3k5Z2szTTdOSGVZdlJyMm1HTm1DaWtZNGI1cXpfUlpVRWd1TmRkZlZ1TEpqcG5NUl93T1N5Q3N0MmpHUjh1RXp1NXcwYk15Nm9WaTFDTmZOYlQ3SHZMSXJQM2o1QUFkTDlJemlNNUx4OTV3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWkxodXlqWkRkd2xXSHFoVEpOdFlmdUJ6aEx6Q0RVN3pMdGNsM21wU2d6bEpSc0JEWUxLRUpqYXFqd3lJZDFkZ2YteTBWOWJwUnJoWFlIWERFM19uUUg3NTZDVXNRUdIBekFVX3lxTE1oTXJ3TkpjQ3k5Z2szTTdOSGVZdlJyMm1HTm1DaWtZNGI1cXpfUlpVRWd1TmRkZlZ1TEpqcG5NUl93T1N5Q3N0MmpHUjh1RXp1NXcwYk15Nm9WaTFDTmZOYlQ3SHZMSXJQM2o1QUFkTDlJemlNNUx4OTV3?oc=5)
+
+---
 
 ### [Cinco avances médicos españoles que marcan 2026: de detectar la sepsis con una gota de sangre a frenar tumores](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
 

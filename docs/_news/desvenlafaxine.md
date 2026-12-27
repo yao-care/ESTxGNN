@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Desvenlafaxine. 8 indicaciones predichas."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Desvenlafaxine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>32 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>33 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (33)
+
+### [Abusar del omeprazol podría disparar la depresión, y este es el mecanismo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Omeprazol</span> <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
+
+---
 
 ### [Pulsos magnéticos contra la depresión resistente a medicamentos](https://news.google.com/rss/articles/CBMingFBVV95cUxQRFd3REF0ZnBfcHVQSDVjYTU2bjhJU3h4TGxFY1VQRUlCSldrRDJxRlRfNHRJUjVfX2UxN18yUHpsSmFDYmVWdXlzXzRhMkQzOVR4dk9DaXY1MmNKRndnOTdOclVLcWNGeUs0bGVGMWRTZnN1UFVqZExNYlFOZ0VuekVzeWVTcGt6eHhJZTNsR3ZhTXBoM2oxLXlzOG0xQdIBngFBVV95cUxOdmJhdW9zdDlSOEdnN3pYMEF3TEJ1SkhfSlJNWVktd0JnT191aEQ4dTMzOTFycWpOUE1selVQZXlfMHNfVFdWUXM1UktRdXV4d25WU0g5R0VIQnlLRHFOUnp6VV9SQVZYZzBoWHB5NlJhdmpjWTh5SXVnWWRyd05IY19UVHZhVXVkQXNwLWlTb3lzSVljTHBVWlpfQnVFQQ?oc=5)
 
@@ -48,7 +58,7 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 
 <span class="news-basis">Relación: “depresión” → indicación original</span>
 
-Fuente: [Milenio](https://news.google.com/rss/articles/CBMingFBVV95cUxQRFd3REF0ZnBfcHVQSDVjYTU2bjhJU3h4TGxFY1VQRUlCSldrRDJxRlRfNHRJUjVfX2UxN18yUHpsSmFDYmVWdXlzXzRhMkQzOVR4dk9DaXY1MmNKRndnOTdOclVLcWNGeUs0bGVGMWRTZnN1UFVqZExNYlFOZ0VuekVzeWVTcGt6eHhJZTNsR3ZhTXBoM2oxLXlzOG0xQdIBngFBVV95cUxOdmJhdW9zdDlSOEdnN3pYMEF3TEJ1SkhfSlJNWVktd0JnT191aEQ4dTMzOTFycWpOUE1selVQZXlfMHNfVFdWUXM1UktRdXV4d25WU0g5R0VIQnlLRHFOUnp6VV9SQVZYZzBoWHB5NlJhdmpjWTh5SXVnWWRyd05IY19UVHZhVXVkQXNwLWlTb3lzSVljTHBVWlpfQnVFQQ?oc=5)
+Fuente: [MILENIO](https://news.google.com/rss/articles/CBMingFBVV95cUxQRFd3REF0ZnBfcHVQSDVjYTU2bjhJU3h4TGxFY1VQRUlCSldrRDJxRlRfNHRJUjVfX2UxN18yUHpsSmFDYmVWdXlzXzRhMkQzOVR4dk9DaXY1MmNKRndnOTdOclVLcWNGeUs0bGVGMWRTZnN1UFVqZExNYlFOZ0VuekVzeWVTcGt6eHhJZTNsR3ZhTXBoM2oxLXlzOG0xQdIBngFBVV95cUxOdmJhdW9zdDlSOEdnN3pYMEF3TEJ1SkhfSlJNWVktd0JnT191aEQ4dTMzOTFycWpOUE1selVQZXlfMHNfVFdWUXM1UktRdXV4d25WU0g5R0VIQnlLRHFOUnp6VV9SQVZYZzBoWHB5NlJhdmpjWTh5SXVnWWRyd05IY19UVHZhVXVkQXNwLWlTb3lzSVljTHBVWlpfQnVFQQ?oc=5)
 
 ---
 

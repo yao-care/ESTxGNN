@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Candesartan. 9 indicaciones predichas."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Candesartan
@@ -80,6 +80,16 @@ Fuente: [La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
 
 Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+---
+
+### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0x1N0JWbEhqeTU5REJJc2FOajYwUnlCaUJyV2laWWNwWGFQWDUwem9XSkhiNzd1YndpRHAwRVdxRmR4LUpySzFNYU8ybDNvYU9Td0dIc1d6VEptOHBtWmlLZkszZnRXaGFGQXFJeHhVbHo2aWZIU1BPcHJKcGo0VG4tMnZ6aHV5M1kyUXpyN0xHS09kNWJGSEFkb29xTy15Yi1R?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0x1N0JWbEhqeTU5REJJc2FOajYwUnlCaUJyV2laWWNwWGFQWDUwem9XSkhiNzd1YndpRHAwRVdxRmR4LUpySzFNYU8ybDNvYU9Td0dIc1d6VEptOHBtWmlLZkszZnRXaGFGQXFJeHhVbHo2aWZIU1BPcHJKcGo0VG4tMnZ6aHV5M1kyUXpyN0xHS09kNWJGSEFkb29xTy15Yi1R?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1B1ZX
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWlREUFg5WEJfTXRSOEt5b2ctZXFhUDVXM2FKV3pIcVNPdlgzWW9XS2c0UlN5WGNaSmI5SS1SLWxzQVQ0RVN4ZXBYcTBKbVFOdDFQa2sxM0pSNWU5OHBJanNYRzBDdmg2azBkbXpSRFRaNmtiWFFyWjRvTDZfUzNFNzNmaFFfNTNaVU1FbHVGR3dONEsxUk5GZHV5UE1aTE4xdzRGT3A?oc=5)
-
----
-
-### [Migraña: un test de 7 preguntas permite medir cuánto está afectando la vida cotidiana](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREZEMGtkUVpPVl91M21kUENDQjVMZ2U5bW8tR0Z0cmg5c05NOXpuYXNjYUFLYUs1anhpQUkxRmFRQXc5LXlEUHJtZmtRb2RCb1FTZmQ1TjJCSUp4VGhXYnVqeGcxd3hNcFBsTHBQLUVtcVVGNDM3QVYweHBVakQ4allZRVRpalNnLTRoWXdDNHVzcHgzQTU2cm1FUWRiXzk2Skw2cl9QVnludE9NTVNYU0RwWHBZNTlhM3dnUVoxRmZxdEVUbWxNcUdKM0k?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
-
-Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREZEMGtkUVpPVl91M21kUENDQjVMZ2U5bW8tR0Z0cmg5c05NOXpuYXNjYUFLYUs1anhpQUkxRmFRQXc5LXlEUHJtZmtRb2RCb1FTZmQ1TjJCSUp4VGhXYnVqeGcxd3hNcFBsTHBQLUVtcVVGNDM3QVYweHBVakQ4allZRVRpalNnLTRoWXdDNHVzcHgzQTU2cm1FUWRiXzk2Skw2cl9QVnludE9NTVNYU0RwWHBZNTlhM3dnUVoxRmZxdEVUbWxNcUdKM0k?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Evolocumab. 6 indicaciones predichas."
 permalink: /news/evolocumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Evolocumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Evolocumab?">
-<strong>Evolocumab</strong> tiene actualmente <strong>1 noticias</strong> y 6 indicaciones predichas.
+<strong>Evolocumab</strong> tiene actualmente <strong>5 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ Esta página combina las indicaciones predichas por IA para Evolocumab con las �
 <p><a href="{{ '/drugs/evolocumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (5)
+
+### [Evolocumab en la enfermedad renal, el embarazo y mayores](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHYzZmJna0VtREwyMkRJMkM1SXI2S2pNSVd0dG5RbW5PVVMxR2lrS2M4S0pRdmlqWFNUZUlZeW1tRHZ1OWthU25hdkNhRmFTYjBSY3hMMzFRVGdZbnViUjQ0Z0NQSlZpeVNUOUMxczc5bDZSbVJmMUJEcjdVQ0tvaWk5VFJGclNPUTdjaU1QQ1dGYVZHR1pMbQ?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Evolocumab</span>
+
+<span class="news-basis">Relación: “evolocumab” → la noticia menciona este medicamento</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHYzZmJna0VtREwyMkRJMkM1SXI2S2pNSVd0dG5RbW5PVVMxR2lrS2M4S0pRdmlqWFNUZUlZeW1tRHZ1OWthU25hdkNhRmFTYjBSY3hMMzFRVGdZbnViUjQ0Z0NQSlZpeVNUOUMxczc5bDZSbVJmMUJEcjdVQ0tvaWk5VFJGclNPUTdjaU1QQ1dGYVZHR1pMbQ?oc=5)
+
+---
+
+### [Evolocumab, alirocumab e inclisirán: diferencias](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFpBdEYyWl9JUkxhaVlwQ3lySzBOV0FiOEVZT2xqTTM4NVVGT0Fvb2JUeEFRcWVIbU5PNk50R1FFejlVZWhvb3V0YXNndHF6SHlkTG5lcXNhcXZnZ2t4dVZoTGllcGtpaVVSOVQ2S3phaFhxakFCNjkwX1p3Q3NYcmMxSHhEZ1FDejljYlh2ck1fYkZCNVhxUDNpMEtscHlTR1hOMnBn?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Alirocumab</span> <span class="news-drug-tag">Evolocumab</span>
+
+<span class="news-basis">Relación: “evolocumab” → la noticia menciona este medicamento</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFpBdEYyWl9JUkxhaVlwQ3lySzBOV0FiOEVZT2xqTTM4NVVGT0Fvb2JUeEFRcWVIbU5PNk50R1FFejlVZWhvb3V0YXNndHF6SHlkTG5lcXNhcXZnZ2t4dVZoTGllcGtpaVVSOVQ2S3phaFhxakFCNjkwX1p3Q3NYcmMxSHhEZ1FDejljYlh2ck1fYkZCNVhxUDNpMEtscHlTR1hOMnBn?oc=5)
+
+---
+
+### [Evolocumab: mecanismo de acción paso a paso](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnpldEtSa3c3SnV5TmoxU0h4M2NOQUpmc013aEhfQWtDb2FublY2U3A1SVA5dm11dEI5Qml6OTZrYm1FVDBxdkxSU2Y4UmxiX0lNQkpFTldzeDVGNWpMSHFFVTVlMFdVa2FGeEZjbm5VbjcxZWU5RVEtRDBPVkhEd1Z0b3hFMjhwZm5LeEU0MWYxbVdJQUE?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Evolocumab</span>
+
+<span class="news-basis">Relación: “evolocumab” → la noticia menciona este medicamento</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnpldEtSa3c3SnV5TmoxU0h4M2NOQUpmc013aEhfQWtDb2FublY2U3A1SVA5dm11dEI5Qml6OTZrYm1FVDBxdkxSU2Y4UmxiX0lNQkpFTldzeDVGNWpMSHFFVTVlMFdVa2FGeEZjbm5VbjcxZWU5RVEtRDBPVkhEd1Z0b3hFMjhwZm5LeEU0MWYxbVdJQUE?oc=5)
+
+---
+
+### [Evolocumab en España: financiación y dispensación](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDBGb1FaczBUa2I1UUx0SGlyQW1IbDhtTm9PNWY3MUppRVowUldpTmtPazFhTUNLTU0xTmgteVNzUTVhTWtoS1RGRnpNVUZndnluSzNuU2dMd2w5OGZsYjdYSnp3Qk5zTVdMUDFsVVFTeGc0NnV1QXBiT2NZbTJUVVVEQ0hRZ1NxZWg2cWxrb2RKQzdKbmxDcUk0WDJqZGswU05j?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Evolocumab</span>
+
+<span class="news-basis">Relación: “evolocumab” → la noticia menciona este medicamento</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDBGb1FaczBUa2I1UUx0SGlyQW1IbDhtTm9PNWY3MUppRVowUldpTmtPazFhTUNLTU0xTmgteVNzUTVhTWtoS1RGRnpNVUZndnluSzNuU2dMd2w5OGZsYjdYSnp3Qk5zTVdMUDFsVVFTeGc0NnV1QXBiT2NZbTJUVVVEQ0hRZ1NxZWg2cWxrb2RKQzdKbmxDcUk0WDJqZGswU05j?oc=5)
+
+---
 
 ### [Sanofi anuncia que la FDA aprueba Cablivi para la púrpura trombocitopénica trombótica adquirida en adultos, con o sin recambio plasmático - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaHVhRFc1RElUX1ptSkJtaHBrb1FwYVU3eVBCSzU2Mmxna25nWF9kUkQ0UVlKMnE4OWlYUlRFellXTU1LN25Ha0szeXY5Z2JhdjNpc1FwOVhYbEhiUE5aWkNxMERobnBhSEY5ajNVbklmN2xGRnNxa29OVDV3N3p2WU5ORzlVN3VjRFB1V1J4LXV4UFZxRFVHaXhVS0R3Q09VRWxJWEIxRjBNdG5VTDVDcU9LVkRrLXNFbW44YjMxUXJIdkhTSWp1dDJ6Y2l1V3ZHbnM0cVBLVklHWS1lRFNBY1pMN3oxNzZmaWZxbw?oc=5)
 

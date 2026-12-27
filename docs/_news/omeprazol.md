@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Omeprazol. 1 indicaciones predichas."
 permalink: /news/omeprazol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Omeprazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omeprazol?">
-<strong>Omeprazol</strong> tiene actualmente <strong>1 noticias</strong> y 1 indicaciones predichas.
+<strong>Omeprazol</strong> tiene actualmente <strong>2 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Omeprazol con las ú
 <p><a href="{{ '/drugs/omeprazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Abusar del omeprazol podría disparar la depresión, y este es el mecanismo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Omeprazol</span> <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Relación: “omeprazol” → la noticia menciona este medicamento</span>
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
+
+---
 
 ### [Cenas navideñas: advierten de que el omeprazol no es un protector de estómago para comidas copiosas - 65 y más](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMEpWcnFqZW0tZzU2UHZHOGRtSEx0aUhqb1RIR1RLQXNVMXlYZzFNTGx5X0o4eG5DWHozSlJZd1RqbWhqdnktR3NhNzhISXVXSV8wZWtHSE04cmhPcU1JOGF5Q3FYc2U4WUF0dlBZbmF0Ynp1b05ndWJubmh1NVVwRGdoeDFkNkpFZkxvWmMwUWl5U3FCekE?oc=5)
 

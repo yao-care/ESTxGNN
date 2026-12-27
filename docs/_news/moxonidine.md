@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Moxonidine. 9 indicaciones predichas."
 permalink: /news/moxonidine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Moxonidine
@@ -60,6 +60,16 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cU
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+---
+
+### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0x1N0JWbEhqeTU5REJJc2FOajYwUnlCaUJyV2laWWNwWGFQWDUwem9XSkhiNzd1YndpRHAwRVdxRmR4LUpySzFNYU8ybDNvYU9Td0dIc1d6VEptOHBtWmlLZkszZnRXaGFGQXFJeHhVbHo2aWZIU1BPcHJKcGo0VG4tMnZ6aHV5M1kyUXpyN0xHS09kNWJGSEFkb29xTy15Yi1R?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0x1N0JWbEhqeTU5REJJc2FOajYwUnlCaUJyV2laWWNwWGFQWDUwem9XSkhiNzd1YndpRHAwRVdxRmR4LUpySzFNYU8ybDNvYU9Td0dIc1d6VEptOHBtWmlLZkszZnRXaGFGQXFJeHhVbHo2aWZIU1BPcHJKcGo0VG4tMnZ6aHV5M1kyUXpyN0xHS09kNWJGSEFkb29xTy15Yi1R?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fuente: [TN](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdy1pQml3a1hvSk
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Xataka](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
-
----
-
-### [Un joven de 15 años fue diagnosticado con hipertensión arterial durante un chequeo médico y ahora se encuentra en estado crítico debido a problemas cardíacos.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDV1OV80LWZudEhMdlp6ejlLcHpXMkF2ZTlWSUlhOEF5OHMxaUszeFVIZ3hCenY4QV9SYnp2Wl96T0xZUzFpZ0xORWVHcDNCSDc4aHNvTUVTendTQXRhV3hGYmlQbmxFQWo3MXY2ZnhsYWZmbjRtcGxxY2RTcUprZU9TUnllaUZ1TFVWcFB6SHdDUjFFNUFfUkExZ1Q0blVrQldZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDV1OV80LWZudEhMdlp6ejlLcHpXMkF2ZTlWSUlhOEF5OHMxaUszeFVIZ3hCenY4QV9SYnp2Wl96T0xZUzFpZ0xORWVHcDNCSDc4aHNvTUVTendTQXRhV3hGYmlQbmxFQWo3MXY2ZnhsYWZmbjRtcGxxY2RTcUprZU9TUnllaUZ1TFVWcFB6SHdDUjFFNUFfUkExZ1Q0blVrQldZ?oc=5)
 
 ---
 

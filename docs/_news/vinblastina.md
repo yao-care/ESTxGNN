@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Vinblastina con las 
 
 ## Noticias relacionadas (50)
 
+### [Los avances médicos de 2026 que dejan esperanza: del cáncer de páncreas a los niños que han vuelto a oír - El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
+
+Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
+
+---
+
+### [Más de 1.100 dosis contra el cáncer sin pisar el hospital: así funciona el programa canario que acerca el tratamiento a casa - El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95cUxONU5aZVFFaUtCNF9Gclc0eGxyNWNPZzlQa2tjeWpXUThhV1ozd1Eya3pBam9lbVlwWENOS2hPSTYwRDhoVVZkZUNVZ1Bic1J5NVZvRXUxS2w5b2ZnVmJleDVmUkVBN1BlSS0yRzA0Y3BRMUQteWRFZkFXVlVHcmtPcTZEalVOUTk5Nl9OeUQtVW1raU5NeHI4eVAxdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
+
+Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95cUxONU5aZVFFaUtCNF9Gclc0eGxyNWNPZzlQa2tjeWpXUThhV1ozd1Eya3pBam9lbVlwWENOS2hPSTYwRDhoVVZkZUNVZ1Bic1J5NVZvRXUxS2w5b2ZnVmJleDVmUkVBN1BlSS0yRzA0Y3BRMUQteWRFZkFXVlVHcmtPcTZEalVOUTk5Nl9OeUQtVW1raU5NeHI4eVAxdw?oc=5)
+
+---
+
 ### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cáncer</span>
@@ -244,6 +264,16 @@ Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxP
 
 ---
 
+### [Venció al cáncer y en menos de un año cruzó el Atlántico solo: “Incluso ante la adversidad se pueden fijar metas”](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUW1ObGt5bjE3YV8tLU1fVW9GYVNxTlJNTXB4TWJVaHN6cE1Ga0p4alZwLVYweVlDU0FZN3FaMlQ1bmhScWxlT3dLaUFNX1pvcXlKSVZ0S1E4MDNUOHluUTlKOXhzaWJtLXloRlhNWG9wQnpTRU9JRktBUkNaM1A3QnpXSi1hQzZmRE1WMFhhUVBjUWVrOEVvRV9RcDNWSDRTTG9qWWFUSHM5Q2xUVlRTV0tLVlZkejF0ZTBXZ3BrbUdkLXpFNmIxdGI3X2ZOeFpJaWpLSmlWVG9zOFNickl3eThzYzdVelI2V1N6U9IBhwJBVV95cUxOVGFCRnB3SWRMOXdUN3l0YlZtOUc1LXYycmtTOWFJcFlmUHBLNlBWeUl3c0JidUVTTFUxakRlVnF0OU5BeTJwZ29jYWtUYnM0RElzcVI2VHQ4Ulg0M2RoaVpIZFJGeEVoanpfdDByOU9EMkpmU2tIbzV6UmJFVHpSTWRFaUxFX1UybS1XYWRPc1dQSG5HSnUwS19uU0ZXUFpXNklpcTlrTl9uWDJzRXZEN1hRRFI3ZmJYREctSVFvSTJNbGxqLXpYbG9YZk1ZbkF1azE1VV94NHAxbjZoMjBTelA1VnFRS1pIX3pkWFZWaURGTDU1b3c5dVJYS0xOUTlOUndla21Bcw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUW1ObGt5bjE3YV8tLU1fVW9GYVNxTlJNTXB4TWJVaHN6cE1Ga0p4alZwLVYweVlDU0FZN3FaMlQ1bmhScWxlT3dLaUFNX1pvcXlKSVZ0S1E4MDNUOHluUTlKOXhzaWJtLXloRlhNWG9wQnpTRU9JRktBUkNaM1A3QnpXSi1hQzZmRE1WMFhhUVBjUWVrOEVvRV9RcDNWSDRTTG9qWWFUSHM5Q2xUVlRTV0tLVlZkejF0ZTBXZ3BrbUdkLXpFNmIxdGI3X2ZOeFpJaWpLSmlWVG9zOFNickl3eThzYzdVelI2V1N6U9IBhwJBVV95cUxOVGFCRnB3SWRMOXdUN3l0YlZtOUc1LXYycmtTOWFJcFlmUHBLNlBWeUl3c0JidUVTTFUxakRlVnF0OU5BeTJwZ29jYWtUYnM0RElzcVI2VHQ4Ulg0M2RoaVpIZFJGeEVoanpfdDByOU9EMkpmU2tIbzV6UmJFVHpSTWRFaUxFX1UybS1XYWRPc1dQSG5HSnUwS19uU0ZXUFpXNklpcTlrTl9uWDJzRXZEN1hRRFI3ZmJYREctSVFvSTJNbGxqLXpYbG9YZk1ZbkF1azE1VV94NHAxbjZoMjBTelA1VnFRS1pIX3pkWFZWaURGTDU1b3c5dVJYS0xOUTlOUndla21Bcw?oc=5)
+
+---
+
 ### [Fumar no solo provoca cáncer de pulmón, también cambia cómo se desarrolla: descubren cómo altera el tabaco las mutaciones tumorales - La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDM0WXBvZWhLOTNsVGh6bGVIRTljMF9USkgzWjFYNF9IVU45QzFub3MwMFdxNHFsMFZ2ZHNmZ3VlVGVMbDlmTWdqNG5WVUN5STZINlU4SF80dTdIU1RETW4zdmN3RDh6RWJRblBiNFQ3aUNNajJyN001RXpDRUxXVU5jSWVnNktWUWU0TFE1V0FybnFpM3NzX0VKcVM4bHh5MUR0TUUwcU9MRkJaZVpfMExJaS1OdUZuSE1kaXAwdnBKbTFBNzRqV2RZbHQ3SmpFcFprN0NjQ0NndFJKWnZGdg?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cáncer</span>
@@ -321,6 +351,26 @@ Fuente: [https://saluddigital.com/](https://news.google.com/rss/articles/CBMi2wF
 <span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
 
 Fuente: [https://saluddigital.com/](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQUlvTjdKZTluRW01dzdBWnpDb2tQRENfZnJDWTRZdmpxczVKNWI4SS1zREZCTV9jbjYxckNIaEhLVWlPZVYtYzlVZi1QUmV5V3lIYU81OElvbDNxdVdjcmRUWTJfYXVGdzYzbWw4V3lhQ1AwOHh2RHVqNnNuR2Z1dlhFQmVDQ2JYM3V4MkV2b21vM01SYnJ0cVRkS0p1cXNUVFJQYkk1VUtTUWhQMWxmeG5vMGpFZTI3dVBHclNPb1IxOGNPR0JOWGY1SXZVWHlpaFlMUkZTQQ?oc=5)
+
+---
+
+### [Jompéame busca RD$400,000 para reparar vivienda de joven dominicana con cáncer - El Seis - Canal 6](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXFJMGs5dU9COXBiQjRpSVh1M3otdEtTdGpJVmtwUjNaV0hMNWtYTVNnaEUwRE80SGR5MHBPeHlBSkZRSFZXeEtuN0p5S2tJVE12QmlBLXB4c282M3p1XzNwM2xHQWdYLXUxeEJVcHZyejFjTldHRm93Vm1aYlc3VWpOMjBSdHB2Z1d1dUZwZHRsdjhuMkI3MjdFYWRudmQ1V3pKNklzYXE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
+
+Fuente: [El Seis - Canal 6](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXFJMGs5dU9COXBiQjRpSVh1M3otdEtTdGpJVmtwUjNaV0hMNWtYTVNnaEUwRE80SGR5MHBPeHlBSkZRSFZXeEtuN0p5S2tJVE12QmlBLXB4c282M3p1XzNwM2xHQWdYLXUxeEJVcHZyejFjTldHRm93Vm1aYlc3VWpOMjBSdHB2Z1d1dUZwZHRsdjhuMkI3MjdFYWRudmQ1V3pKNklzYXE?oc=5)
+
+---
+
+### [Jompéame busca recaudar RD$400 mil para mejorar vivienda de joven que padece cáncer - El Nuevo Diario](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUXJQME9rU2xkZzc4X0liTi1Pbkd4b2xnaDNfQUF3cS03MlJVT1BzUU5mQllyZHlJZ0Zncl83X2F0NjdtZ2Nza1NFMmRnaE9BQmdCV0pZZm84T0xfMDQzaGpDcjJPRkxFV1RIdHpOMGdoV1lfNGtseHhNTExONW50NG1TTTNGa0s1TXhTVGU1QkpLMGZXaVN3VmtSa3RtZjVtOWZjOGI1V2pqcE1XdHlQVl93?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
+
+Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUXJQME9rU2xkZzc4X0liTi1Pbkd4b2xnaDNfQUF3cS03MlJVT1BzUU5mQllyZHlJZ0Zncl83X2F0NjdtZ2Nza1NFMmRnaE9BQmdCV0pZZm84T0xfMDQzaGpDcjJPRkxFV1RIdHpOMGdoV1lfNGtseHhNTExONW50NG1TTTNGa0s1TXhTVGU1QkpLMGZXaVN3VmtSa3RtZjVtOWZjOGI1V2pqcE1XdHlQVl93?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONX
 <span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
-
----
-
-### [Alfonso Gómez de Iturriaga Piña mejor médico de Oncología Radioterápica en España - El Mundo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeEpnNG1YcVI5d1Brd1V5RWNrZUJKM202VmJvQ2NMN0dYTkNTaUF0TkpZNmEyeFJrYTd0emdxbVQzSzVFS2RlanlRVWdJVHUtTlVPTFJydE9FRnMxbzZlSUlFaElORmkycDlpLS10OFVqV2t5QVNtYTl6Qms4WnhXUHdidjRHbVhs?oc=5)
-
-2026-12-23 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
-
-Fuente: [El Mundo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeEpnNG1YcVI5d1Brd1V5RWNrZUJKM202VmJvQ2NMN0dYTkNTaUF0TkpZNmEyeFJrYTd0emdxbVQzSzVFS2RlanlRVWdJVHUtTlVPTFJydE9FRnMxbzZlSUlFaElORmkycDlpLS10OFVqV2t5QVNtYTl6Qms4WnhXUHdidjRHbVhs?oc=5)
-
----
-
-### [Fernando López Campos mejor médico de Oncología Radioterápica en España - El Mundo](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MOHhHSF9DNGl5X3BVUjF6b1YzNnFWYS1ZSWZ3OEdsT2x1c0NDWGNZT0w3cU5qUl9xS25tOEtQajEzeVowZnJDSXJJMGlKR2xHVklwanlwT1dlVldsMWNaMnEzU01yRHZkVXZBckRtVFcySVVvUVVNRm1Obw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
-
-Fuente: [El Mundo](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MOHhHSF9DNGl5X3BVUjF6b1YzNnFWYS1ZSWZ3OEdsT2x1c0NDWGNZT0w3cU5qUl9xS25tOEtQajEzeVowZnJDSXJJMGlKR2xHVklwanlwT1dlVldsMWNaMnEzU01yRHZkVXZBckRtVFcySVVvUVVNRm1Obw?oc=5)
-
----
-
-### [Un joven que ni fuma ni bebe alcohol descubre simultáneamente cinco lesiones de cáncer de esófago en fase inicial.](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUF9jYTFxdXJuT05VN19IOWQ4b1Y2bDRfbUVlVnpjUXJGaWU1Wkt1M2NlTHFVbjNMT1c3eDBzWWd0NTlmU1RoNk5uN01BanllNDBuRHFvQ29zTGJYQmZkMURzRWc0UGdYT0NRYlNQZmtfR2FnYUZyZFV0ck9RRW83OGpWOUVDbndRSE04aGkyR3U1RkpNX0tJTG8tbXVfUlVQTEdsNExZRUZCa21Ia2VmaTE4TUxfWTV4cGN0bVNxRVBUT0ky?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUF9jYTFxdXJuT05VN19IOWQ4b1Y2bDRfbUVlVnpjUXJGaWU1Wkt1M2NlTHFVbjNMT1c3eDBzWWd0NTlmU1RoNk5uN01BanllNDBuRHFvQ29zTGJYQmZkMURzRWc0UGdYT0NRYlNQZmtfR2FnYUZyZFV0ck9RRW83OGpWOUVDbndRSE04aGkyR3U1RkpNX0tJTG8tbXVfUlVQTEdsNExZRUZCa21Ia2VmaTE4TUxfWTV4cGN0bVNxRVBUT0ky?oc=5)
-
----
-
-### [Riesgo cardíaco subestimado tras el cáncer de mama: estudio NIH - El Planeta](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1NYWXFac0lzdlZuRmpYZDB4d01UdnM4UWY1UDk0cFhYS0xXZXVlUnd3VzNVRnNjdWxFLW5Xek96RzhwQUdNZjZTOVNzaURTVllJeTVwXzYwbVJpU0prc1hDZTJzMXZQN3hNY2oyWTJsU1pwNnVuX3VCVGRLelRpUWhEYkdjMEcyMUJkMktVNHk0TVl4ams4MzZsNUFkcEpnNGdrM0loUU8?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
-
-Fuente: [El Planeta](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1NYWXFac0lzdlZuRmpYZDB4d01UdnM4UWY1UDk0cFhYS0xXZXVlUnd3VzNVRnNjdWxFLW5Xek96RzhwQUdNZjZTOVNzaURTVllJeTVwXzYwbVJpU0prc1hDZTJzMXZQN3hNY2oyWTJsU1pwNnVuX3VCVGRLelRpUWhEYkdjMEcyMUJkMktVNHk0TVl4ams4MzZsNUFkcEpnNGdrM0loUU8?oc=5)
-
----
-
-### [Adamari López da positivo en una prueba de cáncer colorrectal y revela qué encontraron los médicos tras hacerle una colonoscopia](https://news.google.com/rss/articles/CBMikAJBVV95cUxQLWdvNFZvMkd1UHlILUNFWmZpTVFMOFVkaFljOWI2cWZjaHlieC16SXpkSEhuTFpvZGdCQ3FDRUNhQzhCbUZDak9lOElhNjZaYUVhSVRoY1NMaWtrbERJa3ZKVEhDR1oyRXRUdzZlMnVsb1pUOUozM0J3dTQ5LW02T3FnckNqN0hJS1NFcjZJT0NsdHFPYmh4bGZOMWNkeEpnZzQ2YzNDQTVHYWZBQUs1Mjdja3BEOEEtbXl6dGstNVlqTnQ3QXpvMnF3c1BHLTFJR19Xczk0d1RsS0ZJSVprU1RFQkZLdWh3TkNuVHhyLUV6R3RWdXBfQ1R2Mng0ajYyeVJ2elJ4RzBEV0J1MDV3SA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «rabdomiosarcoma (rhabdomyosarcoma (disease))» (L3)</span>
-
-Fuente: [www.chismecito.mx](https://news.google.com/rss/articles/CBMikAJBVV95cUxQLWdvNFZvMkd1UHlILUNFWmZpTVFMOFVkaFljOWI2cWZjaHlieC16SXpkSEhuTFpvZGdCQ3FDRUNhQzhCbUZDak9lOElhNjZaYUVhSVRoY1NMaWtrbERJa3ZKVEhDR1oyRXRUdzZlMnVsb1pUOUozM0J3dTQ5LW02T3FnckNqN0hJS1NFcjZJT0NsdHFPYmh4bGZOMWNkeEpnZzQ2YzNDQTVHYWZBQUs1Mjdja3BEOEEtbXl6dGstNVlqTnQ3QXpvMnF3c1BHLTFJR19Xczk0d1RsS0ZJSVprU1RFQkZLdWh3TkNuVHhyLUV6R3RWdXBfQ1R2Mng0ajYyeVJ2elJ4RzBEV0J1MDV3SA?oc=5)
 
 ---
 

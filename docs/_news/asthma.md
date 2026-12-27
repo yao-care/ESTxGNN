@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre asma (asthma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre asma (asthma). 15 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre asma (asthma). 16 noticias, 1 medicamentos relacionados."
 permalink: /news/asthma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre asma (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre asma (asthma)?">
-<strong>asma (asthma)</strong> tiene actualmente <strong>15 noticias</strong> y 1 medicamentos relacionados.
+<strong>asma (asthma)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «asma» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
 
 ### [Estudio con semaglutida apunta a menos crisis de asma, pero no avala un nuevo tratamiento - Diario de Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHNVS1FMdkdmdVcxc05tb1JMZ2xGMWhhNHh6dHpQb3FqUWNQUnlJRzdRcFMzT2k1SlM5QnEwV05xbmRpeXE4RHNsSW9mempISWlram5ZM1h6ck1YUU1TZkxnb05PdjgyZ0RMQXMyb2k4bEVQNXpGaFRsQklZcEFlVlZOSTdGbTNsNS1aVjctQS1ScFhXRFFFb2ViVDcyUm8tOHdaUWtYMUMza3NrSUhiMk5HaFNQVmNHemtOa2drWnBBbWE3TlYxUDdxNmxwSVFsRTZPVA?oc=5)
 
 2026-12-25
 
 Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHNVS1FMdkdmdVcxc05tb1JMZ2xGMWhhNHh6dHpQb3FqUWNQUnlJRzdRcFMzT2k1SlM5QnEwV05xbmRpeXE4RHNsSW9mempISWlram5ZM1h6ck1YUU1TZkxnb05PdjgyZ0RMQXMyb2k4bEVQNXpGaFRsQklZcEFlVlZOSTdGbTNsNS1aVjctQS1ScFhXRFFFb2ViVDcyUm8tOHdaUWtYMUMza3NrSUhiMk5HaFNQVmNHemtOa2drWnBBbWE3TlYxUDdxNmxwSVFsRTZPVA?oc=5)
+
+---
+
+### [Los neumólogos alertan de que los cambios de domicilio y la exposición a humos en Navidad agudizan el asma](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUxrTFhMalpnRUpSelg4MHBGWF9VdGlpV2R0bU5kOTc2cU1sS3hkbVJ1ejBoVVNueTFBS0xzYVVJdFJDU2lMbkpaNXJib3M5NmFBNW1UMWdzdmstT0lqYXZTMDU4MzhTM0pIMGEwY2pqUXFMN0VTXzljRDdJaUc1Q3dzejdoNGV5c3NiRlZYMW9GaS1ZS18xOFlnZi1RdWJmSnhhdTZ2Y25vSmEwa1lMMkhaSGdhLXFNb01fX1Jn?oc=5)
+
+2026-12-25
+
+Fuente: [Servimedia](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUxrTFhMalpnRUpSelg4MHBGWF9VdGlpV2R0bU5kOTc2cU1sS3hkbVJ1ejBoVVNueTFBS0xzYVVJdFJDU2lMbkpaNXJib3M5NmFBNW1UMWdzdmstT0lqYXZTMDU4MzhTM0pIMGEwY2pqUXFMN0VTXzljRDdJaUc1Q3dzejdoNGV5c3NiRlZYMW9GaS1ZS18xOFlnZi1RdWJmSnhhdTZ2Y25vSmEwa1lMMkhaSGdhLXFNb01fX1Jn?oc=5)
 
 ---
 

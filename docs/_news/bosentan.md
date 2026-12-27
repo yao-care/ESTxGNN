@@ -42,6 +42,46 @@ Esta página combina las indicaciones predichas por IA para Bosentan con las úl
 
 ## Noticias relacionadas (50)
 
+### [La Junta y Cádiz.red impulsan el emprendimiento del alumnado de Primaria a través de 'La Gota Roja' - Europa Press](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFhlLTAyRXZ5SVVMcnc1eWRJY25yVlRCc2N0aDFUZHJaUHVkTHdxMjhDbmpxQXduWkxYeVVjaFRNTDZ2ckJqZFlLajZPa2dPZkxvNF9zNjZMZTVCUi1vQm9MQTBlMm5GVExMY09SWk52YkhycW55SXh6Um9kNFNzaTlCNzB1NFZialpqYVlrTGNUaXVVcThXRmtLWFJVUWVma0VQazlEUWdKTVpheWpSazNPamVRbllzWkFkWXJma3djZVF6Q01DOW1BcGtOdGFKakhvMzNBaUhSUTdGZVNR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFhlLTAyRXZ5SVVMcnc1eWRJY25yVlRCc2N0aDFUZHJaUHVkTHdxMjhDbmpxQXduWkxYeVVjaFRNTDZ2ckJqZFlLajZPa2dPZkxvNF9zNjZMZTVCUi1vQm9MQTBlMm5GVExMY09SWk52YkhycW55SXh6Um9kNFNzaTlCNzB1NFZialpqYVlrTGNUaXVVcThXRmtLWFJVUWVma0VQazlEUWdKTVpheWpSazNPamVRbllzWkFkWXJma3djZVF6Q01DOW1BcGtOdGFKakhvMzNBaUhSUTdGZVNR?oc=5)
+
+---
+
+### [Aumentan préstamos 'gota a gota' en Salamanca; alertan por riesgos - Periódico Correo](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVZ1UnExTDUwX09EOF9IVDFzbUtsakpFZElqTE0waVlBTFM5Qk5xMmhVOUxQcWU1YjljTHRYeXhHUlU0QWZJMGNQTy1DOGxvTGR0YmVGWWVvTDFRNFFJNmpZRC11dkFua1ZRd2dXOWNJUnhwaExJVE1oaW9odFNPaVRiWnp5Y0pBZlhrbmhDTWtjaFdLd3Ytb2tKUmdseGtEdDR0U1lmT2tJM2lPVWxPWnlJVDRDQ1FPMElDSDJRWU9hbTdNbnZN0gHMAUFVX3lxTE9ULTJBZXI3TVlreVgxLU5oalNjaEFRamFxS0k5Z2tYT2UwUVZQRV9BSjVZOFNoVndKcHlDOHVyVHZNZ1ZRTXBxM2xlUF94UmR2SFU1OEh0elg1aExzQkVGZXlrRUFRSjNtOUVIdlVZdUF5UjFfSUtWLWdFNlVtVVJjRWFUaExKUFVRRFpaVmJCRjJjd1RBRFJiYXNTMk5kNFB6dklZbnRGZ0NSZE4zSzVDNE52MTJ1V1pPczhDdVhlQ2hDampsRTlxYTFmNg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Periódico Correo](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVZ1UnExTDUwX09EOF9IVDFzbUtsakpFZElqTE0waVlBTFM5Qk5xMmhVOUxQcWU1YjljTHRYeXhHUlU0QWZJMGNQTy1DOGxvTGR0YmVGWWVvTDFRNFFJNmpZRC11dkFua1ZRd2dXOWNJUnhwaExJVE1oaW9odFNPaVRiWnp5Y0pBZlhrbmhDTWtjaFdLd3Ytb2tKUmdseGtEdDR0U1lmT2tJM2lPVWxPWnlJVDRDQ1FPMElDSDJRWU9hbTdNbnZN0gHMAUFVX3lxTE9ULTJBZXI3TVlreVgxLU5oalNjaEFRamFxS0k5Z2tYT2UwUVZQRV9BSjVZOFNoVndKcHlDOHVyVHZNZ1ZRTXBxM2xlUF94UmR2SFU1OEh0elg1aExzQkVGZXlrRUFRSjNtOUVIdlVZdUF5UjFfSUtWLWdFNlVtVVJjRWFUaExKUFVRRFpaVmJCRjJjd1RBRFJiYXNTMk5kNFB6dklZbnRGZ0NSZE4zSzVDNE52MTJ1V1pPczhDdVhlQ2hDampsRTlxYTFmNg?oc=5)
+
+---
+
+### [«40 grados de calor y no hay una gota de agua»](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbFVMVGtKemNFcjBYaVhYMlBNRnFaRXpZUkNvc3FzWjY5dlQ2ekFpa0hvY2QtTzdsT0FYaFV2WURHV1F5ak1LZGhJMnZTbDJHaE1kaDh1YjAzdkM3anB5RnZPUzF2Y1g1Rll3dzM4Yjh2X0h6TjNsWE84ZmhNUFRhTktnUDFHelNicGY4?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [INFOBER](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbFVMVGtKemNFcjBYaVhYMlBNRnFaRXpZUkNvc3FzWjY5dlQ2ekFpa0hvY2QtTzdsT0FYaFV2WURHV1F5ak1LZGhJMnZTbDJHaE1kaDh1YjAzdkM3anB5RnZPUzF2Y1g1Rll3dzM4Yjh2X0h6TjNsWE84ZmhNUFRhTktnUDFHelNicGY4?oc=5)
+
+---
+
+### [Un plato típico que se consume durante el Tet (Año Nuevo Lunar) puede desencadenar fácilmente ataques de gota en personas que padecen esta afección.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVpxT0FxOWZ3OTQ2emh1c0wzdC1iYUd1cV9yN0lNb1dmWXBVRHp5NTBfX09OYmFPR3l2ZC0wSEZnR0FoUnpoMU5fT0p3NXNaMVdOUnptdkIwbkVrU1pqN21OanNRS1N0SWhaWHI5UVctRkZQUVAyTlJMV2hjSGhmNF9BMDduTTEtbERJeWMxUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVpxT0FxOWZ3OTQ2emh1c0wzdC1iYUd1cV9yN0lNb1dmWXBVRHp5NTBfX09OYmFPR3l2ZC0wSEZnR0FoUnpoMU5fT0p3NXNaMVdOUnptdkIwbkVrU1pqN21OanNRS1N0SWhaWHI5UVctRkZQUVAyTlJMV2hjSGhmNF9BMDduTTEtbERJeWMxUQ?oc=5)
+
+---
+
 ### [Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">hipertensión</span>
@@ -52,6 +92,46 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cU
 
 ---
 
+### [Techcom Insurance se asocia con el evento de donación de sangre 'Giọt hồng lương y 9' (Gota de Sangre Roja del Médico 9).](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZLZGZsTURLa1RXNFBkbXVGeWJVUGZWUmlaN1FZb3Z1TGdhNVRDd29xMHlESDlwVmVPQ3BZeUNWVmxXR2FFcFc2dWliU0RYMHFTQThpMGpQU0oyM1U0cGNMNkpjMUJlQ18tenRKX1BDSnVmMzlWNV92ck5DNzUxaFFvZy1kMGw4aXIxVmJaT0lIWGlzQ1R2Q1g4VEU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZLZGZsTURLa1RXNFBkbXVGeWJVUGZWUmlaN1FZb3Z1TGdhNVRDd29xMHlESDlwVmVPQ3BZeUNWVmxXR2FFcFc2dWliU0RYMHFTQThpMGpQU0oyM1U0cGNMNkpjMUJlQ18tenRKX1BDSnVmMzlWNV92ck5DNzUxaFFvZy1kMGw4aXIxVmJaT0lIWGlzQ1R2Q1g4VEU?oc=5)
+
+---
+
+### [Lanzamiento del club "Gota de Rojo" para estudiantes de Ca Mau](https://news.google.com/rss/articles/CBMie0FVX3lxTE03cGFPdXA4SXpqUDZNaVYzWmRwQVRpbWZpcHZyNWpMSF9tSXdWbFNJZGJXTmM1VlNhMHZwRFpxRF9xNmJVM3lWOXJ4dkdrUkZ4el9mRHl3aElqeUdMVUY4d0NfS0tmTm1nQ0x4Um9QeDV4LWlaZ3lBUHBNTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE03cGFPdXA4SXpqUDZNaVYzWmRwQVRpbWZpcHZyNWpMSF9tSXdWbFNJZGJXTmM1VlNhMHZwRFpxRF9xNmJVM3lWOXJ4dkdrUkZ4el9mRHl3aElqeUdMVUY4d0NfS0tmTm1nQ0x4Um9QeDV4LWlaZ3lBUHBNTQ?oc=5)
+
+---
+
+### [El valor de la última gota: cuando lo que parece un hecho aislado revela problemas ocultos - Enfoque Digital TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFFBTEI2QkU3eW1Ea0hUS1Bhdkx6Ml9TOEQ3b1FmRmNZUTBudHNxMUlaaFVGSElvVk5sbDJDaW1ZT1pKb2hPamI4R2wyZ0ZzSXBtajJSQUU2R29KclZJN3lzTjJzVWp0dXZ3SVpzcE4wRDdSa1N3Y1FFNVd1bkM5Wjl0bjZSS1pjaHFhZ3Nha2loNUdOZlRLbk52Q3k5b2NBVExULXdESTFWNkE2RkYweWVqUkYxT3M?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Enfoque Digital TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFFBTEI2QkU3eW1Ea0hUS1Bhdkx6Ml9TOEQ3b1FmRmNZUTBudHNxMUlaaFVGSElvVk5sbDJDaW1ZT1pKb2hPamI4R2wyZ0ZzSXBtajJSQUU2R29KclZJN3lzTjJzVWp0dXZ3SVpzcE4wRDdSa1N3Y1FFNVd1bkM5Wjl0bjZSS1pjaHFhZ3Nha2loNUdOZlRLbk52Q3k5b2NBVExULXdESTFWNkE2RkYweWVqUkYxT3M?oc=5)
+
+---
+
+### [La última gota - EL PAÍS](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWkxodXlqWkRkd2xXSHFoVEpOdFlmdUJ6aEx6Q0RVN3pMdGNsM21wU2d6bEpSc0JEWUxLRUpqYXFqd3lJZDFkZ2YteTBWOWJwUnJoWFlIWERFM19uUUg3NTZDVXNRUdIBekFVX3lxTE1oTXJ3TkpjQ3k5Z2szTTdOSGVZdlJyMm1HTm1DaWtZNGI1cXpfUlpVRWd1TmRkZlZ1TEpqcG5NUl93T1N5Q3N0MmpHUjh1RXp1NXcwYk15Nm9WaTFDTmZOYlQ3SHZMSXJQM2o1QUFkTDlJemlNNUx4OTV3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWkxodXlqWkRkd2xXSHFoVEpOdFlmdUJ6aEx6Q0RVN3pMdGNsM21wU2d6bEpSc0JEWUxLRUpqYXFqd3lJZDFkZ2YteTBWOWJwUnJoWFlIWERFM19uUUg3NTZDVXNRUdIBekFVX3lxTE1oTXJ3TkpjQ3k5Z2szTTdOSGVZdlJyMm1HTm1DaWtZNGI1cXpfUlpVRWd1TmRkZlZ1TEpqcG5NUl93T1N5Q3N0MmpHUjh1RXp1NXcwYk15Nm9WaTFDTmZOYlQ3SHZMSXJQM2o1QUFkTDlJemlNNUx4OTV3?oc=5)
+
+---
+
 ### [Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón - La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">hipertensión</span>
@@ -59,6 +139,16 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cU
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+---
+
+### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0x1N0JWbEhqeTU5REJJc2FOajYwUnlCaUJyV2laWWNwWGFQWDUwem9XSkhiNzd1YndpRHAwRVdxRmR4LUpySzFNYU8ybDNvYU9Td0dIc1d6VEptOHBtWmlLZkszZnRXaGFGQXFJeHhVbHo2aWZIU1BPcHJKcGo0VG4tMnZ6aHV5M1kyUXpyN0xHS09kNWJGSEFkb29xTy15Yi1R?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0x1N0JWbEhqeTU5REJJc2FOajYwUnlCaUJyV2laWWNwWGFQWDUwem9XSkhiNzd1YndpRHAwRVdxRmR4LUpySzFNYU8ybDNvYU9Td0dIc1d6VEptOHBtWmlLZkszZnRXaGFGQXFJeHhVbHo2aWZIU1BPcHJKcGo0VG4tMnZ6aHV5M1kyUXpyN0xHS09kNWJGSEFkb29xTy15Yi1R?oc=5)
 
 ---
 
@@ -449,96 +539,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVRoWl
 <span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
 
 Fuente: [El Momento Nacional](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaVBMUU9vTkRaVW42ODNRbjZsUXlYUXp1U0x4T0NaSklwZkhsWV85MWpjTjA5Ym8wZ09IZDNRS0tpV1lSeDZWcWE2V1RBTnFYZkEtUUJFVTRLT29tUk1ydUpVRmlHekkteElTcGJpMkpIMUVYckt2UVZuNnp3RlpJUktSX2x1LW5YOXI0eXN4NF81NzI4aFpjeW9IbkVZbk8yMXh1aTdybFNyUDNkQTRJcVJxT0tfaGU1WjAzcA?oc=5)
-
----
-
-### [Eugenio Rodríguez: “Jamás Aguas Andinas va a entregar una gota que no cumpla la norma” - Tele13 Radio](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNEprcTNxanNXYnp0S3AwbWkwX3Y5YzN3VHNFbW9wd25EOGN5S3BfZ2lnOS03RUlhcDVqWkUybUQ1MGQycXdITDBlVFNKYTRTV2stbHA0aVpxaGpRV0lCRlBEVmdUb1lzNEFpR1FlUEZ0aWJtYmhDUXVaaVVaUTFDa3NvVlhOVE9WVno1bWlib2kxNnU2d0ItaC1WcDh4VHlrSU9NcXNqZkVkRllvbmRaY3hvWTVjbGNBU2p4cVhBUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [Tele13 Radio](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNEprcTNxanNXYnp0S3AwbWkwX3Y5YzN3VHNFbW9wd25EOGN5S3BfZ2lnOS03RUlhcDVqWkUybUQ1MGQycXdITDBlVFNKYTRTV2stbHA0aVpxaGpRV0lCRlBEVmdUb1lzNEFpR1FlUEZ0aWJtYmhDUXVaaVVaUTFDa3NvVlhOVE9WVno1bWlib2kxNnU2d0ItaC1WcDh4VHlrSU9NcXNqZkVkRllvbmRaY3hvWTVjbGNBU2p4cVhBUQ?oc=5)
-
----
-
-### [Cartagena - Sevilla FC: A octavos sudando la gota gorda, en los penaltis y recurriendo a los titulares (1-1)](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMGFLdTdiYWFRcGdiNUJvNEI4WVo1aC1EcTJFM0s5SnJ3bTB6dnE0TWJPTTNaRnNLb0NXLTZkTGpWUTVyQXhMOHRTS0lDM1o1NUZEc0pZUW9GcHR3d3hybWE5MzBDUkZvQmowdjRhQ2hTYThEUHkxS3FVZVlkV3RMVWREUmNYRjl5TktHSGlIVFZaLXQ0R01YWGlacTNwQUlYZHBsTHNEU0VzR3JqaGxObUxWc2VGd1pNQzBZeWJDRmxrcXlxX0N5UXBEeVh2UVJwcS10Y0pVOXJTd9IB3wFBVV95cUxPcGdBdFV0ODlzRko3T0RuWUpqWkFMVzZZYnRnMTB1MDRsbjBuZG1OMkM3TzNBMnNxc3ZLOG5WU3ZKdkNUamZHOFdQUkVicEJGdDVfdUJPdjNWUjI3WF9kY2w3OGlFVkNDeEJJTzlKRmJLLVlBc2pxY2s4ZFBFbWxCWWx4b1ZySEVqOVU1bGR3dlU0cHAwR2VDeFk3U2pYWFVfTzEwemo4NFVQUlpCNGVvTV9ma2JMZjJYSk80TUJsdklkQTdldnZOa1RwcVYzVzRFSU1sb29rVHdGVlpFTTB3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [ABC](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMGFLdTdiYWFRcGdiNUJvNEI4WVo1aC1EcTJFM0s5SnJ3bTB6dnE0TWJPTTNaRnNLb0NXLTZkTGpWUTVyQXhMOHRTS0lDM1o1NUZEc0pZUW9GcHR3d3hybWE5MzBDUkZvQmowdjRhQ2hTYThEUHkxS3FVZVlkV3RMVWREUmNYRjl5TktHSGlIVFZaLXQ0R01YWGlacTNwQUlYZHBsTHNEU0VzR3JqaGxObUxWc2VGd1pNQzBZeWJDRmxrcXlxX0N5UXBEeVh2UVJwcS10Y0pVOXJTd9IB3wFBVV95cUxPcGdBdFV0ODlzRko3T0RuWUpqWkFMVzZZYnRnMTB1MDRsbjBuZG1OMkM3TzNBMnNxc3ZLOG5WU3ZKdkNUamZHOFdQUkVicEJGdDVfdUJPdjNWUjI3WF9kY2w3OGlFVkNDeEJJTzlKRmJLLVlBc2pxY2s4ZFBFbWxCWWx4b1ZySEVqOVU1bGR3dlU0cHAwR2VDeFk3U2pYWFVfTzEwemo4NFVQUlpCNGVvTV9ma2JMZjJYSk80TUJsdklkQTdldnZOa1RwcVYzVzRFSU1sb29rVHdGVlpFTTB3?oc=5)
-
----
-
-### [¡CA3N dos presuntos integrantes de red de préstamos GOTA A GOTA! Fingían ser taxistas y AM3N4ZARON a una familia - Azteca Bajío](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNU5URjY2dl91YVlydFh0cml2STRDR2g3S1ZFV1doMmltNjBCenpER2dNbTBNZFpsQU45Ym1Xa3ZsT2Y5cC1HZVVoOFA1UE5vTm5PaV9qWmFNTkgyUHpiM24xYS1fOTlwcWpnZWRvMlM3S0JaaGhiR0YwNGk3TUZOVEJmcHZwSHJ1TUR1aERCWkVzd0ZkT0g4bmQ3bWNidzlKaHVIYXVQRDNYUzJkeThRamcwWl9kbEo4amdGYzd5WnJfWEh2MjFlZVJVYkVxSGxUeU1qVXFIR0J4NUtE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [Azteca Bajío](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNU5URjY2dl91YVlydFh0cml2STRDR2g3S1ZFV1doMmltNjBCenpER2dNbTBNZFpsQU45Ym1Xa3ZsT2Y5cC1HZVVoOFA1UE5vTm5PaV9qWmFNTkgyUHpiM24xYS1fOTlwcWpnZWRvMlM3S0JaaGhiR0YwNGk3TUZOVEJmcHZwSHJ1TUR1aERCWkVzd0ZkT0g4bmQ3bWNidzlKaHVIYXVQRDNYUzJkeThRamcwWl9kbEo4amdGYzd5WnJfWEh2MjFlZVJVYkVxSGxUeU1qVXFIR0J4NUtE?oc=5)
-
----
-
-### [Ni una gota de alcohol al volante: todo preparado para endurecer la normativa - Castellón Diario](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzdrcDNrWm1YQWR3enY0STR6OXJNWVNLS1JNTzhBWG00QUFJaVZBSDItWkh3ZHFEd0xLbHQyQlBPZnlCUTNMdlpoTHpsMFdaZEVod0pJTVBXMjdLR0NLZk5HajVaVGprUHJmQnpWUEFDVGIybEZHd3VSaUtwR2REd3lfTUlKd1JLVUdlenhtMUhodzdqRnc1YTZDVkU3ZFd2WXVDTEY0dGM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [Castellón Diario](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzdrcDNrWm1YQWR3enY0STR6OXJNWVNLS1JNTzhBWG00QUFJaVZBSDItWkh3ZHFEd0xLbHQyQlBPZnlCUTNMdlpoTHpsMFdaZEVod0pJTVBXMjdLR0NLZk5HajVaVGprUHJmQnpWUEFDVGIybEZHd3VSaUtwR2REd3lfTUlKd1JLVUdlenhtMUhodzdqRnc1YTZDVkU3ZFd2WXVDTEY0dGM?oc=5)
-
----
-
-### [Alerta por préstamos “gota a gota”: detienen a dos taxistas en Oaxaca](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUZhTmFuOG9PRTFoQWZyZGJBZVh2dENnWGprVDg4UXlDV3JxdF9zZ3R5aUdGOUEtQ1J6VlpHVVZzZmotcFFzYVpBRDF4dmRWTm8xblBZY2tpLUNYUm1tTURzSEdMVHotNVZYNktQZnNDb3RlQmJKc0NsWVZjRjFWSUVrNGd3czR3NFdCZ2taeEJyUDZDbjEwaWNrX0NCQ25jZTNZb1NMZU9sNTRi0gGyAUFVX3lxTFBPVS1TM3hfc3dteWhaeFBoVVZkWWRWeng1dF9GeDZabi01Wi04b0tIVDg3cllQajd5SFlFR1B3Ti1VQU9YeV9ScFB1d0VrTlp0RTR1ZGdrYi1XUWpYc3NWcjlXcEdyZFY1M1RmaGNidU5rc19FLXlKODhhMkpGZzROeF9FSHNKVm12TW1VREV6Q0xZMXc0UUh0ZUJ3NFB2T1hZZUg5Q3BvekQyb1daZlNiN2c?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [PostaMx](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUZhTmFuOG9PRTFoQWZyZGJBZVh2dENnWGprVDg4UXlDV3JxdF9zZ3R5aUdGOUEtQ1J6VlpHVVZzZmotcFFzYVpBRDF4dmRWTm8xblBZY2tpLUNYUm1tTURzSEdMVHotNVZYNktQZnNDb3RlQmJKc0NsWVZjRjFWSUVrNGd3czR3NFdCZ2taeEJyUDZDbjEwaWNrX0NCQ25jZTNZb1NMZU9sNTRi0gGyAUFVX3lxTFBPVS1TM3hfc3dteWhaeFBoVVZkWWRWeng1dF9GeDZabi01Wi04b0tIVDg3cllQajd5SFlFR1B3Ti1VQU9YeV9ScFB1d0VrTlp0RTR1ZGdrYi1XUWpYc3NWcjlXcEdyZFY1M1RmaGNidU5rc19FLXlKODhhMkpGZzROeF9FSHNKVm12TW1VREV6Q0xZMXc0UUh0ZUJ3NFB2T1hZZUg5Q3BvekQyb1daZlNiN2c?oc=5)
-
----
-
-### [La Gota de Leche programa talleres y música por Navidad](https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTVBKbXlqOHRnWHpoTTBERFF2NGlzeE1qeWNRN00ydC1OLUV6ZC1HNi02RVZDUWJSaUQ3R0s3QXdzN2dYYU5YQk0zNklLUkdTdmdHWV9TVUFtN3Y3bVUydnFiMWlQdVZVZnJyXzFsUk52S3VtM2drcGpVZEU?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [NueveCuatroUno](https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTVBKbXlqOHRnWHpoTTBERFF2NGlzeE1qeWNRN00ydC1OLUV6ZC1HNi02RVZDUWJSaUQ3R0s3QXdzN2dYYU5YQk0zNklLUkdTdmdHWV9TVUFtN3Y3bVUydnFiMWlQdVZVZnJyXzFsUk52S3VtM2drcGpVZEU?oc=5)
-
----
-
-### [Dengue en Perú: ¿las personas con diabetes e hipertensión podrían sufrir complicaciones? - Exitosa Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Exitosa Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTHZ2VlRXVjd2bUd4MF9nV1IyZnpqNmNiaGxxN1NxUU9fV0NZRzRzT1FlYTYtOTJjaEJMUnE5NFZYb1RUaXpxUzVkWlYweVNRcHhYbU90M3ZGQWp1ZTgtbXFPUHozbkhfNlU4eXE1OHdIR01DZUNFcEl1cUYzY0FadVp0aHQ2bmJLc3hhX1hWSW5pM0p4WElOYjJqZnVOeWRRR1VKVTl0QkVwZjVXaG5ocUoxaHB6NTFQamt4T1NBY3Rjd204TlJBeFowUUU?oc=5)
-
----
-
-### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido a la automedicación.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Gota</span> <span class="news-indication-tag">insuficiencia suprarrenal</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWt0UzVQbjljYk5IQ09NYUxFSmhrTERjOGVzLU5nUzJGR2VocnJGazVjYlNvZFFQN2VZekFQVmp1bVZlbUo1M0ZrWG4xN09LWjRoTFhrbDAtSXQ0bGxDVlZMNEc5VWdVZXo3V0xoSW5yMXBOeTloUUFaWFhFSXhZLVZpaUtTTHlGZlZaZ1FQRWhURFVaMVgycGNMYw?oc=5)
-
----
-
-### [La hipertensión durante el embarazo duplica el riesgo de infarto e ictus en el futuro](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeTg3VVhhNXpUVTl2SkhYY09UeG9DMHU3d1J6UU85WTlsMGlienN0MGQ2RWZ4VmNlRko3c3IyYk5fVGd6UXREYV9GaDBqOENzNHFiYnlFVTJsTkNIbmtOV1BTMGo5eEpFN0x6MFdPa2tYUUl6cmJvTGVoTlFrajRWMVN6MG15UTVQRkFGS29nbWM3QmwtVTAydDA5ZkMwcTdsU0pLTG4xVTVNS05veWlrSm00NjV6VEhWVmFDTjA1WU5kdHJlQkxYQmNZdE12MW9mbDZPUHAwNDJqR1pfQmZCMzUyMWtiOUHSAecBQVVfeXFMTVhPVXlJNGdocnJlUUVZQk15Xzg3MzlZZlFaWUZrSy0xaVBTY2I3Yk5rVVhNVWZoc3JROXJPVVJod2ZBdFpCZ2ROdDNaNTBCbmVjdHZicUJmTk44MDZNM3FSdlBCV285amlUcnNXbWhGQjg2VnBTbDlqU1Z6TTlBbGwwdFRTVF9QVDUyQVUtLWZRdXlkMGFGRWdXZW14elU3Q3BUTGo5NWplY0hDbHRFajI0ckdldEFCbXd3OGk1NDNkSzluNldlSExJMTR6bmdaaFhqYk80N2xueG1ENWR6UVlzQy1RM1Rr?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Atresmedia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeTg3VVhhNXpUVTl2SkhYY09UeG9DMHU3d1J6UU85WTlsMGlienN0MGQ2RWZ4VmNlRko3c3IyYk5fVGd6UXREYV9GaDBqOENzNHFiYnlFVTJsTkNIbmtOV1BTMGo5eEpFN0x6MFdPa2tYUUl6cmJvTGVoTlFrajRWMVN6MG15UTVQRkFGS29nbWM3QmwtVTAydDA5ZkMwcTdsU0pLTG4xVTVNS05veWlrSm00NjV6VEhWVmFDTjA1WU5kdHJlQkxYQmNZdE12MW9mbDZPUHAwNDJqR1pfQmZCMzUyMWtiOUHSAecBQVVfeXFMTVhPVXlJNGdocnJlUUVZQk15Xzg3MzlZZlFaWUZrSy0xaVBTY2I3Yk5rVVhNVWZoc3JROXJPVVJod2ZBdFpCZ2ROdDNaNTBCbmVjdHZicUJmTk44MDZNM3FSdlBCV285amlUcnNXbWhGQjg2VnBTbDlqU1Z6TTlBbGwwdFRTVF9QVDUyQVUtLWZRdXlkMGFGRWdXZW14elU3Q3BUTGo5NWplY0hDbHRFajI0ckdldEFCbXd3OGk1NDNkSzluNldlSExJMTR6bmdaaFhqYk80N2xueG1ENWR6UVlzQy1RM1Rr?oc=5)
 
 ---
 

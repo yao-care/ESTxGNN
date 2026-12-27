@@ -140,6 +140,18 @@
       "count": 1
     }
   ],
+  "/drugs/alanine/": [
+    {
+      "url": "/news/alanine/",
+      "title": "Noticias sobre Alanine",
+      "count": 1
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "Noticias sobre Gastroparesia (gastroparesis)",
+      "count": 1
+    }
+  ],
   "/drugs/alfuzosin/": [
     {
       "url": "/news/alfuzosin/",
@@ -149,6 +161,13 @@
     {
       "url": "/news/hypertrichosis/",
       "title": "Noticias sobre Hipertricosis (hypertrichosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/alirocumab/": [
+    {
+      "url": "/news/alirocumab/",
+      "title": "Noticias sobre Alirocumab",
       "count": 1
     }
   ],
@@ -269,24 +288,24 @@
     {
       "url": "/news/amiodarona/",
       "title": "Noticias sobre Amiodarona",
-      "count": 27
+      "count": 35
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 27
+      "count": 35
     }
   ],
   "/drugs/amiodarone/": [
     {
       "url": "/news/amiodarone/",
       "title": "Noticias sobre Amiodarone",
-      "count": 27
+      "count": 35
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 27
+      "count": 35
     }
   ],
   "/drugs/amlodipine/": [
@@ -399,12 +418,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Noticias sobre Aprepitant",
-      "count": 22
+      "count": 25
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -433,12 +452,12 @@
     {
       "url": "/news/articaine/",
       "title": "Noticias sobre Articaine",
-      "count": 31
+      "count": 39
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 27
+      "count": 35
     },
     {
       "url": "/news/allergic-asthma/",
@@ -644,12 +663,12 @@
     {
       "url": "/news/bicalutamida/",
       "title": "Noticias sobre Bicalutamida",
-      "count": 22
+      "count": 25
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -683,6 +702,11 @@
     {
       "url": "/news/biotin/",
       "title": "Noticias sobre Biotin",
+      "count": 2
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "Noticias sobre Gastroparesia (gastroparesis)",
       "count": 1
     },
     {
@@ -756,12 +780,12 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 27
+      "count": 35
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -1021,7 +1045,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1065,7 +1089,7 @@
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 27
+      "count": 35
     },
     {
       "url": "/news/meningococcal-infection/",
@@ -1111,12 +1135,12 @@
     {
       "url": "/news/carbocisteína/",
       "title": "Noticias sobre Carbocisteína",
-      "count": 27
+      "count": 35
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 27
+      "count": 35
     }
   ],
   "/drugs/carfilzomib/": [
@@ -1253,13 +1277,13 @@
       "count": 13
     },
     {
-      "url": "/news/sinusitis/",
-      "title": "Noticias sobre sinusitis",
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre bronquitis (bronchitis)",
       "count": 4
     },
     {
-      "url": "/news/bronchitis/",
-      "title": "Noticias sobre bronquitis (bronchitis)",
+      "url": "/news/sinusitis/",
+      "title": "Noticias sobre sinusitis",
       "count": 4
     },
     {
@@ -1301,12 +1325,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Noticias sobre Clobazam",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1625,12 +1649,12 @@
     {
       "url": "/news/daptomicina/",
       "title": "Noticias sobre Daptomicina",
-      "count": 27
+      "count": 35
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 27
+      "count": 35
     }
   ],
   "/drugs/dasabuvir/": [
@@ -1746,12 +1770,12 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "Noticias sobre Desvenlafaxine",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/depression/",
       "title": "Noticias sobre depresión (depression)",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/agoraphobia/",
@@ -2513,7 +2537,7 @@
     {
       "url": "/news/evolocumab/",
       "title": "Noticias sobre Evolocumab",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/thrombocytopenic-purpura/",
@@ -2805,12 +2829,12 @@
     {
       "url": "/news/fosaprepitant/",
       "title": "Noticias sobre Fosaprepitant",
-      "count": 25
+      "count": 28
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/echinococcus-granulosus-infectious-disease/",
@@ -2868,12 +2892,12 @@
     {
       "url": "/news/galantamine/",
       "title": "Noticias sobre Galantamine",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Noticias sobre alzheimer (alzheimer disease)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/ganirelix/": [
@@ -3226,12 +3250,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Noticias sobre Iloprost",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -3875,12 +3899,12 @@
     {
       "url": "/news/lumacaftor/",
       "title": "Noticias sobre Lumacaftor",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 17
+      "count": 20
     }
   ],
   "/drugs/lusutrombopag/": [
@@ -4100,14 +4124,14 @@
       "count": 50
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre Migraña (migraine disorder)",
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
       "count": 35
     },
     {
-      "url": "/news/gout/",
-      "title": "Noticias sobre Gota (gout)",
-      "count": 27
+      "url": "/news/migraine-disorder/",
+      "title": "Noticias sobre Migraña (migraine disorder)",
+      "count": 35
     }
   ],
   "/drugs/metformina/": [
@@ -4537,7 +4561,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/alopecia/",
@@ -4730,7 +4754,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4747,12 +4771,12 @@
     {
       "url": "/news/nitrofurantoína/",
       "title": "Noticias sobre Nitrofurantoína",
-      "count": 28
+      "count": 36
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 27
+      "count": 35
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -4928,7 +4952,7 @@
     {
       "url": "/news/omeprazol/",
       "title": "Noticias sobre Omeprazol",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -5430,7 +5454,7 @@
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -5940,12 +5964,12 @@
     {
       "url": "/news/rifabutin/",
       "title": "Noticias sobre Rifabutin",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -6017,12 +6041,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Noticias sobre Rivaroxaban",
-      "count": 27
+      "count": 35
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 27
+      "count": 35
     }
   ],
   "/drugs/rivastigmina/": [
@@ -6145,12 +6169,12 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Noticias sobre Roxithromycin",
-      "count": 22
+      "count": 25
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -6735,24 +6759,24 @@
     {
       "url": "/news/tezacaftor/",
       "title": "Noticias sobre Tezacaftor",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 17
+      "count": 20
     }
   ],
   "/drugs/theophylline/": [
     {
       "url": "/news/theophylline/",
       "title": "Noticias sobre Theophylline",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/asthma/",
       "title": "Noticias sobre asma (asthma)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/bronchitis/",
@@ -7086,12 +7110,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Noticias sobre Treprostinil",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",

@@ -43,6 +43,86 @@ Esta página combina las indicaciones predichas por IA para Capreomycin con las 
 
 ## Noticias relacionadas (50)
 
+### [La Junta y Cádiz.red impulsan el emprendimiento del alumnado de Primaria a través de 'La Gota Roja' - Europa Press](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFhlLTAyRXZ5SVVMcnc1eWRJY25yVlRCc2N0aDFUZHJaUHVkTHdxMjhDbmpxQXduWkxYeVVjaFRNTDZ2ckJqZFlLajZPa2dPZkxvNF9zNjZMZTVCUi1vQm9MQTBlMm5GVExMY09SWk52YkhycW55SXh6Um9kNFNzaTlCNzB1NFZialpqYVlrTGNUaXVVcThXRmtLWFJVUWVma0VQazlEUWdKTVpheWpSazNPamVRbllzWkFkWXJma3djZVF6Q01DOW1BcGtOdGFKakhvMzNBaUhSUTdGZVNR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFhlLTAyRXZ5SVVMcnc1eWRJY25yVlRCc2N0aDFUZHJaUHVkTHdxMjhDbmpxQXduWkxYeVVjaFRNTDZ2ckJqZFlLajZPa2dPZkxvNF9zNjZMZTVCUi1vQm9MQTBlMm5GVExMY09SWk52YkhycW55SXh6Um9kNFNzaTlCNzB1NFZialpqYVlrTGNUaXVVcThXRmtLWFJVUWVma0VQazlEUWdKTVpheWpSazNPamVRbllzWkFkWXJma3djZVF6Q01DOW1BcGtOdGFKakhvMzNBaUhSUTdGZVNR?oc=5)
+
+---
+
+### [Aumentan préstamos 'gota a gota' en Salamanca; alertan por riesgos - Periódico Correo](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVZ1UnExTDUwX09EOF9IVDFzbUtsakpFZElqTE0waVlBTFM5Qk5xMmhVOUxQcWU1YjljTHRYeXhHUlU0QWZJMGNQTy1DOGxvTGR0YmVGWWVvTDFRNFFJNmpZRC11dkFua1ZRd2dXOWNJUnhwaExJVE1oaW9odFNPaVRiWnp5Y0pBZlhrbmhDTWtjaFdLd3Ytb2tKUmdseGtEdDR0U1lmT2tJM2lPVWxPWnlJVDRDQ1FPMElDSDJRWU9hbTdNbnZN0gHMAUFVX3lxTE9ULTJBZXI3TVlreVgxLU5oalNjaEFRamFxS0k5Z2tYT2UwUVZQRV9BSjVZOFNoVndKcHlDOHVyVHZNZ1ZRTXBxM2xlUF94UmR2SFU1OEh0elg1aExzQkVGZXlrRUFRSjNtOUVIdlVZdUF5UjFfSUtWLWdFNlVtVVJjRWFUaExKUFVRRFpaVmJCRjJjd1RBRFJiYXNTMk5kNFB6dklZbnRGZ0NSZE4zSzVDNE52MTJ1V1pPczhDdVhlQ2hDampsRTlxYTFmNg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Periódico Correo](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVZ1UnExTDUwX09EOF9IVDFzbUtsakpFZElqTE0waVlBTFM5Qk5xMmhVOUxQcWU1YjljTHRYeXhHUlU0QWZJMGNQTy1DOGxvTGR0YmVGWWVvTDFRNFFJNmpZRC11dkFua1ZRd2dXOWNJUnhwaExJVE1oaW9odFNPaVRiWnp5Y0pBZlhrbmhDTWtjaFdLd3Ytb2tKUmdseGtEdDR0U1lmT2tJM2lPVWxPWnlJVDRDQ1FPMElDSDJRWU9hbTdNbnZN0gHMAUFVX3lxTE9ULTJBZXI3TVlreVgxLU5oalNjaEFRamFxS0k5Z2tYT2UwUVZQRV9BSjVZOFNoVndKcHlDOHVyVHZNZ1ZRTXBxM2xlUF94UmR2SFU1OEh0elg1aExzQkVGZXlrRUFRSjNtOUVIdlVZdUF5UjFfSUtWLWdFNlVtVVJjRWFUaExKUFVRRFpaVmJCRjJjd1RBRFJiYXNTMk5kNFB6dklZbnRGZ0NSZE4zSzVDNE52MTJ1V1pPczhDdVhlQ2hDampsRTlxYTFmNg?oc=5)
+
+---
+
+### [«40 grados de calor y no hay una gota de agua»](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbFVMVGtKemNFcjBYaVhYMlBNRnFaRXpZUkNvc3FzWjY5dlQ2ekFpa0hvY2QtTzdsT0FYaFV2WURHV1F5ak1LZGhJMnZTbDJHaE1kaDh1YjAzdkM3anB5RnZPUzF2Y1g1Rll3dzM4Yjh2X0h6TjNsWE84ZmhNUFRhTktnUDFHelNicGY4?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [INFOBER](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbFVMVGtKemNFcjBYaVhYMlBNRnFaRXpZUkNvc3FzWjY5dlQ2ekFpa0hvY2QtTzdsT0FYaFV2WURHV1F5ak1LZGhJMnZTbDJHaE1kaDh1YjAzdkM3anB5RnZPUzF2Y1g1Rll3dzM4Yjh2X0h6TjNsWE84ZmhNUFRhTktnUDFHelNicGY4?oc=5)
+
+---
+
+### [Un plato típico que se consume durante el Tet (Año Nuevo Lunar) puede desencadenar fácilmente ataques de gota en personas que padecen esta afección.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVpxT0FxOWZ3OTQ2emh1c0wzdC1iYUd1cV9yN0lNb1dmWXBVRHp5NTBfX09OYmFPR3l2ZC0wSEZnR0FoUnpoMU5fT0p3NXNaMVdOUnptdkIwbkVrU1pqN21OanNRS1N0SWhaWHI5UVctRkZQUVAyTlJMV2hjSGhmNF9BMDduTTEtbERJeWMxUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVpxT0FxOWZ3OTQ2emh1c0wzdC1iYUd1cV9yN0lNb1dmWXBVRHp5NTBfX09OYmFPR3l2ZC0wSEZnR0FoUnpoMU5fT0p3NXNaMVdOUnptdkIwbkVrU1pqN21OanNRS1N0SWhaWHI5UVctRkZQUVAyTlJMV2hjSGhmNF9BMDduTTEtbERJeWMxUQ?oc=5)
+
+---
+
+### [Techcom Insurance se asocia con el evento de donación de sangre 'Giọt hồng lương y 9' (Gota de Sangre Roja del Médico 9).](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZLZGZsTURLa1RXNFBkbXVGeWJVUGZWUmlaN1FZb3Z1TGdhNVRDd29xMHlESDlwVmVPQ3BZeUNWVmxXR2FFcFc2dWliU0RYMHFTQThpMGpQU0oyM1U0cGNMNkpjMUJlQ18tenRKX1BDSnVmMzlWNV92ck5DNzUxaFFvZy1kMGw4aXIxVmJaT0lIWGlzQ1R2Q1g4VEU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZLZGZsTURLa1RXNFBkbXVGeWJVUGZWUmlaN1FZb3Z1TGdhNVRDd29xMHlESDlwVmVPQ3BZeUNWVmxXR2FFcFc2dWliU0RYMHFTQThpMGpQU0oyM1U0cGNMNkpjMUJlQ18tenRKX1BDSnVmMzlWNV92ck5DNzUxaFFvZy1kMGw4aXIxVmJaT0lIWGlzQ1R2Q1g4VEU?oc=5)
+
+---
+
+### [Lanzamiento del club "Gota de Rojo" para estudiantes de Ca Mau](https://news.google.com/rss/articles/CBMie0FVX3lxTE03cGFPdXA4SXpqUDZNaVYzWmRwQVRpbWZpcHZyNWpMSF9tSXdWbFNJZGJXTmM1VlNhMHZwRFpxRF9xNmJVM3lWOXJ4dkdrUkZ4el9mRHl3aElqeUdMVUY4d0NfS0tmTm1nQ0x4Um9QeDV4LWlaZ3lBUHBNTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE03cGFPdXA4SXpqUDZNaVYzWmRwQVRpbWZpcHZyNWpMSF9tSXdWbFNJZGJXTmM1VlNhMHZwRFpxRF9xNmJVM3lWOXJ4dkdrUkZ4el9mRHl3aElqeUdMVUY4d0NfS0tmTm1nQ0x4Um9QeDV4LWlaZ3lBUHBNTQ?oc=5)
+
+---
+
+### [El valor de la última gota: cuando lo que parece un hecho aislado revela problemas ocultos - Enfoque Digital TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFFBTEI2QkU3eW1Ea0hUS1Bhdkx6Ml9TOEQ3b1FmRmNZUTBudHNxMUlaaFVGSElvVk5sbDJDaW1ZT1pKb2hPamI4R2wyZ0ZzSXBtajJSQUU2R29KclZJN3lzTjJzVWp0dXZ3SVpzcE4wRDdSa1N3Y1FFNVd1bkM5Wjl0bjZSS1pjaHFhZ3Nha2loNUdOZlRLbk52Q3k5b2NBVExULXdESTFWNkE2RkYweWVqUkYxT3M?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Enfoque Digital TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFFBTEI2QkU3eW1Ea0hUS1Bhdkx6Ml9TOEQ3b1FmRmNZUTBudHNxMUlaaFVGSElvVk5sbDJDaW1ZT1pKb2hPamI4R2wyZ0ZzSXBtajJSQUU2R29KclZJN3lzTjJzVWp0dXZ3SVpzcE4wRDdSa1N3Y1FFNVd1bkM5Wjl0bjZSS1pjaHFhZ3Nha2loNUdOZlRLbk52Q3k5b2NBVExULXdESTFWNkE2RkYweWVqUkYxT3M?oc=5)
+
+---
+
+### [La última gota - EL PAÍS](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWkxodXlqWkRkd2xXSHFoVEpOdFlmdUJ6aEx6Q0RVN3pMdGNsM21wU2d6bEpSc0JEWUxLRUpqYXFqd3lJZDFkZ2YteTBWOWJwUnJoWFlIWERFM19uUUg3NTZDVXNRUdIBekFVX3lxTE1oTXJ3TkpjQ3k5Z2szTTdOSGVZdlJyMm1HTm1DaWtZNGI1cXpfUlpVRWd1TmRkZlZ1TEpqcG5NUl93T1N5Q3N0MmpHUjh1RXp1NXcwYk15Nm9WaTFDTmZOYlQ3SHZMSXJQM2o1QUFkTDlJemlNNUx4OTV3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWkxodXlqWkRkd2xXSHFoVEpOdFlmdUJ6aEx6Q0RVN3pMdGNsM21wU2d6bEpSc0JEWUxLRUpqYXFqd3lJZDFkZ2YteTBWOWJwUnJoWFlIWERFM19uUUg3NTZDVXNRUdIBekFVX3lxTE1oTXJ3TkpjQ3k5Z2szTTdOSGVZdlJyMm1HTm1DaWtZNGI1cXpfUlpVRWd1TmRkZlZ1TEpqcG5NUl93T1N5Q3N0MmpHUjh1RXp1NXcwYk15Nm9WaTFDTmZOYlQ3SHZMSXJQM2o1QUFkTDlJemlNNUx4OTV3?oc=5)
+
+---
+
 ### [Cinco avances médicos españoles que marcan 2026: de detectar la sepsis con una gota de sangre a frenar tumores](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
 
 2026-12-24 <span class="news-indication-tag">Gota</span>
@@ -460,86 +540,6 @@ Fuente: [El Comercio](https://news.google.com/rss/articles/CBMijgFBVV95cUxONkwxN
 <span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMikAJBVV95cUxQUTExMDBqaDgtZTlIX0xfR0FfRTcxbkU5R01WUXhVY00tOWlRbjhjV3ZwWFZiRHNEZkw3d2dKTWE3RzFhcEVrOWFxMExzQnAyYm5XRFNaN2JVN2EzNWdOTjMzckVHUHphRWtUajJ1Y1I0cGVPZXNlZ0lvd3FBUUxzNDlLY1JTaVcyazRFZUpXaWFSQXFZTjZVSmNGUGlWZHJfMlE0MlBUd1BNLWNOdTZTQ0p6NmlndEVHQTBWZ3dDVW5IT3BBTG53LWNqUWJnUXhSWWEyNk9zTkY3b1JiaXN6M0FQUkFZM194X29FQ2dEb3ZUTkdTSTRXRkZ1X2l5SlM5Mm9GMnRSV1ZtdXFxYzMzNdIBkAJBVV95cUxQbk9ZYW1ENTRITjNlU1RFbW93Qk5ZM0gxU0hNTndyaVp5alJuZU40V2VGQTI0TUNXN0Jla29BbUc4TldFbWwxTkVKZVdIVmo4b0NISktoRFlidlNKNWRWOUdPcmlMUzEtQWgtN3R4NzVaQzFYMkFIUERXZTBJT3ozZk9EWW5ScWp4TXdwZEJiMVBOT3pqOFZiUUtRcWhuVWU0NGZUN1FOUzFHQW9zQXoxcDJIYk9GWG5pS1R2OC1FbEZxbzZtYzFVaWFzc3QwZmUwSGQ1ZWhwSmpRX2YzRVc2YldIVmE3dC10eGJOU1NCX1dUcUttTnRrVVFJbktlam9oU1MzMU0yOE90UFhRUjBPaw?oc=5)
-
----
-
-### [Con más de 300 personas que necesitan antibióticos profilácticos para prevenir la enfermedad meningocócica, ¿qué recomiendan los expertos?](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeEc3VW5GNUpmQzd2S0RNUzROeElCWURuMVlCTng3MVlZM3ZuM0lrbHJRYWVqd0x4WjFiS19hZVVWNGJ5cDRDRFNlbXljN2VMVW4zelRWUGFORUg1bTA3ZWlZcXRLeEVUVlFFNGxqSXlHYl96RVcya3VxS2RVMDZaWkFoNlhkQlVjMTFFMDJqd1RHRDBjZVhrWnhWX1lMTWF2TERrWWpHT0c4aWVQMm1J?oc=5)
-
-2026-12-09 <span class="news-indication-tag">enfermedad meningocócica</span>
-
-<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeEc3VW5GNUpmQzd2S0RNUzROeElCWURuMVlCTng3MVlZM3ZuM0lrbHJRYWVqd0x4WjFiS19hZVVWNGJ5cDRDRFNlbXljN2VMVW4zelRWUGFORUg1bTA3ZWlZcXRLeEVUVlFFNGxqSXlHYl96RVcya3VxS2RVMDZaWkFoNlhkQlVjMTFFMDJqd1RHRDBjZVhrWnhWX1lMTWF2TERrWWpHT0c4aWVQMm1J?oc=5)
-
----
-
-### [Jornada de vacunación contra el meningococo: MSP anunció una fecha que incluye a todo el país - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3NkdElOX0NjTFdqaUlPUzQ3Z3ZMMDZSemxBdXNleGRYc1FwV2RfSGJGZVU0ZUVJejVKM1B0dU1SSDlGbkljV2JzMWZwc182Y3YyMTNueXZPXzJYLTNPUjh0T3BQYjhhNmN4aGZuclhxNWVxN2pkVzloVFpYVG83azVCdDFCRnJwXzliQ2ExcUh0aWk0eTFoMFBBakhSQ2FnQnR6MkxEdW1tekVEckc5UzJnc3JIbEZucnVLLUNtWDVIZFFDN2RHUkF0dExpX0ZKdll0YXl6Yw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">meningococo</span>
-
-<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3NkdElOX0NjTFdqaUlPUzQ3Z3ZMMDZSemxBdXNleGRYc1FwV2RfSGJGZVU0ZUVJejVKM1B0dU1SSDlGbkljV2JzMWZwc182Y3YyMTNueXZPXzJYLTNPUjh0T3BQYjhhNmN4aGZuclhxNWVxN2pkVzloVFpYVG83azVCdDFCRnJwXzliQ2ExcUh0aWk0eTFoMFBBakhSQ2FnQnR6MkxEdW1tekVEckc5UzJnc3JIbEZucnVLLUNtWDVIZFFDN2RHUkF0dExpX0ZKdll0YXl6Yw?oc=5)
-
----
-
-### [Cientos de personas tienen que tomar antibióticos profilácticos para prevenir la enfermedad meningocócica, lo que genera preocupación sobre el riesgo de infección.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
-
-2026-12-05 <span class="news-indication-tag">enfermedad meningocócica</span>
-
-<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
-
----
-
-### [Ca Mau: Niño de 10 años diagnosticado con enfermedad meningocócica; más de 300 personas recibieron antibióticos profilácticos.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">enfermedad meningocócica</span>
-
-<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5)
-
----
-
-### [Un niño de 10 años ha contraído la enfermedad meningocócica y más de 300 personas han estado en contacto con él.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeno2NXRQS1I3VWFKWnZFc0lZeGFGb0pMUEVoYzZBMmRLdFNSRm1MQW9QckNUWGwxNkFIcjRFSENxYjRxN09mSlRJRWo5LU9IZnlySFZkS0ViQjJvNXNPc0FMbURVbzVaS21JYkZOQkhxa2ZlaVhnM0U1NV9vVTdLQWtnQkx1MXc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">enfermedad meningocócica</span>
-
-<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeno2NXRQS1I3VWFKWnZFc0lZeGFGb0pMUEVoYzZBMmRLdFNSRm1MQW9QckNUWGwxNkFIcjRFSENxYjRxN09mSlRJRWo5LU9IZnlySFZkS0ViQjJvNXNPc0FMbURVbzVaS21JYkZOQkhxa2ZlaVhnM0U1NV9vVTdLQWtnQkx1MXc?oc=5)
-
----
-
-### [Prevenir la enfermedad meningocócica ayuda a los niños a perseguir con confianza aquello que les apasiona.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0NSVHB2OXVGYVVWLUJ3RnJKOGtoYldEY2s0ZU5mV2ZpNmpEUHF0eF9LRFhkdXBOa1BJcnVfMUo1X3RrS3UzcWlhZEhvNXU4RGhmRjhBbHpjQkZNNHVSbGVTemFDbkdzMWFrVmhPMkhzWUtKaG5McklOS3NmOHVHbW0zSHJyanc2SFFSNXFxQ0daNzEzMS16Ry10UWE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">enfermedad meningocócica</span>
-
-<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0NSVHB2OXVGYVVWLUJ3RnJKOGtoYldEY2s0ZU5mV2ZpNmpEUHF0eF9LRFhkdXBOa1BJcnVfMUo1X3RrS3UzcWlhZEhvNXU4RGhmRjhBbHpjQkZNNHVSbGVTemFDbkdzMWFrVmhPMkhzWUtKaG5McklOS3NmOHVHbW0zSHJyanc2SFFSNXFxQ0daNzEzMS16Ry10UWE?oc=5)
-
----
-
-### [Se sospecha que un alumno de una escuela primaria en Ca Mau padece la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHJfS1lzd09MTy1FTTd1Wl9aY2JHRFFoc0E0YUJIZWQtOUNrX2pwOVFQWWdaR0FaOHplekZpZWlzOFhyREpLMFB1WGRYVmJyd0dvWlN2V2RGUUc3NG85UGJWVjdxRkt6YWxEb2IyMjNPczJiMEsyUnVBRkhwMnRkTjRn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">enfermedad meningocócica</span>
-
-<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHJfS1lzd09MTy1FTTd1Wl9aY2JHRFFoc0E0YUJIZWQtOUNrX2pwOVFQWWdaR0FaOHplekZpZWlzOFhyREpLMFB1WGRYVmJyd0dvWlN2V2RGUUc3NG85UGJWVjdxRkt6YWxEb2IyMjNPczJiMEsyUnVBRkhwMnRkTjRn?oc=5)
-
----
-
-### [VACUNACIÓN CONTRA EL MENINGOCOCO LLEGÓ A FRANJA DE 16 A 18 AÑOS. - Río Negro Ahora](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElSTU1PRmh1dGswaDdYNE1iME9rY1Y0YVExQWlSUVNZZU5tUHNZWWR3eWlDZWhqdW5UN2RYSkVpMDNLc09MS1ZRWHFMcHV2ekJ5SkdTT0xOVVllUmRlN2pZT2pzU0pCNTFIMnFPcXcyMTVTTnlWNlNJSjJITVN2dVZiVFR5enNQZjZBTU1UUG5XV2FGQ04zRndxc01ralJUVXk4?oc=5)
-
-2026-12-02 <span class="news-indication-tag">meningococo</span>
-
-<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [Río Negro Ahora](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElSTU1PRmh1dGswaDdYNE1iME9rY1Y0YVExQWlSUVNZZU5tUHNZWWR3eWlDZWhqdW5UN2RYSkVpMDNLc09MS1ZRWHFMcHV2ekJ5SkdTT0xOVVllUmRlN2pZT2pzU0pCNTFIMnFPcXcyMTVTTnlWNlNJSjJITVN2dVZiVFR5enNQZjZBTU1UUG5XV2FGQ04zRndxc01ralJUVXk4?oc=5)
 
 ---
 

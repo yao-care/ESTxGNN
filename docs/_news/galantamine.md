@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>26 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>28 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (28)
+
+### [Cuba aprueba NeuralCIM, un nuevo medicamento contra el Alzheimer - Neuquén News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGgzdF9VTDkwc1gyUEF0aHh5Uk1SVHhBaUd5X0dET3J2RW9FdHMxdWlPRlJTR3JJZG53RV9oUnRtTVFvejU4SGd2UUhFeE81NmNPbUZ4MGV4T3N5OWFGdF8wUW9Bd0JOSzVfVjlTd3FQZWFLdkNETmJabk1Wc2RsRE1ybVI3QlIyaGRsQWRqOTJwX2VUTzhnQ250eGkzODdJS1c0SFNiTzFTdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [Neuquén News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGgzdF9VTDkwc1gyUEF0aHh5Uk1SVHhBaUd5X0dET3J2RW9FdHMxdWlPRlJTR3JJZG53RV9oUnRtTVFvejU4SGd2UUhFeE81NmNPbUZ4MGV4T3N5OWFGdF8wUW9Bd0JOSzVfVjlTd3FQZWFLdkNETmJabk1Wc2RsRE1ybVI3QlIyaGRsQWRqOTJwX2VUTzhnQ250eGkzODdJS1c0SFNiTzFTdw?oc=5)
+
+---
 
 ### [Cuba aprueba NeuralCIM, medicamento para tratar el Alzheimer](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdi1qcXN5anBvb0htVHNFRmZCakFWWnRtdEgzc0pHMEdtQjMxMTB5RUg0TWo0MFNMdTFnaUNwUWU4ZHNWVHV5OWNpU1lCSnpYVGN5eDlEbTR6aGFxV0tXMjZXUktmeTNzSHdTaXNVRVBaMnlhTUxNRXh2c0NOeFJIMXNMRm5Qd1FWZXhNbjNLVkVydVQyMnYzTlQwc2NWa2tDZW9LLUJZM1dVWlpmbTJsYm0wTzM?oc=5)
 
@@ -140,6 +150,16 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1AFBVV95cUx
 <span class="news-basis">Relación: “alzheimer” → indicación original</span>
 
 Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcklMaEVCWlhvbldwUWpkVWVpLVkwQV9rZGYxVjRFcnN3V1VEY3BlMGR2LW1OOXBJdXNVY0N6Zmp2ZXRpMGVEY1ptU0liLWJmMjRsRzd5a0RYdE5nbTBoQlZkMG5hMWZhRFRkbTRWandpNkI1QmxSN18tN0NqRG9qc0FBMElzWXVmQzhJNmRieWRTS2RyWGZqU0pBM21hTFVZMkhRM1E1ZWhDWVhCRDg0?oc=5)
+
+---
+
+### [Bruce Willis pierde el habla por la demencia, ya no puede decir su famosa frase](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1BlR0Yydm1VenhwcENmUFJQdDduNlU5ZWRDN2ZZRnNHVGNQNEg5QzFGV0w4RGl2dU5LLUU3SDltMW5QNnRDaG5RNUM2LVRwVDBreHNyOWNyMEFRZlVTTWNuZjhhR2NiZEFyQnFfd01zb1NKQmNDamlFOHdWaDJQUURRS252NVNmbnBpMVYweDlHeEhKaTBNY1VPRWFRRUNEalQ1bXpzYkptSnJMYm54VG4tcVpQRUpS0gG-AUFVX3lxTE1DLTRWVTRIQ2Y0Z0NjSEpub0FsYm5fVnM4Ync5LUtEQnBycHQ5a0hTZ0I1WXFkYWNyR2VVdlppbUQ2TnpvT094eDV3a0RISld2cXp1T1c0QWsxWmVucHMzZFRiTkpsZk81VjdibC1DRHhhdFhtU0VXaTFkT2trdU5HQ2VYd2JYX0o0b1REa3ljazZqUHFabk4wTWNqSkttR1huY1Z3eU1KQm5jdkh4RWRCcmV6V1p3RW1LMXJ5WXc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">demencia</span>
+
+<span class="news-basis">Relación: “demencia” → indicación original</span>
+
+Fuente: [CRÍTICA](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1BlR0Yydm1VenhwcENmUFJQdDduNlU5ZWRDN2ZZRnNHVGNQNEg5QzFGV0w4RGl2dU5LLUU3SDltMW5QNnRDaG5RNUM2LVRwVDBreHNyOWNyMEFRZlVTTWNuZjhhR2NiZEFyQnFfd01zb1NKQmNDamlFOHdWaDJQUURRS252NVNmbnBpMVYweDlHeEhKaTBNY1VPRWFRRUNEalQ1bXpzYkptSnJMYm54VG4tcVpQRUpS0gG-AUFVX3lxTE1DLTRWVTRIQ2Y0Z0NjSEpub0FsYm5fVnM4Ync5LUtEQnBycHQ5a0hTZ0I1WXFkYWNyR2VVdlppbUQ2TnpvT094eDV3a0RISld2cXp1T1c0QWsxWmVucHMzZFRiTkpsZk81VjdibC1DRHhhdFhtU0VXaTFkT2trdU5HQ2VYd2JYX0o0b1REa3ljazZqUHFabk4wTWNqSkttR1huY1Z3eU1KQm5jdkh4RWRCcmV6V1p3RW1LMXJ5WXc?oc=5)
 
 ---
 
