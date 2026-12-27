@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 43 noticias, 28 medicamentos relacionados."
+description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 50 noticias, 28 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>43 noticias</strong> y 28 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>50 noticias</strong> y 28 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -57,7 +57,63 @@ Esta página reúne las últimas noticias de salud sobre «TDAH» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (43)
+## Noticias relacionadas (50)
+
+### [Ordenan a colegio privado matricular a adolescente con TDAH](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVRwLVltNTN0NkoxQlhUYzc1dWp0Y1duX1ZQVWo3ZWwwLUJ6WEgtNUhQcXV3LWltRGswMnNkaUg2ZWhhUWNrLTBKSk5xOWZfeUNCYzZUUnpJcUpIc2RMYnZuSlZfd2l1bV9VbWdESDV6dkU0RHc5ZTZTcjRWaVItakhjdjNzcTJKckd5WmlOcnE?oc=5)
+
+2026-12-27
+
+Fuente: [Judiciales.net](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVRwLVltNTN0NkoxQlhUYzc1dWp0Y1duX1ZQVWo3ZWwwLUJ6WEgtNUhQcXV3LWltRGswMnNkaUg2ZWhhUWNrLTBKSk5xOWZfeUNCYzZUUnpJcUpIc2RMYnZuSlZfd2l1bV9VbWdESDV6dkU0RHc5ZTZTcjRWaVItakhjdjNzcTJKckd5WmlOcnE?oc=5)
+
+---
+
+### [¿Por qué aumentan los diagnósticos de autismo y TDAH? Un estudio de 2,2 millones de menores aporta una pista](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1BLNk9TM2Z6bEpsaEE0RW9VOFk4Sm96dGlVdXh5bzE5ZzFINThKaGRGR3FlaWdMMUxNVmt6RE5VdWNUSDJZQURiaE9aZ1pIR3dmZkNxWnNfdkZ3X216X09qYmhoT0tnazlzT05NaVVPbXVEVF9OdENyMFNmTjY2NzQ4dlhONjd3WVRiVk9nLWNzQXNJY3hHNHJPVHVvVnJVMXJQZGxmbw?oc=5)
+
+2026-12-26
+
+Fuente: [DUPLOS.CL](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1BLNk9TM2Z6bEpsaEE0RW9VOFk4Sm96dGlVdXh5bzE5ZzFINThKaGRGR3FlaWdMMUxNVmt6RE5VdWNUSDJZQURiaE9aZ1pIR3dmZkNxWnNfdkZ3X216X09qYmhoT0tnazlzT05NaVVPbXVEVF9OdENyMFNmTjY2NzQ4dlhONjd3WVRiVk9nLWNzQXNJY3hHNHJPVHVvVnJVMXJQZGxmbw?oc=5)
+
+---
+
+### [Estudio revela por qué han aumentado los diagnósticos de autismo y TDAH](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkhxX3hzaGZzVGJJNHJoTG5ET2xyaW4tMVJxc2RLSmMyTkJ3cTVCenNUQ1dhU01fX3VfX0NoVUdmeG93VmJOZDhMS0pyNGRvTTMyYkJsVWRZb1pYaTYxckhiRUFmVWoxYzV3MEpoS1NmSHZBQV84a2tFRHpGd1lnMWtoN1F5Q005UXNuMXo3emNNLUx4NlZqZEhBd2V4S3FkRUhTU3VkUGVSYzg?oc=5)
+
+2026-12-26
+
+Fuente: [Teletrece](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkhxX3hzaGZzVGJJNHJoTG5ET2xyaW4tMVJxc2RLSmMyTkJ3cTVCenNUQ1dhU01fX3VfX0NoVUdmeG93VmJOZDhMS0pyNGRvTTMyYkJsVWRZb1pYaTYxckhiRUFmVWoxYzV3MEpoS1NmSHZBQV84a2tFRHpGd1lnMWtoN1F5Q005UXNuMXo3emNNLUx4NlZqZEhBd2V4S3FkRUhTU3VkUGVSYzg?oc=5)
+
+---
+
+### [Un estudio masivo explica por qué cada vez hay más diagnósticos de autismo y TDAH - La Tercera](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFQblp5ZVVmV045djU2cmJfV0ZZc2VRUkhmVXo2Z3MwRUdEejBybnEzUG9ZbkRrYWk1TzI4Si1VTzBvbDNhN2hUNUtWWkFFNUd4XzA3NmNmT0hTRExZZ2JNRkNBc3I5TUJxa3NlSXdzNFNEcWZEakU5T3RHRXZPMHRkME9OdVNGdTJPM3BUQ2toMmhRdDJJRDVHak9jeFYwQzBFTHB6TjM5SVN0M3psVjMyYm83cHc3V3VQbTJKSkR6dUhhQXfSAecBQVVfeXFMTS1mWDNHdmN2SlBkR2lIc0N3Qy1ybDJycFUzYVpoMTJ2aloxcy0wYmRzNFkyV3ZsWHBndkEyUE5Fdkg0MS11RVExYVZKZVg5SXV4aWxERjdDR3ZHLXdjZzNQOVZvZVZJWVMybTRsdUZsakxhYVNoaUR2WllhbnFrYkNxS2VhUm4yYjdTYmUtMEZOSGNoYzFvWkc3c3k2QlpoZnc2MXFabEpCT0FSM3RlWnUzZ1NCSHVLOUcxeUJmZ2lNOHV2N0RYYk9EM1JNSENRSDRBQjR1bkNqUDNjQ29BeDg2YnZfcVFZ?oc=5)
+
+2026-12-26
+
+Fuente: [La Tercera](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFQblp5ZVVmV045djU2cmJfV0ZZc2VRUkhmVXo2Z3MwRUdEejBybnEzUG9ZbkRrYWk1TzI4Si1VTzBvbDNhN2hUNUtWWkFFNUd4XzA3NmNmT0hTRExZZ2JNRkNBc3I5TUJxa3NlSXdzNFNEcWZEakU5T3RHRXZPMHRkME9OdVNGdTJPM3BUQ2toMmhRdDJJRDVHak9jeFYwQzBFTHB6TjM5SVN0M3psVjMyYm83cHc3V3VQbTJKSkR6dUhhQXfSAecBQVVfeXFMTS1mWDNHdmN2SlBkR2lIc0N3Qy1ybDJycFUzYVpoMTJ2aloxcy0wYmRzNFkyV3ZsWHBndkEyUE5Fdkg0MS11RVExYVZKZVg5SXV4aWxERjdDR3ZHLXdjZzNQOVZvZVZJWVMybTRsdUZsakxhYVNoaUR2WllhbnFrYkNxS2VhUm4yYjdTYmUtMEZOSGNoYzFvWkc3c3k2QlpoZnc2MXFabEpCT0FSM3RlWnUzZ1NCSHVLOUcxeUJmZ2lNOHV2N0RYYk9EM1JNSENRSDRBQjR1bkNqUDNjQ29BeDg2YnZfcVFZ?oc=5)
+
+---
+
+### [Ocho clínicas privadas de TDAH suman £682 millones en ingresos](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5)
+
+2026-12-25
+
+Fuente: [Periskopi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5)
+
+---
+
+### [TDAH y sueño: cómo influyen en la carrera profesional - Fast Company México](https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5)
+
+2026-12-25
+
+Fuente: [Fast Company México](https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5)
+
+---
+
+### [Santi Millán revela que sus dos hijos heredaron su TDAH](https://news.google.com/rss/articles/CBMicEFVX3lxTFAxaUNXUi1zeVNMcjlzZFMzYS11ZkR6aGZuVjEyRnZ4aXJUTXA3cGtRYlVhcEczR2w1SlkwUG5MOVVPU0RQeXNVWFhtTm1ReDdyTGNEQXU0WVEwT0g5YnphQmJIVGNuSEpMZFowMG9LaHU?oc=5)
+
+2026-12-25
+
+Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTFAxaUNXUi1zeVNMcjlzZFMzYS11ZkR6aGZuVjEyRnZ4aXJUTXA3cGtRYlVhcEczR2w1SlkwUG5MOVVPU0RQeXNVWFhtTm1ReDdyTGNEQXU0WVEwT0g5YnphQmJIVGNuSEpMZFowMG9LaHU?oc=5)
+
+---
 
 ### [Carolina Molina explica qué es el TDAH, cómo identificar sus señales y la importancia de un diagnóstico profesional - CAMBIO Colombia](https://news.google.com/rss/articles/CBMimAJBVV95cUxNeU95SGpWeFZWWUNreG9fVDcyWF9uemJtSXF4cm01YS1NVm5iMWR1dXI3ZzIyTktWWUlmOXZmQzdhRUJIeTlWT0JzMVdoMHl0WS1KY2pZZmZXa3BzMGVLQ1dnVkxKSThrcUFlYkhWdVNjNjItMmU5UFRNNHBYWmtlaXhBTVpPWDExQmU3S1hkWlhLelE1NUQ2Qy1kd1V0cjdSVXhoSzZkZGc4cmItOXVwWFk3VDJ6QWNiZGI0azhueEg0WW1zR2tfR1drUm1LN3JvTFRrSmtwdnM0TjVKTE14UENaVzlscUI4TGdFcmEtZ3dMTW1qWHY4NGhyUk9VZVEwRi1DWmF2cUVweUlJUTJ6STRLd2Ewb3BI?oc=5)
 

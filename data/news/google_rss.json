@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T13:58:12.566678+00:00",
+  "fetched_at": "2026-12-27T15:27:06.958366+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -14,16 +14,6 @@
       }
     },
     {
-      "id": "f6a1bd4862d2",
-      "title": "La 'polimedicación' preocupa a los médicos de familia: «La gente tiene arsenales de medicamentos en casa» - La Gaceta de Salamanca",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLUVEZXhiOGo1TkliNXhIMUREMWhWcU5vSEZlR2RrN0dIWDQ3Qkdiai01NnhEdlJSTjVMNHFSZ3JVR3FQWGNBUEtPVk11eS05OTNldUd5WlRJVGFUZmxZaWFVMlhrNmVMQ2NWOUg2a2VHdU1idE5qTDd4WDFSNERqMzFvanQwT180ekZTTFRadzJVMTlzNEZMRF94cWRtQW5TTGZScmFaUktuOF9rWGM3amV4M3VwOWpSb0lUbS1lR0pRVkdDUDBfUFFvblVpb3dqR0HSAdcBQVVfeXFMTVNFQVZFcHppZTNCbmVvbVRQUXdXclRSbHlkbzFlRUVZSUNCN3BwcUE0MGFvYllqXzl4YmxuN3Bpb3U5MmZPWFdWWmhBQXNBX0F3aXJCb1VEa3JnY2lDeDBHTEc0NV96MGdBb2lNSzMxQzh4RG00Y25lVnZ3NGl2ajZYNDRjZUEwR3lsNFNKWmZqbFczN3N1aTM3bjhLMmpmZnp0ZE5RNkFyRXFSN1hITWVEelhKWFBrSHRyRTRnbmFQSWtMOXM0cVBGclNHRTdrRDloNVp2dGs?oc=5",
-      "published": "2026-12-27T05:30:00+00:00",
-      "source": {
-        "name": "La Gaceta de Salamanca",
-        "url": "https://www.lagacetadesalamanca.es"
-      }
-    },
-    {
       "id": "9f52f19a10a3",
       "title": "¿Cuánto tengo que pagar por mis medicamentos? - Comunidad de Madrid |",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQOUY0bHk1eks3V19NSGd2NDdLZzk2eER6RU9nV1ZwWEtpNG1aNEduX1lOa3daby0yRVFhMWZDUkNKUFFKUTQzbkpkTVF2V0lZcjc4bktiZnJhdmxSNjlpNnJrcmtYd3RINmFqZHJmQ09YNmN1UC0xOHpB?oc=5",
@@ -31,6 +21,16 @@
       "source": {
         "name": "Comunidad de Madrid |",
         "url": "https://www.comunidad.madrid"
+      }
+    },
+    {
+      "id": "f6a1bd4862d2",
+      "title": "La 'polimedicación' preocupa a los médicos de familia: «La gente tiene arsenales de medicamentos en casa» - La Gaceta de Salamanca",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLUVEZXhiOGo1TkliNXhIMUREMWhWcU5vSEZlR2RrN0dIWDQ3Qkdiai01NnhEdlJSTjVMNHFSZ3JVR3FQWGNBUEtPVk11eS05OTNldUd5WlRJVGFUZmxZaWFVMlhrNmVMQ2NWOUg2a2VHdU1idE5qTDd4WDFSNERqMzFvanQwT180ekZTTFRadzJVMTlzNEZMRF94cWRtQW5TTGZScmFaUktuOF9rWGM3amV4M3VwOWpSb0lUbS1lR0pRVkdDUDBfUFFvblVpb3dqR0HSAdcBQVVfeXFMTVNFQVZFcHppZTNCbmVvbVRQUXdXclRSbHlkbzFlRUVZSUNCN3BwcUE0MGFvYllqXzl4YmxuN3Bpb3U5MmZPWFdWWmhBQXNBX0F3aXJCb1VEa3JnY2lDeDBHTEc0NV96MGdBb2lNSzMxQzh4RG00Y25lVnZ3NGl2ajZYNDRjZUEwR3lsNFNKWmZqbFczN3N1aTM3bjhLMmpmZnp0ZE5RNkFyRXFSN1hITWVEelhKWFBrSHRyRTRnbmFQSWtMOXM0cVBGclNHRTdrRDloNVp2dGs?oc=5",
+      "published": "2026-12-27T05:30:00+00:00",
+      "source": {
+        "name": "La Gaceta de Salamanca",
+        "url": "https://www.lagacetadesalamanca.es"
       }
     },
     {
@@ -44,13 +44,13 @@
       }
     },
     {
-      "id": "37ce44418cec",
-      "title": "La crisis de salud en Cuba que redujo a la mitad la disponibilidad de medicamentos y dejó 34,000 médicos menos en cuatro años - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeGZCd2hKMmNIaC1tS09PWDdiaG9wZW0yakVybE5HTjNsSHZneE96bWpjWjZVUjJYeGFiVFNtUU1JUmJDbnhGWXo0ZlNjWU5wVlZhbHJnQUcybEhnM0dmTzBOdnc2NTJTVmRRUmFIajlfdHVBTVBOclRDUlZKaFY0a0szeW13NjFnRVl1dWU2U2NYT3dIdVVxVHQ4WGZPLVVtbmdJMkdGYUtmaXpWYmFSVEotRzZxb19INVdzWHlQN1ltbU5ZZGhIR0pZZE93WTN2NDMzaVhBQlozeEtlc2cyMGppMWxVSks2X19JMEp6NE1HcXlkdlExWdIBkwJBVV95cUxPa184dzRPX084bVVmeDh4R2VvOEQ5R0VXZ05ubG4tUm5HMGNFVzYxMDJzQkhaTVotZkRXNjZoSXV0anZUWDVUWUEyWmdzS2hWZHdtU3ppTENNbkZLUHRBbUlBanVDelhqTGkydVZUN0tDMkNXdXR0cVYzRk5wempFUERNbEFpa2UzNzBEaWVIYkJ3T1U2VUtvUEd1a2k3MElsZF9hUVotblVOWURyT1NuVnFqRFEtWHdnTElERG9VZllkUjdPSWNLVzZpM2dHZnoyUlU4MEE4QjhOcGdKa0k0V2RsNWJDYnRsbDFxYjlDQXBYZmZtUzE2dWVsR09DZjdkZm1WRFp2SnpSX3RjVkh0MGxyaw?oc=5",
-      "published": "2026-12-26T15:52:00+00:00",
+      "id": "fabd259b0994",
+      "title": "Alejandra Pérez, 20 años con una rara enfermedad neuromuscular: 'Yo tenía una vida y ahora hago lo que puedo' - El Periódico",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVpuZjdWOE9NcFhiaE1nanhGdXNPNVJoNWlvMndIZU9iYUpwMzhyNUVCNUlDUHA2ZWR0a2ZqQzlfWnQtMEsyNGM4MXMtbDhMcHVoR2FkLXZjU2pZMmNMYXNZUWN3T0ozSGVKandPM1NIblo5Z0JSYmVMVU1vU01DUnY1TDR5UC1QZE1mbDV3OTFxYm1WWDU3aWRfVWJtbkZIMlNpdWg1cnpKM3ZDQWY0MDBnVWk?oc=5",
+      "published": "2026-12-27T14:00:24+00:00",
       "source": {
-        "name": "Infobae",
-        "url": "https://www.infobae.com"
+        "name": "El Periódico",
+        "url": "https://www.elperiodico.com"
       }
     },
     {
@@ -64,13 +64,13 @@
       }
     },
     {
-      "id": "ec565da259af",
-      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5",
-      "published": "2026-12-24T13:02:39+00:00",
+      "id": "37ce44418cec",
+      "title": "La crisis de salud en Cuba que redujo a la mitad la disponibilidad de medicamentos y dejó 34,000 médicos menos en cuatro años - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeGZCd2hKMmNIaC1tS09PWDdiaG9wZW0yakVybE5HTjNsSHZneE96bWpjWjZVUjJYeGFiVFNtUU1JUmJDbnhGWXo0ZlNjWU5wVlZhbHJnQUcybEhnM0dmTzBOdnc2NTJTVmRRUmFIajlfdHVBTVBOclRDUlZKaFY0a0szeW13NjFnRVl1dWU2U2NYT3dIdVVxVHQ4WGZPLVVtbmdJMkdGYUtmaXpWYmFSVEotRzZxb19INVdzWHlQN1ltbU5ZZGhIR0pZZE93WTN2NDMzaVhBQlozeEtlc2cyMGppMWxVSks2X19JMEp6NE1HcXlkdlExWdIBkwJBVV95cUxPa184dzRPX084bVVmeDh4R2VvOEQ5R0VXZ05ubG4tUm5HMGNFVzYxMDJzQkhaTVotZkRXNjZoSXV0anZUWDVUWUEyWmdzS2hWZHdtU3ppTENNbkZLUHRBbUlBanVDelhqTGkydVZUN0tDMkNXdXR0cVYzRk5wempFUERNbEFpa2UzNzBEaWVIYkJ3T1U2VUtvUEd1a2k3MElsZF9hUVotblVOWURyT1NuVnFqRFEtWHdnTElERG9VZllkUjdPSWNLVzZpM2dHZnoyUlU4MEE4QjhOcGdKa0k0V2RsNWJDYnRsbDFxYjlDQXBYZmZtUzE2dWVsR09DZjdkZm1WRFp2SnpSX3RjVkh0MGxyaw?oc=5",
+      "published": "2026-12-26T15:52:00+00:00",
       "source": {
-        "name": "El Periódico",
-        "url": "https://www.elperiodico.com"
+        "name": "Infobae",
+        "url": "https://www.infobae.com"
       }
     },
     {
@@ -91,16 +91,6 @@
       "source": {
         "name": "elDiario.es",
         "url": "https://quo.eldiario.es"
-      }
-    },
-    {
-      "id": "ef9a3d800e31",
-      "title": "La Navidad pone a prueba la adherencia a los medicamentos: “Mejora más cuando el tratamiento se integra en las rutinas” - ConSalud",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdTlhRjhMU3JoZ3pfcVZTMmU3ckxoWl83R0VBWXd4WU44UVBIak9aczZLU25nVlZ2eTVGTDJqSGtwTGxYSXFGb0ZiQ2lYQmhpNUFtdUQtd3RhZ2hDTDdRbHJYeG9FMjVtQURuMzhHdjIxdzhjckVhUTktMTJaM2MxTEkxYnNBVWNiaG1xWVY5VVZmUkdKc0RrMGFaeDJYeHFaRVlGNU00WXBFTDNiV09DYVZBcWQtMEUxSG5ESWhYYjFRaUpndFNrUG52YWExQndNV3VqSHZ2WnlFOXN2NW41S0lRblVJbG05Tm9V?oc=5",
-      "published": "2026-12-23T13:30:02+00:00",
-      "source": {
-        "name": "ConSalud",
-        "url": "https://www.consalud.es"
       }
     },
     {
@@ -154,16 +144,6 @@
       }
     },
     {
-      "id": "92fc609bd62f",
-      "title": "Estos han sido los medicamentos veterinarios más destacados que se han aprobado en España en 2026 - Animal’s Health",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakhpMGZFdlBSV2VWMzNBd3ZvVVFYZ1VRNmZhck1BVENsRDZNblhKNGl6NTJFdkJqOWlWMEhEY2ZqcXJRVkQ0Mmk3T0l2ejF0UXlNSWRVZmV4czBhQ3d0TjdidS1MSTB0bm0zZE0xdFhObnFtb3Q4cG9YWXRfdGlfb1FBTEdqemxZWUJwZzVJaTA1QzVNZGNvc2tXaXNDWUVW0gGmAUFVX3lxTFBUZFFaTS1UTzNXeUVqTHBJU2dldlRIdUhYLWtMMGtrcXlmMXJ4cXlTV0lPTmVaRC1ZOVVWMWxITTZocnhBVHhfMXM2Y2dvOW5WeU9jUVVxVFZrcHpNVTNhd3hDamUwU2N5b1k2bWZuMjAxMjExdG1JZ204VkExeW9JQWxsS282M3V4bDRIZXJSd3Nodzc5N2owZDluYmg1SkJ0UzRXV3c?oc=5",
-      "published": "2026-12-24T10:46:00+00:00",
-      "source": {
-        "name": "Animal’s Health",
-        "url": "https://www.animalshealth.es"
-      }
-    },
-    {
       "id": "48df7d5a6157",
       "title": "Más de 1.000 pacientes se han beneficiado ya de la entrega en proximidad de medicamentos de dispensación hospitalaria en zonas de intensa y extrema despoblación - Gobierno de Castilla-La Mancha",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeExpaWp1X2EzbE8xQ1ZLSWFkYjRXY0VKVVV3M2h2c2dZREVWZEtaMF84d2cwcDBQd2QtZDRtcDZNU1dkTFJiamM0LXJwaVB1V09TTHJRam8tRFJ6QXBjVHBSVzFLY09NSDlRalRoS21BZXBtWWl1NDV3a3NUUHhTOFE1dUFpRDQ5V3JjUUJyZnoxOU50ZUFMZGpTOU5ReUd4RE5id0kybFl5SVUtY0o3bDdqQklmM3pfN1VXNXR2Umd5LUpDRUN1ZmRNWUZSalhLZURjYklPeDhPWjctaFgwMg?oc=5",
@@ -174,6 +154,16 @@
       }
     },
     {
+      "id": "ac6038813706",
+      "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pQ21XZWY5b2ZBRlpfMnJndllJUW9aaDlpbE5HOV9NUmNaRXFMb2RXSHVmVk4tWGRsajJzUHU0QnNORk1Wd2JTcEQzUGxzemRGQ1dzclh4YTJ5X2VEa0NmRjhUbTFmV3BhYUE?oc=5",
+      "published": "2026-06-09T11:58:27+00:00",
+      "source": {
+        "name": "Ministerio de Sanidad",
+        "url": "https://www.sanidad.gob.es"
+      }
+    },
+    {
       "id": "25fff2bf90dd",
       "title": "Falsos medicamentos - Comunidad de Madrid |",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56YmN6RmpNdGhrUFBoRTAzTGhJSWNjVmJXVnQ3QUdiaGJ4cWVzTWRnZXRVVFEycU5FVWhIcERPZ19faWppSU1Jbk9qRzJ0WlVwUnpJc1Bxa3NjSjBibjhQS1RRVm0?oc=5",
@@ -181,6 +171,16 @@
       "source": {
         "name": "Comunidad de Madrid |",
         "url": "https://www.comunidad.madrid"
+      }
+    },
+    {
+      "id": "ec565da259af",
+      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5",
+      "published": "2026-12-24T13:02:39+00:00",
+      "source": {
+        "name": "El Periódico",
+        "url": "https://www.elperiodico.com"
       }
     },
     {
@@ -201,16 +201,6 @@
       "source": {
         "name": "Comunidad de Madrid |",
         "url": "https://www.comunidad.madrid"
-      }
-    },
-    {
-      "id": "ac6038813706",
-      "title": "Prensa y comunicación - Noticias - Ministerio de Sanidad",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pQ21XZWY5b2ZBRlpfMnJndllJUW9aaDlpbE5HOV9NUmNaRXFMb2RXSHVmVk4tWGRsajJzUHU0QnNORk1Wd2JTcEQzUGxzemRGQ1dzclh4YTJ5X2VEa0NmRjhUbTFmV3BhYUE?oc=5",
-      "published": "2026-06-09T11:58:27+00:00",
-      "source": {
-        "name": "Ministerio de Sanidad",
-        "url": "https://www.sanidad.gob.es"
       }
     },
     {
@@ -244,26 +234,6 @@
       }
     },
     {
-      "id": "c7a4dc7058dc",
-      "title": "La «potencia médica» que se vacía: Cuba tiene 34.000 médicos menos que en 2021 y solo la mitad de los... - CiberCuba",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTdGUXBMR3V3TGVpVnhjTFYzZWI2Y0l1SzVyVWtNTUxTX3JVME5XbTlWQU1KM2ppWlhkUGZvNmM3dGNxSDl2SWMtTlNucmY4RVpDYms0aGFGQTIxQjF0THNyV3M4SlhJdUJjejdHWWp3NXFOS183d2FUaFJBaFE5WlJSM05faHR5ZzBGWUhyeGVBQ2hySDBTLW40bjA4UXdsOUdONmxLdF9DZThDRERubmMwZWM2U0E2b2FpcGxEWkVHX19w0gHEAUFVX3lxTE5FN0ZRcExHdXdMZWlWeGNMVjNlYjZjSXVLNXJVa01NTFNfclUwTldtOVZBTUozamlaWGRQZm82Yzd0Y3FIOXZJYy1OU25yZjhFWkNiazRoYUZBMjFCMXRMc3JXczhKWEl1QmN6N0dZanc1cU5LXzd3YVRoUkFoUTlaUlIzTl9odHlnMEZZSHJ4ZUFDaHJIMFMtbjRuMDhRd2w5R042bEt0X0NlOENERG5uYzBlYzZTQTZvYWlwbERaRUdfX3A?oc=5",
-      "published": "2026-12-26T19:35:18+00:00",
-      "source": {
-        "name": "CiberCuba",
-        "url": "https://www.cibercuba.com"
-      }
-    },
-    {
-      "id": "e1b8718dbaff",
-      "title": "Los avances médicos de 2026 que dejan esperanza: del cáncer de páncreas a los niños que han vuelto a oír - El Faro de La Palma",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5",
-      "published": "2026-12-27T10:17:02+00:00",
-      "source": {
-        "name": "El Faro de La Palma",
-        "url": "https://elfarodelapalma.es"
-      }
-    },
-    {
       "id": "a2687c4e4634",
       "title": "Retatrutida, orforglipron y los medicamentos para adelgazar que vienen: qué se sabe - CardioTeca",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2d6eXQ5UUF4dFRLOVpNVFkzNnR2ZGltM3V0YW5vbFppLThhU1lRamJQY1UteWVwX3ZrNThkU1p2RTFJWkg4N0M5Y25tN190Q2M4UThiUktGWW5DbFBwX3NMZkZzekVsVndxa1RxSERtRjVtOGxQZDNBTnFhVzhTZUJXVGlZWXhETjUyTS1RbThlN0kyeEFjdVYydk8?oc=5",
@@ -291,6 +261,26 @@
       "source": {
         "name": "Ministerio de Sanidad",
         "url": "https://www.sanidad.gob.es"
+      }
+    },
+    {
+      "id": "e1b8718dbaff",
+      "title": "Los avances médicos de 2026 que dejan esperanza: del cáncer de páncreas a los niños que han vuelto a oír - El Faro de La Palma",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5",
+      "published": "2026-12-27T10:17:02+00:00",
+      "source": {
+        "name": "El Faro de La Palma",
+        "url": "https://elfarodelapalma.es"
+      }
+    },
+    {
+      "id": "c7a4dc7058dc",
+      "title": "La «potencia médica» que se vacía: Cuba tiene 34.000 médicos menos que en 2021 y solo la mitad de los... - CiberCuba",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTdGUXBMR3V3TGVpVnhjTFYzZWI2Y0l1SzVyVWtNTUxTX3JVME5XbTlWQU1KM2ppWlhkUGZvNmM3dGNxSDl2SWMtTlNucmY4RVpDYms0aGFGQTIxQjF0THNyV3M4SlhJdUJjejdHWWp3NXFOS183d2FUaFJBaFE5WlJSM05faHR5ZzBGWUhyeGVBQ2hySDBTLW40bjA4UXdsOUdONmxLdF9DZThDRERubmMwZWM2U0E2b2FpcGxEWkVHX19w0gHEAUFVX3lxTE5FN0ZRcExHdXdMZWlWeGNMVjNlYjZjSXVLNXJVa01NTFNfclUwTldtOVZBTUozamlaWGRQZm82Yzd0Y3FIOXZJYy1OU25yZjhFWkNiazRoYUZBMjFCMXRMc3JXczhKWEl1QmN6N0dZanc1cU5LXzd3YVRoUkFoUTlaUlIzTl9odHlnMEZZSHJ4ZUFDaHJIMFMtbjRuMDhRd2w5R042bEt0X0NlOENERG5uYzBlYzZTQTZvYWlwbERaRUdfX3A?oc=5",
+      "published": "2026-12-26T19:35:18+00:00",
+      "source": {
+        "name": "CiberCuba",
+        "url": "https://www.cibercuba.com"
       }
     },
     {
@@ -364,16 +354,6 @@
       }
     },
     {
-      "id": "152b32d15c05",
-      "title": "“Compartir lo que tenemos”: cómo una isla bloqueada se convirtió en potencia médica - Diario Socialista",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRktJX1p1dFZ1dHB2MkcxXzRkZ3B4NWxkT0pvTTFGbXJBWUxoTU1lRmJNMDdtUDF5cHFoa0dITWZQUmdQeGZXc21KMDYyR0hqNzJISHgwSk95ZzdZYjZpaXFmODBvdTRMTzJkY3dFcE4zdnZuMXI1VDN2cnhlblZlRjlxRkoxRzYwWURFN0kxSmtVRHltUHBSbGZ3Y1dacHk2bGVFdVlMdzVvN0RrWHZiRXZRTUx2cFhaQVZ4TzJB?oc=5",
-      "published": "2026-12-27T06:04:15+00:00",
-      "source": {
-        "name": "Diario Socialista",
-        "url": "https://diariosocialista.net"
-      }
-    },
-    {
       "id": "42912d214e74",
       "title": "La nueva app Salud Más Fácil ya está disponible para consultar información sobre medicamentos en lectura fácil - Plena Inclusión Madrid",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWdQcXM1bmhKS1FLekEwNnFORzBCcHUtMmpTM3VMNlBqVFRQWUg4cWdLWnBYQTFOdkh4Z2Z0Z2sxVjY5NEZPUDFHZXNoa19XTnBIbGViZGVWQkgyS0ZWQnVIQmd5VUUza0swWGp5VW9yUFNwRTR4c1VPcFlOMmZIUXFBcWpzMHlKZGQ0QThibU5oTERIOVpxcDVwRE1BN2JOQkJYMGprSmpHanZkZVNSWVJQVVR2bWY1OFNoQkc2TURQM3REc2tfRnZEeVZ5X0tfWVFnbm44QWV4cTJn?oc=5",
@@ -381,6 +361,16 @@
       "source": {
         "name": "Plena Inclusión Madrid",
         "url": "https://plenainclusionmadrid.org"
+      }
+    },
+    {
+      "id": "b46ed12872f3",
+      "title": "El valor social influirá en la financiación de medicamentos - Roche España",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVNuX3ZXT05YWnR2d0w5RVV2YWdqOXNWUEhEN21pd21TdlFPR0xOX0R3WE9qMldTY1RCOHpSenU5SlVoeEtidHZ0TG81dzhPSHhFbXhhdUZsYWpyb1dpeldfS1NwcGNqZFNTRXFDdGFjU0ZpaXRMQlBNcEcxZ1hRZVkySDNnaFJ6YnZlcW4tbkotVVFDUjhOc2tPN1h0OWE4S2c?oc=5",
+      "published": "2026-07-02T07:00:00+00:00",
+      "source": {
+        "name": "Roche España",
+        "url": "https://www.roche.es"
       }
     },
     {
@@ -394,23 +384,13 @@
       }
     },
     {
-      "id": "a8a4a40ea2b2",
-      "title": "Tomar helado después de una operación no acelera la recuperación, pero podría ayudar contra las náuseas - 20 Minutos",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWTkydHNxVmVfenhJaElNVy1qay1rb3N2NVJQQ3ZLTDdUd3BTMmtEVklldUhkSnp5RXRUbW41Q1pfNjhSMl9POFN5UGVCdXJZbFpHQXUzVGk3NDVOYi1JZ1JQQUdTRnpEWTR0UGdzQzgxY3FseWhuWVlEaUVnMm5WemNyUUpGN1NqODV1RGNrUHBpc084VlB1UU5ZWDFzVk9hOUdRQzhQRG9ZRXBkcmowNFVfZkt1NmJINk5uTE9UTHViV1lCLW92Zmc1WWs4c0ZuMi1RVGNwRURoUQ?oc=5",
-      "published": "2026-12-26T15:20:53+00:00",
+      "id": "152b32d15c05",
+      "title": "“Compartir lo que tenemos”: cómo una isla bloqueada se convirtió en potencia médica - Diario Socialista",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRktJX1p1dFZ1dHB2MkcxXzRkZ3B4NWxkT0pvTTFGbXJBWUxoTU1lRmJNMDdtUDF5cHFoa0dITWZQUmdQeGZXc21KMDYyR0hqNzJISHgwSk95ZzdZYjZpaXFmODBvdTRMTzJkY3dFcE4zdnZuMXI1VDN2cnhlblZlRjlxRkoxRzYwWURFN0kxSmtVRHltUHBSbGZ3Y1dacHk2bGVFdVlMdzVvN0RrWHZiRXZRTUx2cFhaQVZ4TzJB?oc=5",
+      "published": "2026-12-27T06:04:15+00:00",
       "source": {
-        "name": "20 Minutos",
-        "url": "https://www.20minutos.es"
-      }
-    },
-    {
-      "id": "b46ed12872f3",
-      "title": "El valor social influirá en la financiación de medicamentos - Roche España",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVNuX3ZXT05YWnR2d0w5RVV2YWdqOXNWUEhEN21pd21TdlFPR0xOX0R3WE9qMldTY1RCOHpSenU5SlVoeEtidHZ0TG81dzhPSHhFbXhhdUZsYWpyb1dpeldfS1NwcGNqZFNTRXFDdGFjU0ZpaXRMQlBNcEcxZ1hRZVkySDNnaFJ6YnZlcW4tbkotVVFDUjhOc2tPN1h0OWE4S2c?oc=5",
-      "published": "2026-07-02T07:00:00+00:00",
-      "source": {
-        "name": "Roche España",
-        "url": "https://www.roche.es"
+        "name": "Diario Socialista",
+        "url": "https://diariosocialista.net"
       }
     },
     {
@@ -431,16 +411,6 @@
       "source": {
         "name": "Diariofarma",
         "url": "https://diariofarma.com"
-      }
-    },
-    {
-      "id": "41370c3478c3",
-      "title": "El Ministerio de Salud exige que no haya escasez de medicamentos durante las festividades del Año Nuevo Lunar de 2027. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWmFSQ1dLbC1fZU5wR25DVks3OWlGbXBEY29rNUZ6dXJLNVAwS0FCZGlXLUw5WkFHdjlSek9ZVDBFX0UzSXlVamxFUElwS01ZaVQ2VXNmemx6eDg4SGc3bG9jdm92ektST1hBTDdSU2s0YnBheURIVF9MeUNVYTduMGJFVUs3OVpSSUQ4dklOWQ?oc=5",
-      "published": "2026-12-27T06:44:07+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -511,6 +481,26 @@
       "source": {
         "name": "Euskadi.eus",
         "url": "https://www.euskadi.eus"
+      }
+    },
+    {
+      "id": "41370c3478c3",
+      "title": "El Ministerio de Salud exige que no haya escasez de medicamentos durante las festividades del Año Nuevo Lunar de 2027. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWmFSQ1dLbC1fZU5wR25DVks3OWlGbXBEY29rNUZ6dXJLNVAwS0FCZGlXLUw5WkFHdjlSek9ZVDBFX0UzSXlVamxFUElwS01ZaVQ2VXNmemx6eDg4SGc3bG9jdm92ektST1hBTDdSU2s0YnBheURIVF9MeUNVYTduMGJFVUs3OVpSSUQ4dklOWQ?oc=5",
+      "published": "2026-12-27T06:44:07+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
+      "id": "a8a4a40ea2b2",
+      "title": "Tomar helado después de una operación no acelera la recuperación, pero podría ayudar contra las náuseas - 20 Minutos",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWTkydHNxVmVfenhJaElNVy1qay1rb3N2NVJQQ3ZLTDdUd3BTMmtEVklldUhkSnp5RXRUbW41Q1pfNjhSMl9POFN5UGVCdXJZbFpHQXUzVGk3NDVOYi1JZ1JQQUdTRnpEWTR0UGdzQzgxY3FseWhuWVlEaUVnMm5WemNyUUpGN1NqODV1RGNrUHBpc084VlB1UU5ZWDFzVk9hOUdRQzhQRG9ZRXBkcmowNFVfZkt1NmJINk5uTE9UTHViV1lCLW92Zmc1WWs4c0ZuMi1RVGNwRURoUQ?oc=5",
+      "published": "2026-12-26T15:20:53+00:00",
+      "source": {
+        "name": "20 Minutos",
+        "url": "https://www.20minutos.es"
       }
     },
     {
@@ -594,23 +584,13 @@
       }
     },
     {
-      "id": "cdaf370df728",
-      "title": "Medicamento cubano contra el alzhéimer obtiene su registro sanitario definitivo - Noticias Venevisión",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1JacHQwcnR6aEVxMm1qZnp2NlJBOUlFQndPTGdWb0FRaHJQUjg1U2hlSGRRVWEyZ0VpSU5FRmktT2dhU250dHpxRVhIZkpHVlUxNXRhUE1NOWpKaERza1ROaVpibEdTaER3aHBVNXMzTnllQ0o0OVVhTVRzdmtCNGtaRzM2cWxCcW5TM1hEUGNlekdTNnplbHRDZHoyLVFuRVJ6UlNGRDV3eUlpclBvYXYteEU1VHRLdHFJQ21qU2hNYlE?oc=5",
-      "published": "2026-12-26T23:44:00+00:00",
+      "id": "367f57d6035f",
+      "title": "Un estudio destapa nueve muertes por el uso de Nolotil en dos años en Alicante, siete de ellas de pacientes británicos - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUmJKaTRlSVp3SU04aEZLQmYtT0JmU1lyekhNc0hfVnRtWTZyWmhvQkZQekJxek5uSm9Ra2lybXdadWZ5cXVJem03aW16M1BGYXlhV294LVlZblQtMmtvY1hTaTlIc3UtS2RobTdIZjRmX0ZzeFllcE5IM1pIMHBLbjBfTjBUNGxWTjMtTFlmWnVzbzhOM1JnRXc5czc2RWlFaVZRSkdxVUpJbFl2LUx0emhSdE95eVNTbUJJbUNYcUw3UHZDcE1Wd2N6MGptbDBaNTQ4dkpyc2hIVzBsYmt0d0QxdFdUa1c3NE96S216OHQ4ellCVlprU21vcnF3YTTSAZMCQVVfeXFMT1JVM0pldjBPTGQyeTJYVV9mU1ExV3ppMzF6LS1MZlV2a3JRd3hiRDAxQVVtdlhpVS1IcmZtVlpCQWpVNktGTTYyWEsyTWtrZzFxdnNHdTF6UENlc2VpTzhob1RxX3g0ODBoRDZkSE4zbUhRSVhCSV9ObE1iSXRKc0ZIbGZxV1JTYnByemRkdXEzcmZzTjQ4UFF3RkNnR2NKVXBlVUExNlMtampUTzVnVEJRVk0tbXFXQzBELU41em82VzY5SEJHa2pQLU1TYnFQU1lTTzhxMGRXaTNCUkQycnVNQlF0SzBQQ0VwZV9pclZyMm5LSUtOWFZ6bmR1UjBUTGpYdW5xSFQ4dGVZUVc3NXNIdG8?oc=5",
+      "published": "2026-11-15T08:00:00+00:00",
       "source": {
-        "name": "Noticias Venevisión",
-        "url": "https://noticiasvenevision.com"
-      }
-    },
-    {
-      "id": "748318d24b6e",
-      "title": "Medicamentos falsos, un peligro oculto que amenaza vidas en Ecuador - El Diario Ecuador",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXpCUjMxa2ZjWmpGZVEzSU5HejllNTFMYmRSN1NDeHlTWnVhcUVVQjloRmRHOXNqNVYwM3MxZ29HdUhuNnUxX1doak5jMVpzOXppUG1USXdTN0lGLV9GU0E4Qi0wUS0tQTAyS0VvaWlRa3hhTmpvM1dySENwakxqa3ljLW9oTXdCUHFRazhKNlprc20ybmNjTFJIU3FOTVBkc281V21IMEJmeTN2?oc=5",
-      "published": "2026-12-27T12:00:00+00:00",
-      "source": {
-        "name": "El Diario Ecuador",
-        "url": "https://www.eldiario.ec"
+        "name": "EL PAÍS",
+        "url": "https://elpais.com"
       }
     },
     {
@@ -624,33 +604,23 @@
       }
     },
     {
-      "id": "367f57d6035f",
-      "title": "Un estudio destapa nueve muertes por el uso de Nolotil en dos años en Alicante, siete de ellas de pacientes británicos - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUmJKaTRlSVp3SU04aEZLQmYtT0JmU1lyekhNc0hfVnRtWTZyWmhvQkZQekJxek5uSm9Ra2lybXdadWZ5cXVJem03aW16M1BGYXlhV294LVlZblQtMmtvY1hTaTlIc3UtS2RobTdIZjRmX0ZzeFllcE5IM1pIMHBLbjBfTjBUNGxWTjMtTFlmWnVzbzhOM1JnRXc5czc2RWlFaVZRSkdxVUpJbFl2LUx0emhSdE95eVNTbUJJbUNYcUw3UHZDcE1Wd2N6MGptbDBaNTQ4dkpyc2hIVzBsYmt0d0QxdFdUa1c3NE96S216OHQ4ellCVlprU21vcnF3YTTSAZMCQVVfeXFMT1JVM0pldjBPTGQyeTJYVV9mU1ExV3ppMzF6LS1MZlV2a3JRd3hiRDAxQVVtdlhpVS1IcmZtVlpCQWpVNktGTTYyWEsyTWtrZzFxdnNHdTF6UENlc2VpTzhob1RxX3g0ODBoRDZkSE4zbUhRSVhCSV9ObE1iSXRKc0ZIbGZxV1JTYnByemRkdXEzcmZzTjQ4UFF3RkNnR2NKVXBlVUExNlMtampUTzVnVEJRVk0tbXFXQzBELU41em82VzY5SEJHa2pQLU1TYnFQU1lTTzhxMGRXaTNCUkQycnVNQlF0SzBQQ0VwZV9pclZyMm5LSUtOWFZ6bmR1UjBUTGpYdW5xSFQ4dGVZUVc3NXNIdG8?oc=5",
-      "published": "2026-11-15T08:00:00+00:00",
+      "id": "748318d24b6e",
+      "title": "Medicamentos falsos, un peligro oculto que amenaza vidas en Ecuador - El Diario Ecuador",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXpCUjMxa2ZjWmpGZVEzSU5HejllNTFMYmRSN1NDeHlTWnVhcUVVQjloRmRHOXNqNVYwM3MxZ29HdUhuNnUxX1doak5jMVpzOXppUG1USXdTN0lGLV9GU0E4Qi0wUS0tQTAyS0VvaWlRa3hhTmpvM1dySENwakxqa3ljLW9oTXdCUHFRazhKNlprc20ybmNjTFJIU3FOTVBkc281V21IMEJmeTN2?oc=5",
+      "published": "2026-12-27T12:00:00+00:00",
       "source": {
-        "name": "EL PAÍS",
-        "url": "https://elpais.com"
+        "name": "El Diario Ecuador",
+        "url": "https://www.eldiario.ec"
       }
     },
     {
-      "id": "9f78a6a2af62",
-      "title": "SNS triplica personal, insumos y medicamentos en emergencias - AlMomento.net",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNERpWWFVejk5ekN1d1YwR0ZWdXB4WXRpcHVlbUNhY1oySExXRlphYUNqUVVFSFQydy1ucG5wbUlJRmVFNkFxQ09NbmZfbDNmME9oRFgyMGR4M19NOTFHTWxENWYyVmpYYkIzT0ZCV1ZRNWdiSU44OU53aUFtRWJEb0k4cnByWTJ5M3c?oc=5",
-      "published": "2026-12-27T01:30:00+00:00",
+      "id": "cdaf370df728",
+      "title": "Medicamento cubano contra el alzhéimer obtiene su registro sanitario definitivo - Noticias Venevisión",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1JacHQwcnR6aEVxMm1qZnp2NlJBOUlFQndPTGdWb0FRaHJQUjg1U2hlSGRRVWEyZ0VpSU5FRmktT2dhU250dHpxRVhIZkpHVlUxNXRhUE1NOWpKaERza1ROaVpibEdTaER3aHBVNXMzTnllQ0o0OVVhTVRzdmtCNGtaRzM2cWxCcW5TM1hEUGNlekdTNnplbHRDZHoyLVFuRVJ6UlNGRDV3eUlpclBvYXYteEU1VHRLdHFJQ21qU2hNYlE?oc=5",
+      "published": "2026-12-26T23:44:00+00:00",
       "source": {
-        "name": "AlMomento.net",
-        "url": "https://almomento.net"
-      }
-    },
-    {
-      "id": "3f9c02742a9c",
-      "title": "¿Qué preguntas deberían hacerle las personas mayores a su médico cuando toman varios medicamentos? - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmNuOGxpWDREWEhqYmNpaFp1WUxpRXBiTnJ0X09lLXhrMjBIREoxQ3BDWmlUc1FsZjZnWGpDYTFLMVdyb3RtNEFtZWpyY2c4Skd3UFc5ajRjLVBHenFfWDMtdy1fNlBka1NNNXotTjZKT2JhM1VWWHNXUmpBbkktVEhtT2pSaDg?oc=5",
-      "published": "2026-12-27T00:55:55+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
+        "name": "Noticias Venevisión",
+        "url": "https://noticiasvenevision.com"
       }
     },
     {
@@ -664,6 +634,16 @@
       }
     },
     {
+      "id": "9f78a6a2af62",
+      "title": "SNS triplica personal, insumos y medicamentos en emergencias - AlMomento.net",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNERpWWFVejk5ekN1d1YwR0ZWdXB4WXRpcHVlbUNhY1oySExXRlphYUNqUVVFSFQydy1ucG5wbUlJRmVFNkFxQ09NbmZfbDNmME9oRFgyMGR4M19NOTFHTWxENWYyVmpYYkIzT0ZCV1ZRNWdiSU44OU53aUFtRWJEb0k4cnByWTJ5M3c?oc=5",
+      "published": "2026-12-27T01:30:00+00:00",
+      "source": {
+        "name": "AlMomento.net",
+        "url": "https://almomento.net"
+      }
+    },
+    {
       "id": "701cfebe351f",
       "title": "Pulsos magnéticos contra la depresión resistente a medicamentos - MILENIO",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFd3REF0ZnBfcHVQSDVjYTU2bjhJU3h4TGxFY1VQRUlCSldrRDJxRlRfNHRJUjVfX2UxN18yUHpsSmFDYmVWdXlzXzRhMkQzOVR4dk9DaXY1MmNKRndnOTdOclVLcWNGeUs0bGVGMWRTZnN1UFVqZExNYlFOZ0VuekVzeWVTcGt6eHhJZTNsR3ZhTXBoM2oxLXlzOG0xQdIBngFBVV95cUxOdmJhdW9zdDlSOEdnN3pYMEF3TEJ1SkhfSlJNWVktd0JnT191aEQ4dTMzOTFycWpOUE1selVQZXlfMHNfVFdWUXM1UktRdXV4d25WU0g5R0VIQnlLRHFOUnp6VV9SQVZYZzBoWHB5NlJhdmpjWTh5SXVnWWRyd05IY19UVHZhVXVkQXNwLWlTb3lzSVljTHBVWlpfQnVFQQ?oc=5",
@@ -674,13 +654,13 @@
       }
     },
     {
-      "id": "3f5b07c87bca",
-      "title": "NeuralCIM, el medicamento cubano contra el Alzheimer, obtuvo su registro sanitario - Segunda cita",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONlNuU2c5d1BNNnJBWmFHQkhNRjgxdHBwS1dlLVl4NEFLRVo4bFZjZ3pGdkhTWkRjUllBYjhEX2x5eTA0dDh6WmtsOUZvYnRhMHF2NXZtSmVaOS1qUkxlYTBMMkVPWkR3ZDJOU1hQZXZBS0tDbjdtSWRsUkNGQjFDS01IRzFBMFM1QTZVNg?oc=5",
-      "published": "2026-12-26T14:30:00+00:00",
+      "id": "3f9c02742a9c",
+      "title": "¿Qué preguntas deberían hacerle las personas mayores a su médico cuando toman varios medicamentos? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmNuOGxpWDREWEhqYmNpaFp1WUxpRXBiTnJ0X09lLXhrMjBIREoxQ3BDWmlUc1FsZjZnWGpDYTFLMVdyb3RtNEFtZWpyY2c4Skd3UFc5ajRjLVBHenFfWDMtdy1fNlBka1NNNXotTjZKT2JhM1VWWHNXUmpBbkktVEhtT2pSaDg?oc=5",
+      "published": "2026-12-27T00:55:55+00:00",
       "source": {
-        "name": "Segunda cita",
-        "url": "https://segundacita.blogspot.com"
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -744,6 +724,26 @@
       }
     },
     {
+      "id": "3f5b07c87bca",
+      "title": "NeuralCIM, el medicamento cubano contra el Alzheimer, obtuvo su registro sanitario - Segunda cita",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONlNuU2c5d1BNNnJBWmFHQkhNRjgxdHBwS1dlLVl4NEFLRVo4bFZjZ3pGdkhTWkRjUllBYjhEX2x5eTA0dDh6WmtsOUZvYnRhMHF2NXZtSmVaOS1qUkxlYTBMMkVPWkR3ZDJOU1hQZXZBS0tDbjdtSWRsUkNGQjFDS01IRzFBMFM1QTZVNg?oc=5",
+      "published": "2026-12-26T14:30:00+00:00",
+      "source": {
+        "name": "Segunda cita",
+        "url": "https://segundacita.blogspot.com"
+      }
+    },
+    {
+      "id": "4428891ad9dd",
+      "title": "Ante el aumento de casos de gripe estacional, los médicos advierten contra la automedicación con medicamentos antivirales y antibióticos. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNm94QkNINmtvZGFmTXIxUVhuYWdianFRM19Fck1MUUxZT1kwdmtyNFdsUU5lVHNFbno3NkVxNWZrbmxFN0VIRi1fU3B2eEhDSE5NS0pDSG5BWTUxT2pxbkcyYzhGMkNfRFpDdFlZcEJHMmNCUExaNGpVV3B2Ylk1NXVHTVEyTDJPQ2lVUXZzdUJ4bUdkQ1pHMDd5NkZpcFA5MUdGU0g5bm1LUQ?oc=5",
+      "published": "2026-12-27T14:21:16+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
       "id": "0e4841e39ca4",
       "title": "Cuba aprueba NeuralCIM, un nuevo medicamento contra el Alzheimer - Neuquén News",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGgzdF9VTDkwc1gyUEF0aHh5Uk1SVHhBaUd5X0dET3J2RW9FdHMxdWlPRlJTR3JJZG53RV9oUnRtTVFvejU4SGd2UUhFeE81NmNPbUZ4MGV4T3N5OWFGdF8wUW9Bd0JOSzVfVjlTd3FQZWFLdkNETmJabk1Wc2RsRE1ybVI3QlIyaGRsQWRqOTJwX2VUTzhnQ250eGkzODdJS1c0SFNiTzFTdw?oc=5",
@@ -774,16 +774,6 @@
       }
     },
     {
-      "id": "db4d72d9a25e",
-      "title": "Mifepristona, el medicamento que produce la Provincia, llegará a Junín durante enero - La Verdad Junín",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU0U4d0JfdndIdlFnazM0NzFEYXlDdlVEYldxOXNjcXB0aVZKQmtIampkRm1LdE1BM1pWSkIxN1U4M2lVWVJFNlFBUmlPRmFkU1VhZWlubWw4R2F0aGMtdFhOdFZyRE9CanlYOTRHTml1eC12RzF1VlgxUlFSRHV1MTVLaTJUWWpQUUxOYXJUOHh0V2htNEFraGFyb2hFUFdnSFZvQ2hwd0tLVlN2T29N?oc=5",
-      "published": "2026-12-27T11:16:42+00:00",
-      "source": {
-        "name": "La Verdad Junín",
-        "url": "https://laverdadonline.com"
-      }
-    },
-    {
       "id": "f032d7d00bee",
       "title": "La opacidad de los Medicamentos biológicos - Gestión y Economía de la Salud",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbEU1cWpYUUQ0X21sVG1CVTQ1UTdSYUVxWktKUnpHdWJaNzA4ZVRwZkJiVmVYQzRpbEZHakVGanhfSEl4S1VtblZEclFZNEpBdDdSRlhJSDlPM0ZnUEdmUW1IWC1yVkdoZ05sQWJzWEZ3UnlwMkhpM29yRENWLXRnd01kUG4?oc=5",
@@ -794,13 +784,13 @@
       }
     },
     {
-      "id": "44eaf41391aa",
-      "title": "La dura realidad del IPS en 2026: escándalo Ueno Bank, sin fármacos ni turnos en salud - Nacionales - ABC Color",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOFd1ZC1FRHRuQW1YamQxUFp1R25jM3JvMEs5NHBUNWY0MGtjblQ4SHBCaHJacTFKREtkQ0lQZTdLdElJS3N4RnpqNHp5YkhiclBQVGJYaDkyS1VkdEdxcWJoRFgyX0JBMW9DeGJNMnZRNU5wckplQkxyYWhvYXhBNGEzOFlSWVVkcWRCQVJwV01PMm4xTWViTC0wWEVGZVUweUd6TkxlbFJvN1hFaEdTMGZIejdXRXhsdHFRc0V2UmVxRVMtZkFPM01n?oc=5",
-      "published": "2026-12-27T12:00:00+00:00",
+      "id": "db4d72d9a25e",
+      "title": "Mifepristona, el medicamento que produce la Provincia, llegará a Junín durante enero - La Verdad Junín",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU0U4d0JfdndIdlFnazM0NzFEYXlDdlVEYldxOXNjcXB0aVZKQmtIampkRm1LdE1BM1pWSkIxN1U4M2lVWVJFNlFBUmlPRmFkU1VhZWlubWw4R2F0aGMtdFhOdFZyRE9CanlYOTRHTml1eC12RzF1VlgxUlFSRHV1MTVLaTJUWWpQUUxOYXJUOHh0V2htNEFraGFyb2hFUFdnSFZvQ2hwd0tLVlN2T29N?oc=5",
+      "published": "2026-12-27T11:16:42+00:00",
       "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py"
+        "name": "La Verdad Junín",
+        "url": "https://laverdadonline.com"
       }
     },
     {
@@ -814,23 +804,13 @@
       }
     },
     {
-      "id": "4461451a80dd",
-      "title": "Falta el 10 % de medicamentos en farmacias de hospitales y centros de salud - DIARIO VIRAL",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbWdUUktadVdtd2NRY2s1TkQyb1RyTFpiRnBpZXZhdUVqMXNvVkJSNlItNmpHbFEtNWlQRWRaOUlkYnprVUZpWTJOSFZkajRuS3FMcjJLc2JUNlA1dDhpcHVacldWX3lmako1Y2k5RDJrMlhuN2FZSWVvQlcxNHhENkd5M2pYVE9hMEJrQm45LXF0NG83QlBNYm5KQUM5UTl4UEhzeXFlZTBwdEJFTXc0?oc=5",
-      "published": "2026-12-26T16:05:43+00:00",
+      "id": "44eaf41391aa",
+      "title": "La dura realidad del IPS en 2026: escándalo Ueno Bank, sin fármacos ni turnos en salud - Nacionales - ABC Color",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOFd1ZC1FRHRuQW1YamQxUFp1R25jM3JvMEs5NHBUNWY0MGtjblQ4SHBCaHJacTFKREtkQ0lQZTdLdElJS3N4RnpqNHp5YkhiclBQVGJYaDkyS1VkdEdxcWJoRFgyX0JBMW9DeGJNMnZRNU5wckplQkxyYWhvYXhBNGEzOFlSWVVkcWRCQVJwV01PMm4xTWViTC0wWEVGZVUweUd6TkxlbFJvN1hFaEdTMGZIejdXRXhsdHFRc0V2UmVxRVMtZkFPM01n?oc=5",
+      "published": "2026-12-27T12:00:00+00:00",
       "source": {
-        "name": "DIARIO VIRAL",
-        "url": "https://diarioviral.pe"
-      }
-    },
-    {
-      "id": "46fd357928f7",
-      "title": "Precios de medicamentos: Farmacias incumplen en 8% de productos regulados - Prensa Mercosur",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVjBZOV9MLTd0TlgxaXFfdUVramRsZ3lELS1HeHA3ckRacDl0QW55REF6elJoM2JNUkVBS2NHYmNrVHpqcllpZi1Pd212ejZ5QjBxNmF3cUhjTGlrdVBlTkZMNmxZY1Fvc1RmVEFZVXRMX0lMaGZaV1Y1ZGpySFBQbUJNVzhFcVFUblROUXh2ZWJHWXNfdlRUTkJZVjM2YkZDMkV2WDRVZjN5OU5oUEdV?oc=5",
-      "published": "2026-12-27T06:51:06+00:00",
-      "source": {
-        "name": "Prensa Mercosur",
-        "url": "https://prensamercosur.org"
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py"
       }
     },
     {
@@ -851,16 +831,6 @@
       "source": {
         "name": "El Sol de México",
         "url": "https://oem.com.mx"
-      }
-    },
-    {
-      "id": "05004994ac6a",
-      "title": "Operativo Tesãi Ñepytyvõ y Jupigui: Salud y sanidad militar acercan servicios de salud a familias afectadas por inundaciones - Ministerio de Salud Publica y Bienestar Social",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQMXVFMXQ2SWs2WVBSV0dmYnRyNWZvbGw3blVXMk5oaHBQYWFmSVAtRWxvaFFSQ3Zrd21ha0Q3T2tCWkczd2N0eUppS2ZqclR0bGEwMndyR1hUM2M0ejI2V0x1bmJ5LVotUmVYRTNIUXJ2akF5eXYxd3NyV1NDREhmRWFsVEV6SHpqcF9ETHdyeWw4RW5CY3hCQWkxZXprRW1qTDc5c1A4RkR3aFBIa0FDelNBNzVFR3NEWVJtZUFuRDRGR0kxLU9GU2tfNGJoaGd1My1KMUtETmM1c3JTLXZzNWZKOEZJTjRuNjAyRURhZTcwal8zTkU1UVk3YWRNZlZ1U2lOeTYxSk5iRGd4UlE?oc=5",
-      "published": "2026-12-22T14:23:42+00:00",
-      "source": {
-        "name": "Ministerio de Salud Publica y Bienestar Social",
-        "url": "https://www.mspbs.gov.py"
       }
     },
     {
@@ -894,6 +864,16 @@
       }
     },
     {
+      "id": "46fd357928f7",
+      "title": "Precios de medicamentos: Farmacias incumplen en 8% de productos regulados - Prensa Mercosur",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVjBZOV9MLTd0TlgxaXFfdUVramRsZ3lELS1HeHA3ckRacDl0QW55REF6elJoM2JNUkVBS2NHYmNrVHpqcllpZi1Pd212ejZ5QjBxNmF3cUhjTGlrdVBlTkZMNmxZY1Fvc1RmVEFZVXRMX0lMaGZaV1Y1ZGpySFBQbUJNVzhFcVFUblROUXh2ZWJHWXNfdlRUTkJZVjM2YkZDMkV2WDRVZjN5OU5oUEdV?oc=5",
+      "published": "2026-12-27T06:51:06+00:00",
+      "source": {
+        "name": "Prensa Mercosur",
+        "url": "https://prensamercosur.org"
+      }
+    },
+    {
       "id": "21c7b3d39155",
       "title": "Pacientes de la CCSS pueden quedarse sin medicamentos por fallas en inventarios - CR Hoy",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ1lsU1R0UFBEd3F6ckp3X3lON2hXWjY2UEZyZnZaRVNkSHZiUTJRX2sydHBYeDRLMmNmUGkwajlQUWJEZnlRbmFGeklWdDB5N3lrSVU2NkljaDZZODFZVWpvXzRzM3VsbmMzbVRydE9Ta2NTNmJBbDlDaUg4ZWNHZUlmNWNzc2ctTDR2bl9ZTVY2RzlhekRpcUVGUG5VYld6YlJMYXlDZGZ0R2lsUGc?oc=5",
@@ -901,6 +881,16 @@
       "source": {
         "name": "CR Hoy",
         "url": "https://crhoy.com"
+      }
+    },
+    {
+      "id": "4461451a80dd",
+      "title": "Falta el 10 % de medicamentos en farmacias de hospitales y centros de salud - DIARIO VIRAL",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbWdUUktadVdtd2NRY2s1TkQyb1RyTFpiRnBpZXZhdUVqMXNvVkJSNlItNmpHbFEtNWlQRWRaOUlkYnprVUZpWTJOSFZkajRuS3FMcjJLc2JUNlA1dDhpcHVacldWX3lmako1Y2k5RDJrMlhuN2FZSWVvQlcxNHhENkd5M2pYVE9hMEJrQm45LXF0NG83QlBNYm5KQUM5UTl4UEhzeXFlZTBwdEJFTXc0?oc=5",
+      "published": "2026-12-26T16:05:43+00:00",
+      "source": {
+        "name": "DIARIO VIRAL",
+        "url": "https://diarioviral.pe"
       }
     },
     {
@@ -914,16 +904,6 @@
       }
     },
     {
-      "id": "663cb66b07fd",
-      "title": "Cuba aprobó un medicamento nasal contra el Alzheimer: qué falta demostrar - El Argentino Diario",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTAzN2lKUXM5VFBlQTFmOGdoOHZBZkR3Vlc1MnJSekZUVHY2OUU2Z01xb0RGcXlhQ2R5Mm51Qk5fY01kZTI1WHJDSHN0WWNWTF9wbENQXzVtTExXdHprNmlkOGNHbUxpVXRpdElxb1h0RUJxLXdlZWR5NUM0T1gyaDBzTlBWZ1owYXRGbFE1cGRVSmlsNjFRZWo5NFBISl9ld0VLSDY2N29mMEVOOXFNbXRqNjFJejhp?oc=5",
-      "published": "2026-12-26T17:27:07+00:00",
-      "source": {
-        "name": "El Argentino Diario",
-        "url": "https://elargentino.com.ar"
-      }
-    },
-    {
       "id": "46be90418ee1",
       "title": "El nuevo texto de la Ley de los Medicamentos blinda los fármacos estratégicos - El Globalfarma",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOREVLNDBTNGYtUVFBaXlsc3NOT29OSzNFYlpfS1k0SjBTajd0RTlJOXNVWGJjQUFScUE1bzdnRk1zQi1Ua0hfdElyQS1pbnl5Q1c3R19CUmphNXhXZWljaWFMMkltTDEzWTg5OFpUNHVnUHRPZE9ERnpsN1lLb1pxZ1RSRWxnT0U?oc=5",
@@ -931,26 +911,6 @@
       "source": {
         "name": "El Globalfarma",
         "url": "https://elglobalfarma.com"
-      }
-    },
-    {
-      "id": "75fcc966573b",
-      "title": "¿Qué medicamentos no debes mezclar con alcohol en Navidad? Pueden causar sangrado y hasta daño al hígado - Radio Fórmula",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSEo0NzhVdlhzTlBfRzh3WXp5elpYWm44WEFFNUVQRE41dmZrNTVxTTVmVkZ6aDE1d3FmcXM0RExXOExQaElCME50Z1FXb1Y0Umd1X0hyWm5rS2dkNC1FWEp0bjRuNVp3S09hQWlDc1dUUC1FRmZtVVdxVUlGNlF3ajJNSHVHb01MRFFpR01pUlVLbkVON1pnQXJWa1lBaFdyQnpVcnEwZjc0TmJ6THdlZHhUZ2xRTzdZSmxsOE53REN4a3JpdjRpRmNiendTeVhtWjFSVVhnd2pjMmRHazZhY3FqOU9QU2l6RS1ieF9hc0tJZlFN0gH6AUFVX3lxTFAxakpsVmxpSjdtS1poVDJkSUlCUTVtX25YVnhMOUZuZkcweDVNNFo0YXVkT1pYRjM1QmhuSENmS3NsR0JUV0xMVkZDdE1mOE1GQjB0RG5aNUVSdmdyZnhwX2VnNV8ydjZJUzFIVUhHTi1yQVdHaDB5amRwSHNHSWZRaG5GMmxuMm5OZUdxTEVUenRCamdGQ3hKVjJDRGhWVWNRNkZWNEk2Uk5sZ1ZoQzdYbE01SFRSTEhuMWp0MXFZY1BseDF5bi1QVEFIM0hkNnF5czAtVVRMTTVkeFBnb2JqbU9kQ3c0aDRRRHZGOWdRSFpManRSbWRGbHc?oc=5",
-      "published": "2026-12-24T23:48:17+00:00",
-      "source": {
-        "name": "Radio Fórmula",
-        "url": "https://www.radioformula.com.mx"
-      }
-    },
-    {
-      "id": "8d41ae963497",
-      "title": "Más de 10.000 personas recibieron revisiones médicas y medicamentos gratuitos en cuatro provincias y ciudades. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdTY1RHYxVGVCYUFMSnpkZ0Y2LXVqQklLa05MQ251UmlmWUtpOERZZ1hVQkVsMkdEU19Uc2t0cmdJYlNNb2gyX2JDTmo2eDNNZmc3WVJUOGRnQWFHN19CeFBaY3hxZGNiU2hjM0p4a2RkTWNrTTBGalA2VnRvMUNOREtMQnJKbUNCNXNGRE1kM2xPZ3EwZ1dxTGF2NlRvWnBRT0M4RjBZdkd4QQ?oc=5",
-      "published": "2026-12-27T10:56:13+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -964,13 +924,23 @@
       }
     },
     {
-      "id": "bde961b10d6a",
-      "title": "Cuba aprueba medicamento contra el Alzheimer en medio de crecientes tensiones con Estados Unidos - julioastillero.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1lLdDA1RWprZlU3VzRaMzRrOU9FaEVsNVZYNzR0NUJXWGpwSUdmcU9PN0NWMm9LQy1OdUd6TVgwY0M4WHNNNzNZQTVyUEpRTElTT3JEMTVLc0UtOEZjaWd0X2p5TUVmamhDT0xGR2dXazlUVDRKaHRrRGVpbDk0cXc0WFlYaTVKdEQtWkR3RG5hT0o1c1dpeFkzY0VXUlpldy1BcGNaTUtVTlBDemxNdDNySk9jWFk1TEZReVlhNjRwdw?oc=5",
-      "published": "2026-12-26T17:02:17+00:00",
+      "id": "663cb66b07fd",
+      "title": "Cuba aprobó un medicamento nasal contra el Alzheimer: qué falta demostrar - El Argentino Diario",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTAzN2lKUXM5VFBlQTFmOGdoOHZBZkR3Vlc1MnJSekZUVHY2OUU2Z01xb0RGcXlhQ2R5Mm51Qk5fY01kZTI1WHJDSHN0WWNWTF9wbENQXzVtTExXdHprNmlkOGNHbUxpVXRpdElxb1h0RUJxLXdlZWR5NUM0T1gyaDBzTlBWZ1owYXRGbFE1cGRVSmlsNjFRZWo5NFBISl9ld0VLSDY2N29mMEVOOXFNbXRqNjFJejhp?oc=5",
+      "published": "2026-12-26T17:27:07+00:00",
       "source": {
-        "name": "julioastillero.com",
-        "url": "https://julioastillero.com"
+        "name": "El Argentino Diario",
+        "url": "https://elargentino.com.ar"
+      }
+    },
+    {
+      "id": "8d41ae963497",
+      "title": "Más de 10.000 personas recibieron revisiones médicas y medicamentos gratuitos en cuatro provincias y ciudades. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdTY1RHYxVGVCYUFMSnpkZ0Y2LXVqQklLa05MQ251UmlmWUtpOERZZ1hVQkVsMkdEU19Uc2t0cmdJYlNNb2gyX2JDTmo2eDNNZmc3WVJUOGRnQWFHN19CeFBaY3hxZGNiU2hjM0p4a2RkTWNrTTBGalA2VnRvMUNOREtMQnJKbUNCNXNGRE1kM2xPZ3EwZ1dxTGF2NlRvWnBRT0M4RjBZdkd4QQ?oc=5",
+      "published": "2026-12-27T10:56:13+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -984,6 +954,36 @@
       }
     },
     {
+      "id": "95f1287d09e4",
+      "title": "Secretaría de Salud fortalece capacidades para proteger la disponibilidad y calidad de medicamentos e insumos de salud - Pan American Health Organization (PAHO)",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR094aFN5WW9CQ09XRW5mMHJzQ250U3JVY3hXVGpLTEpBVEE5N3V4c0UwUi1MVzcyNllpVEpmNTM0dHVpTzRDVUplRmhJY20yb0VEMWlTVnBja2dvZlBVU0pMQkRPTWRyaHBFXzM5WnJ3ZWhwTGpQdE8zUEl4N1Voa3JWaFBMdy1hVjdJUVFGMGZjbzg2M2tCUEhabmEySWlpbmJITHdYa29LV1hIV3FaMzJPN2pRUmhYdUE?oc=5",
+      "published": "2026-09-11T07:00:00+00:00",
+      "source": {
+        "name": "Pan American Health Organization (PAHO)",
+        "url": "https://www.paho.org"
+      }
+    },
+    {
+      "id": "bde961b10d6a",
+      "title": "Cuba aprueba medicamento contra el Alzheimer en medio de crecientes tensiones con Estados Unidos - julioastillero.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1lLdDA1RWprZlU3VzRaMzRrOU9FaEVsNVZYNzR0NUJXWGpwSUdmcU9PN0NWMm9LQy1OdUd6TVgwY0M4WHNNNzNZQTVyUEpRTElTT3JEMTVLc0UtOEZjaWd0X2p5TUVmamhDT0xGR2dXazlUVDRKaHRrRGVpbDk0cXc0WFlYaTVKdEQtWkR3RG5hT0o1c1dpeFkzY0VXUlpldy1BcGNaTUtVTlBDemxNdDNySk9jWFk1TEZReVlhNjRwdw?oc=5",
+      "published": "2026-12-26T17:02:17+00:00",
+      "source": {
+        "name": "julioastillero.com",
+        "url": "https://julioastillero.com"
+      }
+    },
+    {
+      "id": "9ee74c13a339",
+      "title": "Problemas de suministro de medicamentos - Agencia Española de Medicamentos y Productos Sanitarios",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3c1NEltaFk1MERaejlBRkFhS2xLOEx1bmZ3WjhzUzlzandZUFdWZTFlcFdET3RyVWxhdG1hWjlHWHhQM2RpeTd1eGRkams2cHNBR2cyQ3R3TFN1bkw1RlY3eHZvdjF6b2syanRIVDhteWJla1NtWVJtdEk2dEFuQmduRFZ6WC15MW1TRW10LXNxRHc?oc=5",
+      "published": "2026-01-20T08:08:10+00:00",
+      "source": {
+        "name": "Agencia Española de Medicamentos y Productos Sanitarios",
+        "url": "https://www.aemps.gob.es"
+      }
+    },
+    {
       "id": "9e2b5437f4c8",
       "title": "Así puedes afiliarte al Seguro Salud Jalisco y recibir atención médica gratuita - El Informador",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT29OMHpBbldMcjBXS2laSkFhNFFYclRuUjBuMFdEcHdkalM4SjdqRW5BSG5JTjk0d0VMalJ3aFNRM0RLTXhiLWpiSHAyaEd1Vmo3SGhMaXlLcFlXUFhWWG5nb2NnM3Vnb1hRWUE1ZjdicTBqNXZ3U2syenBWWkpzLUxZd2N4YXZuM1hTclRDMXVmRXhTUTJzOUU4UVpNYmtsdDRTcElOdmRCUDFyeFFNQTJGLTUyaTM5ZXIxeXdDbUrSAcYBQVVfeXFMUFBxYWNxSzE2N1ViRlhVQ04zTWNxUFZnTnQtX2RhWVpXaktPY09rREp6ODJUaF9XNkhDb0VmUFlpUHJLY3NGYUFyRHRPaGJQMzFDYjhDd0xiazZTbnVUNFk3aHpLbE81c0RUVkY0S2twUEFvRzNjR2ZsUGdEVjI5MnA1eU52Ym56SHB4Z29QazlZU043U0pjYzJOTE5xNFVYdWxtc0RMdnhqTEJweXRsT0dZV1ZlVl9lZzd2NEhoU1d1Y2wzX2xB?oc=5",
@@ -994,10 +994,10 @@
       }
     },
     {
-      "id": "95f1287d09e4",
-      "title": "Secretaría de Salud fortalece capacidades para proteger la disponibilidad y calidad de medicamentos e insumos de salud - Pan American Health Organization (PAHO)",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR094aFN5WW9CQ09XRW5mMHJzQ250U3JVY3hXVGpLTEpBVEE5N3V4c0UwUi1MVzcyNllpVEpmNTM0dHVpTzRDVUplRmhJY20yb0VEMWlTVnBja2dvZlBVU0pMQkRPTWRyaHBFXzM5WnJ3ZWhwTGpQdE8zUEl4N1Voa3JWaFBMdy1hVjdJUVFGMGZjbzg2M2tCUEhabmEySWlpbmJITHdYa29LV1hIV3FaMzJPN2pRUmhYdUE?oc=5",
-      "published": "2026-09-11T07:00:00+00:00",
+      "id": "0e290c77cba8",
+      "title": "Panamá fortalece el uso racional de medicamentos para mejorar la seguridad de los pacientes y la sostenibilidad del sistema de salud - OPS/OMS | Organización Panamericana de la Salud - Pan American Health Organization (PAHO)",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSnJUTWhPZmJUcmFpQk9LdU9Ua2t5aWVJRHFGNEV5NG1ZLXZlSXcyVFVNY01EbnJ3QXJUVWRIVXltU1ZLVXJJWGpZMEJBX3NWelpEd2o2a0dpa0R5WlZsSXpNRHp5S2NtV0hlVmlzOXFYcVluYVBVVDNuRDlsdi14U3JTQVh6WTlaaThkbTdwbE1qZ2hkcXVXd1pBZHVxTE5hVjFKNExka1NUdlJ1d09zcmh6RFFyYng5?oc=5",
+      "published": "2026-07-07T07:00:00+00:00",
       "source": {
         "name": "Pan American Health Organization (PAHO)",
         "url": "https://www.paho.org"
