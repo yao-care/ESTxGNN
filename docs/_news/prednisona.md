@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prednisona. 9 indicaciones predichas."
 permalink: /news/prednisona/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Prednisona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prednisona?">
-<strong>Prednisona</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
+<strong>Prednisona</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Prednisona con las �
 <p><a href="{{ '/drugs/prednisona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (9)
 
 ### [#La Pelada - Gente de Salta](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80REc5NEJsZlR4RnNvenFZZ2FQbzlLNjdBalMxVXZCekJ4Rk5nOTdsNFRqU1M2bGduNjJnb0Q3QVU0TU5XV29FQkdvYVBwMXdqT3F6OGFKQWwwZ0dGcjkw?oc=5)
 
@@ -130,16 +130,6 @@ Fuente: [Aire de Santa Fe](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQ
 <span class="news-basis">Relación: “pelada” → indicación predicha «Alopecia areata» (L3)</span>
 
 Fuente: [Diario Popular](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFk3UGE3V3NSRVgxX0F4M3dkbHIyU2Y0ekhiTXhrTU1Dai1RU09HRjU0Q1YzRTNINU44VTBCQzBYdkE2M1lKOEswZmpjUzc1NG5KbnMxbmxHRVktWnQ0VThKWU9PdzBRRHJuZk1wY0w4S3c5NVlvcE9QRzQwMGNUMHNyV3dVTEhlVkdpd1gwSEwtaURldENNaGJB?oc=5)
-
----
-
-### [APUNTES | Rocha Moya salió de pelada - Formato Siete](https://news.google.com/rss/articles/CBMidkFVX3lxTFAzZEFrdDJsc1kxM21XZ3VmWllIdlBfdlBDRVp5Ml9janVnSUd6bHVmeWVzWlJBNVMta1FBVkpYcXZJenB0bE1HNjNiVkluQ3hGMTVydnUxS1dCWUhCR28tNFJUMEFtZVk2UFpNa0hvaTdGNnJGM2c?oc=5)
-
-2026-11-27 <span class="news-indication-tag">pelada</span>
-
-<span class="news-basis">Relación: “pelada” → indicación predicha «Alopecia areata» (L3)</span>
-
-Fuente: [Formato Siete](https://news.google.com/rss/articles/CBMidkFVX3lxTFAzZEFrdDJsc1kxM21XZ3VmWllIdlBfdlBDRVp5Ml9janVnSUd6bHVmeWVzWlJBNVMta1FBVkpYcXZJenB0bE1HNjNiVkluQ3hGMTVydnUxS1dCWUhCR28tNFJUMEFtZVk2UFpNa0hvaTdGNnJGM2c?oc=5)
 
 ---
 

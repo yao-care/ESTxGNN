@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre paludismo (malaria)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre paludismo (malaria). 45 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre paludismo (malaria). 48 noticias, 4 medicamentos relacionados."
 permalink: /news/malaria/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre paludismo (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre paludismo (malaria)?">
-<strong>paludismo (malaria)</strong> tiene actualmente <strong>45 noticias</strong> y 4 medicamentos relacionados.
+<strong>paludismo (malaria)</strong> tiene actualmente <strong>48 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,31 @@ Esta página reúne las últimas noticias de salud sobre «paludismo» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (48)
+
+### [Matamoros alista cerco por paludismo ante caravanas - El Mañana de Reynosa](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmx1Q0F4dlozTHhUZi1qeFpqOGYtTTQ0N3V1Ry1JcUJKOEh4TXl6U1QtZHB4emYySkQ3MUlodjJiUWRqcWJiNVBLWEtQdDc5c3lLdTJHSExObl81WGExVDJHNXhmQVRBa0I2cTF0UzVyVUdDS2Q1UWpVekRiWWZhbXctWFVzQWhzMjhBUFFmMzR0UTd6S0VqdlZpb9IBoAFBVV95cUxNRjdPS1o3ajMtcmpfS3I2TkFCeHM0ekFxdE00NUJfaW9rVnozWEtnLXdzLXNPaW5aQTFPdWl1eWdPX3U2SEk3cGVqTGJHUmE2N3BjVFdKRkFzbWo0VWY2N2RWalpLTzQzUEtweFVqR05TR1M1MC1NUW5IY0dTMFhKSjgydXFmZTlwRFhXVVZndjZ1cGJBeERZTEFLcnM0d0lt?oc=5)
+
+2026-12-26
+
+Fuente: [El Mañana de Reynosa](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmx1Q0F4dlozTHhUZi1qeFpqOGYtTTQ0N3V1Ry1JcUJKOEh4TXl6U1QtZHB4emYySkQ3MUlodjJiUWRqcWJiNVBLWEtQdDc5c3lLdTJHSExObl81WGExVDJHNXhmQVRBa0I2cTF0UzVyVUdDS2Q1UWpVekRiWWZhbXctWFVzQWhzMjhBUFFmMzR0UTd6S0VqdlZpb9IBoAFBVV95cUxNRjdPS1o3ajMtcmpfS3I2TkFCeHM0ekFxdE00NUJfaW9rVnozWEtnLXdzLXNPaW5aQTFPdWl1eWdPX3U2SEk3cGVqTGJHUmE2N3BjVFdKRkFzbWo0VWY2N2RWalpLTzQzUEtweFVqR05TR1M1MC1NUW5IY0dTMFhKSjgydXFmZTlwRFhXVVZndjZ1cGJBeERZTEFLcnM0d0lt?oc=5)
+
+---
+
+### [Yucatán alberga 52 especies de mosquitos transmisores de dengue, paludismo y otros virus - La Revista Peninsular](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFRTak5nOElvUVB1Mi1ZOW5LVnpuaTNsSHNvQjFlVnV6YkY2MUdmdnA4UGJOZGh0aW5BN0dmbDFIaGd4Vnozb2pSTHh4dzJhcmN4SW10N2dxQmpKLWY3Yk00QVJDeWVBU2tyM3Q0bGlnNzUwMGNXTE5QVFJZaEZMRTZPanV2YUsyNWsyVWJucjFJMjNXenNfRUdZQWpPUHNhUmFOa1lCZFF0b2IyQ3VPYjd6TUl4eVQ5NDB0US1GY0duQQ?oc=5)
+
+2026-12-26
+
+Fuente: [La Revista Peninsular](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFRTak5nOElvUVB1Mi1ZOW5LVnpuaTNsSHNvQjFlVnV6YkY2MUdmdnA4UGJOZGh0aW5BN0dmbDFIaGd4Vnozb2pSTHh4dzJhcmN4SW10N2dxQmpKLWY3Yk00QVJDeWVBU2tyM3Q0bGlnNzUwMGNXTE5QVFJZaEZMRTZPanV2YUsyNWsyVWJucjFJMjNXenNfRUdZQWpPUHNhUmFOa1lCZFF0b2IyQ3VPYjd6TUl4eVQ5NDB0US1GY0duQQ?oc=5)
+
+---
+
+### [Mantiene Secretaría de Salud en Coahuila, vigilancia continua tras certificación como estado libre de paludismo - El Siglo de Torreón](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdVJBN19Fc1Bwd05WMUh4Mm1jaUFlR1RlOE5PQU1FNVQ5ZWhKNEU5SFlIOHpEdklmN0N0dkxlY2xmT08xLUxJaEpFM3dmVXI2S0RCUzRJNFdPc09MXzJNNTFmNVdQMWU1NUVadjl0MFJlZGRBSWx3M1owUXJ1eVNUbkJoWTZYTDBwQWltYjhZTGZROG5NRVBETUR4RjBfZ3hRSjRDeTlTUVo4NEpYSTBib1lEV2c2cjQzdGNtM3p0ZnE5aUUzdTNSUkNrZ1pMRGxNUWNmT2Q3V2F5R0gzeVFYRFFpQkZCMWx6TDhHZThuSGU1b2dNRVE?oc=5)
+
+2026-12-25
+
+Fuente: [El Siglo de Torreón](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdVJBN19Fc1Bwd05WMUh4Mm1jaUFlR1RlOE5PQU1FNVQ5ZWhKNEU5SFlIOHpEdklmN0N0dkxlY2xmT08xLUxJaEpFM3dmVXI2S0RCUzRJNFdPc09MXzJNNTFmNVdQMWU1NUVadjl0MFJlZGRBSWx3M1owUXJ1eVNUbkJoWTZYTDBwQWltYjhZTGZROG5NRVBETUR4RjBfZ3hRSjRDeTlTUVo4NEpYSTBib1lEV2c2cjQzdGNtM3p0ZnE5aUUzdTNSUkNrZ1pMRGxNUWNmT2Q3V2F5R0gzeVFYRFFpQkZCMWx6TDhHZThuSGU1b2dNRVE?oc=5)
+
+---
 
 ### [CHIAPAS concentra la transmisión de paludismo en México - El Sol de Chiapas](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0xrSTF0MnFXS01KLVB3aWI3Y21henZndms0MFBOOTNacWVVV1otRDhsWFp2eVVQUy1pTnNtZzNoUVc5QWdDM0lQTzZnWmRzTWNaUVplWGtJQXg1RVF3d1FpUHBUNGJhdEI5VWlkWGM0ZjFfemxjSHBrYVVkVGgxUC1BaFZHZk9oX3dj?oc=5)
 

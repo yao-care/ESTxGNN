@@ -1290,6 +1290,13 @@
       "count": 4
     }
   ],
+  "/drugs/ciprofloxacino/": [
+    {
+      "url": "/news/ciprofloxacino/",
+      "title": "Noticias sobre Ciprofloxacino",
+      "count": 1
+    }
+  ],
   "/drugs/clobazam/": [
     {
       "url": "/news/clobazam/",
@@ -1374,24 +1381,24 @@
     {
       "url": "/news/clofazimina/",
       "title": "Noticias sobre Clofazimina",
-      "count": 45
+      "count": 48
     },
     {
       "url": "/news/malaria/",
       "title": "Noticias sobre paludismo (malaria)",
-      "count": 45
+      "count": 48
     }
   ],
   "/drugs/clofazimine/": [
     {
       "url": "/news/clofazimine/",
       "title": "Noticias sobre Clofazimine",
-      "count": 45
+      "count": 48
     },
     {
       "url": "/news/malaria/",
       "title": "Noticias sobre paludismo (malaria)",
-      "count": 45
+      "count": 48
     }
   ],
   "/drugs/clomipramina/": [
@@ -2692,24 +2699,24 @@
     {
       "url": "/news/fluocinonida/",
       "title": "Noticias sobre Fluocinonida",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/fluocinonide/": [
     {
       "url": "/news/fluocinonide/",
       "title": "Noticias sobre Fluocinonide",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/fluorescein/": [
@@ -3110,12 +3117,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Noticias sobre Hydrocortisone",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/hydromorphone/": [
@@ -4547,7 +4554,7 @@
     {
       "url": "/news/malaria/",
       "title": "Noticias sobre paludismo (malaria)",
-      "count": 45
+      "count": 48
     },
     {
       "url": "/news/acne/",
@@ -4559,12 +4566,12 @@
     {
       "url": "/news/nafarelin/",
       "title": "Noticias sobre Nafarelin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pelvic-organ-prolapse/",
       "title": "Noticias sobre prolapso de órganos pélvicos (pelvic organ prolapse)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertrichosis/",
@@ -5010,7 +5017,7 @@
     {
       "url": "/news/malaria/",
       "title": "Noticias sobre paludismo (malaria)",
-      "count": 45
+      "count": 48
     },
     {
       "url": "/news/acne/",
@@ -5435,48 +5442,48 @@
     {
       "url": "/news/prednisolona/",
       "title": "Noticias sobre Prednisolona",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/prednisolone/": [
     {
       "url": "/news/prednisolone/",
       "title": "Noticias sobre Prednisolone",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/prednisona/": [
     {
       "url": "/news/prednisona/",
       "title": "Noticias sobre Prednisona",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Noticias sobre Prednisone",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/pregabalin/": [

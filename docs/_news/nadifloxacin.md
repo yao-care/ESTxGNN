@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nadifloxacin. 1 indicaciones predichas."
 permalink: /news/nadifloxacin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Nadifloxacin
@@ -34,6 +34,36 @@ Esta página combina las indicaciones predichas por IA para Nadifloxacin con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Matamoros alista cerco por paludismo ante caravanas - El Mañana de Reynosa](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmx1Q0F4dlozTHhUZi1qeFpqOGYtTTQ0N3V1Ry1JcUJKOEh4TXl6U1QtZHB4emYySkQ3MUlodjJiUWRqcWJiNVBLWEtQdDc5c3lLdTJHSExObl81WGExVDJHNXhmQVRBa0I2cTF0UzVyVUdDS2Q1UWpVekRiWWZhbXctWFVzQWhzMjhBUFFmMzR0UTd6S0VqdlZpb9IBoAFBVV95cUxNRjdPS1o3ajMtcmpfS3I2TkFCeHM0ekFxdE00NUJfaW9rVnozWEtnLXdzLXNPaW5aQTFPdWl1eWdPX3U2SEk3cGVqTGJHUmE2N3BjVFdKRkFzbWo0VWY2N2RWalpLTzQzUEtweFVqR05TR1M1MC1NUW5IY0dTMFhKSjgydXFmZTlwRFhXVVZndjZ1cGJBeERZTEFLcnM0d0lt?oc=5)
+
+2026-12-26 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Mañana de Reynosa](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmx1Q0F4dlozTHhUZi1qeFpqOGYtTTQ0N3V1Ry1JcUJKOEh4TXl6U1QtZHB4emYySkQ3MUlodjJiUWRqcWJiNVBLWEtQdDc5c3lLdTJHSExObl81WGExVDJHNXhmQVRBa0I2cTF0UzVyVUdDS2Q1UWpVekRiWWZhbXctWFVzQWhzMjhBUFFmMzR0UTd6S0VqdlZpb9IBoAFBVV95cUxNRjdPS1o3ajMtcmpfS3I2TkFCeHM0ekFxdE00NUJfaW9rVnozWEtnLXdzLXNPaW5aQTFPdWl1eWdPX3U2SEk3cGVqTGJHUmE2N3BjVFdKRkFzbWo0VWY2N2RWalpLTzQzUEtweFVqR05TR1M1MC1NUW5IY0dTMFhKSjgydXFmZTlwRFhXVVZndjZ1cGJBeERZTEFLcnM0d0lt?oc=5)
+
+---
+
+### [Yucatán alberga 52 especies de mosquitos transmisores de dengue, paludismo y otros virus - La Revista Peninsular](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFRTak5nOElvUVB1Mi1ZOW5LVnpuaTNsSHNvQjFlVnV6YkY2MUdmdnA4UGJOZGh0aW5BN0dmbDFIaGd4Vnozb2pSTHh4dzJhcmN4SW10N2dxQmpKLWY3Yk00QVJDeWVBU2tyM3Q0bGlnNzUwMGNXTE5QVFJZaEZMRTZPanV2YUsyNWsyVWJucjFJMjNXenNfRUdZQWpPUHNhUmFOa1lCZFF0b2IyQ3VPYjd6TUl4eVQ5NDB0US1GY0duQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [La Revista Peninsular](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFRTak5nOElvUVB1Mi1ZOW5LVnpuaTNsSHNvQjFlVnV6YkY2MUdmdnA4UGJOZGh0aW5BN0dmbDFIaGd4Vnozb2pSTHh4dzJhcmN4SW10N2dxQmpKLWY3Yk00QVJDeWVBU2tyM3Q0bGlnNzUwMGNXTE5QVFJZaEZMRTZPanV2YUsyNWsyVWJucjFJMjNXenNfRUdZQWpPUHNhUmFOa1lCZFF0b2IyQ3VPYjd6TUl4eVQ5NDB0US1GY0duQQ?oc=5)
+
+---
+
+### [Mantiene Secretaría de Salud en Coahuila, vigilancia continua tras certificación como estado libre de paludismo - El Siglo de Torreón](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdVJBN19Fc1Bwd05WMUh4Mm1jaUFlR1RlOE5PQU1FNVQ5ZWhKNEU5SFlIOHpEdklmN0N0dkxlY2xmT08xLUxJaEpFM3dmVXI2S0RCUzRJNFdPc09MXzJNNTFmNVdQMWU1NUVadjl0MFJlZGRBSWx3M1owUXJ1eVNUbkJoWTZYTDBwQWltYjhZTGZROG5NRVBETUR4RjBfZ3hRSjRDeTlTUVo4NEpYSTBib1lEV2c2cjQzdGNtM3p0ZnE5aUUzdTNSUkNrZ1pMRGxNUWNmT2Q3V2F5R0gzeVFYRFFpQkZCMWx6TDhHZThuSGU1b2dNRVE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Siglo de Torreón](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdVJBN19Fc1Bwd05WMUh4Mm1jaUFlR1RlOE5PQU1FNVQ5ZWhKNEU5SFlIOHpEdklmN0N0dkxlY2xmT08xLUxJaEpFM3dmVXI2S0RCUzRJNFdPc09MXzJNNTFmNVdQMWU1NUVadjl0MFJlZGRBSWx3M1owUXJ1eVNUbkJoWTZYTDBwQWltYjhZTGZROG5NRVBETUR4RjBfZ3hRSjRDeTlTUVo4NEpYSTBib1lEV2c2cjQzdGNtM3p0ZnE5aUUzdTNSUkNrZ1pMRGxNUWNmT2Q3V2F5R0gzeVFYRFFpQkZCMWx6TDhHZThuSGU1b2dNRVE?oc=5)
+
+---
 
 ### [Almirall vende Azelex, una crema para el acné, por 30 millones de dólares](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5)
 
@@ -502,36 +532,6 @@ Fuente: [Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgx
 <span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [Periódico Express de Nayarit](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMVZLQ2NuTTBtZXdzQzFQS0J0UEd2LUoyd0pQS3FaRFdEX2pyeFRwQVRPelhING91aUVnRnpfWjIyTEplMTNoQVJvNmRKMUpkdkY5OUVB?oc=5)
-
----
-
-### [Puebla recibe certificado por tres años sin transmisión local de paludismo](https://news.google.com/rss/articles/CBMic0FVX3lxTFBQd3h4UnRzUGsxWEVFMzFJVE1lbldoekpMVHQ2VXZlckhERHJzRWNNVGNiTXM0OXctOFpFMm1EMkVCZ1hoaDN2cnVqQ1Y3dC1MOVBCeHdqVV9CVWZ3QTNtSVBSdzhQVnBCSFczTzV0NnNwam8?oc=5)
-
-2026-12-04 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [Poblanerías](https://news.google.com/rss/articles/CBMic0FVX3lxTFBQd3h4UnRzUGsxWEVFMzFJVE1lbldoekpMVHQ2VXZlckhERHJzRWNNVGNiTXM0OXctOFpFMm1EMkVCZ1hoaDN2cnVqQ1Y3dC1MOVBCeHdqVV9CVWZ3QTNtSVBSdzhQVnBCSFczTzV0NnNwam8?oc=5)
-
----
-
-### [Michoacán, territorio protegido de paludismo tras 22 años sin transmisión local](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFRzbWFBMjhqN1pYSjlxNnhIdXJSWnFGVkNRTndKT0R1NlM3Z1lEOE5YVVVPTGhYUC14X1B6UG95RzF2d3c1UVQxRV9GRU40SGxJYnc3S3pWNC1OVDNBZ05Tc0tmdVlxYUI0dnpMS0VQUUhsWWMwQ0Z0VFJRWllBOQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFRzbWFBMjhqN1pYSjlxNnhIdXJSWnFGVkNRTndKT0R1NlM3Z1lEOE5YVVVPTGhYUC14X1B6UG95RzF2d3c1UVQxRV9GRU40SGxJYnc3S3pWNC1OVDNBZ05Tc0tmdVlxYUI0dnpMS0VQUUhsWWMwQ0Z0VFJRWllBOQ?oc=5)
-
----
-
-### [Antimicrobiano y muy eficaz contra el acné: así actúa el ácido hipocloroso, el activo coreano que necesitan las pieles sensibles](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlZFSGtzdkRNUXNYdWttYXdpSkN2SlBjWGhWRWpjSGxRSUZ0N0ZOdVJGRm1YbEVMTnZIa0lJcWJEeUNBTjJMajBVZzNSRXVIaS1WNVpIZU1Pa2VIdzFCdDRoXy1LM3cwNk1ES2RWV2M0elpMY0FkUklyeVpmU2hFTl95LVB6T0pPN3lmenRwZV9aQVZ4ODhkbkJtVURIeF94Q3QybmpQVTBBajd1NmFjRVBwbUFmQmVWVDgtYndyNNIBxAFBVV95cUxQczJwTWtOWklSY25ZeFdrMzlMLVRiblFNU2lNLWIwVlFYY2pPYnN2c2x1V2FHRVJzQ2RHYnh3ZEw3Vk5aNkFQQl9vcm56V1QxZWEtMi0zVUhFQmxLdTFxVzNXd3hicUItYmt4aEs4VThMX2hjOXc3VFdKTjdOM3EwYURmSmU0WnR5WVdnbU5IaEpyRXU3TG9xNUVLYUZRaWFHQzc5QmMtbDM3QmpJNHU2LU1pODcyc1BFQXNvVDBoclh4b0Rr?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Acné</span>
-
-<span class="news-basis">Relación: “Acné” → indicación original</span>
-
-Fuente: [Mujerhoy](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlZFSGtzdkRNUXNYdWttYXdpSkN2SlBjWGhWRWpjSGxRSUZ0N0ZOdVJGRm1YbEVMTnZIa0lJcWJEeUNBTjJMajBVZzNSRXVIaS1WNVpIZU1Pa2VIdzFCdDRoXy1LM3cwNk1ES2RWV2M0elpMY0FkUklyeVpmU2hFTl95LVB6T0pPN3lmenRwZV9aQVZ4ODhkbkJtVURIeF94Q3QybmpQVTBBajd1NmFjRVBwbUFmQmVWVDgtYndyNNIBxAFBVV95cUxQczJwTWtOWklSY25ZeFdrMzlMLVRiblFNU2lNLWIwVlFYY2pPYnN2c2x1V2FHRVJzQ2RHYnh3ZEw3Vk5aNkFQQl9vcm56V1QxZWEtMi0zVUhFQmxLdTFxVzNXd3hicUItYmt4aEs4VThMX2hjOXc3VFdKTjdOM3EwYURmSmU0WnR5WVdnbU5IaEpyRXU3TG9xNUVLYUZRaWFHQzc5QmMtbDM3QmpJNHU2LU1pODcyc1BFQXNvVDBoclh4b0Rr?oc=5)
 
 ---
 
