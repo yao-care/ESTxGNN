@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbenoxolone. 7 indicaciones predichas."
 permalink: /news/carbenoxolone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Carbenoxolone
@@ -41,6 +41,16 @@ Esta página combina las indicaciones predichas por IA para Carbenoxolone con la
 
 ## Noticias relacionadas (4)
 
+### [Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vías biliares</span>
+
+<span class="news-basis">Relación: “cáncer de vías biliares” → indicación predicha «bile duct neoplasm» (L5)</span>
+
+Fuente: [https://saluddigital.com/](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
+
+---
+
 ### [Adolescente de 17 años enfrenta elefantiasis tras picadura de mosquito hace siete años, espera cirugía](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYUhheVBFY1RDNjctMnFBbVZKcDdWWkZUeW9fUXVzaTB2Y2dobGNnTzJScTNzQUxBZHFIRXR5X3ExWkg2T2tabWNPTmhTVl9TNTdTcnlNeDBuN0ZxR2NzSTF6ZkVJNHNCUHVYOVA4S0RCVHh3eHVJTFdXY3JJLUt1TU9aamN5dWN0dHJuNDVEV2tlWjFSckVqSFFKc2lrMkF3cEJrc0ZEM0Y5UXNIMlpBcG9UR2hkckdXaEMyR3ZiVjNDT21ZWnUxckdUa0E3Qy1JMXZNdGdVbUxBTk1lM3NWRGRzcFpMdGtCZF9IdmlqTQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">elefantiasis</span>
@@ -58,16 +68,6 @@ Fuente: [Univision](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYUhheVB
 <span class="news-basis">Relación: “cáncer de vías biliares” → indicación predicha «bile duct neoplasm» (L5)</span>
 
 Fuente: [Consenso Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTTFqbnZqbUVENzRqTmpJbVZzWUlobWdSU0RwcGt6dU9VZk9YcE5na2txanplNTRDTkdzX25DcmlIRzQ5QU1CYjByTEx5cnhDdWFzS1B1UWJlUVRYcGJhcjZjdGFkRHE2WW94WHpxVjJGQ3RiMnZVMjlUWmd5YjIteUdqTHlxZXR4WmNxRVFxLWRUZEhhZUc5dmZLQ1p1eXZLN0VONi13RjE5UUNUbE5na0EtdEtZZkdPZlpMclZvTjRLVV90eWJDSjBFOGJOek92YlB3dg?oc=5)
-
----
-
-### [Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vías biliares</span>
-
-<span class="news-basis">Relación: “cáncer de vías biliares” → indicación predicha «bile duct neoplasm» (L5)</span>
-
-Fuente: [saluddigital.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
 
 ---
 

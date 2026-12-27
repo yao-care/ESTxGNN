@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de ovario (ovarian cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de ovario (ovarian cancer). 6 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de ovario (ovarian cancer). 7 noticias, 3 medicamentos relacionados."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre cáncer de ovario (ovarian cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de ovario (ovarian cancer)?">
-<strong>cáncer de ovario (ovarian cancer)</strong> tiene actualmente <strong>6 noticias</strong> y 3 medicamentos relacionados.
+<strong>cáncer de ovario (ovarian cancer)</strong> tiene actualmente <strong>7 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de ovario» y
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Cáncer de ovario y fertilidad: hallazgo clave en ratones - Canarias en Pleno](https://news.google.com/rss/articles/CBMic0FVX3lxTE85TDdkX1BLZTU5MWkwNkVkRWhlQkZ4Y0xkMHE3WWstN3RoMUZsdWQ0SG4tdGlUVFVyN05YcTk5bVI2a295dkVabG9VaGJ0VWt2RUdJUHFjWDYyM0FTOVNuMlZLU1E0WEJLUGNfYjhmUkxxdmc?oc=5)
+
+2026-12-22
+
+Fuente: [Canarias en Pleno](https://news.google.com/rss/articles/CBMic0FVX3lxTE85TDdkX1BLZTU5MWkwNkVkRWhlQkZ4Y0xkMHE3WWstN3RoMUZsdWQ0SG4tdGlUVFVyN05YcTk5bVI2a295dkVabG9VaGJ0VWt2RUdJUHFjWDYyM0FTOVNuMlZLU1E0WEJLUGNfYjhmUkxxdmc?oc=5)
+
+---
 
 ### [Descubren en ratones una mutación asociada al cáncer de ovario y la fertilidad](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGg3Ny1oLU1xaWtvWXVXQ2duWHBwTGkyaGY3YnozYmgxSTVHVTc5SVdyZ0h2dEFGZzJlRmhLTWF6ZXVrUUhkMmxWVkVVTnNNVlNwcGtITzRDOGJyajFjTndYbmVXcFZ5anpxNVozVjctaV8wZFhtd0g4aDVBck5vQU1IN1pNclZ2MUdnZ3p4YkExMlI5Q0FsX0JrY2hRcHdieWFZMm9qQmVSbEt4OURCZmNudkc?oc=5)
 

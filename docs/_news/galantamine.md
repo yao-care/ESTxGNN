@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Galantamine. 9 indicaciones predichas."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Galantamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>20 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>26 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (26)
+
+### [Cuba aprueba NeuralCIM, medicamento para tratar el Alzheimer](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdi1qcXN5anBvb0htVHNFRmZCakFWWnRtdEgzc0pHMEdtQjMxMTB5RUg0TWo0MFNMdTFnaUNwUWU4ZHNWVHV5OWNpU1lCSnpYVGN5eDlEbTR6aGFxV0tXMjZXUktmeTNzSHdTaXNVRVBaMnlhTUxNRXh2c0NOeFJIMXNMRm5Qd1FWZXhNbjNLVkVydVQyMnYzTlQwc2NWa2tDZW9LLUJZM1dVWlpmbTJsYm0wTzM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [TresPm](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdi1qcXN5anBvb0htVHNFRmZCakFWWnRtdEgzc0pHMEdtQjMxMTB5RUg0TWo0MFNMdTFnaUNwUWU4ZHNWVHV5OWNpU1lCSnpYVGN5eDlEbTR6aGFxV0tXMjZXUktmeTNzSHdTaXNVRVBaMnlhTUxNRXh2c0NOeFJIMXNMRm5Qd1FWZXhNbjNLVkVydVQyMnYzTlQwc2NWa2tDZW9LLUJZM1dVWlpmbTJsYm0wTzM?oc=5)
+
+---
 
 ### [Cuba aprueba medicamento NeuralCIM para tratar el Alzheimer - Diario Primicia](https://news.google.com/rss/articles/CBMihgFBVV95cUxNSFhKWnMxNkFUeDlicms5SlVJVFhGd0RaQUdjR295QWZFa192MjBadlR3NkRiOTM5MWFLeHRMTDlJSDBubkI3MndRUkV6VVVLQ2d0anprYXJJczBDWHZxMC0yRFppNWRGcU1fWjMzVkhpQm5QMmVEcUF5MDl2X1NPNDd6b29Udw?oc=5)
 
@@ -50,6 +60,16 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <span class="news-basis">Relación: “alzheimer” → indicación original</span>
 
 Fuente: [Diario Primicia](https://news.google.com/rss/articles/CBMihgFBVV95cUxNSFhKWnMxNkFUeDlicms5SlVJVFhGd0RaQUdjR295QWZFa192MjBadlR3NkRiOTM5MWFLeHRMTDlJSDBubkI3MndRUkV6VVVLQ2d0anprYXJJczBDWHZxMC0yRFppNWRGcU1fWjMzVkhpQm5QMmVEcUF5MDl2X1NPNDd6b29Udw?oc=5)
+
+---
+
+### [Cuba aprobó un medicamento nasal contra el Alzheimer: qué falta demostrar - El Argentino Diario](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTAzN2lKUXM5VFBlQTFmOGdoOHZBZkR3Vlc1MnJSekZUVHY2OUU2Z01xb0RGcXlhQ2R5Mm51Qk5fY01kZTI1WHJDSHN0WWNWTF9wbENQXzVtTExXdHprNmlkOGNHbUxpVXRpdElxb1h0RUJxLXdlZWR5NUM0T1gyaDBzTlBWZ1owYXRGbFE1cGRVSmlsNjFRZWo5NFBISl9ld0VLSDY2N29mMEVOOXFNbXRqNjFJejhp?oc=5)
+
+2026-12-26 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [El Argentino Diario](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTAzN2lKUXM5VFBlQTFmOGdoOHZBZkR3Vlc1MnJSekZUVHY2OUU2Z01xb0RGcXlhQ2R5Mm51Qk5fY01kZTI1WHJDSHN0WWNWTF9wbENQXzVtTExXdHprNmlkOGNHbUxpVXRpdElxb1h0RUJxLXdlZWR5NUM0T1gyaDBzTlBWZ1owYXRGbFE1cGRVSmlsNjFRZWo5NFBISl9ld0VLSDY2N29mMEVOOXFNbXRqNjFJejhp?oc=5)
 
 ---
 
@@ -140,6 +160,46 @@ Fuente: [Diari ARA](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkJfWVF
 <span class="news-basis">Relación: “alzheimer” → indicación original</span>
 
 Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUDhQTUtZUmlYa2FnQUp3OE1HeXA2WTRTclFyT21kazhFVi0tQmZ6Vk9mMFJUZXFEWXhxMzRGdmRSamZMZ2lKcmV3X0hBWnBmSm9NMkIzMHVZNXl6QzVvR2xOQTFSLTBjX21sQXhvQUFlNV9kaFNsN2dNWTBoQmx1YVFlY0VYQVhEeXVJcVc1UlFLRXlJbG9OaFRfT3g3cW0zYmFVR3lXbU9OQjNVdXp3Vm5LOEhCdEtPUmRNRnp0VzlzUVdCM0YzempUamp0U1cyZ19BUUN2X18xTTZtQU4xN2hGRWZ1XzlzUHZ6RnZfN0o?oc=5)
+
+---
+
+### [Estas son las señales tempranas de demencia que pueden aparecer a los 40, 50, 60 y 70 años - Noticias SIN](https://news.google.com/rss/articles/CBMihgFBVV95cUxONFNMLUQ5WkxHQjhfSWgxWWRQdzlITkgzY1VKdWJ0dnFGNzc3NnBTMXFtXzV1aUt4a2ZfXzFrdWpyRDlTZEp3OFVlSUp5N2M3WEdaNk5jZTJLdVl0VHJGTURlelFFbVVfNFJzOVdKb1RqMzhKaXVuMDdyYU9RZHhxV1FOMm5HQdIBjgFBVV95cUxQRDRDSXRYNVF2VVc2NWx2c0FHZkJZMGFjVTBlUFVCbFloU3lTcGpjNGppSkxoZEdDM0JmWVFhWFk2Yno5VW93UmRRTVJrMG4zaXVPU0x6V01hdWk1dFJudW5wTjZZc3dWb1pZZURjeUtRRlREUml1WlZFWWZiTzItVTBtdGNCZE0wbVJod3lR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">demencia</span>
+
+<span class="news-basis">Relación: “demencia” → indicación original</span>
+
+Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMihgFBVV95cUxONFNMLUQ5WkxHQjhfSWgxWWRQdzlITkgzY1VKdWJ0dnFGNzc3NnBTMXFtXzV1aUt4a2ZfXzFrdWpyRDlTZEp3OFVlSUp5N2M3WEdaNk5jZTJLdVl0VHJGTURlelFFbVVfNFJzOVdKb1RqMzhKaXVuMDdyYU9RZHhxV1FOMm5HQdIBjgFBVV95cUxQRDRDSXRYNVF2VVc2NWx2c0FHZkJZMGFjVTBlUFVCbFloU3lTcGpjNGppSkxoZEdDM0JmWVFhWFk2Yno5VW93UmRRTVJrMG4zaXVPU0x6V01hdWk1dFJudW5wTjZZc3dWb1pZZURjeUtRRlREUml1WlZFWWZiTzItVTBtdGNCZE0wbVJod3lR?oc=5)
+
+---
+
+### [Demencia: señales tempranas entre los 40 y los 70, cómo diferenciarlas y cuándo consultar - Columna Digital](https://news.google.com/rss/articles/CBMingFBVV95cUxNSjhGdVFEZ0JtUFo3ZGJtMWtjeVZRbWxaR2dFaldBWV81VUMxdGZMbllJNlpwdmM5eW5Lc0pKR3h3dkdDM3otVEpjV2ZzMXJtTUxwV1U0dVh6S2hQM05CVGJUdWdNMW1sSGlFUEk5MXZhOTgyTFB0cnY2cW9jWGlSUG15ZXdxUjA1ZjA1TnlqZ284VTYzeFZZc3ZSTTBoUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">demencia</span>
+
+<span class="news-basis">Relación: “demencia” → indicación original</span>
+
+Fuente: [Columna Digital](https://news.google.com/rss/articles/CBMingFBVV95cUxNSjhGdVFEZ0JtUFo3ZGJtMWtjeVZRbWxaR2dFaldBWV81VUMxdGZMbllJNlpwdmM5eW5Lc0pKR3h3dkdDM3otVEpjV2ZzMXJtTUxwV1U0dVh6S2hQM05CVGJUdWdNMW1sSGlFUEk5MXZhOTgyTFB0cnY2cW9jWGlSUG15ZXdxUjA1ZjA1TnlqZ284VTYzeFZZc3ZSTTBoUQ?oc=5)
+
+---
+
+### [Cómo reconocer las primeras señales de demencia en cada década de la vida, desde los 40 hasta los 70 años](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0pNczBMVmRoQVpfQ08tamlhNVM5N2x4UUpVQllOZENSb3V2aE1fSkQ3UjVvQjVLZDJPSFh3OGpLazVxVkQ2NldRa3RKbGdPYk9MRDVLRDhzcVBmNlZpU3Jya0toa1BGX2ZkdVNaTGNWLTJqdjFjSTNWQXNHZDhLUlpydmg4dVVnQ0tCaHczT1pZUTM1c2pSY0tKNVQtcnNsN0xMaG84cjNoTm82VDd4YVE4Znd5MFRQUE9yc0VrRDZqbjJNQWRkZzVJVk15Y3pNNEN6bTdvRXQtZV82Wlpv0gH6AUFVX3lxTE1BeEtoLUJMcXJPUGtka1JqRFVWTmxGcjNFR2hjX0RzX0JjWHBmalhHRnNBa05vNk5pRlNBSTBnWU1EQ1lleEs4aG9GTlJkRDZnbldnemNibTN2S2hqMVhwTW9DSTl0UjJENmZ2c0dLakduWGRzaWpCNkI2Mmlwc08xajg3WmNiSVZOVk42R0xKdGRPOVNXVUdGVWdRRGhWbC0xdExHUE93QmJGYnoyOTRjYXEwdmV6cWE4WWkzUGktMndIc281RkdPaV9UWGdyQ0NHcGE0ZmhKRHRpUmdxSTkxakRVTnJEVlQtN2NOT3BxT2ppeVVWNE5WREE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">demencia</span>
+
+<span class="news-basis">Relación: “demencia” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0pNczBMVmRoQVpfQ08tamlhNVM5N2x4UUpVQllOZENSb3V2aE1fSkQ3UjVvQjVLZDJPSFh3OGpLazVxVkQ2NldRa3RKbGdPYk9MRDVLRDhzcVBmNlZpU3Jya0toa1BGX2ZkdVNaTGNWLTJqdjFjSTNWQXNHZDhLUlpydmg4dVVnQ0tCaHczT1pZUTM1c2pSY0tKNVQtcnNsN0xMaG84cjNoTm82VDd4YVE4Znd5MFRQUE9yc0VrRDZqbjJNQWRkZzVJVk15Y3pNNEN6bTdvRXQtZV82Wlpv0gH6AUFVX3lxTE1BeEtoLUJMcXJPUGtka1JqRFVWTmxGcjNFR2hjX0RzX0JjWHBmalhHRnNBa05vNk5pRlNBSTBnWU1EQ1lleEs4aG9GTlJkRDZnbldnemNibTN2S2hqMVhwTW9DSTl0UjJENmZ2c0dLakduWGRzaWpCNkI2Mmlwc08xajg3WmNiSVZOVk42R0xKdGRPOVNXVUdGVWdRRGhWbC0xdExHUE93QmJGYnoyOTRjYXEwdmV6cWE4WWkzUGktMndIc281RkdPaV9UWGdyQ0NHcGE0ZmhKRHRpUmdxSTkxakRVTnJEVlQtN2NOT3BxT2ppeVVWNE5WREE?oc=5)
+
+---
+
+### [David Perlmutter, neurólogo: "Si vives hasta los 85 años, tu riesgo de desarrollar demencia y alzhéimer está cerca de lanzar una moneda al aire" - El Confidencial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTVONHZTbGtxdmlhMmhOdXdDVFFUV0VUOFZFZHJ6Z21jN2tVQXFPWEZHa1hDRlo2Vzg4ZkRhRmNLVWZVa3h1MVdZWk1WX2lEXzFrSzlfMWs2b1NsU3hpaW04WG5jeWk1dk1LLVE3NzdDbGtvM2VIdDg5R0swbFFzd2wtX3RmYnlldFk4SlVsemsxTnY1WFdEY2FGNFpzSm5aR1hfWmNWeU85ZzhqVVdOQzU3WWVlREVBejd2Tnd1UGpxQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">demencia</span>
+
+<span class="news-basis">Relación: “demencia” → indicación original</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTVONHZTbGtxdmlhMmhOdXdDVFFUV0VUOFZFZHJ6Z21jN2tVQXFPWEZHa1hDRlo2Vzg4ZkRhRmNLVWZVa3h1MVdZWk1WX2lEXzFrSzlfMWs2b1NsU3hpaW04WG5jeWk1dk1LLVE3NzdDbGtvM2VIdDg5R0swbFFzd2wtX3RmYnlldFk4SlVsemsxTnY1WFdEY2FGNFpzSm5aR1hfWmNWeU85ZzhqVVdOQzU3WWVlREVBejd2Tnd1UGpxQQ?oc=5)
 
 ---
 

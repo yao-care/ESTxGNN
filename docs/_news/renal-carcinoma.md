@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre cáncer de riñón (renal carcinoma)"
+title: "Noticias sobre cáncer renal (renal carcinoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de riñón (renal carcinoma). 8 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer renal (renal carcinoma). 11 noticias, 2 medicamentos relacionados."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-27
 ---
 
-# Noticias sobre cáncer de riñón (renal carcinoma)
+# Noticias sobre cáncer renal (renal carcinoma)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de riñón (renal carcinoma)?">
-<strong>cáncer de riñón (renal carcinoma)</strong> tiene actualmente <strong>8 noticias</strong> y 2 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre cáncer renal (renal carcinoma)?">
+<strong>cáncer renal (renal carcinoma)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «cáncer de riñón» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «cáncer renal» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,31 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de riñón» 
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (11)
+
+### [El Procurador reclama explicaciones por los 58 días transcurridos hasta el diagnóstico de un cáncer renal - El Norte de Castilla](https://news.google.com/rss/articles/CBMizwFBVV95cUxOSkFKVEJLMHF2SDg4ZVpUZThoTW1pdVJIb2FnVExLNVNEV0NabDNGaFp4VXRmNWpyRFRHa2Jkd3VudWNveWpER1ZYX2FXUzVrX2FIalpsODJPR0NFQlBuZzYxSmFCVnJOOWJhamdKTUFLX2dRZjJBREZkR1I3NVRPNzZNaEc3bTY4UGRVT29vUjJKSVBCNXR3TExqYW5GOEZzeG4zN0prTlRscVhEaldiQXZvZmFsUDlfSjBGeVhCcTNzQnRqZFU2a0hZak5udknSAdQBQVVfeXFMTVo1UWllaHR3VjZHZ3AxQTRYcDBUWmp4Rml2em10N3Y5Tk1QZWtibk9XQjRfQ0xmRnJ3dnhtbG5ZUTdNMk03WG5rTHMwajNuUm5aOXIyUVNMZnVoanBwWmxSYmJqZGJOZkc0SXdTQ2hxdnViV1RSUDNGeFBsb2dqMGxPazhPWnZvOWlNRHRFa0NZRnJWYW1VdldPRHBZQkVxQ1YwY2hFVldvazVCNVgybmNPZzNtQkpmbjhET3hNWDQzVUx6V0VIZU1XTFdzdy0zLWNSZFI?oc=5)
+
+2026-12-26
+
+Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMizwFBVV95cUxOSkFKVEJLMHF2SDg4ZVpUZThoTW1pdVJIb2FnVExLNVNEV0NabDNGaFp4VXRmNWpyRFRHa2Jkd3VudWNveWpER1ZYX2FXUzVrX2FIalpsODJPR0NFQlBuZzYxSmFCVnJOOWJhamdKTUFLX2dRZjJBREZkR1I3NVRPNzZNaEc3bTY4UGRVT29vUjJKSVBCNXR3TExqYW5GOEZzeG4zN0prTlRscVhEaldiQXZvZmFsUDlfSjBGeVhCcTNzQnRqZFU2a0hZak5udknSAdQBQVVfeXFMTVo1UWllaHR3VjZHZ3AxQTRYcDBUWmp4Rml2em10N3Y5Tk1QZWtibk9XQjRfQ0xmRnJ3dnhtbG5ZUTdNMk03WG5rTHMwajNuUm5aOXIyUVNMZnVoanBwWmxSYmJqZGJOZkc0SXdTQ2hxdnViV1RSUDNGeFBsb2dqMGxPazhPWnZvOWlNRHRFa0NZRnJWYW1VdldPRHBZQkVxQ1YwY2hFVldvazVCNVgybmNPZzNtQkpmbjhET3hNWDQzVUx6V0VIZU1XTFdzdy0zLWNSZFI?oc=5)
+
+---
+
+### [Cecilia Chacón revela que su esposo Jack Rodrich fue diagnosticado con cáncer de riñón: "Ha sido un camino duro, difícil y doloroso"](https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0QtVkctY1ppVWJVNjNLRjQ4cFFJTURBZGV6UUVQbEVNUktzMFNyLXFSQnl3NUZBNjdRQktGekloVUVEekF1NzhYRkpLbU9WNFljTklTalBnRVhTOG43azQwQS1hR3Z5UXFDU0ItV3NDOXVqa1RjNWk2YjNiOFlCTVJKODQtNVBWQXdKOE93?oc=5)
+
+2026-12-24
+
+Fuente: [Willax](https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0QtVkctY1ppVWJVNjNLRjQ4cFFJTURBZGV6UUVQbEVNUktzMFNyLXFSQnl3NUZBNjdRQktGekloVUVEekF1NzhYRkpLbU9WNFljTklTalBnRVhTOG43azQwQS1hR3Z5UXFDU0ItV3NDOXVqa1RjNWk2YjNiOFlCTVJKODQtNVBWQXdKOE93?oc=5) · [AP Noticias](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTVZ0aDhHLUY1SkUwMnQxTGNhRS05LVZDTmJ6OVIzUERCdTVZb01ZRzFQWThYYmRfcFo2Yk43YXVBR2loV2QwZE1GYXhpU3QwLVY4VmhLbGZVZHRYeEJzWTlXM3dGS0V3OGNOamZsOTZYNGNCNWdibGE0bFpkSlVmUXNfa1dpd3ZhODFMYURNcld2TmVoRXB2NVJRRjRZZUh2djFNaEFlR3VNLUdLcUxXZEhTNTlkVTFlSXBIOUc4YWpya2llRHJqeGpQUDMwbHF2M0NOSTFyck5ReS1BczN3MVh2Mm5vOFlUMWU5Y2xiWDNkQzdU?oc=5)
+
+---
+
+### [Debido a dos síntomas inusuales, la niña acudió a una revisión médica y descubrió que tenía cáncer de riñón.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZEJfamtjSTR6ZC04cjlZbU55b1dtQjBVX3I4SzFaN3NTLXJOZ2RkS0NZMmJYaTUyX3NyNk8tcGNaQ2ExUVpnN21GbGQ4MlEwcGphQWpVbXZmcEdQRmtTZkxYYlZqSkJnSDNMOHJrM1VJaUViUUpQMzJjbVN1QkxnakJBNFdkMnFrX0ZvZg?oc=5)
+
+2026-12-21
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZEJfamtjSTR6ZC04cjlZbU55b1dtQjBVX3I4SzFaN3NTLXJOZ2RkS0NZMmJYaTUyX3NyNk8tcGNaQ2ExUVpnN21GbGQ4MlEwcGphQWpVbXZmcEdQRmtTZkxYYlZqSkJnSDNMOHJrM1VJaUViUUpQMzJjbVN1QkxnakJBNFdkMnFrX0ZvZg?oc=5)
+
+---
 
 ### [Tamaño, participación y crecimiento del mercado de diagnóstico de cáncer de riñón [2034] - Fortune Business Insights](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUtCNUE1REJqZk5mdVBpUGhjcDVjdzM1ZE9QWC1UYUNSLUZyRmNPSl9CQm9HeHJnZVA4LUZNQ3hzM2U0aFh1amlEekp2eE1fODFFR2l5b2FudG1sSWJQNVRfYUJRM0FJc0IzNGNmbm1UUVgtNS0ya2NUS0VvQi1uR3hOZlZSc3JWeVE?oc=5)
 

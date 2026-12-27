@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amsacrina. 5 indicaciones predichas."
 permalink: /news/amsacrina/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Amsacrina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amsacrina?">
-<strong>Amsacrina</strong> tiene actualmente <strong>11 noticias</strong> y 5 indicaciones predichas.
+<strong>Amsacrina</strong> tiene actualmente <strong>12 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Amsacrina con las ú
 <p><a href="{{ '/drugs/amsacrina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
 
 ### [FDA autoriza una terapia celular de Gilead para pacientes con mieloma múltiple previamente tratados - Diario de Salud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb2YtaXJkWlJfNkFBeWRBN1hHWTk0OHpBMndFS1ZxMXdXdUg4ZFd3SDlIMjhZbnFjdnlZRjloelBxSU16cGk0bWs1eEFoQTZZeGdab0JxLXVPLXBaSG5EZXZyVlVFU2EtOVNaNEJId0l1ZHgzb1NzRVgyRDE2SGdvY3Jwc2Q0Mi1BSElLYzdsSHRkUVdFczhsTU9QV2s0SEhFV05MZExFa1RQc2FXd2xrN09tR1BDdXpuUnZhNEtRN0EzVzJNbUtnZk9xM0ZfaG52emUwRktOX2RUWHBacmc?oc=5)
 
@@ -46,6 +46,16 @@ Esta página combina las indicaciones predichas por IA para Amsacrina con las ú
 <span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «plasma cell myeloma» (L5)</span>
 
 Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb2YtaXJkWlJfNkFBeWRBN1hHWTk0OHpBMndFS1ZxMXdXdUg4ZFd3SDlIMjhZbnFjdnlZRjloelBxSU16cGk0bWs1eEFoQTZZeGdab0JxLXVPLXBaSG5EZXZyVlVFU2EtOVNaNEJId0l1ZHgzb1NzRVgyRDE2SGdvY3Jwc2Q0Mi1BSElLYzdsSHRkUVdFczhsTU9QV2s0SEhFV05MZExFa1RQc2FXd2xrN09tR1BDdXpuUnZhNEtRN0EzVzJNbUtnZk9xM0ZfaG52emUwRktOX2RUWHBacmc?oc=5)
+
+---
+
+### [Sin perder de vista la "diana": nuevos datos sobre la conservación del antígeno BCMA en mieloma múltiple - Gaceta Médica](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mieloma múltiple</span>
+
+<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «plasma cell myeloma» (L5)</span>
+
+Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5)
 
 ---
 

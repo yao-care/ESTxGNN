@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Megestrol. 7 indicaciones predichas."
 permalink: /news/megestrol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Megestrol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Megestrol?">
-<strong>Megestrol</strong> tiene actualmente <strong>6 noticias</strong> y 7 indicaciones predichas.
+<strong>Megestrol</strong> tiene actualmente <strong>7 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Megestrol con las ú
 <p><a href="{{ '/drugs/megestrol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Cáncer de ovario y fertilidad: hallazgo clave en ratones - Canarias en Pleno](https://news.google.com/rss/articles/CBMic0FVX3lxTE85TDdkX1BLZTU5MWkwNkVkRWhlQkZ4Y0xkMHE3WWstN3RoMUZsdWQ0SG4tdGlUVFVyN05YcTk5bVI2a295dkVabG9VaGJ0VWt2RUdJUHFjWDYyM0FTOVNuMlZLU1E0WEJLUGNfYjhmUkxxdmc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de ovario</span>
+
+<span class="news-basis">Relación: “cáncer de ovario” → indicación predicha «ovarian cancer» (L5)</span>
+
+Fuente: [Canarias en Pleno](https://news.google.com/rss/articles/CBMic0FVX3lxTE85TDdkX1BLZTU5MWkwNkVkRWhlQkZ4Y0xkMHE3WWstN3RoMUZsdWQ0SG4tdGlUVFVyN05YcTk5bVI2a295dkVabG9VaGJ0VWt2RUdJUHFjWDYyM0FTOVNuMlZLU1E0WEJLUGNfYjhmUkxxdmc?oc=5)
+
+---
 
 ### [Descubren en ratones una mutación asociada al cáncer de ovario y la fertilidad](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGg3Ny1oLU1xaWtvWXVXQ2duWHBwTGkyaGY3YnozYmgxSTVHVTc5SVdyZ0h2dEFGZzJlRmhLTWF6ZXVrUUhkMmxWVkVVTnNNVlNwcGtITzRDOGJyajFjTndYbmVXcFZ5anpxNVozVjctaV8wZFhtd0g4aDVBck5vQU1IN1pNclZ2MUdnZ3p4YkExMlI5Q0FsX0JrY2hRcHdieWFZMm9qQmVSbEt4OURCZmNudkc?oc=5)
 

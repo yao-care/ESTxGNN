@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nitrofurantoína. 10 indicaciones predichas."
 permalink: /news/nitrofurantoína/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Nitrofurantoína
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nitrofurantoína?">
-<strong>Nitrofurantoína</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
+<strong>Nitrofurantoína</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Nitrofurantoína con
 <p><a href="{{ '/drugs/nitrofurantoína/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [Cinco avances médicos españoles que marcan 2026: de detectar la sepsis con una gota de sangre a frenar tumores](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Merca2.es](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
+
+---
 
 ### [Dark Cómics, Gota a Gota y Domínguez ganan el Concurso de Escaparates Navideños de Guadalajara - Nueva Alcarria.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlJsbklhanBTZXpFdnBLMFYyM3J2eVVuRFpiSEU0eGFpZmVEQlB0aHAyNTNSRG1KSUlYejE5ZWxrQjJneG9fSk1Lc0ZSbnpGdzhhbWRJaVZsVFlucUZqZ3A1SmJtVzM3LU5LMi1oUGI1OWlmcU9IVmpnb0hVOWpjWGc3S21JVFlfWl9iNzBZM3VDU2U5TDVQdVUwZ0RnSk9ERmJfaTBsMlFoeVBndDRQVVJkaGVLQk5pUm8yeWZHck9vaVpPYmg0eA?oc=5)
 

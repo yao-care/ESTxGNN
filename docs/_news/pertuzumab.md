@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pertuzumab. 6 indicaciones predichas."
 permalink: /news/pertuzumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Pertuzumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pertuzumab?">
-<strong>Pertuzumab</strong> tiene actualmente <strong>3 noticias</strong> y 6 indicaciones predichas.
+<strong>Pertuzumab</strong> tiene actualmente <strong>4 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Pertuzumab con las �
 <p><a href="{{ '/drugs/pertuzumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
 
 ### [Los linfocitos tumorales ayudan a hallar a las pacientes más beneficiadas con pertuzumab y trastuzumab en cáncer de mama - Diario Estrategia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLUJ2NTBha1ptOUsxd01YSXF6MU9hckxZbG5ualN6Y2YyNlhaUmNTSDk4Y1hpZVNEX3Nib0ljRkVwRnQtb2M3cDRoeUlOUkRhQUxuMWhCQWJTbEtFZVJqOEVqUE13TWo0d2t6WnRUbHRKQWlpcEJ4TkRHX0NLdG1ZOHhoYW1uVUxqN2xUeExyWXdtWUxCR1ZJdWRTdTYySzR6NkVQaDVsQ3dNUjl4VC1ELTlyVElBX3ZQMnd2TlJKVlhNY2YwbXI5UUdnU19pcjJxQWVHOXR2bjdtdlVrd2lZUzhpYXJFdXk5?oc=5)
 
@@ -47,6 +47,16 @@ Esta página combina las indicaciones predichas por IA para Pertuzumab con las �
 <span class="news-basis">Relación: “pertuzumab” → la noticia menciona este medicamento</span>
 
 Fuente: [Diario Estrategia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLUJ2NTBha1ptOUsxd01YSXF6MU9hckxZbG5ualN6Y2YyNlhaUmNTSDk4Y1hpZVNEX3Nib0ljRkVwRnQtb2M3cDRoeUlOUkRhQUxuMWhCQWJTbEtFZVJqOEVqUE13TWo0d2t6WnRUbHRKQWlpcEJ4TkRHX0NLdG1ZOHhoYW1uVUxqN2xUeExyWXdtWUxCR1ZJdWRTdTYySzR6NkVQaDVsQ3dNUjl4VC1ELTlyVElBX3ZQMnd2TlJKVlhNY2YwbXI5UUdnU19pcjJxQWVHOXR2bjdtdlVrd2lZUzhpYXJFdXk5?oc=5)
+
+---
+
+### [Los linfocitos tumorales ayudan a hallar a las pacientes más beneficiadas con pertuzumab y trastuzumab en cáncer de mama - Cantabria Liberal](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQi1MWkZLSnRIUndYQURZbU05VWVpT3lPMjJkYUpUNDRYdDR5S1ZiY2hxMENjU2pRSV9UNWNTaTRyUm1BME04SmhlbDFBdHhzcUp6TmZZYmRFa2dUVF9IZThUZVJnSXNtajduMXJvQjEyMDNmcDg3SG5GcDhEWmRDNE9VckMtQjRoQnBYYVRWbm5Td3N4S1NrOWU3cFRla2pmT2VjT3R0X2VMUVg3eWxQeVZGZGRrM1I5YXlfMTFnOEpsd3V5NGdFeVFhX0l3ckdMSWJqWVZSZ2JtdnVRUnRxM3BHNFJld3ZsYVhfaUl4bXVpaUg1cDZNQWtFVHRra08taExoYlBzUDdwTFFlV0RqaQ?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Pertuzumab</span> <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “pertuzumab” → la noticia menciona este medicamento</span>
+
+Fuente: [Cantabria Liberal](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQi1MWkZLSnRIUndYQURZbU05VWVpT3lPMjJkYUpUNDRYdDR5S1ZiY2hxMENjU2pRSV9UNWNTaTRyUm1BME04SmhlbDFBdHhzcUp6TmZZYmRFa2dUVF9IZThUZVJnSXNtajduMXJvQjEyMDNmcDg3SG5GcDhEWmRDNE9VckMtQjRoQnBYYVRWbm5Td3N4S1NrOWU3cFRla2pmT2VjT3R0X2VMUVg3eWxQeVZGZGRrM1I5YXlfMTFnOEpsd3V5NGdFeVFhX0l3ckdMSWJqWVZSZ2JtdnVRUnRxM3BHNFJld3ZsYVhfaUl4bXVpaUg1cDZNQWtFVHRra08taExoYlBzUDdwTFFlV0RqaQ?oc=5) · [Infobae](https://news.google.com/rss/articles/CBMigwJBVV95cUxQYXNvN1FtTHBha1A2RGl3c2JMU1dMWTQ0LWtNNW1GaEVTaUFxQy1rOTdEdXZrRk5seG1nR3l2a3JIRmx5YmtsV2ZfVTJidjBBQkFSQ3l3TTNLVl9NaHRXanFMS1hDVklaQi11T2FWckJYaDBZZWQ0YTRudDJzcDZfZ3dfSVJQTENKSm1jY1dSMnlhNDlEMVFfTzNRV1RmeGRDYm5HQXRPOEFBN1hXbTkwWVZZUDhuZU81Ti1HVmVQcUJ5enNXYjNXanpRTGVlNVRDRUw5cWVYVURmenhTeE9FODc0a1dkYklmMms0SGtic2xtb1N0QkRIUGlaQUtYQ28wdnBR0gGeAkFVX3lxTE9NT2R5QWRoZjJsSG1FOVJQd1NUdGZyZ29hcGZvb1I3a2ozOV9pTjFJOEhBRkZ4bjExbmVWd0ZZZzJ5bkN4S3Y5S0c4cThfc0pLOGN0WWJQT18talhqTzZ5RWs4YkdxVmpDalNoZTR0ZzFuaTdkQXJnakdCeXVKSU1QcXVVLWxXSks1VjJ0NGZZSjk2TlpTV1FxTEtNY2ZYMmZiTy0tZ05jOGhXWUlycmJyNWpzcEQzQ1lnRXBWNkxGbU5mc0JFcDdRamNjTmd6T05HbmxzeEp1ZHpEYWw5a2NaTWs2aVRDN1NZV2J4UTcxUVNRU1V1LWxLT051c0FTRUFTeGtkNkl0MHpRQVhiSzhPNFhnZDdBLWoxTmVkQ3c?oc=5)
 
 ---
 

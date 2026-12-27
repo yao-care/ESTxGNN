@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre mieloma múltiple (plasma cell myeloma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 6 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 7 noticias, 2 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre mieloma múltiple (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre mieloma múltiple (plasma cell myeloma)?">
-<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
+<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>7 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Esta página reúne las últimas noticias de salud sobre «mieloma múltiple» y
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
 
 ### [FDA autoriza una terapia celular de Gilead para pacientes con mieloma múltiple previamente tratados - Diario de Salud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb2YtaXJkWlJfNkFBeWRBN1hHWTk0OHpBMndFS1ZxMXdXdUg4ZFd3SDlIMjhZbnFjdnlZRjloelBxSU16cGk0bWs1eEFoQTZZeGdab0JxLXVPLXBaSG5EZXZyVlVFU2EtOVNaNEJId0l1ZHgzb1NzRVgyRDE2SGdvY3Jwc2Q0Mi1BSElLYzdsSHRkUVdFczhsTU9QV2s0SEhFV05MZExFa1RQc2FXd2xrN09tR1BDdXpuUnZhNEtRN0EzVzJNbUtnZk9xM0ZfaG52emUwRktOX2RUWHBacmc?oc=5)
 
 2026-12-26
 
 Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb2YtaXJkWlJfNkFBeWRBN1hHWTk0OHpBMndFS1ZxMXdXdUg4ZFd3SDlIMjhZbnFjdnlZRjloelBxSU16cGk0bWs1eEFoQTZZeGdab0JxLXVPLXBaSG5EZXZyVlVFU2EtOVNaNEJId0l1ZHgzb1NzRVgyRDE2SGdvY3Jwc2Q0Mi1BSElLYzdsSHRkUVdFczhsTU9QV2s0SEhFV05MZExFa1RQc2FXd2xrN09tR1BDdXpuUnZhNEtRN0EzVzJNbUtnZk9xM0ZfaG52emUwRktOX2RUWHBacmc?oc=5)
+
+---
+
+### [Sin perder de vista la "diana": nuevos datos sobre la conservación del antígeno BCMA en mieloma múltiple - Gaceta Médica](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5)
+
+2026-12-23
+
+Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5)
 
 ---
 

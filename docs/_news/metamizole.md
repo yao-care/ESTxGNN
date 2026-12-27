@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metamizole. 9 indicaciones predichas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Metamizole
@@ -90,6 +90,16 @@ Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+---
+
+### [Cinco avances médicos españoles que marcan 2026: de detectar la sepsis con una gota de sangre a frenar tumores](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Merca2.es](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwcl
 <span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
 
 Fuente: [Castellón Diario](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzdrcDNrWm1YQWR3enY0STR6OXJNWVNLS1JNTzhBWG00QUFJaVZBSDItWkh3ZHFEd0xLbHQyQlBPZnlCUTNMdlpoTHpsMFdaZEVod0pJTVBXMjdLR0NLZk5HajVaVGprUHJmQnpWUEFDVGIybEZHd3VSaUtwR2REd3lfTUlKd1JLVUdlenhtMUhodzdqRnc1YTZDVkU3ZFd2WXVDTEY0dGM?oc=5)
-
----
-
-### [Alerta por préstamos “gota a gota”: detienen a dos taxistas en Oaxaca](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUZhTmFuOG9PRTFoQWZyZGJBZVh2dENnWGprVDg4UXlDV3JxdF9zZ3R5aUdGOUEtQ1J6VlpHVVZzZmotcFFzYVpBRDF4dmRWTm8xblBZY2tpLUNYUm1tTURzSEdMVHotNVZYNktQZnNDb3RlQmJKc0NsWVZjRjFWSUVrNGd3czR3NFdCZ2taeEJyUDZDbjEwaWNrX0NCQ25jZTNZb1NMZU9sNTRi0gGyAUFVX3lxTFBPVS1TM3hfc3dteWhaeFBoVVZkWWRWeng1dF9GeDZabi01Wi04b0tIVDg3cllQajd5SFlFR1B3Ti1VQU9YeV9ScFB1d0VrTlp0RTR1ZGdrYi1XUWpYc3NWcjlXcEdyZFY1M1RmaGNidU5rc19FLXlKODhhMkpGZzROeF9FSHNKVm12TW1VREV6Q0xZMXc0UUh0ZUJ3NFB2T1hZZUg5Q3BvekQyb1daZlNiN2c?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [PostaMx](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUZhTmFuOG9PRTFoQWZyZGJBZVh2dENnWGprVDg4UXlDV3JxdF9zZ3R5aUdGOUEtQ1J6VlpHVVZzZmotcFFzYVpBRDF4dmRWTm8xblBZY2tpLUNYUm1tTURzSEdMVHotNVZYNktQZnNDb3RlQmJKc0NsWVZjRjFWSUVrNGd3czR3NFdCZ2taeEJyUDZDbjEwaWNrX0NCQ25jZTNZb1NMZU9sNTRi0gGyAUFVX3lxTFBPVS1TM3hfc3dteWhaeFBoVVZkWWRWeng1dF9GeDZabi01Wi04b0tIVDg3cllQajd5SFlFR1B3Ti1VQU9YeV9ScFB1d0VrTlp0RTR1ZGdrYi1XUWpYc3NWcjlXcEdyZFY1M1RmaGNidU5rc19FLXlKODhhMkpGZzROeF9FSHNKVm12TW1VREV6Q0xZMXc0UUh0ZUJ3NFB2T1hZZUg5Q3BvekQyb1daZlNiN2c?oc=5)
 
 ---
 

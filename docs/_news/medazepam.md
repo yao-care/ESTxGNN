@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Medazepam. 5 indicaciones predichas."
 permalink: /news/medazepam/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Medazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Medazepam?">
-<strong>Medazepam</strong> tiene actualmente <strong>1 noticias</strong> y 5 indicaciones predichas.
+<strong>Medazepam</strong> tiene actualmente <strong>2 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Medazepam con las ú
 <p><a href="{{ '/drugs/medazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [La lucidez del delirio en Delirium tremens, de Javier Vásquez](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">delirium tremens</span>
+
+<span class="news-basis">Relación: “delirium tremens” → indicación predicha «delirio por abstinencia de alcohol (alcohol withdrawal delirium)» (L5)</span>
+
+Fuente: [ProyContra](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5)
+
+---
 
 ### [JAVIER VÁSQUEZ Y SU “DELIRIUM TREMENS”](https://news.google.com/rss/articles/CBMie0FVX3lxTE8zeVNoMWF2cExXZGMyTUdISWxmRHhLV1UxeV8xdHljQnV1bzFaRWFYR3RXbENqWWVYRFg1c0g1TUswMFRaLV9URXB0enhhQ2NBN0Iwd01kdlpmamZ1RFpxTWlRandreF9nd2hxUnBsanBYeVZ6VlJwblhYUQ?oc=5)
 

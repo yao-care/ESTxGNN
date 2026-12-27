@@ -57,12 +57,17 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Noticias sobre Acetylcysteine",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
       "count": 19
+    },
+    {
+      "url": "/news/laryngotracheitis/",
+      "title": "Noticias sobre crup (laryngotracheitis)",
+      "count": 1
     }
   ],
   "/drugs/acitretin/": [
@@ -81,12 +86,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Noticias sobre Acyclovir",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Noticias sobre covid persistente (sequela of covid-19)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/adapalene/": [
@@ -264,24 +269,24 @@
     {
       "url": "/news/amiodarona/",
       "title": "Noticias sobre Amiodarona",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/amiodarone/": [
     {
       "url": "/news/amiodarone/",
       "title": "Noticias sobre Amiodarone",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/amlodipine/": [
@@ -324,12 +329,12 @@
     {
       "url": "/news/amsacrina/",
       "title": "Noticias sobre Amsacrina",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "Noticias sobre mieloma múltiple (plasma cell myeloma)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/bronchitis/",
@@ -428,12 +433,12 @@
     {
       "url": "/news/articaine/",
       "title": "Noticias sobre Articaine",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/allergic-asthma/",
@@ -615,12 +620,12 @@
     {
       "url": "/news/bentazepam/",
       "title": "Noticias sobre Bentazepam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
       "title": "Noticias sobre delirium tremens (alcohol withdrawal delirium)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/bezlotoxumab/": [
@@ -756,7 +761,7 @@
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -843,7 +848,7 @@
     {
       "url": "/news/alcohol-withdrawal-delirium/",
       "title": "Noticias sobre delirium tremens (alcohol withdrawal delirium)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/budesonida/": [
@@ -1058,14 +1063,14 @@
       "count": 50
     },
     {
-      "url": "/news/meningococcal-infection/",
-      "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
       "count": 27
     },
     {
-      "url": "/news/gout/",
-      "title": "Noticias sobre Gota (gout)",
-      "count": 26
+      "url": "/news/meningococcal-infection/",
+      "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
+      "count": 27
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -1106,12 +1111,12 @@
     {
       "url": "/news/carbocisteína/",
       "title": "Noticias sobre Carbocisteína",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/carfilzomib/": [
@@ -1613,12 +1618,12 @@
     {
       "url": "/news/daptomicina/",
       "title": "Noticias sobre Daptomicina",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/dasabuvir/": [
@@ -2525,7 +2530,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Noticias sobre Famciclovir",
-      "count": 25
+      "count": 28
     },
     {
       "url": "/news/chickenpox/",
@@ -2535,7 +2540,7 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Noticias sobre covid persistente (sequela of covid-19)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/famotidine/": [
@@ -2658,7 +2663,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "Noticias sobre mieloma múltiple (plasma cell myeloma)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -2856,12 +2861,12 @@
     {
       "url": "/news/galantamine/",
       "title": "Noticias sobre Galantamine",
-      "count": 20
+      "count": 26
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Noticias sobre alzheimer (alzheimer disease)",
-      "count": 20
+      "count": 26
     }
   ],
   "/drugs/ganirelix/": [
@@ -3545,13 +3550,13 @@
       "count": 4
     },
     {
-      "url": "/news/nephrolithiasis/",
-      "title": "Noticias sobre cálculos renales (nephrolithiasis)",
+      "url": "/news/bile-duct-neoplasm/",
+      "title": "Noticias sobre cáncer de vías biliares (bile duct neoplasm)",
       "count": 2
     },
     {
-      "url": "/news/bile-duct-neoplasm/",
-      "title": "Noticias sobre cáncer de vías biliares (bile duct neoplasm)",
+      "url": "/news/nephrolithiasis/",
+      "title": "Noticias sobre cálculos renales (nephrolithiasis)",
       "count": 2
     }
   ],
@@ -3839,7 +3844,7 @@
     {
       "url": "/news/alcohol-withdrawal-delirium/",
       "title": "Noticias sobre delirium tremens (alcohol withdrawal delirium)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lornoxicam/": [
@@ -3964,24 +3969,24 @@
     {
       "url": "/news/medazepam/",
       "title": "Noticias sobre Medazepam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
       "title": "Noticias sobre delirium tremens (alcohol withdrawal delirium)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/megestrol/": [
     {
       "url": "/news/megestrol/",
       "title": "Noticias sobre Megestrol",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "Noticias sobre cáncer de ovario (ovarian cancer)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/memantina/": [
@@ -4095,7 +4100,7 @@
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/metformina/": [
@@ -4380,12 +4385,12 @@
     {
       "url": "/news/mitoxantrona/",
       "title": "Noticias sobre Mitoxantrona",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/head-and-neck-cancer/",
       "title": "Noticias sobre cáncer de cabeza y cuello (head and neck cancer)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/bladder-exstrophy-epispadias-cloacal-exstrophy-complex/",
@@ -4397,12 +4402,12 @@
     {
       "url": "/news/mitoxantrone/",
       "title": "Noticias sobre Mitoxantrone",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/head-and-neck-cancer/",
       "title": "Noticias sobre cáncer de cabeza y cuello (head and neck cancer)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/bladder-exstrophy-epispadias-cloacal-exstrophy-complex/",
@@ -4735,12 +4740,12 @@
     {
       "url": "/news/nitrofurantoína/",
       "title": "Noticias sobre Nitrofurantoína",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -4841,7 +4846,7 @@
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Noticias sobre metástasis (metastatic neoplasm)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -5162,7 +5167,7 @@
     {
       "url": "/news/pertuzumab/",
       "title": "Noticias sobre Pertuzumab",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/phenazopyridine/": [
@@ -5268,12 +5273,12 @@
     {
       "url": "/news/pinazepam/",
       "title": "Noticias sobre Pinazepam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
       "title": "Noticias sobre delirium tremens (alcohol withdrawal delirium)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/pioglitazone/": [
@@ -5846,12 +5851,12 @@
     {
       "url": "/news/remimazolam/",
       "title": "Noticias sobre Remimazolam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
       "title": "Noticias sobre delirium tremens (alcohol withdrawal delirium)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/reslizumab/": [
@@ -6005,12 +6010,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Noticias sobre Rivaroxaban",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/rivastigmina/": [
@@ -6735,7 +6740,7 @@
     {
       "url": "/news/theophylline/",
       "title": "Noticias sobre Theophylline",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/asthma/",
@@ -6746,18 +6751,23 @@
       "url": "/news/bronchitis/",
       "title": "Noticias sobre bronquitis (bronchitis)",
       "count": 4
+    },
+    {
+      "url": "/news/laryngotracheitis/",
+      "title": "Noticias sobre crup (laryngotracheitis)",
+      "count": 1
     }
   ],
   "/drugs/thiocolchicoside/": [
     {
       "url": "/news/thiocolchicoside/",
       "title": "Noticias sobre Thiocolchicoside",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
       "title": "Noticias sobre delirium tremens (alcohol withdrawal delirium)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/thiopental/": [
@@ -6861,12 +6871,12 @@
     {
       "url": "/news/tivozanib/",
       "title": "Noticias sobre Tivozanib",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/renal-carcinoma/",
-      "title": "Noticias sobre cáncer de riñón (renal carcinoma)",
-      "count": 8
+      "title": "Noticias sobre cáncer renal (renal carcinoma)",
+      "count": 11
     }
   ],
   "/drugs/tizanidina/": [
@@ -6953,12 +6963,12 @@
     {
       "url": "/news/trabectedin/",
       "title": "Noticias sobre Trabectedin",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "Noticias sobre cáncer de ovario (ovarian cancer)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/tramadol/": [
@@ -7028,7 +7038,7 @@
     {
       "url": "/news/trastuzumab/",
       "title": "Noticias sobre Trastuzumab",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/trazodona/": [
@@ -7242,8 +7252,8 @@
     },
     {
       "url": "/news/renal-carcinoma/",
-      "title": "Noticias sobre cáncer de riñón (renal carcinoma)",
-      "count": 8
+      "title": "Noticias sobre cáncer renal (renal carcinoma)",
+      "count": 11
     }
   ],
   "/drugs/vareniclina/": [
@@ -7294,12 +7304,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Noticias sobre Venetoclax",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Noticias sobre metástasis (metastatic neoplasm)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -7314,6 +7324,18 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Noticias sobre Linfoma de Hodgkin (hodgkins lymphoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/vilanterol/": [
+    {
+      "url": "/news/vilanterol/",
+      "title": "Noticias sobre Vilanterol",
+      "count": 1
+    },
+    {
+      "url": "/news/laryngotracheitis/",
+      "title": "Noticias sobre crup (laryngotracheitis)",
       "count": 1
     }
   ],

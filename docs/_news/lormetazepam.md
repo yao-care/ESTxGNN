@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lormetazepam. 8 indicaciones predichas."
 permalink: /news/lormetazepam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Lormetazepam
@@ -159,6 +159,16 @@ Fuente: [Radio Latina 107.1](https://news.google.com/rss/articles/CBMiyAFBVV95cU
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYkFQeGdDSHpqZHl1Yl80aVNZRmpMUzUtMmd1VEJxay00SlFPVkdVR1gxZDFiYnM2M19xcHpOR1lqRDVYNVhDdldtcFhMT2VlV0dWdzRpV0hXY3hFUUZZMUhHOUhMQXdwM19qUnloUWo3VmV5Q2R4cDBNSmFhcGtKZDZKOWgtZWhfeDdmYWMwOGk5U0h5UFFkMWhTVmUxeGNvcW9JYW9kVEJFYmkxWVZQOXJKT2JCM2FXNUx0UVhoa3VpSk5xbWfSAcsBQVVfeXFMTV9FSFhIQ1hCVDA5R21PbWxOSmVqb3BxZi1JLW41QXFxc1YtQjZHVkViZV83WTJRRzZqOV85TExBVzlUajNpbU9VbU1fN0FtclduakFOQWotWnJVaTdaNTdGUkRQTjFOay1QcVBTMlJ4UWVIS19kdWdXS0dGT0lrN3VURDF2Uk1uTXkwdVgxYW1qX2hXV2JZcWlNN3VuNUlLSjd0cXQtR0p1b19oY251SF9XRV9hSVdTNEdnLTdkUlZPLWkwcW5aMlpTZ3c?oc=5)
+
+---
+
+### [La lucidez del delirio en Delirium tremens, de Javier Vásquez](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">delirium tremens</span>
+
+<span class="news-basis">Relación: “delirium tremens” → indicación predicha «delirio por abstinencia de alcohol (alcohol withdrawal delirium)» (L5)</span>
+
+Fuente: [ProyContra](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Fuente: [El Diario Vasco](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
-
----
-
-### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMNIBpwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Síndrome de piernas inquietas</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Deia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMNIBpwFBVV95cUxPbVdfaUpHMzUwTnV3RC16TFZIMGxDbkVZaEJXOWNZYl9Wd09LdTFBY0xzR2xVUDVUaUJZRzNCLUZvajFfRmh0QVBuUmVCVDhpRGtyUGRmemhDSnlPLWVvR3hzWGZnaFRkYndHTi1iQ3MySDVBTEc0dDVDY2dyc2w5b0FmbG1Wek1xLUlMTVZqdFJvSUpQbnA1TmwycV9sUUlwdmtrWVNrMA?oc=5)
 
 ---
 

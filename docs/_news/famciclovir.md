@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Famciclovir. 9 indicaciones predichas."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Famciclovir?">
-<strong>Famciclovir</strong> tiene actualmente <strong>25 noticias</strong> y 9 indicaciones predichas.
+<strong>Famciclovir</strong> tiene actualmente <strong>28 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Famciclovir con las 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (28)
+
+### [Cómo prevenir la covid persistente: las medidas que recomienda una nueva guía científica y las que desaconseja - 20 Minutos](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclhSTHNNVldQNmN1WmRhS1BMSHJUSFJiNWhKbDFyOFItMXNQT1hJSlhISWZ1a3JSTjZ3OVBLQkhtR2JZTVRLalh6amt5TFl5OExzN3NwaEJreG5DRklyeVdaYjBzSExBbnhnQnFxRUo5Q2dwekljQWNVRUl3M3JSUDc2T3QyS1FybHQ2STJTWExsZWxTVTJQR21PNXN5RS1pemtTZlRzbmI4Z1kwMWRJVHNlVVlwWnpBdmoyVG04MlJBNnl6QUFPQVc0cU14LUZIZmlFOFhOZldQdFdfWXh0TDRheTA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">covid persistente</span>
+
+<span class="news-basis">Relación: “covid persistente” → indicación predicha «sequela of COVID-19» (L5)</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclhSTHNNVldQNmN1WmRhS1BMSHJUSFJiNWhKbDFyOFItMXNQT1hJSlhISWZ1a3JSTjZ3OVBLQkhtR2JZTVRLalh6amt5TFl5OExzN3NwaEJreG5DRklyeVdaYjBzSExBbnhnQnFxRUo5Q2dwekljQWNVRUl3M3JSUDc2T3QyS1FybHQ2STJTWExsZWxTVTJQR21PNXN5RS1pemtTZlRzbmI4Z1kwMWRJVHNlVVlwWnpBdmoyVG04MlJBNnl6QUFPQVc0cU14LUZIZmlFOFhOZldQdFdfWXh0TDRheTA?oc=5)
+
+---
+
+### [Una guía científica señala qué medidas pueden ayudar a prevenir la covid persistente y cuáles desaconseja](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTDlrR2RtM1ZDanI4MjA3TVAzQ1ZpNGU1emp2ak1od1FvSE1JT051VUFCN3BiQlE4N2lmWm9MQVhOaEtBRVJpTlZ6X1ZnMnNUQWdtbEpRRmlzOER2b0VKMVBTZE5kOFFEWGxETWRhbExKblNjOURWMHFqQmlZam14VWNocDFYMnF3YTJnTXJYbWVGSDJpU05pSE9VOER5TmJuOTFLamNMNTJIeEVzTVl3TndwNXgzTDFIemI5Rmd6NTBfZXNLaGhXTHNaUUdYT2VRYmUwUjY1UQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">covid persistente</span>
+
+<span class="news-basis">Relación: “covid persistente” → indicación predicha «sequela of COVID-19» (L5)</span>
+
+Fuente: [Servimedia](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTDlrR2RtM1ZDanI4MjA3TVAzQ1ZpNGU1emp2ak1od1FvSE1JT051VUFCN3BiQlE4N2lmWm9MQVhOaEtBRVJpTlZ6X1ZnMnNUQWdtbEpRRmlzOER2b0VKMVBTZE5kOFFEWGxETWRhbExKblNjOURWMHFqQmlZam14VWNocDFYMnF3YTJnTXJYbWVGSDJpU05pSE9VOER5TmJuOTFLamNMNTJIeEVzTVl3TndwNXgzTDFIemI5Rmd6NTBfZXNLaGhXTHNaUUdYT2VRYmUwUjY1UQ?oc=5)
+
+---
+
+### [¿Qué mantiene el Covid persistente? Un estudio apunta a un posible mecanismo de daño vascular](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMVVZU3VFcVBsZmI0U3BMVG9VYzloTUk4ZFJDWTd3YXhnSHJIYnFsUURGTWxHcTlkQzMzNnVuVUQ5WGVfR0pwa3RneS1nUHVDRDhYaVc1VnduNjc0NVd4TDNhQmZHRF9WNlhUbUJtc2xpbGtNRDBaSjFuYUwwWlU1U0laQnJMemd6RjRrSzdSTjNjeHVDQ0xDNnZENFJxcVNxR194cnZaRXhrWWNrNEE0SnBwZFBpR01RNmxkeENyTzFEX3JKM3YxMUlpd09aY05YZFk0ZHF2ai0yMFNV?oc=5)
+
+2026-12-24 <span class="news-indication-tag">covid persistente</span>
+
+<span class="news-basis">Relación: “covid persistente” → indicación predicha «sequela of COVID-19» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMVVZU3VFcVBsZmI0U3BMVG9VYzloTUk4ZFJDWTd3YXhnSHJIYnFsUURGTWxHcTlkQzMzNnVuVUQ5WGVfR0pwa3RneS1nUHVDRDhYaVc1VnduNjc0NVd4TDNhQmZHRF9WNlhUbUJtc2xpbGtNRDBaSjFuYUwwWlU1U0laQnJMemd6RjRrSzdSTjNjeHVDQ0xDNnZENFJxcVNxR194cnZaRXhrWWNrNEE0SnBwZFBpR01RNmxkeENyTzFEX3JKM3YxMUlpd09aY05YZFk0ZHF2ai0yMFNV?oc=5)
+
+---
 
 ### [Florida registró un aumento de casos de varicela mientras avanza el plan para eliminar la vacuna obligatoria en las escuelas](https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkQwSFF5aUFrWDZ2ZXI2eXcwNU9fSEQtYUdsWGpfWWo2bU5Xdm9fYVNiWG4xZF9JeVpMWXRuRFN4ejdtZGRFREloVHZQZmg2WkJ6RUZFV2hyNVN2cElNQ1V6eVBNMDBvTDUyMzNHTkVmY2QyR0FfcmNrMktPTmItY0hEeWZMTWstNG9UVVR0anR4RnN3dE54N2c5UGtieGNwTWZhRFJlVFBvMDgzSFJyaWxJeFp3VnNQZE1NSkZzSmhPcFlBcGEtYkVSWk02XzZkVzZoVnpjbExtc1VRNHhSNFpEY2ZaQTQzMWxQVXRVRmtmUS1XLXpoUVJNNW56a1A3dFZXVVRB0gGgAkFVX3lxTE1ocTllUzBIazhOM05LYWpMOWRrSU93YTJveHh0M3dyWGV0LV9SdHBnMExxTW5HOFBzVEY3ZTJ6eUZoS1ZzT2Z3eG16NTF2cDhCd3lQYTNXaHdkRDVRYXpGQ1dIQ1NuNlVsbHo0U0Z2elhTaFRSMTRpV0ZlbURHeS1Hd0kyNFBXRE04Nnh3YlJURjJWUjB1X1UwcVF6eEF1V0I0NnQ2WkdsaDc1SHY2WnM2aTluWVg2NFB4WFlWcWlEQV9BYUxYZnZJZ3JBNUFKc3gwcTA1NUlJZEw4REExUFFzVUdSYmkzU2JoN1JiREtTbC1GTUdGaU1Mdmd6SUtRZmhIVXJLRjRZR05pZ2hzWWJpRkI5QVpRRzl1clpIcGgzOA?oc=5)
 
