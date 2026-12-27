@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Aprepitant?">
-<strong>Aprepitant</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
+<strong>Aprepitant</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Aprepitant con las �
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (24)
 
 ### [Qué dijo el representante de Álex Arce sobre el interés de River por el goleador de la Lepra - MDZ Online](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZybTdPSTh4LTVwTThqVUZ5VzRyWVhzOTdKREhSN1VPMnRqWWNabFdDblA5UWRkeTlpamVGY1NWWWZiZURRUHhIcXllT0w4SFQ5ZG16dVAzYVc0RGxFbV9XZ3JlQTZCcUhPMk1HYnFMWWtBaGVtR1Y1UWdKUFBrUExyeEdnWkxwcy1hZVB3TzE3WFFIQ25TVnp6OWNfeWRrZVUycEpDal94dXViaEhPN1BKVlFXdm53M3BhcVVCTS1XZHdhNjFIelMzcTJEZFhua0VLR0dBbDZGN2hnbTRaYQ?oc=5)
 
@@ -281,16 +281,6 @@ Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlS
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHJYc3ZOUFZtNGY1NWczZkFmcnQ2cEdvbDQyTC1tSXVSUERBSW55MnpWWDZSNDBwd1pma1hhN1ZSZklqelgtOU1DZkVrTklTVzFJLVR5QzQxT2hkM1psaUFCclVEZENGMEJMTnhGZWhKVW1EakxLQzZKd25RQkdaV3VuRXI0bzQ1OGc?oc=5)
-
----
-
-### [Viviendo con hipertricosis, el "síndrome de hombre lobo" que afecta a una sola familia mexicana](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Hipertricosis</span>
-
-<span class="news-basis">Relación: “Hipertricosis” → indicación predicha «Hipertricosis (hypertrichosis (disease))» (L5)</span>
-
-Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
 
 ---
 

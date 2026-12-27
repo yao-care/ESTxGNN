@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nafarelin?">
-<strong>Nafarelin</strong> tiene actualmente <strong>3 noticias</strong> y 9 indicaciones predichas.
+<strong>Nafarelin</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Nafarelin con las ú
 <p><a href="{{ '/drugs/nafarelin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (2)
 
 ### [Prolapso de órganos pélvicos: una condición que afecta a millones de mujeres y continúa rodeada de estigmas - El Vocero de Puerto Rico](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMmpPbENNRnZ6TkJrME9SMkJUaUp2eDFJQk9KX2k2bXN1MXAtM1JiY0U5emdzX21VZXBvTExoeXZoQzBwQlNzTlRxRms2Smw3VDY5eFhnRUJNR2ladUk0dXZxWFRLYXJxeVJMc3l2OHJ4VWEtR0piTUVDM3FyTndTWkpqMlpvWk9heERtbFRvRlJYOE0zcVdUR2VvamlKNTJFNFE2czNZSGYtdW1BWC1WUFN4Tzk1UzBCamhHM2lRcFpIX3Q4V2VkeVgxOUN6NWhHQlhqUHBFaTBrbDNWOC04OGNvMVFxUdIB6wFBVV95cUxNZFFlZTFMc1R1S25nNzhXc3BNZHlaTENIcUlxc05QUElRc2JRN0VJbkd4S0o0Mk50YWFSUEJOb1R4QkdSN0dvV0tSdFgxVUwxYllGS2pGWEQzdHVnUG5LNVhMME1sTG1yS3FyeEthMWVhd1NIcWttY0VqRnBvQWczWUJnbEVUeXNKaXVoZ0d0N0s1Zjl6dk1xMTdLY2xwT1c1M2o5QUcxeU9BMVdCSVdBNW8tNWNkZHhsbnBXdjFlSHpheVJjbHFFWll1X19XYUtrRTJjTXBZRHZjWUVXY3piVXBmVTM3MVV2LVpN?oc=5)
 
@@ -60,16 +60,6 @@ Fuente: [El Vocero de Puerto Rico](https://news.google.com/rss/articles/CBMi5gFB
 <span class="news-basis">Relación: “prolapso de órganos pélvicos” → indicación predicha «pelvic organ prolapse» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2poeDNmY19sdDJ5NlhyX1dwak5VSmJsUndDYVBOR2pXcXJxSjY4SkhrRldIZ25iTU1UNTZCblFPMWNaeUhrZ0IyRXZnTVBqSkowRGdUTmk4MUFBWmkwQUN3QjI1d2pFanJ5WjhCcEVCWkh4YWdyU083Tm9CQmw1RW1IaFhqM1dJUlIw?oc=5)
-
----
-
-### [Viviendo con hipertricosis, el "síndrome de hombre lobo" que afecta a una sola familia mexicana](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Hipertricosis</span>
-
-<span class="news-basis">Relación: “Hipertricosis” → indicación predicha «Hipertricosis (hypertrichosis (disease))» (L5)</span>
-
-Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2N0MjIwQzdVY0R4VTU4UjNWX1M4NDl1aVZMcW1ydk9NdGRaM3k2YXp6SmFnamktUFZVNkI1MzJxTDhtcl9vT1dsQ3VYV3lYXzhCaEpsYVhkckFBbHR1NzVKMGdhVXp2cDV1b0lyVGkycUtvbjc3QXQ3cko2ekJ4WHEyVEdWbTNsMXRTSTlwR1BLempqZ2dWdEVrMU9URVZkTEx6aTAxY0J0NWIyOFJhX3UzaE9YVUhaV2NZQ0NUWmJQRG9yck5IMHQ0TEp3eDh4MkNYUE55UFEyX3c0VjV3LUdVTTV2MHJJTEd1bjRRT1lKYUg5M2c?oc=5)
 
 ---
 
