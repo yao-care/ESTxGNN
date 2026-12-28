@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatin. 9 indicaciones predichas."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cilastatin?">
-<strong>Cilastatin</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
+<strong>Cilastatin</strong> tiene actualmente <strong>16 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Cilastatin con las �
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (16)
+
+### [Chihuahua registra 47 casos de “fiebre tifo” y 522 de salmonelosis: Sistema Nacional de Vigilancia Epidemiológica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdFh4RVY3REpBLTkyTlRmV1NjM1ZXQjlKRHhNaEt0OUtOdGhUZXV4cVZqYWQ4OUx4V2k5UExZcWxVQ3I4bnJxS3RSeE5xSy1LeFoyRmlTWkJmTTBGUV9BN3RnU25vSnNMTWs3R1BZYWlkbVVDZUI2WmpPb2RwWmJfejQ0RHRuaGRlNGRmOWRybThqWWZZcjlKbkNMR1hXVTRKVHhJVnoxTS11U2toTFR0MzBPRzc3U0oxV1BNbg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Omnia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdFh4RVY3REpBLTkyTlRmV1NjM1ZXQjlKRHhNaEt0OUtOdGhUZXV4cVZqYWQ4OUx4V2k5UExZcWxVQ3I4bnJxS3RSeE5xSy1LeFoyRmlTWkJmTTBGUV9BN3RnU25vSnNMTWs3R1BZYWlkbVVDZUI2WmpPb2RwWmJfejQ0RHRuaGRlNGRmOWRybThqWWZZcjlKbkNMR1hXVTRKVHhJVnoxTS11U2toTFR0MzBPRzc3U0oxV1BNbg?oc=5)
+
+---
+
+### [La salmonela, principal causa de brotes alimentarios en la UE durante 2025](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTEdBNmlydS1sTGc3Qm5hYl9ybExhejJJQnNOaTlON0pyMFN1NVUxekY0WU1WeDVHSTRhNy03MndSaTFCQWJ0aWFIcWExV3VDMzNvVGk1aHczSGxZOXl0alR4Rk5UVTVoUjFFYmV2Z0YyZXgxZFBabXVHVVpGWlR2N2hjeFBMTkxvUGJZM2RpaXdQVjJmTnF4Z244elA0cHpibTBXbHpxeTFQeUpsT1AtSEJCd3lKNlk5SmtWOVZMSDFxLVpNWkMxMDFVYzJiMi00bHR5b0duamVpYV81MlHSAd4BQVVfeXFMUGNrS3BBanFEbm9wVmtxOEoxZEVmRk94QmdBd0hJMUx4REZWazZnTGd3cWFhc0NvSWRmdG95MVpDUXpmTWd3eG1QSUxZOHlHTlczbXAtQUFlYm8yek1GVzhZT2NIdDh0R2xpaTZFWXlTQmRjdDhXOVlTYk0xZ2puNF9pS2lQTzV2d3NtT1JRVVFTRDZUa3lNVlNJbzZjM3VObm9YcEd4S2FwS0JrbDV3MVlTTUgwdW5VYnNqbjdFRXlRbUN4UENodHFsSUEwMEh6ZlBVNEJYR09OcjBzR3JR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Atresmedia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTEdBNmlydS1sTGc3Qm5hYl9ybExhejJJQnNOaTlON0pyMFN1NVUxekY0WU1WeDVHSTRhNy03MndSaTFCQWJ0aWFIcWExV3VDMzNvVGk1aHczSGxZOXl0alR4Rk5UVTVoUjFFYmV2Z0YyZXgxZFBabXVHVVpGWlR2N2hjeFBMTkxvUGJZM2RpaXdQVjJmTnF4Z244elA0cHpibTBXbHpxeTFQeUpsT1AtSEJCd3lKNlk5SmtWOVZMSDFxLVpNWkMxMDFVYzJiMi00bHR5b0duamVpYV81MlHSAd4BQVVfeXFMUGNrS3BBanFEbm9wVmtxOEoxZEVmRk94QmdBd0hJMUx4REZWazZnTGd3cWFhc0NvSWRmdG95MVpDUXpmTWd3eG1QSUxZOHlHTlczbXAtQUFlYm8yek1GVzhZT2NIdDh0R2xpaTZFWXlTQmRjdDhXOVlTYk0xZ2puNF9pS2lQTzV2d3NtT1JRVVFTRDZUa3lNVlNJbzZjM3VObm9YcEd4S2FwS0JrbDV3MVlTTUgwdW5VYnNqbjdFRXlRbUN4UENodHFsSUEwMEh6ZlBVNEJYR09OcjBzR3JR?oc=5)
+
+---
+
+### [Detectan salmonela en carne molida de 27 capitales de México - Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
+
+2026-12-25 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
+
+---
 
 ### [Gripe, bronquitis y bronquiolitis cogen fuerza y golpean ya a los hospitales en puertas de Navidad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZTYWxPbHdBTFpEUXFfSlRsODdIbU1LcU1KUUFjd0xHc1NDcUhFMXUwakZqOVdfZ05HWW5DTmZpMEJZSWN1d1NjRVd5OTB5c1REdmtlMHozbThuUlB1dkVWdjJJSDFnWmhiN1dUT3VVTVNXQjBGVHJsNVZ5SW1ETkNzV2UwbDZMMm5qUEhqd0Y2T2Jfamd3OTBTc1NUQUg4V0NBYWlmTjJ3cGlmeHRSMVpMeGcxTzY1ZmMzUk1mSncwejR4cmI3YmptV2tPcnlUUjkyVHR6QlpMNEc4eGJ0ZDJzWWF2Ujh4V05LSkplVVZRRVBLQWY3MdIB_gFBVV95cUxPOVhSaUhxdDdKZ1psdkVmN3JCRjlxaW16YXJCd3pVYUJXM3NZUXp4aHMyUzBsQ0gtMWFjQ0Z6dnRKU2RjNVdWRDl4cWZMVTlsV3VIVTF0SXI4eVlwLVpkM1Z6VmtLbUlNZ1BSQzBucU5OX2lFTVg1eXZwYXRNQ1VVcWc5b3pOQzVuMWF3MExCNWpjcEhtMnU3T0xkcGhFQWdXdzZlWlBxTXAzN0JnQnQtT09NYVV4WVg2eHdBRWNBV3MyR1RVTUlwWmtDQXFZdWJKMkZLZ3pZbmhzV0NaM0JqQkpMNjZ6M1Vyby1vREdsUTZDYTVXSFFKaHlqYmpsZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Indacaterol. 10 indicaciones predichas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Indacaterol?">
-<strong>Indacaterol</strong> tiene actualmente <strong>33 noticias</strong> y 10 indicaciones predichas.
+<strong>Indacaterol</strong> tiene actualmente <strong>34 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (34)
+
+### [Del picor a la anafilaxia: los síntomas de la alergia al marisco que hay que conocer](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFVnN3BTTVBOa20yMjJuS3JDVy1rSEtzSm9tbnkyMEMzbHZpX1ZidVV6MVJXd1lpSm1DNDFieHAxWnJKVXlkdE5QT294ZWhSanVtdGVBbXowUnBYRERQYzNDMV8wSW1JMGFBT1JjaWlQRDdnMW1yTUw2MUxoUFljN1hJUENkMm5pOTJFTWtacFo3d194ZVZxOElDTmF5Uzh1Y0otS2dBNEphY1BaSU5PYzhQSG8wVWZQRGfSAb8BQVVfeXFMTVdZTi0yMFZnT2gta1BPdFowODRJTUtYd0RqWVM4Z1hrNC1nVHVjdGVnVDJLOXlsTHFtdGVnX2M5dzFEaERldFpoSmJaWVlkT3lNWnZaeEVaNUkyakRSbm5IVms0ZDgwYjZucnNHMWVIbkdPV3Y0UjI3dDhyWkluRGI4VVNlTDVCVjhHSlpiajNFYXZaWnllaGJ5ajl1MEVoZHB4N2FKbFRLM01uX1NYbTVLQWRlOXpsckwxeE01R2M?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [Deia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFVnN3BTTVBOa20yMjJuS3JDVy1rSEtzSm9tbnkyMEMzbHZpX1ZidVV6MVJXd1lpSm1DNDFieHAxWnJKVXlkdE5QT294ZWhSanVtdGVBbXowUnBYRERQYzNDMV8wSW1JMGFBT1JjaWlQRDdnMW1yTUw2MUxoUFljN1hJUENkMm5pOTJFTWtacFo3d194ZVZxOElDTmF5Uzh1Y0otS2dBNEphY1BaSU5PYzhQSG8wVWZQRGfSAb8BQVVfeXFMTVdZTi0yMFZnT2gta1BPdFowODRJTUtYd0RqWVM4Z1hrNC1nVHVjdGVnVDJLOXlsTHFtdGVnX2M5dzFEaERldFpoSmJaWVlkT3lNWnZaeEVaNUkyakRSbm5IVms0ZDgwYjZucnNHMWVIbkdPV3Y0UjI3dDhyWkluRGI4VVNlTDVCVjhHSlpiajNFYXZaWnllaGJ5ajl1MEVoZHB4N2FKbFRLM01uX1NYbTVLQWRlOXpsckwxeE01R2M?oc=5)
+
+---
 
 ### [El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.](https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5)
 

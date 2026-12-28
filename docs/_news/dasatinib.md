@@ -53,6 +53,16 @@ Fuente: [La Crónica de Badajoz](https://news.google.com/rss/articles/CBMipgFBVV
 
 ---
 
+### [Nicasio Álvarez y Greta García conquistan la San Silvestre Solidaria canguesa marcada por la lucha contra el sarcoma de Ewing - El Fielato y El Nora](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm41MDhaekRqbnBfWVppbTd0S2tfS2pZeE1ybGdXMEs4S3VRZlVydXlkSm9VVldNaEFSVDZfY284T2Q5aUJtSTgxNGlEX3FoSW9DU2VRYUc4NW80NjRxSVJzU2JLbzB0Z0VuZktEUzBpdGllN0ZnRE1LWlZrQ21XQ3lpc0lWb1Q0bFptWU5uRVhtRjlZQkVZN3V0aFpKN042blZnTmJISGRrck5aa1HSAbMBQVVfeXFMUE5VX3pKdmc0VzFaOGh3OEwybTE3WmJzdXNyeXB2NDYwTVR5eTlEMDJGc0k0WEhzYUh5ak5fQUowNUhHMGI4QjRCVERtQlFVR2c5MWRGMnl3NFhoc2pkX2Y0T3BaSE90eTVNWE9lMGd3RkN3WXZCdGVleWFOVEU4UzdUQWFqT0g0RVNRS2NZeXZybEgtSlVyeVM5dkdTRE9vckF1RC1qRnUzcWxzdGJmenY4eDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sarcoma de Ewing</span>
+
+<span class="news-basis">Relación: “sarcoma de Ewing” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [El Fielato y El Nora](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm41MDhaekRqbnBfWVppbTd0S2tfS2pZeE1ybGdXMEs4S3VRZlVydXlkSm9VVldNaEFSVDZfY284T2Q5aUJtSTgxNGlEX3FoSW9DU2VRYUc4NW80NjRxSVJzU2JLbzB0Z0VuZktEUzBpdGllN0ZnRE1LWlZrQ21XQ3lpc0lWb1Q0bFptWU5uRVhtRjlZQkVZN3V0aFpKN042blZnTmJISGRrck5aa1HSAbMBQVVfeXFMUE5VX3pKdmc0VzFaOGh3OEwybTE3WmJzdXNyeXB2NDYwTVR5eTlEMDJGc0k0WEhzYUh5ak5fQUowNUhHMGI4QjRCVERtQlFVR2c5MWRGMnl3NFhoc2pkX2Y0T3BaSE90eTVNWE9lMGd3RkN3WXZCdGVleWFOVEU4UzdUQWFqT0g0RVNRS2NZeXZybEgtSlVyeVM5dkdTRE9vckF1RC1qRnUzcWxzdGJmenY4eDQ?oc=5)
+
+---
+
 ### [Un paciente extremeño entra en el ensayo internacional de una vacuna personalizada contra el cáncer de pulmón - La Portada de Extremadura](https://news.google.com/rss/articles/CBMihgJBVV95cUxQY0I2aGhJTlRtZFdtLTZqaEhHSmdmQUNpdmFyMGc4MnRkaUg3dmQ3TTRsVWVUR1luNlAtV0VtSEppTVVJVjNac0dYYkl4b0MzbGIzdUg1TWpUTHZWN0I0N2lHeWdjUkRoMUNwbDdBOEVYNTlOMzRsLThEcHhYeXBvaGxYd1dZWmotMWVRNFRDek1ic3FuaFNLcFdZelo0bGduY2I4OVc2YXpWRTVESndHR2lmX1FZLXh1N1BELTlYd1pmTUZxbGtBbGlqU0tjek9zTzFQMkRXS0hqUGdpMXRNWHN0QjE2NE9QVE1UYW1KSEN1QWI1bUllbERjTDdZMlphbTQ5b3Jn?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cáncer</span>
@@ -193,6 +203,16 @@ Fuente: [ELHERALDO.CO](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM25t
 
 ---
 
+### [La San Silvestre de Cangas de Onís reúne a casi 400 corredores en memoria de Andrea Alonso, la canguesa fallecida por un sarcoma de Ewing - La Nueva España](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2I2Y3VTb2tzY213V2d6czRia3BBRWhTMDlFQlpWY3NQTm04UzlkSXJkclFFWE5lOWtzdWw5eWs1Z1dzbzlCY2JYSjRnbl9LR2VCVlM2ZkRRN29taHZfNnJzbUYxSERYemJTTmtDbms1bmVJVFVOc09oYnc5ZFU4SzJNUWZVRUlBamF2U9IBkgFBVV95cUxPNmxLMXViOUNRWlN2QmpYMm52bXMxdk90cW5nODF2anBJM0t4Z0hYeEo1czVpa3QwdU5ReWg2NE1DOFFrdXFTTDJYODctanV1REh2UWw1eUpEOWZtRDU1MU5rbEN1d1FFLUNFc2oyc2ZDQ1F3M0RhRmVhbTU1MjdWQzBSVUZMeTEySE5xNWlWVWdYdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sarcoma de Ewing</span>
+
+<span class="news-basis">Relación: “sarcoma de Ewing” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [La Nueva España](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2I2Y3VTb2tzY213V2d6czRia3BBRWhTMDlFQlpWY3NQTm04UzlkSXJkclFFWE5lOWtzdWw5eWs1Z1dzbzlCY2JYSjRnbl9LR2VCVlM2ZkRRN29taHZfNnJzbUYxSERYemJTTmtDbms1bmVJVFVOc09oYnc5ZFU4SzJNUWZVRUlBamF2U9IBkgFBVV95cUxPNmxLMXViOUNRWlN2QmpYMm52bXMxdk90cW5nODF2anBJM0t4Z0hYeEo1czVpa3QwdU5ReWg2NE1DOFFrdXFTTDJYODctanV1REh2UWw1eUpEOWZtRDU1MU5rbEN1d1FFLUNFc2oyc2ZDQ1F3M0RhRmVhbTU1MjdWQzBSVUZMeTEySE5xNWlWVWdYdw?oc=5)
+
+---
+
 ### [La sorpresiva visita de Isabella y Pedrito a Manu en la Unidad de Oncología en la Clínica General del Norte - Zona Cero](https://news.google.com/rss/articles/CBMiugFBVV95cUxNME9QVGU5NGptZy01UkNpeVJmSGJHY3hiYTRUemRPbFN2dlNHY0UwUkpTcE1xWm9OOFdzWFVlZmhMUlFNOVJVQVhaNUl2cU5MbmZVR1AweHNDcjRMOUZELW5OR0FvNzVETmZ4X1YzZFNuSXJ1ZFpYdUtwOUFnenlKMU5TRTJXZjdQbTFGZVFJZ0pFdnZCdWZlbnl5a3gwa2hOZzJvVk90cGFfbDItTnBVTXM4ZGx0T2c5Vmc?oc=5)
 
 2026-12-27 <span class="news-indication-tag">oncología</span>
@@ -240,6 +260,16 @@ Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95c
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95cUxONU5aZVFFaUtCNF9Gclc0eGxyNWNPZzlQa2tjeWpXUThhV1ozd1Eya3pBam9lbVlwWENOS2hPSTYwRDhoVVZkZUNVZ1Bic1J5NVZvRXUxS2w5b2ZnVmJleDVmUkVBN1BlSS0yRzA0Y3BRMUQteWRFZkFXVlVHcmtPcTZEalVOUTk5Nl9OeUQtVW1raU5NeHI4eVAxdw?oc=5)
+
+---
+
+### [El legado de un adolescente en su lucha contra el cáncer: la sudadera de Javi - EFE Salud](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1KZU9rcUFaeHFfNXhwZmVTUTd2YnpNREQwcDNFTlNHX0FxbTQ5NzlfblVUbm1VRTdBYmpNWHpNRWhTdi16VEZsSW9yaFhhMGt5QW9FZl9JcE02VDRB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1KZU9rcUFaeHFfNXhwZmVTUTd2YnpNREQwcDNFTlNHX0FxbTQ5NzlfblVUbm1VRTdBYmpNWHpNRWhTdi16VEZsSW9yaFhhMGt5QW9FZl9JcE02VDRB?oc=5)
 
 ---
 
@@ -413,6 +443,16 @@ Fuente: [MiOviedo](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZWE5XLVFC
 
 ---
 
+### [La sudadera solidaria de Javi, el sueño de un adolescente en su lucha contra el cáncer](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3NRdjI2cEh2QkxfZGdVUDhueFZNSzRwZkxvcERXUnBqbF9OZjlOVW9IbUxlYlNCUENObnctSmZpVzZRS1NmUmNjY2MyVWQ1LUFXMWw1b0ViUVNNbHZGVmNaOUlabGhwRTZ2blVzSmpuZlI4dXhxM3pIZVZxeVJBWjk1TU9RbmFOc3VXbDBoSzQyNUZId193bVRNWU5pWUhibXB4WlZVbm_SAa4BQVVfeXFMTWhkQTR0SFByWUlpZGItc2JXVVJVbS03M2pGSHZWeXdTOFFFWTFNdnF4eE1BcnFRNDZUVl9TSDk5dk9wLVk3Yllyb1NEWXRFMlJjTUdCTTJuV3pLbW56M3lfdGV0ekZBUzFqd3QxdFl0NUVDR3JtQ2hoeWpCWDVLWVFuU2toZ09XaWhnZkZHd1NwSUhrRDA0NUkta0xFYXdhcE1kekZBY3R2UmQ3eWdn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [ABC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3NRdjI2cEh2QkxfZGdVUDhueFZNSzRwZkxvcERXUnBqbF9OZjlOVW9IbUxlYlNCUENObnctSmZpVzZRS1NmUmNjY2MyVWQ1LUFXMWw1b0ViUVNNbHZGVmNaOUlabGhwRTZ2blVzSmpuZlI4dXhxM3pIZVZxeVJBWjk1TU9RbmFOc3VXbDBoSzQyNUZId193bVRNWU5pWUhibXB4WlZVbm_SAa4BQVVfeXFMTWhkQTR0SFByWUlpZGItc2JXVVJVbS03M2pGSHZWeXdTOFFFWTFNdnF4eE1BcnFRNDZUVl9TSDk5dk9wLVk3Yllyb1NEWXRFMlJjTUdCTTJuV3pLbW56M3lfdGV0ekZBUzFqd3QxdFl0NUVDR3JtQ2hoeWpCWDVLWVFuU2toZ09XaWhnZkZHd1NwSUhrRDA0NUkta0xFYXdhcE1kekZBY3R2UmQ3eWdn?oc=5)
+
+---
+
 ### [CRIS Contra el Cáncer presenta su II Concierto ‘Generación CRIS’ por la investigación del cáncer](https://news.google.com/rss/articles/CBMitwFBVV95cUxQN0wtUU95aU5lVjNmM2ZDdWNJdWJyaVRoY0RwTXRYUEtNQktVWTNLaVkyczJ0ZkQ2clV6Sk1USHNDeEJFMXlBU0RaYTNCNzdxcVhDWlhSNTcxMlVaNFVOdnFuYWpiUk15NnpGLVFyRmNVb2l2dFBkRnFjcW5vMTZoenpGa3dQT2RneGNYQm5saVJnanNydXA2ejI3NGdFX3lfcFVQZEtiSzVrT3kyZTViYkkzazFzc2M?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cáncer</span>
@@ -493,53 +533,13 @@ Fuente: [Comunidad Biológica](https://news.google.com/rss/articles/CBMiggFBVV95
 
 ---
 
-### [¿Qué relación existe entre la vitamina D y la tasa de supervivencia de los pacientes con cáncer?](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2MxUFc1OVoxLVpXdDk0enY4LUI0SXpfYXNBd2xSYnFGcFE2RjF5b19zUmdoYjFjWlJKZTczZGRSNHNEWGgzQWwyd1pjd1JGbDR2cVp1U05xMVNGdzliVkFNRl9XVVZGYWpMQVZHc3dReXFGSTRaSXRCM29KY3Z5TG5jOE5pbC0tRlBmVDBkelJCZUFqMmc?oc=5)
+### [La FDA permite ensayar dióxido de cloro contra el cáncer](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ndkdoZ2d2YTR1LW5oMVk3OHJNYjhzcElmX3RpNlB2Nzlza01rcVlUbkVVd0ROSDZRbnBWUXpwcDZiRzYtbjRpaUZVTDdOREFrN0hCX20xTUhTOFEzS3QyQ29aa0RjRFFOczZEbC1wcDE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cáncer</span>
 
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2MxUFc1OVoxLVpXdDk0enY4LUI0SXpfYXNBd2xSYnFGcFE2RjF5b19zUmdoYjFjWlJKZTczZGRSNHNEWGgzQWwyd1pjd1JGbDR2cVp1U05xMVNGdzliVkFNRl9XVVZGYWpMQVZHc3dReXFGSTRaSXRCM29KY3Z5TG5jOE5pbC0tRlBmVDBkelJCZUFqMmc?oc=5)
-
----
-
-### [La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas - 20 Minutos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5)
-
----
-
-### [La FDA de Estados Unidos autoriza un ensayo contra el cáncer con inyecciones de dióxido de cloro al 2%, más concentrado que la lejía industrial - El Confidencial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDE3Z09WMUVhdXkwaDdMQVR2b2FfZjBHZkVnOVpEVDFOcE1iMDB4YjZFenNwZkp3dzJuN0RiSlllUDdXYzRoZXNpbk1fS1FWTWpmTmxPaGxzVjNaVlpMOXhCWnRVNVBtWnE1Y1E2RlkzU0NDZEhNUkFFOWM5MzVOY2psLUNyejJqY3hYMWtlMDJrZw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDE3Z09WMUVhdXkwaDdMQVR2b2FfZjBHZkVnOVpEVDFOcE1iMDB4YjZFenNwZkp3dzJuN0RiSlllUDdXYzRoZXNpbk1fS1FWTWpmTmxPaGxzVjNaVlpMOXhCWnRVNVBtWnE1Y1E2RlkzU0NDZEhNUkFFOWM5MzVOY2psLUNyejJqY3hYMWtlMDJrZw?oc=5)
-
----
-
-### [Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vías biliares</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [https://saluddigital.com/](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
-
----
-
-### [Modelos de IA resumen bien los casos de cáncer, pero aún les cuesta recomendar qué hacer con cada paciente](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQUlvTjdKZTluRW01dzdBWnpDb2tQRENfZnJDWTRZdmpxczVKNWI4SS1zREZCTV9jbjYxckNIaEhLVWlPZVYtYzlVZi1QUmV5V3lIYU81OElvbDNxdVdjcmRUWTJfYXVGdzYzbWw4V3lhQ1AwOHh2RHVqNnNuR2Z1dlhFQmVDQ2JYM3V4MkV2b21vM01SYnJ0cVRkS0p1cXNUVFJQYkk1VUtTUWhQMWxmeG5vMGpFZTI3dVBHclNPb1IxOGNPR0JOWGY1SXZVWHlpaFlMUkZTQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [https://saluddigital.com/](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQUlvTjdKZTluRW01dzdBWnpDb2tQRENfZnJDWTRZdmpxczVKNWI4SS1zREZCTV9jbjYxckNIaEhLVWlPZVYtYzlVZi1QUmV5V3lIYU81OElvbDNxdVdjcmRUWTJfYXVGdzYzbWw4V3lhQ1AwOHh2RHVqNnNuR2Z1dlhFQmVDQ2JYM3V4MkV2b21vM01SYnJ0cVRkS0p1cXNUVFJQYkk1VUtTUWhQMWxmeG5vMGpFZTI3dVBHclNPb1IxOGNPR0JOWGY1SXZVWHlpaFlMUkZTQQ?oc=5)
+Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ndkdoZ2d2YTR1LW5oMVk3OHJNYjhzcElmX3RpNlB2Nzlza01rcVlUbkVVd0ROSDZRbnBWUXpwcDZiRzYtbjRpaUZVTDdOREFrN0hCX20xTUhTOFEzS3QyQ29aa0RjRFFOczZEbC1wcDE?oc=5)
 
 ---
 

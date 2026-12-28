@@ -57,12 +57,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Noticias sobre Acetylcysteine",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/laryngotracheitis/",
@@ -247,12 +247,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Noticias sobre Amikacin",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/typhoid-fever/",
@@ -965,12 +965,17 @@
     {
       "url": "/news/calcitriol/",
       "title": "Noticias sobre Calcitriol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "Noticias sobre déficit de vitamina D (obsolete vitamin d deficiency)",
       "count": 2
+    },
+    {
+      "url": "/news/hereditary-hypophosphatemic-rickets/",
+      "title": "Noticias sobre raquitismo hipofosfatémico (hereditary hypophosphatemic rickets)",
+      "count": 1
     }
   ],
   "/drugs/canakinumab/": [
@@ -1211,7 +1216,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Noticias sobre Cilastatin",
-      "count": 13
+      "count": 16
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 5
     },
     {
       "url": "/news/bronchitis/",
@@ -1227,11 +1237,6 @@
       "url": "/news/staphylococcus-aureus-infection/",
       "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
       "count": 3
-    },
-    {
-      "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 2
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -1255,6 +1260,18 @@
     {
       "url": "/news/ciprofloxacino/",
       "title": "Noticias sobre Ciprofloxacino",
+      "count": 1
+    }
+  ],
+  "/drugs/cladribine/": [
+    {
+      "url": "/news/cladribine/",
+      "title": "Noticias sobre Cladribine",
+      "count": 1
+    },
+    {
+      "url": "/news/rhabdomyosarcoma/",
+      "title": "Noticias sobre rabdomiosarcoma (rhabdomyosarcoma)",
       "count": 1
     }
   ],
@@ -1621,6 +1638,11 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Noticias sobre sarcoma de Ewing (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/daunorubicin/": [
@@ -1931,6 +1953,16 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Noticias sobre sarcoma de Ewing (ewing sarcoma)",
+      "count": 2
+    },
+    {
+      "url": "/news/rhabdomyosarcoma/",
+      "title": "Noticias sobre rabdomiosarcoma (rhabdomyosarcoma)",
+      "count": 1
     }
   ],
   "/drugs/dorzolamida/": [
@@ -2011,6 +2043,16 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Noticias sobre sarcoma de Ewing (ewing sarcoma)",
+      "count": 2
+    },
+    {
+      "url": "/news/rhabdomyosarcoma/",
+      "title": "Noticias sobre rabdomiosarcoma (rhabdomyosarcoma)",
+      "count": 1
     }
   ],
   "/drugs/dronabinol/": [
@@ -2409,6 +2451,23 @@
       "count": 1
     }
   ],
+  "/drugs/etoposide/": [
+    {
+      "url": "/news/etoposide/",
+      "title": "Noticias sobre Etoposide",
+      "count": 3
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Noticias sobre sarcoma de Ewing (ewing sarcoma)",
+      "count": 2
+    },
+    {
+      "url": "/news/rhabdomyosarcoma/",
+      "title": "Noticias sobre rabdomiosarcoma (rhabdomyosarcoma)",
+      "count": 1
+    }
+  ],
   "/drugs/etoricoxib/": [
     {
       "url": "/news/etoricoxib/",
@@ -2441,6 +2500,11 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/rhabdomyosarcoma/",
+      "title": "Noticias sobre rabdomiosarcoma (rhabdomyosarcoma)",
+      "count": 1
     }
   ],
   "/drugs/evolocumab/": [
@@ -2650,6 +2714,18 @@
     {
       "url": "/news/hyperthyroidism/",
       "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
+      "count": 1
+    }
+  ],
+  "/drugs/fluorouracil/": [
+    {
+      "url": "/news/fluorouracil/",
+      "title": "Noticias sobre Fluorouracil",
+      "count": 1
+    },
+    {
+      "url": "/news/rhabdomyosarcoma/",
+      "title": "Noticias sobre rabdomiosarcoma (rhabdomyosarcoma)",
       "count": 1
     }
   ],
@@ -3153,17 +3229,17 @@
     {
       "url": "/news/imipenem/",
       "title": "Noticias sobre Imipenem",
-      "count": 7
+      "count": 10
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 5
     },
     {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
       "count": 4
-    },
-    {
-      "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 2
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -3233,7 +3309,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/headache-disorder/",
@@ -3242,8 +3318,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 8
+      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
+      "count": 9
     }
   ],
   "/drugs/indometacina/": [
@@ -4003,6 +4079,11 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/rhabdomyosarcoma/",
+      "title": "Noticias sobre rabdomiosarcoma (rhabdomyosarcoma)",
+      "count": 1
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -5002,6 +5083,18 @@
       "count": 1
     }
   ],
+  "/drugs/pentostatin/": [
+    {
+      "url": "/news/pentostatin/",
+      "title": "Noticias sobre Pentostatin",
+      "count": 1
+    },
+    {
+      "url": "/news/rhabdomyosarcoma/",
+      "title": "Noticias sobre rabdomiosarcoma (rhabdomyosarcoma)",
+      "count": 1
+    }
+  ],
   "/drugs/periciazina/": [
     {
       "url": "/news/periciazina/",
@@ -5218,12 +5311,12 @@
     {
       "url": "/news/povidone/",
       "title": "Noticias sobre Povidone",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/pramipexol/": [
@@ -5441,7 +5534,7 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/fibromyalgia/",
@@ -5450,8 +5543,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 8
+      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
+      "count": 9
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -5678,12 +5771,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Noticias sobre Regadenoson",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 8
+      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
+      "count": 9
     }
   ],
   "/drugs/regorafenib/": [
@@ -5977,12 +6070,12 @@
     {
       "url": "/news/roxadustat/",
       "title": "Noticias sobre Roxadustat",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/roxithromycin/": [
@@ -6037,12 +6130,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 8
+      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
+      "count": 9
     },
     {
       "url": "/news/common-cold/",
@@ -6272,7 +6365,7 @@
     {
       "url": "/news/sulthiame/",
       "title": "Noticias sobre Sulthiame",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -6281,8 +6374,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 8
+      "title": "Noticias sobre Anafilaxia (anaphylaxis)",
+      "count": 9
     },
     {
       "url": "/news/autonomic-nervous-system-disease/",
@@ -6557,12 +6650,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Noticias sobre Theophylline",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/asthma/",
       "title": "Noticias sobre asma (asthma)",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/bronchitis/",
@@ -7002,12 +7095,12 @@
     {
       "url": "/news/vancomicina/",
       "title": "Noticias sobre Vancomicina",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/typhoid-fever/",
@@ -7019,12 +7112,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Noticias sobre Vancomycin",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/typhoid-fever/",
@@ -7097,7 +7190,7 @@
     {
       "url": "/news/venetoclax/",
       "title": "Noticias sobre Venetoclax",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/metastatic-neoplasm/",
@@ -7108,6 +7201,11 @@
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
       "count": 6
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Noticias sobre sarcoma de Ewing (ewing sarcoma)",
+      "count": 2
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -7142,6 +7240,11 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/rhabdomyosarcoma/",
+      "title": "Noticias sobre rabdomiosarcoma (rhabdomyosarcoma)",
+      "count": 1
     }
   ],
   "/drugs/vinblastine/": [
@@ -7154,6 +7257,11 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/rhabdomyosarcoma/",
+      "title": "Noticias sobre rabdomiosarcoma (rhabdomyosarcoma)",
+      "count": 1
     }
   ],
   "/drugs/vinorelbina/": [
@@ -7166,6 +7274,11 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Noticias sobre sarcoma de Ewing (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/vinorelbine/": [
@@ -7178,6 +7291,11 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Noticias sobre sarcoma de Ewing (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/vinpocetina/": [
@@ -7298,12 +7416,17 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Noticias sobre Zanubrutinib",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
       "count": 19
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Noticias sobre sarcoma de Ewing (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/ziconotida/": [

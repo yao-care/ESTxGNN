@@ -195,6 +195,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxORVRlQX
 
 ---
 
+### [No subestime el riesgo de sufrir un derrame cerebral cuando llega el frío.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZF9RV0J3R0JLSERxQjJtb1k4T2QzcGVVNEtSUUV4ZjczdTQyRmh1cGx6ZXF2NXBIRjVQQXRJTDRMaVg3VVZIbkh6Y0FKUXZUcDJpa1E5UDVxbEFjRkZ0dnhJMHVsZUtwWTVDNUxsMzhyTVhTQXhsM292bzEyRnhiRnJ4V2Y?oc=5)
+
+2026-12-23 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZF9RV0J3R0JLSERxQjJtb1k4T2QzcGVVNEtSUUV4ZjczdTQyRmh1cGx6ZXF2NXBIRjVQQXRJTDRMaVg3VVZIbkh6Y0FKUXZUcDJpa1E5UDVxbEFjRkZ0dnhJMHVsZUtwWTVDNUxsMzhyTVhTQXhsM292bzEyRnhiRnJ4V2Y?oc=5)
+
+---
+
 ### [Ictus en Navidad: advierten que sus síntomas pueden confundirse con cansancio o alcohol - El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObzh4TGt6YzB5WERqTU9GcUl0ZTVKemFYLWYxOUJMWXlEV2xIM2RPTkh3RmE3Q20tMWRlYmNjUUpFNWRCa3RES3dFb1pFSEp3NFlHcGFnRWNWbXlIM3BwdmZUM0c5NkJ3N0pOVWJGUjFQNEs1YkM5SnQ5S0xQMW9jWlpxVFEwbWNWRDltbGpIQ3NLQWw1bzdMZC1SNFZxdzdKT0hOVmJYSkcydFpIbXZHVlZ3NnFoS18yX2s40gHAAUFVX3lxTE1vbkdYS0x6ZVdCVmN4X3VaQVVZN01NWjZQRWpsYm9GMjV1SGU0MF9YcTJoci1iSnRMby1heFBOdzZKT0VVcTl2N2FINlhqeG9GbG9jc3c3d1ZDWEt2b1U2eVNrRVpBaWpMcVJEUVJhb25nVGp6OUtuM05aOGRRbDgyMHNBUlp6WW45am1veENsSVM4Y2tReFhsaFNoSU9RZmVLdEJ5azdSVm9tNFIwQkdzWFVCTVY3MUM1UWhIOGxBUQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ictus</span>
@@ -522,16 +532,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTBpM3
 <span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
 
 Fuente: [Fanáticos del Hardware](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUN1d210blBPZDVpSWVsNFN0ZlQyV3pZSjV4TVcyY0ptWW4ySl9UNC1FR2xvZVdHYk9vM1J5aTFmbFllNmEyajBUTlJqSEdpWF93ZlVEMVBtTGFHS2h5bEF4NVRfYnBsTUtBMWhMSS1kcFJGVmlXNFdSTW16NXFCQ3diUnZfdE04Nl9xTGN5S1UyV0IyTXlGanAtaGRadm4tMkdGSmtueDdnRS1JUDJaZk9VRnU?oc=5)
-
----
-
-### [EL ICTUS: UNA REALIDAD QUE NOS AFECTA A TODOS | Punto y Movimiento - Onda Capital](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxV1JGeGhiOTk3QjVPTm9fUXhDRUtjcml6Nm1JMFp3MGw4SzQzam1BTjdGUmJNR2RBT1JpWnZOWHZCYkNiNTdFZ0VlNEVlLVpi?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
-
-Fuente: [Onda Capital](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxV1JGeGhiOTk3QjVPTm9fUXhDRUtjcml6Nm1JMFp3MGw4SzQzam1BTjdGUmJNR2RBT1JpWnZOWHZCYkNiNTdFZ0VlNEVlLVpi?oc=5)
 
 ---
 

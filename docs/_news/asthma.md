@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre asma (asthma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre asma (asthma). 16 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre asma (asthma). 18 noticias, 1 medicamentos relacionados."
 permalink: /news/asthma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre asma (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre asma (asthma)?">
-<strong>asma (asthma)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
+<strong>asma (asthma)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «asma» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (18)
 
 ### [Estudio con semaglutida apunta a menos crisis de asma, pero no avala un nuevo tratamiento - Diario de Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHNVS1FMdkdmdVcxc05tb1JMZ2xGMWhhNHh6dHpQb3FqUWNQUnlJRzdRcFMzT2k1SlM5QnEwV05xbmRpeXE4RHNsSW9mempISWlram5ZM1h6ck1YUU1TZkxnb05PdjgyZ0RMQXMyb2k4bEVQNXpGaFRsQklZcEFlVlZOSTdGbTNsNS1aVjctQS1ScFhXRFFFb2ViVDcyUm8tOHdaUWtYMUMza3NrSUhiMk5HaFNQVmNHemtOa2drWnBBbWE3TlYxUDdxNmxwSVFsRTZPVA?oc=5)
 
@@ -48,6 +48,14 @@ Fuente: [Servimedia](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUxrTF
 
 ---
 
+### [Polvo, polen y hongos en el árbol de Navidad pueden detonar alergias y crisis de asma - Meteored México](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ0VSNTdTajlqYUN3a3FhS1pock02OU5DNVp6a2FnUGhoWEU0M21TQ3FKbm5zOFl6YXROSWFWaDluOFdIZ3BTX2ZYd3ZwZ3M4Q0l6UGptci1CaER2RlpFWWJyNzBQaS1wdWJPMEpvTEpWdWhrY1lQU0hlWVZQN2FFei02VDI5a1BOUzRuQ1gzMGtoNWVMR3NXR3dPeEw1M0E0aVNOMUVPRjNvY3lEZlk2VUR5V21JU0NERHVROXlheVJ4UTN0WFhPM1p2UDhVUQ?oc=5)
+
+2026-12-24
+
+Fuente: [Meteored México](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ0VSNTdTajlqYUN3a3FhS1pock02OU5DNVp6a2FnUGhoWEU0M21TQ3FKbm5zOFl6YXROSWFWaDluOFdIZ3BTX2ZYd3ZwZ3M4Q0l6UGptci1CaER2RlpFWWJyNzBQaS1wdWJPMEpvTEpWdWhrY1lQU0hlWVZQN2FFei02VDI5a1BOUzRuQ1gzMGtoNWVMR3NXR3dPeEw1M0E0aVNOMUVPRjNvY3lEZlk2VUR5V21JU0NERHVROXlheVJ4UTN0WFhPM1p2UDhVUQ?oc=5)
+
+---
+
 ### [Neumología alerta de que los cambios de rutina y las exposiciones navideñas pueden agravar el asma y la EPOC - Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cUxOQXdzMWJFVHhLbHUxWlFrdElMTmtoVUFkSHNkRmNRc28yT2Y1bm1aZHRFTGxXQTRHTG1GSFJWRU1jZHFTRzBpYjVLTGlLeHp5U1JYR3NxekJJRlczaGhxOVJVV2VMOFhrSmRrSFl6QVVVaUFBUkw2SktDZENzdkFhVUhoTkhNVkVrOGtMLW5JTV9mUUM2cWJEYXEtZWFzTmpIelRtLXBJa01ZWU9CeFZTR0pvaUo3NEtaUGF0alJLLTlRQS1mXzF4U19YUXRSanhkX2hrU251aHpCbHBvZmlYeHRUMGk2ZkpySGFFbW9BaW5PT1hoVGFCZF9HbTdMRVA4eVFNRFRORlVycU94YUFXZ3pES0M4WUJIT2RwVkdn0gGjAkFVX3lxTE40djY0Sk93aGJnZFZXNFBLMnRCZi1xNVRJR0ctOHE0OVpGak15M054aktpV0xEdHhCRk5MR2txN1ZxczJUdUYyTWNZMENWRlFBS2lIOUFNQWJrZVVVdV9sVHBTSWZ5aF85ZGxEUDk3LUlaU2V1REFkT0ppczNVdzlnTkFRdjlTd3pOZlJta1pRVWJEWWJqbm4yNEFLcjEwOEpETjlNQkR2UDdzQWVCM3VhS0J2dUhucnlmRmVoR2tfVUVzNzVoUE85S1pDenZtNjNIOUVlRHNfMlhHTTY3dGZVR3FMZEFhMzdfR1k2T0g2ZjEyZzAyYURmVmlsNXJyUkNVVzRKRjRXakgtZTJTbUF2Z1UtLXNrUEpDU3UwTzgteUtFQQ?oc=5)
 
 2026-12-23
@@ -61,6 +69,14 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cU
 2026-12-22
 
 Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPSnJBOG1GbXhRcjAtVTJHcV80d3l1eG9MWENDYVhlZUdDLW5DRlI4Rm1JYmVlaldJbU1NZXJHUndLRjJyX3kteEhTdzF1ekdCWkdWczRER3FOaHJwajhXQkdLSzBHY1l5Qks2ajJpZXoyR2NKRjRqZm15WVYyclJYSXNEeHl5dkFON2Q3NmZhekZkT1liSi1ta2dndjhidFpncXYtb0dwcnJPSmkxdnhDZVJIcUhmUVlQNTFEUnVkVjdDNUY4M2oxT2NSMVNqMGpVdklyOFFIaVN5RDQ4MlpSNjhwT0szTGRiZmktVGNBeld4bDQzdUwxVnN1aTF4Y0Y4VTducw?oc=5)
+
+---
+
+### [Asma grave y rinosinusitis: controlarlas para recuperar la vida - La Razón](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWHdXQzV6R0RiMllJb3dmcFdfeHZUOHBVZnNvbWJxX3lHVHlwUm1INm5NYjk3amFPVnJDenI1SVMxZlFaWngtWENNRkdIN0JFSlFfMzhfNXdrcTA1RmMwOFRCdjQxa0pkUHczMXlHeDQ5THJJaTUtSlc3Z2hPSWFoX3BuNmdGQmpxODNscHQ1bTE2TWlZQmFzZGhlOEJVZG16d2NVZEN5UmFQLVJMd3ZZSm94eG1MMTgxWFNj0gHPAUFVX3lxTE1jeW52aHFBbExJNTN4WGZFaDVtWkNhMW1aSDZPSE0xUW9iRldmbVB0VUdzX3Y0TmNsRnN3U0hUSkozRVVySHoyNGJYTDNaNU5rbnJJMW5sa1pwdDBkQXpiVzhjVHJnOFVDRGw1Y0s4enllX2pxUUJnWnFWdUFPWHMxaHM2ODZyc2Z1bWFZUFQ5YjFKaGZUVFJObVdZQXl6Sk9SNlQ2RldxZkM1UVdWSGFWMjZrZHpGMWtxdmVPbGhQN181bGwyWURYYmhaVEFvdw?oc=5)
+
+2026-12-22
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWHdXQzV6R0RiMllJb3dmcFdfeHZUOHBVZnNvbWJxX3lHVHlwUm1INm5NYjk3amFPVnJDenI1SVMxZlFaWngtWENNRkdIN0JFSlFfMzhfNXdrcTA1RmMwOFRCdjQxa0pkUHczMXlHeDQ5THJJaTUtSlc3Z2hPSWFoX3BuNmdGQmpxODNscHQ1bTE2TWlZQmFzZGhlOEJVZG16d2NVZEN5UmFQLVJMd3ZZSm94eG1MMTgxWFNj0gHPAUFVX3lxTE1jeW52aHFBbExJNTN4WGZFaDVtWkNhMW1aSDZPSE0xUW9iRldmbVB0VUdzX3Y0TmNsRnN3U0hUSkozRVVySHoyNGJYTDNaNU5rbnJJMW5sa1pwdDBkQXpiVzhjVHJnOFVDRGw1Y0s4enllX2pxUUJnWnFWdUFPWHMxaHM2ODZyc2Z1bWFZUFQ5YjFKaGZUVFJObVdZQXl6Sk9SNlQ2RldxZkM1UVdWSGFWMjZrZHpGMWtxdmVPbGhQN181bGwyWURYYmhaVEFvdw?oc=5)
 
 ---
 

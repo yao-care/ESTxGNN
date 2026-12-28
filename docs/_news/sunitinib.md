@@ -239,6 +239,16 @@ Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95c
 
 ---
 
+### [El legado de un adolescente en su lucha contra el cáncer: la sudadera de Javi - EFE Salud](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1KZU9rcUFaeHFfNXhwZmVTUTd2YnpNREQwcDNFTlNHX0FxbTQ5NzlfblVUbm1VRTdBYmpNWHpNRWhTdi16VEZsSW9yaFhhMGt5QW9FZl9JcE02VDRB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1KZU9rcUFaeHFfNXhwZmVTUTd2YnpNREQwcDNFTlNHX0FxbTQ5NzlfblVUbm1VRTdBYmpNWHpNRWhTdi16VEZsSW9yaFhhMGt5QW9FZl9JcE02VDRB?oc=5)
+
+---
+
 ### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cáncer</span>
@@ -409,6 +419,16 @@ Fuente: [MiOviedo](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZWE5XLVFC
 
 ---
 
+### [La sudadera solidaria de Javi, el sueño de un adolescente en su lucha contra el cáncer](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3NRdjI2cEh2QkxfZGdVUDhueFZNSzRwZkxvcERXUnBqbF9OZjlOVW9IbUxlYlNCUENObnctSmZpVzZRS1NmUmNjY2MyVWQ1LUFXMWw1b0ViUVNNbHZGVmNaOUlabGhwRTZ2blVzSmpuZlI4dXhxM3pIZVZxeVJBWjk1TU9RbmFOc3VXbDBoSzQyNUZId193bVRNWU5pWUhibXB4WlZVbm_SAa4BQVVfeXFMTWhkQTR0SFByWUlpZGItc2JXVVJVbS03M2pGSHZWeXdTOFFFWTFNdnF4eE1BcnFRNDZUVl9TSDk5dk9wLVk3Yllyb1NEWXRFMlJjTUdCTTJuV3pLbW56M3lfdGV0ekZBUzFqd3QxdFl0NUVDR3JtQ2hoeWpCWDVLWVFuU2toZ09XaWhnZkZHd1NwSUhrRDA0NUkta0xFYXdhcE1kekZBY3R2UmQ3eWdn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [ABC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3NRdjI2cEh2QkxfZGdVUDhueFZNSzRwZkxvcERXUnBqbF9OZjlOVW9IbUxlYlNCUENObnctSmZpVzZRS1NmUmNjY2MyVWQ1LUFXMWw1b0ViUVNNbHZGVmNaOUlabGhwRTZ2blVzSmpuZlI4dXhxM3pIZVZxeVJBWjk1TU9RbmFOc3VXbDBoSzQyNUZId193bVRNWU5pWUhibXB4WlZVbm_SAa4BQVVfeXFMTWhkQTR0SFByWUlpZGItc2JXVVJVbS03M2pGSHZWeXdTOFFFWTFNdnF4eE1BcnFRNDZUVl9TSDk5dk9wLVk3Yllyb1NEWXRFMlJjTUdCTTJuV3pLbW56M3lfdGV0ekZBUzFqd3QxdFl0NUVDR3JtQ2hoeWpCWDVLWVFuU2toZ09XaWhnZkZHd1NwSUhrRDA0NUkta0xFYXdhcE1kekZBY3R2UmQ3eWdn?oc=5)
+
+---
+
 ### [CRIS Contra el Cáncer presenta su II Concierto ‘Generación CRIS’ por la investigación del cáncer](https://news.google.com/rss/articles/CBMitwFBVV95cUxQN0wtUU95aU5lVjNmM2ZDdWNJdWJyaVRoY0RwTXRYUEtNQktVWTNLaVkyczJ0ZkQ2clV6Sk1USHNDeEJFMXlBU0RaYTNCNzdxcVhDWlhSNTcxMlVaNFVOdnFuYWpiUk15NnpGLVFyRmNVb2l2dFBkRnFjcW5vMTZoenpGa3dQT2RneGNYQm5saVJnanNydXA2ejI3NGdFX3lfcFVQZEtiSzVrT3kyZTViYkkzazFzc2M?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cáncer</span>
@@ -489,6 +509,16 @@ Fuente: [Comunidad Biológica](https://news.google.com/rss/articles/CBMiggFBVV95
 
 ---
 
+### [La FDA permite ensayar dióxido de cloro contra el cáncer](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ndkdoZ2d2YTR1LW5oMVk3OHJNYjhzcElmX3RpNlB2Nzlza01rcVlUbkVVd0ROSDZRbnBWUXpwcDZiRzYtbjRpaUZVTDdOREFrN0hCX20xTUhTOFEzS3QyQ29aa0RjRFFOczZEbC1wcDE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ndkdoZ2d2YTR1LW5oMVk3OHJNYjhzcElmX3RpNlB2Nzlza01rcVlUbkVVd0ROSDZRbnBWUXpwcDZiRzYtbjRpaUZVTDdOREFrN0hCX20xTUhTOFEzS3QyQ29aa0RjRFFOczZEbC1wcDE?oc=5)
+
+---
+
 ### [¿Qué relación existe entre la vitamina D y la tasa de supervivencia de los pacientes con cáncer?](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2MxUFc1OVoxLVpXdDk0enY4LUI0SXpfYXNBd2xSYnFGcFE2RjF5b19zUmdoYjFjWlJKZTczZGRSNHNEWGgzQWwyd1pjd1JGbDR2cVp1U05xMVNGdzliVkFNRl9XVVZGYWpMQVZHc3dReXFGSTRaSXRCM29KY3Z5TG5jOE5pbC0tRlBmVDBkelJCZUFqMmc?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cáncer</span>
@@ -506,36 +536,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2MxUF
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5)
-
----
-
-### [La FDA de Estados Unidos autoriza un ensayo contra el cáncer con inyecciones de dióxido de cloro al 2%, más concentrado que la lejía industrial - El Confidencial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDE3Z09WMUVhdXkwaDdMQVR2b2FfZjBHZkVnOVpEVDFOcE1iMDB4YjZFenNwZkp3dzJuN0RiSlllUDdXYzRoZXNpbk1fS1FWTWpmTmxPaGxzVjNaVlpMOXhCWnRVNVBtWnE1Y1E2RlkzU0NDZEhNUkFFOWM5MzVOY2psLUNyejJqY3hYMWtlMDJrZw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDE3Z09WMUVhdXkwaDdMQVR2b2FfZjBHZkVnOVpEVDFOcE1iMDB4YjZFenNwZkp3dzJuN0RiSlllUDdXYzRoZXNpbk1fS1FWTWpmTmxPaGxzVjNaVlpMOXhCWnRVNVBtWnE1Y1E2RlkzU0NDZEhNUkFFOWM5MzVOY2psLUNyejJqY3hYMWtlMDJrZw?oc=5)
-
----
-
-### [Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vías biliares</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [https://saluddigital.com/](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
-
----
-
-### [Modelos de IA resumen bien los casos de cáncer, pero aún les cuesta recomendar qué hacer con cada paciente](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQUlvTjdKZTluRW01dzdBWnpDb2tQRENfZnJDWTRZdmpxczVKNWI4SS1zREZCTV9jbjYxckNIaEhLVWlPZVYtYzlVZi1QUmV5V3lIYU81OElvbDNxdVdjcmRUWTJfYXVGdzYzbWw4V3lhQ1AwOHh2RHVqNnNuR2Z1dlhFQmVDQ2JYM3V4MkV2b21vM01SYnJ0cVRkS0p1cXNUVFJQYkk1VUtTUWhQMWxmeG5vMGpFZTI3dVBHclNPb1IxOGNPR0JOWGY1SXZVWHlpaFlMUkZTQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [https://saluddigital.com/](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQUlvTjdKZTluRW01dzdBWnpDb2tQRENfZnJDWTRZdmpxczVKNWI4SS1zREZCTV9jbjYxckNIaEhLVWlPZVYtYzlVZi1QUmV5V3lIYU81OElvbDNxdVdjcmRUWTJfYXVGdzYzbWw4V3lhQ1AwOHh2RHVqNnNuR2Z1dlhFQmVDQ2JYM3V4MkV2b21vM01SYnJ0cVRkS0p1cXNUVFJQYkk1VUtTUWhQMWxmeG5vMGpFZTI3dVBHclNPb1IxOGNPR0JOWGY1SXZVWHlpaFlMUkZTQQ?oc=5)
 
 ---
 

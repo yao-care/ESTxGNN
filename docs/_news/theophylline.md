@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Theophylline. 6 indicaciones predichas."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Theophylline?">
-<strong>Theophylline</strong> tiene actualmente <strong>21 noticias</strong> y 6 indicaciones predichas.
+<strong>Theophylline</strong> tiene actualmente <strong>23 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Theophylline con las
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (23)
 
 ### [Estudio con semaglutida apunta a menos crisis de asma, pero no avala un nuevo tratamiento - Diario de Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHNVS1FMdkdmdVcxc05tb1JMZ2xGMWhhNHh6dHpQb3FqUWNQUnlJRzdRcFMzT2k1SlM5QnEwV05xbmRpeXE4RHNsSW9mempISWlram5ZM1h6ck1YUU1TZkxnb05PdjgyZ0RMQXMyb2k4bEVQNXpGaFRsQklZcEFlVlZOSTdGbTNsNS1aVjctQS1ScFhXRFFFb2ViVDcyUm8tOHdaUWtYMUMza3NrSUhiMk5HaFNQVmNHemtOa2drWnBBbWE3TlYxUDdxNmxwSVFsRTZPVA?oc=5)
 
@@ -57,6 +57,16 @@ Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS
 <span class="news-basis">Relación: “asma” → indicación original</span>
 
 Fuente: [Servimedia](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUxrTFhMalpnRUpSelg4MHBGWF9VdGlpV2R0bU5kOTc2cU1sS3hkbVJ1ejBoVVNueTFBS0xzYVVJdFJDU2lMbkpaNXJib3M5NmFBNW1UMWdzdmstT0lqYXZTMDU4MzhTM0pIMGEwY2pqUXFMN0VTXzljRDdJaUc1Q3dzejdoNGV5c3NiRlZYMW9GaS1ZS18xOFlnZi1RdWJmSnhhdTZ2Y25vSmEwa1lMMkhaSGdhLXFNb01fX1Jn?oc=5)
+
+---
+
+### [Polvo, polen y hongos en el árbol de Navidad pueden detonar alergias y crisis de asma - Meteored México](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ0VSNTdTajlqYUN3a3FhS1pock02OU5DNVp6a2FnUGhoWEU0M21TQ3FKbm5zOFl6YXROSWFWaDluOFdIZ3BTX2ZYd3ZwZ3M4Q0l6UGptci1CaER2RlpFWWJyNzBQaS1wdWJPMEpvTEpWdWhrY1lQU0hlWVZQN2FFei02VDI5a1BOUzRuQ1gzMGtoNWVMR3NXR3dPeEw1M0E0aVNOMUVPRjNvY3lEZlk2VUR5V21JU0NERHVROXlheVJ4UTN0WFhPM1p2UDhVUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Relación: “asma” → indicación original</span>
+
+Fuente: [Meteored México](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ0VSNTdTajlqYUN3a3FhS1pock02OU5DNVp6a2FnUGhoWEU0M21TQ3FKbm5zOFl6YXROSWFWaDluOFdIZ3BTX2ZYd3ZwZ3M4Q0l6UGptci1CaER2RlpFWWJyNzBQaS1wdWJPMEpvTEpWdWhrY1lQU0hlWVZQN2FFei02VDI5a1BOUzRuQ1gzMGtoNWVMR3NXR3dPeEw1M0E0aVNOMUVPRjNvY3lEZlk2VUR5V21JU0NERHVROXlheVJ4UTN0WFhPM1p2UDhVUQ?oc=5)
 
 ---
 
@@ -107,6 +117,16 @@ Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cU
 <span class="news-basis">Relación: “crup” → indicación predicha «laryngotracheitis» (L5)</span>
 
 Fuente: [Universidades Hoy](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQldzQUV4b3l5N2I5MzhHaFJBZE4wUEJ6MWwyLXRRaTQyc3g0dFVhbGJ4X0xYUzdxTWVFNFpkRV9oRXZmR25VVVFwWFRyaVZQMTNVNnptNFBUWFRiYVFyT254Qm9sdGxHamRtZ3MxWEFHZWhOZklhREZ2TnZXNklyaC1GSl9nT1FjRm92UjZzc0NWNDk2TlBucDl4ZDctSG9pMHl0THdYX0ozTjVhamtQenU1M1Q2a2laNUJHWG1GbmtqWmdlZVA1Q0xrQUNUc0t4TWxJZHR1Z0dYZmNnVzF2a1Zua0gycC1raG9Ld1QtbDRfTm12?oc=5)
+
+---
+
+### [Asma grave y rinosinusitis: controlarlas para recuperar la vida - La Razón](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWHdXQzV6R0RiMllJb3dmcFdfeHZUOHBVZnNvbWJxX3lHVHlwUm1INm5NYjk3amFPVnJDenI1SVMxZlFaWngtWENNRkdIN0JFSlFfMzhfNXdrcTA1RmMwOFRCdjQxa0pkUHczMXlHeDQ5THJJaTUtSlc3Z2hPSWFoX3BuNmdGQmpxODNscHQ1bTE2TWlZQmFzZGhlOEJVZG16d2NVZEN5UmFQLVJMd3ZZSm94eG1MMTgxWFNj0gHPAUFVX3lxTE1jeW52aHFBbExJNTN4WGZFaDVtWkNhMW1aSDZPSE0xUW9iRldmbVB0VUdzX3Y0TmNsRnN3U0hUSkozRVVySHoyNGJYTDNaNU5rbnJJMW5sa1pwdDBkQXpiVzhjVHJnOFVDRGw1Y0s4enllX2pxUUJnWnFWdUFPWHMxaHM2ODZyc2Z1bWFZUFQ5YjFKaGZUVFJObVdZQXl6Sk9SNlQ2RldxZkM1UVdWSGFWMjZrZHpGMWtxdmVPbGhQN181bGwyWURYYmhaVEFvdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Relación: “asma” → indicación original</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWHdXQzV6R0RiMllJb3dmcFdfeHZUOHBVZnNvbWJxX3lHVHlwUm1INm5NYjk3amFPVnJDenI1SVMxZlFaWngtWENNRkdIN0JFSlFfMzhfNXdrcTA1RmMwOFRCdjQxa0pkUHczMXlHeDQ5THJJaTUtSlc3Z2hPSWFoX3BuNmdGQmpxODNscHQ1bTE2TWlZQmFzZGhlOEJVZG16d2NVZEN5UmFQLVJMd3ZZSm94eG1MMTgxWFNj0gHPAUFVX3lxTE1jeW52aHFBbExJNTN4WGZFaDVtWkNhMW1aSDZPSE0xUW9iRldmbVB0VUdzX3Y0TmNsRnN3U0hUSkozRVVySHoyNGJYTDNaNU5rbnJJMW5sa1pwdDBkQXpiVzhjVHJnOFVDRGw1Y0s4enllX2pxUUJnWnFWdUFPWHMxaHM2ODZyc2Z1bWFZUFQ5YjFKaGZUVFJObVdZQXl6Sk9SNlQ2RldxZkM1UVdWSGFWMjZrZHpGMWtxdmVPbGhQN181bGwyWURYYmhaVEFvdw?oc=5)
 
 ---
 

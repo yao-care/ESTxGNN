@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Zanubrutinib. 6 indicaciones predichas."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Zanubrutinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Zanubrutinib?">
-<strong>Zanubrutinib</strong> tiene actualmente <strong>22 noticias</strong> y 6 indicaciones predichas.
+<strong>Zanubrutinib</strong> tiene actualmente <strong>24 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Esta página combina las indicaciones predichas por IA para Zanubrutinib con las
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (24)
+
+### [Nicasio Álvarez y Greta García conquistan la San Silvestre Solidaria canguesa marcada por la lucha contra el sarcoma de Ewing - El Fielato y El Nora](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm41MDhaekRqbnBfWVppbTd0S2tfS2pZeE1ybGdXMEs4S3VRZlVydXlkSm9VVldNaEFSVDZfY284T2Q5aUJtSTgxNGlEX3FoSW9DU2VRYUc4NW80NjRxSVJzU2JLbzB0Z0VuZktEUzBpdGllN0ZnRE1LWlZrQ21XQ3lpc0lWb1Q0bFptWU5uRVhtRjlZQkVZN3V0aFpKN042blZnTmJISGRrck5aa1HSAbMBQVVfeXFMUE5VX3pKdmc0VzFaOGh3OEwybTE3WmJzdXNyeXB2NDYwTVR5eTlEMDJGc0k0WEhzYUh5ak5fQUowNUhHMGI4QjRCVERtQlFVR2c5MWRGMnl3NFhoc2pkX2Y0T3BaSE90eTVNWE9lMGd3RkN3WXZCdGVleWFOVEU4UzdUQWFqT0g0RVNRS2NZeXZybEgtSlVyeVM5dkdTRE9vckF1RC1qRnUzcWxzdGJmenY4eDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sarcoma de Ewing</span>
+
+<span class="news-basis">Relación: “sarcoma de Ewing” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L5)</span>
+
+Fuente: [El Fielato y El Nora](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm41MDhaekRqbnBfWVppbTd0S2tfS2pZeE1ybGdXMEs4S3VRZlVydXlkSm9VVldNaEFSVDZfY284T2Q5aUJtSTgxNGlEX3FoSW9DU2VRYUc4NW80NjRxSVJzU2JLbzB0Z0VuZktEUzBpdGllN0ZnRE1LWlZrQ21XQ3lpc0lWb1Q0bFptWU5uRVhtRjlZQkVZN3V0aFpKN042blZnTmJISGRrck5aa1HSAbMBQVVfeXFMUE5VX3pKdmc0VzFaOGh3OEwybTE3WmJzdXNyeXB2NDYwTVR5eTlEMDJGc0k0WEhzYUh5ak5fQUowNUhHMGI4QjRCVERtQlFVR2c5MWRGMnl3NFhoc2pkX2Y0T3BaSE90eTVNWE9lMGd3RkN3WXZCdGVleWFOVEU4UzdUQWFqT0g0RVNRS2NZeXZybEgtSlVyeVM5dkdTRE9vckF1RC1qRnUzcWxzdGJmenY4eDQ?oc=5)
+
+---
+
+### [La San Silvestre de Cangas de Onís reúne a casi 400 corredores en memoria de Andrea Alonso, la canguesa fallecida por un sarcoma de Ewing - La Nueva España](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2I2Y3VTb2tzY213V2d6czRia3BBRWhTMDlFQlpWY3NQTm04UzlkSXJkclFFWE5lOWtzdWw5eWs1Z1dzbzlCY2JYSjRnbl9LR2VCVlM2ZkRRN29taHZfNnJzbUYxSERYemJTTmtDbms1bmVJVFVOc09oYnc5ZFU4SzJNUWZVRUlBamF2U9IBkgFBVV95cUxPNmxLMXViOUNRWlN2QmpYMm52bXMxdk90cW5nODF2anBJM0t4Z0hYeEo1czVpa3QwdU5ReWg2NE1DOFFrdXFTTDJYODctanV1REh2UWw1eUpEOWZtRDU1MU5rbEN1d1FFLUNFc2oyc2ZDQ1F3M0RhRmVhbTU1MjdWQzBSVUZMeTEySE5xNWlWVWdYdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sarcoma de Ewing</span>
+
+<span class="news-basis">Relación: “sarcoma de Ewing” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L5)</span>
+
+Fuente: [La Nueva España](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2I2Y3VTb2tzY213V2d6czRia3BBRWhTMDlFQlpWY3NQTm04UzlkSXJkclFFWE5lOWtzdWw5eWs1Z1dzbzlCY2JYSjRnbl9LR2VCVlM2ZkRRN29taHZfNnJzbUYxSERYemJTTmtDbms1bmVJVFVOc09oYnc5ZFU4SzJNUWZVRUlBamF2U9IBkgFBVV95cUxPNmxLMXViOUNRWlN2QmpYMm52bXMxdk90cW5nODF2anBJM0t4Z0hYeEo1czVpa3QwdU5ReWg2NE1DOFFrdXFTTDJYODctanV1REh2UWw1eUpEOWZtRDU1MU5rbEN1d1FFLUNFc2oyc2ZDQ1F3M0RhRmVhbTU1MjdWQzBSVUZMeTEySE5xNWlWVWdYdw?oc=5)
+
+---
 
 ### [Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general”](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>23 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>25 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (25)
+
+### [Nicasio Álvarez y Greta García conquistan la San Silvestre Solidaria canguesa marcada por la lucha contra el sarcoma de Ewing - El Fielato y El Nora](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm41MDhaekRqbnBfWVppbTd0S2tfS2pZeE1ybGdXMEs4S3VRZlVydXlkSm9VVldNaEFSVDZfY284T2Q5aUJtSTgxNGlEX3FoSW9DU2VRYUc4NW80NjRxSVJzU2JLbzB0Z0VuZktEUzBpdGllN0ZnRE1LWlZrQ21XQ3lpc0lWb1Q0bFptWU5uRVhtRjlZQkVZN3V0aFpKN042blZnTmJISGRrck5aa1HSAbMBQVVfeXFMUE5VX3pKdmc0VzFaOGh3OEwybTE3WmJzdXNyeXB2NDYwTVR5eTlEMDJGc0k0WEhzYUh5ak5fQUowNUhHMGI4QjRCVERtQlFVR2c5MWRGMnl3NFhoc2pkX2Y0T3BaSE90eTVNWE9lMGd3RkN3WXZCdGVleWFOVEU4UzdUQWFqT0g0RVNRS2NZeXZybEgtSlVyeVM5dkdTRE9vckF1RC1qRnUzcWxzdGJmenY4eDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sarcoma de Ewing</span>
+
+<span class="news-basis">Relación: “sarcoma de Ewing” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L5)</span>
+
+Fuente: [El Fielato y El Nora](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm41MDhaekRqbnBfWVppbTd0S2tfS2pZeE1ybGdXMEs4S3VRZlVydXlkSm9VVldNaEFSVDZfY284T2Q5aUJtSTgxNGlEX3FoSW9DU2VRYUc4NW80NjRxSVJzU2JLbzB0Z0VuZktEUzBpdGllN0ZnRE1LWlZrQ21XQ3lpc0lWb1Q0bFptWU5uRVhtRjlZQkVZN3V0aFpKN042blZnTmJISGRrck5aa1HSAbMBQVVfeXFMUE5VX3pKdmc0VzFaOGh3OEwybTE3WmJzdXNyeXB2NDYwTVR5eTlEMDJGc0k0WEhzYUh5ak5fQUowNUhHMGI4QjRCVERtQlFVR2c5MWRGMnl3NFhoc2pkX2Y0T3BaSE90eTVNWE9lMGd3RkN3WXZCdGVleWFOVEU4UzdUQWFqT0g0RVNRS2NZeXZybEgtSlVyeVM5dkdTRE9vckF1RC1qRnUzcWxzdGJmenY4eDQ?oc=5)
+
+---
+
+### [La San Silvestre de Cangas de Onís reúne a casi 400 corredores en memoria de Andrea Alonso, la canguesa fallecida por un sarcoma de Ewing - La Nueva España](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2I2Y3VTb2tzY213V2d6czRia3BBRWhTMDlFQlpWY3NQTm04UzlkSXJkclFFWE5lOWtzdWw5eWs1Z1dzbzlCY2JYSjRnbl9LR2VCVlM2ZkRRN29taHZfNnJzbUYxSERYemJTTmtDbms1bmVJVFVOc09oYnc5ZFU4SzJNUWZVRUlBamF2U9IBkgFBVV95cUxPNmxLMXViOUNRWlN2QmpYMm52bXMxdk90cW5nODF2anBJM0t4Z0hYeEo1czVpa3QwdU5ReWg2NE1DOFFrdXFTTDJYODctanV1REh2UWw1eUpEOWZtRDU1MU5rbEN1d1FFLUNFc2oyc2ZDQ1F3M0RhRmVhbTU1MjdWQzBSVUZMeTEySE5xNWlWVWdYdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sarcoma de Ewing</span>
+
+<span class="news-basis">Relación: “sarcoma de Ewing” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L5)</span>
+
+Fuente: [La Nueva España](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2I2Y3VTb2tzY213V2d6czRia3BBRWhTMDlFQlpWY3NQTm04UzlkSXJkclFFWE5lOWtzdWw5eWs1Z1dzbzlCY2JYSjRnbl9LR2VCVlM2ZkRRN29taHZfNnJzbUYxSERYemJTTmtDbms1bmVJVFVOc09oYnc5ZFU4SzJNUWZVRUlBamF2U9IBkgFBVV95cUxPNmxLMXViOUNRWlN2QmpYMm52bXMxdk90cW5nODF2anBJM0t4Z0hYeEo1czVpa3QwdU5ReWg2NE1DOFFrdXFTTDJYODctanV1REh2UWw1eUpEOWZtRDU1MU5rbEN1d1FFLUNFc2oyc2ZDQ1F3M0RhRmVhbTU1MjdWQzBSVUZMeTEySE5xNWlWVWdYdw?oc=5)
+
+---
 
 ### [El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
 

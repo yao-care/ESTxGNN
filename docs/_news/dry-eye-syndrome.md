@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre ojo seco (dry eye syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ojo seco (dry eye syndrome). 20 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre ojo seco (dry eye syndrome). 21 noticias, 4 medicamentos relacionados."
 permalink: /news/dry-eye-syndrome/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ojo seco (dry eye syndrome)?">
-<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>20 noticias</strong> y 4 medicamentos relacionados.
+<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>21 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,21 @@ Esta página reúne las últimas noticias de salud sobre «ojo seco» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (21)
 
 ### [Del ojo seco al insomnio por los correos tardíos: los riesgos reales de pasar toda la jornada laboral frente a una pantalla - El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSjZHSkhuY29jNTMtR0JJdGdFOUd4SlVHa0szMVc3RFJfeU5pWHRyN0xCMVEtVkttN3J5ci1IRFV6aGxrTXF3U3ZlNXo1SlhuOVJaSDdrbnkyRVZObU9ncjZXU0ZjOS05TUxLQm90Q2E4SHZqNXJlUFNodU9CWHJIZmJSeU1OQUVJdV80TFk2ZXdQTC1maXdQYS1NOUJrT0w5ZUlRRG16UEJ2akJick1Ud3h1bzJUeVYzcEhXajNJZENvdXd6dUhjVU9XM3RTSUxueEEyTll5WnJYWHMwRnFWcnkwdV9HSW5FN1ZZMkk2Um9zR2pEVVE5VFhoQUpoZ9IBgwJBVV95cUxOejJ0NUtGRTI4N0RPYU1xZzZqbExtMVZTMDMxWk5wcWJodnEtdFJNS0NvajdGZ0RCcXM1NHNzcXVSQXlLUmtwYzF3eWFuTEduM1FHS25lQUVSYll3RTZUdGF2NzN0ZUNTMGhkNEtzRzNVVzNVVUZfd2hZeE1aNE9MV3ZXTzFGNXVsSXA2YXNfNy1zZFphbHNuTlZZSTNWcXItMm5qT3pXMldMSXFyQzVPY2ctTEdOdnFkcnNqSlo0dE5KeFliOG9acVR4d182cExvVGpqQUhUZzRfMUVQTDlQbldrQzNGRFo3V3NBakZnN2NjTkNkX1hiWHpIM2hGNUlubFpF?oc=5)
 
 2026-12-28
 
 Fuente: [El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSjZHSkhuY29jNTMtR0JJdGdFOUd4SlVHa0szMVc3RFJfeU5pWHRyN0xCMVEtVkttN3J5ci1IRFV6aGxrTXF3U3ZlNXo1SlhuOVJaSDdrbnkyRVZObU9ncjZXU0ZjOS05TUxLQm90Q2E4SHZqNXJlUFNodU9CWHJIZmJSeU1OQUVJdV80TFk2ZXdQTC1maXdQYS1NOUJrT0w5ZUlRRG16UEJ2akJick1Ud3h1bzJUeVYzcEhXajNJZENvdXd6dUhjVU9XM3RTSUxueEEyTll5WnJYWHMwRnFWcnkwdV9HSW5FN1ZZMkk2Um9zR2pEVVE5VFhoQUpoZ9IBgwJBVV95cUxOejJ0NUtGRTI4N0RPYU1xZzZqbExtMVZTMDMxWk5wcWJodnEtdFJNS0NvajdGZ0RCcXM1NHNzcXVSQXlLUmtwYzF3eWFuTEduM1FHS25lQUVSYll3RTZUdGF2NzN0ZUNTMGhkNEtzRzNVVzNVVUZfd2hZeE1aNE9MV3ZXTzFGNXVsSXA2YXNfNy1zZFphbHNuTlZZSTNWcXItMm5qT3pXMldMSXFyQzVPY2ctTEdOdnFkcnNqSlo0dE5KeFliOG9acVR4d182cExvVGpqQUhUZzRfMUVQTDlQbldrQzNGRFo3V3NBakZnN2NjTkNkX1hiWHpIM2hGNUlubFpF?oc=5)
+
+---
+
+### [Perspectivas del mercado de solución para lentes de contacto para ojos sensibles: las fórmulas prémium avanzan y la sequedad ocular impulsa la demanda hasta 2035 - Noticias y Estadísticas](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaVJtT1hQLUdKRGt2bGRVTnBkZ0lZYl9QWWRTN2JoWEs2Y01qeTFnLXBXaVVuU2N3OF9XX2JKSWMxUUpXQ2VSY2xrRC1sa05VS2EzZGhuRi1pV3FaWFNJeHNsdnZEU0xtTWEtRXlFLW5fMzZocEE2a28tblZnT3BLMFdtUGFBbmJpbm5JbWU2M1NVNXlrTnNSUVpjNHY3UmVTTUNkSHd3MWlZWUIwMlU2NHphcTJCNldzTnZQYk5WOTlMTmVLcWtNNHRua05vYkRBMTRZ?oc=5)
+
+2026-12-27
+
+Fuente: [IndexBox](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaVJtT1hQLUdKRGt2bGRVTnBkZ0lZYl9QWWRTN2JoWEs2Y01qeTFnLXBXaVVuU2N3OF9XX2JKSWMxUUpXQ2VSY2xrRC1sa05VS2EzZGhuRi1pV3FaWFNJeHNsdnZEU0xtTWEtRXlFLW5fMzZocEE2a28tblZnT3BLMFdtUGFBbmJpbm5JbWU2M1NVNXlrTnNSUVpjNHY3UmVTTUNkSHd3MWlZWUIwMlU2NHphcTJCNldzTnZQYk5WOTlMTmVLcWtNNHRua05vYkRBMTRZ?oc=5)
 
 ---
 
