@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Terazosin. 10 indicaciones predichas."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Terazosin
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 <li>Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 calvicie</span></li>
 <li>Migraña (migraine disorder)</li>
 <li>migraña con aura del tronco encefálico (migraine with brainstem aura)</li>
 <li>Enfermedad de Raynaud (Raynaud disease)</li>
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
 
 ### [Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQV9Bb1
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSy1QLUJ0dV9BRGNRRmkyTkhaTG4zWkM4dk1mb2labElHNExOLU9wUVFXNU9pR1FaQTNqNWJpQk5lQW1JeWhDWUZBbG9WUE85X3lUOFVTVElsWWJOajBKRkZ4R3BhSmhKNUI5Q2wxRkZnbkhwc0hZ?oc=5)
-
----
-
-### [Martina La Peligrosa cuestiona estereotipos sobre la alopecia y habla de como vive la enfermedad - Revista Aló](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVJ5VDhYelgxRjRKZ3lVNC1nZVZrelR6RUdEalZvOXRzdHpkaVFFZG5TeGZPelFCaTIwOC1BVEw2cm5uMDNQZGFjdXFfbzI5Zm5WZV9jY1VnMjkwWUFfWWNMVkR1R3RuQmw5X2M1WG9KaXB5R2s4cDNDdWdKUF9pa1hnVGlERGY4bnhSOEp4cElPdFlZTG5uRkZwM2FiWGhaQmlIZG1lMzkwUnE0dEg4bUszS0QyYTZXYTZrMGZoZERIVVFyWmQ1MkROc2owSGlYMUJoTWh0U2dWSDlPR1E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Revista Aló](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVJ5VDhYelgxRjRKZ3lVNC1nZVZrelR6RUdEalZvOXRzdHpkaVFFZG5TeGZPelFCaTIwOC1BVEw2cm5uMDNQZGFjdXFfbzI5Zm5WZV9jY1VnMjkwWUFfWWNMVkR1R3RuQmw5X2M1WG9KaXB5R2s4cDNDdWdKUF9pa1hnVGlERGY4bnhSOEp4cElPdFlZTG5uRkZwM2FiWGhaQmlIZG1lMzkwUnE0dEg4bUszS0QyYTZXYTZrMGZoZERIVVFyWmQ1MkROc2owSGlYMUJoTWh0U2dWSDlPR1E?oc=5)
 
 ---
 

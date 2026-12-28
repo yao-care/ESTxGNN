@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Galantamine. 9 indicaciones predichas."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Galantamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>28 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>30 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (30)
+
+### [Medicamento cubano obtiene registro sanitario definitivo para tratar el Alzheimer - El Comercio](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXlHVTl5bmdRbEpVT1FaTkZJNTBka2RCWFhuRkUzcE5WWnJRNmYwZ1pzWWotWVp4dmdLUGVTcHN1OFhzT3F2RjFNTTRFc1lFU3F0QlU0NHZzZnNXX0o2RVF6S0dRcV8yVW9fekItNnZxOUFxcklKN0s5VjlsZks4a2FKdjNhZVpN?oc=5)
+
+2026-12-27 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [El Comercio](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXlHVTl5bmdRbEpVT1FaTkZJNTBka2RCWFhuRkUzcE5WWnJRNmYwZ1pzWWotWVp4dmdLUGVTcHN1OFhzT3F2RjFNTTRFc1lFU3F0QlU0NHZzZnNXX0o2RVF6S0dRcV8yVW9fekItNnZxOUFxcklKN0s5VjlsZks4a2FKdjNhZVpN?oc=5)
+
+---
+
+### [Entre tensiones de EU contra la isla... Cuba aprueba medicamento para tratar el Alzheimer leve o moderado](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzdvX2NSUGhrMklBTG9rUy1qakFadmdwaTl4Qk44Z3VVR2RoMWVNdzhodTlfNTFZZHdJd1JhVjNObDJtamkxZS1RV2xsZTgya2RUNS1aNGliMnRCQ3Q5QVJOMnFXTmg2ZTR0c29pNkNfbE9yZUtZRjNkOVpiQjZabXRqcGQ5Zk9KV2F2Y0xkWHY3RktkMlZXd2xUZFDSAZwBQVVfeXFMUGR0cVlLZFpEei1td211SVBPT0h5b0RQT013ZmVUN2ExMjl2Q2FWcm1KdjhlYjBUeUNNZ2l2T3BFczQ5Z2dkXzlaZFB6djd3YzNfMG1NYkRpUnlpM3VYNm1lSGd2bmhCMVpzUDlhTmpVUEhtRVR3MXhrclVLUXhWTUlxOVJpWlF0bVhmTlhaQ012NHFHRGdPR3NMYXVX?oc=5)
+
+2026-12-27 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [Milenio](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzdvX2NSUGhrMklBTG9rUy1qakFadmdwaTl4Qk44Z3VVR2RoMWVNdzhodTlfNTFZZHdJd1JhVjNObDJtamkxZS1RV2xsZTgya2RUNS1aNGliMnRCQ3Q5QVJOMnFXTmg2ZTR0c29pNkNfbE9yZUtZRjNkOVpiQjZabXRqcGQ5Zk9KV2F2Y0xkWHY3RktkMlZXd2xUZFDSAZwBQVVfeXFMUGR0cVlLZFpEei1td211SVBPT0h5b0RQT013ZmVUN2ExMjl2Q2FWcm1KdjhlYjBUeUNNZ2l2T3BFczQ5Z2dkXzlaZFB6djd3YzNfMG1NYkRpUnlpM3VYNm1lSGd2bmhCMVpzUDlhTmpVUEhtRVR3MXhrclVLUXhWTUlxOVJpWlF0bVhmTlhaQ012NHFHRGdPR3NMYXVX?oc=5)
+
+---
 
 ### [Cuba aprueba NeuralCIM, un nuevo medicamento contra el Alzheimer - Neuquén News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGgzdF9VTDkwc1gyUEF0aHh5Uk1SVHhBaUd5X0dET3J2RW9FdHMxdWlPRlJTR3JJZG53RV9oUnRtTVFvejU4SGd2UUhFeE81NmNPbUZ4MGV4T3N5OWFGdF8wUW9Bd0JOSzVfVjlTd3FQZWFLdkNETmJabk1Wc2RsRE1ybVI3QlIyaGRsQWRqOTJwX2VUTzhnQ250eGkzODdJS1c0SFNiTzFTdw?oc=5)
 

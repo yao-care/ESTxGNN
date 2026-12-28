@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronabinol. 9 indicaciones predichas."
 permalink: /news/dronabinol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Dronabinol
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Dronabinol con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
 
 ### [Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
 
@@ -530,16 +540,6 @@ Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlS
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Diario Correo](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjlUaG1UZU9BOFdMOTR5OHp2NUIwTTFlOUxqb213a3RkSmZ0S1JXNnd2Q25vMEFsUE44VWc2eUpqRTROYllmWmFiS1AtVGkyZS1aN0JrelZWSW5wZmc1cElKcDFCYmlhT2wwVWlTdWhpQkF4MUVDVlRWa2ozTTJYbWtXQW1NWGlIM1BLYkVKbFVUN0VjNmNnWTlxVko2SmU2eHfSAbYBQVVfeXFMT3p6aTg5dTJsbE1RSVZNYWRzLWM2T3pqMzVpNUUyUzQ5enV3bkJoNE1xWTFGNTBUZFRicVM4S2NJNlVmc1JCUmVnSThLTEFFdjlBN0Y3V3J6bmRBVHR4Mk5PbWU3bDFCV295UENqQ2RTVTVVbDhJTk9QSGxyTS1acmFieVd4d2gxVTEyQ19Ed1BuMHBLSkNUWlRvM1ZrX2x5VzBpZjNMdGx1MW9mQVVLTVFyVF9xa2c?oc=5)
-
----
-
-### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
 
 ---
 

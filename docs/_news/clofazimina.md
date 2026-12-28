@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clofazimina. 3 indicaciones predichas."
 permalink: /news/clofazimina/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Clofazimina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clofazimina?">
-<strong>Clofazimina</strong> tiene actualmente <strong>48 noticias</strong> y 3 indicaciones predichas.
+<strong>Clofazimina</strong> tiene actualmente <strong>49 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Clofazimina con las 
 <p><a href="{{ '/drugs/clofazimina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
+
+### [Alistan cerco sanitario contra el paludismo en Matamoros - Hoy Tamaulipas](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSE9EMDA3RnctUXlZVlFkT1ZhQTdMcGxYSW1Dd3VlS3VRS0VITVBUQjlNS2dFTjg1V0ZuNTZ0aUNMQnUzUjZaNHRBUWtWby1Qd1hIbVVkUjFlOVo3dGRjZ1NBbXJ4bFZEMUltYkJvVXE2MGNBcUEydHQ2MEpaVEFHUWRjd1VSYjVEWmNHVTREUEdMTnROcV82NU5YNlA5TTN2X2JnODBDN3I1RDJzeGRjZ1pvaldDUXl6MWVYR28xSDdESGFNSnZ3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Hoy Tamaulipas](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSE9EMDA3RnctUXlZVlFkT1ZhQTdMcGxYSW1Dd3VlS3VRS0VITVBUQjlNS2dFTjg1V0ZuNTZ0aUNMQnUzUjZaNHRBUWtWby1Qd1hIbVVkUjFlOVo3dGRjZ1NBbXJ4bFZEMUltYkJvVXE2MGNBcUEydHQ2MEpaVEFHUWRjd1VSYjVEWmNHVTREUEdMTnROcV82NU5YNlA5TTN2X2JnODBDN3I1RDJzeGRjZ1pvaldDUXl6MWVYR28xSDdESGFNSnZ3?oc=5)
+
+---
 
 ### [Matamoros alista cerco por paludismo ante caravanas - El Mañana de Reynosa](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmx1Q0F4dlozTHhUZi1qeFpqOGYtTTQ0N3V1Ry1JcUJKOEh4TXl6U1QtZHB4emYySkQ3MUlodjJiUWRqcWJiNVBLWEtQdDc5c3lLdTJHSExObl81WGExVDJHNXhmQVRBa0I2cTF0UzVyVUdDS2Q1UWpVekRiWWZhbXctWFVzQWhzMjhBUFFmMzR0UTd6S0VqdlZpb9IBoAFBVV95cUxNRjdPS1o3ajMtcmpfS3I2TkFCeHM0ekFxdE00NUJfaW9rVnozWEtnLXdzLXNPaW5aQTFPdWl1eWdPX3U2SEk3cGVqTGJHUmE2N3BjVFdKRkFzbWo0VWY2N2RWalpLTzQzUEtweFVqR05TR1M1MC1NUW5IY0dTMFhKSjgydXFmZTlwRFhXVVZndjZ1cGJBeERZTEFLcnM0d0lt?oc=5)
 

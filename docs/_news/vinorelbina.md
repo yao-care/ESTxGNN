@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vinorelbina. 8 indicaciones predichas."
 permalink: /news/vinorelbina/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Vinorelbina
@@ -41,6 +41,86 @@ Esta página combina las indicaciones predichas por IA para Vinorelbina con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [TENDRÁ GUADALUPE EL PRIMER CENTRO REGIONAL DE ONCOLOGÍA DEL PAÍS - ECODiario. Zacatecas](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXl0UDRwQ1pxMW8tQmJWSXBidGhBdDJheUZadXVDYlk0TEJ2eXlEVmxqbThCQ1RpVHdQYnVCQzJNdmQ3azVZSFRXeGxnM3JHR1NzeXZPd1JQdlFzUkpFS2h1UjNzdk9NUXZ5VzVNY3JJNWNuR0NJYlRZOUwzQXdVTU9XcWNMRDBsX0hFUWdTVVdTYjlEcG85Mg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
+
+Fuente: [ECODiario. Zacatecas](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXl0UDRwQ1pxMW8tQmJWSXBidGhBdDJheUZadXVDYlk0TEJ2eXlEVmxqbThCQ1RpVHdQYnVCQzJNdmQ3azVZSFRXeGxnM3JHR1NzeXZPd1JQdlFzUkpFS2h1UjNzdk9NUXZ5VzVNY3JJNWNuR0NJYlRZOUwzQXdVTU9XcWNMRDBsX0hFUWdTVVdTYjlEcG85Mg?oc=5)
+
+---
+
+### [Anuncian ampliación de la UNEME de Oncología en Guadalupe](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTnJVRUFUd0JKMjNiV0p1SWlGVVdqb19pbi1nb3FRZmxJcGpWOGVYSlhVdGlkaEJOclFKTFo5OUY3UlktaExZdTZKOXpkR2p5S21Zc2hZX3VnblFTXzNhWnY2UThfbFExeE5FTGJyMEFLVFZiakprb1YtaDNfbkRWSGNRTFZVQm1Fa3k5cF83Z1ctbkNvT3BEaGlEWVBRV2JKWWpKSjNya2hFQ0RsT1ROazdPV0ZuR09SRnV6eg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
+
+Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTnJVRUFUd0JKMjNiV0p1SWlGVVdqb19pbi1nb3FRZmxJcGpWOGVYSlhVdGlkaEJOclFKTFo5OUY3UlktaExZdTZKOXpkR2p5S21Zc2hZX3VnblFTXzNhWnY2UThfbFExeE5FTGJyMEFLVFZiakprb1YtaDNfbkRWSGNRTFZVQm1Fa3k5cF83Z1ctbkNvT3BEaGlEWVBRV2JKWWpKSjNya2hFQ0RsT1ROazdPV0ZuR09SRnV6eg?oc=5)
+
+---
+
+### [CÁNCER DE MAMA: CUANDO SOBREVIVIR DEPENDE TAMBIÉN DE DÓNDE SE NACE - Portal Liberación](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkVJd0F1SE91OUdWTnRKdG4wUEFBOEpjWFRzbmpwWkQ5V3hIS2J3MExJRXJVa0FzTkxPbGRhcVVmYnRCNFhhRUVpekwyaTBzbHBmSllQbE0yUW9lVjJ6Tk9LQmwwZnV0N2R5dGlXd3I1REN0eDJlX3NkYjBXUHVYc3lrb3V5UXozWnFZbWw4RUhZNE5yZEJDSVZJXzJPLWZuZGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
+
+Fuente: [Portal Liberación](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkVJd0F1SE91OUdWTnRKdG4wUEFBOEpjWFRzbmpwWkQ5V3hIS2J3MExJRXJVa0FzTkxPbGRhcVVmYnRCNFhhRUVpekwyaTBzbHBmSllQbE0yUW9lVjJ6Tk9LQmwwZnV0N2R5dGlXd3I1REN0eDJlX3NkYjBXUHVYc3lrb3V5UXozWnFZbWw4RUhZNE5yZEJDSVZJXzJPLWZuZGc?oc=5)
+
+---
+
+### [Anuncian Pepe Saldívar y Carlos Hernández Magallanes que Guadalupe contará con el primer Centro Regional de Oncología del país - Zacatecas Hoy Noticias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbVFhazhaSWlHVkZfTmltYXVZbFdvVVdpNHJXOXB6eVdHREtIVW5wZWhNWm5ZV2dHQy1oU0l1clp6WjM0N3JVc1N2VzRMc29feThfa3BmanRpbFZYZXIzTDYxVkJWN25DUGRPWVpwbGpENGdJSXNCbEY1TmhXTDg2THpMeEowNC12ejdyZkdmUGhCVkFZZ2RVbGh2OTRrN3ZDOHE0cF9yTS1fT0FEekM3b0pfUGt2Ml85Skc0X3pkTlVCdzNXa1Q1NmFSZGJMcTZod1M4aFNKRndlN21PVTlr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
+
+Fuente: [Zacatecas Hoy Noticias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbVFhazhaSWlHVkZfTmltYXVZbFdvVVdpNHJXOXB6eVdHREtIVW5wZWhNWm5ZV2dHQy1oU0l1clp6WjM0N3JVc1N2VzRMc29feThfa3BmanRpbFZYZXIzTDYxVkJWN25DUGRPWVpwbGpENGdJSXNCbEY1TmhXTDg2THpMeEowNC12ejdyZkdmUGhCVkFZZ2RVbGh2OTRrN3ZDOHE0cF9yTS1fT0FEekM3b0pfUGt2Ml85Skc0X3pkTlVCdzNXa1Q1NmFSZGJMcTZod1M4aFNKRndlN21PVTlr?oc=5)
+
+---
+
+### [Los reyes del Carnaval de los Niños hicieron realidad dos sueños de Manu, una pequeña paciente con cáncer](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM25tUnN4bnNWMkYzN3lMaXczcGVfczFZMTQ2VDZzeV8xVU1kZ25BQ1BPZFFsd2VkQS1ZbVN1aVN4N2laZC1kLWUyZ3owTEdWd3daMUR1Zm9FVUVJMkgzdmREeUpCMThSOTNoYk5MNmRXanIwb0ROMlA3ekFuOThaUkZlaHFzVnhVeGlmODJ4WG5rNVl3Vk1Md3I0eG5nN1F0blVFWXhQV0F0bDB5NkNmMWNkVlpiMlc5b29KMEg4Njh0X1NtcWR3anhyajhVdHVrX01vS1h5ckh6b2R5cGJuWENYWGPSAf8BQVVfeXFMTmhGUHVzMzdGaWYzN2xQVUxzX1ZibjRXNFlDNThKeHZtMmM5MnN5SXJraGZMR3lEQjB1Tkx2THBZMjhsbXVqbGpLQVFmdDBodWM2Z2RSdU9iaHNoTkwwVElnbVp6T2htUHRWcE5oR2FmcVRzOVZvOWU5ZXlZc1NEWkc3WDEyS1lzcC1FT3J3TzVfR2hCckZtNjRkVWc3U1JfT0NnUHByYXJwekdudGpwbUVwelpMck5SSFhwOWhTaXhSUnpidGI4Q2tYMG5kcHlRdjcxU0xBVHVGc2ZWVlJoVllPdW9aVHA3eHBqVVhyZWVJX3NydmFyMHdaT01XcmVF?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
+
+Fuente: [ELHERALDO.CO](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM25tUnN4bnNWMkYzN3lMaXczcGVfczFZMTQ2VDZzeV8xVU1kZ25BQ1BPZFFsd2VkQS1ZbVN1aVN4N2laZC1kLWUyZ3owTEdWd3daMUR1Zm9FVUVJMkgzdmREeUpCMThSOTNoYk5MNmRXanIwb0ROMlA3ekFuOThaUkZlaHFzVnhVeGlmODJ4WG5rNVl3Vk1Md3I0eG5nN1F0blVFWXhQV0F0bDB5NkNmMWNkVlpiMlc5b29KMEg4Njh0X1NtcWR3anhyajhVdHVrX01vS1h5ckh6b2R5cGJuWENYWGPSAf8BQVVfeXFMTmhGUHVzMzdGaWYzN2xQVUxzX1ZibjRXNFlDNThKeHZtMmM5MnN5SXJraGZMR3lEQjB1Tkx2THBZMjhsbXVqbGpLQVFmdDBodWM2Z2RSdU9iaHNoTkwwVElnbVp6T2htUHRWcE5oR2FmcVRzOVZvOWU5ZXlZc1NEWkc3WDEyS1lzcC1FT3J3TzVfR2hCckZtNjRkVWc3U1JfT0NnUHByYXJwekdudGpwbUVwelpMck5SSFhwOWhTaXhSUnpidGI4Q2tYMG5kcHlRdjcxU0xBVHVGc2ZWVlJoVllPdW9aVHA3eHBqVVhyZWVJX3NydmFyMHdaT01XcmVF?oc=5)
+
+---
+
+### [La sorpresiva visita de Isabella y Pedrito a Manu en la Unidad de Oncología en la Clínica General del Norte - Zona Cero](https://news.google.com/rss/articles/CBMiugFBVV95cUxNME9QVGU5NGptZy01UkNpeVJmSGJHY3hiYTRUemRPbFN2dlNHY0UwUkpTcE1xWm9OOFdzWFVlZmhMUlFNOVJVQVhaNUl2cU5MbmZVR1AweHNDcjRMOUZELW5OR0FvNzVETmZ4X1YzZFNuSXJ1ZFpYdUtwOUFnenlKMU5TRTJXZjdQbTFGZVFJZ0pFdnZCdWZlbnl5a3gwa2hOZzJvVk90cGFfbDItTnBVTXM4ZGx0T2c5Vmc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
+
+Fuente: [Zona Cero](https://news.google.com/rss/articles/CBMiugFBVV95cUxNME9QVGU5NGptZy01UkNpeVJmSGJHY3hiYTRUemRPbFN2dlNHY0UwUkpTcE1xWm9OOFdzWFVlZmhMUlFNOVJVQVhaNUl2cU5MbmZVR1AweHNDcjRMOUZELW5OR0FvNzVETmZ4X1YzZFNuSXJ1ZFpYdUtwOUFnenlKMU5TRTJXZjdQbTFGZVFJZ0pFdnZCdWZlbnl5a3gwa2hOZzJvVk90cGFfbDItTnBVTXM4ZGx0T2c5Vmc?oc=5)
+
+---
+
+### [Contará Guadalupe con el primer Centro Regional de Oncología del país - La Jornada Zacatecas](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0dHWUdYOHFRUkR4aFZ6c0w4akZSZDgteFBJcHliMzNPeVhEVkFRTzVZbGhSaWVrUVl3WGNEMzZ4NEM4aTlqM1BJX3M0YXItY3l3cjVtNWFFb0lFU1N2SzBCZzdMTTBxNnVjZVY2NzdJS2RYcFBtMFpTanExWUxZNnlSQ214ajJiakxybWVVakdmZVhxM09ROEkxLWw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
+
+Fuente: [La Jornada Zacatecas](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0dHWUdYOHFRUkR4aFZ6c0w4akZSZDgteFBJcHliMzNPeVhEVkFRTzVZbGhSaWVrUVl3WGNEMzZ4NEM4aTlqM1BJX3M0YXItY3l3cjVtNWFFb0lFU1N2SzBCZzdMTTBxNnVjZVY2NzdJS2RYcFBtMFpTanExWUxZNnlSQ214ajJiakxybWVVakdmZVhxM09ROEkxLWw?oc=5) · [Express Zacatecas](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVRET1VQZ01aZjBic1FEYTlacllCV0hYNUpvRWUwU1FlV2V1T3c1dkUzdGc5YUVmVTlXVmloUElGNUNzSlRsYWRUX3NFZ051aV9VM1h4Z1lBVVJUSDRWemxwSDdpZzJoWmM0YWZScDNwZ0pMUy11V1lGekxxVEtubkw3eVdqTmVrN0VDYXRQWlRNQ0NHRGQ3eDBjZzd0bjFHWHVrUkx5a3NKVEh5eGtHb0xXaU4?oc=5)
+
+---
+
+### [Anuncian primer Centro Regional de Oncología del país en Guadalupe - NTR Zacatecas](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdktOLVZ1dEY3WWg1ckFGRnJ5eFBMaWthcERFR182RUF1b2VtaWZEekJ1a3Z5cFc2YkU2NlBERGVnaDFUek1qLXFGTlNjZWpYUmo2U0paQUVyQ011ZVAtSVF2dDZwRXEwMUZRY0pacHhqOHNveFdOaDVrbDl3NlNXaGItVGxWU2NHa25EOHBjR1dhSUVGWkpMU3NpWkhmS1AyazJVbg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
+
+Fuente: [NTR Zacatecas](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdktOLVZ1dEY3WWg1ckFGRnJ5eFBMaWthcERFR182RUF1b2VtaWZEekJ1a3Z5cFc2YkU2NlBERGVnaDFUek1qLXFGTlNjZWpYUmo2U0paQUVyQ011ZVAtSVF2dDZwRXEwMUZRY0pacHhqOHNveFdOaDVrbDl3NlNXaGItVGxWU2NHa25EOHBjR1dhSUVGWkpMU3NpWkhmS1AyazJVbg?oc=5)
+
+---
 
 ### [Los avances médicos de 2026 que dejan esperanza: del cáncer de páncreas a los niños que han vuelto a oír - El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
 
@@ -459,86 +539,6 @@ Fuente: [www.laprensa.hn](https://news.google.com/rss/articles/CBMiggJBVV95cUxNN
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
 
 Fuente: [Comunidad Biológica](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGtyWURFWDI5SXZKc2liN3BwM3VnbjBFUUhjdUxPQk5FNlJrV0J2MkpHQmktNkFzZWZYRTh3QW5DZU5Yb1BPbVZhaUhoUFVUV25FTlhGTzQ0cmxqYUJpemZvWnl6RWpkY2pZQkZ5SldMTHBMVnpZTk82MW9SX0ZjUW5EWEo1Q1gx?oc=5)
-
----
-
-### [A Miguel Torres le extirparon la cabeza del páncreas por un cáncer que no tenía y ahora reclama 245.000 euros: “He llegado a perder 30 kilos; mi familia no daba un duro por mí” - La Vanguardia](https://news.google.com/rss/articles/CBMimAJBVV95cUxPQ01BMkxWYkVUb1hTM0hHQVd1ZkotZEpKY3RSa2NqdHdNcXpMdWlYM0xEUTJqZ0FXVDlIRWZ4X0pldjdQZzVMUHpRVlUzWE9FQnJVT3B2MFNvN0YzSGFUb0YxOWNPRDd5RU1jMXlkQ214R0IycU5CWXd5TGNnVkZ5cnhyekVvR2lBMTQ0RzlUMjVQcFp6Y0VndnFzdGtNMEJwNW0yeGlLRk1yZVdpZGNZV2FtaXQyaFVubjQ4SXBWbDEwM0ZDYi1jT0dnNjFRajJIdzYycWs0Rm5OVzk4M05TaFZZUmstNERGQU9WNDd6QjdpbE5ySmhCeE1KMlRXb1ZuT3ZIX2dnY0lqM1dOeGVYTWtVeGltYVc50gGeAkFVX3lxTE03RFBFVmI4NWV3SG5tcXNwOGVjcUtZODlYeGV5WDdQcUR3RkxVc3RqNUktWmRYbXRDV0RScHk1UUpWREJxOEV0RS1HX3I3NTJCdUw5RnBTM3FiM1VBTFVBUlpqQ3RQY0N1bzYxRk9yWk9MMlNWdVNZZ0w3dy1Pa2hnczVKNndldUh1TWpab0hoUTFHUnJwUmR6Q1R1STZPcW10cUgzVndPdDUwRk1SaXJqSVBHNDlSeFA5T2NRMFdJTVVfZE1QWGpvZm5tdEVsRE0xa1hGeG1jM0pFVTE1ZTY2dkhkc2dLNnVRdkRycTMyTlFhLUF4SU44WmU2eGE1RXRHUTdfVDdCRlNCQTZkU1RwNnBOTUc3Rm9HcmpqY3c?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
-
-Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMimAJBVV95cUxPQ01BMkxWYkVUb1hTM0hHQVd1ZkotZEpKY3RSa2NqdHdNcXpMdWlYM0xEUTJqZ0FXVDlIRWZ4X0pldjdQZzVMUHpRVlUzWE9FQnJVT3B2MFNvN0YzSGFUb0YxOWNPRDd5RU1jMXlkQ214R0IycU5CWXd5TGNnVkZ5cnhyekVvR2lBMTQ0RzlUMjVQcFp6Y0VndnFzdGtNMEJwNW0yeGlLRk1yZVdpZGNZV2FtaXQyaFVubjQ4SXBWbDEwM0ZDYi1jT0dnNjFRajJIdzYycWs0Rm5OVzk4M05TaFZZUmstNERGQU9WNDd6QjdpbE5ySmhCeE1KMlRXb1ZuT3ZIX2dnY0lqM1dOeGVYTWtVeGltYVc50gGeAkFVX3lxTE03RFBFVmI4NWV3SG5tcXNwOGVjcUtZODlYeGV5WDdQcUR3RkxVc3RqNUktWmRYbXRDV0RScHk1UUpWREJxOEV0RS1HX3I3NTJCdUw5RnBTM3FiM1VBTFVBUlpqQ3RQY0N1bzYxRk9yWk9MMlNWdVNZZ0w3dy1Pa2hnczVKNndldUh1TWpab0hoUTFHUnJwUmR6Q1R1STZPcW10cUgzVndPdDUwRk1SaXJqSVBHNDlSeFA5T2NRMFdJTVVfZE1QWGpvZm5tdEVsRE0xa1hGeG1jM0pFVTE1ZTY2dkhkc2dLNnVRdkRycTMyTlFhLUF4SU44WmU2eGE1RXRHUTdfVDdCRlNCQTZkU1RwNnBOTUc3Rm9HcmpqY3c?oc=5)
-
----
-
-### [Rovi abre una vía en oncología con inyectables de larga duración contra las náuseas de la quimioterapia - El Economista](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNV9pNmt6V2ZoUjdLb190ZzNHdEdxN2xVakRVRFVkeFhOS2VyTnJrQ0JLMHJjSHpkbndxb01fbldfNVQwMlhWbllZd2Y0c25BakZscnhtZ3ZUX1B0U3NSUjNwenZlN3Q5THZEenZmRTBvOWQzQjZfYkhxX1ZCdmpHV09ZQkMzak8xQlF2c2h6c2JmVmZMSlBkM0NNX0NZYjRHZWpfdW1KclpvRzU5Rlk1ZG1SS1Blc3lNa3RUM2ppdHZ4bV9RcEktNk1KcnRNMlljSEwzbDcxOUFnd1FXOFZ5WGdEdjB2ZEI0WHd4QURJSDhHN2o4Nzg2NE1feWFmalB5cFFHcHdzUdIB8gFBVV95cUxOT0JYM2ppc3JRY2NiMjRYY096S0NMck9yMC0zV3NSWXJWTW9PRWxWNHQ2UW9qc21iaVh2V01mR1kxQkdYTFNWY1pUQTdlRDVMTFlTMXZrSTY1VmJ6M2ZleTBiQ2JTR0sxeE9ZU1MzVDZWUnNud3c1eW9GWkpZcnZNR3kydFpaVEFEQ3ZRUUhlNGZCWmFtWU02OXRLbEhjS1Zyd0NyUEJ3YWZGcFFZZHRoeVhWNWZ4X0FqNDZ5TVFPMlNqendkb0FTaVcxNmFDMi1Tc3hrRldFLU9yY3YtTTIzdXlWT20wVDZUTkh0d1Q1ak1nUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
-
-Fuente: [El Economista](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNV9pNmt6V2ZoUjdLb190ZzNHdEdxN2xVakRVRFVkeFhOS2VyTnJrQ0JLMHJjSHpkbndxb01fbldfNVQwMlhWbllZd2Y0c25BakZscnhtZ3ZUX1B0U3NSUjNwenZlN3Q5THZEenZmRTBvOWQzQjZfYkhxX1ZCdmpHV09ZQkMzak8xQlF2c2h6c2JmVmZMSlBkM0NNX0NZYjRHZWpfdW1KclpvRzU5Rlk1ZG1SS1Blc3lNa3RUM2ppdHZ4bV9RcEktNk1KcnRNMlljSEwzbDcxOUFnd1FXOFZ5WGdEdjB2ZEI0WHd4QURJSDhHN2o4Nzg2NE1feWFmalB5cFFHcHdzUdIB8gFBVV95cUxOT0JYM2ppc3JRY2NiMjRYY096S0NMck9yMC0zV3NSWXJWTW9PRWxWNHQ2UW9qc21iaVh2V01mR1kxQkdYTFNWY1pUQTdlRDVMTFlTMXZrSTY1VmJ6M2ZleTBiQ2JTR0sxeE9ZU1MzVDZWUnNud3c1eW9GWkpZcnZNR3kydFpaVEFEQ3ZRUUhlNGZCWmFtWU02OXRLbEhjS1Zyd0NyUEJ3YWZGcFFZZHRoeVhWNWZ4X0FqNDZ5TVFPMlNqendkb0FTaVcxNmFDMi1Tc3hrRldFLU9yY3YtTTIzdXlWT20wVDZUTkh0d1Q1ak1nUQ?oc=5)
-
----
-
-### [Cardio-oncología en República Dominicana: balance de gestión 2026 - Diario Salud](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2V4Ti1CMHpOT3A4V09LYXNoQ3dVX01ad0o5MEdlTDRnc0J4WThoMWlBM1hGOHNnWk5HcVZ1dnB4X0x0bGlJTkFWN2VwOUhYV2Q5Y1JvNXg3QnJGYlRQc0Y5UmhCWHR4Und6a29HZ255bEQwaVFNbjBYa2pnb0RVYWI5MA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
-
-Fuente: [Diario Salud](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2V4Ti1CMHpOT3A4V09LYXNoQ3dVX01ad0o5MEdlTDRnc0J4WThoMWlBM1hGOHNnWk5HcVZ1dnB4X0x0bGlJTkFWN2VwOUhYV2Q5Y1JvNXg3QnJGYlRQc0Y5UmhCWHR4Und6a29HZ255bEQwaVFNbjBYa2pnb0RVYWI5MA?oc=5)
-
----
-
-### [Atención integral al paciente diagnosticado de neoplasia de vejiga. Práctica de enfermería en urología (5.ª edición) - Fundació Puigvert](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0phR0hoY0FNNEREa0dITVhKaEtiVTk1UHFXdm1kODhmV2NoR3JXVmV4RGd3VDdMLTB5cDZsYnVhZ2xkc0M4a2U4ak5CdkhMaWs4ZXZlczdaeUxLMWt0M3packI4OUM2Q1dpSmdfZVpBV3lwUnhCM3hOZHA0RlUyeHFFcWlObzRKQ0lLeUlubk1sMVgyb1dsMUdVTDdNRkZyMGt3S3dOSFVUSm1nMExzcUk2aWg2R2h6NEE3V0hiT3ZtVmo0anNkSUJrbHNZcGFKM3JSSHNDbTVmV29sNEVLUE1OdTR0Yk9pdldMWG1XWjBLdw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">neoplasia</span>
-
-<span class="news-basis">Relación: “neoplasia” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
-
-Fuente: [Fundació Puigvert](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0phR0hoY0FNNEREa0dITVhKaEtiVTk1UHFXdm1kODhmV2NoR3JXVmV4RGd3VDdMLTB5cDZsYnVhZ2xkc0M4a2U4ak5CdkhMaWs4ZXZlczdaeUxLMWt0M3packI4OUM2Q1dpSmdfZVpBV3lwUnhCM3hOZHA0RlUyeHFFcWlObzRKQ0lLeUlubk1sMVgyb1dsMUdVTDdNRkZyMGt3S3dOSFVUSm1nMExzcUk2aWg2R2h6NEE3V0hiT3ZtVmo0anNkSUJrbHNZcGFKM3JSSHNDbTVmV29sNEVLUE1OdTR0Yk9pdldMWG1XWjBLdw?oc=5)
-
----
-
-### [Adamari López revela que dio positivo en una prueba de detección de cáncer de colon - Más Vip -](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3pyV285c0M2aFhqNGx6VVNxX3NTa1ZGUTc4VDJEUzBXMnVvYUlKQzVxZVNyT2MyYThZZmtwUGlER3oxcmJ6TjlLMkNEM1praUxXNUU4SkFhR0JoVUFZTF9hNDJYTjAwSHhsZDRkZm9tX0ZWSm1mMXVhWDRCUG9va2M2MGNCZkJxMU5xVmVab29tc0h6aWFfZDJWRmo3RTlkdHRRUVctTzg3aGc2a04xV3lyZHB2N0U1?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
-
-Fuente: [Más Vip -](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3pyV285c0M2aFhqNGx6VVNxX3NTa1ZGUTc4VDJEUzBXMnVvYUlKQzVxZVNyT2MyYThZZmtwUGlER3oxcmJ6TjlLMkNEM1praUxXNUU4SkFhR0JoVUFZTF9hNDJYTjAwSHhsZDRkZm9tX0ZWSm1mMXVhWDRCUG9va2M2MGNCZkJxMU5xVmVab29tc0h6aWFfZDJWRmo3RTlkdHRRUVctTzg3aGc2a04xV3lyZHB2N0U1?oc=5)
-
----
-
-### [Una herramienta de IA para el seguimiento domiciliario de pacientes con cáncer, proyecto más premiado de Hackathon Salud - Diario Enfermero](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ga2FwS3dBdF96Q1RoRTVPRjkwUE5BcHA4SEhsVGFncUZETFlLRFN4TXI0dFQwSWZiNEpCYUxDMl9KTmNFdUNHMFVIMDdjMzlTYjFyeUVMTFlUXzVPbXc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
-
-Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ga2FwS3dBdF96Q1RoRTVPRjkwUE5BcHA4SEhsVGFncUZETFlLRFN4TXI0dFQwSWZiNEpCYUxDMl9KTmNFdUNHMFVIMDdjMzlTYjFyeUVMTFlUXzVPbXc?oc=5)
-
----
-
-### [Johnson & Johnson y la Fundación Real Madrid dan un nuevo paso al frente por la detección precoz del cáncer de próstata - El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXp4WlRoWTJUV0xja280ZnoyR3VYd1FtampzR19yZTgxZW5HUHlwbWVac0MzOXBFNXdULVpzQzZsS2Ixd0tHTi1NZmhTMDAydkVDR1NxcmpvY1hoM0UyTTJFckR2UXB0bnZNV3l2QXAxamFtU281YkwySmNqWDVKVndZWXd5MUlMbEM5aHhOQzNXcUJuT0lJYk1Jd3BiTU9lYm0xUTNIYjZ4bG8?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
-
-Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXp4WlRoWTJUV0xja280ZnoyR3VYd1FtampzR19yZTgxZW5HUHlwbWVac0MzOXBFNXdULVpzQzZsS2Ixd0tHTi1NZmhTMDAydkVDR1NxcmpvY1hoM0UyTTJFckR2UXB0bnZNV3l2QXAxamFtU281YkwySmNqWDVKVndZWXd5MUlMbEM5aHhOQzNXcUJuT0lJYk1Jd3BiTU9lYm0xUTNIYjZ4bG8?oc=5)
-
----
-
-### [El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L4)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
 
 ---
 
