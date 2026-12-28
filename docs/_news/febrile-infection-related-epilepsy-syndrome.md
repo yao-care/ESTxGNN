@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 13 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -48,19 +48,19 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMilAJBVV95cUxQUHZ5Z
 
 ---
 
+### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5)
+
+2026-12-22
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZENUdS1TazZ3RHBRWFFoRUVJRmhLUXlpZlk1U2FESHZ2c1NxZmVOcXB2OExQOXNjamw5SlBiZHNqNnk4SFNmOVkybVl1bUszcjM2X3NUYllTcU5Edk5iWXhfZWZlR3FiLTNzaXkxdm5pSHhvMy12bWVWS2JLQnctMGJPUmtDRzFvNE9HWWJXYVZfUzFpMTh2TDF6bGU1dF8wVWpZMzhET1RMaDdB?oc=5)
+
+---
+
 ### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdmpZanBrdGROdE5vZ1N4Y1g0cW1hUHc5ZmcweHRGeUdnMGdOVEtPcW1kSHR1N0YzZkZtOElkNkVfZ19icktHUTQ2UURZOU9TWTg3YzVwQWxnTGRzNEE5NUhaT3BWcTNMSlkya3VvclR1ZDNOQWoteXU0SERlOUlTaHVyUlRGd2dlVXJUMExvbEU2RzZ1LTFhWkpGem5YcTRTT2hvTVJ1UWtsNHFSOWFMVTNYb1NZci1RYW5fSUlacDdrTF9nY0Z3M05qQ0drTGZEOTRN?oc=5)
 
 2026-12-22
 
 Fuente: [OneFootball](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdmpZanBrdGROdE5vZ1N4Y1g0cW1hUHc5ZmcweHRGeUdnMGdOVEtPcW1kSHR1N0YzZkZtOElkNkVfZ19icktHUTQ2UURZOU9TWTg3YzVwQWxnTGRzNEE5NUhaT3BWcTNMSlkya3VvclR1ZDNOQWoteXU0SERlOUlTaHVyUlRGd2dlVXJUMExvbEU2RzZ1LTFhWkpGem5YcTRTT2hvTVJ1UWtsNHFSOWFMVTNYb1NZci1RYW5fSUlacDdrTF9nY0Z3M05qQ0drTGZEOTRN?oc=5)
-
----
-
-### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5)
-
-2026-12-22
-
-Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5)
 
 ---
 

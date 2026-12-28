@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Evolocumab. 6 indicaciones predichas."
 permalink: /news/evolocumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Evolocumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Evolocumab?">
-<strong>Evolocumab</strong> tiene actualmente <strong>5 noticias</strong> y 6 indicaciones predichas.
+<strong>Evolocumab</strong> tiene actualmente <strong>6 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Evolocumab con las �
 <p><a href="{{ '/drugs/evolocumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
 
 ### [Evolocumab en la enfermedad renal, el embarazo y mayores](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHYzZmJna0VtREwyMkRJMkM1SXI2S2pNSVd0dG5RbW5PVVMxR2lrS2M4S0pRdmlqWFNUZUlZeW1tRHZ1OWthU25hdkNhRmFTYjBSY3hMMzFRVGdZbnViUjQ0Z0NQSlZpeVNUOUMxczc5bDZSbVJmMUJEcjdVQ0tvaWk5VFJGclNPUTdjaU1QQ1dGYVZHR1pMbQ?oc=5)
 
@@ -67,6 +67,16 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFpBdE
 <span class="news-basis">Relación: “evolocumab” → la noticia menciona este medicamento</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnpldEtSa3c3SnV5TmoxU0h4M2NOQUpmc013aEhfQWtDb2FublY2U3A1SVA5dm11dEI5Qml6OTZrYm1FVDBxdkxSU2Y4UmxiX0lNQkpFTldzeDVGNWpMSHFFVTVlMFdVa2FGeEZjbm5VbjcxZWU5RVEtRDBPVkhEd1Z0b3hFMjhwZm5LeEU0MWYxbVdJQUE?oc=5)
+
+---
+
+### [Evolocumab: dosis cada 2 semanas o una vez al mes](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRUlacG5YQzJTVmd5UEJqVzlhWV9Lc0d3S2FVYlZYNnhwcGUybWVCVy1VTnhWYnV3TnpkZ1JfWHBnTmRGYjBTSHV2X0JtSi1MajlHRVJ4X1A1TUlIMFYzM1EtVmJhdW5uQmlWYUt6bUFSNlgtNHpRaUczMkhkWmpqM2tB?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Evolocumab</span>
+
+<span class="news-basis">Relación: “evolocumab” → la noticia menciona este medicamento</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRUlacG5YQzJTVmd5UEJqVzlhWV9Lc0d3S2FVYlZYNnhwcGUybWVCVy1VTnhWYnV3TnpkZ1JfWHBnTmRGYjBTSHV2X0JtSi1MajlHRVJ4X1A1TUlIMFYzM1EtVmJhdW5uQmlWYUt6bUFSNlgtNHpRaUczMkhkWmpqM2tB?oc=5)
 
 ---
 

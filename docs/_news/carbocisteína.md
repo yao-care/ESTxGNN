@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbocisteína. 1 indicaciones predichas."
 permalink: /news/carbocisteína/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Carbocisteína
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carbocisteína?">
-<strong>Carbocisteína</strong> tiene actualmente <strong>35 noticias</strong> y 1 indicaciones predichas.
+<strong>Carbocisteína</strong> tiene actualmente <strong>40 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,67 @@ Esta página combina las indicaciones predichas por IA para Carbocisteína con l
 <p><a href="{{ '/drugs/carbocisteína/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (40)
+
+### [La Junta y Cádiz.red acercan el emprendimiento y la innovación a las aulas de Primaria con el proyecto ‘La Gota Roja’ - Campo de Gibraltar Siglo XXI](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOelpaaFVMQ2Q4WkR3N0ZFLUVKam5VbXpWeXF6RHY2aDJieVd3anhobjJOVVZlZ3hqM0ZqR25vbUxENEJPRmdqU1V6WVNXRmsxM3phMm9XaWtrZzVjVmhSd0dNcVI2SzR2UFQyZE1EMHhsZGI4YjQ4X21NNl9FTkNsWkdnV0xwWUhCbnFuOXEyU3ZXRXZyRDZfRUp2WWRRbUs3MTFzVVFkUC1QZzFOTF9UeVpDY1hxQ05fVjBVd1MyYjFuaUtLT2t3R1EyTGpvTUpNN195ZzUzNklNSnZCQVFSUW1jbGZoYTU1YU1teHFR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Campo de Gibraltar Siglo XXI](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOelpaaFVMQ2Q4WkR3N0ZFLUVKam5VbXpWeXF6RHY2aDJieVd3anhobjJOVVZlZ3hqM0ZqR25vbUxENEJPRmdqU1V6WVNXRmsxM3phMm9XaWtrZzVjVmhSd0dNcVI2SzR2UFQyZE1EMHhsZGI4YjQ4X21NNl9FTkNsWkdnV0xwWUhCbnFuOXEyU3ZXRXZyRDZfRUp2WWRRbUs3MTFzVVFkUC1QZzFOTF9UeVpDY1hxQ05fVjBVd1MyYjFuaUtLT2t3R1EyTGpvTUpNN195ZzUzNklNSnZCQVFSUW1jbGZoYTU1YU1teHFR?oc=5)
+
+---
+
+### [Detienen a venezolano señalado de extorsionar con préstamos «gota a gota» en México - El Cooperante](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnZUcEZGME9FR1FocXV2NHJXX2lkNlJjTFVsdG8wZGdOVDFnd3NqbHF3cGdEUXo0ZEIwMHZzTERiQlV3WkZwWkVidXpNLVoyNXlCeVR1TnRzUDFDZ01vTk12MWFmOTdtNGU2UExuM2JCSFlFazZEc1pBWDI1a0F0QkF3Nm9URUlFdEppUE9CY29taUI4QVdiQVQxVVQ2N2xONEg5TkxJeTNlaG8?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [El Cooperante](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnZUcEZGME9FR1FocXV2NHJXX2lkNlJjTFVsdG8wZGdOVDFnd3NqbHF3cGdEUXo0ZEIwMHZzTERiQlV3WkZwWkVidXpNLVoyNXlCeVR1TnRzUDFDZ01vTk12MWFmOTdtNGU2UExuM2JCSFlFazZEc1pBWDI1a0F0QkF3Nm9URUlFdEppUE9CY29taUI4QVdiQVQxVVQ2N2xONEg5TkxJeTNlaG8?oc=5)
+
+---
+
+### [¡Cae ‘La China’, presunta integrante del Tren de Aragua! Joven de 23 años es vinculada a secuestros efectuados contra los ‘gota a gota’](https://news.google.com/rss/articles/CBMitwJBVV95cUxPMDZ6ZDdyTGRFUlUxYUlONkUtTzFyN3hIaENaUlplTWw2RUxPX3pLVEI3SEdFNjB4NUFLdlVBTFRJRS1kcXY1dDlyYjdOTk1QcHNVc2k1S0ctSDhJODJBRWVKc3ZmZUdsY3ctUHV2azIxclg4T1czdklrNzQxMTFpWlpKOWhwNXNCM0sxTTJjVkZsZ1BWZFkzcmZlRFJ3WXpBdUZabXk1UVBKZUFkeGp4M25HclFYUW9kVFNQdVNsbUZMRVcxN25aQ3JYenFWN3YxSDhMUjFqY196aGJNdER2S3hVUU5XY3ZaOGVVUkdnS1hiOEZUTkphRWlOdWRIdktWTENYSG9aWlNQNHRSalRqaVd4ZHp1cE43czQweXR5QkJQNFlCNXRzNERFZWVYdzg1cGxCcXhTa9IBywJBVV95cUxOcGY3aVhtUkd3a2ZYN0ZNT092SXhOcVlUYnVmQjN3MzhBVFAtVXNMM1NjelMzOW51ZVhrZTRVWTVwYXpxM3oxZ2x6Wm5OSk9XNDVneUZUMGVlRk5qaHdEX2lJejZqSFhKZVlyNlRMVlllWUZFSVZERGt0NkNhNC11WG4wTnR0Wkhtem5OUkdKM3F6SEFJSEJhUWF3YWx3SHphbm9PVUJaaTUyMzNXYnpDeGRBbENiRk10WktoNnBEUlJWWXQ3SXA5N2dFRUdtTFBMd3V2SW1UUDVKU2xyRFV2cEtQcEkwRUUzQndmODQ0ZlRTTUN3QVBxNXBIdVpocEdud0ZHaFNpX3gwaW5IQ0JVM01zbjlOX1RUNU5rX2VWSUNUZHpTR3ZpSjBERDQ1Tzh6cTRIRkJaaVNaSGROek5oTWFNOWlhWEZaRmdN?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Trome.com](https://news.google.com/rss/articles/CBMitwJBVV95cUxPMDZ6ZDdyTGRFUlUxYUlONkUtTzFyN3hIaENaUlplTWw2RUxPX3pLVEI3SEdFNjB4NUFLdlVBTFRJRS1kcXY1dDlyYjdOTk1QcHNVc2k1S0ctSDhJODJBRWVKc3ZmZUdsY3ctUHV2azIxclg4T1czdklrNzQxMTFpWlpKOWhwNXNCM0sxTTJjVkZsZ1BWZFkzcmZlRFJ3WXpBdUZabXk1UVBKZUFkeGp4M25HclFYUW9kVFNQdVNsbUZMRVcxN25aQ3JYenFWN3YxSDhMUjFqY196aGJNdER2S3hVUU5XY3ZaOGVVUkdnS1hiOEZUTkphRWlOdWRIdktWTENYSG9aWlNQNHRSalRqaVd4ZHp1cE43czQweXR5QkJQNFlCNXRzNERFZWVYdzg1cGxCcXhTa9IBywJBVV95cUxOcGY3aVhtUkd3a2ZYN0ZNT092SXhOcVlUYnVmQjN3MzhBVFAtVXNMM1NjelMzOW51ZVhrZTRVWTVwYXpxM3oxZ2x6Wm5OSk9XNDVneUZUMGVlRk5qaHdEX2lJejZqSFhKZVlyNlRMVlllWUZFSVZERGt0NkNhNC11WG4wTnR0Wkhtem5OUkdKM3F6SEFJSEJhUWF3YWx3SHphbm9PVUJaaTUyMzNXYnpDeGRBbENiRk10WktoNnBEUlJWWXQ3SXA5N2dFRUdtTFBMd3V2SW1UUDVKU2xyRFV2cEtQcEkwRUUzQndmODQ0ZlRTTUN3QVBxNXBIdVpocEdud0ZHaFNpX3gwaW5IQ0JVM01zbjlOX1RUNU5rX2VWSUNUZHpTR3ZpSjBERDQ1Tzh6cTRIRkJaaVNaSGROek5oTWFNOWlhWEZaRmdN?oc=5)
+
+---
+
+### [Caso interactivo: acoramidis con una prótesis mecánica y acenocumarol, un ataque de gota y un hijo portador](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZE9VVGhqUWVGb1ZWbVRGR0ZoMHZHTVBYdjhtOXBieHl4TDZXaWlOTWdGVzZOTUszaldEWnpjdlluSkxSNXU0TlRqRGFYTU43cHhfQ2l5ZnlzRFRFVWtGcFh3ZGRvTEZ3V2V2cU54N1AwYkhtaHU5U1VpbEpnTFFzaHliOXA3MUFNb1dwOXRVU1JWdVl1OV84c3FGRFpmSFhxYllSaWlza0RDY1pIUHFhcWl2UmpFNFk2S1RSSUdES0U5Q3FfMzdEVHV0UzBKTGxYaXBtSjRQMA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZE9VVGhqUWVGb1ZWbVRGR0ZoMHZHTVBYdjhtOXBieHl4TDZXaWlOTWdGVzZOTUszaldEWnpjdlluSkxSNXU0TlRqRGFYTU43cHhfQ2l5ZnlzRFRFVWtGcFh3ZGRvTEZ3V2V2cU54N1AwYkhtaHU5U1VpbEpnTFFzaHliOXA3MUFNb1dwOXRVU1JWdVl1OV84c3FGRFpmSFhxYllSaWlza0RDY1pIUHFhcWl2UmpFNFk2S1RSSUdES0U5Q3FfMzdEVHV0UzBKTGxYaXBtSjRQMA?oc=5)
+
+---
+
+### [Cae venezolano que extorsionaba con Gota a Gota a comerciantes de La Merced](https://news.google.com/rss/articles/CBMingFBVV95cUxQSkFQSUp1a1pZY0NmQVZyRGJqdTJtYmpBTlk1SGMxLTBkOFRMSVdDU05tRHZXWTNDZlJaZkZMOG51SnR4Q2FyZGUtMklUWi1oTlI5QmRlOXZTZjdQdmZMcHNNQjRMLW11eXJYTVpVMVpfQ05GQjA0UEFkQUxrN0VNVEREWmFqN0l0NGxnSGZXMzRuVlhlT2hUTzNDTTJxZ9IBowFBVV95cUxQbklxLU90T1hOMnpNUFRWcnVmTUVTT0lsbjVUR3hxWEMwN3pEVFBzWW81RGJNaDVqakN6djlldEZldVhZelFqNFBqTGFBZUZHNnFISDFBdWs1cnBWUnN3MTN3SmVTenoydHE2YW9sVFlaOERqb0JmanJyU0J1SDNBV0NYWGM4dWNyYmsxTElhYWxMRFUtaFE2bmR2WG82cUpSbWNF?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Excélsior](https://news.google.com/rss/articles/CBMingFBVV95cUxQSkFQSUp1a1pZY0NmQVZyRGJqdTJtYmpBTlk1SGMxLTBkOFRMSVdDU05tRHZXWTNDZlJaZkZMOG51SnR4Q2FyZGUtMklUWi1oTlI5QmRlOXZTZjdQdmZMcHNNQjRMLW11eXJYTVpVMVpfQ05GQjA0UEFkQUxrN0VNVEREWmFqN0l0NGxnSGZXMzRuVlhlT2hUTzNDTTJxZ9IBowFBVV95cUxQbklxLU90T1hOMnpNUFRWcnVmTUVTT0lsbjVUR3hxWEMwN3pEVFBzWW81RGJNaDVqakN6djlldEZldVhZelFqNFBqTGFBZUZHNnFISDFBdWs1cnBWUnN3MTN3SmVTenoydHE2YW9sVFlaOERqb0JmanJyU0J1SDNBV0NYWGM4dWNyYmsxTElhYWxMRFUtaFE2bmR2WG82cUpSbWNF?oc=5)
+
+---
+
+### [El valor de la última gota: cuando lo que parece un hecho aislado revela problemas ocultos - Enfoque Digital TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFFBTEI2QkU3eW1Ea0hUS1Bhdkx6Ml9TOEQ3b1FmRmNZUTBudHNxMUlaaFVGSElvVk5sbDJDaW1ZT1pKb2hPamI4R2wyZ0ZzSXBtajJSQUU2R29KclZJN3lzTjJzVWp0dXZ3SVpzcE4wRDdSa1N3Y1FFNVd1bkM5Wjl0bjZSS1pjaHFhZ3Nha2loNUdOZlRLbk52Q3k5b2NBVExULXdESTFWNkE2RkYweWVqUkYxT3M?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Enfoque Digital TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFFBTEI2QkU3eW1Ea0hUS1Bhdkx6Ml9TOEQ3b1FmRmNZUTBudHNxMUlaaFVGSElvVk5sbDJDaW1ZT1pKb2hPamI4R2wyZ0ZzSXBtajJSQUU2R29KclZJN3lzTjJzVWp0dXZ3SVpzcE4wRDdSa1N3Y1FFNVd1bkM5Wjl0bjZSS1pjaHFhZ3Nha2loNUdOZlRLbk52Q3k5b2NBVExULXdESTFWNkE2RkYweWVqUkYxT3M?oc=5)
+
+---
 
 ### [La Junta y Cádiz.red impulsan el emprendimiento del alumnado de Primaria a través de 'La Gota Roja' - Europa Press](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFhlLTAyRXZ5SVVMcnc1eWRJY25yVlRCc2N0aDFUZHJaUHVkTHdxMjhDbmpxQXduWkxYeVVjaFRNTDZ2ckJqZFlLajZPa2dPZkxvNF9zNjZMZTVCUi1vQm9MQTBlMm5GVExMY09SWk52YkhycW55SXh6Um9kNFNzaTlCNzB1NFZialpqYVlrTGNUaXVVcThXRmtLWFJVUWVma0VQazlEUWdKTVpheWpSazNPamVRbllzWkFkWXJma3djZVF6Q01DOW1BcGtOdGFKakhvMzNBaUhSUTdGZVNR?oc=5)
 
@@ -92,16 +152,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZLZG
 <span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE03cGFPdXA4SXpqUDZNaVYzWmRwQVRpbWZpcHZyNWpMSF9tSXdWbFNJZGJXTmM1VlNhMHZwRFpxRF9xNmJVM3lWOXJ4dkdrUkZ4el9mRHl3aElqeUdMVUY4d0NfS0tmTm1nQ0x4Um9QeDV4LWlaZ3lBUHBNTQ?oc=5)
-
----
-
-### [El valor de la última gota: cuando lo que parece un hecho aislado revela problemas ocultos - Enfoque Digital TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFFBTEI2QkU3eW1Ea0hUS1Bhdkx6Ml9TOEQ3b1FmRmNZUTBudHNxMUlaaFVGSElvVk5sbDJDaW1ZT1pKb2hPamI4R2wyZ0ZzSXBtajJSQUU2R29KclZJN3lzTjJzVWp0dXZ3SVpzcE4wRDdSa1N3Y1FFNVd1bkM5Wjl0bjZSS1pjaHFhZ3Nha2loNUdOZlRLbk52Q3k5b2NBVExULXdESTFWNkE2RkYweWVqUkYxT3M?oc=5)
-
-2026-12-26 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [Enfoque Digital TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFFBTEI2QkU3eW1Ea0hUS1Bhdkx6Ml9TOEQ3b1FmRmNZUTBudHNxMUlaaFVGSElvVk5sbDJDaW1ZT1pKb2hPamI4R2wyZ0ZzSXBtajJSQUU2R29KclZJN3lzTjJzVWp0dXZ3SVpzcE4wRDdSa1N3Y1FFNVd1bkM5Wjl0bjZSS1pjaHFhZ3Nha2loNUdOZlRLbk52Q3k5b2NBVExULXdESTFWNkE2RkYweWVqUkYxT3M?oc=5)
 
 ---
 

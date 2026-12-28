@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre oncología (cancer)"
+title: "Noticias sobre cáncer (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre oncología (cancer). 50 noticias, 37 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer (cancer). 50 noticias, 37 medicamentos relacionados."
 permalink: /news/cancer/
 last_modified_at: 2026-12-28
 ---
 
-# Noticias sobre oncología (cancer)
+# Noticias sobre cáncer (cancer)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre oncología (cancer)?">
-<strong>oncología (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 37 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
+<strong>cáncer (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 37 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «oncología» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -66,6 +66,14 @@ Esta página reúne las últimas noticias de salud sobre «oncología» y enumer
 </div>
 
 ## Noticias relacionadas (50)
+
+### [La caída de la competitividad europea en la investigación del cáncer amenaza el acceso a los futuros fármacos - El Español](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhbmZsc2R0cDM5YjN5MUZnMEVxWjY4V0QxbVU1MXExZ1g1SVJjWnFNbnBsVzZsXzRXYm5aR0RXMlNMZkdMWUdlQ0VXdXBoUWJidjdhdl8waENoQVl3M0k0b1hERkVTUE56SGx6bHRVOUlXYk01cUxqZ3J5aXc2R09MLUIxZmFYRFA3UEZrVnhvdlNzemtnemU0dlpDRUZ6anhLd2RIYTNsRnFfdW85eDUwTGRzRkdlVGxmclBBNmRFTXdsaGFkSHpkbEtOUHNWdjZnZEVYUTJ5SmxKNWNmRGFWU2VRQ1ZNNVlJakVLaDZyeDhOMlRiZkF2MjHSAYICQVVfeXFMTjJ6S2hzNVJlZHpHUzdFWmhudFZNWTdLdjljaXY0dHo1WVd6SENtNXR0TzY1a3pQamwxN2poZ3ZaX2sxUGdBMjhmbG9ranNITXZYSUltaUI4Q2pENXA1OVIzWDRlbkEtMnJFRTRtZmI3b0ktV3RDQ1pITk1Ca0hJRm9SS3RLUHRSSEtGaFdqcHF0dmZpeFh4dVNtVTlzc1ozcFc2NkNXS3dlQXpDbnMxQlh4TURtT0JYV1c4Tm9YMlpBa1RtYWNmS3ptMEN1MmVJZ0ZhSll2TXlTRVJTSmQ5WWJOQVpTWDFLWlpyU1pPNi1zeU5SWEdRa21CZkt2RnB5OVRB?oc=5)
+
+2026-12-28
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhbmZsc2R0cDM5YjN5MUZnMEVxWjY4V0QxbVU1MXExZ1g1SVJjWnFNbnBsVzZsXzRXYm5aR0RXMlNMZkdMWUdlQ0VXdXBoUWJidjdhdl8waENoQVl3M0k0b1hERkVTUE56SGx6bHRVOUlXYk01cUxqZ3J5aXc2R09MLUIxZmFYRFA3UEZrVnhvdlNzemtnemU0dlpDRUZ6anhLd2RIYTNsRnFfdW85eDUwTGRzRkdlVGxmclBBNmRFTXdsaGFkSHpkbEtOUHNWdjZnZEVYUTJ5SmxKNWNmRGFWU2VRQ1ZNNVlJakVLaDZyeDhOMlRiZkF2MjHSAYICQVVfeXFMTjJ6S2hzNVJlZHpHUzdFWmhudFZNWTdLdjljaXY0dHo1WVd6SENtNXR0TzY1a3pQamwxN2poZ3ZaX2sxUGdBMjhmbG9ranNITXZYSUltaUI4Q2pENXA1OVIzWDRlbkEtMnJFRTRtZmI3b0ktV3RDQ1pITk1Ca0hJRm9SS3RLUHRSSEtGaFdqcHF0dmZpeFh4dVNtVTlzc1ozcFc2NkNXS3dlQXpDbnMxQlh4TURtT0JYV1c4Tm9YMlpBa1RtYWNmS3ptMEN1MmVJZ0ZhSll2TXlTRVJTSmQ5WWJOQVpTWDFLWlpyU1pPNi1zeU5SWEdRa21CZkt2RnB5OVRB?oc=5)
+
+---
 
 ### [TENDRÁ GUADALUPE EL PRIMER CENTRO REGIONAL DE ONCOLOGÍA DEL PAÍS - ECODiario. Zacatecas](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXl0UDRwQ1pxMW8tQmJWSXBidGhBdDJheUZadXVDYlk0TEJ2eXlEVmxqbThCQ1RpVHdQYnVCQzJNdmQ3azVZSFRXeGxnM3JHR1NzeXZPd1JQdlFzUkpFS2h1UjNzdk9NUXZ5VzVNY3JJNWNuR0NJYlRZOUwzQXdVTU9XcWNMRDBsX0hFUWdTVVdTYjlEcG85Mg?oc=5)
 
@@ -315,6 +323,14 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUW1ObGt5b
 
 ---
 
+### [En 2025, le diagnosticaron cáncer a un padre galés: cruzó solo el Atlántico y pasa la Navidad en casa - Radio Mitre](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaTVKOC1vU1NMMklZSWpMRExYRmhLS2pCazBjOWxXSF9VMlVUaXdqR1dVS09pUnViZks4NVk5dVJHUWhWUWRUdS1wd0EyR29LOXppdUxvQTlZX3ZsbjJsNmhpdXJiZ1JqZmw1dXlBZmh5V1hWbXNKV3VFeTFCRFZMRHVBT04yZXlELUNWeE56TWhVUjExdngzQkl2M2Z4WU9fb1FuUVBPdkcwQzE1Z3JYRFRGRTNGUW9lUWctdnZKOWdKQ0hPS0NhbUxqY1BrM3ZuYnJCQlRaaw?oc=5)
+
+2026-12-24
+
+Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaTVKOC1vU1NMMklZSWpMRExYRmhLS2pCazBjOWxXSF9VMlVUaXdqR1dVS09pUnViZks4NVk5dVJHUWhWUWRUdS1wd0EyR29LOXppdUxvQTlZX3ZsbjJsNmhpdXJiZ1JqZmw1dXlBZmh5V1hWbXNKV3VFeTFCRFZMRHVBT04yZXlELUNWeE56TWhVUjExdngzQkl2M2Z4WU9fb1FuUVBPdkcwQzE1Z3JYRFRGRTNGUW9lUWctdnZKOWdKQ0hPS0NhbUxqY1BrM3ZuYnJCQlRaaw?oc=5)
+
+---
+
 ### [Fumar no solo provoca cáncer de pulmón, también cambia cómo se desarrolla: descubren cómo altera el tabaco las mutaciones tumorales - La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDM0WXBvZWhLOTNsVGh6bGVIRTljMF9USkgzWjFYNF9IVU45QzFub3MwMFdxNHFsMFZ2ZHNmZ3VlVGVMbDlmTWdqNG5WVUN5STZINlU4SF80dTdIU1RETW4zdmN3RDh6RWJRblBiNFQ3aUNNajJyN001RXpDRUxXVU5jSWVnNktWUWU0TFE1V0FybnFpM3NzX0VKcVM4bHh5MUR0TUUwcU9MRkJaZVpfMExJaS1OdUZuSE1kaXAwdnBKbTFBNzRqV2RZbHQ3SmpFcFprN0NjQ0NndFJKWnZGdg?oc=5)
 
 2026-12-24
@@ -448,22 +464,6 @@ Fuente: [El Correo](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZWMwOWo
 2026-12-23
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmFFMkkyU0tWWS02bWtvMU9HUDN4SUpLVDJ3NjNhTC15YzkxWk41NHVKMGNzT2g3OF9jamRMWE55bk4xbC0zblJKeFN0ZldLYUFzOHcxOFB0RUVlaGJYX0lKV1hhUGtGeWtudGx0c1g5RnhHeTF3Yng4ZERiejQ1WQ?oc=5)
-
----
-
-### [Centro de Cáncer Emma Romero de Callejas inaugura tecnología de vanguardia para fortalecer la atención del Cáncer en Honduras](https://news.google.com/rss/articles/CBMiggJBVV95cUxNNy1GTXhLUzdONTVmUS12ZlliMFphMkJ4cjVFeTRkUndGRTI4cUtyV19fN2hZNVEzS0U3a29xbXFIcnI4enRCSW5DUFR2aTkxZ05JZDFtSWpJOHNRb05UR1drLXY0V19uZXlpNlBoeG4zNnVuMEYxWTBRRjJCaGROdXNzZlBrd25oTmV4VlhJak1HTUUyRkw2LW9DMWY0eEdlY2NrQXlGNk1xa09rM3EyQy11ZU50aF8zNEVpX3ZWS2RxeUluRWVtaU9zeWlGRDcyTks4cVNrR3I0aWJXbl9nLXUwX1FvdThERGJucTBmZ0syb0xXck51MXRaR1VhNFc5Vmc?oc=5)
-
-2026-12-23
-
-Fuente: [www.laprensa.hn](https://news.google.com/rss/articles/CBMiggJBVV95cUxNNy1GTXhLUzdONTVmUS12ZlliMFphMkJ4cjVFeTRkUndGRTI4cUtyV19fN2hZNVEzS0U3a29xbXFIcnI4enRCSW5DUFR2aTkxZ05JZDFtSWpJOHNRb05UR1drLXY0V19uZXlpNlBoeG4zNnVuMEYxWTBRRjJCaGROdXNzZlBrd25oTmV4VlhJak1HTUUyRkw2LW9DMWY0eEdlY2NrQXlGNk1xa09rM3EyQy11ZU50aF8zNEVpX3ZWS2RxeUluRWVtaU9zeWlGRDcyTks4cVNrR3I0aWJXbl9nLXUwX1FvdThERGJucTBmZ0syb0xXck51MXRaR1VhNFc5Vmc?oc=5)
-
----
-
-### [Un medicamento para los huesos podría ayudar al sistema inmunitario a combatir el cáncer de pulmón. - Comunidad Biológica](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGtyWURFWDI5SXZKc2liN3BwM3VnbjBFUUhjdUxPQk5FNlJrV0J2MkpHQmktNkFzZWZYRTh3QW5DZU5Yb1BPbVZhaUhoUFVUV25FTlhGTzQ0cmxqYUJpemZvWnl6RWpkY2pZQkZ5SldMTHBMVnpZTk82MW9SX0ZjUW5EWEo1Q1gx?oc=5)
-
-2026-12-23
-
-Fuente: [Comunidad Biológica](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGtyWURFWDI5SXZKc2liN3BwM3VnbjBFUUhjdUxPQk5FNlJrV0J2MkpHQmktNkFzZWZYRTh3QW5DZU5Yb1BPbVZhaUhoUFVUV25FTlhGTzQ0cmxqYUJpemZvWnl6RWpkY2pZQkZ5SldMTHBMVnpZTk82MW9SX0ZjUW5EWEo1Q1gx?oc=5)
 
 ---
 

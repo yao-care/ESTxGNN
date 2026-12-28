@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vinpocetina. 7 indicaciones predichas."
 permalink: /news/vinpocetina/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Vinpocetina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Vinpocetina?">
-<strong>Vinpocetina</strong> tiene actualmente <strong>5 noticias</strong> y 7 indicaciones predichas.
+<strong>Vinpocetina</strong> tiene actualmente <strong>6 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Vinpocetina con las 
 <p><a href="{{ '/drugs/vinpocetina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Descubren factores que puede alterar la estimación del riesgo de enfermedad coronaria - IM Farmacias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3ZnSEhISWtkQWdjeDZqZWdWYmd0a05VcUlTU3p1NDRXQ3hlQXZUdUswMm91aWhmVG91eEVzaEtMZ29Ja1o3RWpPdmMtaFR2a08tMGo2d0pqYmFDR2lNb3Y4ZHgtMUZpY3dWODFPT0M1VGdnNDBfeWpKX2hKZjRrcnNfQjhPU2JOQkFKY296cXIydGF0ZjBuOGxRUU5YTnFnR3MxNVo5TTRWeGZXY0JzQng5LUbSAa8BQVVfeXFMUEVUS0RoMHlycVhZZUtlYU9oZUVWM21FbmtUOTNKY2ZHUFBZWHhQZHF5dlppdmlJbm5mdElPc09vNU1NQ0lpR3hJTjR5T1dHaGhtTmxBMnoxVjhLSk1zdzRZS3pXcnhnU0Q2OE1EbTN5WTRrdDk4LWQ0VzhESXB3SDJ4SlFmc1VOcU1KSXd1QlVuUlZWNUtRenN4X0d6TVptbk5Yb3RWYU9lOUhzVzhEdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">enfermedad coronaria</span>
+
+<span class="news-basis">Relación: “enfermedad coronaria” → indicación predicha «Enfermedad de la arteria coronaria (coronary artery disease)» (L5)</span>
+
+Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3ZnSEhISWtkQWdjeDZqZWdWYmd0a05VcUlTU3p1NDRXQ3hlQXZUdUswMm91aWhmVG91eEVzaEtMZ29Ja1o3RWpPdmMtaFR2a08tMGo2d0pqYmFDR2lNb3Y4ZHgtMUZpY3dWODFPT0M1VGdnNDBfeWpKX2hKZjRrcnNfQjhPU2JOQkFKY296cXIydGF0ZjBuOGxRUU5YTnFnR3MxNVo5TTRWeGZXY0JzQng5LUbSAa8BQVVfeXFMUEVUS0RoMHlycVhZZUtlYU9oZUVWM21FbmtUOTNKY2ZHUFBZWHhQZHF5dlppdmlJbm5mdElPc09vNU1NQ0lpR3hJTjR5T1dHaGhtTmxBMnoxVjhLSk1zdzRZS3pXcnhnU0Q2OE1EbTN5WTRrdDk4LWQ0VzhESXB3SDJ4SlFmc1VOcU1KSXd1QlVuUlZWNUtRenN4X0d6TVptbk5Yb3RWYU9lOUhzVzhEdw?oc=5)
+
+---
 
 ### [Cómo ayuda el TAC coronario a detectar la enfermedad coronaria y prevenir el infarto](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0pFRDY0VFNXT2l0RXRicmdPVjlMUGJWNFlSeUZiTnhXRktUR0lpV1Jway1pVUtvVVV1T1R5UG9HTG16ZDd3MGtrOHQ1UHNub1A4RmRKZmFVdXptNGxkV1Byc2Z4UzE2TVZYejZjMC05QnRiYlI0UU1YYjZmeXZGM2VDMndxekF1VXo2MkFjaEpMclRjOXNoOTUta2JZYUdqRGtmMG9JdGxPd29QOHc?oc=5)
 

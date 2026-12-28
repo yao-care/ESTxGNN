@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad coronaria (coronary artery disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad coronaria (coronary artery disease). 4 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad coronaria (coronary artery disease). 5 noticias, 4 medicamentos relacionados."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre enfermedad coronaria (coronary artery disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad coronaria (coronary artery disease)?">
-<strong>enfermedad coronaria (coronary artery disease)</strong> tiene actualmente <strong>4 noticias</strong> y 4 medicamentos relacionados.
+<strong>enfermedad coronaria (coronary artery disease)</strong> tiene actualmente <strong>5 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad coronaria�
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Descubren factores que puede alterar la estimación del riesgo de enfermedad coronaria - IM Farmacias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3ZnSEhISWtkQWdjeDZqZWdWYmd0a05VcUlTU3p1NDRXQ3hlQXZUdUswMm91aWhmVG91eEVzaEtMZ29Ja1o3RWpPdmMtaFR2a08tMGo2d0pqYmFDR2lNb3Y4ZHgtMUZpY3dWODFPT0M1VGdnNDBfeWpKX2hKZjRrcnNfQjhPU2JOQkFKY296cXIydGF0ZjBuOGxRUU5YTnFnR3MxNVo5TTRWeGZXY0JzQng5LUbSAa8BQVVfeXFMUEVUS0RoMHlycVhZZUtlYU9oZUVWM21FbmtUOTNKY2ZHUFBZWHhQZHF5dlppdmlJbm5mdElPc09vNU1NQ0lpR3hJTjR5T1dHaGhtTmxBMnoxVjhLSk1zdzRZS3pXcnhnU0Q2OE1EbTN5WTRrdDk4LWQ0VzhESXB3SDJ4SlFmc1VOcU1KSXd1QlVuUlZWNUtRenN4X0d6TVptbk5Yb3RWYU9lOUhzVzhEdw?oc=5)
+
+2026-12-23
+
+Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3ZnSEhISWtkQWdjeDZqZWdWYmd0a05VcUlTU3p1NDRXQ3hlQXZUdUswMm91aWhmVG91eEVzaEtMZ29Ja1o3RWpPdmMtaFR2a08tMGo2d0pqYmFDR2lNb3Y4ZHgtMUZpY3dWODFPT0M1VGdnNDBfeWpKX2hKZjRrcnNfQjhPU2JOQkFKY296cXIydGF0ZjBuOGxRUU5YTnFnR3MxNVo5TTRWeGZXY0JzQng5LUbSAa8BQVVfeXFMUEVUS0RoMHlycVhZZUtlYU9oZUVWM21FbmtUOTNKY2ZHUFBZWHhQZHF5dlppdmlJbm5mdElPc09vNU1NQ0lpR3hJTjR5T1dHaGhtTmxBMnoxVjhLSk1zdzRZS3pXcnhnU0Q2OE1EbTN5WTRrdDk4LWQ0VzhESXB3SDJ4SlFmc1VOcU1KSXd1QlVuUlZWNUtRenN4X0d6TVptbk5Yb3RWYU9lOUhzVzhEdw?oc=5)
+
+---
 
 ### [Cómo ayuda el TAC coronario a detectar la enfermedad coronaria y prevenir el infarto](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0pFRDY0VFNXT2l0RXRicmdPVjlMUGJWNFlSeUZiTnhXRktUR0lpV1Jway1pVUtvVVV1T1R5UG9HTG16ZDd3MGtrOHQ1UHNub1A4RmRKZmFVdXptNGxkV1Byc2Z4UzE2TVZYejZjMC05QnRiYlI0UU1YYjZmeXZGM2VDMndxekF1VXo2MkFjaEpMclRjOXNoOTUta2JZYUdqRGtmMG9JdGxPd29QOHc?oc=5)
 

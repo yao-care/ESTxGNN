@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre alzheimer (alzheimer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre alzheimer (alzheimer disease). 30 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre alzheimer (alzheimer disease). 32 noticias, 1 medicamentos relacionados."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre alzheimer (alzheimer disease)?">
-<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>30 noticias</strong> y 1 medicamentos relacionados.
+<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>32 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,25 @@ Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (32)
+
+### [La cartógrafa de las proteínas que quiere anticiparse al Alzheimer - Diari ARA](https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2ZXYkFNTXNjeXE4amdmbFFGYWcyaTgxUXRaNGRLUklaLVpKZDFOaTBKd09YMzhiSVZZVFBEREpKaHdrWm1fRGczZTJzU0xpOXFPMUktZFZNSWw0MVpfaU1RSmRLcV9xbm1yRFd2Wk5Pb3M4WGktb004ZHdkdlgxS1VYQ3BRX2daWkpmOE9XOHVOcHEwSWYtaWtrWHR1WVVlRnF4Mm53RDl2MXhQNlRtcTRnbWUydw?oc=5)
+
+2026-12-28
+
+Fuente: [Diari ARA](https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2ZXYkFNTXNjeXE4amdmbFFGYWcyaTgxUXRaNGRLUklaLVpKZDFOaTBKd09YMzhiSVZZVFBEREpKaHdrWm1fRGczZTJzU0xpOXFPMUktZFZNSWw0MVpfaU1RSmRLcV9xbm1yRFd2Wk5Pb3M4WGktb004ZHdkdlgxS1VYQ3BRX2daWkpmOE9XOHVOcHEwSWYtaWtrWHR1WVVlRnF4Mm53RDl2MXhQNlRtcTRnbWUydw?oc=5)
+
+---
+
+### [En medio de tensiones con EU, Cuba aprueba medicamento para tratar el Alzheimer leve o moderado
+
+https://mile.io/4usq4qn](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQemVWempuUlA4THdwRURTbC0yYjc2SElPOFJGYmxzWk40TkJVblBhQ3JNb0pZeU51ZXhWZFhLSVdOY0hLQnZXZ2drRWtLMGdyT2lsamZpb1pyWXp2WDdzX1RMLWJIcW5PelFpUXp1SzVieExDc2VWZWcxZWY3Y1Y2eDRfc1loT2RxanJfVC16TFNUN0hQZmRBa1BNRUN5cTZGZ0E1al9zRlRHbmZCcUFVVWJSbEV3QXRMRFlsWU16aF8tR1JLVy1qaFAwS1ZmWlBTWkRORnAwTXE0TV9M?oc=5)
+
+2026-12-28
+
+Fuente: [Facebook](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQemVWempuUlA4THdwRURTbC0yYjc2SElPOFJGYmxzWk40TkJVblBhQ3JNb0pZeU51ZXhWZFhLSVdOY0hLQnZXZ2drRWtLMGdyT2lsamZpb1pyWXp2WDdzX1RMLWJIcW5PelFpUXp1SzVieExDc2VWZWcxZWY3Y1Y2eDRfc1loT2RxanJfVC16TFNUN0hQZmRBa1BNRUN5cTZGZ0E1al9zRlRHbmZCcUFVVWJSbEV3QXRMRFlsWU16aF8tR1JLVy1qaFAwS1ZmWlBTWkRORnAwTXE0TV9M?oc=5)
+
+---
 
 ### [Medicamento cubano obtiene registro sanitario definitivo para tratar el Alzheimer - El Comercio](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXlHVTl5bmdRbEpVT1FaTkZJNTBka2RCWFhuRkUzcE5WWnJRNmYwZ1pzWWotWVp4dmdLUGVTcHN1OFhzT3F2RjFNTTRFc1lFU3F0QlU0NHZzZnNXX0o2RVF6S0dRcV8yVW9fekItNnZxOUFxcklKN0s5VjlsZks4a2FKdjNhZVpN?oc=5)
 
