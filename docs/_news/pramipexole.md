@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pramipexole. 10 indicaciones predichas."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Pramipexole
@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Pramipexole con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Millones para ayudas: se desconoce la proporción destinada al TDAH en Access to Work](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcmZ5U1E0dmhEQjcyQXp0cWZVNmM0NHRuSFNQeVBaZUlTMlpXZmpEUXZjWGlZc1Q2TWxGdXNjSTdSaFo1d2hwSmlKWE1raE1nNFhoLUhzOVNIVkVYNFhJVWhrUFVFNnJZaFRjbkQ1ZkFlQUJTYTlTQ0ZfMVpTcWNURUN0MjVYbTY1NzFiWVNrdzVsMFlTX0M2LWlDNWhFWmlr?oc=5)
+
+2026-12-28 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L4)</span>
+
+Fuente: [Periskopi](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcmZ5U1E0dmhEQjcyQXp0cWZVNmM0NHRuSFNQeVBaZUlTMlpXZmpEUXZjWGlZc1Q2TWxGdXNjSTdSaFo1d2hwSmlKWE1raE1nNFhoLUhzOVNIVkVYNFhJVWhrUFVFNnJZaFRjbkQ1ZkFlQUJTYTlTQ0ZfMVpTcWNURUN0MjVYbTY1NzFiWVNrdzVsMFlTX0M2LWlDNWhFWmlr?oc=5)
+
+---
+
+### [Ángel Carracedo, genetista gallego, sobre los niños con TDAH: "Bien llevada, bien tratada, bien enfocada, puede ser una ventaja" - El Español](https://news.google.com/rss/articles/CBMigAJBVV95cUxQVFVqQ2lUUzBTQUo1c3kwT2hHUGJNZWp5cmlTRlQ4OEJEbjVaRWNFTjdlMFNyUkM3VGNkVG5wVnpKdmRjekpfRkNiNkVMNUNWczhiWXhkOGVJM05yNVZBYU5mdGtKME1QeUdKd1J0NlNDOHp3T3JJUkxDaGIza3VzbFk3Qy1seVp6b3pTbzdwRV9ZNU9nWEhEbnc1TFVKWlVYcVlMQ0ttZUk0VlVhMldpQnRmazZWTUFLb1JlYVJkSlcyZ0M1X3R5bl8xUVhTRXN2ZGxHYjB3Nzl4ZTRIZlEzdkpNOFFSQjE3Y0F1X21pYUZVRTczM1hpSXUtSmxoTENv0gGGAkFVX3lxTE5hZWY4UGZiLWxvSUZSYWFZeFlTQWdpS1Q4aF84T3lkWVhSdS1CWVd2WlU4Y21lV3lPUi10VUdCYTExV1U2S0VrZ2YtM0VVZEYxczFEUFd5bHVDUHJJTy1mRWk5b25pbUxvM24zSV94S0ZkMzA3SzNwNTRNbzNPVUdndG1STlVldFVmalFoZ3dSMkI4R1Jlbm03WE1jbW1SMS1DXzBraktZZy1XekFMYVc3cHkwTnNRUEZZY3FuV2NfTXBadlA5Mjh3N2pqVERmT0t3dGYtbjRPME0wc2RaNG1VWjVJcXpwWC0tcVhsMk5xZndha3dzYUdwbTNLYlhGaWptc1FOYUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L4)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMigAJBVV95cUxQVFVqQ2lUUzBTQUo1c3kwT2hHUGJNZWp5cmlTRlQ4OEJEbjVaRWNFTjdlMFNyUkM3VGNkVG5wVnpKdmRjekpfRkNiNkVMNUNWczhiWXhkOGVJM05yNVZBYU5mdGtKME1QeUdKd1J0NlNDOHp3T3JJUkxDaGIza3VzbFk3Qy1seVp6b3pTbzdwRV9ZNU9nWEhEbnc1TFVKWlVYcVlMQ0ttZUk0VlVhMldpQnRmazZWTUFLb1JlYVJkSlcyZ0M1X3R5bl8xUVhTRXN2ZGxHYjB3Nzl4ZTRIZlEzdkpNOFFSQjE3Y0F1X21pYUZVRTczM1hpSXUtSmxoTENv0gGGAkFVX3lxTE5hZWY4UGZiLWxvSUZSYWFZeFlTQWdpS1Q4aF84T3lkWVhSdS1CWVd2WlU4Y21lV3lPUi10VUdCYTExV1U2S0VrZ2YtM0VVZEYxczFEUFd5bHVDUHJJTy1mRWk5b25pbUxvM24zSV94S0ZkMzA3SzNwNTRNbzNPVUdndG1STlVldFVmalFoZ3dSMkI4R1Jlbm03WE1jbW1SMS1DXzBraktZZy1XekFMYVc3cHkwTnNRUEZZY3FuV2NfTXBadlA5Mjh3N2pqVERmT0t3dGYtbjRPME0wc2RaNG1VWjVJcXpwWC0tcVhsMk5xZndha3dzYUdwbTNLYlhGaWptc1FOYUE?oc=5)
+
+---
 
 ### [Ordenan a colegio privado matricular a adolescente con TDAH](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVRwLVltNTN0NkoxQlhUYzc1dWp0Y1duX1ZQVWo3ZWwwLUJ6WEgtNUhQcXV3LWltRGswMnNkaUg2ZWhhUWNrLTBKSk5xOWZfeUNCYzZUUnpJcUpIc2RMYnZuSlZfd2l1bV9VbWdESDV6dkU0RHc5ZTZTcjRWaVItakhjdjNzcTJKckd5WmlOcnE?oc=5)
 
@@ -521,26 +541,6 @@ Fuente: [www.adn40.mx](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFZC
 <span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
 
 Fuente: [El Aragueño](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGxZMlJTZVlMTXItaVZoa3hnRmd5eW41NDZ3SG54cjRCRWpvV2hCSjBFUEI5SUZ1TkQxUFF0Rm5kcWEtVm5qZTMyVTRHY3pkREFLMVRMejZPVGtuWmJnOGh3U1VJdkxtcUFydHpQUlctaW00WUpJSFNJNUVCSlRlSElxbHl6aFVvWDJSY3RDczNld0V5VHVReWVNbzFzOW9BQ1lZUXczdVVlRUJpcXpjZjgxczRYdVBaVWhZY0hEOFFIMEhKQlBpSTFB?oc=5)
-
----
-
-### [Herencia neandertal: un gen que reduciría un 10 % el riesgo de sufrir esquizofrenia - Andalucía Información](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQnFHMmZjeHlNTVdtNTdNNV9MZEg5cHhtOFB6Nzl5WnlsMkwtRlNKaUFJNFg1ZEdvLUJmcWU2RV9UajVqeFhJU3RhanBiZDJPZVZKT01KMVNYaUdTZUJacl9NYjloN1EyV2FydFdLLXNBTmRvbmZjakY4dXBseE5BT3E1MVFZLXc1UlJLa0N5X3M1NTljUHUwbDVSNE5XMFJRQS1NS1FzT1UtZDk5aEtNR3NxUk9ud3pnUTVoUEhmTzJWOE51UVZ6WHlTcG9GUURncjBXVTRRYlbSAd4BQVVfeXFMTU5XMEZfTWVlUWxfNmhCQnJ3cWRSV0RxeEpxTDNOaFdVMEFHS1paRXBwNFFwN2ZwT05tT3NiX1Z2SkdkQWxFaE8wVEtCVFl6UXJMSDNmR1QyRmxPeFV4TXp1Mm9Oc2ZnQWlMdzczaE9UdV9LYTEzV2pGQXNpdUgzaWFteUh1MlcwaEtaOW81RUFPb0t0OWYzdVJMWWRXbktnV2NGWDFUaFNQLUJqTElpX3kxZUVPSHNJR0daQ0RaMDRqSm1uSmJfYlBKbXZ0bTgtUkk4T2FlelN6VUFXLWF3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Andalucía Información](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQnFHMmZjeHlNTVdtNTdNNV9MZEg5cHhtOFB6Nzl5WnlsMkwtRlNKaUFJNFg1ZEdvLUJmcWU2RV9UajVqeFhJU3RhanBiZDJPZVZKT01KMVNYaUdTZUJacl9NYjloN1EyV2FydFdLLXNBTmRvbmZjakY4dXBseE5BT3E1MVFZLXc1UlJLa0N5X3M1NTljUHUwbDVSNE5XMFJRQS1NS1FzT1UtZDk5aEtNR3NxUk9ud3pnUTVoUEhmTzJWOE51UVZ6WHlTcG9GUURncjBXVTRRYlbSAd4BQVVfeXFMTU5XMEZfTWVlUWxfNmhCQnJ3cWRSV0RxeEpxTDNOaFdVMEFHS1paRXBwNFFwN2ZwT05tT3NiX1Z2SkdkQWxFaE8wVEtCVFl6UXJMSDNmR1QyRmxPeFV4TXp1Mm9Oc2ZnQWlMdzczaE9UdV9LYTEzV2pGQXNpdUgzaWFteUh1MlcwaEtaOW81RUFPb0t0OWYzdVJMWWRXbktnV2NGWDFUaFNQLUJqTElpX3kxZUVPSHNJR0daQ0RaMDRqSm1uSmJfYlBKbXZ0bTgtUkk4T2FlelN6VUFXLWF3?oc=5)
-
----
-
-### [Genes y entorno en la esquizofrenia - Noticias de la Ciencia y la Tecnología](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHR3VGxXaGxUYVpsM3dvWi13enVZbkduaGU2OWZfRlpvVVdlTzRqc2NzbUg2dXN2X3owWUpnLXdUTy1lUEdYa2hMMWFvUURDb3pvYWJDSEFUNzJPUXVNOXV0dERGLTdJQkk1dGNLTVhVTUVMX1o5c29zRENlSHBpUExVWQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Noticias de la Ciencia y la Tecnología](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHR3VGxXaGxUYVpsM3dvWi13enVZbkduaGU2OWZfRlpvVVdlTzRqc2NzbUg2dXN2X3owWUpnLXdUTy1lUEdYa2hMMWFvUURDb3pvYWJDSEFUNzJPUXVNOXV0dERGLTdJQkk1dGNLTVhVTUVMX1o5c29zRENlSHBpUExVWQ?oc=5)
 
 ---
 

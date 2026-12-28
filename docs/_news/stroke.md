@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre accidente cerebrovascular (stroke)"
+title: "Noticias sobre ictus (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre accidente cerebrovascular (stroke). 50 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre ictus (stroke). 50 noticias, 3 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# Noticias sobre accidente cerebrovascular (stroke)
+# Noticias sobre ictus (stroke)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre accidente cerebrovascular (stroke)?">
-<strong>accidente cerebrovascular (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
+<strong>ictus (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «accidente cerebrovascular» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -33,6 +33,22 @@ Esta página reúne las últimas noticias de salud sobre «accidente cerebrovasc
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Cómo reconocer un ictus: el sencillo acrónimo que recuerda sus síntomas - El Debate](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2M2alNTVU5uUHliTHFjQXpDd0RuVXgxY3FoVEZSUmZ6QkNXbXNTNUJQVVdTVnB1VjNyR1RESDhqVkJDd0lOTXhXUk5wQ05aV2RkbHVYZjlPZ2R5OXBnLS1oNG00ZWh4YVZpWXZ1RFVYRkRkMXpiWTgwalhjWGVoZE9ROTZTRGtIczd6M0IzLVFhSklfVjh0TlFvVFUtd1lESXBwaXBYRDJJOHRUR0dhODRYQmZneW5iQ2RaVlk2X3dibEJ50gHKAUFVX3lxTE5zdWlmQ0dvX2tQSG1tTDhBSi1tTTdYWC1xQ19fSVU4T2VvdkptLWRVcDFQeGZGcFpIOGdwY1NzVFBlYy1fX1Q3U2pET0l0MU91a01WWDdQTWZ5RE5jbnhpSldVak9wTnd5MzItdmtDeGVxUXRRREx1eXZWcmxJRjZnWXNvcm12Nkx5VWNMQzRRVDB4Q3dQYjRnSll2QjdJcnYtcFJGYXVGQU1JOXc3ZXFTRTMwYkFVcVUyMVRHZjFqemE3aHExWmlhY0E?oc=5)
+
+2026-12-28
+
+Fuente: [El Debate](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2M2alNTVU5uUHliTHFjQXpDd0RuVXgxY3FoVEZSUmZ6QkNXbXNTNUJQVVdTVnB1VjNyR1RESDhqVkJDd0lOTXhXUk5wQ05aV2RkbHVYZjlPZ2R5OXBnLS1oNG00ZWh4YVZpWXZ1RFVYRkRkMXpiWTgwalhjWGVoZE9ROTZTRGtIczd6M0IzLVFhSklfVjh0TlFvVFUtd1lESXBwaXBYRDJJOHRUR0dhODRYQmZneW5iQ2RaVlk2X3dibEJ50gHKAUFVX3lxTE5zdWlmQ0dvX2tQSG1tTDhBSi1tTTdYWC1xQ19fSVU4T2VvdkptLWRVcDFQeGZGcFpIOGdwY1NzVFBlYy1fX1Q3U2pET0l0MU91a01WWDdQTWZ5RE5jbnhpSldVak9wTnd5MzItdmtDeGVxUXRRREx1eXZWcmxJRjZnWXNvcm12Nkx5VWNMQzRRVDB4Q3dQYjRnSll2QjdJcnYtcFJGYXVGQU1JOXc3ZXFTRTMwYkFVcVUyMVRHZjFqemE3aHExWmlhY0E?oc=5)
+
+---
+
+### [Aumento de los casos de ictus durante los periodos de frío intenso.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkw5Rkh1UkdNNXkxZHZkR2h4SUd0TE1KR1Rqc24wZHRkbHZQNTMxV0U5di1nek1PcTdka3ctWGpBdUpRaHlSSmpwd0lFeVU0X1FOZGxFb09yRGNWbFYzZURqSUllOTlaTHgyZWltMWs3dUp4anNvSGw1SW5Ca0owWFJVTQ?oc=5)
+
+2026-12-28
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkw5Rkh1UkdNNXkxZHZkR2h4SUd0TE1KR1Rqc24wZHRkbHZQNTMxV0U5di1nek1PcTdka3ctWGpBdUpRaHlSSmpwd0lFeVU0X1FOZGxFb09yRGNWbFYzZURqSUllOTlaTHgyZWltMWs3dUp4anNvSGw1SW5Ca0owWFJVTQ?oc=5)
+
+---
 
 ### [Métodos innovadores para la rehabilitación de pacientes con accidente cerebrovascular.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdVhHb1plMXVDZmRib3JiUWdBQkNuSVdVN2JEaUNNSXZmMFNScTRpN2xrXzZFQThYQUt2U1FUTVhyN1IxSkNIdHJsOWI2eklnTTZpdm9tYmpXRlI1MFY5azRwWFFfTVRxbjNVYzFzRXRjaTF0T294VjNnNmFXVFZudWdhWXJjYmhJbDVJVGVn?oc=5)
 
@@ -415,22 +431,6 @@ Fuente: [Fanáticos del Hardware](https://news.google.com/rss/articles/CBMitAFBV
 2026-12-11
 
 Fuente: [Onda Capital](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxV1JGeGhiOTk3QjVPTm9fUXhDRUtjcml6Nm1JMFp3MGw4SzQzam1BTjdGUmJNR2RBT1JpWnZOWHZCYkNiNTdFZ0VlNEVlLVpi?oc=5)
-
----
-
-### [La hipertensión durante el embarazo duplica el riesgo de infarto e ictus en el futuro](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeTg3VVhhNXpUVTl2SkhYY09UeG9DMHU3d1J6UU85WTlsMGlienN0MGQ2RWZ4VmNlRko3c3IyYk5fVGd6UXREYV9GaDBqOENzNHFiYnlFVTJsTkNIbmtOV1BTMGo5eEpFN0x6MFdPa2tYUUl6cmJvTGVoTlFrajRWMVN6MG15UTVQRkFGS29nbWM3QmwtVTAydDA5ZkMwcTdsU0pLTG4xVTVNS05veWlrSm00NjV6VEhWVmFDTjA1WU5kdHJlQkxYQmNZdE12MW9mbDZPUHAwNDJqR1pfQmZCMzUyMWtiOUHSAecBQVVfeXFMTVhPVXlJNGdocnJlUUVZQk15Xzg3MzlZZlFaWUZrSy0xaVBTY2I3Yk5rVVhNVWZoc3JROXJPVVJod2ZBdFpCZ2ROdDNaNTBCbmVjdHZicUJmTk44MDZNM3FSdlBCV285amlUcnNXbWhGQjg2VnBTbDlqU1Z6TTlBbGwwdFRTVF9QVDUyQVUtLWZRdXlkMGFGRWdXZW14elU3Q3BUTGo5NWplY0hDbHRFajI0ckdldEFCbXd3OGk1NDNkSzluNldlSExJMTR6bmdaaFhqYk80N2xueG1ENWR6UVlzQy1RM1Rr?oc=5)
-
-2026-12-11
-
-Fuente: [Atresmedia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeTg3VVhhNXpUVTl2SkhYY09UeG9DMHU3d1J6UU85WTlsMGlienN0MGQ2RWZ4VmNlRko3c3IyYk5fVGd6UXREYV9GaDBqOENzNHFiYnlFVTJsTkNIbmtOV1BTMGo5eEpFN0x6MFdPa2tYUUl6cmJvTGVoTlFrajRWMVN6MG15UTVQRkFGS29nbWM3QmwtVTAydDA5ZkMwcTdsU0pLTG4xVTVNS05veWlrSm00NjV6VEhWVmFDTjA1WU5kdHJlQkxYQmNZdE12MW9mbDZPUHAwNDJqR1pfQmZCMzUyMWtiOUHSAecBQVVfeXFMTVhPVXlJNGdocnJlUUVZQk15Xzg3MzlZZlFaWUZrSy0xaVBTY2I3Yk5rVVhNVWZoc3JROXJPVVJod2ZBdFpCZ2ROdDNaNTBCbmVjdHZicUJmTk44MDZNM3FSdlBCV285amlUcnNXbWhGQjg2VnBTbDlqU1Z6TTlBbGwwdFRTVF9QVDUyQVUtLWZRdXlkMGFGRWdXZW14elU3Q3BUTGo5NWplY0hDbHRFajI0ckdldEFCbXd3OGk1NDNkSzluNldlSExJMTR6bmdaaFhqYk80N2xueG1ENWR6UVlzQy1RM1Rr?oc=5)
-
----
-
-### [Pepe Mel despierta de la sedación y da un paso importante en su recuperación tras sufrir un ictus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdUozODlEVFQzNzNiajB6c1NaelZGT0ZrUUJGWUJXMkFjc1c3MkQwTjZNWXZCVmVQZkxxcFlITklja2Rxa1Roc2pVOFllcGYwSVlyaXMteHFpcXd1aGdiX2Y2alpNQ19ZZndHd3l3Rjl6LVY0ZmxHM3dEajkxUkdfX3h2dVRwcDFFSGJMNFdPTjVROE9wQlA3UndvNzd5ZXFyUHdZc1h4YkE0ZktUZzlESEVJLWlMMXRCeWtuSlhoM1ZBQk5uUF9TZjBTMkNLal8zMmlueA?oc=5)
-
-2026-12-11
-
-Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdUozODlEVFQzNzNiajB6c1NaelZGT0ZrUUJGWUJXMkFjc1c3MkQwTjZNWXZCVmVQZkxxcFlITklja2Rxa1Roc2pVOFllcGYwSVlyaXMteHFpcXd1aGdiX2Y2alpNQ19ZZndHd3l3Rjl6LVY0ZmxHM3dEajkxUkdfX3h2dVRwcDFFSGJMNFdPTjVROE9wQlA3UndvNzd5ZXFyUHdZc1h4YkE0ZktUZzlESEVJLWlMMXRCeWtuSlhoM1ZBQk5uUF9TZjBTMkNLal8zMmlueA?oc=5)
 
 ---
 

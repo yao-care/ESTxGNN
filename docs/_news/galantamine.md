@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>32 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>33 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (33)
 
 ### [La cartógrafa de las proteínas que quiere anticiparse al Alzheimer - Diari ARA](https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2ZXYkFNTXNjeXE4amdmbFFGYWcyaTgxUXRaNGRLUklaLVpKZDFOaTBKd09YMzhiSVZZVFBEREpKaHdrWm1fRGczZTJzU0xpOXFPMUktZFZNSWw0MVpfaU1RSmRLcV9xbm1yRFd2Wk5Pb3M4WGktb004ZHdkdlgxS1VYQ3BRX2daWkpmOE9XOHVOcHEwSWYtaWtrWHR1WVVlRnF4Mm53RDl2MXhQNlRtcTRnbWUydw?oc=5)
 
@@ -192,6 +192,16 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1AFBVV95cUx
 <span class="news-basis">Relación: “alzheimer” → indicación original</span>
 
 Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcklMaEVCWlhvbldwUWpkVWVpLVkwQV9rZGYxVjRFcnN3V1VEY3BlMGR2LW1OOXBJdXNVY0N6Zmp2ZXRpMGVEY1ptU0liLWJmMjRsRzd5a0RYdE5nbTBoQlZkMG5hMWZhRFRkbTRWandpNkI1QmxSN18tN0NqRG9qc0FBMElzWXVmQzhJNmRieWRTS2RyWGZqU0pBM21hTFVZMkhRM1E1ZWhDWVhCRDg0?oc=5)
+
+---
+
+### [Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer - SWI swissinfo.ch](https://news.google.com/rss/articles/CBMiugFBVV95cUxON0I5UG1FYzBGYVFUTG9GaDBxUjZzcElJRXBaZy1hbXNFSkFyYjd2ZEIyM0NyNV9rM2tOT2ttZm9Sd0xrU3BUc1M5VjZ4ZHRKOFVyN29feHY0UXlOVk9IYXVsa01LbFRGN3ZCbEZ2SlZCMnBRV2JkbWI0R3Mza3VoMUJYVDNVOUhQR08wMVA1S3RKcmdNZm8xQm1CdnJuM0RBQU5CUVd3NndoOE14emlYaFNKWi1odTFva3c?oc=5)
+
+2026-12-26 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [SWI swissinfo.ch](https://news.google.com/rss/articles/CBMiugFBVV95cUxON0I5UG1FYzBGYVFUTG9GaDBxUjZzcElJRXBaZy1hbXNFSkFyYjd2ZEIyM0NyNV9rM2tOT2ttZm9Sd0xrU3BUc1M5VjZ4ZHRKOFVyN29feHY0UXlOVk9IYXVsa01LbFRGN3ZCbEZ2SlZCMnBRV2JkbWI0R3Mza3VoMUJYVDNVOUhQR08wMVA1S3RKcmdNZm8xQm1CdnJuM0RBQU5CUVd3NndoOE14emlYaFNKWi1odTFva3c?oc=5)
 
 ---
 
