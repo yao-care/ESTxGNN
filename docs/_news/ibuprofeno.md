@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ibuprofeno?">
-<strong>Ibuprofeno</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
+<strong>Ibuprofeno</strong> tiene actualmente <strong>3 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Ibuprofeno con las �
 <p><a href="{{ '/drugs/ibuprofeno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [La pregunta clave en estos días de virus y resfriados: ¿ibuprofeno o paracetamol? - 20 Minutos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWlVrTXJwdHJTaTYzYV9DYU16R0Vnalczd3c3WWdtWE5jdEFfNUVFbTdOeW1BYW9tVnpJZUdUR0x2RUJzaTdDckhTc0c4bFhGYnE1RXktMUxfX2NJbHpsdGM4UE5RZ0pET2NPTWItOFdmQnRaWnJRLXluUkhjVWhYOU9IQmItYTVxcWVWcm9VRmhSdXJ5UlRtU2JkZm95R1dxM2x3MVB2TmR0a1pzY283eE5nWWhjaWs0TWZtdy1xaHlReElCQ1NBQm1VX0Y1RFYyc3c?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Ibuprofeno</span>
+
+<span class="news-basis">Relación: “ibuprofeno” → la noticia menciona este medicamento</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWlVrTXJwdHJTaTYzYV9DYU16R0Vnalczd3c3WWdtWE5jdEFfNUVFbTdOeW1BYW9tVnpJZUdUR0x2RUJzaTdDckhTc0c4bFhGYnE1RXktMUxfX2NJbHpsdGM4UE5RZ0pET2NPTWItOFdmQnRaWnJRLXluUkhjVWhYOU9IQmItYTVxcWVWcm9VRmhSdXJ5UlRtU2JkZm95R1dxM2x3MVB2TmR0a1pzY283eE5nWWhjaWs0TWZtdy1xaHlReElCQ1NBQm1VX0Y1RFYyc3c?oc=5)
+
+---
 
 ### [¡Cuidado con automedicarse si tienes dengue! El ibuprofeno y naproxeno pueden causar hemorragias - Perú Informa](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmIwSW45RUN1OTR3RlR1NFItTE9iQy05NXotR3JpOUpEclk2VWQ1aEJSdkxlUVNmOEs3cjZ0dS1VT0FjdWw3amNVZV9ES05vaDlaU1JDeE01cld6TVBtSnBDX1JuLUxZOGp1V3FFS2VOOFhYWUhpd2V2YjNtbGlSU0ZmSFlJWUFHZER5RnNKZzNHWmJlbWhwV0l6amk0V0VXcllZY0JqdTNiUEVycEVqdUl6MFpzaU9HaGlhT3ktbUM?oc=5)
 

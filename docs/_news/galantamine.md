@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>33 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>35 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (35)
+
+### [Cuba — Cuba: el medicamento NeuralCIM obtiene registro sanitario definitivo contra el Alzheimer - Prensa Mercosur](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTVEtb1MtX3ZOV2lIUTUzUndSMnBzNzEyS1FZcU1zcU9ZVkUtdWZIaF9VNGV0WlR0ZUhNaWN6dzdMQ0N6R3hUekJmd3Z2eUlOWUxwVHlKelBEMnlVdkpqMmpVRVc0SXRiV2RaSUsyLWZUYXp6Vm5EYWU4VWxzWk5IYW1qWjd3SERUMHJmYTdKLW1WMHVoTUIyOFhtekRtU19sTllZdXlKWkw0THRlbVFXZEhjM2R6YXdKcnZQdjlya2R2aFVKZnN3aGNqOA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [Prensa Mercosur](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTVEtb1MtX3ZOV2lIUTUzUndSMnBzNzEyS1FZcU1zcU9ZVkUtdWZIaF9VNGV0WlR0ZUhNaWN6dzdMQ0N6R3hUekJmd3Z2eUlOWUxwVHlKelBEMnlVdkpqMmpVRVc0SXRiV2RaSUsyLWZUYXp6Vm5EYWU4VWxzWk5IYW1qWjd3SERUMHJmYTdKLW1WMHVoTUIyOFhtekRtU19sTllZdXlKWkw0THRlbVFXZEhjM2R6YXdKcnZQdjlya2R2aFVKZnN3aGNqOA?oc=5)
+
+---
+
+### [Medicamento cubano NeuralCIM recibe registro sanitario para el tratamiento del Alzheimer leve y moderado - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2RfcEpTTy1ia1UzSjY2THBhZlVsNlFpeFJPbjRsZmtmVnJHN0tfMDV0cmFLSjR5UllMUjhRaGZmQlJZSjhmVXFnek1sOWs3UFdqUmpHazFkMFphX2pya2pXMk55MUlxUXNOaDMzM2lpU1ZUUHBqaGV4Nk4wRVRZaWY2VkYzemNvRG1xVEJXOTVmdUdOU3I2LVBYeTAxUlNCV1haampOcXNwbXc4UHNTdDRMN21sWVJoUHprY1FLU1BEZjdOYlcwNUJQMjVqcnB0aDB5bGxyOGxRejcwYlZrajFwQmpoRHlvUnJIQU5Pd3Z2MFJKSXQ40gH8AUFVX3lxTE9YS0U5Z2gtdVItVDlHbUk4c1E0bnltZmcxRmtoRTRzRnFXM3R2dHpsdlVhQmtIc3RFT1kzdGRIS0s0T1I2TXV2dFh1VlZpMzJ6Y0NEcVg3U3ZXRVhHdEpVLWxlTko1WjV4YVl6eVNTb3ZJYWZfNjUtMDZDVG5qeGN0d0FOS3BEUi1DQWRBVEI1djVSYmowdWJ4dVRNTTJXdG8wVWJIbGIweXVKM0VSSHNxU3VoeWNrNnFZZHh1QllmY2ZSOTZnRS1wVXd1U1VndFZwZ0g5cjRSMUZiWEJNLVlCeVg5T012UzZNYVhDSEpJalhDVFBjb2c1SUV3cg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2RfcEpTTy1ia1UzSjY2THBhZlVsNlFpeFJPbjRsZmtmVnJHN0tfMDV0cmFLSjR5UllMUjhRaGZmQlJZSjhmVXFnek1sOWs3UFdqUmpHazFkMFphX2pya2pXMk55MUlxUXNOaDMzM2lpU1ZUUHBqaGV4Nk4wRVRZaWY2VkYzemNvRG1xVEJXOTVmdUdOU3I2LVBYeTAxUlNCV1haampOcXNwbXc4UHNTdDRMN21sWVJoUHprY1FLU1BEZjdOYlcwNUJQMjVqcnB0aDB5bGxyOGxRejcwYlZrajFwQmpoRHlvUnJIQU5Pd3Z2MFJKSXQ40gH8AUFVX3lxTE9YS0U5Z2gtdVItVDlHbUk4c1E0bnltZmcxRmtoRTRzRnFXM3R2dHpsdlVhQmtIc3RFT1kzdGRIS0s0T1I2TXV2dFh1VlZpMzJ6Y0NEcVg3U3ZXRVhHdEpVLWxlTko1WjV4YVl6eVNTb3ZJYWZfNjUtMDZDVG5qeGN0d0FOS3BEUi1DQWRBVEI1djVSYmowdWJ4dVRNTTJXdG8wVWJIbGIweXVKM0VSSHNxU3VoeWNrNnFZZHh1QllmY2ZSOTZnRS1wVXd1U1VndFZwZ0g5cjRSMUZiWEJNLVlCeVg5T012UzZNYVhDSEpJalhDVFBjb2c1SUV3cg?oc=5)
+
+---
 
 ### [La cartógrafa de las proteínas que quiere anticiparse al Alzheimer - Diari ARA](https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2ZXYkFNTXNjeXE4amdmbFFGYWcyaTgxUXRaNGRLUklaLVpKZDFOaTBKd09YMzhiSVZZVFBEREpKaHdrWm1fRGczZTJzU0xpOXFPMUktZFZNSWw0MVpfaU1RSmRLcV9xbm1yRFd2Wk5Pb3M4WGktb004ZHdkdlgxS1VYQ3BRX2daWkpmOE9XOHVOcHEwSWYtaWtrWHR1WVVlRnF4Mm53RDl2MXhQNlRtcTRnbWUydw?oc=5)
 

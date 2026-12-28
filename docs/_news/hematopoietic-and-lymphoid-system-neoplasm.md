@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)?">
-<strong>cáncer hematológico (hematopoietic and lymphoid system neoplasm)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>cáncer hematológico (hematopoietic and lymphoid system neoplasm)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer hematológico
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Combinación genética en células NK vinculada a mayor supervivencia en cáncer hematológico - Diario en Positivo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRnUyb09reHo2eTBCV0FZRTc2NDB3cW5CNkxER2lJajVhUy1OVXowZUJvbkNWVU11MkhhOTJETlRHSzhwVzFUbWFpMU5VR3g4SkkxLW9mdWRCamc2TnFZeUQ5ODNiVVoxN1JwTndCcjJaUUVkcnJFVkNpUVFWTWFxNG5mSHBzRURzMDV4aFlOZlJUaUJOT3dFQ0NaWDdmZUtqZnZhUHpER2FHVWJGUEVIcFFWdXYzWkFMYlJGZkF1REd4T3VoeWJvSjFBYnN5YVBaclczTU5OQ3psbUw2MUZUelNEbEVxQdIB6wFBVV95cUxOODRpNGtxUU53NnZXMnZnYnNHMWttQnBaUGRuMlJEbEZIalRuY0taZjZRVVBMYlBCMDlKaTFocW5Hb1RXUEVEMVplekVLcUlaNVhkRThxVWo3S0xYZUx5YmZBZHBBNXBFc2R6R2lmOEhvb0FiOGV2ZEI5cjdzN0o3OXlMMXhKSHFqOHJodTBYQ2lBN0ZJSnowMTZ6cEx3bUZQd2hnWV9ZQjUyN1pFQlNYRmFFZFZQWlJZUTJsaE1adTNPWWdXd1pkUHd1cGRlVkJKZEJRTTk0M1hRNEJ2cHNMYTlPaXZxSkxGVndv?oc=5)
+
+2026-12-28
+
+Fuente: [Diario en Positivo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRnUyb09reHo2eTBCV0FZRTc2NDB3cW5CNkxER2lJajVhUy1OVXowZUJvbkNWVU11MkhhOTJETlRHSzhwVzFUbWFpMU5VR3g4SkkxLW9mdWRCamc2TnFZeUQ5ODNiVVoxN1JwTndCcjJaUUVkcnJFVkNpUVFWTWFxNG5mSHBzRURzMDV4aFlOZlJUaUJOT3dFQ0NaWDdmZUtqZnZhUHpER2FHVWJGUEVIcFFWdXYzWkFMYlJGZkF1REd4T3VoeWJvSjFBYnN5YVBaclczTU5OQ3psbUw2MUZUelNEbEVxQdIB6wFBVV95cUxOODRpNGtxUU53NnZXMnZnYnNHMWttQnBaUGRuMlJEbEZIalRuY0taZjZRVVBMYlBCMDlKaTFocW5Hb1RXUEVEMVplekVLcUlaNVhkRThxVWo3S0xYZUx5YmZBZHBBNXBFc2R6R2lmOEhvb0FiOGV2ZEI5cjdzN0o3OXlMMXhKSHFqOHJodTBYQ2lBN0ZJSnowMTZ6cEx3bUZQd2hnWV9ZQjUyN1pFQlNYRmFFZFZQWlJZUTJsaE1adTNPWWdXd1pkUHd1cGRlVkJKZEJRTTk0M1hRNEJ2cHNMYTlPaXZxSkxGVndv?oc=5)
+
+---
 
 ### [AbbVie presenta nuevos datos de investigación en cinco tipos de cáncer hematológico en ASH 2026 - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzA3V2lvZWFFcEExdWRvMS13UVNkT3h5SklyRV9jTURDUlhyMFdkT3FqOEUtNF9IMl9ZLWdPU1BTaWFHTXdud3hDMUNfcTBuYmFsNmp1T1EyZ08tb1k0dTN5RWFia3ZtSzFTWWg3d3BrcjJRN3VHSHRFQ0JEbDlwMHI0S204OEQ1bVhvZklnS1NKNmxXUFRMdnNCOFR2VmZ6STBmNjcyYzVKNHlkcktLckRmZTNMYUJGZ2EtYzFtUTXSAbsBQVVfeXFMTm9hOV9BdC1FWGJIT2hON0hhY0xaODhqQTUxRUpnTDM1YnVrREJFbGpHMWZmNU81MU9Udk1zWmtwWHlFbTNmTVo2d002U1V0RXJOcjlReGVzNEpXRGthbm55NUxhZ3lGdk5Haml0T3RkSkk1WjVqdnJTVE5jWS1yVlFSWDZmTmd4dXd4Zng3UG1BQ2t3dUtSdDZMNlA2ejlsMndpM2JNU243WTBBNFlZb1B4V0k0a2pYVjV2SQ?oc=5)
 
