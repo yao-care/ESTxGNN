@@ -64,6 +64,16 @@ Fuente: [Diario HOY – En Paraguay y el Mundo](https://news.google.com/rss/arti
 
 ---
 
+### [Terapias digitales para entrenar a los padres en el TDAH](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmwwZkFJMFlQc0Z0NXZsbEJkcldOSHo0MGtsTkh4dnhNQklseEVEMHZCTmRQTXlZZnBHWHFGMW90d1VnMmxub0VVYVRndlNCdVIwVW1tZ2Zwc2NCZUtpMlF1ZlpZRlNJRUFtYm5IWUx0ZW1VTHhNTEJWS0FvMTJYOXg3c2d0eGVFblZIR2toNjdLejY4MmpteGE3b010U2tvbzhxdXNMeFN5dzVCdmtNd3VUSVdEc1gwMG1nZ3BrNEU5ZjdFZ0l1cFc3WnRxS0k?oc=5)
+
+2026-12-28 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmwwZkFJMFlQc0Z0NXZsbEJkcldOSHo0MGtsTkh4dnhNQklseEVEMHZCTmRQTXlZZnBHWHFGMW90d1VnMmxub0VVYVRndlNCdVIwVW1tZ2Zwc2NCZUtpMlF1ZlpZRlNJRUFtYm5IWUx0ZW1VTHhNTEJWS0FvMTJYOXg3c2d0eGVFblZIR2toNjdLejY4MmpteGE3b010U2tvbzhxdXNMeFN5dzVCdmtNd3VUSVdEc1gwMG1nZ3BrNEU5ZjdFZ0l1cFc3WnRxS0k?oc=5)
+
+---
+
 ### [Terapias digitales para entrenar a los padres en el TDAH](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV05teFg1QUV1N3V6a2ZqNlh0eEVKcjF4UnVVR0hudGYxMkZXNjQ3b2I1ajJzaFZpVkwzdGlxLTNKZ29haW5ydUlURlpsMzlLWWpOMTZydzRBMnBFTmlPRzRTdVU4c3pVTFRfRWZ3b3lDcjdtQm9LU3RLWkFXeThpOGREQmZsekVkT3hvdXBDUmhZREY4Y1Zj?oc=5)
 
 2026-12-28 <span class="news-indication-tag">TDAH</span>
@@ -531,16 +541,6 @@ Fuente: [El Periódico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDB
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
-
----
-
-### [Especialista alerta sobre aumento de diabetes en niños con TEA y TDAH en Monagas](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [diarioeloriental.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
 
 ---
 

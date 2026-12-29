@@ -1,8 +1,70 @@
 {
-  "last_updated": "2026-12-29T03:19:19.397549+00:00",
-  "total_count": 1843,
-  "matched_count": 1729,
+  "last_updated": "2026-12-29T03:51:34.553048+00:00",
+  "total_count": 1863,
+  "matched_count": 1732,
   "news": [
+    {
+      "id": "b222b04b443a",
+      "title": "Los medicamentos tipo Ozempic podrían estar relacionados con un menor riesgo de demencia - El Debate",
+      "published": "2026-12-29T03:25:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjVnV0VLY0puQldxdldmdjZhbnl2OVZhTG1GNjVGY0JQamxnZDEwRHZiNWktOV9EclZMaC1mVkdZS3dzU2FBVS04VnFOOWswN2hPcjM3VEUzTVFoVzRzSTBncVg3aFJNYWN3dXZPczNlcUI5WkdORGZWNEJwdEF3TFR1SUg0WEVJdXMzYUx4UnJhQ09CXzFtZC0yLUdKa1lHQm8wSE5LVTRhOHd2cHUzVkZ4WExmLUhxZWJXVmlLMzVEdHZYcVNtbHNUUWRYUUNNc3hnNXp0Tm5OTHh3MDB2TdIB5gFBVV95cUxOYVJGTndWd3R3eGRQQlBJbFhGUUoxODVSRWpsME9JRHlKY3F5MGYzbnFhM1diWTNTSFlza1Y0aEY0RVZySGhZRkhzdHh0UG81UEtXMWFWa3V3TUdhU3BzWTB6Q2tQeFpFS1g2bHJLcDluMFVEN2ZyWFQ0MkhkU3B3YmY4bWFtWVloTGFVanFTaWQ3RlBFSkgybk1hRWl6U3FlTDRaZjhDWkMyRkZ1cm0wWVhsMlpqWlZBTC1sWkl2dTBCRWRIMzdwQXc4bV85LVhVQV84Zk80TldFYUFVeXk1dm5zckt2QQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "demencia"
+        }
+      ]
+    },
+    {
+      "id": "8daa0800ffff",
+      "title": "Más de 2 mil pacientes reportan efectos adversos por inyecciones para adelgazar - Prensa Mercosur",
+      "published": "2026-12-29T03:20:43+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Prensa Mercosur",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVXVwLXhDNE5talNNTlFnT3BBNWhodk5lZ3ZUVXlGVmRGcXpBdnJRaHpRYllya180NVBKVlh4YndCcGwzMHdDODc1LXBwSHNReDFFUXc5U25rOHFRMWpKdTVqMTZyVU1GNkg1aUZsRXVEZ1A0Y3FMOGMxRm1zMU1Vbzg4RGxvVG1tWnFtXzBBT2RYU2J2N3RrYzRiV0MwQjN0aWNPUi1pZVFmVmxXTml1dThTQ3h6dm82alE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "befb3a9633ef",
+      "title": "Indecopi alerta por venta de medicamentos para adelgazar sin receta en redes sociales - Agencia Andina",
+      "published": "2026-12-28T20:48:24+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Agencia Andina",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2p0Wkc4X3JzeElLQm9hZ3FHZXc3dU1uSDZzTkJVb3VPNUNQSFZMdGFLOXFEcEZxZlJRYWRuYTlEb2xzMkpodG8waVY0c0l1bmJzc01CamJaTGg0dU1fMk9XSFgyUmtXWkxKYk5YTHFZRGlSTVZsRWRHUDRTeHVCM0NjM1FqM0xBS3lBNXdpM3l6c1N6ZHZnNEkyV29lWm4zTUc0dGpLcldYVmphSHhfR3FKSmJBYlNiazZkTHJocw?oc=5"
+        },
+        {
+          "name": "Perú Informa",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZDZLdjE5RjBjRlduajlxb0daREVfLTk0YVpkb3ByX0d4VUxsYTA1S0oxMW9ubG9yMEV3ZF94eElaM2YxYVYzUzhsYjZoS1hoRzdzUE5xcTJVN3VXZVNWY1ZvMzA0cVFZQW1ydDZBUThHeUNBQkNLc2VMLWdRYTljMUM0ZDBEVUIwN3RrVG5TczJ1aGU3dVp6d0lLb2Q1NlkxQ0JVYlBDa3pMM09ELXJyb2VSa2ktVDVad1hwS3ZabVNKQlU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e7433b13d7ac",
+      "title": "PAMI cambia las reglas para retirar medicamentos - Provincia 23",
+      "published": "2026-12-29T03:11:01+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Provincia 23",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS181QTBBNldCMWFtcGRsZG5Ob3BHd0ptWTBfeTZjOGNFalhScVZQU3gwWU94blU2T2JlakRfZnBrOEk3N3lKelRGRk1ieWtLdUVLZWttbGQyM2JjNWJqQmtYNk5vVEdCSzFEdHJVX0ItcTlCeVFyMEtfT3U5bzk1cVRtRVo5YmtzazR2cUh2cXFuREthTEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "d0d81aeeaad2",
       "title": "Sanidad insiste en su visión sesgada del acceso a fármacos innovadores - La Razón",
@@ -88,6 +150,34 @@
       "matched_keywords": []
     },
     {
+      "id": "47c9b594ca60",
+      "title": "Dengue: EsSalud advierte que ibuprofeno y naproxeno pueden causar hemorragias - Diario La Opinión Ica",
+      "published": "2026-12-28T23:54:06+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Diario La Opinión Ica",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODlmd3RVNjNjX0ZRVy1Idm15MmdLQVZkTXlFSTU2Vm95RENqMjVrSFAtZUlqblJTRUdsSDFtY0t6UDRMdUZjdXVVY1dDLXRudzRnaG1Ca2FUN1dzTnRYSnFVblRFVDBnNWZ1ZjJIekFkMEhBbkRrdkJkV0JlcGx6TWR2NGVMV3Iyd2ROUm5HLWdUdkpUbDFFZnhFQl9rWHVTZlZOalVVWm1ISy0zeV9MQ3VuOTUydw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "drug",
+          "slug": "ibuprofeno",
+          "keyword": "ibuprofeno",
+          "name": "Ibuprofeno",
+          "url": "/drugs/ibuprofeno/"
+        },
+        {
+          "type": "drug",
+          "slug": "naproxeno",
+          "keyword": "naproxeno",
+          "name": "Naproxeno",
+          "url": "/drugs/naproxeno/"
+        }
+      ]
+    },
+    {
       "id": "930abbd1f199",
       "title": "Asignatura pendiente de la Sanidad - La Razón",
       "published": "2026-12-28T23:30:28+00:00",
@@ -109,19 +199,6 @@
         {
           "name": "Instagram",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwNDBjY3p6T3RYNnRWMklTTmpWWFhHclQ1QVR6ZlktX19ZSkpYMUo3TEE3eGRlbUNqQkJiMmRxb1N6cy1IN3BueTlXaGJDaTJPbUE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1f48744cb9c4",
-      "title": "“Nos dejaron sin los medicamentos”",
-      "published": "2026-12-28T22:59:41+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Página|12",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iaXlfUzRyV0E0UUIwVkoxQ3ZvMHRDS1VsdHJha3p0YWxPMU5qZEJGQkNEZW54aTJYRVZSN2lKVXU0WUtiWWRZRWpIelBLMHlmWUFDODlkeEU3UjdRejNfMnZCMG5OYXcxeWsxVUFYcGhPZDc2VDJQbGxuTUk?oc=5"
         }
       ],
       "matched_keywords": []
@@ -166,14 +243,31 @@
       "matched_keywords": []
     },
     {
+      "id": "1f48744cb9c4",
+      "title": "“Nos dejaron sin los medicamentos”",
+      "published": "2026-12-28T22:01:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Página|12",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iaXlfUzRyV0E0UUIwVkoxQ3ZvMHRDS1VsdHJha3p0YWxPMU5qZEJGQkNEZW54aTJYRVZSN2lKVXU0WUtiWWRZRWpIelBLMHlmWUFDODlkeEU3UjdRejNfMnZCMG5OYXcxeWsxVUFYcGhPZDc2VDJQbGxuTUk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "f808b2a60606",
       "title": "Llegaron 70 médicos y G. 1.700 millones en medicamentos a Concepción - Amambay News",
-      "published": "2026-12-28T21:36:01+00:00",
+      "published": "2026-12-28T16:36:00+00:00",
       "summary": "",
       "sources": [
         {
           "name": "Howl.Link",
           "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5QMkpGd09RX1dzY1NISmM2OTdoOVFQLTRDeVhYeE41Yk1UTnd3R2pVVFBHZGdXRDhpckFJ?oc=5"
+        },
+        {
+          "name": "Diario HOY – En Paraguay y el Mundo",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVHNiV1cwUzM3bC05U09qbzZxV2ZMSUFDN3RMQ3RUVk5WOWcyR3NWYlZMbVJYaWtZdF9lbDU2Y3ZBaWRWVDNvNzhJcWxCRzQtQmZxODJTWjVxcHBYQVpzbGFudXhkV0tjM3VZdjBrRDB0ZFViSWpxR2Q2NmxoYzdhSHl5R3IxclNZVElxVjF6b1kwV2tkV1NRZ19McFBfVkpKY1REMk9WeThVV09KSEtBeA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -230,19 +324,6 @@
       "matched_keywords": []
     },
     {
-      "id": "2306b2627464",
-      "title": "Indecopi alerta por venta ilegal de medicamentos para adelgazar que se ofrecen en redes sociales - Perú Informa",
-      "published": "2026-12-28T20:48:24+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Perú Informa",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZDZLdjE5RjBjRlduajlxb0daREVfLTk0YVpkb3ByX0d4VUxsYTA1S0oxMW9ubG9yMEV3ZF94eElaM2YxYVYzUzhsYjZoS1hoRzdzUE5xcTJVN3VXZVNWY1ZvMzA0cVFZQW1ydDZBUThHeUNBQkNLc2VMLWdRYTljMUM0ZDBEVUIwN3RrVG5TczJ1aGU3dVp6d0lLb2Q1NlkxQ0JVYlBDa3pMM09ELXJyb2VSa2ktVDVad1hwS3ZabVNKQlU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "8945c92c7c6c",
       "title": "Especialistas explican cómo proteger de la pirotecnia decembrina a niños con alteraciones del neurodesarrollo",
       "published": "2026-12-28T20:42:06+00:00",
@@ -251,6 +332,19 @@
         {
           "name": "Howl.Link",
           "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBMS012N2tUS1RZTmFQUVF5SmF2UDF2THR0RHk4TEd1WjBOOVRuVzBlMUtzMEZVaExjRTV3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d1cdc575f1d9",
+      "title": "A seis años de la ley del aborto, denuncian problemas de acceso y faltantes de medicamentos | 28 de - Hoy Día Córdoba",
+      "published": "2026-12-28T20:31:02+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Hoy Día Córdoba",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZE13RUlIQmtQQmViUWljQ25qM0Uya2ZwZHZpbkZQbVVnbXI5Q1RpalBqdmRBZC1PTlVmSW80Z0FxeTZ0MlplLUdSdWhWM2tmVUY2bTZZZldjOWYxcnpkckY5WFdrcWhENkxKQThDS0JNUmx1dzV3YUpxckYwN1BYaWI5T0FkZ2VidjFuM3Z2aEVUclJzQmpOaC1Pd2tzU2ZYbFM1amZFQmx2LWZGT3lXUHBVdTBGUloyWEJBeGZacXZpYmF1NGxZbVVYTdIB0AFBVV95cUxOZU5mYlB0cmdoZGxhTDJ6bURnT2N3cWZzNTR3dzVvSGhMQ3ZyNmFpX1E5OHpqN0xON1BnQkl4T0E4WXNuVzJSWWpqclhXYlBOVlJ5b2dRY21jT0dNUVhDTnNidnhfTlpJNGZNUEJSenhSRVhUM1ZPYlFuem1tSURLd2ozTUFEaS1LNG9uTEtncWVmNXFwN0ZRNzJNLTFMMkpCVlBBQ0k2WkZaT194bnNvRUZJQ2FibzZ3M2stWm1haENlZ2tyQnl4bmFBTEQ1dGdf?oc=5"
         }
       ],
       "matched_keywords": []
@@ -277,6 +371,19 @@
         {
           "name": "La Gaceta de Salamanca",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdFBfbGVIU0NOMzdDdjd1THA2WVV5OWt0ajFRTXpMcXpwcjk4M3Ztb01meF9vbjhVaEV3WHdmZDhReE1DeFpybEZjV1ozaGJCLWt3T3ZiNUlXbktjSTVjVHJkMVNCV0J6bTUyUkRfUGNZWjRiUFpGaHFPRFVJY2hHaWFpYnI2UXQ2aU40X3lkbEx6OWpxVFJUY3pqN1R2Y3Q5dGszTUFEeUY5cG51Z2ZUVHk0NVpIdy13dWJCX2xoWVV1ODhLVVl5LdIBzgFBVV95cUxNOG1FeThHZGZQOXp4VUNxS25DVXRxczhwV2VEZlNsWXAyc0tZMHlLTnZ0NFJsX3FaOUF6djQyMDlVT1c2OGdsdWg5RUVzbFlPcFA5TkNrd1lvTmNHYTNOVVBUSGx4WGQ0RlJaUklfclRGOE0wZGZ6dzZ5anRXNk1NVm1HS0VmNlhWUExTdzlweGFXem5uTkRfV1lLX3gyVTIzODdLQmNXMk9FZGJmeldtVWMycDBuY3ctWlZpdUJIV2VTRFpPQjk4NF9yR2RMZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f90c268bed3c",
+      "title": "Cambios en PAMI para el retiro de medicamentos: “No están los sistemas adecuados” - frente a Cano",
+      "published": "2026-12-28T19:50:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "frente a Cano",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGNwU1U3Rl9aUTdhc0wzdUd6bHdwZmV0VUlBRFF2aklRX2hkLUJHREdJR29vcE56T05kQTJ4Y1dVSFJiZ0h5ZjBDWFZhRGpuUnNRZy1zclNIeTd0alVzQzREVFlFSml3Z2Ntam9DWXpTU3FJclVwc2ZkLUZReTVBLU82NjZmV3RSVm40ZkUxRHBoZzc4TU9JZjA1UFp0MGxjT0c1Z3ktNDAxZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -339,6 +446,19 @@
         {
           "name": "Agencia Noticias Argentinas",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeG1peWhuQURlYm5FQ29lVFhGNEVmb3EtYXhTWWt2cVliT1dhZkZINGpZNC0tQ2Jaa3RZRDRkcFlkSk5OX1k1ekEzRThseTZzT3lva0JxN2Z3VWtLLWRDMnU4TC1oYmU2djNTZ0lnS2Q2bUszaFR4dE5Fdm1iaFJfLUFyalhVQVFmOWQ4MzhEYkhMYUtYQkZOcTFNWDR5ZHRKT0F5emNpblNhandMTk96THhFanZiVHZnN0xYMFZYTkw2LTZmOWdJUW03Z0pBQ0dEYWRYZnhBX25iRS1qNTZuNnhPVUJMQTVRTEYyYdIB-wFBVV95cUxOelJyZ09WYjI0eDdfSTkwQnM5YUJSNTl0NFc3ZzZSOFIzUEVLYmJRTmM0M1IydU5zQlB2RVZvN3JPT2VwZURrLTBTZ3NhSjB6anhnWFBONFN1YjFWTjBWNUJGZUFTM1JVYlc5YXVTODJVY3A4bnlOUEZVdnY4dG9ZRUhaNjNuYUxfSnRUWkpCWUZyUHNjQXpJT1Bkb0JCSjRobTRjNVZfTUQ5bGp2ZFJLR0p5Tl8xd1NpYVBZUzZnUHBZalE3MGd3N2NFb2hNeWtmQk5uTEcxM2VsN0thWjBxRFgtWUNzbGk4NzZmME9nWFhWRjJ6UXJXYkdzQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "21816f2bdaca",
+      "title": "Más de 100 integrantes de equipos de salud de Entre Ríos se capacitaron en gestión de medicamentos e insumos - La Pirámide",
+      "published": "2026-12-28T17:57:46+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "La Pirámide",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSU5vaFltSllacTVVRF8wcm5IV21IcWoyTUdjX2YxUy1SQnlCazNKNzVjRlFmSC02VWpDdDExYldHd3J0M3NKU3F2TTVLOHpuZ1ZZZk9lcmc3RVloQlZrUkdyTXBualJsZ0R2dl9Pb2gtZ0xXTFhRQUNuYl9jS284T0VKOFE4RkZPeUJ6SlVxdjFXMnJ5Mm8wMVBtck04VWxTejQ3THUxd0R1Rjd2T2NYS1R3UDIxdjlEMFVMWi0xQkNVR0ZpWDRScjh5akV2VzNuaE9MNDhkWm5seE5VS2ViWmM3UkZBbEhoQmsxaVpYR2FBanNY0gH6AUFVX3lxTFBwWVc4Vk5VMXZvRkYzRDVGamM3SHNGTjl1Tmp5a3BsTG9CNFhDcWJBa2ZSeThJeDNpc3ZWN1dUQ0lWQVc2alc3Ni1PSV85Rzd5dnhYWkVRNzRzVzBXODQ5VE1lY1lCQTBsWUtGeGw5V1FnX0taUkVWdVlVWnh2UDZfc2JJMWhZbjNiOTJac3g3Yjh2TktGR2xBOHJVcDI2c3ZCbGd4dnVWYXVTeTJpclNiYk5ZZmV5bFc2ejROMFpySVFlcm9YM3BOZlZVYU5mSC1QYkdVelF4dWdna3dobm56MzFjclluVTh0VGZmRTNHTHlROUlfcHFZcXc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -481,6 +601,19 @@
         {
           "name": "El Periódico Mediterráneo",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaEN0UTFvYWdZR0dZR2daMW1VSWpXRURYM3hiNzZHd1lBUWFMdUhfaHpqWFJIRjlwSUF3VjhWcTk3TV9CbngtNzQ1LUpWWDNZQzhaczBnRG1OaUQzRERnRFc0UF9ZZFktNTAwNFlMSVNWNDNlYjM4YU9XRm5pSjM2alJFZ3RfRE5HVXlERUJvNVR5UE41V3FtT0ZBWDBWMHBMRGRELTR0RnA1OUhOZ0RwdzBWeVNLQVpnMUtXZDMtNThVcVowQkHSAcsBQVVfeXFMUHpRZm5CVlhDM1NVdVNteGpmRUpZalh5VG9wejBicWNuOGc2UjN6RVlhazVzR2kyN3o5aWx1R1poNlZFQ2J0VU9Wdmo4Q01VbmdvNGM3UEk2WWV1VEdTdVVBTnF0NlVzMDl6VWJFRnk5eHl2NmlRT2M3MHpkbWV3VWJicDR6MFlsaURyT0FpaGdFQ09ydVBOUlctbU1pU2FYcmQ1TVIxa3dSUkhDSzA0YkhBaTR3Uzg1ckRTY2d6SWVianUwN3B5Q1RMc0U?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5ba6bb11fe53",
+      "title": "ANMAT estableció nuevas reglas para distribuir medicamentos: qué cambia",
+      "published": "2026-12-28T15:15:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "iProfesional",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFRyLVp2MGtnV25mZlI4SDV0VlNsVlkxeWg1bGdyQmFpWXprQWxjc09fR0ZBaXA3UFE3TkhFbmhnTEtUeHA5RmJXUmJWcFY0MTFpbHdHT1JoVjRvNVJaeWNDTWlDU2hNNlFoUVE5WHo0VmFoQXo5THI2cFVXdDJWU2JadkNtV2JFaUhlRjdUWlFKTlVhRDRIVlMwR252TjM3TlE2aDRfa2hkR1NwZWswT0NR0gG3AUFVX3lxTFBBUWZIWHNzN1U0dUJZT0JiemtvbjFOWlhQTHA2NFY2b2w1YlBmdWpoYU9IeG5Vb1lkUHZlT1k2OHAwVHdzYUc5Qm9iT0ZOcGROTm8xejZGeHNYMjlNV2pTc3dfOGNyUWpsckFSWnROcFlUMUNrOWhrUXIwVUJIWVN6LVdadDRDVnJXaFNKZEVQdVNyN2lBbWxYTFZKUEZnWEtuVU9IVnVrQTZuN3BxNHR1bjBWUUZWVQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -684,14 +817,27 @@
       "matched_keywords": []
     },
     {
-      "id": "1f7b28e3e7c7",
+      "id": "81c773f0a061",
+      "title": "\"Después de los 50, la vida recién comienza\": Andrea Galeano sigue conquistando sueños y va por Miss Carnaval - NOVA Chaco",
+      "published": "2026-12-28T12:06:17+00:00",
+      "summary": "\"Después de los 50, la vida recién comienza\": Andrea Galeano sigue conquistando sueños y va por Miss Carnaval&nbsp;&nbsp;NOVA Chaco",
+      "sources": [
+        {
+          "name": "NOVA Chaco",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeExOVVN0SVVvR05xTllhcmh0Znl4emtfUFRfdU5Ea0R6TTRkeVJUb1dDU25XazNzMTZTald1ZEFfZ0MwSmVJRUE3TWlicTZlY2NTS01lRHR6LXZOSjFSUldpa2lxZXdQd0hJVGVTeTFmWDB3Qkh1QjRiRHNPcXlNb01vSjVQR2FnY19OdlNWVlZLNkctY2p2TDVnZjRvaDBFbTUxRmNKUkpCbER1Tk4yRXVmUnVBdDcxdF9wNXlPdWJ1eWJLZURlaTJFOFFaLWZJNXZscGMzTXU5T29tNVZsVnBMZXR0XzJueDJ5UVVvX1FGU0RSenpRdXl3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0a34e2e45001",
       "title": "Terapias digitales para entrenar a los padres en el TDAH",
       "published": "2026-12-28T12:02:11+00:00",
       "summary": "Terapias digitales para entrenar a los padres en el TDAH&nbsp;&nbsp;Univadis",
       "sources": [
         {
           "name": "Univadis",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV05teFg1QUV1N3V6a2ZqNlh0eEVKcjF4UnVVR0hudGYxMkZXNjQ3b2I1ajJzaFZpVkwzdGlxLTNKZ29haW5ydUlURlpsMzlLWWpOMTZydzRBMnBFTmlPRzRTdVU4c3pVTFRfRWZ3b3lDcjdtQm9LU3RLWkFXeThpOGREQmZsekVkT3hvdXBDUmhZREY4Y1Zj?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmwwZkFJMFlQc0Z0NXZsbEJkcldOSHo0MGtsTkh4dnhNQklseEVEMHZCTmRQTXlZZnBHWHFGMW90d1VnMmxub0VVYVRndlNCdVIwVW1tZ2Zwc2NCZUtpMlF1ZlpZRlNJRUFtYm5IWUx0ZW1VTHhNTEJWS0FvMTJYOXg3c2d0eGVFblZIR2toNjdLejY4MmpteGE3b010U2tvbzhxdXNMeFN5dzVCdmtNd3VUSVdEc1gwMG1nZ3BrNEU5ZjdFZ0l1cFc3WnRxS0k?oc=5"
         }
       ],
       "matched_keywords": [
@@ -724,6 +870,19 @@
         {
           "name": "Infosalus",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUzA2dVl1bEswR2x6b3NlMGItRmQwOTZzOUJKT1NKNXQyckplNVBZbU9IQzR0X2tGT3VWVXZvWlczMEhtR1ZhckdMQzc3LXBCN0ZkNDNqNmZDZmVJWDA0eXdWamk0TTRyZDUyTUk5TDFiWnhKbGdfdEZPYmdTZHhVYm5mOTR6LVBkWG9UQi05QmxpV0ZHalpNZnNKRkhkbmgxZmVITkthaDI5MXo0NDRNcEpwZV9YdTE2c21lMEJqMG1jMDduSlFjME1yMHpPanVjX0xLZ3N2cFFpdk9zOVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c28ad8a55c4c",
+      "title": "La UAS destaca la creación de la nueva Agencia Nacional de Medicamentos y Análisis de Tecnología Sanitaria - Consenso Salud",
+      "published": "2026-12-28T11:54:04+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Consenso Salud",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS0RRY3NKbi1FYThfOTZYYzFRNlVWeXdrNF90cUs3X3c4WHBtVEpCSXhzNHE1N3oteXBxcjRzNktNQTh4YmEzbkcyRkpRZGdnb3FDbng4Zm5yNUdVVEFUTUNQbzk3Nl9kZHJhR0hzMERkRHNEOUlzbUhhSjQwTG5OaTlkR0VxM042VXBnN2h4RlA0ckd6Wk1fa2QtRmtVS1J5el9CSG9WaXFSdWlFV1NEbFlPSkVOU1ZJeWs4LWROYzNVWktta0xBbUdYMUVTTWo1dHc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -854,6 +1013,19 @@
       "matched_keywords": []
     },
     {
+      "id": "0d5b78f812e8",
+      "title": "Reducir el número de intermediarios disminuirá los precios de los medicamentos.",
+      "published": "2026-12-28T09:41:53+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HWUtRTms0UTM5TkEzM3hhRkxCbVJJN2FnMGZWbXR0M0NzZHVoZjg2Mm1FMVMxelRNTHcya2hjNDlnSy1PTlZUbGcya1l3SS1oS1g3M1V3MHN3VHJKTC1ZOWhGRlhqdjEtclNJa2c0VDU5Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "6bd2d6c6898f",
       "title": "Las enfermedades raras ganan peso en la financiación de nuevos fármacos - Diario de Sevilla",
       "published": "2026-12-28T09:38:27+00:00",
@@ -862,6 +1034,19 @@
         {
           "name": "Diario de Sevilla",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV2tTT282RXhfM3JEeUlJeDdJMnE4QVlIZWRFM2xUbnBGMUJ6ZkVHOXNaQ0tNSmtjYlhlYkJjMlZ1UDBXd2RpeU4xTFZfZGFoVmRHQWgtQ3NTWW82Nk5BU1VFRU1Cc1RPNzZ0eTJadGQ1RDZZOWxuazYtMFpfWDBBQkVkZkg4aWp6akF5Z3BjejlXQTZIOWM1TW5mdURPQUFaSDNaVk15VWFyVnM50gGyAUFVX3lxTE1MMTJWbk5kd2dpLUEydm9CeTFncU84TzFudlRUOThIdmdtZlNnM09PRXFtVmZpRUFBalFtNjJtVGpMWWtWRVdxaWdZSHM0LUEtYTdEazYyVl92U0liTkNvMW9IT0wzTkY3UGFocWpCeWx6cE5pOWYtZ3JtTHRnaURicVZNX2EzeHRpNUtLRXJ3aENJeEswb2s3MkV0cVlLV1pxaUxNQldmd3RsXzBfV3VKT2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5b0ede31874d",
+      "title": "Es necesario esclarecer las causas de la producción y venta de medicamentos y suplementos alimenticios falsificados.",
+      "published": "2026-12-28T09:10:23+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmpwNXJfN2JGendiOEJhVWt2UU5mRlZ3Zy1QN2E4NVo2MC1pdEFLc0g0d1BCc0o4ZlJraWktTUxTRzNrWGpJMjlZR1ZoZEdFVDNFbEZ0UThteVh6QXpZN1hyMXpsQXF3QUhuRm52Vms5TlRRT1RYd0dYcFpOMmtRNjh3SVZXc3JRYWszMXNwT25JYzhuNHlNdjdBMmdhYjQtcmlKNDVuLTk0ZTFDRzFlSk9Dd3ZpTUFiaFg3S1ZXUmg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -906,6 +1091,19 @@
       "matched_keywords": []
     },
     {
+      "id": "8aea7dddb3e8",
+      "title": "Bajar de Peso con Medicamentos: Beneficios, Riesgos y Cuándo se Recomienda Usarlos",
+      "published": "2026-12-28T07:17:38+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "N+",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHNEQkx3dU05LVhMdGV2VWt5cUNFTHMzdUZRa1dkU2JpRXBGQVRvVzl2cms4OElxU2ZEYnVRRnhoZkFkcWJmSWM2UE94MzVYZER5V2Y1VUh6Z0tzSmN2dF9vUTRFcUNFbzUtaHlpQTdScVNpNXRyVWRVelRoTExrTG9wUzRTZkQ1b1hXbGN5bHJHajQyWVVWMGlXZ25JNFIybU5rRWF0R2I1Z0dVVklwNmNKM1k?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "151b3b779493",
       "title": "Every LitRPG Anime Movie of the Last 10 Years, Ranked Worst to Best",
       "published": "2026-12-28T06:32:06+00:00",
@@ -914,6 +1112,19 @@
         {
           "name": "IMDb",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wWEhHdEdNVGRRMFlhelVTNTdFd0ZNSDNvTEJBYzQzdUtjaVJPSDNPQ0dMRFl1dEtxWC04TGVvQmU0bFZDNDltOWVrYUY1SXlKamFHXzRFbzMwaGpVN3JoTUhDUDJPQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6c87641e30ad",
+      "title": "Colegio Médico alerta sobre problemas de medicamentos y mora quirúrgica para 2027",
+      "published": "2026-12-28T06:13:10+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "www.laprensa.hn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN04zUnBqVm0yckotdXpqRjlGenhLNThHSkRod0ZnR2dJakhMRXl1ZEpaVXY5UElGTlduMVBpVm5VaXBnWWlJVXhZWHluaU5HaEpTQndCTHVkZjI5VVpHOFVfeE9ZbVNUX2ZtUlFWS1lqVnZ5SjJaS2pOZ1hOWERFWDZucFh1TlRUUWJSQmpXSGZuVkFvYjZCLS1wdEVMeXZ4RW45em8zRm05VWpMQmc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -994,6 +1205,19 @@
           "keyword": "ictus"
         }
       ]
+    },
+    {
+      "id": "234d5f6949f7",
+      "title": "El error más peligroso frente al dengue, según Essalud: dos medicamentos comunes que afectan tus plaquetas y empeoran tu salud - La República",
+      "published": "2026-12-28T02:12:41+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "La República",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTl83Yy1FNHFSa1drb3hnMjdYcUtJUnFacGtUSm5OeC1VTk1tVjRxVzZyamltR1J2ZWF3S1JMMVJHSkhHdG1TZUV0cmRXWjIwcm92bzFUMDRwcG9VT3owNmVvSUlLNXlDMXNuTGk1bWR5RjV1RGt3WlY2eVFYLTNPV1lGZXJUazJvSGlOZC02UzliMFlWNjdfek9Mb25JVkhTRGYteHd3WVRTd3huazQ1cWxLaUQwN2VZSDRYRnluVlhtRjM4UWcyMmRfQldLeDlnTHM5VHZudmItRGZTSjZjb2c0Z3pPc3BNaWx4eUllUDV2a2Z1Z3RzQS12Z0VFdWNOd0pFYzBn0gGLAkFVX3lxTFBhal9RM1hGdVM4SktNcklPMkVHaFJFSFJnczcxWktvWjVYVDVJa1JOM3RVdGpYT1BzMTZJQUpaVVZOQTdjTjNLWWdtelZhWl92dlNJQ3hVOEZUcnRnS29LUTJNR2gwUGlHeXE5ZHZwTnlnWTBHelZOb2I0aXR2SGZkTE5mTS1FNnlEQTFUOUtCRUlMYTdIcmtPelgyZXNROE8yZWZIcm1mWi1ua0xzUm1WdTU4c3k4VmVSRHBLMFJtcnJkOURFWjJNZFlxWkIxM093bGhFcnI3OG1CR3VFN3Z4RmtPYWF5M3gyQkFHRGQ3VkwtNm8wTzQ2VjlRYVlaTExva0dKTzhvd1dNaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "0e5d73fae630",
@@ -1086,6 +1310,38 @@
       "matched_keywords": []
     },
     {
+      "id": "96bbc509928a",
+      "title": "En medio de tensiones con EU, Cuba aprueba medicamento para tratar el Alzheimer leve o moderado",
+      "published": "2026-12-27T22:13:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Milenio",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzdvX2NSUGhrMklBTG9rUy1qakFadmdwaTl4Qk44Z3VVR2RoMWVNdzhodTlfNTFZZHdJd1JhVjNObDJtamkxZS1RV2xsZTgya2RUNS1aNGliMnRCQ3Q5QVJOMnFXTmg2ZTR0c29pNkNfbE9yZUtZRjNkOVpiQjZabXRqcGQ5Zk9KV2F2Y0xkWHY3RktkMlZXd2xUZFDSAZwBQVVfeXFMUGR0cVlLZFpEei1td211SVBPT0h5b0RQT013ZmVUN2ExMjl2Q2FWcm1KdjhlYjBUeUNNZ2l2T3BFczQ5Z2dkXzlaZFB6djd3YzNfMG1NYkRpUnlpM3VYNm1lSGd2bmhCMVpzUDlhTmpVUEhtRVR3MXhrclVLUXhWTUlxOVJpWlF0bVhmTlhaQ012NHFHRGdPR3NMYXVX?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "alzheimer"
+        }
+      ]
+    },
+    {
+      "id": "f8d8d48788a0",
+      "title": "¿Tienes dengue? EsSalud explica qué medicamentos pueden complicar la enfermedad y provocar sangrados - Perú 21",
+      "published": "2026-12-27T21:50:22+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Perú 21",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbWNGX2h6d21tUGR5XzB2LWIzZ1p2MDJ3LTgxTTlQOU1MRWcyVHdoUWdoNTc5bEItbnpKZVI0dFRKdnp5elRCeUF5RzBXdmtvYXgzWjQtRnk5ODBwUFQtTXZBcnBINFpqc05pUThDSURJUW9VU3lVcTc3d2x6ZUx3WFJXOG1ZckQ2NEl2TjVjMDUyUGRzTF9wcjhqQld6cnBkMTk3djREVzVHZ2htWDZrZzNQczVURFliMHRlbWFzcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "070e9a24e760",
       "title": "Enfermero factura 117.000 dólares al mes con kits de costura",
       "published": "2026-12-27T19:35:58+00:00",
@@ -1107,6 +1363,19 @@
         {
           "name": "pulsoangelino.cl",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVBHZ1RzNUh0Zy15THMtOHBxNG9Dd3JBV1l3VVQ3TFdnTmVadThyOVQzSS1sNmN4TWNVd0ZPVnNxcXVORU1nZGdKNkpNdWI2N3EzLXd3V2tsU3VYLXJZNS1LcUxyaGs5SWEydENKMjJwc1VGbjY0WGJGNk1rTXdHdUdoQmZ1dzZEbjltOHBndlo5NVNLUGZraXNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "09537f3112cd",
+      "title": "¿Tienes dengue? Estos medicamentos pueden aumentar el riesgo de sangrado y complicar tu salud - Buena Pepa",
+      "published": "2026-12-27T18:53:14+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Buena Pepa",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aeGZQQnpLQkkweGxrM3NSTW5NSmtobUZKSWdiZGUtZXVUbVU5RE5OSU5lSHdRRW9LNUlSekwwME5yM19zTGE3Ry1hcGF3eVdBenFRWHc1WjR1TGpoUTh4NEdyNHVGU2Nlc0Q5RUpHUmFmVFdmUEN0cw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1196,25 +1465,6 @@
       "matched_keywords": []
     },
     {
-      "id": "40651951e420",
-      "title": "Ordenan a colegio privado matricular a adolescente con TDAH",
-      "published": "2026-12-27T12:00:00+00:00",
-      "summary": "Ordenan a colegio privado matricular a adolescente con TDAH&nbsp;&nbsp;Judiciales.net",
-      "sources": [
-        {
-          "name": "Judiciales.net",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVRwLVltNTN0NkoxQlhUYzc1dWp0Y1duX1ZQVWo3ZWwwLUJ6WEgtNUhQcXV3LWltRGswMnNkaUg2ZWhhUWNrLTBKSk5xOWZfeUNCYzZUUnpJcUpIc2RMYnZuSlZfd2l1bV9VbWdESDV6dkU0RHc5ZTZTcjRWaVItakhjdjNzcTJKckd5WmlOcnE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH"
-        }
-      ]
-    },
-    {
       "id": "0bb92e781c1d",
       "title": "Cuando el paciente llega a la consulta después de hablar con ChatGPT - Diario Sanitario",
       "published": "2026-12-27T11:39:10+00:00",
@@ -1284,6 +1534,19 @@
           "keyword": "cáncer"
         }
       ]
+    },
+    {
+      "id": "41370c3478c3",
+      "title": "El Ministerio de Salud exige que no haya escasez de medicamentos durante las festividades del Año Nuevo Lunar de 2027.",
+      "published": "2026-12-27T06:44:07+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWmFSQ1dLbC1fZU5wR25DVks3OWlGbXBEY29rNUZ6dXJLNVAwS0FCZGlXLUw5WkFHdjlSek9ZVDBFX0UzSXlVamxFUElwS01ZaVQ2VXNmemx6eDg4SGc3bG9jdm92ektST1hBTDdSU2s0YnBheURIVF9MeUNVYTduMGJFVUs3OVpSSUQ4dklOWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "f6a1bd4862d2",
@@ -2009,6 +2272,19 @@
       ]
     },
     {
+      "id": "58055e505867",
+      "title": "Salud recuerda que los medicamentos solo pueden venderse en farmacias habilitadas - Gobierno de Río Negro",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Gobierno de Río Negro",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUZaNG9rN180Vi1UWFktTGZYOF9POExTMF9CVjlsWlVzcWxuMVJtNHUwY1ZiQUxiZV90d2trWjE0dlB3RklFWHdGQ1ZRc0pQLWNCeFN6OFlzQ3lZUG5GWmI4UlJLUTZCX2c0bjBuV05xTEVTX2djZWRwYkl5RS0zemZxNi1zNl9Ha1hzRTNaZ1ViTGRiUVlUem92VXM2SjlXTTFiSFAzWXBuQ01lWGFmOHlZUkNLb09TZmFOaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "fd44a7a5ab58",
       "title": "Medicamentos para la insuficiencia cardiaca: los cuatro que alargan la vida y por qué se combinan",
       "published": "2026-12-05T08:00:00+00:00",
@@ -2046,6 +2322,44 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "1f7b28e3e7c7",
+      "title": "Terapias digitales para entrenar a los padres en el TDAH",
+      "published": "2026-12-28T12:02:11+00:00",
+      "summary": "Terapias digitales para entrenar a los padres en el TDAH&nbsp;&nbsp;Univadis",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV05teFg1QUV1N3V6a2ZqNlh0eEVKcjF4UnVVR0hudGYxMkZXNjQ3b2I1ajJzaFZpVkwzdGlxLTNKZ29haW5ydUlURlpsMzlLWWpOMTZydzRBMnBFTmlPRzRTdVU4c3pVTFRfRWZ3b3lDcjdtQm9LU3RLWkFXeThpOGREQmZsekVkT3hvdXBDUmhZREY4Y1Zj?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH"
+        }
+      ]
+    },
+    {
+      "id": "40651951e420",
+      "title": "Ordenan a colegio privado matricular a adolescente con TDAH",
+      "published": "2026-12-27T12:00:00+00:00",
+      "summary": "Ordenan a colegio privado matricular a adolescente con TDAH&nbsp;&nbsp;Judiciales.net",
+      "sources": [
+        {
+          "name": "Judiciales.net",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVRwLVltNTN0NkoxQlhUYzc1dWp0Y1duX1ZQVWo3ZWwwLUJ6WEgtNUhQcXV3LWltRGswMnNkaUg2ZWhhUWNrLTBKSk5xOWZfeUNCYzZUUnpJcUpIc2RMYnZuSlZfd2l1bV9VbWdESDV6dkU0RHc5ZTZTcjRWaVItakhjdjNzcTJKckd5WmlOcnE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH"
+        }
+      ]
     },
     {
       "id": "3b90dba9d11c",
@@ -2806,25 +3120,6 @@
           "keyword": "naproxeno",
           "name": "Naproxeno",
           "url": "/drugs/naproxeno/"
-        }
-      ]
-    },
-    {
-      "id": "199eef3a9ff7",
-      "title": "Entre tensiones de EU contra la isla... Cuba aprueba medicamento para tratar el Alzheimer leve o moderado",
-      "published": "2026-12-27T22:13:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Milenio",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzdvX2NSUGhrMklBTG9rUy1qakFadmdwaTl4Qk44Z3VVR2RoMWVNdzhodTlfNTFZZHdJd1JhVjNObDJtamkxZS1RV2xsZTgya2RUNS1aNGliMnRCQ3Q5QVJOMnFXTmg2ZTR0c29pNkNfbE9yZUtZRjNkOVpiQjZabXRqcGQ5Zk9KV2F2Y0xkWHY3RktkMlZXd2xUZFDSAZwBQVVfeXFMUGR0cVlLZFpEei1td211SVBPT0h5b0RQT013ZmVUN2ExMjl2Q2FWcm1KdjhlYjBUeUNNZ2l2T3BFczQ5Z2dkXzlaZFB6djd3YzNfMG1NYkRpUnlpM3VYNm1lSGd2bmhCMVpzUDlhTmpVUEhtRVR3MXhrclVLUXhWTUlxOVJpWlF0bVhmTlhaQ012NHFHRGdPR3NMYXVX?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "alzheimer"
         }
       ]
     },

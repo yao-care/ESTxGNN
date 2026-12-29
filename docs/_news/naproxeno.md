@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Naproxeno. 4 indicaciones predichas."
 permalink: /news/naproxeno/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Naproxeno
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Naproxeno?">
-<strong>Naproxeno</strong> tiene actualmente <strong>2 noticias</strong> y 4 indicaciones predichas.
+<strong>Naproxeno</strong> tiene actualmente <strong>3 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina las indicaciones predichas por IA para Naproxeno con las ú
 <p><a href="{{ '/drugs/naproxeno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Dengue: EsSalud advierte que ibuprofeno y naproxeno pueden causar hemorragias - Diario La Opinión Ica](https://news.google.com/rss/articles/CBMitgFBVV95cUxOODlmd3RVNjNjX0ZRVy1Idm15MmdLQVZkTXlFSTU2Vm95RENqMjVrSFAtZUlqblJTRUdsSDFtY0t6UDRMdUZjdXVVY1dDLXRudzRnaG1Ca2FUN1dzTnRYSnFVblRFVDBnNWZ1ZjJIekFkMEhBbkRrdkJkV0JlcGx6TWR2NGVMV3Iyd2ROUm5HLWdUdkpUbDFFZnhFQl9rWHVTZlZOalVVWm1ISy0zeV9MQ3VuOTUydw?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Ibuprofeno</span> <span class="news-drug-tag">Naproxeno</span>
+
+<span class="news-basis">Relación: “naproxeno” → la noticia menciona este medicamento</span>
+
+Fuente: [Diario La Opinión Ica](https://news.google.com/rss/articles/CBMitgFBVV95cUxOODlmd3RVNjNjX0ZRVy1Idm15MmdLQVZkTXlFSTU2Vm95RENqMjVrSFAtZUlqblJTRUdsSDFtY0t6UDRMdUZjdXVVY1dDLXRudzRnaG1Ca2FUN1dzTnRYSnFVblRFVDBnNWZ1ZjJIekFkMEhBbkRrdkJkV0JlcGx6TWR2NGVMV3Iyd2ROUm5HLWdUdkpUbDFFZnhFQl9rWHVTZlZOalVVWm1ISy0zeV9MQ3VuOTUydw?oc=5)
+
+---
 
 ### [¡Cuidado con automedicarse si tienes dengue! El ibuprofeno y naproxeno pueden causar hemorragias - Perú Informa](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmIwSW45RUN1OTR3RlR1NFItTE9iQy05NXotR3JpOUpEclk2VWQ1aEJSdkxlUVNmOEs3cjZ0dS1VT0FjdWw3amNVZV9ES05vaDlaU1JDeE01cld6TVBtSnBDX1JuLUxZOGp1V3FFS2VOOFhYWUhpd2V2YjNtbGlSU0ZmSFlJWUFHZER5RnNKZzNHWmJlbWhwV0l6amk0V0VXcllZY0JqdTNiUEVycEVqdUl6MFpzaU9HaGlhT3ktbUM?oc=5)
 

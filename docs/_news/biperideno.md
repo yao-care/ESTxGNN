@@ -64,6 +64,16 @@ Fuente: [Diario HOY – En Paraguay y el Mundo](https://news.google.com/rss/arti
 
 ---
 
+### [Terapias digitales para entrenar a los padres en el TDAH](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmwwZkFJMFlQc0Z0NXZsbEJkcldOSHo0MGtsTkh4dnhNQklseEVEMHZCTmRQTXlZZnBHWHFGMW90d1VnMmxub0VVYVRndlNCdVIwVW1tZ2Zwc2NCZUtpMlF1ZlpZRlNJRUFtYm5IWUx0ZW1VTHhNTEJWS0FvMTJYOXg3c2d0eGVFblZIR2toNjdLejY4MmpteGE3b010U2tvbzhxdXNMeFN5dzVCdmtNd3VUSVdEc1gwMG1nZ3BrNEU5ZjdFZ0l1cFc3WnRxS0k?oc=5)
+
+2026-12-28 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmwwZkFJMFlQc0Z0NXZsbEJkcldOSHo0MGtsTkh4dnhNQklseEVEMHZCTmRQTXlZZnBHWHFGMW90d1VnMmxub0VVYVRndlNCdVIwVW1tZ2Zwc2NCZUtpMlF1ZlpZRlNJRUFtYm5IWUx0ZW1VTHhNTEJWS0FvMTJYOXg3c2d0eGVFblZIR2toNjdLejY4MmpteGE3b010U2tvbzhxdXNMeFN5dzVCdmtNd3VUSVdEc1gwMG1nZ3BrNEU5ZjdFZ0l1cFc3WnRxS0k?oc=5)
+
+---
+
 ### [Terapias digitales para entrenar a los padres en el TDAH](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV05teFg1QUV1N3V6a2ZqNlh0eEVKcjF4UnVVR0hudGYxMkZXNjQ3b2I1ajJzaFZpVkwzdGlxLTNKZ29haW5ydUlURlpsMzlLWWpOMTZydzRBMnBFTmlPRzRTdVU4c3pVTFRfRWZ3b3lDcjdtQm9LU3RLWkFXeThpOGREQmZsekVkT3hvdXBDUmhZREY4Y1Zj?oc=5)
 
 2026-12-28 <span class="news-indication-tag">TDAH</span>
@@ -531,16 +541,6 @@ Fuente: [ENCLM](https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2FDNmpEcnF
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ3JVWG1CUlk0eVktLVdDdDU2V09fdllkV3RDME9tSUVTTGhjYmk5cEI4MkVMNk1MSkR3VGRwbjlrV2hIeW5DcmdTcGpVUVZBc3ZLVU9ScG41elVoRFVxVzVSYUIzNWRldk9kT1hOVHJ1d2tzdTZldHRtT2hrenQxSzFuQmp0dkhuQUgyaHB4dHlzdF9MNjFLTFZkTURLTFAtQXNOWF9pay14dVAzamdYV1ktOVExWkdWSEpCUDEyNzNOUEl6ckpkUTN2TW9ReWk0WnRBaXhvV2dWQQ?oc=5)
-
----
-
-### [Brand Engagement Network presenta un plan para cumplir las normas de Nasdaq y solicita una prórroga de 180 días](https://news.google.com/rss/articles/CBMibEFVX3lxTE5UVG0zRnFWMEZKZU85MFlJMWpSa1lzWVcyd3pocWcxSldwNWlsNWUtUEZJQjNDbURhVksySnd4T01tN1JsbDdSaHlXWlEwLTVobEhKMkd5Y0dzeGRIQ2RUYlJtTG8tU2lhTkRpMw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE5UVG0zRnFWMEZKZU85MFlJMWpSa1lzWVcyd3pocWcxSldwNWlsNWUtUEZJQjNDbURhVksySnd4T01tN1JsbDdSaHlXWlEwLTVobEhKMkd5Y0dzeGRIQ2RUYlJtTG8tU2lhTkRpMw?oc=5)
 
 ---
 

@@ -62,6 +62,16 @@ Fuente: [Diario HOY – En Paraguay y el Mundo](https://news.google.com/rss/arti
 
 ---
 
+### [Terapias digitales para entrenar a los padres en el TDAH](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmwwZkFJMFlQc0Z0NXZsbEJkcldOSHo0MGtsTkh4dnhNQklseEVEMHZCTmRQTXlZZnBHWHFGMW90d1VnMmxub0VVYVRndlNCdVIwVW1tZ2Zwc2NCZUtpMlF1ZlpZRlNJRUFtYm5IWUx0ZW1VTHhNTEJWS0FvMTJYOXg3c2d0eGVFblZIR2toNjdLejY4MmpteGE3b010U2tvbzhxdXNMeFN5dzVCdmtNd3VUSVdEc1gwMG1nZ3BrNEU5ZjdFZ0l1cFc3WnRxS0k?oc=5)
+
+2026-12-28 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmwwZkFJMFlQc0Z0NXZsbEJkcldOSHo0MGtsTkh4dnhNQklseEVEMHZCTmRQTXlZZnBHWHFGMW90d1VnMmxub0VVYVRndlNCdVIwVW1tZ2Zwc2NCZUtpMlF1ZlpZRlNJRUFtYm5IWUx0ZW1VTHhNTEJWS0FvMTJYOXg3c2d0eGVFblZIR2toNjdLejY4MmpteGE3b010U2tvbzhxdXNMeFN5dzVCdmtNd3VUSVdEc1gwMG1nZ3BrNEU5ZjdFZ0l1cFc3WnRxS0k?oc=5)
+
+---
+
 ### [Terapias digitales para entrenar a los padres en el TDAH](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV05teFg1QUV1N3V6a2ZqNlh0eEVKcjF4UnVVR0hudGYxMkZXNjQ3b2I1ajJzaFZpVkwzdGlxLTNKZ29haW5ydUlURlpsMzlLWWpOMTZydzRBMnBFTmlPRzRTdVU4c3pVTFRfRWZ3b3lDcjdtQm9LU3RLWkFXeThpOGREQmZsekVkT3hvdXBDUmhZREY4Y1Zj?oc=5)
 
 2026-12-28 <span class="news-indication-tag">TDAH</span>
@@ -529,16 +539,6 @@ Fuente: [Xataka Ciencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbk
 <span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
 
 Fuente: [Ella e Online](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZktEemlZd1hfZkpzX2pSN0dJazRHaU1pN3lyWGM1NFhCSHdhQ1lPdG9BX052TzFaLWZCaHh2eXIwYXFsVi10M3ZvZTdVU0hjeUtsQ21iOEozUldqWkpldUFlZ211S2JYQTEtUE1NYU10bXNDbGRvbW1lUmgyZW1nVEgteU1JWEdMbV9aWlhMREx6VEV6eWxMbVVaVEtpSXNhYzNfLVBIazdKMFNhdTBuM2JBVHpXMWluV2d1SU0xRXVGd0ZrQ05oT0I0UVhoLVJwQWJwLTdYenJXVlNpNTNZQkNXcVhTUzVMSjNDUW9KSWwzZm5vOUItTDM1UVlCZko1aG42UHdnOFNQR3BKdlg3b1pqNzU?oc=5)
-
----
-
-### [Dieta baja en FODMAP: el error de convertir en permanente una solución temporal para el colon irritable](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlp4RWJRMkVRUFZ2bE9VZHNoclZBTTg5UzFmMUNGdnhISkl3aDBJWlJDTkNOZVdPX3FIR3ZDbUtDNUNDY0t3VC1qek5XYVo2SUFqanJGa3RfYnZvWk1pNWUxdTZUcHBldHpGdGdPQkRIM0xSZ3NUZnZVQmlnTXZ1YnBHeEZHa2J2dGk5bXdxUkpCTEZNZU5DeEJWc2FoTUI5Skdya0gtWUxZR2FYMThSNVltVk3SAboBQVVfeXFMTWRBcXJndktaN3VaanhsQUxqNFlib25TOEZhV1gwX1lFU0hYUTczekQ1U2hIUFhGb1B5OU5FR3MyOU1wRDlweWNuN0ZhalpFWjltbW92R1Z6X042LTJYc2Jqb3VVTnRzS2xCbUplMks1a19pVHZpNExqa0Y4Nnk4TEdBWlE5b1NIOTJZS2NPUTc2MDdZQm5fNDF6WklDYkJQY1diRXZWejVnenRFWVFtQXJmYXhkdk5tMkJR?oc=5)
-
-2026-12-13 <span class="news-indication-tag">colon irritable</span>
-
-<span class="news-basis">Relación: “colon irritable” → indicación predicha «irritable bowel syndrome» (L5)</span>
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlp4RWJRMkVRUFZ2bE9VZHNoclZBTTg5UzFmMUNGdnhISkl3aDBJWlJDTkNOZVdPX3FIR3ZDbUtDNUNDY0t3VC1qek5XYVo2SUFqanJGa3RfYnZvWk1pNWUxdTZUcHBldHpGdGdPQkRIM0xSZ3NUZnZVQmlnTXZ1YnBHeEZHa2J2dGk5bXdxUkpCTEZNZU5DeEJWc2FoTUI5Skdya0gtWUxZR2FYMThSNVltVk3SAboBQVVfeXFMTWRBcXJndktaN3VaanhsQUxqNFlib25TOEZhV1gwX1lFU0hYUTczekQ1U2hIUFhGb1B5OU5FR3MyOU1wRDlweWNuN0ZhalpFWjltbW92R1Z6X042LTJYc2Jqb3VVTnRzS2xCbUplMks1a19pVHZpNExqa0Y4Nnk4TEdBWlE5b1NIOTJZS2NPUTc2MDdZQm5fNDF6WklDYkJQY1diRXZWejVnenRFWVFtQXJmYXhkdk5tMkJR?oc=5)
 
 ---
 

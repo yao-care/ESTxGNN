@@ -1,6 +1,6 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T03:13:25.897297+00:00",
+  "fetched_at": "2026-12-29T03:46:42.704189+00:00",
   "count": 83,
   "queries": [
     "Síndrome de la persona rígida clásica",
@@ -64,7 +64,7 @@
     "adenocarcinoma de colon",
     "adenocarcinoma endocervical"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
       "id": "ebec7e22a11c",
@@ -405,14 +405,27 @@
       "query": "TDAH"
     },
     {
-      "id": "1f7b28e3e7c7",
+      "id": "81c773f0a061",
+      "title": "\"Después de los 50, la vida recién comienza\": Andrea Galeano sigue conquistando sueños y va por Miss Carnaval - NOVA Chaco",
+      "published": "2026-12-28T12:06:17+00:00",
+      "summary": "\"Después de los 50, la vida recién comienza\": Andrea Galeano sigue conquistando sueños y va por Miss Carnaval&nbsp;&nbsp;NOVA Chaco",
+      "sources": [
+        {
+          "name": "NOVA Chaco",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeExOVVN0SVVvR05xTllhcmh0Znl4emtfUFRfdU5Ea0R6TTRkeVJUb1dDU25XazNzMTZTald1ZEFfZ0MwSmVJRUE3TWlicTZlY2NTS01lRHR6LXZOSjFSUldpa2lxZXdQd0hJVGVTeTFmWDB3Qkh1QjRiRHNPcXlNb01vSjVQR2FnY19OdlNWVlZLNkctY2p2TDVnZjRvaDBFbTUxRmNKUkpCbER1Tk4yRXVmUnVBdDcxdF9wNXlPdWJ1eWJLZURlaTJFOFFaLWZJNXZscGMzTXU5T29tNVZsVnBMZXR0XzJueDJ5UVVvX1FGU0RSenpRdXl3?oc=5"
+        }
+      ],
+      "query": "TDAH"
+    },
+    {
+      "id": "0a34e2e45001",
       "title": "Terapias digitales para entrenar a los padres en el TDAH - Univadis",
       "published": "2026-12-28T12:02:11+00:00",
       "summary": "Terapias digitales para entrenar a los padres en el TDAH&nbsp;&nbsp;Univadis",
       "sources": [
         {
           "name": "Univadis",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV05teFg1QUV1N3V6a2ZqNlh0eEVKcjF4UnVVR0hudGYxMkZXNjQ3b2I1ajJzaFZpVkwzdGlxLTNKZ29haW5ydUlURlpsMzlLWWpOMTZydzRBMnBFTmlPRzRTdVU4c3pVTFRfRWZ3b3lDcjdtQm9LU3RLWkFXeThpOGREQmZsekVkT3hvdXBDUmhZREY4Y1Zj?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmwwZkFJMFlQc0Z0NXZsbEJkcldOSHo0MGtsTkh4dnhNQklseEVEMHZCTmRQTXlZZnBHWHFGMW90d1VnMmxub0VVYVRndlNCdVIwVW1tZ2Zwc2NCZUtpMlF1ZlpZRlNJRUFtYm5IWUx0ZW1VTHhNTEJWS0FvMTJYOXg3c2d0eGVFblZIR2toNjdLejY4MmpteGE3b010U2tvbzhxdXNMeFN5dzVCdmtNd3VUSVdEc1gwMG1nZ3BrNEU5ZjdFZ0l1cFc3WnRxS0k?oc=5"
         }
       ],
       "query": "TDAH"
@@ -452,19 +465,6 @@
         {
           "name": "Teletrece",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0dNYkRhRWdaTWh2aURkaGhnVVBEYjJrdWdISHdNZ3E2YnBsNTJtQXpyWHRSaFNBZ1MtUmx1MEdHRlNqUzZDWk9BbGdFMkJpSE1oYmhPUjlXd0ptNDNWMG1rNHNOTmhMdDJvQVBBRUR5ZVdRbGZSVDdOblNLOHF3SVZ0ZHR2ZERZZlRMcU9MRmdyN2NPVk05ZHA5ZWIzUFFkNGxDTFJGd1JEemZzMEVDQnRaZGNCRjdyTnNpemh4ZGVCYTF6dWhv?oc=5"
-        }
-      ],
-      "query": "TDAH"
-    },
-    {
-      "id": "40651951e420",
-      "title": "Ordenan a colegio privado matricular a adolescente con TDAH - Judiciales.net",
-      "published": "2026-12-27T12:00:00+00:00",
-      "summary": "Ordenan a colegio privado matricular a adolescente con TDAH&nbsp;&nbsp;Judiciales.net",
-      "sources": [
-        {
-          "name": "Judiciales.net",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVRwLVltNTN0NkoxQlhUYzc1dWp0Y1duX1ZQVWo3ZWwwLUJ6WEgtNUhQcXV3LWltRGswMnNkaUg2ZWhhUWNrLTBKSk5xOWZfeUNCYzZUUnpJcUpIc2RMYnZuSlZfd2l1bV9VbWdESDV6dkU0RHc5ZTZTcjRWaVItakhjdjNzcTJKckd5WmlOcnE?oc=5"
         }
       ],
       "query": "TDAH"
