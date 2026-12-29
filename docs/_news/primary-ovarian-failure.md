@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre menopausia precoz (primary ovarian failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre menopausia precoz (primary ovarian failure). 6 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre menopausia precoz (primary ovarian failure). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/primary-ovarian-failure/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre menopausia precoz (primary ovarian failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre menopausia precoz (primary ovarian failure)?">
-<strong>menopausia precoz (primary ovarian failure)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
+<strong>menopausia precoz (primary ovarian failure)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «menopausia precoz» y
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [Preeclampsia, menopausia precoz o disfunción eréctil: las señales que pueden alertar de un riesgo cardiovascular](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5)
 
@@ -70,14 +70,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR3lQNGxVO
 2026-12-01
 
 Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVVRrcWxXWFZCM3pNSmpfT0cwX0JSbHFRMmt4Qm1ORS1uWnR6ODdUYjNTRnRuN0JOODhyYjVaLV9JVGJBTTJTVTVJMlp6V1llYXpER2NJazhRcXVSVW5wYlpTTWpfWmRFN2hwTTBiV2pQQk04RWxtVkgtdGxzLTFVbDBRT3pVZkJGMGlqLS01bmdybG00MTZuNFc5U3lJTm1NU3hHZFNWdW1sZml4RE5MT0c0bUxVc29GbDdldGM0ZDFCTHBHdzhPcGN5bUF4cHdsenJN?oc=5)
-
----
-
-### [Els expertos alertan que la menopausia precoz eleva un 40% el riesgo cardíaco - El Món](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDZ4NDhwVTNaMk83Sjl5dVJCemtuSWNLN2g0MDBXVTlGUnNoOVh3c04xVXZlcERjYjNYdXRHRU1aa3pwX3ZMSkFaZzI3enhyNlZ0NDRrTWNyOVdiMG5LTjREMzliLXExNVExa2I0UjQ2V0tCRC0zSDdiYTlaNzh3LUlKdGE3ZUpKZ2lnM2E5MWxaV05RY3ZyMnlFTkgyQWdFcm1zTU16YUt1SUN0cWZnaFlNWEdsN0lidGZDUzdFOA?oc=5)
-
-2026-11-29
-
-Fuente: [El Món](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDZ4NDhwVTNaMk83Sjl5dVJCemtuSWNLN2g0MDBXVTlGUnNoOVh3c04xVXZlcERjYjNYdXRHRU1aa3pwX3ZMSkFaZzI3enhyNlZ0NDRrTWNyOVdiMG5LTjREMzliLXExNVExa2I0UjQ2V0tCRC0zSDdiYTlaNzh3LUlKdGE3ZUpKZ2lnM2E5MWxaV05RY3ZyMnlFTkgyQWdFcm1zTU16YUt1SUN0cWZnaFlNWEdsN0lidGZDUzdFOA?oc=5)
 
 ---
 

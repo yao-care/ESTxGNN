@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cobimetinib. 9 indicaciones predichas."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Cobimetinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cobimetinib?">
-<strong>Cobimetinib</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Cobimetinib</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Cobimetinib con las 
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Resumen semanal: Los episodios metabólicos de Moderna caen un 54% y su terapia contra el melanoma obtiene revisión prioritaria de la FDA](https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZW1ZNFpScU5tSHdmVHM4RFp5cEZ0UkJicThPS1o3QjUyR3dmdUJpeVZ6ZEVIYkE2UW1hSGZSUGRsTXFWSkJlSURrUktnZ1N0Vlo3TXNWUzYwOGRDdC1RYlRlcVduRmNqbVNiWA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación original</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZW1ZNFpScU5tSHdmVHM4RFp5cEZ0UkJicThPS1o3QjUyR3dmdUJpeVZ6ZEVIYkE2UW1hSGZSUGRsTXFWSkJlSURrUktnZ1N0Vlo3TXNWUzYwOGRDdC1RYlRlcVduRmNqbVNiWA?oc=5)
+
+---
 
 ### [La FDA revisará con prioridad la psilocibina de Compass y la terapia contra el melanoma de Moderna y Merck - Yahoo Finanzas](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXVhQzNsclJTemduUHRUVmZMeWJmTGJkamJLU2ZEU3BlaEdfb0dXVnR2TUVIV1ZnSDNLT3dyY2JhQTRabmhrSEQ0MExGRzB3V2l0YzhWRFNlMGpma1ZGQzVjeG91aTZhUFhIeGRvMTk4MXBlR1FPd0hvbzVHVGk1eWhRdnJmM2U0WnBrcHVxamJyWnVTb09MbGlOWXdNX1JF?oc=5)
 

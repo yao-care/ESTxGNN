@@ -41,6 +41,16 @@ Esta página combina las indicaciones predichas por IA para Docetaxel con las ú
 
 ## Noticias relacionadas (50)
 
+### [Mauchis contra el cáncer dona medicamentos por S/ 1 millón a pacientes con mieloma múltiple](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">mieloma múltiple</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Serperuano](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
+
+---
+
 ### [Una vacuna a medida contra el cáncer de pulmón para un paciente extremeño: el Universitario de Badajoz participa en un ensayo internacional - La Crónica de Badajoz](https://news.google.com/rss/articles/CBMipgFBVV95cUxQek13TXN0aUdRcVBiUkY1cWNEaEZ2T1NYOVExVEpOamZJN2xxT2pVV3BqU3daUy1ybmMzVEJYZFdfY0xuRU5sS1VUbVNTM0gtT3V2YWhERFhjX0ZtNXBIbHk5ZHBkYmtDam9VOUdkNndQUHpWUmFqNmFmYXRwUzNkQmxjWGI3WjdHTThkekdRWGtySUh6Tzc1bHlnRjBLMEVPYXNRcmxR0gGrAUFVX3lxTE1saHYzaTFURVNnbEFMaVUybjR3eFdCT2VPTi1taWZVdnY3UVZZb2JaREM1elQ0UXM0Y3B5MlhIQlZVLUFROVZGU0hqN1MzOUhJa0pTbHR0NkM3VDBtT1RheHhzdThIWGdNdWJuV18xRHJDY3g4dmhMQkxUNmVnd01OaFREOW5OeGJ6NndnaW1Rd3JyZ0ZSa3EyNENUY0dNNV9NUlZ1Yl82VzVTTQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cáncer</span>
@@ -528,16 +538,6 @@ Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaTVKO
 <span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDM0WXBvZWhLOTNsVGh6bGVIRTljMF9USkgzWjFYNF9IVU45QzFub3MwMFdxNHFsMFZ2ZHNmZ3VlVGVMbDlmTWdqNG5WVUN5STZINlU4SF80dTdIU1RETW4zdmN3RDh6RWJRblBiNFQ3aUNNajJyN001RXpDRUxXVU5jSWVnNktWUWU0TFE1V0FybnFpM3NzX0VKcVM4bHh5MUR0TUUwcU9MRkJaZVpfMExJaS1OdUZuSE1kaXAwdnBKbTFBNzRqV2RZbHQ3SmpFcFprN0NjQ0NndFJKWnZGdg?oc=5)
-
----
-
-### [🔴 Murió un histórico arquero de la Premier League tras una dura batalla contra el cáncer - La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
 
 ---
 

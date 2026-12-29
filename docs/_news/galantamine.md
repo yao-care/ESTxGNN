@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>36 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>37 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (37)
+
+### [Internacional | Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer - Portal Red Salud](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZk4tQUpWSUY0RnN4akRsbXhYZUJlZzFyUE9OVTRsb2xOd2MtRVU0aGt0TURYWDNPdnV4MEVMWFBqVEhoU3J0QmNuU29yWjVYUnI4ZVY2UDBxUkRLUzk2S0VuY2pJTVFUSUk4RXNHYUphaFdlS294dUY0SjZlMWFzdWhlVU9OZnEzeHUtcE0tWVBlNXhUYThmMHZQcnJFRU9uQ3dsOUVDV19hMHZITG1rcDNFNk9OeUZQUVlkdjVXdUI1elpSZGViV1RISE4?oc=5)
+
+2026-12-29 <span class="news-indication-tag">alzheimer</span>
+
+<span class="news-basis">Relación: “alzheimer” → indicación original</span>
+
+Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZk4tQUpWSUY0RnN4akRsbXhYZUJlZzFyUE9OVTRsb2xOd2MtRVU0aGt0TURYWDNPdnV4MEVMWFBqVEhoU3J0QmNuU29yWjVYUnI4ZVY2UDBxUkRLUzk2S0VuY2pJTVFUSUk4RXNHYUphaFdlS294dUY0SjZlMWFzdWhlVU9OZnEzeHUtcE0tWVBlNXhUYThmMHZQcnJFRU9uQ3dsOUVDV19hMHZITG1rcDNFNk9OeUZQUVlkdjVXdUI1elpSZGViV1RISE4?oc=5)
+
+---
 
 ### [Los medicamentos tipo Ozempic podrían estar relacionados con un menor riesgo de demencia - El Debate](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjVnV0VLY0puQldxdldmdjZhbnl2OVZhTG1GNjVGY0JQamxnZDEwRHZiNWktOV9EclZMaC1mVkdZS3dzU2FBVS04VnFOOWswN2hPcjM3VEUzTVFoVzRzSTBncVg3aFJNYWN3dXZPczNlcUI5WkdORGZWNEJwdEF3TFR1SUg0WEVJdXMzYUx4UnJhQ09CXzFtZC0yLUdKa1lHQm8wSE5LVTRhOHd2cHUzVkZ4WExmLUhxZWJXVmlLMzVEdHZYcVNtbHNUUWRYUUNNc3hnNXp0Tm5OTHh3MDB2TdIB5gFBVV95cUxOYVJGTndWd3R3eGRQQlBJbFhGUUoxODVSRWpsME9JRHlKY3F5MGYzbnFhM1diWTNTSFlza1Y0aEY0RVZySGhZRkhzdHh0UG81UEtXMWFWa3V3TUdhU3BzWTB6Q2tQeFpFS1g2bHJLcDluMFVEN2ZyWFQ0MkhkU3B3YmY4bWFtWVloTGFVanFTaWQ3RlBFSkgybk1hRWl6U3FlTDRaZjhDWkMyRkZ1cm0wWVhsMlpqWlZBTC1sWkl2dTBCRWRIMzdwQXc4bV85LVhVQV84Zk80TldFYUFVeXk1dm5zckt2QQ?oc=5)
 

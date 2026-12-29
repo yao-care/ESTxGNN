@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Fludarabina con las 
 
 ## Noticias relacionadas (50)
 
+### [Mauchis contra el cáncer dona medicamentos por S/ 1 millón a pacientes con mieloma múltiple](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">mieloma múltiple</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3); “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
+
+Fuente: [Serperuano](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
+
+---
+
+### [La FDA aprueba Zenddmya y abre una nueva disputa por el mieloma múltiple](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSUhBMGZuV1d4ZXVHV1FOcEZHQnp6UkFmMjAzVE1Rd0VaTS0tRzAxbmFyVTJOT2QtZkNLZ25WUlRVekNibU5Ob2FSWmI0RnhfMnhzamNRUUhaZktCT3lyNmI3VHZoOXM2LVRZdkRsV3lVYkczeEpaUG1faHZtcGJBZWd0YllidnhaQnowRDBuMDdBOUdqcDRqUnkzLXBuRkhyazZkZDROM24xeWdRZmFKam5R?oc=5)
+
+2026-12-28 <span class="news-indication-tag">mieloma múltiple</span>
+
+<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
+
+Fuente: [DiarioBitcoin](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSUhBMGZuV1d4ZXVHV1FOcEZHQnp6UkFmMjAzVE1Rd0VaTS0tRzAxbmFyVTJOT2QtZkNLZ25WUlRVekNibU5Ob2FSWmI0RnhfMnhzamNRUUhaZktCT3lyNmI3VHZoOXM2LVRZdkRsV3lVYkczeEpaUG1faHZtcGJBZWd0YllidnhaQnowRDBuMDdBOUdqcDRqUnkzLXBuRkhyazZkZDROM24xeWdRZmFKam5R?oc=5)
+
+---
+
 ### [Una vacuna a medida contra el cáncer de pulmón para un paciente extremeño: el Universitario de Badajoz participa en un ensayo internacional - La Crónica de Badajoz](https://news.google.com/rss/articles/CBMipgFBVV95cUxQek13TXN0aUdRcVBiUkY1cWNEaEZ2T1NYOVExVEpOamZJN2xxT2pVV3BqU3daUy1ybmMzVEJYZFdfY0xuRU5sS1VUbVNTM0gtT3V2YWhERFhjX0ZtNXBIbHk5ZHBkYmtDam9VOUdkNndQUHpWUmFqNmFmYXRwUzNkQmxjWGI3WjdHTThkekdRWGtySUh6Tzc1bHlnRjBLMEVPYXNRcmxR0gGrAUFVX3lxTE1saHYzaTFURVNnbEFMaVUybjR3eFdCT2VPTi1taWZVdnY3UVZZb2JaREM1elQ0UXM0Y3B5MlhIQlZVLUFROVZGU0hqN1MzOUhJa0pTbHR0NkM3VDBtT1RheHhzdThIWGdNdWJuV18xRHJDY3g4dmhMQkxUNmVnd01OaFREOW5OeGJ6NndnaW1Rd3JyZ0ZSa3EyNENUY0dNNV9NUlZ1Yl82VzVTTQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cáncer</span>
@@ -384,6 +404,16 @@ Fuente: [La Dorrego](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNTZiVX
 
 ---
 
+### [De la música a la literatura: Pablo Sánchez, líder de La Raíz, publica su primera novela tras dejar los escenarios al ser diagnosticado de un mieloma múltiple](https://news.google.com/rss/articles/CBMiogJBVV95cUxPeFJGR1pZWjlaanNsSHUtZ1VXc3U3NTNyaDhRdmNpSm9XNzlkNnU2Y2oxOFhwMVF2QTZtcGRNTmZzbGY2UVJ4UldnTkN2M3JwcXVxbUlLOHFvX0JPR0Z0TWc4d29uUDVSQlpydkRxcHBrQ2JjdVlkOGFUX0VpdEJIX0kzU01yVm5BWnloUmlVeGw2YVJhckJfRVljZS1namVfaU4tRnNaRzNkM04zMGFrX0MyQ3ZyRjlkbXJMZlRXdkdITmVwUi1xZUhlNHNqMktabkM2bXlyYjlSN2tFZjZUMUpKV09PREZLeWVmRDV3R1U5ZWNNcG1BUHVLbks0dU9ZWFFaV2dxU0VPeXZIa0l0ZlBFOF81Q1dTVE1fbDJqNzdWUdIBogJBVV95cUxQWHo3N1hTTllnTHBxSkhnSHJadkV0MnZsbmxVTkljNHhZeHU4amJjZjFhZF9fMjZLZV8wb1RlTFRuaG9RdVdvM21YNXRHTzB5VVVJZmV6MzQyUHRXYkgwczRNb0h6MkxoUkRuSURJZDA0TllxTlpjTzVKdVdydThMU29IdEpwUG5TaUo4UGVFU2c3dTRLdlFpZ1FXR192dXJDZGx5OC0tNXVtQXBHc1lJY1A5d20tWjFzbU91cWhMY3VmWVd5RWVSWlREbFFsbG5WbGZhNHg5d2psT0lyLVFXV1VMeTRtWVlfZl9faE95Ui1aY1NIaVliTW9JUmZUM0FkYzdJVEY2SFBvSkJ4TVhiNmZ6UEJYdWRVUFdvY2poYnNCQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">mieloma múltiple</span>
+
+<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
+
+Fuente: [LaSexta](https://news.google.com/rss/articles/CBMiogJBVV95cUxPeFJGR1pZWjlaanNsSHUtZ1VXc3U3NTNyaDhRdmNpSm9XNzlkNnU2Y2oxOFhwMVF2QTZtcGRNTmZzbGY2UVJ4UldnTkN2M3JwcXVxbUlLOHFvX0JPR0Z0TWc4d29uUDVSQlpydkRxcHBrQ2JjdVlkOGFUX0VpdEJIX0kzU01yVm5BWnloUmlVeGw2YVJhckJfRVljZS1namVfaU4tRnNaRzNkM04zMGFrX0MyQ3ZyRjlkbXJMZlRXdkdITmVwUi1xZUhlNHNqMktabkM2bXlyYjlSN2tFZjZUMUpKV09PREZLeWVmRDV3R1U5ZWNNcG1BUHVLbks0dU9ZWFFaV2dxU0VPeXZIa0l0ZlBFOF81Q1dTVE1fbDJqNzdWUdIBogJBVV95cUxQWHo3N1hTTllnTHBxSkhnSHJadkV0MnZsbmxVTkljNHhZeHU4amJjZjFhZF9fMjZLZV8wb1RlTFRuaG9RdVdvM21YNXRHTzB5VVVJZmV6MzQyUHRXYkgwczRNb0h6MkxoUkRuSURJZDA0TllxTlpjTzVKdVdydThMU29IdEpwUG5TaUo4UGVFU2c3dTRLdlFpZ1FXR192dXJDZGx5OC0tNXVtQXBHc1lJY1A5d20tWjFzbU91cWhMY3VmWVd5RWVSWlREbFFsbG5WbGZhNHg5d2psT0lyLVFXV1VMeTRtWVlfZl9faE95Ui1aY1NIaVliTW9JUmZUM0FkYzdJVEY2SFBvSkJ4TVhiNmZ6UEJYdWRVUFdvY2poYnNCQQ?oc=5)
+
+---
+
 ### [Fonasa y Minsal fijan meta de un millón de atenciones más en 2027: foco en oncología - Nuevo Poder](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWthOG4xQXM4d0hqbmJCWUhJdTU0Z0tTb2xyUXZsLTBkY2YxMjlVVUNaOW05VEVROVh2OHR1RGQ3LXdCY2NzVkxRQmZ2Y3JoTlVmOHgtNE1QX1RWcFE4RU4xYjM4QWk3YnREeFFPbzJlb1p5dnU3aF91OGxJalk2RU5EMmxmYVNjTWhDVFoyMzAzMVRzeUJidGtndkd0TnZYSFRCdDVoMVMwaHBKZC04?oc=5)
 
 2026-12-26 <span class="news-indication-tag">oncología</span>
@@ -504,43 +534,13 @@ Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaTVKO
 
 ---
 
-### [Fumar no solo provoca cáncer de pulmón, también cambia cómo se desarrolla: descubren cómo altera el tabaco las mutaciones tumorales - La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDM0WXBvZWhLOTNsVGh6bGVIRTljMF9USkgzWjFYNF9IVU45QzFub3MwMFdxNHFsMFZ2ZHNmZ3VlVGVMbDlmTWdqNG5WVUN5STZINlU4SF80dTdIU1RETW4zdmN3RDh6RWJRblBiNFQ3aUNNajJyN001RXpDRUxXVU5jSWVnNktWUWU0TFE1V0FybnFpM3NzX0VKcVM4bHh5MUR0TUUwcU9MRkJaZVpfMExJaS1OdUZuSE1kaXAwdnBKbTFBNzRqV2RZbHQ3SmpFcFprN0NjQ0NndFJKWnZGdg?oc=5)
+### [La FDA da aprobación acelerada a Zenddmya para el mieloma múltiple tras tres líneas de tratamiento](https://news.google.com/rss/articles/CBMiYkFVX3lxTE15dUpnSkE4TXVOVkx3a1RyYUxlLVlqNm9wVWQ5b19ZOVoyRS1ZTXRSSXF0OHhhUmxLX1RJR0t4S0k1RUFUWkJmQ2NrY2dCY19OeGs0ZndDVlBtV3ZCeElXUlpR?oc=5)
 
-2026-12-24 <span class="news-indication-tag">cáncer</span>
+2026-12-24 <span class="news-indication-tag">mieloma múltiple</span>
 
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
+<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
 
-Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDM0WXBvZWhLOTNsVGh6bGVIRTljMF9USkgzWjFYNF9IVU45QzFub3MwMFdxNHFsMFZ2ZHNmZ3VlVGVMbDlmTWdqNG5WVUN5STZINlU4SF80dTdIU1RETW4zdmN3RDh6RWJRblBiNFQ3aUNNajJyN001RXpDRUxXVU5jSWVnNktWUWU0TFE1V0FybnFpM3NzX0VKcVM4bHh5MUR0TUUwcU9MRkJaZVpfMExJaS1OdUZuSE1kaXAwdnBKbTFBNzRqV2RZbHQ3SmpFcFprN0NjQ0NndFJKWnZGdg?oc=5)
-
----
-
-### [🔴 Murió un histórico arquero de la Premier League tras una dura batalla contra el cáncer - La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
-
-Fuente: [La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
-
----
-
-### [Desarrollan una vacuna que podría evitar la reaparición del cáncer de páncreas después de la cirugía. - Comunidad Biológica](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkpQbGhCRGJ2TEVLTVhNdmJuMVJ5NmpJS29OQTdwNXhwT18yaXlnMFFtbGRSNGs2Qk9PTUthNDdQWjdiTXdhWFpJQThPYktxWlN4RlZDYWtzZU1RZmlvX3ZlTDRVUjVwMG15NDJPOFByeDV5b05ncXA1WmMyZUU4T3BR?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
-
-Fuente: [Comunidad Biológica](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkpQbGhCRGJ2TEVLTVhNdmJuMVJ5NmpJS29OQTdwNXhwT18yaXlnMFFtbGRSNGs2Qk9PTUthNDdQWjdiTXdhWFpJQThPYktxWlN4RlZDYWtzZU1RZmlvX3ZlTDRVUjVwMG15NDJPOFByeDV5b05ncXA1WmMyZUU4T3BR?oc=5)
-
----
-
-### [La FDA permite ensayar dióxido de cloro contra el cáncer](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ndkdoZ2d2YTR1LW5oMVk3OHJNYjhzcElmX3RpNlB2Nzlza01rcVlUbkVVd0ROSDZRbnBWUXpwcDZiRzYtbjRpaUZVTDdOREFrN0hCX20xTUhTOFEzS3QyQ29aa0RjRFFOczZEbC1wcDE?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
-
-Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ndkdoZ2d2YTR1LW5oMVk3OHJNYjhzcElmX3RpNlB2Nzlza01rcVlUbkVVd0ROSDZRbnBWUXpwcDZiRzYtbjRpaUZVTDdOREFrN0hCX20xTUhTOFEzS3QyQ29aa0RjRFFOczZEbC1wcDE?oc=5)
+Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiYkFVX3lxTE15dUpnSkE4TXVOVkx3a1RyYUxlLVlqNm9wVWQ5b19ZOVoyRS1ZTXRSSXF0OHhhUmxLX1RJR0t4S0k1RUFUWkJmQ2NrY2dCY19OeGs0ZndDVlBtV3ZCeElXUlpR?oc=5)
 
 ---
 

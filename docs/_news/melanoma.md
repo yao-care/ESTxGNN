@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre melanoma"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre melanoma. 3 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre melanoma. 4 noticias, 3 medicamentos relacionados."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre melanoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre melanoma?">
-<strong>melanoma</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
+<strong>melanoma</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ Esta página reúne las últimas noticias de salud sobre «melanoma» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Resumen semanal: Los episodios metabólicos de Moderna caen un 54% y su terapia contra el melanoma obtiene revisión prioritaria de la FDA](https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZW1ZNFpScU5tSHdmVHM4RFp5cEZ0UkJicThPS1o3QjUyR3dmdUJpeVZ6ZEVIYkE2UW1hSGZSUGRsTXFWSkJlSURrUktnZ1N0Vlo3TXNWUzYwOGRDdC1RYlRlcVduRmNqbVNiWA?oc=5)
+
+2026-12-28
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZW1ZNFpScU5tSHdmVHM4RFp5cEZ0UkJicThPS1o3QjUyR3dmdUJpeVZ6ZEVIYkE2UW1hSGZSUGRsTXFWSkJlSURrUktnZ1N0Vlo3TXNWUzYwOGRDdC1RYlRlcVduRmNqbVNiWA?oc=5)
+
+---
 
 ### [La FDA revisará con prioridad la psilocibina de Compass y la terapia contra el melanoma de Moderna y Merck - Yahoo Finanzas](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXVhQzNsclJTemduUHRUVmZMeWJmTGJkamJLU2ZEU3BlaEdfb0dXVnR2TUVIV1ZnSDNLT3dyY2JhQTRabmhrSEQ0MExGRzB3V2l0YzhWRFNlMGpma1ZGQzVjeG91aTZhUFhIeGRvMTk4MXBlR1FPd0hvbzVHVGk1eWhRdnJmM2U0WnBrcHVxamJyWnVTb09MbGlOWXdNX1JF?oc=5)
 

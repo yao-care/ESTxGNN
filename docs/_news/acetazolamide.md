@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamide. 10 indicaciones predichas."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamide?">
-<strong>Acetazolamide</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamide</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Acetazolamide con la
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (16)
+
+### [Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal - La Prensa de Reynosa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPLXZXVllQMHlwZHlkN2g0b1paQ0RlQWIxLWFnYWhwYTQ4cF9GQm84SGRyRS1Jc1ZGVTJ5Q3Bkbk1qY3VEOTFMTk94NGs5SFFBdU5DTjh2Q3VLRnY2ZDAzeW9MZ2NVNldQQ3hoMXpPZHRramFMdWR5TVJGRVU4ZHhBdndFakhMUjBqMDJTTWdJdzAyaWktMklKeVZiLUhaNjV0aGY4Ri1OUl90cDcySlVKcUhvaG1laGFhUzVxTXlrNnhnZHg1SUlhRXdTWW9EZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obstrucción intestinal</span>
+
+<span class="news-basis">Relación: “obstrucción intestinal” → indicación predicha «intestinal obstruction» (L5)</span>
+
+Fuente: [La Prensa de Reynosa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPLXZXVllQMHlwZHlkN2g0b1paQ0RlQWIxLWFnYWhwYTQ4cF9GQm84SGRyRS1Jc1ZGVTJ5Q3Bkbk1qY3VEOTFMTk94NGs5SFFBdU5DTjh2Q3VLRnY2ZDAzeW9MZ2NVNldQQ3hoMXpPZHRramFMdWR5TVJGRVU4ZHhBdndFakhMUjBqMDJTTWdJdzAyaWktMklKeVZiLUhaNjV0aGY4Ri1OUl90cDcySlVKcUhvaG1laGFhUzVxTXlrNnhnZHg1SUlhRXdTWW9EZw?oc=5)
+
+---
+
+### [Operan a Lupillo Rivera por obstrucción intestinal - Periódico AM](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVJ6eF96RTdqN2pwZVBGcjZldmhTOFFVcWxveW5pUUc5UFBiN2Fzc25lTkhsa0FlbS1CWHduZ25TbUxYbXBhdUE5c2R4SmxOODRKN24wcXFxc0ktS2VIc18yS1d1TmZ5UWR5bFJQYmhPQXJsLUM0ZmhUOXZEbnotRXVtZ2pkbnZzMWk5b0FiTUd4X1pSWlg5WlpNOVJmc2RRTnp2Q1Y5S0EwRkQwUmhtQm9KVmZFWHp5MGk3b3A1d1d1cFB0ZDRB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obstrucción intestinal</span>
+
+<span class="news-basis">Relación: “obstrucción intestinal” → indicación predicha «intestinal obstruction» (L5)</span>
+
+Fuente: [Periódico AM](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVJ6eF96RTdqN2pwZVBGcjZldmhTOFFVcWxveW5pUUc5UFBiN2Fzc25lTkhsa0FlbS1CWHduZ25TbUxYbXBhdUE5c2R4SmxOODRKN24wcXFxc0ktS2VIc18yS1d1TmZ5UWR5bFJQYmhPQXJsLUM0ZmhUOXZEbnotRXVtZ2pkbnZzMWk5b0FiTUd4X1pSWlg5WlpNOVJmc2RRTnp2Q1Y5S0EwRkQwUmhtQm9KVmZFWHp5MGk3b3A1d1d1cFB0ZDRB?oc=5)
+
+---
+
+### [Operarán a Lupillo Rivera por obstrucción intestinal en San Pedro - El Porvenir](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcVFZS1BqX2o3XzhZaW15cnZwZnd0Uk05VU5EczVBc0VEay1UOTdiZEdkODVLMm5qQjFPOUJMbHdJalRqYzF4VDZOSVJpRkZnZm12ZXpHRFd4ajJpemZEdnFTMDQzaWtmQUNtUEM4TG1VanlWNDBub1BFTFpLd2N5M2RTaHduWEFMNEFobVFlUnNwZWRHUHZGWTBjaFdsYzh2NmQ5UTZ1ONIBrAFBVV95cUxNRXpZWWMwcnJPWHQwY0hxYm9jMUc2d0hsQlV1YkRHMzN5TEMzYkdTUHEteHdSbHlXNWFrUER1aEhVcGFkTUlCY2hmRWxVQTBhdzNwbWp1eWNGWHM2UVNOU2xTY1RYeXBMTndQZDEtcWQ5enQyb1lPN3J4ZlVKdFBScG1JTlI2WU5Jbk5Ia3B0dElqNmxMM2RGLVM5NzQ4X3FoWTE2VmtreGNlRXpD?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obstrucción intestinal</span>
+
+<span class="news-basis">Relación: “obstrucción intestinal” → indicación predicha «intestinal obstruction» (L5)</span>
+
+Fuente: [El Porvenir](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcVFZS1BqX2o3XzhZaW15cnZwZnd0Uk05VU5EczVBc0VEay1UOTdiZEdkODVLMm5qQjFPOUJMbHdJalRqYzF4VDZOSVJpRkZnZm12ZXpHRFd4ajJpemZEdnFTMDQzaWtmQUNtUEM4TG1VanlWNDBub1BFTFpLd2N5M2RTaHduWEFMNEFobVFlUnNwZWRHUHZGWTBjaFdsYzh2NmQ5UTZ1ONIBrAFBVV95cUxNRXpZWWMwcnJPWHQwY0hxYm9jMUc2d0hsQlV1YkRHMzN5TEMzYkdTUHEteHdSbHlXNWFrUER1aEhVcGFkTUlCY2hmRWxVQTBhdzNwbWp1eWNGWHM2UVNOU2xTY1RYeXBMTndQZDEtcWQ5enQyb1lPN3J4ZlVKdFBScG1JTlI2WU5Jbk5Ia3B0dElqNmxMM2RGLVM5NzQ4X3FoWTE2VmtreGNlRXpD?oc=5)
+
+---
+
+### [Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQjh3Q08ydGkxUWx2VWUxSUdDSjhBRW44VkhLTU1Ia0xtZzktcU9jX0syUmtDWFN6QkdkdFpKYmtqS0VuWWxwd2JmX3FmbWIwMXFSSzZ2SGVJRk5pc2Q3c1d3SmhBSjhiZFZ3WE5sdzh1TTNwa3NiUV8wWk5wUWl1bnBZSGVjZVNGWURFMGJuajRYUzJTeVBhdjRadkgtaUpDRXJKMktYWHZzeDlIbXlzdmNnR2lKUnl0TjRKamlJQm54SFlv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">corazón de atleta</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “corazón de atleta” → indicación predicha «hypertrophic cardiomyopathy due to intensive athletic training» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQjh3Q08ydGkxUWx2VWUxSUdDSjhBRW44VkhLTU1Ia0xtZzktcU9jX0syUmtDWFN6QkdkdFpKYmtqS0VuWWxwd2JmX3FmbWIwMXFSSzZ2SGVJRk5pc2Q3c1d3SmhBSjhiZFZ3WE5sdzh1TTNwa3NiUV8wWk5wUWl1bnBZSGVjZVNGWURFMGJuajRYUzJTeVBhdjRadkgtaUpDRXJKMktYWHZzeDlIbXlzdmNnR2lKUnl0TjRKamlJQm54SFlv?oc=5)
+
+---
 
 ### [Aficamten mejora la miocardiopatía hipertrófica no obstructiva en un ensayo - Estrella Digital](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmYtRF9uaXBZclV3LUVJLXZKUzB6UFhoTjNCUGxzY0h1RFhlaENkTGxscmZnWU00ajZrSDN5Wlc0OUpfckJsOGczLVZaeXM2YzBXcGJ2ejliT0tWVTgyVlFWOXRkUXJfb1l1cDlMLTk5N3F5SGo3WnY0cUtVdmx2UTFqa0dSeVF3aHdIcGh3UXc3WU1BWlpFUWZFU3Nod19NQ29XdlFZUUJNbjZLWFRWc1IwdUZLZUhua2FMcjNVUUpIZ1pKQ1o2VXlYc3lFV1A1TFQ0SUJDNNIB3AFBVV95cUxQVUlRRjJZZDJZNm5EazI4WlJHS21JVW1YS1ltbkU2Q0NNak1XWmpROWUwOXliWGY3QWVJWFpPRHowbVZaclg4X1k5cFVHNUl3V0p4ZjE4OWp2dU5PaEpRZ2pHM1R0ZkFWSEdxWDJsbzcxX2FKSUVsaGZaempNM0ZPN25jdGU0YXdOMm5QYUJOYV9mSWF6ek1QTU5kTU5LOG0yRHBTMnkwck5WNjF6SFFNTUpxQk9fTkJDVnhHOHdzZ3BPdnltNFVFc3BJYkxWMlVpOURRWkk1OGxnSzdE?oc=5)
 

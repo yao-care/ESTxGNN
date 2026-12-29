@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre miocardiopatía (cardiomyopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 11 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 12 noticias, 2 medicamentos relacionados."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre miocardiopatía (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miocardiopatía (cardiomyopathy)?">
-<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
+<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>12 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «miocardiopatía» y e
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQjh3Q08ydGkxUWx2VWUxSUdDSjhBRW44VkhLTU1Ia0xtZzktcU9jX0syUmtDWFN6QkdkdFpKYmtqS0VuWWxwd2JmX3FmbWIwMXFSSzZ2SGVJRk5pc2Q3c1d3SmhBSjhiZFZ3WE5sdzh1TTNwa3NiUV8wWk5wUWl1bnBZSGVjZVNGWURFMGJuajRYUzJTeVBhdjRadkgtaUpDRXJKMktYWHZzeDlIbXlzdmNnR2lKUnl0TjRKamlJQm54SFlv?oc=5)
+
+2026-12-23
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQjh3Q08ydGkxUWx2VWUxSUdDSjhBRW44VkhLTU1Ia0xtZzktcU9jX0syUmtDWFN6QkdkdFpKYmtqS0VuWWxwd2JmX3FmbWIwMXFSSzZ2SGVJRk5pc2Q3c1d3SmhBSjhiZFZ3WE5sdzh1TTNwa3NiUV8wWk5wUWl1bnBZSGVjZVNGWURFMGJuajRYUzJTeVBhdjRadkgtaUpDRXJKMktYWHZzeDlIbXlzdmNnR2lKUnl0TjRKamlJQm54SFlv?oc=5)
+
+---
 
 ### [Aficamten mejora la miocardiopatía hipertrófica no obstructiva en un ensayo - Estrella Digital](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmYtRF9uaXBZclV3LUVJLXZKUzB6UFhoTjNCUGxzY0h1RFhlaENkTGxscmZnWU00ajZrSDN5Wlc0OUpfckJsOGczLVZaeXM2YzBXcGJ2ejliT0tWVTgyVlFWOXRkUXJfb1l1cDlMLTk5N3F5SGo3WnY0cUtVdmx2UTFqa0dSeVF3aHdIcGh3UXc3WU1BWlpFUWZFU3Nod19NQ29XdlFZUUJNbjZLWFRWc1IwdUZLZUhua2FMcjNVUUpIZ1pKQ1o2VXlYc3lFV1A1TFQ0SUJDNNIB3AFBVV95cUxQVUlRRjJZZDJZNm5EazI4WlJHS21JVW1YS1ltbkU2Q0NNak1XWmpROWUwOXliWGY3QWVJWFpPRHowbVZaclg4X1k5cFVHNUl3V0p4ZjE4OWp2dU5PaEpRZ2pHM1R0ZkFWSEdxWDJsbzcxX2FKSUVsaGZaempNM0ZPN25jdGU0YXdOMm5QYUJOYV9mSWF6ek1QTU5kTU5LOG0yRHBTMnkwck5WNjF6SFFNTUpxQk9fTkJDVnhHOHdzZ3BPdnltNFVFc3BJYkxWMlVpOURRWkk1OGxnSzdE?oc=5)
 

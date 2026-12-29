@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre diabetes (diabetes mellitus). 50 noticias, 2 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre diabetes (diabetes mellitus)
@@ -31,6 +31,14 @@ Esta página reúne las últimas noticias de salud sobre «diabetes» y enumera 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Universidad Santo Tomás Talca y Universidad Austral de Chile avanzan en investigación sobre daño renal asociado a la diabetes - Santo Tomás en Línea](https://news.google.com/rss/articles/CBMilwJBVV95cUxOaTF2R1R6MS1RdXk3RDZmZVVSbW1lM3AwMlRWY1FhbVMwVVB2RU9CVlRicm5UTWtqeHZtV2kyT3VZZWlDV2ZreXVzcy1QUmpGckhDN2VET0JtMmxXWF96UFBoSzRSa1B5MWV3OFhsa2llZk02SF9KdGljQ0l0QWFkd0RWaHJfTHZYaEQ4SGRkVVBHTlpoT1FyeHRFQnFZSWhmcVdfaE1WRW9mem1ySi1PSHd1XzVYeUFRdm1qX0RDdWRJNWxRcHlubVExc0VWNHdrTmcxSllvR0FmejZ4dkZTQnY5d2IwTzY3bUJqX1ZCX25tZU4tNXJUY3Y0eWdZaEJqaUVXX0pwRlIwTXBjYWZvN1R3UzF1UEk?oc=5)
+
+2026-12-28
+
+Fuente: [Santo Tomás en Línea](https://news.google.com/rss/articles/CBMilwJBVV95cUxOaTF2R1R6MS1RdXk3RDZmZVVSbW1lM3AwMlRWY1FhbVMwVVB2RU9CVlRicm5UTWtqeHZtV2kyT3VZZWlDV2ZreXVzcy1QUmpGckhDN2VET0JtMmxXWF96UFBoSzRSa1B5MWV3OFhsa2llZk02SF9KdGljQ0l0QWFkd0RWaHJfTHZYaEQ4SGRkVVBHTlpoT1FyeHRFQnFZSWhmcVdfaE1WRW9mem1ySi1PSHd1XzVYeUFRdm1qX0RDdWRJNWxRcHlubVExc0VWNHdrTmcxSllvR0FmejZ4dkZTQnY5d2IwTzY3bUJqX1ZCX25tZU4tNXJUY3Y0eWdZaEJqaUVXX0pwRlIwTXBjYWZvN1R3UzF1UEk?oc=5)
+
+---
 
 ### [La diabetes después de los 50 años podría ser una primera manifestación del cáncer de páncreas - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWkhSc0RxRkFCeXdkQkx3MUc3M1psei1jMVg1ODRPZEZXbXpKTDMzTjFrZEdtRnVCcndwcC1ka2hsSG4tRnFKMVROVl9XUm5iYXNvVjhYM3FkYmVPYjIxZjhhTFBYQ3ZjdVdKZmtMMjR0WjFaZHlxajdPUV9sUk9PbFBqUjB0bW0wWTFSTDI2c29DLXUzbHNmenR4amdITGxaRWxpbkZtVXQ2QmhuRnJqZ01NOS1uVC1GbmVtYXJkam9vZ0hBUld5U2tEaTBPVk0tRC1YQ1p1Yi0zWmtHRjFKeUFEajlrWHh1TXMxMnFLNmMtUFg2VWVQYtIB_gFBVV95cUxOc2dwM1owVFM2VGRPbnFUbGp5dWxNYXdIdk91el9JT0Z2UU1RSUZWRGdzY3owRFcxSV9vQkx4WnFqRHF1M0tfaFIxTGIxbWg1MkVvU05NdU1rTVdFcDFNcUJDZUFkb1BvU3BwcGtxcWdvOWpjSlo3MXpFNXFiTDVrZy1DY3lydzdKMFFHZ29lR3ByY0JocUh3blRlajYxSFRTaHFLRlV6SjFYXzRGNlJfTVRqaUtPUDN4NWttRlFueWI4dWd2UkhfNWxuQkpCa1ZNNlFXOXJ0TXNkLVFfUHpCa2E5cEZYRDVOMDQtRXU4cElJQVRwem8xMFBhaDZNdw?oc=5)
 
@@ -421,14 +429,6 @@ Fuente: [elmercurio.com.ec](https://news.google.com/rss/articles/CBMijwJBVV95cUx
 2026-12-03
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiWkFVX3lxTE14bElDMWc2S2VFM2YtemRjMzhTQXJmM25jeDdCODFnWjhuZU1jNkhzclN0LVNqYjl5WmtWbUltTU9PdnY1QUZ4dm5pLUw0OFVSbWROUFZ3OWRPdw?oc=5)
-
----
-
-### [Especialista alerta sobre aumento de diabetes en niños con TEA y TDAH en Monagas](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
-
-2026-12-03
-
-Fuente: [diarioeloriental.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
 
 ---
 

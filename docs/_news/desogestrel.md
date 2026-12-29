@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Desogestrel. 10 indicaciones predichas."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desogestrel?">
-<strong>Desogestrel</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
+<strong>Desogestrel</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Desogestrel con las 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [Preeclampsia, menopausia precoz o disfunción eréctil: las señales que pueden alertar de un riesgo cardiovascular](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5)
 
@@ -101,16 +101,6 @@ Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVVRrcWx
 <span class="news-basis">Relación: “Amenorrea” → indicación predicha «Amenorrea (amenorrhea (disease))» (L5)</span>
 
 Fuente: [Canal 10](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUhHZHdCSWxXVXpOTC1wa1ZDdDhBMkdKWV81c3lBdDFSYWs1eXlKb1V6WnU3ZzBfWGtRaXdpazR1TVJMN0ExMGRZYUd5RTZKc3hSa0VIeWdoakVfdno1dnBxb2lOTWZOTThLNXBQYnRsOG9Sd2dBQVpmdmFBTEdtX3UtQWZXTHpXRzhfVVY3R0Itc1BRZFBKTW96VmVPUTl5MDdtcFhFdXBXZW95Y1V2VXJyaXd4OUV3R2R1czVUWUF4UQ?oc=5)
-
----
-
-### [Els expertos alertan que la menopausia precoz eleva un 40% el riesgo cardíaco - El Món](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDZ4NDhwVTNaMk83Sjl5dVJCemtuSWNLN2g0MDBXVTlGUnNoOVh3c04xVXZlcERjYjNYdXRHRU1aa3pwX3ZMSkFaZzI3enhyNlZ0NDRrTWNyOVdiMG5LTjREMzliLXExNVExa2I0UjQ2V0tCRC0zSDdiYTlaNzh3LUlKdGE3ZUpKZ2lnM2E5MWxaV05RY3ZyMnlFTkgyQWdFcm1zTU16YUt1SUN0cWZnaFlNWEdsN0lidGZDUzdFOA?oc=5)
-
-2026-11-29 <span class="news-indication-tag">menopausia precoz</span>
-
-<span class="news-basis">Relación: “menopausia precoz” → indicación predicha «primary ovarian failure» (L5)</span>
-
-Fuente: [El Món](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDZ4NDhwVTNaMk83Sjl5dVJCemtuSWNLN2g0MDBXVTlGUnNoOVh3c04xVXZlcERjYjNYdXRHRU1aa3pwX3ZMSkFaZzI3enhyNlZ0NDRrTWNyOVdiMG5LTjREMzliLXExNVExa2I0UjQ2V0tCRC0zSDdiYTlaNzh3LUlKdGE3ZUpKZ2lnM2E5MWxaV05RY3ZyMnlFTkgyQWdFcm1zTU16YUt1SUN0cWZnaFlNWEdsN0lidGZDUzdFOA?oc=5)
 
 ---
 

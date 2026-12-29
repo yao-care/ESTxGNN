@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Vinorelbine con las 
 
 ## Noticias relacionadas (50)
 
+### [Mauchis contra el cáncer dona medicamentos por S/ 1 millón a pacientes con mieloma múltiple](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">mieloma múltiple</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Serperuano](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
+
+---
+
 ### [Una vacuna a medida contra el cáncer de pulmón para un paciente extremeño: el Universitario de Badajoz participa en un ensayo internacional - La Crónica de Badajoz](https://news.google.com/rss/articles/CBMipgFBVV95cUxQek13TXN0aUdRcVBiUkY1cWNEaEZ2T1NYOVExVEpOamZJN2xxT2pVV3BqU3daUy1ybmMzVEJYZFdfY0xuRU5sS1VUbVNTM0gtT3V2YWhERFhjX0ZtNXBIbHk5ZHBkYmtDam9VOUdkNndQUHpWUmFqNmFmYXRwUzNkQmxjWGI3WjdHTThkekdRWGtySUh6Tzc1bHlnRjBLMEVPYXNRcmxR0gGrAUFVX3lxTE1saHYzaTFURVNnbEFMaVUybjR3eFdCT2VPTi1taWZVdnY3UVZZb2JaREM1elQ0UXM0Y3B5MlhIQlZVLUFROVZGU0hqN1MzOUhJa0pTbHR0NkM3VDBtT1RheHhzdThIWGdNdWJuV18xRHJDY3g4dmhMQkxUNmVnd01OaFREOW5OeGJ6NndnaW1Rd3JyZ0ZSa3EyNENUY0dNNV9NUlZ1Yl82VzVTTQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cáncer</span>
@@ -522,23 +532,13 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDM0WXB
 
 ---
 
-### [🔴 Murió un histórico arquero de la Premier League tras una dura batalla contra el cáncer - La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
+### [La obesidad se asocia al cáncer de estómago más frecuente, según The Lancet - Estrella Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWc1WWc2NTVnZUpNX0pYN2R5UzNsNVNoeEV5cWpueW5aUmlGcEpINl93dkU3YW1OUWhoYUszNFpFTlB1MVozbkl4aVB5VEg3akZabjE0NVN0bHFhQklZZU1yNHgtOFJRR1M1OXMzYXlZUVA3cGVINmlvaE5xM2Q2NlFfY1lVTzdBbGxFRWt6bnV3MXZFR1gxLWRSNVM2UXd6QmNKbkE0WFItVGVtdDhRWkhnOG5rUEhqd2JUV19iUE_SAcYBQVVfeXFMTzJ1WFB3clZ4TnQzSFlzVU9QZ2dKYXY0eTE0UjctYjdxTVppNEQyXzRSQU1qNzlxTXRGUnJCUzNwelVqTnFxNDQwX0xJQWlraU95MV9qUmZGV1pSdTNOdHZyZjJVWWZVbWxGZ0RDWGE4MDVyV2ZYVzJCWlV5anh2Q2duRHU3MV9IU3FvbHRRS1lWQ2ZLNlcyN0p1Z3lvWmF6bVFoal9qNHZUQkJNUzBvUm9Nd05hb3p5OXd0YWcwRHFfN01WZ0p3?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cáncer</span>
 
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
-Fuente: [La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
-
----
-
-### [Desarrollan una vacuna que podría evitar la reaparición del cáncer de páncreas después de la cirugía. - Comunidad Biológica](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkpQbGhCRGJ2TEVLTVhNdmJuMVJ5NmpJS29OQTdwNXhwT18yaXlnMFFtbGRSNGs2Qk9PTUthNDdQWjdiTXdhWFpJQThPYktxWlN4RlZDYWtzZU1RZmlvX3ZlTDRVUjVwMG15NDJPOFByeDV5b05ncXA1WmMyZUU4T3BR?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [Comunidad Biológica](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkpQbGhCRGJ2TEVLTVhNdmJuMVJ5NmpJS29OQTdwNXhwT18yaXlnMFFtbGRSNGs2Qk9PTUthNDdQWjdiTXdhWFpJQThPYktxWlN4RlZDYWtzZU1RZmlvX3ZlTDRVUjVwMG15NDJPOFByeDV5b05ncXA1WmMyZUU4T3BR?oc=5)
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWc1WWc2NTVnZUpNX0pYN2R5UzNsNVNoeEV5cWpueW5aUmlGcEpINl93dkU3YW1OUWhoYUszNFpFTlB1MVozbkl4aVB5VEg3akZabjE0NVN0bHFhQklZZU1yNHgtOFJRR1M1OXMzYXlZUVA3cGVINmlvaE5xM2Q2NlFfY1lVTzdBbGxFRWt6bnV3MXZFR1gxLWRSNVM2UXd6QmNKbkE0WFItVGVtdDhRWkhnOG5rUEhqd2JUV19iUE_SAcYBQVVfeXFMTzJ1WFB3clZ4TnQzSFlzVU9QZ2dKYXY0eTE0UjctYjdxTVppNEQyXzRSQU1qNzlxTXRGUnJCUzNwelVqTnFxNDQwX0xJQWlraU95MV9qUmZGV1pSdTNOdHZyZjJVWWZVbWxGZ0RDWGE4MDVyV2ZYVzJCWlV5anh2Q2duRHU3MV9IU3FvbHRRS1lWQ2ZLNlcyN0p1Z3lvWmF6bVFoal9qNHZUQkJNUzBvUm9Nd05hb3p5OXd0YWcwRHFfN01WZ0p3?oc=5)
 
 ---
 

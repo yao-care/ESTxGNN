@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Reboxetina. 7 indicaciones predichas."
 permalink: /news/reboxetina/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Reboxetina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Reboxetina?">
-<strong>Reboxetina</strong> tiene actualmente <strong>8 noticias</strong> y 7 indicaciones predichas.
+<strong>Reboxetina</strong> tiene actualmente <strong>10 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Esta página combina las indicaciones predichas por IA para Reboxetina con las �
 <p><a href="{{ '/drugs/reboxetina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (10)
+
+### [Neurosis y la banda de sonido del fin del mundo - Tiempo Argentino](https://news.google.com/rss/articles/CBMiakFVX3lxTE1kUEl4djk5TWtyZlFnMnlxQTQ4OFJlbWtfQUFGdnRfTW5yZktvYUswR2p3Z2UwQ255aklublp2ZkZsMDhrYzZyMmpyOHMtLXVfczlhQ2VNenFnNVB4dHBxMWJCSE1EZWVRLUHSAW9BVV95cUxPZnR1QWZBZnA4MWhtbmtuZFRNVVc5Ym1fZGhVXzAwbWdCRm93X3BpVEFXc3kzSzdmaVZxQzBGSUZONkVfVVBaak5HOHY4bmd5QkRocV9mMHBNVXA3THJGQ2tpZk9YZTUyazlwaFFVdzg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «neurotic disorder» (L5)</span>
+
+Fuente: [Tiempo Argentino](https://news.google.com/rss/articles/CBMiakFVX3lxTE1kUEl4djk5TWtyZlFnMnlxQTQ4OFJlbWtfQUFGdnRfTW5yZktvYUswR2p3Z2UwQ255aklublp2ZkZsMDhrYzZyMmpyOHMtLXVfczlhQ2VNenFnNVB4dHBxMWJCSE1EZWVRLUHSAW9BVV95cUxPZnR1QWZBZnA4MWhtbmtuZFRNVVc5Ym1fZGhVXzAwbWdCRm93X3BpVEFXc3kzSzdmaVZxQzBGSUZONkVfVVBaak5HOHY4bmd5QkRocV9mMHBNVXA3THJGQ2tpZk9YZTUyazlwaFFVdzg?oc=5)
+
+---
+
+### [Neurosis nuestra de cada día / ¿Tenemos que ser felices en Navidad? - El Sol de México](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDh2OXVWY0FSbEpoc0doT2JzNy0wbjdsMzQ2SWtRcllSVTI3WjJ5SXN0UDF0MUU5akM3cm4tQTN5S2JnYXcyNUxQemdBcU8zS2MxU3NvUTNHbjI2MTY3WUdyaEgyWjBvZGdVUE5BUzNLcWJwUWhzX200S3JaV0xBRUxCQkhjTVgwTmIyaUR4ZlBfc0k4dGQ5WkJTS29aZjVMaVhJR19FOFdZM0pfdUxYYzhMUG0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «neurotic disorder» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDh2OXVWY0FSbEpoc0doT2JzNy0wbjdsMzQ2SWtRcllSVTI3WjJ5SXN0UDF0MUU5akM3cm4tQTN5S2JnYXcyNUxQemdBcU8zS2MxU3NvUTNHbjI2MTY3WUdyaEgyWjBvZGdVUE5BUzNLcWJwUWhzX200S3JaV0xBRUxCQkhjTVgwTmIyaUR4ZlBfc0k4dGQ5WkJTS29aZjVMaVhJR19FOFdZM0pfdUxYYzhMUG0?oc=5)
+
+---
 
 ### [Neurosis renace de las cenizas: tras un sorpresivo regreso al estudio, los exponentes del post-metal ya planean un nuevo proyecto musical - Futuro Chile](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOW05OVNyTnJZWV9pMmdMSFFPc21YREVJRDV1cWZMMUZHZGU5Qmx1TlhHNG9xY1FXSVhETGdqWm5hOVNkTTBKdl9iTnY4WXdpbmw0Mjl5djFpVWE4Mkh2eVpaOENhR0R1bW5HWUoyMjBHd1dRU3dQSnlFdDNWYTRXUW9sYzA0NzVUZ293djJUY1NlcWZSXzRlOXpiLXlhWENxVlA2Z2dDUWxHUzkwTmM4YThydmxwaER2T1lGZVd4Uk93UzNLRFVOX2lGV08xMTlIR3UtdTNSU3Bkd1ZzdUJlWlRGXy16dlp2cjZEY3RQNkctNGQ4d1RfY2d30gH_AUFVX3lxTE9GR3g0X3R1aUk5bzBDV3ZjbXAtNDE2a05GUHhtR0xRYlBCdnpRWFRGVFVCRDRqSUxVOE16TGxpUnljcnBLaDZjcVgtUV9yelJtWGhwNTd5WENYdUtsOXNuVUo3SUJ1ckV4Z3BoNExoS1NoamowWS04SmdlS01HTTFVVTlPcXotVEp6TUxMVUxhUjZoVlU5ODNILUZua1Ezck9xOEFQc0s3cDFpYlIxckM2QUx2RlNhMGRsMTl0dVRSZ0ZIUmZYdmRVUHNvUjlpTlM3Q25tRUg2M2k3YXFwMk9VbXk1UTZoVDcxSjZ6VkxyUXFkc2drajgyQV9hWXNYYw?oc=5)
 
