@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Galantamine?">
-<strong>Galantamine</strong> tiene actualmente <strong>37 noticias</strong> y 9 indicaciones predichas.
+<strong>Galantamine</strong> tiene actualmente <strong>38 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Galantamine con las 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (37)
+## Noticias relacionadas (38)
 
 ### [Internacional | Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer - Portal Red Salud](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZk4tQUpWSUY0RnN4akRsbXhYZUJlZzFyUE9OVTRsb2xOd2MtRVU0aGt0TURYWDNPdnV4MEVMWFBqVEhoU3J0QmNuU29yWjVYUnI4ZVY2UDBxUkRLUzk2S0VuY2pJTVFUSUk4RXNHYUphaFdlS294dUY0SjZlMWFzdWhlVU9OZnEzeHUtcE0tWVBlNXhUYThmMHZQcnJFRU9uQ3dsOUVDV19hMHZITG1rcDNFNk9OeUZQUVlkdjVXdUI1elpSZGViV1RISE4?oc=5)
 
@@ -132,6 +132,16 @@ Fuente: [Milenio](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzdvX2NSU
 <span class="news-basis">Relación: “alzheimer” → indicación original</span>
 
 Fuente: [Neuquén News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGgzdF9VTDkwc1gyUEF0aHh5Uk1SVHhBaUd5X0dET3J2RW9FdHMxdWlPRlJTR3JJZG53RV9oUnRtTVFvejU4SGd2UUhFeE81NmNPbUZ4MGV4T3N5OWFGdF8wUW9Bd0JOSzVfVjlTd3FQZWFLdkNETmJabk1Wc2RsRE1ybVI3QlIyaGRsQWRqOTJwX2VUTzhnQ250eGkzODdJS1c0SFNiTzFTdw?oc=5)
+
+---
+
+### [Madre busca tratamiento para su hijo de 6 años con demencia infantil y descubre que alguien usa su historia para estafar a donantes](https://news.google.com/rss/articles/CBMihAJBVV95cUxOaFZiS3dua3JZR0xab0FMVjJIaVQ3YzNvUGwwM3ZGOHdSVVhweWJzcGJrQ0FrMGpBRWNRVmplX1VqN3dlVFBHN2FVdm1Od19NX1djSGJGc1RVVldvQlhoQ0RQTnBLMmdMYkpzY3ZZeTJmOUhqVzlfOFQ4VFRaNjNwMGZvUzl6NjFETVRrS2tEaFBtOTZnYjVXbjNrY1k2dV95SnhCb0lVRlFfNEJMZ1d5dDlSMkVWZkZJUTd0TG5CY2hkbVdXMHR6bm9wQ21wazRaZmpPak9mN3Nrb0xkcEhrOUVrTUVxOHJOVHdFRnZFSXo3WmVyMXlEcVV6Q2pUTXBJYkVaeA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">demencia</span>
+
+<span class="news-basis">Relación: “demencia” → indicación original</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMihAJBVV95cUxOaFZiS3dua3JZR0xab0FMVjJIaVQ3YzNvUGwwM3ZGOHdSVVhweWJzcGJrQ0FrMGpBRWNRVmplX1VqN3dlVFBHN2FVdm1Od19NX1djSGJGc1RVVldvQlhoQ0RQTnBLMmdMYkpzY3ZZeTJmOUhqVzlfOFQ4VFRaNjNwMGZvUzl6NjFETVRrS2tEaFBtOTZnYjVXbjNrY1k2dV95SnhCb0lVRlFfNEJMZ1d5dDlSMkVWZkZJUTd0TG5CY2hkbVdXMHR6bm9wQ21wazRaZmpPak9mN3Nrb0xkcEhrOUVrTUVxOHJOVHdFRnZFSXo3WmVyMXlEcVV6Q2pUTXBJYkVaeA?oc=5)
 
 ---
 

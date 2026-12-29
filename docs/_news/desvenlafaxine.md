@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Desvenlafaxine. 8 indicaciones predichas."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Desvenlafaxine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>33 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>32 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (32)
 
 ### [Abusar del omeprazol podría disparar la depresión, y este es el mecanismo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
 
@@ -359,16 +359,6 @@ Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV
 <span class="news-basis">Relación: “depresión” → indicación original</span>
 
 Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMizgFBVV95cUxQajFtYVZEcmRpZEpNclZhcHVDb0plNVcxM1Z4a3dGUUJYM0g2RzZwRUY4RVdLOHZEOUFBRmZFR0hNOU1fUDBySzJxSTNBR0ZKQmE5OF9KZW9BOS1STHhyZmIzRURneXZwU1JIa01hcGtUd3NMLUZDcXdtc3hQU2MzeHZDdXI0MHYwSjBXQmxkdTFObFBPb25Xc3dkRTVPVmpLQ1drRmFYUGIyVkUzb2d2bGtFeW41Y1Jld1NKUGw3NGJfMFo0SDF0QkM3c3dhZw?oc=5)
-
----
-
-### [Sanidad alerta de problemas de suministro de medicamentos para el párkinson, la depresión y la hipertensión - El Digital de Albacete](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDVOalF6WmlVeUZUQ3dTQXppQ29HSGhiSU85Q1VYMF9keVp1QWEzaWpEVHdONG9vMGx1QWlDUlF0Zm9uMFNDdGF2Z2JYeVlvdWxtb3NVS1VIeHlMbUJxWUFFYjg0cVI2allXQ2NBaWRmTjdZSkh2WEZIWm1QM3E5WFcwNEpuSzVnNHRqb0szS0xfMnoyOEJvbWlGcTl6bXZJT2xpaVdMY1huUlFNcDhCR0prTi1fVFBGYkNvVDhhZnZYTGVoR245bjBSNDBreTlhOW1JRE5PM01VbnNOaFdzV1ZVLWNDVHYxZHc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Relación: “depresión” → indicación original</span>
-
-Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDVOalF6WmlVeUZUQ3dTQXppQ29HSGhiSU85Q1VYMF9keVp1QWEzaWpEVHdONG9vMGx1QWlDUlF0Zm9uMFNDdGF2Z2JYeVlvdWxtb3NVS1VIeHlMbUJxWUFFYjg0cVI2allXQ2NBaWRmTjdZSkh2WEZIWm1QM3E5WFcwNEpuSzVnNHRqb0szS0xfMnoyOEJvbWlGcTl6bXZJT2xpaVdMY1huUlFNcDhCR0prTi1fVFBGYkNvVDhhZnZYTGVoR245bjBSNDBreTlhOW1JRE5PM01VbnNOaFdzV1ZVLWNDVHYxZHc?oc=5)
 
 ---
 

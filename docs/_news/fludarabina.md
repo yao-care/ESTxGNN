@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Fludarabina con las 
 
 ## Noticias relacionadas (50)
 
+### [Cáncer de próstata: el potencial de los medicamentos en la prevención - Revista Mercado](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZi1uVjNLU0hRNjBvYnJZMlpCOU56Q1lPNUwtdnJFVkZjQWg1Umt6WThKNE4yTERlQ1h2YThQWldjVzNqd3JibmlpaU9IQ1VvT1djYWEyS1RDVjJyeUhxbVZSVGVsWU5ob2QzODhOWHNJTVBHdF9oT00wNW1PNlpqM3hmVDFfcUVZdUZiZFhsYjNCUWxVVnpZYXdMX0xObWk4QjFKN0p6VGw0TlZuMlE3RmpOY1E3R0ZlQXBaREc3TlRVUUJtQkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
+
+Fuente: [Revista Mercado](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZi1uVjNLU0hRNjBvYnJZMlpCOU56Q1lPNUwtdnJFVkZjQWg1Umt6WThKNE4yTERlQ1h2YThQWldjVzNqd3JibmlpaU9IQ1VvT1djYWEyS1RDVjJyeUhxbVZSVGVsWU5ob2QzODhOWHNJTVBHdF9oT00wNW1PNlpqM3hmVDFfcUVZdUZiZFhsYjNCUWxVVnpZYXdMX0xObWk4QjFKN0p6VGw0TlZuMlE3RmpOY1E3R0ZlQXBaREc3TlRVUUJtQkE?oc=5)
+
+---
+
 ### [Mauchis contra el cáncer dona medicamentos por S/ 1 millón a pacientes con mieloma múltiple](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">mieloma múltiple</span>
@@ -531,16 +541,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUW1ObGt5b
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
 
 Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaTVKOC1vU1NMMklZSWpMRExYRmhLS2pCazBjOWxXSF9VMlVUaXdqR1dVS09pUnViZks4NVk5dVJHUWhWUWRUdS1wd0EyR29LOXppdUxvQTlZX3ZsbjJsNmhpdXJiZ1JqZmw1dXlBZmh5V1hWbXNKV3VFeTFCRFZMRHVBT04yZXlELUNWeE56TWhVUjExdngzQkl2M2Z4WU9fb1FuUVBPdkcwQzE1Z3JYRFRGRTNGUW9lUWctdnZKOWdKQ0hPS0NhbUxqY1BrM3ZuYnJCQlRaaw?oc=5)
-
----
-
-### [La FDA da aprobación acelerada a Zenddmya para el mieloma múltiple tras tres líneas de tratamiento](https://news.google.com/rss/articles/CBMiYkFVX3lxTE15dUpnSkE4TXVOVkx3a1RyYUxlLVlqNm9wVWQ5b19ZOVoyRS1ZTXRSSXF0OHhhUmxLX1RJR0t4S0k1RUFUWkJmQ2NrY2dCY19OeGs0ZndDVlBtV3ZCeElXUlpR?oc=5)
-
-2026-12-24 <span class="news-indication-tag">mieloma múltiple</span>
-
-<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
-
-Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiYkFVX3lxTE15dUpnSkE4TXVOVkx3a1RyYUxlLVlqNm9wVWQ5b19ZOVoyRS1ZTXRSSXF0OHhhUmxLX1RJR0t4S0k1RUFUWkJmQ2NrY2dCY19OeGs0ZndDVlBtV3ZCeElXUlpR?oc=5)
 
 ---
 

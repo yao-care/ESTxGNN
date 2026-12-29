@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexketoprofen. 10 indicaciones predichas."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Dexketoprofen
@@ -54,6 +54,26 @@ Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQ
 
 ---
 
+### [Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+
+---
+
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
+
 ### [Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
 
 2026-12-26 <span class="news-indication-tag">Migraña</span>
@@ -74,6 +94,16 @@ Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallH
 
 ---
 
+### [De la "dosificación" a la importancia de la rutina: manual de adaptación para pacientes con migraña en Navidad - Redacción Médica](https://news.google.com/rss/articles/CBMilwJBVV95cUxNelNoR0pQTmFGS3JMcjFNTFBZM1BORUVYNHVvUVNzMTlCYUphQnk2NkJmT1VFNGgtdFNMLXltbFZGdGJ0RVhQTnFZN2cycnhvX0JlZmdRMXB1NW5mWi1WSVF1SVk3cVZYcDItNzFpa1JPb1NkWGNleDV0bHVvOWdkZFlXWGxGUElnRXVJZHJrRml2ZDJNWVRYazdleWNIU0pRalAtdEo5V3dxV3h2VHd5T2xkVVk5SzBnVGxxWEpPMFhTSW5vVExkRVlSckpGUUxsaVJ0bUt4eV9PcDhXdXl0OWtEOFh2MVZpNjA5ZGZFN1BuX19OZE40M3gxVXU4YlRIR1hmTjc3RE9KQUExZlUtdC13c3Jfek3SAZwCQVVfeXFMTUkzRUd2eUVUU0VHVWI4QjhmbWFRbE9Hdjl3Y21aZmlneFhSUFFLLTNtb1IzaXN2cDFwczNJUjRVb2R2Y09aWXAyYmw2Mm5OQnBOY1pseHRta3F4QTNWRlpxSW1GdDAtWGdSV2tfRC1abWgtaGRlUTRqUFhvWmdoUDRFMnA5NWx1NUU5cDQxTjB0N3A5bXM2ZFdtTHZzSk10MEg4UjlNd3ZHa216UmQ4LVRwWFBBankyaWFaSkNnX0I5S1pqM3hfZW9zUDE2NDdqZFhFdjRkQ1pKanVlRlhoU25ZQzFiRFpFMmRlQWN2QkduMG1QdHQ2Y3R3cEkzVFNwRzlPcS1LblRfTDJUZmpsU3BwUGV1RkdnYVVXTGM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilwJBVV95cUxNelNoR0pQTmFGS3JMcjFNTFBZM1BORUVYNHVvUVNzMTlCYUphQnk2NkJmT1VFNGgtdFNMLXltbFZGdGJ0RVhQTnFZN2cycnhvX0JlZmdRMXB1NW5mWi1WSVF1SVk3cVZYcDItNzFpa1JPb1NkWGNleDV0bHVvOWdkZFlXWGxGUElnRXVJZHJrRml2ZDJNWVRYazdleWNIU0pRalAtdEo5V3dxV3h2VHd5T2xkVVk5SzBnVGxxWEpPMFhTSW5vVExkRVlSckpGUUxsaVJ0bUt4eV9PcDhXdXl0OWtEOFh2MVZpNjA5ZGZFN1BuX19OZE40M3gxVXU4YlRIR1hmTjc3RE9KQUExZlUtdC13c3Jfek3SAZwCQVVfeXFMTUkzRUd2eUVUU0VHVWI4QjhmbWFRbE9Hdjl3Y21aZmlneFhSUFFLLTNtb1IzaXN2cDFwczNJUjRVb2R2Y09aWXAyYmw2Mm5OQnBOY1pseHRta3F4QTNWRlpxSW1GdDAtWGdSV2tfRC1abWgtaGRlUTRqUFhvWmdoUDRFMnA5NWx1NUU5cDQxTjB0N3A5bXM2ZFdtTHZzSk10MEg4UjlNd3ZHa216UmQ4LVRwWFBBankyaWFaSkNnX0I5S1pqM3hfZW9zUDE2NDdqZFhFdjRkQ1pKanVlRlhoU25ZQzFiRFpFMmRlQWN2QkduMG1QdHQ2Y3R3cEkzVFNwRzlPcS1LblRfTDJUZmpsU3BwUGV1RkdnYVVXTGM?oc=5)
+
+---
+
 ### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
 
 2026-12-24 <span class="news-indication-tag">Migraña</span>
@@ -81,6 +111,16 @@ Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallH
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+---
+
+### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
 
 ---
 
@@ -94,13 +134,13 @@ Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092
 
 ---
 
-### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+### [Migraña: los nuevos tratamientos que bloquean una proteína clave para combatir los episodios - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVJvSW9QWVplMk5IOFViYU1LTGlERGs2MERlT0d0QktteDY2QnUtYlJzcnA5OVp5UmdMbVBpUnptVEc3V1dhVkVrV2JWNV84UnI1T0tfLVl5LXFuZnRSTUJPWjlSSExBcnZTc0xERUU1SWExMFRhRWtmUnE2bEZvM1dRXzhiTnNCMXVRUE5NZFctS0lSeDdaczhnQUdOWkd4S3ZQYlk2YVdtOWtFTVFOeEQ3SkVfLWlkMWg3czNqVVNDT3Y0X2ZyNmdCU0tabTQwV29PbGxWRHVhS25hS0ZWcGt5dGtJQdIB6wFBVV95cUxNVXgxWG9Uamo0SXNqTFBiSDR0VlBhalpyZlBNQ1JIYWJCVTZubGl3cU1zM2RPbFd6U0p1S2owN1ZMZThDbE9UbldPcGtmM04tM1FXMXFNbkQwTkE1NVJ1Ukw3N1hxV1N6TlRoRkU4SVlydENwaFR4YmpQVjI3dU1RSUxVcUZWZVU4VW84cGFRSWpMbzJXSkdVNjc2VGw2MnlTaTVEU2dpZ0NjUFRTRjFzcHZSaUhhRnJMS195UGFJY0FzNjN1cXB0alVJdFI2M3FFb2hlWWxEd0hVUlJXV2h6cHIxZ0c5N3dvTDE4?oc=5)
 
 2026-12-24 <span class="news-indication-tag">Migraña</span>
 
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
-Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVJvSW9QWVplMk5IOFViYU1LTGlERGs2MERlT0d0QktteDY2QnUtYlJzcnA5OVp5UmdMbVBpUnptVEc3V1dhVkVrV2JWNV84UnI1T0tfLVl5LXFuZnRSTUJPWjlSSExBcnZTc0xERUU1SWExMFRhRWtmUnE2bEZvM1dRXzhiTnNCMXVRUE5NZFctS0lSeDdaczhnQUdOWkd4S3ZQYlk2YVdtOWtFTVFOeEQ3SkVfLWlkMWg3czNqVVNDT3Y0X2ZyNmdCU0tabTQwV29PbGxWRHVhS25hS0ZWcGt5dGtJQdIB6wFBVV95cUxNVXgxWG9Uamo0SXNqTFBiSDR0VlBhalpyZlBNQ1JIYWJCVTZubGl3cU1zM2RPbFd6U0p1S2owN1ZMZThDbE9UbldPcGtmM04tM1FXMXFNbkQwTkE1NVJ1Ukw3N1hxV1N6TlRoRkU4SVlydENwaFR4YmpQVjI3dU1RSUxVcUZWZVU4VW84cGFRSWpMbzJXSkdVNjc2VGw2MnlTaTVEU2dpZ0NjUFRTRjFzcHZSaUhhRnJMS195UGFJY0FzNjN1cXB0alVJdFI2M3FFb2hlWWxEd0hVUlJXV2h6cHIxZ0c5N3dvTDE4?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Fuente: [FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRmx6R0l1clJwaHFSM1FMZ0xLdlNMRlhUQ2N6TEN2YTYweXhtUWVwYWRGbzlsZnlkcVJOUm9fVlE0eVNIODRuVnFMRHJMdVBKQ0g3UnRuN3hGN0hrNFFQOEdVUmVWeE8wUHl2NW5HWmVZalhseG1pcVVKTnJXandkd1ZxSkxmbEE?oc=5)
-
----
-
-### [Un estudio de FFISCYL pone de manifiesto el importante impacto de la fibromialgia en el empleo y la economía familiar - Palencia en la Red](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeHhEMlg4ZF9xSEZGYi04d20tbDNvTVRiX2FtUXcxQ3BSZmNuVk1IUzM2NkxKb2poVnEzOVJFVVgwTjc1VEh6LS1ibmFiRFhPb0h4aXV5SnVSak1GOE1ER2VsX21mQlpjVWtVMXYwSUlLREZ4VlYyNWFERlA0NGlmdGpuSFlWaDUtQjd1bEtkMWoxSVc3UGZWRnNiMEllU3B0dXg5WjI4cEFBYkJ2WDc3NktvNlFjTngzQXZucFpHeEwyblQ5aTJvdi1Gako3M2JsMVVXYjk0NGQweDNXWkVZRGV0RQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [Palencia en la Red](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeHhEMlg4ZF9xSEZGYi04d20tbDNvTVRiX2FtUXcxQ3BSZmNuVk1IUzM2NkxKb2poVnEzOVJFVVgwTjc1VEh6LS1ibmFiRFhPb0h4aXV5SnVSak1GOE1ER2VsX21mQlpjVWtVMXYwSUlLREZ4VlYyNWFERlA0NGlmdGpuSFlWaDUtQjd1bEtkMWoxSVc3UGZWRnNiMEllU3B0dXg5WjI4cEFBYkJ2WDc3NktvNlFjTngzQXZucFpHeEwyblQ5aTJvdi1Gako3M2JsMVVXYjk0NGQweDNXWkVZRGV0RQ?oc=5)
-
----
-
-### [Oftalmólogo identifica dolor de cabeza y fatiga ocular como señales de hipermetropía - Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWdleWtORzFJeVZfMXNuNEJhTmxCUzhXbzlySF8tMHdGSTdXMEhjbmNTTzBFQkxzSzJad3ZiRU1rYkswTnpDQjB6YUZ3NW1yNlE1T0xIaldmU3BlOWNNUk42S1VSREo4by1XbVVyd2FhSXNlMzdtVkFjckwwdUwwWDJuM2RRWENJa1NITlBrVFZvNFBvYVd0WHdHZWxSNTNBQ1FIdmJUWHI2anNVcXFlZlVjanZqcW5MTkR2SGVvVjZ4V251VmhwWG5VNjNodDFmY2NKZTdJOEk4c0hHbHdfcEg3NGNid9IB6wFBVV95cUxNcmJ4LWt2N0Z1emc1NElCVXhFYmQ5Z2NSeHBlam1uNU5HWlNLZGJwdE5ZLWNUX2VxbmZtUTFSTzhlNUhiOHZaSUs1TzRxd3RENlNhVWxTSlN4ZUFlYkdyeE9GWHZETDZvUlJmOFNGNXR3NFlhdXZRcVZPbFhNajJGcE1LLWRMVkFqd3M1QVN4VkctU3JlRmRGQzlkVTY4NUdWbVRxQng2NFdtdnMzaUVIdzE3RjQ1NkJCczlHZlhBbFcwc2g3cWhBeHFfVnJMclZlTnl0c0YwcmZ0eFg0Q0hmZE1zanFmWFVQS0Zj?oc=5)
-
-2026-12-16 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWdleWtORzFJeVZfMXNuNEJhTmxCUzhXbzlySF8tMHdGSTdXMEhjbmNTTzBFQkxzSzJad3ZiRU1rYkswTnpDQjB6YUZ3NW1yNlE1T0xIaldmU3BlOWNNUk42S1VSREo4by1XbVVyd2FhSXNlMzdtVkFjckwwdUwwWDJuM2RRWENJa1NITlBrVFZvNFBvYVd0WHdHZWxSNTNBQ1FIdmJUWHI2anNVcXFlZlVjanZqcW5MTkR2SGVvVjZ4V251VmhwWG5VNjNodDFmY2NKZTdJOEk4c0hHbHdfcEg3NGNid9IB6wFBVV95cUxNcmJ4LWt2N0Z1emc1NElCVXhFYmQ5Z2NSeHBlam1uNU5HWlNLZGJwdE5ZLWNUX2VxbmZtUTFSTzhlNUhiOHZaSUs1TzRxd3RENlNhVWxTSlN4ZUFlYkdyeE9GWHZETDZvUlJmOFNGNXR3NFlhdXZRcVZPbFhNajJGcE1LLWRMVkFqd3M1QVN4VkctU3JlRmRGQzlkVTY4NUdWbVRxQng2NFdtdnMzaUVIdzE3RjQ1NkJCczlHZlhBbFcwc2g3cWhBeHFfVnJMclZlTnl0c0YwcmZ0eFg0Q0hmZE1zanFmWFVQS0Zj?oc=5)
-
----
-
-### [AbobotulinumtoxinA muestra eficacia en la prevención de la migraña episódica y crónica - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1B1ZXduQlRmeGZyQS12NkZqbmg1WXdzUGJ5LUJqSkJhRFdQRUVKcnlfVlRJWEFQdDFrUmtIUlFTX0RINWJlUUNjbEpoUmlnLWNSbENJSjh4a2FEdHAwVHNmTm9sTDJ4Tnh1Z0g2cHZ6TDl2ekpjNENBNHR6SWtYVnJETnRMX3ZCT1RNODBCNTB5SnBRamNEZktrdFRRNVlaUktIVC1tSXR2T2x2RGJsbVNRYVpYYXRkTUFLdjFpM2HSAbsBQVVfeXFMT3pjaGFhSmxpT0F0YmpqUHFlNFdsYjlDYzhDVEI1VVJHdzFmRmNoOTVnUzlKT0xaLXgteGZEZ21LS0EzMkxwRUtWVHhkS3BYV0hpSjd2OGlZOE10c2FubFZFZFc2LVdvSmlwbkozcUxqeXNuSkRoc3BIVUx0dldFOVJqTWlQdWxsci1HUkp5Njg3R2JkRFJSNnVRcFhZZkFYUC1hcXAwTk8xc0pPYjdMMTlnNmhxcDd6akNsSQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1B1ZXduQlRmeGZyQS12NkZqbmg1WXdzUGJ5LUJqSkJhRFdQRUVKcnlfVlRJWEFQdDFrUmtIUlFTX0RINWJlUUNjbEpoUmlnLWNSbENJSjh4a2FEdHAwVHNmTm9sTDJ4Tnh1Z0g2cHZ6TDl2ekpjNENBNHR6SWtYVnJETnRMX3ZCT1RNODBCNTB5SnBRamNEZktrdFRRNVlaUktIVC1tSXR2T2x2RGJsbVNRYVpYYXRkTUFLdjFpM2HSAbsBQVVfeXFMT3pjaGFhSmxpT0F0YmpqUHFlNFdsYjlDYzhDVEI1VVJHdzFmRmNoOTVnUzlKT0xaLXgteGZEZ21LS0EzMkxwRUtWVHhkS3BYV0hpSjd2OGlZOE10c2FubFZFZFc2LVdvSmlwbkozcUxqeXNuSkRoc3BIVUx0dldFOVJqTWlQdWxsci1HUkp5Njg3R2JkRFJSNnVRcFhZZkFYUC1hcXAwTk8xc0pPYjdMMTlnNmhxcDd6akNsSQ?oc=5)
-
----
-
-### [Migraña: un test de 7 preguntas permite medir cuánto está afectando la vida cotidiana](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREZEMGtkUVpPVl91M21kUENDQjVMZ2U5bW8tR0Z0cmg5c05NOXpuYXNjYUFLYUs1anhpQUkxRmFRQXc5LXlEUHJtZmtRb2RCb1FTZmQ1TjJCSUp4VGhXYnVqeGcxd3hNcFBsTHBQLUVtcVVGNDM3QVYweHBVakQ4allZRVRpalNnLTRoWXdDNHVzcHgzQTU2cm1FUWRiXzk2Skw2cl9QVnludE9NTVNYU0RwWHBZNTlhM3dnUVoxRmZxdEVUbWxNcUdKM0k?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREZEMGtkUVpPVl91M21kUENDQjVMZ2U5bW8tR0Z0cmg5c05NOXpuYXNjYUFLYUs1anhpQUkxRmFRQXc5LXlEUHJtZmtRb2RCb1FTZmQ1TjJCSUp4VGhXYnVqeGcxd3hNcFBsTHBQLUVtcVVGNDM3QVYweHBVakQ4allZRVRpalNnLTRoWXdDNHVzcHgzQTU2cm1FUWRiXzk2Skw2cl9QVnludE9NTVNYU0RwWHBZNTlhM3dnUVoxRmZxdEVUbWxNcUdKM0k?oc=5)
 
 ---
 

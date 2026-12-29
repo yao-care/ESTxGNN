@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Epinephrine. 3 indicaciones predichas."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Epinephrine?">
-<strong>Epinephrine</strong> tiene actualmente <strong>17 noticias</strong> y 3 indicaciones predichas.
+<strong>Epinephrine</strong> tiene actualmente <strong>18 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Epinephrine con las 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (18)
+
+### [Las bacterias estafilocócicas pueden indicar peores resultados en las exacerbaciones de la EPOC](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3lJaTdZVjI3RHpTS2RpaEM0OTdENFJLbTJpQnVFeWlfbm5USWU2OHpzRERyMkVnLUlHZ1dRRFY5czdwQVFIMlJjYzlicFBQanBBYzQ3UDNnVFRGUXgwNHRYblRPcEJNaEttbWI2cmN4OFBELW5TVlJWemp2THprSkRMNXpmUzlvamdTVGNoTmlfQkpPalpIM1lyZGFwdFpkQl9Z?oc=5)
+
+2026-12-28 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3lJaTdZVjI3RHpTS2RpaEM0OTdENFJLbTJpQnVFeWlfbm5USWU2OHpzRERyMkVnLUlHZ1dRRFY5czdwQVFIMlJjYzlicFBQanBBYzQ3UDNnVFRGUXgwNHRYblRPcEJNaEttbWI2cmN4OFBELW5TVlJWemp2THprSkRMNXpmUzlvamdTVGNoTmlfQkpPalpIM1lyZGFwdFpkQl9Z?oc=5)
+
+---
 
 ### [Neumología alerta de que los cambios de rutina y las exposiciones navideñas pueden agravar el asma y la EPOC - Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cUxOQXdzMWJFVHhLbHUxWlFrdElMTmtoVUFkSHNkRmNRc28yT2Y1bm1aZHRFTGxXQTRHTG1GSFJWRU1jZHFTRzBpYjVLTGlLeHp5U1JYR3NxekJJRlczaGhxOVJVV2VMOFhrSmRrSFl6QVVVaUFBUkw2SktDZENzdkFhVUhoTkhNVkVrOGtMLW5JTV9mUUM2cWJEYXEtZWFzTmpIelRtLXBJa01ZWU9CeFZTR0pvaUo3NEtaUGF0alJLLTlRQS1mXzF4U19YUXRSanhkX2hrU251aHpCbHBvZmlYeHRUMGk2ZkpySGFFbW9BaW5PT1hoVGFCZF9HbTdMRVA4eVFNRFRORlVycU94YUFXZ3pES0M4WUJIT2RwVkdn0gGjAkFVX3lxTE40djY0Sk93aGJnZFZXNFBLMnRCZi1xNVRJR0ctOHE0OVpGak15M054aktpV0xEdHhCRk5MR2txN1ZxczJUdUYyTWNZMENWRlFBS2lIOUFNQWJrZVVVdV9sVHBTSWZ5aF85ZGxEUDk3LUlaU2V1REFkT0ppczNVdzlnTkFRdjlTd3pOZlJta1pRVWJEWWJqbm4yNEFLcjEwOEpETjlNQkR2UDdzQWVCM3VhS0J2dUhucnlmRmVoR2tfVUVzNzVoUE85S1pDenZtNjNIOUVlRHNfMlhHTTY3dGZVR3FMZEFhMzdfR1k2T0g2ZjEyZzAyYURmVmlsNXJyUkNVVzRKRjRXakgtZTJTbUF2Z1UtLXNrUEpDU3UwTzgteUtFQQ?oc=5)
 

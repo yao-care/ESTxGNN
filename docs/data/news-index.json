@@ -1,7 +1,1208 @@
 {
-  "generated": "2026-12-29T12:52:31.751075+00:00",
-  "count": 1750,
+  "generated": "2026-12-29T20:58:12.028476+00:00",
+  "count": 1769,
   "news": [
+    {
+      "id": "01effc1b68d2",
+      "title": "Aldeatejada tendrá obras en su carretera dentro del plan de siete millones de euros de la Junta - Tribuna de Salamanca.",
+      "published": "2026-12-29T20:44:00+00:00",
+      "sources": [
+        {
+          "name": "Tribuna de Salamanca.",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmJNYVpfZVVDdFdlVk80dG9ja1ROdm1ZaWhjb2E5YWszWjBnLWZ5Q05FaWhlSlJvWUNwaXdFUzFZRW83Y0NaYWFKaVp2LTlLZk50WjRyaWhHY0JqLXJGUmFVNTBHZjBJbkVPTXMxc2ZvM0UyZFg5NjFUQl90eWpjZ1kyeGpmd1ZmRlhqVmZTeHlfN0lPdkNMOTRBYms2QS1Fak5vSVNIek9UVnhhQ2JuRzhPd1FOXzBYcXd2bVZwM3FyRGlHakw3Wmx0aHhkT2h5RHotdGEzMzZQVG93?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8fffd4c36d9",
+      "title": "Bayubas de Abajo entra el plan Rehabitare de vivienda",
+      "published": "2026-12-29T18:42:00+00:00",
+      "sources": [
+        {
+          "name": "SoriaNoticias",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODJqWUFZbWNXczV5dE1XR2wtckxkRlYzZW5ZcWdCcWxETGpmanRpSDVTdmMxdDdNUm5SelduSGtKWHIzeHZ0RUlSTU1GMlZBS1BaUU4zT1NFY3A3TmhTa1JkZU9KeklwYWQzb2hBVEJNOVpKZ0RWQ3dVWGlKdzkxaVdqUVptbWxnVU41a0xPdVljdnZtRFRIWnExTmEwWU5XU1BmY1RuVG1xS0YyUG1nMkdyakk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd3cab92155f",
+      "title": "Un juez sacude el plan de Hyperliquid para América, pero hay un beneficio inesperado",
+      "published": "2026-12-29T18:28:52+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTTlXcXo4ZWtwbW1ael9ILVZWYUlsZzFKdDlLVlFabHZzeF90NkhvdnFGM1ZUXy1zRjIwZnVlb1I4ZzN6NTBHY2U3NFFwQUZ5UXpzbF94UU51VmFEejJEdENUNGpSNkFZZmpBMHZtYXA1LXhWcENsWVZaTHBvcUdUZ2pyZHhISTVydGZvNndjbE8zX0RndFRzYndB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71b094d50351",
+      "title": "Huércal de Almería pone en marcha su Plan de Empleo para 2027, con una inversión de 800.000 euros",
+      "published": "2026-12-29T18:07:25+00:00",
+      "sources": [
+        {
+          "name": "Ideal",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR0ZvSHVoaUhUd2hWOVNKVFNCVEVxenlpYU90RU0yX21sYmpnOEZ2NnV5SHJ1MGRLbG9jX2laUXdZeEtUbG1PbUhwMmVYX0JoOTRyc2g4R2FOQVhwQ3ktU3VFdXVIZWJQUjRqQVBEVzhwNXlWSXZXajJhbVVtWmNuLWJKM201MktScWVXSDRhZUVPbTJiTHVNLXhPS1B4US1WYmxqRDJjVjctdXpfUzFBZUVuaUnSAboBQVVfeXFMTXFYUmVNUG1UTUx4WmpWNlM2T2pjWVBXWi1ONGt0VERHa25ZUWxRNzQwZDdxUU5UVjZ1aXRwV1BKQVAwWWJuR25OZkMyS1pmOUduajVkWW52UjQ1a2pCQVk3Q3F0aEJmd3d1VXZtRVRZMDFZc0xpOW9kaU8wSlRRaU5BWDVER0RQMWFDemc1dXJtQ3BuNldiMEtWNlU1dEhkRG1CRzN2QUkzdTUyZU1xb2c3QjJNWDdWTDFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1b72a49df27",
+      "title": "CSIF rechaza el Plan de Igualdad del distrito Granada Metropolitano - Granada Hoy",
+      "published": "2026-12-29T18:05:50+00:00",
+      "sources": [
+        {
+          "name": "Granada Hoy",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOemRRNEpuTGZ5NVhka3oyLWw0em5tX3h1M3QxckFMcTdvS1RTOFJGdy1Fb3A0V1IybzlKN3dCYUdYN1IzY2xMT0VVQW1FVm1BdnVmY2FrcVRaZjQ0cFZHYVB6cU8yRklUZHRhQjVtTHlUWmZBX0NiVnZ6Mm1GbldfQ2JwekFrNnpBN1lwZ3JaTERmY3EtbXVyQ0g4MVBFWmllT1VqUG4xTVl2SzlXQktN0gG0AUFVX3lxTFB3a2VPM0JhZ3BfZUYxbnI2Und6NENidlJ4VG04WHB6T1RJckhDSVlzcnA1MXZrUHcwTjVCdG9IejIzWW9naVlfS2VYWFVKNFpQbHJjVm5YeW1YNU5QM3lMX0hTZTVqRDZweU01b0N2MUlIWURYaGxyVFZtZ25IZE96YXk4aDVlTktvY0p6bjhFY1AwMnZpVWx0b28zUE81dGdPUzh1ZmlTM3ZSQ2o4b3gwM2k1aQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b17c95347f7a",
+      "title": "ISP emite alerta farmacéutica por medicamento omeprazol: laboratorio comenzó retiro voluntario",
+      "published": "2026-12-29T17:59:00+00:00",
+      "sources": [
+        {
+          "name": "Meganoticias",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkNfWU03b3ZjM0djWHV2YlVLTTQzU3VDdEZDSXIxeGFxRENzU0szWktqTjd6R2h6ZEFNT1dGMEJib1N3NjNoN1dLcmFsYXN6M1hTay1CNHozUFNfR3VGbm1ESXRfMVAteEthV2ZtVFIwYVVrUWdZanJhdWpZeWJudlNIMmFzbUJiYkUxZ1M2SHBocXpnZ1Q4T2dYMDNrZ21BUlVHXzFsMllWSWlRVWRqUUplZVEwWUgzYmtMWEVJdW9zd9IBxwFBVV95cUxNZVJ5azZmVkVWMk1Cc2xxaVNPYUlvMjN1NHkwcVA0SXlwamRsVW5PX2RNZWJRQXFVcUVveDE0d1M5LUpveTFIZTItVVdnMVU4LWFBSkpMa29DVEJ3dnNyLUpuZWQzSXlMcDFtaUlVNllfLVlaT1hfX3FzNlp2OVFwampveDdIbzd3RWNicHp5dG9ybEc2QmVaeHBvbVFuVmdpNmR3UENFQTFKWUd6VFA1T05RcElYUUJqMk12YkVIVnowcDFCTDNN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "omeprazol",
+          "name": "Omeprazol",
+          "slug": "omeprazol",
+          "url": "/drugs/omeprazol/"
+        }
+      ]
+    },
+    {
+      "id": "85eab450401e",
+      "title": "El Plan de Obras de la Diputación de Huesca alcanzará una cifra histórica de 25 millones en 2027",
+      "published": "2026-12-29T17:52:10+00:00",
+      "sources": [
+        {
+          "name": "Desdemonegros",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ0o0TnRlTE9ha0hOeFAycWhuR1hyUlBhUDdpcVV0a2tjZXN0cVlEa2dIT2dDeHNfWVNKVk5PSGRFbmRzMDNOV091LWZRSmgwWGRRN3RIZ3padm5jTjllNGllWllRSnRYWEJqc3dxd21yX1dqVVZ2YzhYdHA2MWM2eE5pa3M1bHdKYjZHTHRWdzJ2RmdOTDdaaDdmcjh4ZThlLXFLRmJ5NTFvVUF6WDBnUXBnWlZhSnZHYlNON0ZPMkFWMlZ1X1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3eee98765cd0",
+      "title": "Ciudad Rodrigo contará con un plan local para hacer frente al riesgo de inundaciones - Tribuna de Salamanca.",
+      "published": "2026-12-29T17:35:55+00:00",
+      "sources": [
+        {
+          "name": "Tribuna de Salamanca.",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSUtvVXUtcGk5M3lJQTFyWDdIc04xV255QWlvcE4wU21SeWZ4dEpyS1Jfd3pUZk5DNUotMWVuV19LdjRtckZINVJuckRwSTBPc0cxRVN6RkhBa3F1UjdxQzhHMy1iTnB0dmxRT09GdXFhSWU5ekpXNmo0Z3V4NXA5dXpHenBSRTIxRnN3QUFOT2p4WFpwc002UXM5Wm9NdFpCNjZIN0dsSld3dEtLc3d4VmZYbTg2VWVPSFdFV29JR1QtcjRvZnp6elQyaENsUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "776be2da5ed3",
+      "title": "Casi 486.000 personas recibieron respuesta por medicamentos pendientes: así avanza el Plan de Choque en Salud",
+      "published": "2026-12-29T17:23:46+00:00",
+      "sources": [
+        {
+          "name": "Portafolio.co",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOWFoX2pTejRXVTdVM3BOTFZlS2xUSjNkQXBtV2JYZk9zQkZwcGswN0ZRZmJTNUItZ1c2Mi1fQ2RPbWxvOW5DcG5Ga1VWaWNrYW5YRXhPX0c1R0VIdll1QnlmLWh4NGZhZm1CSk83MnVpbDQzX2V6OTBJc05xUy1FTm9iaFJxTkxQYzRJTlFLcWFTcG9hMS1tQi1GeGtkZnNpdmhTUjBScnE0T2ZOR3lDV0dzYUVRV2xRVkVNUEZrNnI2N1kyLXNObnp1RENIQmZxdDBEQ0F3WC1wV3VtRGRTVkdtTDYwUktJbDYxRXZRaEvSAfYBQVVfeXFMUDFZV0p3T3REMlJ3MWlFYmVqdTdYdzFTd3p1YkU0cUpqUnhRbUoyblZNNVUwS0R4cTRvNklDMlBsejlzc3p0eFVUTFVaSzBSbE43cThGbzZWUTY3eWtXRnR3U2tpMVJnM3VrQTh4anRpNTB2V0FVOHk0UG41YlBwNDRmd0F5Vzh3RGpDM3Bzek9uU184MTJOLVptc2MzTXk0djQwNjVKN19rWGM1SlhBc0hkeUx6aUhTMUI4VkJMZWtyX3NJWDFuYXV2VUp5enFmTXN5aXlGUlNvTHI1czE4QUJmcVlsMDJqX0Z3U2p3VThELTF6Z0hB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c234a33c8a38",
+      "title": "El plan industrial de Buenavista abre 45 días hábiles de alegaciones - El Time",
+      "published": "2026-12-29T17:09:13+00:00",
+      "sources": [
+        {
+          "name": "El Time",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdmlvUGU1azdqM2pCdC1yVkl3NkxHMzdaWTlzeU1kVUEyZ3VjbzE1WHE0RFhnb1pFV3ZUaGhnMFRISHUySzNfSTFneldFRGlVWFpkMVNuY0NBREpqWFVUYUZ3RVBPN25mWWNPeXR2WFNHRDJFM2tiMVhpMFN5ZGZ0aENzdTdFOElfRkUyaEJLVXhURTlyYTNiLU51b2diSWVmTEpUdWxmbTh1LXVNaWxZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e039ecc7b54c",
+      "title": "El histórico plan industrial de Saic en Ferrolterra",
+      "published": "2026-12-29T17:07:59+00:00",
+      "sources": [
+        {
+          "name": "Galiciae",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTZMWDIwRWM4QnRMTU5xRFF2TTU1czhBcG5sTmJFZzBwSWU1SXFhejhldU4xYTZoMkN6SW9PTmIyTzFoVjRfc3B6WnJLRWlKMWlLYnNzdU53WUVpbEFZcUJEWUV1NXVQcmQ1SjVLYkV6ZGxYcTh2b1FsTWhBUEVaNkR2anFJLUNTYkYwajZ2SlJja3I4ZEduWDZVNDZ6dFlaRm44OdIBqgFBVV95cUxPeWFMSEpnRmZDa1B2TnhDZXFMMHQ1NEVKX0lWbFVhRVpFZjFic3ZUeW9tMlVDWE9VdXRGMUN2MUxWblFVUHlKMzVPTWVYZmsxQjFXVXNVQUVDM2xPbEE0R3dJb2swUXpIMGtzbU4wU0ktaC1Uem1WWU9URkJROG1BalFPd1FaOXpsLVpRWnp3cGdkamtjQ3VEbHVNNC1yelFtTkgzR014czVFdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3517f5b3c157",
+      "title": "Vila-real inicia una nueva fase del plan de asfaltado y mejora de los caminos rurales en el Tercer Sedeny - Castellón Plaza",
+      "published": "2026-12-29T16:48:26+00:00",
+      "sources": [
+        {
+          "name": "Castellón Plaza",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVHBzTDFzWldHQm03YnFtY2ljU0ZMU0lLQUljNU9DdG5FSndJam9yZERiMUtzVHlaWW10VTluWFJ5bURKODVjSFItN1lNc3NQUVV6VXdOM1VzTE9DRVp1dlIzdHctalhVVkRZYWdJM1NSSmx5Rm9oVGJ3a2E5bDlZcXQyRENORHc0dkRqU1owV3FvZVVLMWJQNzc4VzRnOXd1MW1vWmNianRxaVpLRjVoMWJtT2ZtQnhVcGZuVjVsQ2FzMzhvdEgtcm5KcTdmUUViOUQ2YkRwX0k3bkZaajVacGdaVGlZLWNSMGpUMUln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cc47d19b09c",
+      "title": "Cáncer de próstata: el potencial de los medicamentos en la prevención - Revista Mercado",
+      "published": "2026-12-29T16:41:15+00:00",
+      "sources": [
+        {
+          "name": "Revista Mercado",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZi1uVjNLU0hRNjBvYnJZMlpCOU56Q1lPNUwtdnJFVkZjQWg1Umt6WThKNE4yTERlQ1h2YThQWldjVzNqd3JibmlpaU9IQ1VvT1djYWEyS1RDVjJyeUhxbVZSVGVsWU5ob2QzODhOWHNJTVBHdF9oT00wNW1PNlpqM3hmVDFfcUVZdUZiZFhsYjNCUWxVVnpZYXdMX0xObWk4QjFKN0p6VGw0TlZuMlE3RmpOY1E3R0ZlQXBaREc3TlRVUUJtQkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustina",
+              "name": "Bendamustina",
+              "url": "/drugs/bendamustina/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabina",
+              "name": "Clofarabina",
+              "url": "/drugs/clofarabina/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "Lenalidomida",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazina",
+              "name": "Procarbazina",
+              "url": "/drugs/procarbazina/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastina",
+              "name": "Vinblastina",
+              "url": "/drugs/vinblastina/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "715b8d41bf67",
+      "title": "ISP emite alerta por defectos en Omeprazol y Propofol: ordena retirar ambos medicamentos del mercado - Canal 13",
+      "published": "2026-12-29T15:27:33+00:00",
+      "sources": [
+        {
+          "name": "Canal 13",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "omeprazol",
+          "name": "Omeprazol",
+          "slug": "omeprazol",
+          "url": "/drugs/omeprazol/"
+        },
+        {
+          "type": "drug",
+          "keyword": "propofol",
+          "name": "Propofol",
+          "slug": "propofol",
+          "url": "/drugs/propofol/"
+        }
+      ]
+    },
+    {
+      "id": "fd229373fdaf",
+      "title": "Sanidad comunica un desabastecimiento de casi tres semanas que afecta a un conocido tratamiento para la diabetes - Redacción Médica",
+      "published": "2026-12-29T15:16:49+00:00",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRUtEdFEyLUlJT2tGU0dRbnlsLUZ3QnVMajdnU0FMNFlmZWtqbTNqTGlfN0FTLWhHMnNFYlRRelJjQm9OOUFvaXVpMGwwSVByUlo4ZEhhTGxwSlVqZzUwYlE5NzJ5VGdRclRXT3JQdFNlTHFuTGZzX09wZkhyYWpHWi1DdTA4ZlRKbm56OHdwNkJnVGJVQnQwdVJTZm5jZlpma1NBYWo3eVlvNkpUQUZrUkdsNzJuY0I4Tmp1SHdOQ0M2UDRsVWhQaVI3dEswRUNzdmtzeVpacndnby03VTIxVXdTcHBTMzNhRmpuQkhhaVQ4LWRaOHNXVWI2NW1McDJHdWZBR2YxMjM2ZTJBWUVfdHVaaGVpNVByQlV0V0xzUdIBpAJBVV95cUxOQ1lnVkpiRFRaLU5Ick4ySGo0T25xYlZuTEYtRF9JMzh2YnFYSmd4Q2V6b0RoVEhEVUZ6LVlzQ2ZxQWU1WTAxLVBiTzVxdWFlNTg3bjRBYVdVMVdIME8wLTdpZWIxSkpoaDZKTnFudC1FQkNFd0RoTkl3WXluV1FKaXhJckhfb0FFZmxFOWN4X1BRdE9OZ0Q3M2o1bGFiaWJWVlhuOVpHbkNscXJPQnM3WjJZeFZINmNYSURnTHBsRE11MndHeHJGZjFJV2pfSUE5Nk4zMVZJRXVGU294a2N1RkozSkFaNnQ3TzYtNFBPeDZFWTR4NHdxNGZrYnBtb2FyVE1McVdzbVBhOFVUSlpSZ2lycC1OaklhUjBpeUpuT2tnelVt?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "07ceab407366",
       "title": "Internacional | Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer - Portal Red Salud",
@@ -17,6 +1218,2792 @@
           "type": "indication",
           "name": "alzheimer disease",
           "keyword": "alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b222b04b443a",
+      "title": "Los medicamentos tipo Ozempic podrían estar relacionados con un menor riesgo de demencia - El Debate",
+      "published": "2026-12-29T03:25:00+00:00",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjVnV0VLY0puQldxdldmdjZhbnl2OVZhTG1GNjVGY0JQamxnZDEwRHZiNWktOV9EclZMaC1mVkdZS3dzU2FBVS04VnFOOWswN2hPcjM3VEUzTVFoVzRzSTBncVg3aFJNYWN3dXZPczNlcUI5WkdORGZWNEJwdEF3TFR1SUg0WEVJdXMzYUx4UnJhQ09CXzFtZC0yLUdKa1lHQm8wSE5LVTRhOHd2cHUzVkZ4WExmLUhxZWJXVmlLMzVEdHZYcVNtbHNUUWRYUUNNc3hnNXp0Tm5OTHh3MDB2TdIB5gFBVV95cUxOYVJGTndWd3R3eGRQQlBJbFhGUUoxODVSRWpsME9JRHlKY3F5MGYzbnFhM1diWTNTSFlza1Y0aEY0RVZySGhZRkhzdHh0UG81UEtXMWFWa3V3TUdhU3BzWTB6Q2tQeFpFS1g2bHJLcDluMFVEN2ZyWFQ0MkhkU3B3YmY4bWFtWVloTGFVanFTaWQ3RlBFSkgybk1hRWl6U3FlTDRaZjhDWkMyRkZ1cm0wWVhsMlpqWlZBTC1sWkl2dTBCRWRIMzdwQXc4bV85LVhVQV84Zk80TldFYUFVeXk1dm5zckt2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "demencia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0348350173dd",
+      "title": "Medicamento cubano NeuralCIM recibe registro sanitario para el tratamiento del Alzheimer leve y moderado - Medicina y Salud Pública",
+      "published": "2026-12-28T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2RfcEpTTy1ia1UzSjY2THBhZlVsNlFpeFJPbjRsZmtmVnJHN0tfMDV0cmFLSjR5UllMUjhRaGZmQlJZSjhmVXFnek1sOWs3UFdqUmpHazFkMFphX2pya2pXMk55MUlxUXNOaDMzM2lpU1ZUUHBqaGV4Nk4wRVRZaWY2VkYzemNvRG1xVEJXOTVmdUdOU3I2LVBYeTAxUlNCV1haampOcXNwbXc4UHNTdDRMN21sWVJoUHprY1FLU1BEZjdOYlcwNUJQMjVqcnB0aDB5bGxyOGxRejcwYlZrajFwQmpoRHlvUnJIQU5Pd3Z2MFJKSXQ40gH8AUFVX3lxTE9YS0U5Z2gtdVItVDlHbUk4c1E0bnltZmcxRmtoRTRzRnFXM3R2dHpsdlVhQmtIc3RFT1kzdGRIS0s0T1I2TXV2dFh1VlZpMzJ6Y0NEcVg3U3ZXRVhHdEpVLWxlTko1WjV4YVl6eVNTb3ZJYWZfNjUtMDZDVG5qeGN0d0FOS3BEUi1DQWRBVEI1djVSYmowdWJ4dVRNTTJXdG8wVWJIbGIweXVKM0VSSHNxU3VoeWNrNnFZZHh1QllmY2ZSOTZnRS1wVXd1U1VndFZwZ0g5cjRSMUZiWEJNLVlCeVg5T012UzZNYVhDSEpJalhDVFBjb2c1SUV3cg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "78d2795df158",
+      "title": "Las bacterias estafilocócicas pueden indicar peores resultados en las exacerbaciones de la EPOC",
+      "published": "2026-12-28T11:07:11+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3lJaTdZVjI3RHpTS2RpaEM0OTdENFJLbTJpQnVFeWlfbm5USWU2OHpzRERyMkVnLUlHZ1dRRFY5czdwQVFIMlJjYzlicFBQanBBYzQ3UDNnVFRGUXgwNHRYblRPcEJNaEttbWI2cmN4OFBELW5TVlJWemp2THprSkRMNXpmUzlvamdTVGNoTmlfQkpPalpIM1lyZGFwdFpkQl9Z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7557496e5355",
+      "title": "Sandoz lanza en Europa Ranluspec, un biosimilar de ranibizumab para enfermedades de la retina - Revista Pharma Market",
+      "published": "2026-12-28T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Revista Pharma Market",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0ZtUEhZR09KaUZfNW9KUE9aUWtadnNaREtlR1Fjbm9VS2JIMG5HUjg4UlJCaGpFTmtNeHZVdUVYWmY2NWR2ZnlIVHhXdHdsSTNfUG9QZzJxTTNKb28yckUwZWVtVV9wWTZnSWFsem1Ec09tZFhwWVFqZFB1bVVfaVFVWm5BM04yR2JUN0VyR2N4d0ZNTG13dDVjR2d5QUlQTC15ZXdyeEVWZ00wYkthbFpMUFhpa3B3RWF5Tk5TNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ranibizumab",
+          "name": "Ranibizumab",
+          "slug": "ranibizumab",
+          "url": "/drugs/ranibizumab/"
+        }
+      ]
+    },
+    {
+      "id": "ebc72fb8a439",
+      "title": "Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital",
+      "published": "2026-12-27T15:45:50+00:00",
+      "sources": [
+        {
+          "name": "Estrella Digital",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migraña",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "eslicarbazepina",
+              "name": "Eslicarbazepina",
+              "url": "/drugs/eslicarbazepina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestano",
+              "name": "Exemestano",
+              "url": "/drugs/exemestano/"
+            },
+            {
+              "slug": "fluticasona",
+              "name": "Fluticasona",
+              "url": "/drugs/fluticasona/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "memantina",
+              "name": "Memantina",
+              "url": "/drugs/memantina/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nicergolina",
+              "name": "Nicergolina",
+              "url": "/drugs/nicergolina/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "prilocaína",
+              "name": "Prilocaína",
+              "url": "/drugs/prilocaína/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "tiaprida",
+              "name": "Tiaprida",
+              "url": "/drugs/tiaprida/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "trimebutina",
+              "name": "Trimebutina",
+              "url": "/drugs/trimebutina/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            },
+            {
+              "slug": "ziconotida",
+              "name": "Ziconotida",
+              "url": "/drugs/ziconotida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50bc6fbe7209",
+      "title": "Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - La Prensa Digital",
+      "published": "2026-12-27T15:08:35+00:00",
+      "sources": [
+        {
+          "name": "La Prensa Digital",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migraña",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "eslicarbazepina",
+              "name": "Eslicarbazepina",
+              "url": "/drugs/eslicarbazepina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestano",
+              "name": "Exemestano",
+              "url": "/drugs/exemestano/"
+            },
+            {
+              "slug": "fluticasona",
+              "name": "Fluticasona",
+              "url": "/drugs/fluticasona/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "memantina",
+              "name": "Memantina",
+              "url": "/drugs/memantina/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nicergolina",
+              "name": "Nicergolina",
+              "url": "/drugs/nicergolina/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "prilocaína",
+              "name": "Prilocaína",
+              "url": "/drugs/prilocaína/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "tiaprida",
+              "name": "Tiaprida",
+              "url": "/drugs/tiaprida/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "trimebutina",
+              "name": "Trimebutina",
+              "url": "/drugs/trimebutina/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            },
+            {
+              "slug": "ziconotida",
+              "name": "Ziconotida",
+              "url": "/drugs/ziconotida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6e8ddf920f67",
+      "title": "'Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada",
+      "published": "2026-12-27T04:25:32+00:00",
+      "sources": [
+        {
+          "name": "El Independiente de Granada",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migraña",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "eslicarbazepina",
+              "name": "Eslicarbazepina",
+              "url": "/drugs/eslicarbazepina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestano",
+              "name": "Exemestano",
+              "url": "/drugs/exemestano/"
+            },
+            {
+              "slug": "fluticasona",
+              "name": "Fluticasona",
+              "url": "/drugs/fluticasona/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "memantina",
+              "name": "Memantina",
+              "url": "/drugs/memantina/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nicergolina",
+              "name": "Nicergolina",
+              "url": "/drugs/nicergolina/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "prilocaína",
+              "name": "Prilocaína",
+              "url": "/drugs/prilocaína/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "tiaprida",
+              "name": "Tiaprida",
+              "url": "/drugs/tiaprida/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "trimebutina",
+              "name": "Trimebutina",
+              "url": "/drugs/trimebutina/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            },
+            {
+              "slug": "ziconotida",
+              "name": "Ziconotida",
+              "url": "/drugs/ziconotida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cbe7eb3fa34f",
+      "title": "Madre busca tratamiento para su hijo de 6 años con demencia infantil y descubre que alguien usa su historia para estafar a donantes",
+      "published": "2026-12-27T02:16:44+00:00",
+      "sources": [
+        {
+          "name": "Univision",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaFZiS3dua3JZR0xab0FMVjJIaVQ3YzNvUGwwM3ZGOHdSVVhweWJzcGJrQ0FrMGpBRWNRVmplX1VqN3dlVFBHN2FVdm1Od19NX1djSGJGc1RVVldvQlhoQ0RQTnBLMmdMYkpzY3ZZeTJmOUhqVzlfOFQ4VFRaNjNwMGZvUzl6NjFETVRrS2tEaFBtOTZnYjVXbjNrY1k2dV95SnhCb0lVRlFfNEJMZ1d5dDlSMkVWZkZJUTd0TG5CY2hkbVdXMHR6bm9wQ21wazRaZmpPak9mN3Nrb0xkcEhrOUVrTUVxOHJOVHdFRnZFSXo3WmVyMXlEcVV6Q2pUTXBJYkVaeA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "demencia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c5a99dce16bd",
+      "title": "Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero",
+      "published": "2026-12-26T16:04:51+00:00",
+      "sources": [
+        {
+          "name": "Diario Enfermero",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migraña",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "eslicarbazepina",
+              "name": "Eslicarbazepina",
+              "url": "/drugs/eslicarbazepina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestano",
+              "name": "Exemestano",
+              "url": "/drugs/exemestano/"
+            },
+            {
+              "slug": "fluticasona",
+              "name": "Fluticasona",
+              "url": "/drugs/fluticasona/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "memantina",
+              "name": "Memantina",
+              "url": "/drugs/memantina/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nicergolina",
+              "name": "Nicergolina",
+              "url": "/drugs/nicergolina/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "prilocaína",
+              "name": "Prilocaína",
+              "url": "/drugs/prilocaína/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "tiaprida",
+              "name": "Tiaprida",
+              "url": "/drugs/tiaprida/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "trimebutina",
+              "name": "Trimebutina",
+              "url": "/drugs/trimebutina/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            },
+            {
+              "slug": "ziconotida",
+              "name": "Ziconotida",
+              "url": "/drugs/ziconotida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a258640d59b2",
+      "title": "¿Qué son los GLP-1 y los SGLT2? Los fármacos que la ADA prioriza contra la diabetes y que ayudan a perder peso",
+      "published": "2026-12-26T02:53:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTndsUzFXdS1qQTFJUkhNSVFya0lOcXdXcHNKZFlGdWhJcTFCT2VtalJpZS13TXl4aUJMSWhGcHlScVowcTdOTG9xWDhEcWVQRU1PNmZNckxKc0VBY2NLX1BzczU2eDhPR0swUEx4MmNlMTZxeHVNTkV6b0dUbWFMRVVFVENkSFJvR3pXdGVRbkd5NVlDRW56Z2JoVGFiSU14ZlA1LWh5ajlMVnlTT2FzaXRVa1YwTjM0Q1VzTHphX1o3ekpMRW0zZ0FsdHR1MHU1bzQyNUUxbEI1MDc5N3lRRzVLNNIB_gFBVV95cUxQS2FtZTZEZWdMM21iMmNyUWE5UmxXS1FaZ25sWThOTGtEdTFrQjdVbk1WcUVqQ3JQT3JiaHUzT2djMk9BLUx1MktQSGU5Z2Jpb3BSNUxWd29iamMtYWtWbFFoZDVUWng4MWhlUV9Ua1NsaGQ1THJ2bmljTmlMSEozMVhBdlA4bXJOVGJPdUNjXzQzOVlVcEFRZExoU3JSUF9FdWk5NHdvRDBVZmZHWFhvWE9IblBuZDFDbDNxU0RQVTU0bVRmdXhhSEg1TDhBT1ZHelhTN2tIdFY4dXVtS3dIUVd3TE1uYXNvTlF1WEp3QmVhclJiQkdka3o1SW40QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e39c6ca9d521",
+      "title": "Migraña catamenial: claves para prevenir el dolor - Daily Beirut",
+      "published": "2026-12-25T07:16:15+00:00",
+      "sources": [
+        {
+          "name": "Daily Beirut",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migraña",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "eslicarbazepina",
+              "name": "Eslicarbazepina",
+              "url": "/drugs/eslicarbazepina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestano",
+              "name": "Exemestano",
+              "url": "/drugs/exemestano/"
+            },
+            {
+              "slug": "fluticasona",
+              "name": "Fluticasona",
+              "url": "/drugs/fluticasona/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "memantina",
+              "name": "Memantina",
+              "url": "/drugs/memantina/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nicergolina",
+              "name": "Nicergolina",
+              "url": "/drugs/nicergolina/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "prilocaína",
+              "name": "Prilocaína",
+              "url": "/drugs/prilocaína/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "tiaprida",
+              "name": "Tiaprida",
+              "url": "/drugs/tiaprida/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "trimebutina",
+              "name": "Trimebutina",
+              "url": "/drugs/trimebutina/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            },
+            {
+              "slug": "ziconotida",
+              "name": "Ziconotida",
+              "url": "/drugs/ziconotida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de8a87e97555",
+      "title": "De la \"dosificación\" a la importancia de la rutina: manual de adaptación para pacientes con migraña en Navidad - Redacción Médica",
+      "published": "2026-12-25T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNelNoR0pQTmFGS3JMcjFNTFBZM1BORUVYNHVvUVNzMTlCYUphQnk2NkJmT1VFNGgtdFNMLXltbFZGdGJ0RVhQTnFZN2cycnhvX0JlZmdRMXB1NW5mWi1WSVF1SVk3cVZYcDItNzFpa1JPb1NkWGNleDV0bHVvOWdkZFlXWGxGUElnRXVJZHJrRml2ZDJNWVRYazdleWNIU0pRalAtdEo5V3dxV3h2VHd5T2xkVVk5SzBnVGxxWEpPMFhTSW5vVExkRVlSckpGUUxsaVJ0bUt4eV9PcDhXdXl0OWtEOFh2MVZpNjA5ZGZFN1BuX19OZE40M3gxVXU4YlRIR1hmTjc3RE9KQUExZlUtdC13c3Jfek3SAZwCQVVfeXFMTUkzRUd2eUVUU0VHVWI4QjhmbWFRbE9Hdjl3Y21aZmlneFhSUFFLLTNtb1IzaXN2cDFwczNJUjRVb2R2Y09aWXAyYmw2Mm5OQnBOY1pseHRta3F4QTNWRlpxSW1GdDAtWGdSV2tfRC1abWgtaGRlUTRqUFhvWmdoUDRFMnA5NWx1NUU5cDQxTjB0N3A5bXM2ZFdtTHZzSk10MEg4UjlNd3ZHa216UmQ4LVRwWFBBankyaWFaSkNnX0I5S1pqM3hfZW9zUDE2NDdqZFhFdjRkQ1pKanVlRlhoU25ZQzFiRFpFMmRlQWN2QkduMG1QdHQ2Y3R3cEkzVFNwRzlPcS1LblRfTDJUZmpsU3BwUGV1RkdnYVVXTGM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migraña",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "eslicarbazepina",
+              "name": "Eslicarbazepina",
+              "url": "/drugs/eslicarbazepina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestano",
+              "name": "Exemestano",
+              "url": "/drugs/exemestano/"
+            },
+            {
+              "slug": "fluticasona",
+              "name": "Fluticasona",
+              "url": "/drugs/fluticasona/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "memantina",
+              "name": "Memantina",
+              "url": "/drugs/memantina/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nicergolina",
+              "name": "Nicergolina",
+              "url": "/drugs/nicergolina/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "prilocaína",
+              "name": "Prilocaína",
+              "url": "/drugs/prilocaína/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "tiaprida",
+              "name": "Tiaprida",
+              "url": "/drugs/tiaprida/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "trimebutina",
+              "name": "Trimebutina",
+              "url": "/drugs/trimebutina/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            },
+            {
+              "slug": "ziconotida",
+              "name": "Ziconotida",
+              "url": "/drugs/ziconotida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e39c5d3ddc8",
+      "title": "En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Infonoa Salta",
+      "published": "2026-12-24T20:11:22+00:00",
+      "sources": [
+        {
+          "name": "Infonoa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migraña",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "eslicarbazepina",
+              "name": "Eslicarbazepina",
+              "url": "/drugs/eslicarbazepina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestano",
+              "name": "Exemestano",
+              "url": "/drugs/exemestano/"
+            },
+            {
+              "slug": "fluticasona",
+              "name": "Fluticasona",
+              "url": "/drugs/fluticasona/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "memantina",
+              "name": "Memantina",
+              "url": "/drugs/memantina/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nicergolina",
+              "name": "Nicergolina",
+              "url": "/drugs/nicergolina/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "prilocaína",
+              "name": "Prilocaína",
+              "url": "/drugs/prilocaína/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "tiaprida",
+              "name": "Tiaprida",
+              "url": "/drugs/tiaprida/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "trimebutina",
+              "name": "Trimebutina",
+              "url": "/drugs/trimebutina/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            },
+            {
+              "slug": "ziconotida",
+              "name": "Ziconotida",
+              "url": "/drugs/ziconotida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adc1faedcf44",
+      "title": "Síndrome de Sanfilippo tipo A: diagnostican a un nene de 5 años con el raro trastorno conocido como el “Alzheimer infantil” - Los Andes",
+      "published": "2026-12-24T16:45:00+00:00",
+      "sources": [
+        {
+          "name": "Los Andes",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUDhQTUtZUmlYa2FnQUp3OE1HeXA2WTRTclFyT21kazhFVi0tQmZ6Vk9mMFJUZXFEWXhxMzRGdmRSamZMZ2lKcmV3X0hBWnBmSm9NMkIzMHVZNXl6QzVvR2xOQTFSLTBjX21sQXhvQUFlNV9kaFNsN2dNWTBoQmx1YVFlY0VYQVhEeXVJcVc1UlFLRXlJbG9OaFRfT3g3cW0zYmFVR3lXbU9OQjNVdXp3Vm5LOEhCdEtPUmRNRnp0VzlzUVdCM0YzempUamp0U1cyZ19BUUN2X18xTTZtQU4xN2hGRWZ1XzlzUHZ6RnZfN0o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "alzheimer",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "sanfilippo syndrome",
+          "keyword": "Síndrome de Sanfilippo",
+          "related_drugs": [
+            {
+              "slug": "laronidase",
+              "name": "Laronidase",
+              "url": "/drugs/laronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "809b2089adca",
+      "title": "Herramienta digital para identificar migraña",
+      "published": "2026-12-24T14:13:22+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migraña",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "eslicarbazepina",
+              "name": "Eslicarbazepina",
+              "url": "/drugs/eslicarbazepina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestano",
+              "name": "Exemestano",
+              "url": "/drugs/exemestano/"
+            },
+            {
+              "slug": "fluticasona",
+              "name": "Fluticasona",
+              "url": "/drugs/fluticasona/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "memantina",
+              "name": "Memantina",
+              "url": "/drugs/memantina/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nicergolina",
+              "name": "Nicergolina",
+              "url": "/drugs/nicergolina/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "prilocaína",
+              "name": "Prilocaína",
+              "url": "/drugs/prilocaína/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "tiaprida",
+              "name": "Tiaprida",
+              "url": "/drugs/tiaprida/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "trimebutina",
+              "name": "Trimebutina",
+              "url": "/drugs/trimebutina/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            },
+            {
+              "slug": "ziconotida",
+              "name": "Ziconotida",
+              "url": "/drugs/ziconotida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9d8e09c2d9b3",
+      "title": "Migraña: los nuevos tratamientos que bloquean una proteína clave para combatir los episodios - Medicina y Salud Pública",
+      "published": "2026-12-24T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVJvSW9QWVplMk5IOFViYU1LTGlERGs2MERlT0d0QktteDY2QnUtYlJzcnA5OVp5UmdMbVBpUnptVEc3V1dhVkVrV2JWNV84UnI1T0tfLVl5LXFuZnRSTUJPWjlSSExBcnZTc0xERUU1SWExMFRhRWtmUnE2bEZvM1dRXzhiTnNCMXVRUE5NZFctS0lSeDdaczhnQUdOWkd4S3ZQYlk2YVdtOWtFTVFOeEQ3SkVfLWlkMWg3czNqVVNDT3Y0X2ZyNmdCU0tabTQwV29PbGxWRHVhS25hS0ZWcGt5dGtJQdIB6wFBVV95cUxNVXgxWG9Uamo0SXNqTFBiSDR0VlBhalpyZlBNQ1JIYWJCVTZubGl3cU1zM2RPbFd6U0p1S2owN1ZMZThDbE9UbldPcGtmM04tM1FXMXFNbkQwTkE1NVJ1Ukw3N1hxV1N6TlRoRkU4SVlydENwaFR4YmpQVjI3dU1RSUxVcUZWZVU4VW84cGFRSWpMbzJXSkdVNjc2VGw2MnlTaTVEU2dpZ0NjUFRTRjFzcHZSaUhhRnJMS195UGFJY0FzNjN1cXB0alVJdFI2M3FFb2hlWWxEd0hVUlJXV2h6cHIxZ0c5N3dvTDE4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migraña",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "eslicarbazepina",
+              "name": "Eslicarbazepina",
+              "url": "/drugs/eslicarbazepina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestano",
+              "name": "Exemestano",
+              "url": "/drugs/exemestano/"
+            },
+            {
+              "slug": "fluticasona",
+              "name": "Fluticasona",
+              "url": "/drugs/fluticasona/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "memantina",
+              "name": "Memantina",
+              "url": "/drugs/memantina/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nicergolina",
+              "name": "Nicergolina",
+              "url": "/drugs/nicergolina/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "prilocaína",
+              "name": "Prilocaína",
+              "url": "/drugs/prilocaína/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "tiaprida",
+              "name": "Tiaprida",
+              "url": "/drugs/tiaprida/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "trimebutina",
+              "name": "Trimebutina",
+              "url": "/drugs/trimebutina/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            },
+            {
+              "slug": "ziconotida",
+              "name": "Ziconotida",
+              "url": "/drugs/ziconotida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b73f0fbb363",
+      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
           "related_drugs": []
         }
       ]
@@ -48,25 +4035,6 @@
               "url": "/drugs/acetazolamide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "b222b04b443a",
-      "title": "Los medicamentos tipo Ozempic podrían estar relacionados con un menor riesgo de demencia - El Debate",
-      "published": "2026-12-29T03:25:00+00:00",
-      "sources": [
-        {
-          "name": "El Debate",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjVnV0VLY0puQldxdldmdjZhbnl2OVZhTG1GNjVGY0JQamxnZDEwRHZiNWktOV9EclZMaC1mVkdZS3dzU2FBVS04VnFOOWswN2hPcjM3VEUzTVFoVzRzSTBncVg3aFJNYWN3dXZPczNlcUI5WkdORGZWNEJwdEF3TFR1SUg0WEVJdXMzYUx4UnJhQ09CXzFtZC0yLUdKa1lHQm8wSE5LVTRhOHd2cHUzVkZ4WExmLUhxZWJXVmlLMzVEdHZYcVNtbHNUUWRYUUNNc3hnNXp0Tm5OTHh3MDB2TdIB5gFBVV95cUxOYVJGTndWd3R3eGRQQlBJbFhGUUoxODVSRWpsME9JRHlKY3F5MGYzbnFhM1diWTNTSFlza1Y0aEY0RVZySGhZRkhzdHh0UG81UEtXMWFWa3V3TUdhU3BzWTB6Q2tQeFpFS1g2bHJLcDluMFVEN2ZyWFQ0MkhkU3B3YmY4bWFtWVloTGFVanFTaWQ3RlBFSkgybk1hRWl6U3FlTDRaZjhDWkMyRkZ1cm0wWVhsMlpqWlZBTC1sWkl2dTBCRWRIMzdwQXc4bV85LVhVQV84Zk80TldFYUFVeXk1dm5zckt2QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "demencia",
-          "related_drugs": []
         }
       ]
     },
@@ -393,25 +4361,6 @@
               "url": "/drugs/fludarabina/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "0348350173dd",
-      "title": "Medicamento cubano NeuralCIM recibe registro sanitario para el tratamiento del Alzheimer leve y moderado - Medicina y Salud Pública",
-      "published": "2026-12-28T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "Medicina y Salud Pública",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2RfcEpTTy1ia1UzSjY2THBhZlVsNlFpeFJPbjRsZmtmVnJHN0tfMDV0cmFLSjR5UllMUjhRaGZmQlJZSjhmVXFnek1sOWs3UFdqUmpHazFkMFphX2pya2pXMk55MUlxUXNOaDMzM2lpU1ZUUHBqaGV4Nk4wRVRZaWY2VkYzemNvRG1xVEJXOTVmdUdOU3I2LVBYeTAxUlNCV1haampOcXNwbXc4UHNTdDRMN21sWVJoUHprY1FLU1BEZjdOYlcwNUJQMjVqcnB0aDB5bGxyOGxRejcwYlZrajFwQmpoRHlvUnJIQU5Pd3Z2MFJKSXQ40gH8AUFVX3lxTE9YS0U5Z2gtdVItVDlHbUk4c1E0bnltZmcxRmtoRTRzRnFXM3R2dHpsdlVhQmtIc3RFT1kzdGRIS0s0T1I2TXV2dFh1VlZpMzJ6Y0NEcVg3U3ZXRVhHdEpVLWxlTko1WjV4YVl6eVNTb3ZJYWZfNjUtMDZDVG5qeGN0d0FOS3BEUi1DQWRBVEI1djVSYmowdWJ4dVRNTTJXdG8wVWJIbGIweXVKM0VSSHNxU3VoeWNrNnFZZHh1QllmY2ZSOTZnRS1wVXd1U1VndFZwZ0g5cjRSMUZiWEJNLVlCeVg5T012UzZNYVhDSEpJalhDVFBjb2c1SUV3cg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "alzheimer",
-          "related_drugs": []
         }
       ]
     },
@@ -2088,25 +6037,6 @@
               "url": "/drugs/acetazolamide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "3b73f0fbb363",
-      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -8285,296 +12215,6 @@
       ]
     },
     {
-      "id": "ebc72fb8a439",
-      "title": "Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital",
-      "published": "2026-12-27T15:45:50+00:00",
-      "sources": [
-        {
-          "name": "Estrella Digital",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migraña",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "clonidina",
-              "name": "Clonidina",
-              "url": "/drugs/clonidina/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetina",
-              "name": "Dapoxetina",
-              "url": "/drugs/dapoxetina/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidina",
-              "name": "Dexmedetomidina",
-              "url": "/drugs/dexmedetomidina/"
-            },
-            {
-              "slug": "dobutamina",
-              "name": "Dobutamina",
-              "url": "/drugs/dobutamina/"
-            },
-            {
-              "slug": "doxazosin",
-              "name": "Doxazosin",
-              "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "dronabinol",
-              "name": "Dronabinol",
-              "url": "/drugs/dronabinol/"
-            },
-            {
-              "slug": "eslicarbazepina",
-              "name": "Eslicarbazepina",
-              "url": "/drugs/eslicarbazepina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestano",
-              "name": "Exemestano",
-              "url": "/drugs/exemestano/"
-            },
-            {
-              "slug": "fluticasona",
-              "name": "Fluticasona",
-              "url": "/drugs/fluticasona/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurano",
-              "name": "Isoflurano",
-              "url": "/drugs/isoflurano/"
-            },
-            {
-              "slug": "lacosamida",
-              "name": "Lacosamida",
-              "url": "/drugs/lacosamida/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "manidipine",
-              "name": "Manidipine",
-              "url": "/drugs/manidipine/"
-            },
-            {
-              "slug": "memantina",
-              "name": "Memantina",
-              "url": "/drugs/memantina/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "mexiletina",
-              "name": "Mexiletina",
-              "url": "/drugs/mexiletina/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergolina",
-              "name": "Nicergolina",
-              "url": "/drugs/nicergolina/"
-            },
-            {
-              "slug": "nitrendipine",
-              "name": "Nitrendipine",
-              "url": "/drugs/nitrendipine/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "periciazina",
-              "name": "Periciazina",
-              "url": "/drugs/periciazina/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "pregabalina",
-              "name": "Pregabalina",
-              "url": "/drugs/pregabalina/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "prilocaína",
-              "name": "Prilocaína",
-              "url": "/drugs/prilocaína/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "ropivacaína",
-              "name": "Ropivacaína",
-              "url": "/drugs/ropivacaína/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurano",
-              "name": "Sevoflurano",
-              "url": "/drugs/sevoflurano/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "tiaprida",
-              "name": "Tiaprida",
-              "url": "/drugs/tiaprida/"
-            },
-            {
-              "slug": "tizanidina",
-              "name": "Tizanidina",
-              "url": "/drugs/tizanidina/"
-            },
-            {
-              "slug": "trimebutina",
-              "name": "Trimebutina",
-              "url": "/drugs/trimebutina/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "vareniclina",
-              "name": "Vareniclina",
-              "url": "/drugs/vareniclina/"
-            },
-            {
-              "slug": "ziconotida",
-              "name": "Ziconotida",
-              "url": "/drugs/ziconotida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "232c101942ba",
       "title": "Abusar del omeprazol podría disparar la depresión, y este es el mecanismo",
       "published": "2026-12-27T13:48:20+00:00",
@@ -14194,25 +17834,6 @@
               "url": "/drugs/naftidrofuryl/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "a258640d59b2",
-      "title": "¿Qué son los GLP-1 y los SGLT2? Los fármacos que la ADA prioriza contra la diabetes y que ayudan a perder peso",
-      "published": "2026-12-26T02:53:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTndsUzFXdS1qQTFJUkhNSVFya0lOcXdXcHNKZFlGdWhJcTFCT2VtalJpZS13TXl4aUJMSWhGcHlScVowcTdOTG9xWDhEcWVQRU1PNmZNckxKc0VBY2NLX1BzczU2eDhPR0swUEx4MmNlMTZxeHVNTkV6b0dUbWFMRVVFVENkSFJvR3pXdGVRbkd5NVlDRW56Z2JoVGFiSU14ZlA1LWh5ajlMVnlTT2FzaXRVa1YwTjM0Q1VzTHphX1o3ekpMRW0zZ0FsdHR1MHU1bzQyNUUxbEI1MDc5N3lRRzVLNNIB_gFBVV95cUxQS2FtZTZEZWdMM21iMmNyUWE5UmxXS1FaZ25sWThOTGtEdTFrQjdVbk1WcUVqQ3JQT3JiaHUzT2djMk9BLUx1MktQSGU5Z2Jpb3BSNUxWd29iamMtYWtWbFFoZDVUWng4MWhlUV9Ua1NsaGQ1THJ2bmljTmlMSEozMVhBdlA4bXJOVGJPdUNjXzQzOVlVcEFRZExoU3JSUF9FdWk5NHdvRDBVZmZHWFhvWE9IblBuZDFDbDNxU0RQVTU0bVRmdXhhSEg1TDhBT1ZHelhTN2tIdFY4dXVtS3dIUVd3TE1uYXNvTlF1WEp3QmVhclJiQkdka3o1SW40QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -25828,296 +29449,6 @@
       ]
     },
     {
-      "id": "c5a99dce16bd",
-      "title": "Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero",
-      "published": "2026-12-26T16:04:51+00:00",
-      "sources": [
-        {
-          "name": "Diario Enfermero",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migraña",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "clonidina",
-              "name": "Clonidina",
-              "url": "/drugs/clonidina/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetina",
-              "name": "Dapoxetina",
-              "url": "/drugs/dapoxetina/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidina",
-              "name": "Dexmedetomidina",
-              "url": "/drugs/dexmedetomidina/"
-            },
-            {
-              "slug": "dobutamina",
-              "name": "Dobutamina",
-              "url": "/drugs/dobutamina/"
-            },
-            {
-              "slug": "doxazosin",
-              "name": "Doxazosin",
-              "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "dronabinol",
-              "name": "Dronabinol",
-              "url": "/drugs/dronabinol/"
-            },
-            {
-              "slug": "eslicarbazepina",
-              "name": "Eslicarbazepina",
-              "url": "/drugs/eslicarbazepina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestano",
-              "name": "Exemestano",
-              "url": "/drugs/exemestano/"
-            },
-            {
-              "slug": "fluticasona",
-              "name": "Fluticasona",
-              "url": "/drugs/fluticasona/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurano",
-              "name": "Isoflurano",
-              "url": "/drugs/isoflurano/"
-            },
-            {
-              "slug": "lacosamida",
-              "name": "Lacosamida",
-              "url": "/drugs/lacosamida/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "manidipine",
-              "name": "Manidipine",
-              "url": "/drugs/manidipine/"
-            },
-            {
-              "slug": "memantina",
-              "name": "Memantina",
-              "url": "/drugs/memantina/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "mexiletina",
-              "name": "Mexiletina",
-              "url": "/drugs/mexiletina/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergolina",
-              "name": "Nicergolina",
-              "url": "/drugs/nicergolina/"
-            },
-            {
-              "slug": "nitrendipine",
-              "name": "Nitrendipine",
-              "url": "/drugs/nitrendipine/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "periciazina",
-              "name": "Periciazina",
-              "url": "/drugs/periciazina/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "pregabalina",
-              "name": "Pregabalina",
-              "url": "/drugs/pregabalina/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "prilocaína",
-              "name": "Prilocaína",
-              "url": "/drugs/prilocaína/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "ropivacaína",
-              "name": "Ropivacaína",
-              "url": "/drugs/ropivacaína/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurano",
-              "name": "Sevoflurano",
-              "url": "/drugs/sevoflurano/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "tiaprida",
-              "name": "Tiaprida",
-              "url": "/drugs/tiaprida/"
-            },
-            {
-              "slug": "tizanidina",
-              "name": "Tizanidina",
-              "url": "/drugs/tizanidina/"
-            },
-            {
-              "slug": "trimebutina",
-              "name": "Trimebutina",
-              "url": "/drugs/trimebutina/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "vareniclina",
-              "name": "Vareniclina",
-              "url": "/drugs/vareniclina/"
-            },
-            {
-              "slug": "ziconotida",
-              "name": "Ziconotida",
-              "url": "/drugs/ziconotida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "09baac06dde0",
       "title": "Sant Boi muestra a otros municipios el plan para transformar la Parellada - La Vanguardia",
       "published": "2026-12-26T13:00:23+00:00",
@@ -26896,617 +30227,6 @@
               "slug": "tolcapone",
               "name": "Tolcapone",
               "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e39c6ca9d521",
-      "title": "Migraña catamenial: claves para prevenir el dolor - Daily Beirut",
-      "published": "2026-12-25T07:16:15+00:00",
-      "sources": [
-        {
-          "name": "Daily Beirut",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migraña",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "clonidina",
-              "name": "Clonidina",
-              "url": "/drugs/clonidina/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetina",
-              "name": "Dapoxetina",
-              "url": "/drugs/dapoxetina/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidina",
-              "name": "Dexmedetomidina",
-              "url": "/drugs/dexmedetomidina/"
-            },
-            {
-              "slug": "dobutamina",
-              "name": "Dobutamina",
-              "url": "/drugs/dobutamina/"
-            },
-            {
-              "slug": "doxazosin",
-              "name": "Doxazosin",
-              "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "dronabinol",
-              "name": "Dronabinol",
-              "url": "/drugs/dronabinol/"
-            },
-            {
-              "slug": "eslicarbazepina",
-              "name": "Eslicarbazepina",
-              "url": "/drugs/eslicarbazepina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestano",
-              "name": "Exemestano",
-              "url": "/drugs/exemestano/"
-            },
-            {
-              "slug": "fluticasona",
-              "name": "Fluticasona",
-              "url": "/drugs/fluticasona/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurano",
-              "name": "Isoflurano",
-              "url": "/drugs/isoflurano/"
-            },
-            {
-              "slug": "lacosamida",
-              "name": "Lacosamida",
-              "url": "/drugs/lacosamida/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "manidipine",
-              "name": "Manidipine",
-              "url": "/drugs/manidipine/"
-            },
-            {
-              "slug": "memantina",
-              "name": "Memantina",
-              "url": "/drugs/memantina/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "mexiletina",
-              "name": "Mexiletina",
-              "url": "/drugs/mexiletina/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergolina",
-              "name": "Nicergolina",
-              "url": "/drugs/nicergolina/"
-            },
-            {
-              "slug": "nitrendipine",
-              "name": "Nitrendipine",
-              "url": "/drugs/nitrendipine/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "periciazina",
-              "name": "Periciazina",
-              "url": "/drugs/periciazina/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "pregabalina",
-              "name": "Pregabalina",
-              "url": "/drugs/pregabalina/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "prilocaína",
-              "name": "Prilocaína",
-              "url": "/drugs/prilocaína/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "ropivacaína",
-              "name": "Ropivacaína",
-              "url": "/drugs/ropivacaína/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurano",
-              "name": "Sevoflurano",
-              "url": "/drugs/sevoflurano/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "tiaprida",
-              "name": "Tiaprida",
-              "url": "/drugs/tiaprida/"
-            },
-            {
-              "slug": "tizanidina",
-              "name": "Tizanidina",
-              "url": "/drugs/tizanidina/"
-            },
-            {
-              "slug": "trimebutina",
-              "name": "Trimebutina",
-              "url": "/drugs/trimebutina/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "vareniclina",
-              "name": "Vareniclina",
-              "url": "/drugs/vareniclina/"
-            },
-            {
-              "slug": "ziconotida",
-              "name": "Ziconotida",
-              "url": "/drugs/ziconotida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3e39c5d3ddc8",
-      "title": "En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Infonoa Salta",
-      "published": "2026-12-24T20:11:22+00:00",
-      "sources": [
-        {
-          "name": "Infonoa Salta",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migraña",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "clonidina",
-              "name": "Clonidina",
-              "url": "/drugs/clonidina/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetina",
-              "name": "Dapoxetina",
-              "url": "/drugs/dapoxetina/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidina",
-              "name": "Dexmedetomidina",
-              "url": "/drugs/dexmedetomidina/"
-            },
-            {
-              "slug": "dobutamina",
-              "name": "Dobutamina",
-              "url": "/drugs/dobutamina/"
-            },
-            {
-              "slug": "doxazosin",
-              "name": "Doxazosin",
-              "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "dronabinol",
-              "name": "Dronabinol",
-              "url": "/drugs/dronabinol/"
-            },
-            {
-              "slug": "eslicarbazepina",
-              "name": "Eslicarbazepina",
-              "url": "/drugs/eslicarbazepina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestano",
-              "name": "Exemestano",
-              "url": "/drugs/exemestano/"
-            },
-            {
-              "slug": "fluticasona",
-              "name": "Fluticasona",
-              "url": "/drugs/fluticasona/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurano",
-              "name": "Isoflurano",
-              "url": "/drugs/isoflurano/"
-            },
-            {
-              "slug": "lacosamida",
-              "name": "Lacosamida",
-              "url": "/drugs/lacosamida/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "manidipine",
-              "name": "Manidipine",
-              "url": "/drugs/manidipine/"
-            },
-            {
-              "slug": "memantina",
-              "name": "Memantina",
-              "url": "/drugs/memantina/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "mexiletina",
-              "name": "Mexiletina",
-              "url": "/drugs/mexiletina/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergolina",
-              "name": "Nicergolina",
-              "url": "/drugs/nicergolina/"
-            },
-            {
-              "slug": "nitrendipine",
-              "name": "Nitrendipine",
-              "url": "/drugs/nitrendipine/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "periciazina",
-              "name": "Periciazina",
-              "url": "/drugs/periciazina/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "pregabalina",
-              "name": "Pregabalina",
-              "url": "/drugs/pregabalina/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "prilocaína",
-              "name": "Prilocaína",
-              "url": "/drugs/prilocaína/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "ropivacaína",
-              "name": "Ropivacaína",
-              "url": "/drugs/ropivacaína/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurano",
-              "name": "Sevoflurano",
-              "url": "/drugs/sevoflurano/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "tiaprida",
-              "name": "Tiaprida",
-              "url": "/drugs/tiaprida/"
-            },
-            {
-              "slug": "tizanidina",
-              "name": "Tizanidina",
-              "url": "/drugs/tizanidina/"
-            },
-            {
-              "slug": "trimebutina",
-              "name": "Trimebutina",
-              "url": "/drugs/trimebutina/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "vareniclina",
-              "name": "Vareniclina",
-              "url": "/drugs/vareniclina/"
-            },
-            {
-              "slug": "ziconotida",
-              "name": "Ziconotida",
-              "url": "/drugs/ziconotida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "adc1faedcf44",
-      "title": "Síndrome de Sanfilippo tipo A: diagnostican a un nene de 5 años con el raro trastorno conocido como el “Alzheimer infantil” - Los Andes",
-      "published": "2026-12-24T16:45:00+00:00",
-      "sources": [
-        {
-          "name": "Los Andes",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUDhQTUtZUmlYa2FnQUp3OE1HeXA2WTRTclFyT21kazhFVi0tQmZ6Vk9mMFJUZXFEWXhxMzRGdmRSamZMZ2lKcmV3X0hBWnBmSm9NMkIzMHVZNXl6QzVvR2xOQTFSLTBjX21sQXhvQUFlNV9kaFNsN2dNWTBoQmx1YVFlY0VYQVhEeXVJcVc1UlFLRXlJbG9OaFRfT3g3cW0zYmFVR3lXbU9OQjNVdXp3Vm5LOEhCdEtPUmRNRnp0VzlzUVdCM0YzempUamp0U1cyZ19BUUN2X18xTTZtQU4xN2hGRWZ1XzlzUHZ6RnZfN0o?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "alzheimer",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "sanfilippo syndrome",
-          "keyword": "Síndrome de Sanfilippo",
-          "related_drugs": [
-            {
-              "slug": "laronidase",
-              "name": "Laronidase",
-              "url": "/drugs/laronidase/"
             }
           ]
         }
@@ -33443,296 +36163,6 @@
               "slug": "tolcapone",
               "name": "Tolcapone",
               "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "809b2089adca",
-      "title": "Herramienta digital para identificar migraña",
-      "published": "2026-12-24T14:13:22+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migraña",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "clonidina",
-              "name": "Clonidina",
-              "url": "/drugs/clonidina/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetina",
-              "name": "Dapoxetina",
-              "url": "/drugs/dapoxetina/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidina",
-              "name": "Dexmedetomidina",
-              "url": "/drugs/dexmedetomidina/"
-            },
-            {
-              "slug": "dobutamina",
-              "name": "Dobutamina",
-              "url": "/drugs/dobutamina/"
-            },
-            {
-              "slug": "doxazosin",
-              "name": "Doxazosin",
-              "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "dronabinol",
-              "name": "Dronabinol",
-              "url": "/drugs/dronabinol/"
-            },
-            {
-              "slug": "eslicarbazepina",
-              "name": "Eslicarbazepina",
-              "url": "/drugs/eslicarbazepina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestano",
-              "name": "Exemestano",
-              "url": "/drugs/exemestano/"
-            },
-            {
-              "slug": "fluticasona",
-              "name": "Fluticasona",
-              "url": "/drugs/fluticasona/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurano",
-              "name": "Isoflurano",
-              "url": "/drugs/isoflurano/"
-            },
-            {
-              "slug": "lacosamida",
-              "name": "Lacosamida",
-              "url": "/drugs/lacosamida/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "manidipine",
-              "name": "Manidipine",
-              "url": "/drugs/manidipine/"
-            },
-            {
-              "slug": "memantina",
-              "name": "Memantina",
-              "url": "/drugs/memantina/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "mexiletina",
-              "name": "Mexiletina",
-              "url": "/drugs/mexiletina/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergolina",
-              "name": "Nicergolina",
-              "url": "/drugs/nicergolina/"
-            },
-            {
-              "slug": "nitrendipine",
-              "name": "Nitrendipine",
-              "url": "/drugs/nitrendipine/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "periciazina",
-              "name": "Periciazina",
-              "url": "/drugs/periciazina/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "pregabalina",
-              "name": "Pregabalina",
-              "url": "/drugs/pregabalina/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "prilocaína",
-              "name": "Prilocaína",
-              "url": "/drugs/prilocaína/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "ropivacaína",
-              "name": "Ropivacaína",
-              "url": "/drugs/ropivacaína/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurano",
-              "name": "Sevoflurano",
-              "url": "/drugs/sevoflurano/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "tiaprida",
-              "name": "Tiaprida",
-              "url": "/drugs/tiaprida/"
-            },
-            {
-              "slug": "tizanidina",
-              "name": "Tizanidina",
-              "url": "/drugs/tizanidina/"
-            },
-            {
-              "slug": "trimebutina",
-              "name": "Trimebutina",
-              "url": "/drugs/trimebutina/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "vareniclina",
-              "name": "Vareniclina",
-              "url": "/drugs/vareniclina/"
-            },
-            {
-              "slug": "ziconotida",
-              "name": "Ziconotida",
-              "url": "/drugs/ziconotida/"
             }
           ]
         }
@@ -155354,51 +157784,6 @@
       ]
     },
     {
-      "id": "cad56bdcd59d",
-      "title": "Tragedia por shock anafiláctico tras comer pizza - Il Mattino",
-      "published": "2026-11-29T20:31:43+00:00",
-      "sources": [
-        {
-          "name": "Il Mattino",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOXRSeWJWaWkwTllZeE14SV9wLUpkU0lwTWVGRmRQM2h4Y21XckwycGVYbS1HeVFTT3NSUXFJZkUyUG1Zb25OZjZiMjBPWTJQZjVPTU5vekdwX1pBS1E4MzVITTJXNDFHQWdFaUp6aThtVndLOXdHMEpYYnU1d2JoSFhXV2RKeTBiTGRXT1I0ZXlXd0nSAZgBQVVfeXFMTjVpbzd6UXJYX2lJbi1SeWt4YnJGNW9NTzU4ak1hU1ljZVVxc014WDRlMUgtV194VE04aTBFRWliYTQtVUg4bUsxcDFSaXR4R0NjcjhOWndacFJjbEE3ZHpndnNQLVFwSm1paVlFd1lrSzVkdXp2aWtoVF80a005OGExb3RJbms4dzh0UlRyVmFsTG1tcVpDTGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "regadenoson",
-              "name": "Regadenoson",
-              "url": "/drugs/regadenoson/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2c447270c24e",
       "title": "Las duras palabras de Lady Gaga sobre la fibromialgia: \"Todo el lado derecho de mi cuerpo está sufriendo espasmos. Me duele la cara\" - Cadena 100",
       "published": "2026-12-05T18:57:00+00:00",
@@ -164413,56 +166798,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2df983f45114",
-      "title": "Sanidad alerta de problemas de suministro de medicamentos para el párkinson, la depresión y la hipertensión - El Digital de Albacete",
-      "published": "2026-11-29T19:43:35+00:00",
-      "sources": [
-        {
-          "name": "El Digital de Albacete",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDVOalF6WmlVeUZUQ3dTQXppQ29HSGhiSU85Q1VYMF9keVp1QWEzaWpEVHdONG9vMGx1QWlDUlF0Zm9uMFNDdGF2Z2JYeVlvdWxtb3NVS1VIeHlMbUJxWUFFYjg0cVI2allXQ2NBaWRmTjdZSkh2WEZIWm1QM3E5WFcwNEpuSzVnNHRqb0szS0xfMnoyOEJvbWlGcTl6bXZJT2xpaVdMY1huUlFNcDhCR0prTi1fVFBGYkNvVDhhZnZYTGVoR245bjBSNDBreTlhOW1JRE5PM01VbnNOaFdzV1ZVLWNDVHYxZHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depresión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "306dbcb9cf55",
-      "title": "Un quiste hidatídico roto en el hígado de un adolescente de 14 años",
-      "published": "2026-11-29T17:28:00+00:00",
-      "sources": [
-        {
-          "name": "Zamin.uz",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYzJvaHRFU1phek5jLUV6cTJQemtQa2VJeTd2SVAzVGZLbmZPSHAwcGV6MFVCS2w1NXpLSU5BbExLWElCZDZGZmRZNDdONkdaY3BFU3JmWEVOMllFemwtajJfLU5HRHBTR05FdHNCU0VydzdYaXlkdTE5QmhfVzl4VlBjWldYOXo3VExGSmlZbk1mY0swdVJBYzFzMzBvMGQ3WTBSMVRCMWM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "echinococcus granulosus infectious disease",
-          "keyword": "quiste hidatídico",
-          "related_drugs": [
-            {
-              "slug": "fosaprepitant",
-              "name": "Fosaprepitant",
-              "url": "/drugs/fosaprepitant/"
             }
           ]
         }

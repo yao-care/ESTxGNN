@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Doxorubicin con las 
 
 ## Noticias relacionadas (50)
 
+### [Cáncer de próstata: el potencial de los medicamentos en la prevención - Revista Mercado](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZi1uVjNLU0hRNjBvYnJZMlpCOU56Q1lPNUwtdnJFVkZjQWg1Umt6WThKNE4yTERlQ1h2YThQWldjVzNqd3JibmlpaU9IQ1VvT1djYWEyS1RDVjJyeUhxbVZSVGVsWU5ob2QzODhOWHNJTVBHdF9oT00wNW1PNlpqM3hmVDFfcUVZdUZiZFhsYjNCUWxVVnpZYXdMX0xObWk4QjFKN0p6VGw0TlZuMlE3RmpOY1E3R0ZlQXBaREc3TlRVUUJtQkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Revista Mercado](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZi1uVjNLU0hRNjBvYnJZMlpCOU56Q1lPNUwtdnJFVkZjQWg1Umt6WThKNE4yTERlQ1h2YThQWldjVzNqd3JibmlpaU9IQ1VvT1djYWEyS1RDVjJyeUhxbVZSVGVsWU5ob2QzODhOWHNJTVBHdF9oT00wNW1PNlpqM3hmVDFfcUVZdUZiZFhsYjNCUWxVVnpZYXdMX0xObWk4QjFKN0p6VGw0TlZuMlE3RmpOY1E3R0ZlQXBaREc3TlRVUUJtQkE?oc=5)
+
+---
+
 ### [Mauchis contra el cáncer dona medicamentos por S/ 1 millón a pacientes con mieloma múltiple](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">mieloma múltiple</span>
@@ -529,16 +539,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUW1ObGt5b
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
 
 Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaTVKOC1vU1NMMklZSWpMRExYRmhLS2pCazBjOWxXSF9VMlVUaXdqR1dVS09pUnViZks4NVk5dVJHUWhWUWRUdS1wd0EyR29LOXppdUxvQTlZX3ZsbjJsNmhpdXJiZ1JqZmw1dXlBZmh5V1hWbXNKV3VFeTFCRFZMRHVBT04yZXlELUNWeE56TWhVUjExdngzQkl2M2Z4WU9fb1FuUVBPdkcwQzE1Z3JYRFRGRTNGUW9lUWctdnZKOWdKQ0hPS0NhbUxqY1BrM3ZuYnJCQlRaaw?oc=5)
-
----
-
-### [Fumar no solo provoca cáncer de pulmón, también cambia cómo se desarrolla: descubren cómo altera el tabaco las mutaciones tumorales - La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDM0WXBvZWhLOTNsVGh6bGVIRTljMF9USkgzWjFYNF9IVU45QzFub3MwMFdxNHFsMFZ2ZHNmZ3VlVGVMbDlmTWdqNG5WVUN5STZINlU4SF80dTdIU1RETW4zdmN3RDh6RWJRblBiNFQ3aUNNajJyN001RXpDRUxXVU5jSWVnNktWUWU0TFE1V0FybnFpM3NzX0VKcVM4bHh5MUR0TUUwcU9MRkJaZVpfMExJaS1OdUZuSE1kaXAwdnBKbTFBNzRqV2RZbHQ3SmpFcFprN0NjQ0NndFJKWnZGdg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDM0WXBvZWhLOTNsVGh6bGVIRTljMF9USkgzWjFYNF9IVU45QzFub3MwMFdxNHFsMFZ2ZHNmZ3VlVGVMbDlmTWdqNG5WVUN5STZINlU4SF80dTdIU1RETW4zdmN3RDh6RWJRblBiNFQ3aUNNajJyN001RXpDRUxXVU5jSWVnNktWUWU0TFE1V0FybnFpM3NzX0VKcVM4bHh5MUR0TUUwcU9MRkJaZVpfMExJaS1OdUZuSE1kaXAwdnBKbTFBNzRqV2RZbHQ3SmpFcFprN0NjQ0NndFJKWnZGdg?oc=5)
 
 ---
 

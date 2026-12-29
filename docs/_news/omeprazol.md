@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Omeprazol. 1 indicaciones predichas."
 permalink: /news/omeprazol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Omeprazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omeprazol?">
-<strong>Omeprazol</strong> tiene actualmente <strong>2 noticias</strong> y 1 indicaciones predichas.
+<strong>Omeprazol</strong> tiene actualmente <strong>4 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Esta página combina las indicaciones predichas por IA para Omeprazol con las ú
 <p><a href="{{ '/drugs/omeprazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
+
+### [ISP emite alerta farmacéutica por medicamento omeprazol: laboratorio comenzó retiro voluntario](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkNfWU03b3ZjM0djWHV2YlVLTTQzU3VDdEZDSXIxeGFxRENzU0szWktqTjd6R2h6ZEFNT1dGMEJib1N3NjNoN1dLcmFsYXN6M1hTay1CNHozUFNfR3VGbm1ESXRfMVAteEthV2ZtVFIwYVVrUWdZanJhdWpZeWJudlNIMmFzbUJiYkUxZ1M2SHBocXpnZ1Q4T2dYMDNrZ21BUlVHXzFsMllWSWlRVWRqUUplZVEwWUgzYmtMWEVJdW9zd9IBxwFBVV95cUxNZVJ5azZmVkVWMk1Cc2xxaVNPYUlvMjN1NHkwcVA0SXlwamRsVW5PX2RNZWJRQXFVcUVveDE0d1M5LUpveTFIZTItVVdnMVU4LWFBSkpMa29DVEJ3dnNyLUpuZWQzSXlMcDFtaUlVNllfLVlaT1hfX3FzNlp2OVFwampveDdIbzd3RWNicHp5dG9ybEc2QmVaeHBvbVFuVmdpNmR3UENFQTFKWUd6VFA1T05RcElYUUJqMk12YkVIVnowcDFCTDNN?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Omeprazol</span>
+
+<span class="news-basis">Relación: “omeprazol” → la noticia menciona este medicamento</span>
+
+Fuente: [Meganoticias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkNfWU03b3ZjM0djWHV2YlVLTTQzU3VDdEZDSXIxeGFxRENzU0szWktqTjd6R2h6ZEFNT1dGMEJib1N3NjNoN1dLcmFsYXN6M1hTay1CNHozUFNfR3VGbm1ESXRfMVAteEthV2ZtVFIwYVVrUWdZanJhdWpZeWJudlNIMmFzbUJiYkUxZ1M2SHBocXpnZ1Q4T2dYMDNrZ21BUlVHXzFsMllWSWlRVWRqUUplZVEwWUgzYmtMWEVJdW9zd9IBxwFBVV95cUxNZVJ5azZmVkVWMk1Cc2xxaVNPYUlvMjN1NHkwcVA0SXlwamRsVW5PX2RNZWJRQXFVcUVveDE0d1M5LUpveTFIZTItVVdnMVU4LWFBSkpMa29DVEJ3dnNyLUpuZWQzSXlMcDFtaUlVNllfLVlaT1hfX3FzNlp2OVFwampveDdIbzd3RWNicHp5dG9ybEc2QmVaeHBvbVFuVmdpNmR3UENFQTFKWUd6VFA1T05RcElYUUJqMk12YkVIVnowcDFCTDNN?oc=5)
+
+---
+
+### [ISP emite alerta por defectos en Omeprazol y Propofol: ordena retirar ambos medicamentos del mercado - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Omeprazol</span> <span class="news-drug-tag">Propofol</span>
+
+<span class="news-basis">Relación: “omeprazol” → la noticia menciona este medicamento</span>
+
+Fuente: [Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5)
+
+---
 
 ### [Abusar del omeprazol podría disparar la depresión, y este es el mecanismo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
 

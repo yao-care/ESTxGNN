@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fosaprepitant. 10 indicaciones predichas."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Fosaprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
+<strong>Fosaprepitant</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ Esta página combina las indicaciones predichas por IA para Fosaprepitant con la
 <li class="indication-matched">intracranial abscess<span class="indication-tag">📰 absceso cerebral</span></li>
 <li>retinitis</li>
 <li>Malaria por Plasmodium falciparum (Plasmodium falciparum malaria)</li>
-<li class="indication-matched">echinococcus granulosus infectious disease<span class="indication-tag">📰 quiste hidatídico</span></li>
+<li class="indication-matched">echinococcus granulosus infectious disease<span class="indication-tag">📰 hidatidosis</span></li>
 <li>hyperargininemia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (27)
 
 ### [Qué dijo el representante de Álex Arce sobre el interés de River por el goleador de la Lepra - MDZ Online](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZybTdPSTh4LTVwTThqVUZ5VzRyWVhzOTdKREhSN1VPMnRqWWNabFdDblA5UWRkeTlpamVGY1NWWWZiZURRUHhIcXllT0w4SFQ5ZG16dVAzYVc0RGxFbV9XZ3JlQTZCcUhPMk1HYnFMWWtBaGVtR1Y1UWdKUFBrUExyeEdnWkxwcy1hZVB3TzE3WFFIQ25TVnp6OWNfeWRrZVUycEpDal94dXViaEhPN1BKVlFXdm53M3BhcVVCTS1XZHdhNjFIelMzcTJEZFhua0VLR0dBbDZGN2hnbTRaYQ?oc=5)
 
@@ -311,16 +311,6 @@ Fuente: [NOTIVER](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaGpxdTJue
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHJYc3ZOUFZtNGY1NWczZkFmcnQ2cEdvbDQyTC1tSXVSUERBSW55MnpWWDZSNDBwd1pma1hhN1ZSZklqelgtOU1DZkVrTklTVzFJLVR5QzQxT2hkM1psaUFCclVEZENGMEJMTnhGZWhKVW1EakxLQzZKd25RQkdaV3VuRXI0bzQ1OGc?oc=5)
-
----
-
-### [Un quiste hidatídico roto en el hígado de un adolescente de 14 años](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYzJvaHRFU1phek5jLUV6cTJQemtQa2VJeTd2SVAzVGZLbmZPSHAwcGV6MFVCS2w1NXpLSU5BbExLWElCZDZGZmRZNDdONkdaY3BFU3JmWEVOMllFemwtajJfLU5HRHBTR05FdHNCU0VydzdYaXlkdTE5QmhfVzl4VlBjWldYOXo3VExGSmlZbk1mY0swdVJBYzFzMzBvMGQ3WTBSMVRCMWM?oc=5)
-
-2026-11-29 <span class="news-indication-tag">quiste hidatídico</span>
-
-<span class="news-basis">Relación: “quiste hidatídico” → indicación predicha «echinococcus granulosus infectious disease» (L5)</span>
-
-Fuente: [Zamin.uz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYzJvaHRFU1phek5jLUV6cTJQemtQa2VJeTd2SVAzVGZLbmZPSHAwcGV6MFVCS2w1NXpLSU5BbExLWElCZDZGZmRZNDdONkdaY3BFU3JmWEVOMllFemwtajJfLU5HRHBTR05FdHNCU0VydzdYaXlkdTE5QmhfVzl4VlBjWldYOXo3VExGSmlZbk1mY0swdVJBYzFzMzBvMGQ3WTBSMVRCMWM?oc=5)
 
 ---
 
