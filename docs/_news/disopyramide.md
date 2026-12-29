@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Disopyramide. 10 indicaciones predichas."
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Disopyramide
@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Disopyramide con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Ordenan a colegio privado renovar la matrícula de un estudiante con TDAH - La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
+
+2026-12-28 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
+
+---
+
+### [Denuncian que colegio se niega a matricular a un alumno de 15 años con TDAH - Diario HOY – En Paraguay y el Mundo](https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2tiaUMwU25hMzFpQU50Vi1PdWtVMExndkM0My0zOXlqX1FqWjlvX1BKWFcza0Voc0VWakxyMDQ5WTBxbXVjLW1GRWZ5TXVBZWdZNGZxZFR0alljQXRVNDZDSWRXaUNnSXBUZnlRQ01ydlBWWjg1QU9rMURVbXBFMnVQeEFvN0ZsTTNRcWV4Yjl4dHVCeUVtYWZ0MFIwVjBzUHhnVk1MN0dpYjBjcUdpY2xFbGFMQWtOYVFMSQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Diario HOY – En Paraguay y el Mundo](https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2tiaUMwU25hMzFpQU50Vi1PdWtVMExndkM0My0zOXlqX1FqWjlvX1BKWFcza0Voc0VWakxyMDQ5WTBxbXVjLW1GRWZ5TXVBZWdZNGZxZFR0alljQXRVNDZDSWRXaUNnSXBUZnlRQ01ydlBWWjg1QU9rMURVbXBFMnVQeEFvN0ZsTTNRcWV4Yjl4dHVCeUVtYWZ0MFIwVjBzUHhnVk1MN0dpYjBjcUdpY2xFbGFMQWtOYVFMSQ?oc=5)
+
+---
+
+### [Terapias digitales para entrenar a los padres en el TDAH](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV05teFg1QUV1N3V6a2ZqNlh0eEVKcjF4UnVVR0hudGYxMkZXNjQ3b2I1ajJzaFZpVkwzdGlxLTNKZ29haW5ydUlURlpsMzlLWWpOMTZydzRBMnBFTmlPRzRTdVU4c3pVTFRfRWZ3b3lDcjdtQm9LU3RLWkFXeThpOGREQmZsekVkT3hvdXBDUmhZREY4Y1Zj?oc=5)
+
+2026-12-28 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV05teFg1QUV1N3V6a2ZqNlh0eEVKcjF4UnVVR0hudGYxMkZXNjQ3b2I1ajJzaFZpVkwzdGlxLTNKZ29haW5ydUlURlpsMzlLWWpOMTZydzRBMnBFTmlPRzRTdVU4c3pVTFRfRWZ3b3lDcjdtQm9LU3RLWkFXeThpOGREQmZsekVkT3hvdXBDUmhZREY4Y1Zj?oc=5)
+
+---
 
 ### [Millones para ayudas: se desconoce la proporción destinada al TDAH en Access to Work](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcmZ5U1E0dmhEQjcyQXp0cWZVNmM0NHRuSFNQeVBaZUlTMlpXZmpEUXZjWGlZc1Q2TWxGdXNjSTdSaFo1d2hwSmlKWE1raE1nNFhoLUhzOVNIVkVYNFhJVWhrUFVFNnJZaFRjbkQ1ZkFlQUJTYTlTQ0ZfMVpTcWNURUN0MjVYbTY1NzFiWVNrdzVsMFlTX0M2LWlDNWhFWmlr?oc=5)
 
@@ -511,36 +541,6 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjN
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [diarioeloriental.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
-
----
-
-### [Muskizko 3 Miliak visibilizará el TDAH en su segunda edición](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa285ZlhTSS1iRU9vMFREWnQ3VjZxZEt2Z3ExR1dXTkdjWHFVeHhEZVQwUm5lWHcxVnR1RHhobGNCSy1ObHJFU09xTUVOaVNYRE9tWWZsejRySzV1UVItMGZuVnNUMUFTREVtSjlvcXNmV2dkRmZqSG9XV2Zmdm8yNGQzSFU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [tele7.tv](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa285ZlhTSS1iRU9vMFREWnQ3VjZxZEt2Z3ExR1dXTkdjWHFVeHhEZVQwUm5lWHcxVnR1RHhobGNCSy1ObHJFU09xTUVOaVNYRE9tWWZsejRySzV1UVItMGZuVnNUMUFTREVtSjlvcXNmV2dkRmZqSG9XV2Zmdm8yNGQzSFU?oc=5)
-
----
-
-### [Los futuros parques inundables de Valencia integrarán espacios terapéuticos para niños con TDAH, una apuesta por la inclusión nacida de la tragedia de la DANA - València Extra](https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSThOTEI4ZDZnRHJXUUFHMl96bmNPelhfckhXSjNaYXZqN2tIaXVybTlqQ3plQTFYUmJwUG1rV3BoTGZLR2VDV3E1Z0VORDNSa0dDUnNXY3BRWmNKaGxoenBTTU9GMnM5Tk9QTnJGOVRyVnIwbUxNRXcwaXNEOW9GQ3ctdHRBa2ZkNnNTRTFWWnkwS1EwR3IyQUdaN2hGT2pLQXZtWXNFQ0FUWm1UMjQ5bVVvX0tuMTRDNWJPRkFDNXc5azhKY2s4bnJIYS0wMUltX3NjVFZEY3I3YXdPYkdHQ2tTbVN2bm9rNnRuenVwZklRV3Y0b25aSGJReEJROUFaZlBmRkVDeG1uaGQyMVFkRGtjNnZUc1F2Yy1mci1uaGpfSXJzcldSQWRTTDNWcy1HcEpPTU1WREhyWVE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [València Extra](https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSThOTEI4ZDZnRHJXUUFHMl96bmNPelhfckhXSjNaYXZqN2tIaXVybTlqQ3plQTFYUmJwUG1rV3BoTGZLR2VDV3E1Z0VORDNSa0dDUnNXY3BRWmNKaGxoenBTTU9GMnM5Tk9QTnJGOVRyVnIwbUxNRXcwaXNEOW9GQ3ctdHRBa2ZkNnNTRTFWWnkwS1EwR3IyQUdaN2hGT2pLQXZtWXNFQ0FUWm1UMjQ5bVVvX0tuMTRDNWJPRkFDNXc5azhKY2s4bnJIYS0wMUltX3NjVFZEY3I3YXdPYkdHQ2tTbVN2bm9rNnRuenVwZklRV3Y0b25aSGJReEJROUFaZlBmRkVDeG1uaGQyMVFkRGtjNnZUc1F2Yy1mci1uaGpfSXJzcldSQWRTTDNWcy1HcEpPTU1WREhyWVE?oc=5)
-
----
-
-### [Desayunos solidarios para apoyar a la Asociación TDAH - Radio Comarca de Barros](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTRkM093eVhPQm5BZGRPSWFVMkMwQWlyR3kyWWx6dGx4eUl0bVBQRjhVWm1CVm1IbFk1VkcxdzVuaGV3WUlBN3d1Zm9Gc29UQW9CeWl3WFMxRkFuZFltYVN4TWlhSGl1MzVBSkZUbzUzUEdUN2FsVl9wVmEtNENhMWdrNWg1SlRqQnQwdUI3aVE5YkU3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Radio Comarca de Barros](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTRkM093eVhPQm5BZGRPSWFVMkMwQWlyR3kyWWx6dGx4eUl0bVBQRjhVWm1CVm1IbFk1VkcxdzVuaGV3WUlBN3d1Zm9Gc29UQW9CeWl3WFMxRkFuZFltYVN4TWlhSGl1MzVBSkZUbzUzUEdUN2FsVl9wVmEtNENhMWdrNWg1SlRqQnQwdUI3aVE5YkU3?oc=5)
 
 ---
 

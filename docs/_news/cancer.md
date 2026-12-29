@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre cáncer (cancer). 50 noticias, 37 medicamentos relacionados."
 permalink: /news/cancer/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre cáncer (cancer)
@@ -224,6 +224,14 @@ Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95c
 2026-12-27
 
 Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95cUxONU5aZVFFaUtCNF9Gclc0eGxyNWNPZzlQa2tjeWpXUThhV1ozd1Eya3pBam9lbVlwWENOS2hPSTYwRDhoVVZkZUNVZ1Bic1J5NVZvRXUxS2w5b2ZnVmJleDVmUkVBN1BlSS0yRzA0Y3BRMUQteWRFZkFXVlVHcmtPcTZEalVOUTk5Nl9OeUQtVW1raU5NeHI4eVAxdw?oc=5)
+
+---
+
+### [Estudio sobre el potencial del clavel de moro y el jengibre frente al cáncer de colon - El Quindiano](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejBjbWowY09NMXoxeXpjQTMyWHFtTlhQdU9DNVhIMi1xdWdybzdzNEZOSDREcVJyQzViSkJ1MmZTdmdsR2tGNzB6ZEUwMm9KN1R1MXVIM0JjNUZURV85bkI3QWZBM2lrU2hZclJKaVdvcTB6bGFqalE4aHNjdVR4UlY1N2NUNnM4ZlVJRHVEVUNTdlo4UWs4dVlGSGhWNkRZdWtFT3pVeW1vazNwcFE3cGg1VGk0WWRWTEd6RjA2dHhiamc?oc=5)
+
+2026-12-27
+
+Fuente: [El Quindiano](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejBjbWowY09NMXoxeXpjQTMyWHFtTlhQdU9DNVhIMi1xdWdybzdzNEZOSDREcVJyQzViSkJ1MmZTdmdsR2tGNzB6ZEUwMm9KN1R1MXVIM0JjNUZURV85bkI3QWZBM2lrU2hZclJKaVdvcTB6bGFqalE4aHNjdVR4UlY1N2NUNnM4ZlVJRHVEVUNTdlo4UWs4dVlGSGhWNkRZdWtFT3pVeW1vazNwcFE3cGg1VGk0WWRWTEd6RjA2dHhiamc?oc=5)
 
 ---
 
@@ -456,14 +464,6 @@ Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMicEFVX3lx
 2026-12-24
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2MxUFc1OVoxLVpXdDk0enY4LUI0SXpfYXNBd2xSYnFGcFE2RjF5b19zUmdoYjFjWlJKZTczZGRSNHNEWGgzQWwyd1pjd1JGbDR2cVp1U05xMVNGdzliVkFNRl9XVVZGYWpMQVZHc3dReXFGSTRaSXRCM29KY3Z5TG5jOE5pbC0tRlBmVDBkelJCZUFqMmc?oc=5)
-
----
-
-### [La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas - 20 Minutos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5)
-
-2026-12-24
-
-Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5)
 
 ---
 

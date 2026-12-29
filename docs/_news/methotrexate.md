@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Methotrexate. 7 indicaciones predichas."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Methotrexate
@@ -238,6 +238,16 @@ Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95c
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L2)</span>
 
 Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95cUxONU5aZVFFaUtCNF9Gclc0eGxyNWNPZzlQa2tjeWpXUThhV1ozd1Eya3pBam9lbVlwWENOS2hPSTYwRDhoVVZkZUNVZ1Bic1J5NVZvRXUxS2w5b2ZnVmJleDVmUkVBN1BlSS0yRzA0Y3BRMUQteWRFZkFXVlVHcmtPcTZEalVOUTk5Nl9OeUQtVW1raU5NeHI4eVAxdw?oc=5)
+
+---
+
+### [Estudio sobre el potencial del clavel de moro y el jengibre frente al cáncer de colon - El Quindiano](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejBjbWowY09NMXoxeXpjQTMyWHFtTlhQdU9DNVhIMi1xdWdybzdzNEZOSDREcVJyQzViSkJ1MmZTdmdsR2tGNzB6ZEUwMm9KN1R1MXVIM0JjNUZURV85bkI3QWZBM2lrU2hZclJKaVdvcTB6bGFqalE4aHNjdVR4UlY1N2NUNnM4ZlVJRHVEVUNTdlo4UWs4dVlGSGhWNkRZdWtFT3pVeW1vazNwcFE3cGg1VGk0WWRWTEd6RjA2dHhiamc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L2)</span>
+
+Fuente: [El Quindiano](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejBjbWowY09NMXoxeXpjQTMyWHFtTlhQdU9DNVhIMi1xdWdybzdzNEZOSDREcVJyQzViSkJ1MmZTdmdsR2tGNzB6ZEUwMm9KN1R1MXVIM0JjNUZURV85bkI3QWZBM2lrU2hZclJKaVdvcTB6bGFqalE4aHNjdVR4UlY1N2NUNnM4ZlVJRHVEVUNTdlo4UWs4dVlGSGhWNkRZdWtFT3pVeW1vazNwcFE3cGg1VGk0WWRWTEd6RjA2dHhiamc?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Fuente: [Comunidad Biológica](https://news.google.com/rss/articles/CBMiggFBVV95
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L2)</span>
 
 Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ndkdoZ2d2YTR1LW5oMVk3OHJNYjhzcElmX3RpNlB2Nzlza01rcVlUbkVVd0ROSDZRbnBWUXpwcDZiRzYtbjRpaUZVTDdOREFrN0hCX20xTUhTOFEzS3QyQ29aa0RjRFFOczZEbC1wcDE?oc=5)
-
----
-
-### [¿Qué relación existe entre la vitamina D y la tasa de supervivencia de los pacientes con cáncer?](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2MxUFc1OVoxLVpXdDk0enY4LUI0SXpfYXNBd2xSYnFGcFE2RjF5b19zUmdoYjFjWlJKZTczZGRSNHNEWGgzQWwyd1pjd1JGbDR2cVp1U05xMVNGdzliVkFNRl9XVVZGYWpMQVZHc3dReXFGSTRaSXRCM29KY3Z5TG5jOE5pbC0tRlBmVDBkelJCZUFqMmc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L2)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2MxUFc1OVoxLVpXdDk0enY4LUI0SXpfYXNBd2xSYnFGcFE2RjF5b19zUmdoYjFjWlJKZTczZGRSNHNEWGgzQWwyd1pjd1JGbDR2cVp1U05xMVNGdzliVkFNRl9XVVZGYWpMQVZHc3dReXFGSTRaSXRCM29KY3Z5TG5jOE5pbC0tRlBmVDBkelJCZUFqMmc?oc=5)
 
 ---
 

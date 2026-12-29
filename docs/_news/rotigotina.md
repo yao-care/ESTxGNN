@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rotigotina. 10 indicaciones predichas."
 permalink: /news/rotigotina/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Rotigotina
@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Rotigotina con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Ordenan a colegio privado renovar la matrícula de un estudiante con TDAH - La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
+
+2026-12-28 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
+
+---
+
+### [Denuncian que colegio se niega a matricular a un alumno de 15 años con TDAH - Diario HOY – En Paraguay y el Mundo](https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2tiaUMwU25hMzFpQU50Vi1PdWtVMExndkM0My0zOXlqX1FqWjlvX1BKWFcza0Voc0VWakxyMDQ5WTBxbXVjLW1GRWZ5TXVBZWdZNGZxZFR0alljQXRVNDZDSWRXaUNnSXBUZnlRQ01ydlBWWjg1QU9rMURVbXBFMnVQeEFvN0ZsTTNRcWV4Yjl4dHVCeUVtYWZ0MFIwVjBzUHhnVk1MN0dpYjBjcUdpY2xFbGFMQWtOYVFMSQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Diario HOY – En Paraguay y el Mundo](https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2tiaUMwU25hMzFpQU50Vi1PdWtVMExndkM0My0zOXlqX1FqWjlvX1BKWFcza0Voc0VWakxyMDQ5WTBxbXVjLW1GRWZ5TXVBZWdZNGZxZFR0alljQXRVNDZDSWRXaUNnSXBUZnlRQ01ydlBWWjg1QU9rMURVbXBFMnVQeEFvN0ZsTTNRcWV4Yjl4dHVCeUVtYWZ0MFIwVjBzUHhnVk1MN0dpYjBjcUdpY2xFbGFMQWtOYVFMSQ?oc=5)
+
+---
+
+### [Terapias digitales para entrenar a los padres en el TDAH](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV05teFg1QUV1N3V6a2ZqNlh0eEVKcjF4UnVVR0hudGYxMkZXNjQ3b2I1ajJzaFZpVkwzdGlxLTNKZ29haW5ydUlURlpsMzlLWWpOMTZydzRBMnBFTmlPRzRTdVU4c3pVTFRfRWZ3b3lDcjdtQm9LU3RLWkFXeThpOGREQmZsekVkT3hvdXBDUmhZREY4Y1Zj?oc=5)
+
+2026-12-28 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV05teFg1QUV1N3V6a2ZqNlh0eEVKcjF4UnVVR0hudGYxMkZXNjQ3b2I1ajJzaFZpVkwzdGlxLTNKZ29haW5ydUlURlpsMzlLWWpOMTZydzRBMnBFTmlPRzRTdVU4c3pVTFRfRWZ3b3lDcjdtQm9LU3RLWkFXeThpOGREQmZsekVkT3hvdXBDUmhZREY4Y1Zj?oc=5)
+
+---
 
 ### [Millones para ayudas: se desconoce la proporción destinada al TDAH en Access to Work](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcmZ5U1E0dmhEQjcyQXp0cWZVNmM0NHRuSFNQeVBaZUlTMlpXZmpEUXZjWGlZc1Q2TWxGdXNjSTdSaFo1d2hwSmlKWE1raE1nNFhoLUhzOVNIVkVYNFhJVWhrUFVFNnJZaFRjbkQ1ZkFlQUJTYTlTQ0ZfMVpTcWNURUN0MjVYbTY1NzFiWVNrdzVsMFlTX0M2LWlDNWhFWmlr?oc=5)
 
@@ -511,36 +541,6 @@ Fuente: [Xataka Ciencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbk
 <span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
 
 Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhKbWZheHVWZ1hLVUdKdlJGd1ZjVS0ya0t6anBCQVVESDZ5SGZWS24tc25qTDQ1VUhyRVVMOWNRcG9qTUVZSGFOX0lhSXNWajAzUUNoVDduYTRFLUVtd0ZXdGtpTjY3MjhZQ3h3cHJvU202djM2NGozS3psbDVQTXpkOVBfRU5QbGdCMzRqV3RULUF2cnJaTWJORWNyaVgyaHQ0ZGVOZlZHR085cHc?oc=5)
-
----
-
-### [Llevaba más de un año sin saber dónde estaba su hermano con esquizofrenia y un giro inesperado del destino los reunió - El Comercio Perú](https://news.google.com/rss/articles/CBMikAJBVV95cUxOS21hNEprZUhEeDZMWEZfNzdrWkl2U3hETHVWYUdCd1VNMXpKQ3dMY2RjLURRRmdKTi1QMHZqYzFneU5QcTZUd2ZWbGYwQWJDQ1VrdXE3UnJ6eVFEU3E4WHdodWcxYVdLdENQQVRpdE83d1BDYXg0aXRKS3cxYi1MM2dwZUJiXzVxVjJhVGlLMDNvWjhDSkdyU3MtQmF4eDY0V2ctdjdWTGQ3QnNEVVZxU1hQX3M2VTZOdGZteWl6SjlCUGcxQTYzUnVOOTJwaXRLd2tDWFk3SGlTUFdhSERPVGtPU3dqQTAwR19XTV90NHNiQlNiQVRzN001RmNCN3p4YVc1UngyX0JGd0RGaUF3Tg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMikAJBVV95cUxOS21hNEprZUhEeDZMWEZfNzdrWkl2U3hETHVWYUdCd1VNMXpKQ3dMY2RjLURRRmdKTi1QMHZqYzFneU5QcTZUd2ZWbGYwQWJDQ1VrdXE3UnJ6eVFEU3E4WHdodWcxYVdLdENQQVRpdE83d1BDYXg0aXRKS3cxYi1MM2dwZUJiXzVxVjJhVGlLMDNvWjhDSkdyU3MtQmF4eDY0V2ctdjdWTGQ3QnNEVVZxU1hQX3M2VTZOdGZteWl6SjlCUGcxQTYzUnVOOTJwaXRLd2tDWFk3SGlTUFdhSERPVGtPU3dqQTAwR19XTV90NHNiQlNiQVRzN001RmNCN3p4YVc1UngyX0JGd0RGaUF3Tg?oc=5)
-
----
-
-### [Descubren gen neandertal que protege contra la esquizofrenia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFZCV2szeTFPRGxYa3QxNFVZWVd6SXZxZWd0OVVaNldSN1hDblpaeHVEYW1xRXpsNmNrSzdNZlE4cUJXdmU2a1lJOFZUa0JnZXlKOWVNMzRVTkFsSVNGYjlPV3ZrODhNSk1BTXpBZHQxWnFYRTI4ajNNT0ZyekRGT3VqSTVZcTBtenNUTl9US0s4NU9HUW9lUWJUaUF3cXhKaHVtUzRTazZHcHVrZ2c?oc=5)
-
-2026-12-11 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [www.adn40.mx](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFZCV2szeTFPRGxYa3QxNFVZWVd6SXZxZWd0OVVaNldSN1hDblpaeHVEYW1xRXpsNmNrSzdNZlE4cUJXdmU2a1lJOFZUa0JnZXlKOWVNMzRVTkFsSVNGYjlPV3ZrODhNSk1BTXpBZHQxWnFYRTI4ajNNT0ZyekRGT3VqSTVZcTBtenNUTl9US0s4NU9HUW9lUWJUaUF3cXhKaHVtUzRTazZHcHVrZ2c?oc=5)
-
----
-
-### [Hombre sordo y diagnosticado con esquizofrenia asesinó a puñaladas a su pareja, también sorda, en Miranda - El Aragueño](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGxZMlJTZVlMTXItaVZoa3hnRmd5eW41NDZ3SG54cjRCRWpvV2hCSjBFUEI5SUZ1TkQxUFF0Rm5kcWEtVm5qZTMyVTRHY3pkREFLMVRMejZPVGtuWmJnOGh3U1VJdkxtcUFydHpQUlctaW00WUpJSFNJNUVCSlRlSElxbHl6aFVvWDJSY3RDczNld0V5VHVReWVNbzFzOW9BQ1lZUXczdVVlRUJpcXpjZjgxczRYdVBaVWhZY0hEOFFIMEhKQlBpSTFB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [El Aragueño](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGxZMlJTZVlMTXItaVZoa3hnRmd5eW41NDZ3SG54cjRCRWpvV2hCSjBFUEI5SUZ1TkQxUFF0Rm5kcWEtVm5qZTMyVTRHY3pkREFLMVRMejZPVGtuWmJnOGh3U1VJdkxtcUFydHpQUlctaW00WUpJSFNJNUVCSlRlSElxbHl6aFVvWDJSY3RDczNld0V5VHVReWVNbzFzOW9BQ1lZUXczdVVlRUJpcXpjZjgxczRYdVBaVWhZY0hEOFFIMEhKQlBpSTFB?oc=5)
 
 ---
 
