@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sulthiame. 10 indicaciones predichas."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Sulthiame
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sulthiame?">
-<strong>Sulthiame</strong> tiene actualmente <strong>20 noticias</strong> y 10 indicaciones predichas.
+<strong>Sulthiame</strong> tiene actualmente <strong>21 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Sulthiame con las ú
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (21)
 
 ### [Del picor a la anafilaxia: los síntomas de la alergia al marisco que hay que conocer](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFVnN3BTTVBOa20yMjJuS3JDVy1rSEtzSm9tbnkyMEMzbHZpX1ZidVV6MVJXd1lpSm1DNDFieHAxWnJKVXlkdE5QT294ZWhSanVtdGVBbXowUnBYRERQYzNDMV8wSW1JMGFBT1JjaWlQRDdnMW1yTUw2MUxoUFljN1hJUENkMm5pOTJFTWtacFo3d194ZVZxOElDTmF5Uzh1Y0otS2dBNEphY1BaSU5PYzhQSG8wVWZQRGfSAb8BQVVfeXFMTVdZTi0yMFZnT2gta1BPdFowODRJTUtYd0RqWVM4Z1hrNC1nVHVjdGVnVDJLOXlsTHFtdGVnX2M5dzFEaERldFpoSmJaWVlkT3lNWnZaeEVaNUkyakRSbm5IVms0ZDgwYjZucnNHMWVIbkdPV3Y0UjI3dDhyWkluRGI4VVNlTDVCVjhHSlpiajNFYXZaWnllaGJ5ajl1MEVoZHB4N2FKbFRLM01uX1NYbTVLQWRlOXpsckwxeE01R2M?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Sulthiame con las ú
 <span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
 
 Fuente: [Deia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFVnN3BTTVBOa20yMjJuS3JDVy1rSEtzSm9tbnkyMEMzbHZpX1ZidVV6MVJXd1lpSm1DNDFieHAxWnJKVXlkdE5QT294ZWhSanVtdGVBbXowUnBYRERQYzNDMV8wSW1JMGFBT1JjaWlQRDdnMW1yTUw2MUxoUFljN1hJUENkMm5pOTJFTWtacFo3d194ZVZxOElDTmF5Uzh1Y0otS2dBNEphY1BaSU5PYzhQSG8wVWZQRGfSAb8BQVVfeXFMTVdZTi0yMFZnT2gta1BPdFowODRJTUtYd0RqWVM4Z1hrNC1nVHVjdGVnVDJLOXlsTHFtdGVnX2M5dzFEaERldFpoSmJaWVlkT3lNWnZaeEVaNUkyakRSbm5IVms0ZDgwYjZucnNHMWVIbkdPV3Y0UjI3dDhyWkluRGI4VVNlTDVCVjhHSlpiajNFYXZaWnllaGJ5ajl1MEVoZHB4N2FKbFRLM01uX1NYbTVLQWRlOXpsckwxeE01R2M?oc=5)
+
+---
+
+### [Del picor a la anafilaxia: los síntomas de la alergia al marisco que hay que conocer - Noticias de Navarra](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjExaTBqY3d1UnotVXZKWVhJbWNLb1h3enN1c19teFNMbVNlTklKSE1fVUI3WERhYjRIZERlblg3eGZ0T2MzVXM4M0FpTXlyRWpiRy11dk9zaUkyTEFuN0JBUlRwSWF1WDc2MEhGVDd0MWlGMFB1Y3RFRW1VX0xXOVg0ZWdOd1M2a2YtR1IwNEtpYWQ5WVJYZENfUUdGQ2lrTjBubDFkWVZiX1VTSXJtUDN5cEVMUVVpR29yS0QwZ2p1WGJib1BlYm5pMTZLanNSQUlqZFp30gHQAUFVX3lxTE4xM2tFM3lkTnp3RFlET0Zqa1o4MUFnN2hJVy1RT1VRc19naUVkVWFfTGtaMkpUSTYwVF9Ha0xDdGZsV1RUY0dONXpTQW1PMzJkZ0djaklOblVFNERqQjRndXhCN3BMSUtUU2VtVEtCQzBCUmZPYktxaWpqRXFtUGVCM0tPcE5KRU5LaXM5LW5CR1pvdzAxeGJHTU5lT25jRzQ1eVhRU1VhZXdEOHR1TnEyQ1hzTDNSajRJZ3lDOEhleThCdTdTTzhlYTdsbGdXTEY?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjExaTBqY3d1UnotVXZKWVhJbWNLb1h3enN1c19teFNMbVNlTklKSE1fVUI3WERhYjRIZERlblg3eGZ0T2MzVXM4M0FpTXlyRWpiRy11dk9zaUkyTEFuN0JBUlRwSWF1WDc2MEhGVDd0MWlGMFB1Y3RFRW1VX0xXOVg0ZWdOd1M2a2YtR1IwNEtpYWQ5WVJYZENfUUdGQ2lrTjBubDFkWVZiX1VTSXJtUDN5cEVMUVVpR29yS0QwZ2p1WGJib1BlYm5pMTZLanNSQUlqZFp30gHQAUFVX3lxTE4xM2tFM3lkTnp3RFlET0Zqa1o4MUFnN2hJVy1RT1VRc19naUVkVWFfTGtaMkpUSTYwVF9Ha0xDdGZsV1RUY0dONXpTQW1PMzJkZ0djaklOblVFNERqQjRndXhCN3BMSUtUU2VtVEtCQzBCUmZPYktxaWpqRXFtUGVCM0tPcE5KRU5LaXM5LW5CR1pvdzAxeGJHTU5lT25jRzQ1eVhRU1VhZXdEOHR1TnEyQ1hzTDNSajRJZ3lDOEhleThCdTdTTzhlYTdsbGdXTEY?oc=5)
 
 ---
 

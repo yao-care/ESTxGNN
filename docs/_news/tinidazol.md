@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazol. 10 indicaciones predichas."
 permalink: /news/tinidazol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Tinidazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>29 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (31)
+
+### [De la muerte casi segura al envejecimiento: la historia del estudio más largo sobre el sida en el mundo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2twbXlWaGpwZUV2STZVQ2hUdlNrMml5eFhOMmg4YnV0TVBoeDJZN1ZUR3ZFRlNnQ09hdWNrcnRVSTI2alcwcmppdEs0NHpQVGpkX1kzdFd2UzFad0dKVzJBazczUGtEMVc1M0FESk0yZjREc01BSng4bE1EdkZGNzVfMDMwRkU1d2t5TW1VYW93azBvTDYxVlUzMVF3a0NWQkFvek9Qd3ZCM1VxT1BabmY3bnh5d0cxYjdhZk80VE4wbVdsbE92Ymk4MHQxdzRZMF9ib2FxTkNFTmxsUU5FMUFDN3Jrdm1T0gGDAkFVX3lxTFB3VnBubnh4ZmNLUV9pbHlCMkF2OHJUR1ZGaFFNNkJKUTdkbnhNR3lIYzloMW5rNmFLR0I2T2FPcjM5ODRneHB1dTA4ajVNbktnS1AzSVJmdHlxaW5sUHkwaHRmWGFFSEZYR3ZQY3ZvX1hCNy10MVdVNXRsRmRGZS0xbkdaT0ExSzJkenA3QlRtUUxDNkVoU3M4TEVqZmEyY1U3N2szLTlLSXduUjZxS0NRZ3cyRDhIdFJmRzlCTXJ6YmIzTTUtN2pvaDhKTkFKaWtYOHFDdWVwWUhsUV9CcXpQWm5zZDl0QlFPb0R5V2JZR3cwa2ZLM1F1T3hvbmY5a2txT1E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2twbXlWaGpwZUV2STZVQ2hUdlNrMml5eFhOMmg4YnV0TVBoeDJZN1ZUR3ZFRlNnQ09hdWNrcnRVSTI2alcwcmppdEs0NHpQVGpkX1kzdFd2UzFad0dKVzJBazczUGtEMVc1M0FESk0yZjREc01BSng4bE1EdkZGNzVfMDMwRkU1d2t5TW1VYW93azBvTDYxVlUzMVF3a0NWQkFvek9Qd3ZCM1VxT1BabmY3bnh5d0cxYjdhZk80VE4wbVdsbE92Ymk4MHQxdzRZMF9ib2FxTkNFTmxsUU5FMUFDN3Jrdm1T0gGDAkFVX3lxTFB3VnBubnh4ZmNLUV9pbHlCMkF2OHJUR1ZGaFFNNkJKUTdkbnhNR3lIYzloMW5rNmFLR0I2T2FPcjM5ODRneHB1dTA4ajVNbktnS1AzSVJmdHlxaW5sUHkwaHRmWGFFSEZYR3ZQY3ZvX1hCNy10MVdVNXRsRmRGZS0xbkdaT0ExSzJkenA3QlRtUUxDNkVoU3M4TEVqZmEyY1U3N2szLTlLSXduUjZxS0NRZ3cyRDhIdFJmRzlCTXJ6YmIzTTUtN2pvaDhKTkFKaWtYOHFDdWVwWUhsUV9CcXpQWm5zZDl0QlFPb0R5V2JZR3cwa2ZLM1F1T3hvbmY5a2txT1E?oc=5)
+
+---
+
+### [Hue reduce el número de nuevas infecciones por VIH y se esfuerza por acabar con la epidemia del SIDA para 2030.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTlDRTRGb2RPYkxablJxVmpxSEUwS3JMV2xtdTRNVFRwWEZDZ084bXRVSnJGQ1JwMUMzQVlGVTJSSTBRSlJ5OU5VV1NlODRJOTBQcVdLVEJ6dWNRMHVrVWtTSlhTUUU4Z1FjbGRGdHFWYi1TdU8tZV82d1pndWNaTTgxdEVja3R1cmpDc0xaQ0RxS21MbFdyLU1OUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTlDRTRGb2RPYkxablJxVmpxSEUwS3JMV2xtdTRNVFRwWEZDZ084bXRVSnJGQ1JwMUMzQVlGVTJSSTBRSlJ5OU5VV1NlODRJOTBQcVdLVEJ6dWNRMHVrVWtTSlhTUUU4Z1FjbGRGdHFWYi1TdU8tZV82d1pndWNaTTgxdEVja3R1cmpDc0xaQ0RxS21MbFdyLU1OUQ?oc=5)
+
+---
+
+### [VIH y SIDA: cómo actúa el virus en el organismo y por qué el tratamiento evita avanzar a la etapa crítica - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnFzejVZS21waUNXaXdkaUxwSk0tdFRjRkVOY25BOWhleDlQdkM2MVY4TmJhYmh1UHo5c0MyaEM1WXRXeDFpMjFsbk9OY09ncmhpT2NRVFkxeDJQS2drS0xucEhrMDdUSXFrZ1dSd2FiTFRGR0MzUnotZmtXMmtoN2tSWEY0OTdKRlpNQ1VBSkNmQUJDelBlWXAzTzBPcjNQMnZmekRVQjNmUmVQWXAyZ3lmZnpURF9nZi1xX0VTYVNZS0wwTzBSWVpobkh5dkhDZjkzRi0wREV6dmxVZllYLUFvM2xmbGZqSjl6T0VqS1dENThWckVBRzd30gH_AUFVX3lxTE9DMHhjVW5fSEZuQzhrVVBQT2hvRlpwVmExek5sd0U1S3BwUDZXMU1IeEFIN200dHpqMk5pQ1V4ZVp0TzVOV1VPR3RVUm1vZlh0UjNqaEE4c21VdkllSWFyb2tCQm9Yd1dDNzZtWV9CanJjYy1RVHFDdk9jcnYybXBUdnJXbFllMThfSHhKRmxFejlWamEwakZhaDRaRndHa0loXy1TMV9jblFrcDdVRjFaQ0lmWGUtY2xxOEQyZk1GWndNV1NNQ2k1Z3VYWFlRSmlrV1c0d2ZrbzU5bUlrMUU3c0tLVVFzbXdBdFY3dldnVmt4QWs2cG9XVzlvU2FSdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnFzejVZS21waUNXaXdkaUxwSk0tdFRjRkVOY25BOWhleDlQdkM2MVY4TmJhYmh1UHo5c0MyaEM1WXRXeDFpMjFsbk9OY09ncmhpT2NRVFkxeDJQS2drS0xucEhrMDdUSXFrZ1dSd2FiTFRGR0MzUnotZmtXMmtoN2tSWEY0OTdKRlpNQ1VBSkNmQUJDelBlWXAzTzBPcjNQMnZmekRVQjNmUmVQWXAyZ3lmZnpURF9nZi1xX0VTYVNZS0wwTzBSWVpobkh5dkhDZjkzRi0wREV6dmxVZllYLUFvM2xmbGZqSjl6T0VqS1dENThWckVBRzd30gH_AUFVX3lxTE9DMHhjVW5fSEZuQzhrVVBQT2hvRlpwVmExek5sd0U1S3BwUDZXMU1IeEFIN200dHpqMk5pQ1V4ZVp0TzVOV1VPR3RVUm1vZlh0UjNqaEE4c21VdkllSWFyb2tCQm9Yd1dDNzZtWV9CanJjYy1RVHFDdk9jcnYybXBUdnJXbFllMThfSHhKRmxFejlWamEwakZhaDRaRndHa0loXy1TMV9jblFrcDdVRjFaQ0lmWGUtY2xxOEQyZk1GWndNV1NNQ2k1Z3VYWFlRSmlrV1c0d2ZrbzU5bUlrMUU3c0tLVVFzbXdBdFY3dldnVmt4QWs2cG9XVzlvU2FSdw?oc=5)
+
+---
 
 ### [Salud para todos: Diferencia entre el VIH y el SIDA en el marco del Día Mundial del SIDA - La Jornada Morelos](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5)
 
@@ -321,16 +351,6 @@ Fuente: [Salud por Derecho](https://news.google.com/rss/articles/CBMiggFBVV95cUx
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [CódigoF](https://news.google.com/rss/articles/CBMipgFBVV95cUxOc1BVLVVheEJ6dThCLTJlMHVDX0stOUlURFU4dTM1dDFqdXFRUkliX2swYTRYNzR2eE9wd3NwS1k0U1pmZFFzN3dIczhUTmhvZHFEeksxWEFnODE5Rmd3X2U0QTltSjRQM2tRdUQ4TkE0eHltNXlPZlRqRWw2TXJBMGxmOVBDZjJqVXVxVUdfSVVGbmNLMEYwSmFzejBhVnpHVGpxWDVR?oc=5)
-
----
-
-### [La literatura rompe, desde lo íntimo, el estigma del sida y la heroína en los 80](https://news.google.com/rss/articles/CBMiygFBVV95cUxNV0Z1QndaMFZxY0xjSUxRdGVPQzNIRTVDTUFPRENvUkY0NDgzWUVmS3p3ekpLZ1FXZ0ZjTUQ0WGttcnJNTmloMTdfTTlFaGVUdGFHeDhqY2lhLXFvYUNrLWoxMlA3QXFQNjNmb05uaWhtUlVHbHVwd3E5UWN0SFNhelVkZWVrZERaaV91YU1kV254eWZZekVWbTVOQnJqbTJkSzhIQzVNMFFBNUgwYWhWYkIzRUVDMDN4ZXJBNzBBUVVzQ2Fxc1ROeUtB0gHkAUFVX3lxTFBlMjhOUlhfTkJLZ09BOE5lSVRkeGloYlhVUHFoUjBUMUJCSVpBU1ZONjI1dXlSQkttb3J1Ykt2ZHl4YjF6UExYZjYtaWtxQ2pEN3VaOGI5eks4QlhxbDJ5Mmkwc2Q4cTIzb2dmUFZVNDZONHBhRnE5dWlLMGJnYml3Um03d01SN2lXc0xlOW4yT2RzckV0Qm9ubVF2eC1ZRk1VdVZ4U3Y1SHJWUDlZUFhfSkJsck83WWFnY0trSElhb2xuaWhCV0VZOHhCUE1BdEw0VU9HSmVoS0Y0ZEQzQkRhZzBzdA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMiygFBVV95cUxNV0Z1QndaMFZxY0xjSUxRdGVPQzNIRTVDTUFPRENvUkY0NDgzWUVmS3p3ekpLZ1FXZ0ZjTUQ0WGttcnJNTmloMTdfTTlFaGVUdGFHeDhqY2lhLXFvYUNrLWoxMlA3QXFQNjNmb05uaWhtUlVHbHVwd3E5UWN0SFNhelVkZWVrZERaaV91YU1kV254eWZZekVWbTVOQnJqbTJkSzhIQzVNMFFBNUgwYWhWYkIzRUVDMDN4ZXJBNzBBUVVzQ2Fxc1ROeUtB0gHkAUFVX3lxTFBlMjhOUlhfTkJLZ09BOE5lSVRkeGloYlhVUHFoUjBUMUJCSVpBU1ZONjI1dXlSQkttb3J1Ykt2ZHl4YjF6UExYZjYtaWtxQ2pEN3VaOGI5eks4QlhxbDJ5Mmkwc2Q4cTIzb2dmUFZVNDZONHBhRnE5dWlLMGJnYml3Um03d01SN2lXc0xlOW4yT2RzckV0Qm9ubVF2eC1ZRk1VdVZ4U3Y1SHJWUDlZUFhfSkJsck83WWFnY0trSElhb2xuaWhCV0VZOHhCUE1BdEw0VU9HSmVoS0Y0ZEQzQkRhZzBzdA?oc=5)
 
 ---
 

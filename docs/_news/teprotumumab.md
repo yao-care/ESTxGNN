@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Teprotumumab. 10 indicaciones predichas."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Teprotumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Teprotumumab?">
-<strong>Teprotumumab</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Teprotumumab</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Teprotumumab con las
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [El Hospital Universitari Dexeus incorpora una nueva técnica de ultrasonidos que permite tratar las varices](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbGNEaWdlU3o0b29aV0JBdFY4aGhNZnlDS2xnTzhUNnprMlQ0V19tYURzT1dUYjhfVnV5NmJhRzc4ZlgzODF2Y0duR3pqTWltWTZqTERpMWRVRE1sRDJHZkktbC1GU1kwVWVGX1pKRFFJN2J6NlY2VEY1Ql9ldTk1OHI0d2s4Smk1VWVMR1NnYUd5cU5Xc0Mxc3dvNUJtTk5va2U3cEVGUThMa0VkS2JWOWlaWnVwWGJpeFktblE1ZWl2LUJpbmxiN3A4anFnWVhEVWpvclotSEluT3pSYVYwOHVfZzRMeWlfTkHSAe8BQVVfeXFMUDhDQzVrUGNDRXYwWTlPazE3aFhza2xtbGNHMmR4aG5CVkJ6X3FlTVFhT1ByRE5BcnZDMHpXMlc0dzRERlpMWXdiYnJhR0drVmQ1T2N3OUNIU25hTkozelZMejRKeXFvZFZTdFRnNURfOUQwYU5aWUhiSkJuZzJpX21nQXIzaHlmb2ZOUWsxMG5HVXFFblY0UEduRkk4VkFSWWNCbXZ4YVE0RGtmVEtKcDhpaGVOeTZOY0Flc0djUGNqeE5CcmQ1NzU0c2FSVVMyYTBmWEpzWlJmSm1kR1VfZnhELV9FTHJYU3YzUzczcE0?oc=5)
 
@@ -91,16 +91,6 @@ Fuente: [Cadena del Mar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYy
 <span class="news-basis">Relación: “varices” → indicación predicha «varicose disease» (L5)</span>
 
 Fuente: [Consumidor Global](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNUVQOUQ3ZTVyWi15VGltZEQ0NXdwZW5Jdy1hTm1ZTk44ako0QVVrMkpmSGVkN0RIOXBSY3k4aEdwNmYwanB0emNpcW1XLU5ra2xYYjl0NGJLemxUandQbDV1QllpS2JZNjZYckpETzFsdGk3OTNUTi1idTlLd1lMV3FhRjFHZmVvdUU5cWtieEZoN2dvN3QtU3ZYZEpqUlBrdjNiT29KV0Y2dUFvd2QxMmZRZGxvNm1qeTNqcTNWRmhsQUkxajZ6Z2kwZzNmYzl2WGJROWN4cDBOeldIQjNyYlNJNnF3QdIB6wFBVV95cUxOLU5yb1NhQ3hXUHByYlJBbUM0dy1EdUJfdGM0WmJ3MWdlSnU2QU92UjN6SzBJTVFIUm1odmVsdC10TVNjQUNMaFNxOVFEN2VDQVpOMXNsb1FZaHF4YU9pM1ZzLWpfVzFNTTJ6Qkc2cTFZZF85UllGWTRrUU9mWW9KcFFRTnNXWkpySDduSU1MaVhtc2xfWjVwVUZFSWpEYmptLWlEMGxCcWdtckt3WXlWTGRZS0JSbERqYmtZWHVLODlIa3NCcXBQaU9MWVpYWDdhcGlyRUtDMzVoME5aWnNzMDRrRmozTzFHUlBn?oc=5)
-
----
-
-### [Resumen semanal: Aprobación de Sogroya para el síndrome de Turner y recompra de 44.8 millones de acciones](https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdDhzdU5wR2xFSzcyeDAwUmJRY2l6S1JqZjhMdXhRTzM5UjNqaEFrcmo5OXg5bnlQcHAxbXNlUE5qaTgzVi1ud3lTekhJTmJNVmpkMkhNRWNieGk2NXVXVkM2RWJtcEtNbXZNS3hB?oc=5)
-
-2026-11-30 <span class="news-indication-tag">síndrome de Turner</span>
-
-<span class="news-basis">Relación: “síndrome de Turner” → indicación predicha «Monosomía X (monosomy X)» (L5)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdDhzdU5wR2xFSzcyeDAwUmJRY2l6S1JqZjhMdXhRTzM5UjNqaEFrcmo5OXg5bnlQcHAxbXNlUE5qaTgzVi1ud3lTekhJTmJNVmpkMkhNRWNieGk2NXVXVkM2RWJtcEtNbXZNS3hB?oc=5)
 
 ---
 

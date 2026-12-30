@@ -312,12 +312,12 @@
     {
       "url": "/news/ampicillin/",
       "title": "Noticias sobre Ampicillin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amsacrina/": [
@@ -514,7 +514,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -543,7 +543,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -570,7 +570,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -978,18 +978,6 @@
       "count": 1
     }
   ],
-  "/drugs/canakinumab/": [
-    {
-      "url": "/news/canakinumab/",
-      "title": "Noticias sobre Canakinumab",
-      "count": 1
-    },
-    {
-      "url": "/news/monosomy-x/",
-      "title": "Noticias sobre síndrome de Turner (monosomy x)",
-      "count": 1
-    }
-  ],
   "/drugs/candesartan/": [
     {
       "url": "/news/candesartan/",
@@ -1064,7 +1052,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -1216,7 +1204,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Noticias sobre Cilastatin",
-      "count": 16
+      "count": 17
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Noticias sobre sinusitis",
+      "count": 5
     },
     {
       "url": "/news/salmonellosis/",
@@ -1229,11 +1222,6 @@
       "count": 4
     },
     {
-      "url": "/news/sinusitis/",
-      "title": "Noticias sobre sinusitis",
-      "count": 4
-    },
-    {
       "url": "/news/staphylococcus-aureus-infection/",
       "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
       "count": 3
@@ -1241,7 +1229,7 @@
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cinchocaine/": [
@@ -1300,7 +1288,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -1329,7 +1317,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -1346,7 +1334,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -1559,7 +1547,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -1646,7 +1634,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -1663,7 +1651,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -1961,7 +1949,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -2051,7 +2039,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -2508,7 +2496,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -2660,7 +2648,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -3148,7 +3136,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -3239,7 +3227,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Noticias sobre Imipenem",
-      "count": 10
+      "count": 11
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Noticias sobre sinusitis",
+      "count": 5
     },
     {
       "url": "/news/salmonellosis/",
@@ -3247,14 +3240,9 @@
       "count": 5
     },
     {
-      "url": "/news/sinusitis/",
-      "title": "Noticias sobre sinusitis",
-      "count": 4
-    },
-    {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/typhoid-fever/",
@@ -3319,7 +3307,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/headache-disorder/",
@@ -3329,7 +3317,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/indometacina/": [
@@ -3646,7 +3634,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -3663,7 +3651,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -3680,7 +3668,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -3776,7 +3764,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -3891,18 +3879,6 @@
       "count": 5
     }
   ],
-  "/drugs/mecasermin/": [
-    {
-      "url": "/news/mecasermin/",
-      "title": "Noticias sobre Mecasermin",
-      "count": 1
-    },
-    {
-      "url": "/news/monosomy-x/",
-      "title": "Noticias sobre síndrome de Turner (monosomy x)",
-      "count": 1
-    }
-  ],
   "/drugs/meclizine/": [
     {
       "url": "/news/meclizine/",
@@ -3993,7 +3969,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -4015,7 +3991,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -4080,7 +4056,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -4787,7 +4763,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -4879,7 +4855,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -4940,12 +4916,12 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Noticias sobre Oxytetracycline",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ozenoxacin/": [
@@ -4997,7 +4973,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -5031,7 +5007,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -5554,7 +5530,7 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/fibromyalgia/",
@@ -5564,7 +5540,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -5585,7 +5561,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -5602,7 +5578,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -5791,12 +5767,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Noticias sobre Regadenoson",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/regorafenib/": [
@@ -5807,7 +5783,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -5879,7 +5855,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -6155,12 +6131,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/common-cold/",
@@ -6390,7 +6366,7 @@
     {
       "url": "/news/sulthiame/",
       "title": "Noticias sobre Sulthiame",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -6400,7 +6376,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre Anafilaxia (anaphylaxis)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/autonomic-nervous-system-disease/",
@@ -6416,7 +6392,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -6554,17 +6530,12 @@
     {
       "url": "/news/teprotumumab/",
       "title": "Noticias sobre Teprotumumab",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/varicose-disease/",
       "title": "Noticias sobre varices (varicose disease)",
       "count": 5
-    },
-    {
-      "url": "/news/monosomy-x/",
-      "title": "Noticias sobre síndrome de Turner (monosomy x)",
-      "count": 1
     }
   ],
   "/drugs/terazosin/": [
@@ -6651,12 +6622,12 @@
     {
       "url": "/news/tetracycline/",
       "title": "Noticias sobre Tetracycline",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tezacaftor/": [
@@ -6772,12 +6743,12 @@
     {
       "url": "/news/tinidazol/",
       "title": "Noticias sobre Tinidazol",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -6789,12 +6760,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -7158,7 +7129,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -7263,7 +7234,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -7280,7 +7251,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -7297,7 +7268,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -7314,7 +7285,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {

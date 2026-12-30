@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imipenem. 9 indicaciones predichas."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imipenem?">
-<strong>Imipenem</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
+<strong>Imipenem</strong> tiene actualmente <strong>11 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
 
 ### [Chihuahua registra 47 casos de “fiebre tifo” y 522 de salmonelosis: Sistema Nacional de Vigilancia Epidemiológica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdFh4RVY3REpBLTkyTlRmV1NjM1ZXQjlKRHhNaEt0OUtOdGhUZXV4cVZqYWQ4OUx4V2k5UExZcWxVQ3I4bnJxS3RSeE5xSy1LeFoyRmlTWkJmTTBGUV9BN3RnU25vSnNMTWs3R1BZYWlkbVVDZUI2WmpPb2RwWmJfejQ0RHRuaGRlNGRmOWRybThqWWZZcjlKbkNMR1hXVTRKVHhJVnoxTS11U2toTFR0MzBPRzc3U0oxV1BNbg?oc=5)
 
@@ -70,6 +70,16 @@ Fuente: [Atresmedia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTEdBNm
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
+
+---
+
+### [HRA incorpora nueva técnica quirúrgica para la sinusitis crónica](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUNoWXFmRnZSY0R6cl8wUU8wZGdfMF9GYjJRMlpOSzU0aGZjT1lzQkxNVW5ROU11Q2tzM2gya2syY3hBajNEMU5fbm5lcS0zLWpCVkdHSUR0UGhmZUp5VTNzSTBLLUpYb01velNOMVMxZ29WSHFTY2NrTWh5Z0hRRWZTdGVMUGttcnhWNWh6TXN5aHJBaFVmMzJMSnpvbkhPa0VN?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sinusitis crónica</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis crónica” → indicación predicha «chronic rhinosinusitis» (L5); “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Jornada](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUNoWXFmRnZSY0R6cl8wUU8wZGdfMF9GYjJRMlpOSzU0aGZjT1lzQkxNVW5ROU11Q2tzM2gya2syY3hBajNEMU5fbm5lcS0zLWpCVkdHSUR0UGhmZUp5VTNzSTBLLUpYb01velNOMVMxZ29WSHFTY2NrTWh5Z0hRRWZTdGVMUGttcnhWNWh6TXN5aHJBaFVmMzJMSnpvbkhPa0VN?oc=5)
 
 ---
 
