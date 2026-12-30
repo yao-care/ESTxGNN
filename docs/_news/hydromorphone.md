@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hydromorphone?">
-<strong>Hydromorphone</strong> tiene actualmente <strong>27 noticias</strong> y 6 indicaciones predichas.
+<strong>Hydromorphone</strong> tiene actualmente <strong>29 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Hydromorphone con la
 <p><a href="{{ '/drugs/hydromorphone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (29)
+
+### [Ordenan no adquirir ni consumir lotes falsificados de popular remedio para el dolor de cabeza: los inmovilizan de todos los mercados y puntos de venta - El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
+
+---
 
 ### [​¡Dolor de cabeza en Coapa! El problema que frena la salida de Rodrigo Dourado del América](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SLXR6YkdPVWxTNDVJaUZqVVFaNm53elVMeFhKVmtpN1lreDJGbnFoSGppYWhwb01BY3Z0UXJiYUJtbkNSY0V4OFZoU2FIWEVTMjRGSVNrS0c4MWJBNWwtNUc5bDEwMlY0cUsxVHcyN3RSakY0WXR0S2hLQzNNYmtFRzJpZWVQd2tyWkE3RHJZZFFuSEtzS1VzcDdtMDZ3OE5mX9IBpAFBVV95cUxOQlMxaFNHQWotYkI1VHBTdXh4V0c1YUpLaFYxQ01qUDkzVkNPc25YdC1acXRmVTdaa3VGVVhaR0h5ZGtmd1lZWC1KSGJPbkJVanQ2WFRIZ25jbk1nNUEyeU9ycjFQQVV3amJTbllid3VMMUQ0OGtGcC1GYUcyTHh2ZzlkV0p6YkJ3UnY2dGZlVkdNWVNoaDB5d0xyUDlKQjVMUzFuRA?oc=5)
 
@@ -57,6 +67,16 @@ Fuente: [Mediotiempo](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SL
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [La Nación](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hDRDVNRndITWlsT2ZQSTZhLUVWeTJ1NWFSNEFOLVYyX2xKMTlDUHNTSnRVWHg0Um5TcVpvMGZfSm9FYzV5aXIwRWhycW5lSFFzMy1EM05xOWZ1UTNWb3cyTExQcGdIRWt5TlJSd0ZGTGFaajhuMzFZV3lVNVVJVTFuaFNGUDBaUWdUel9XNF9FdGVsam50SmlVYVhVbEV3eWhHRko1X1F1dkhBY09uUlV3NlBpRGNlejVGcmlrTUtJdVMtckgzNTN3?oc=5)
+
+---
+
+### [La cefalea en trueno requiere atención urgente - Consumer Eroski](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “cefalea” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Consumer Eroski](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
 
 ---
 

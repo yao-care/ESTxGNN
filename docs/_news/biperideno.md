@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 
 ## Noticias relacionadas (50)
 
+### [El Plan de Choque en Salud ya respondió a 485.698 personas por medicamentos y atenciones pendientes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzN2dkE1ell0SnFNdi1sWGl4UjVFcGl6TC1qMDVjTDRRdTl1TzNLbVhaa08xSEtPRUt1dHUwdkZUdWpTaVRhZndhdHVhWjQxTHlsOXBlZ183YURxamJKSHRGNTE4Z2szb3g4MGRxc3ZKQVVqZnJJNHJmODN0MVp6c2l5UERkeG5WcDlV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Minuto30](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzN2dkE1ell0SnFNdi1sWGl4UjVFcGl6TC1qMDVjTDRRdTl1TzNLbVhaa08xSEtPRUt1dHUwdkZUdWpTaVRhZndhdHVhWjQxTHlsOXBlZ183YURxamJKSHRGNTE4Z2szb3g4MGRxc3ZKQVVqZnJJNHJmODN0MVp6c2l5UERkeG5WcDlV?oc=5)
+
+---
+
 ### [Plan de Choque en Salud registra avance del 93,11 % en entrega de medicamentos y procedimientos - Caracol Radio](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWVrSHdEcG4xRzFRblQ2Ui1RNWxzelp3aDhvZ0RCcUpKS290M0wxYUY4N3BpTkhyaktxNGF1OTJuSTJHamRuaHN3TE1wcmZoSzdtZFhOLVhxMkRmSUZrdFVibWtxSjkyQVY2ZkVKYTM0am5OS2pNUWg4WHdLV0NYRTRBaF9BSzRtTm9iM3dreURxelRFaTU2N0RsYVdqZ1NMeXlRV0Y4OUdKd1dkazhqdXB2NnktSGtEVXhEaDBjSmlOOEZfNXfSAdoBQVVfeXFMTjQ0aDBxQ3RES0xFd25vSnBmdkVBeTNCaW1qN1VJSGVHQWZPRU9XZmJCRkhvU0RpUk1aMVNRU0NTWElRejNqeG1tY1g3UGhnQUJwR3hfVnFoUkM5LUtyQU9wYXdvZjB2YWJPa1Jqci0zN2VPN1I3eHVROVYxMEhyVnloMHpWMEdwd3VBUHJVb29VXzRIdXNUalRIaDROcjlLejVDdWJ2OGRITXZaNE9JQWx5SUxxOERxRjVkRi1vTVZWNmZNTUN1NDRUZXJtdTl6d19IV1FKTFJoamc?oc=5)
 
 2026-12-29 <span class="news-indication-tag">PLAN</span>
@@ -531,16 +541,6 @@ Fuente: [Libertad Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxP
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Destino Panamá](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzNKTGZfMXI0UnlUaHcxcjMzTDZyVnh2S0hpY0dnUHgwd21SeWEwaDNNNy1IY21GYmlGS3pxNnhONUpPRDFDMlNHWGxBVW4yY2pLSkpGRFU2bnhTTENaWENSOG5rODlvdVJnWFVidE1lVFU4TGczZmcyVmtxdUFQVTRxU1g0Q2dOczJsSG9wS2lQVXN6dmUwWm5FNG9TTWlST2Y3NEd3T1l6ai1y?oc=5)
-
----
-
-### [Plan Hidrológico del Guadiana: regantes ven inoportuna la consulta](https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3B2NHlzTzB5OHNnMXk5dE1RMnd2eWRKZzVHS3I1TktBSHUwdUxFNW1xNk56RFBiZ0YyQXIyZ2NBLXVFeE9hVjJBb0VNeUg5eVpyQzdLRFhjd09ydVVxdGl4MTVtbVBLdm85VERmdnRuWndlU3JEbXFwaU1yQUctME94bHRVaGtYaHQxb0tsNkFreEZSckFvS29VZHRZVU00ZVZHLVFCRURWa0M1QW5sSnluYjVJcU5lTGl0TDVRdmxCWHVDdkpR0gHMAUFVX3lxTE11MURRYlEzNDZqOU5DRG5nQ2dpT3dvRkU3SGdpZzVKdmNYcno3UjB6cnNvVFZtME1EQUtoTVZ0M1hvUTZCTkRUUVF6THcwZXIzb0F5czNNZGpIQlZiZWJOMjBlOFpjdmYzNEo2WjFFNTVoSDRQZkRRZ1BqSXRFaThBY2MxdjVtbng5RThHVzJJTmRkS2NiVVQ4S19GU0Vnbk1WOVVPd2FMM2MzSXFTTFpUZEs5UW1QVUZPZ1ZqcEJrNTdLWFZGTlA1X0cxVg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [CLM24](https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3B2NHlzTzB5OHNnMXk5dE1RMnd2eWRKZzVHS3I1TktBSHUwdUxFNW1xNk56RFBiZ0YyQXIyZ2NBLXVFeE9hVjJBb0VNeUg5eVpyQzdLRFhjd09ydVVxdGl4MTVtbVBLdm85VERmdnRuWndlU3JEbXFwaU1yQUctME94bHRVaGtYaHQxb0tsNkFreEZSckFvS29VZHRZVU00ZVZHLVFCRURWa0M1QW5sSnluYjVJcU5lTGl0TDVRdmxCWHVDdkpR0gHMAUFVX3lxTE11MURRYlEzNDZqOU5DRG5nQ2dpT3dvRkU3SGdpZzVKdmNYcno3UjB6cnNvVFZtME1EQUtoTVZ0M1hvUTZCTkRUUVF6THcwZXIzb0F5czNNZGpIQlZiZWJOMjBlOFpjdmYzNEo2WjFFNTVoSDRQZkRRZ1BqSXRFaThBY2MxdjVtbng5RThHVzJJTmRkS2NiVVQ4S19GU0Vnbk1WOVVPd2FMM2MzSXFTTFpUZEs5UW1QVUZPZ1ZqcEJrNTdLWFZGTlA1X0cxVg?oc=5)
 
 ---
 

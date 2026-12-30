@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexrazoxane. 10 indicaciones predichas."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Dexrazoxane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexrazoxane?">
-<strong>Dexrazoxane</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
+<strong>Dexrazoxane</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Dexrazoxane con las 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (32)
+
+### [Un pitogüé rescatado en Alberdi necesita ayuda para superar una bronquitis y quemaduras - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">bronquitis</span>
+
+<span class="news-basis">Relación: “bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
+
+---
 
 ### [¿Una infección urinaria puede provocar confusión mental? La señal que muchos ignoran en adultos mayores](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWRVWnJYY1ppWUJHc1pHWEFnck9Tb0xNd2xfSmxsV1JNVFhQYXhlWGQxX3hXLVNYNEJNZWNIUWdyOHZWbUx2YXNTc2xxVHZ2NmI4Qm10ME4zcEdsR1V3WE1LNks4ZE1laDV6UHdsbmQ1QzFuQ2c2NjNCOC1RNWkxaEgzNTQ1dFJSQVRQWFVTNi1JVU9uYXU4aHlYRllvV1dOc1BCSFBLcUNFMWVvR0NrWUJBMVZMUDlSdkhHblBGREc1c1dUWmp5a3VndVF3blpi?oc=5)
 

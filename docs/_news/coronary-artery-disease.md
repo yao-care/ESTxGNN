@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad coronaria (coronary artery disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad coronaria (coronary artery disease). 5 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad coronaria (coronary artery disease). 6 noticias, 4 medicamentos relacionados."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre enfermedad coronaria (coronary artery disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad coronaria (coronary artery disease)?">
-<strong>enfermedad coronaria (coronary artery disease)</strong> tiene actualmente <strong>5 noticias</strong> y 4 medicamentos relacionados.
+<strong>enfermedad coronaria (coronary artery disease)</strong> tiene actualmente <strong>6 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad coronaria�
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Parada cardiaca sin retorno de la circulación espontánea: ¿es la enfermedad coronaria más compleja?](https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1RKbFFyalRWYzRzOGFSdllBYjVBc25rcEtQR1BNZ3VWdG1Za1pMNl9HUU1FU013VldUeU9FWURUMVQyQS1DQS1CZXJvelJKQTR6V0hHbkpNdnY3MXU4a1dFbXZMWmtRNGxLcDdXbE5ZX0x2Qk5kQno2QXJfekZwSV9OOF9iNXZ1ZUlVdHNnYzgtTXNjQzJvOGN3UllhemFBRThMV3Z6U3k4Zy1BZmc?oc=5)
+
+2026-12-28
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1RKbFFyalRWYzRzOGFSdllBYjVBc25rcEtQR1BNZ3VWdG1Za1pMNl9HUU1FU013VldUeU9FWURUMVQyQS1DQS1CZXJvelJKQTR6V0hHbkpNdnY3MXU4a1dFbXZMWmtRNGxLcDdXbE5ZX0x2Qk5kQno2QXJfekZwSV9OOF9iNXZ1ZUlVdHNnYzgtTXNjQzJvOGN3UllhemFBRThMV3Z6U3k4Zy1BZmc?oc=5) · [Univadis](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRzhIbkp4X1dqdmNOenhvNDc5V2p6NGlTMk01MExpOTl1Z1JsTEh3Tzc3ZVlUQnppT1c5eER1dnMzVjhTOTNXX0RoWDlNSC1fLWR6M3ZoQXBSY0MzUUc0UWxJMGR1clZzX0RUbkNTdHFVZFhmRGcycXB2enlMR183WENSNWJtVGhFUmlCTnRnbmNQdEs1SFBvQUdPVVlELXJUUUpHMC1pdlh3LUtDUW1ZYnE2SnZSVWo3QVlpQnd3M2t2ZnFYSXY0NDNEcVJ2Z1Bhc2tUNW44ZWxlMWNJT0ZqT3ZkWU11dw?oc=5)
+
+---
 
 ### [Descubren factores que puede alterar la estimación del riesgo de enfermedad coronaria - IM Farmacias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3ZnSEhISWtkQWdjeDZqZWdWYmd0a05VcUlTU3p1NDRXQ3hlQXZUdUswMm91aWhmVG91eEVzaEtMZ29Ja1o3RWpPdmMtaFR2a08tMGo2d0pqYmFDR2lNb3Y4ZHgtMUZpY3dWODFPT0M1VGdnNDBfeWpKX2hKZjRrcnNfQjhPU2JOQkFKY296cXIydGF0ZjBuOGxRUU5YTnFnR3MxNVo5TTRWeGZXY0JzQng5LUbSAa8BQVVfeXFMUEVUS0RoMHlycVhZZUtlYU9oZUVWM21FbmtUOTNKY2ZHUFBZWHhQZHF5dlppdmlJbm5mdElPc09vNU1NQ0lpR3hJTjR5T1dHaGhtTmxBMnoxVjhLSk1zdzRZS3pXcnhnU0Q2OE1EbTN5WTRrdDk4LWQ0VzhESXB3SDJ4SlFmc1VOcU1KSXd1QlVuUlZWNUtRenN4X0d6TVptbk5Yb3RWYU9lOUhzVzhEdw?oc=5)
 

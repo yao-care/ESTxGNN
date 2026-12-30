@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Erdafitinib. 6 indicaciones predichas."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Erdafitinib?">
-<strong>Erdafitinib</strong> tiene actualmente <strong>7 noticias</strong> y 6 indicaciones predichas.
+<strong>Erdafitinib</strong> tiene actualmente <strong>6 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Erdafitinib con las 
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [El Campo de Fútbol Municipal Las Veredillas acoge este sábado, 26 de diciembre, un partido a beneficio de los enfermos de Esclerosis Lateral Amiotrófica (ELA) - Ayuntamiento de Torrejon](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbloyWVpBSEtRNHZmZWlGbDNTeXJTUlMzVUJpQjV1d3g4TC10Vjg2YnBDcWNYTXlvYUxaM0I0MVRicEJ5MjNTaksyVFR1RnZpbnE1VHp1VzBtTmlMZ1lrS0lGSnBqSFFzUU81LUE3Y21ocUtNMU15VFlhQlR6aG9LeUJkLTJxcm1KUXNTYmh2Zkw5VHBFdlYyYUp2VGlFazFHSEdmUmtaQmdyVHAydnhqbWpfMEgtVmNnSlZV?oc=5)
 
@@ -97,16 +97,6 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbV
 <span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
 
 Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
-
----
-
-### [Amenorrea exige diagnóstico médico: farmacias no pueden orientar el método anticonceptivo - Canal 10](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUhHZHdCSWxXVXpOTC1wa1ZDdDhBMkdKWV81c3lBdDFSYWs1eXlKb1V6WnU3ZzBfWGtRaXdpazR1TVJMN0ExMGRZYUd5RTZKc3hSa0VIeWdoakVfdno1dnBxb2lOTWZOTThLNXBQYnRsOG9Sd2dBQVpmdmFBTEdtX3UtQWZXTHpXRzhfVVY3R0Itc1BRZFBKTW96VmVPUTl5MDdtcFhFdXBXZW95Y1V2VXJyaXd4OUV3R2R1czVUWUF4UQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Amenorrea</span>
-
-<span class="news-basis">Relación: “Amenorrea” → indicación predicha «Amenorrea (amenorrhea (disease))» (L5)</span>
-
-Fuente: [Canal 10](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUhHZHdCSWxXVXpOTC1wa1ZDdDhBMkdKWV81c3lBdDFSYWs1eXlKb1V6WnU3ZzBfWGtRaXdpazR1TVJMN0ExMGRZYUd5RTZKc3hSa0VIeWdoakVfdno1dnBxb2lOTWZOTThLNXBQYnRsOG9Sd2dBQVpmdmFBTEdtX3UtQWZXTHpXRzhfVVY3R0Itc1BRZFBKTW96VmVPUTl5MDdtcFhFdXBXZW95Y1V2VXJyaXd4OUV3R2R1czVUWUF4UQ?oc=5)
 
 ---
 

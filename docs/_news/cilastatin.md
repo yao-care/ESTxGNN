@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cilastatin?">
-<strong>Cilastatin</strong> tiene actualmente <strong>17 noticias</strong> y 9 indicaciones predichas.
+<strong>Cilastatin</strong> tiene actualmente <strong>18 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Cilastatin con las �
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (18)
+
+### [Un pitogüé rescatado en Alberdi necesita ayuda para superar una bronquitis y quemaduras - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">bronquitis</span>
+
+<span class="news-basis">Relación: “bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
+
+---
 
 ### [Chihuahua registra 47 casos de “fiebre tifo” y 522 de salmonelosis: Sistema Nacional de Vigilancia Epidemiológica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdFh4RVY3REpBLTkyTlRmV1NjM1ZXQjlKRHhNaEt0OUtOdGhUZXV4cVZqYWQ4OUx4V2k5UExZcWxVQ3I4bnJxS3RSeE5xSy1LeFoyRmlTWkJmTTBGUV9BN3RnU25vSnNMTWs3R1BZYWlkbVVDZUI2WmpPb2RwWmJfejQ0RHRuaGRlNGRmOWRybThqWWZZcjlKbkNMR1hXVTRKVHhJVnoxTS11U2toTFR0MzBPRzc3U0oxV1BNbg?oc=5)
 

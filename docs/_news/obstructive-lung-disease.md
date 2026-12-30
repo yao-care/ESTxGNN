@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre EPOC (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre EPOC (obstructive lung disease). 18 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre EPOC (obstructive lung disease). 17 noticias, 2 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre EPOC (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre EPOC (obstructive lung disease)?">
-<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>18 noticias</strong> y 2 medicamentos relacionados.
+<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>17 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (17)
 
 ### [Las bacterias estafilocócicas pueden indicar peores resultados en las exacerbaciones de la EPOC](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3lJaTdZVjI3RHpTS2RpaEM0OTdENFJLbTJpQnVFeWlfbm5USWU2OHpzRERyMkVnLUlHZ1dRRFY5czdwQVFIMlJjYzlicFBQanBBYzQ3UDNnVFRGUXgwNHRYblRPcEJNaEttbWI2cmN4OFBELW5TVlJWemp2THprSkRMNXpmUzlvamdTVGNoTmlfQkpPalpIM1lyZGFwdFpkQl9Z?oc=5)
 
@@ -166,14 +166,6 @@ Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY0
 2026-12-01
 
 Fuente: [El Heraldo de México](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU2RBcXUyMDVBbGluVHlWV1F3S3gzQ2pGVF9iOW5OMzlsbVdNTzd3cGozZFpLU2F0NXpiZzdrUlF4aW1WcFBvWlEtMmM5Q3JBZkZ5dzJPVTZKTHZvcmhQZHp2V21JNWhSZmlMa0RhWEFhNHpMSE84bHNvZElid3hlYXFIUnFIaXhYRU9oZWhrcVpwWVZvM3c4VVZRd3lHbzJtSDFlUmlMQlVqbzVsZ3J5Q0JzMXdaeXdTMlNBRTRESGw1VEUxTlZVay10aWJEYzctTkJBLWNsV0xoUEZuZHBOY2E2X0hXTThfSEVNLTNORFRFR1ZMZ2lzNFZJYXcwU2x0M0kw?oc=5)
-
----
-
-### [EPOC: 5 medidas para prevenir la enfermedad - Su Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTFo2YkZRTGxpeU8xNDIwVzd2dzEwZG5ydjQ1SGwtSEdUSlpweXNvenRQQmt0NDRBenpEclJYR2pDZXNWVGxJNE15ZWt4ZFZkZmZRY1Jia0V6WXgxZU94YXlTWXdRQjJpbGtjd0l2RTRXZlFRQ0hycFNrUm9DZ083RHhGS0kxaE15c2pDSFQybXFFNm90VE5MdmlsNVJLWGx4bnljRnFXZTNYY1h2T0h0VE9Nemt4Nk0xWFNEQUUxVHA?oc=5)
-
-2026-11-30
-
-Fuente: [Su Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTFo2YkZRTGxpeU8xNDIwVzd2dzEwZG5ydjQ1SGwtSEdUSlpweXNvenRQQmt0NDRBenpEclJYR2pDZXNWVGxJNE15ZWt4ZFZkZmZRY1Jia0V6WXgxZU94YXlTWXdRQjJpbGtjd0l2RTRXZlFRQ0hycFNrUm9DZ083RHhGS0kxaE15c2pDSFQybXFFNm90VE5MdmlsNVJLWGx4bnljRnFXZTNYY1h2T0h0VE9Nemt4Nk0xWFNEQUUxVHA?oc=5)
 
 ---
 

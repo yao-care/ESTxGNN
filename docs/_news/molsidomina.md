@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Molsidomina?">
-<strong>Molsidomina</strong> tiene actualmente <strong>29 noticias</strong> y 10 indicaciones predichas.
+<strong>Molsidomina</strong> tiene actualmente <strong>35 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina las indicaciones predichas por IA para Molsidomina con las 
 <p><a href="{{ '/drugs/molsidomina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (35)
+
+### [La técnica que disimula la calvicie sin hacer crecer el pelo: “No es lo mismo estar calvo que parecer rapado” - La Vanguardia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOFptRTI5LTVxUDdabDl3Ykp0ejY4aXVoNThXWmRoR1ktcERVelVSVG1WOEd5YXh2U2puY3ZHbmR2d05CZFFRbXJJQWxyUnBiaTd0X0NsV09OOGlpdUxzdk9TSjhDclR6ak5GMHZ1bk5ROV8xS3Y3dUVEdTVjbll5cG5SaWNIQTgzcF85Sk5waHdsWUhsZEpLVldDZ0FEeXZZbXFyV2dhdUdnQVVOb19RVkpJQ0NBQ2ppWWpSdTFDWVM5UnU5UHk1Y0NsR1FZblZELUNocHRMSVJmMTdF0gHiAUFVX3lxTE1XbEdOb3dORjFLYTNRa19neE02V2VHeTdoakt5Wl9RNFlaNVFoblNRU3Jaam82blNlWjRScFNMWklIeWhOUVlOdFRRZ2NEUm1fdHpOd2hScDE1OGpFUHVZR2N2X3BUNGcySHotc0pnN0VLMUhlMVdMNERjdmNsTUxJZFBMMjZUX3FQT2xnRE4xZ0o2OHFhY0F0U2NBU2xzT3F0WjBLN1pNYnFmUkUwNG5aWktDQlVUQ204ZUpyWGdYc2Y2YVBvY09zQ2FpWm1xWDdZZzFrWWdDQkNmY093YndTM0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «Alopecia» (L5)</span>
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOFptRTI5LTVxUDdabDl3Ykp0ejY4aXVoNThXWmRoR1ktcERVelVSVG1WOEd5YXh2U2puY3ZHbmR2d05CZFFRbXJJQWxyUnBiaTd0X0NsV09OOGlpdUxzdk9TSjhDclR6ak5GMHZ1bk5ROV8xS3Y3dUVEdTVjbll5cG5SaWNIQTgzcF85Sk5waHdsWUhsZEpLVldDZ0FEeXZZbXFyV2dhdUdnQVVOb19RVkpJQ0NBQ2ppWWpSdTFDWVM5UnU5UHk1Y0NsR1FZblZELUNocHRMSVJmMTdF0gHiAUFVX3lxTE1XbEdOb3dORjFLYTNRa19neE02V2VHeTdoakt5Wl9RNFlaNVFoblNRU3Jaam82blNlWjRScFNMWklIeWhOUVlOdFRRZ2NEUm1fdHpOd2hScDE1OGpFUHVZR2N2X3BUNGcySHotc0pnN0VLMUhlMVdMNERjdmNsTUxJZFBMMjZUX3FQT2xnRE4xZ0o2OHFhY0F0U2NBU2xzT3F0WjBLN1pNYnFmUkUwNG5aWktDQlVUQ204ZUpyWGdYc2Y2YVBvY09zQ2FpWm1xWDdZZzFrWWdDQkNmY093YndTM0E?oc=5)
+
+---
+
+### [China desarrolla un peine contra la calvicie que consigue recuperar casi todo el pelo](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLVdITEpRaDNMM0R0S3RtTGZOLVJhMm1UZVByYUJ6dlNHMjBoTmpJMFlER3pHR1ctdGVwc3hueU1OOHY3amtZcllCcUROeTltVEl4c1gyZGc2enllZzBjb1gzNEpqMU5UdFd0UXhoVFZSUjY2d0ZjS3RYYzFmMFdSVWNKbzEyZ0RXa0RseTZxOUw0NDBFcno0dUp6LTVSSzBkZ1NHUElhdFpIS0laU01PT0pIam9OZUlZV0FJ0gHAAUFVX3lxTE1fRk5Lamd2cDJWT0FuQ3d5dmhZUnR1LVNTT2ZfbUV2Tlgtb3B1WDdGV0dfNWxBTGlBcFRzaVJWUHVpaWdtaTV0M2Y1OFFoQy00UjNUOUo1WjBGTjU4aVY4SV9JeUloTk9fME5aZS05ajNyeGJ5RTJLLWQ5ay04c0MybnNqc0llRWFzWWFRQ19NZWhfdWRXU1Y3YV9TRVg3LXBQUm5pVl9QN20xWFd5aWVOaVJNWXB6M3RCLWlsMTlibQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «Alopecia» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLVdITEpRaDNMM0R0S3RtTGZOLVJhMm1UZVByYUJ6dlNHMjBoTmpJMFlER3pHR1ctdGVwc3hueU1OOHY3amtZcllCcUROeTltVEl4c1gyZGc2enllZzBjb1gzNEpqMU5UdFd0UXhoVFZSUjY2d0ZjS3RYYzFmMFdSVWNKbzEyZ0RXa0RseTZxOUw0NDBFcno0dUp6LTVSSzBkZ1NHUElhdFpIS0laU01PT0pIam9OZUlZV0FJ0gHAAUFVX3lxTE1fRk5Lamd2cDJWT0FuQ3d5dmhZUnR1LVNTT2ZfbUV2Tlgtb3B1WDdGV0dfNWxBTGlBcFRzaVJWUHVpaWdtaTV0M2Y1OFFoQy00UjNUOUo1WjBGTjU4aVY4SV9JeUloTk9fME5aZS05ajNyeGJ5RTJLLWQ5ay04c0MybnNqc0llRWFzWWFRQ19NZWhfdWRXU1Y3YV9TRVg3LXBQUm5pVl9QN20xWFd5aWVOaVJNWXB6M3RCLWlsMTlibQ?oc=5)
+
+---
+
+### [Cada vez son más los jóvenes que buscan atención médica por la caída del cabello y la calvicie.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTVFOVmw1VEpVRW9STkx5dVd6dEJ6d2dOMXlCUFlpcl9FQUhpemNHaGVjOEZRWGsyR1RkQ2c3YkdpMy1acGNiU01WSEs5ZmFHOEhEWVliQVpUR0R3OWdYWUhZcU1TRjFxbHdRMkdOMjFLQlduQ0J4UlVLc2NWQ19mcDBveXVEUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «Alopecia» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTVFOVmw1VEpVRW9STkx5dVd6dEJ6d2dOMXlCUFlpcl9FQUhpemNHaGVjOEZRWGsyR1RkQ2c3YkdpMy1acGNiU01WSEs5ZmFHOEhEWVliQVpUR0R3OWdYWUhZcU1TRjFxbHdRMkdOMjFLQlduQ0J4UlVLc2NWQ19mcDBveXVEUQ?oc=5)
+
+---
+
+### [¡Adiós a la calvicie! El Chiquis Fernández lanzará shampoo para recuperar el cabello](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVm5OR2RJVnpiNFN5Y1dheDlKMGpXLVBRR1NweG52cG1IZ1M1Q3l5djhUQXFZZll4dTNEbGMwRFlWZWZJN0x6V0lreUltbXNWV1pOVzJLVzFHM2tvUEVJVDB5aUJ1TWk1bDRobkZEQk5ydTUydjFaV3l3ekk4VDlkUEdMNEtNUVRhOUxXeW1oN196aHZGazBaTVV2ZVdpQV9hTFhsZVZpejdURXVUSFY0SFFiQzlwRERPbVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «Alopecia» (L5)</span>
+
+Fuente: [emsavalles.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVm5OR2RJVnpiNFN5Y1dheDlKMGpXLVBRR1NweG52cG1IZ1M1Q3l5djhUQXFZZll4dTNEbGMwRFlWZWZJN0x6V0lreUltbXNWV1pOVzJLVzFHM2tvUEVJVDB5aUJ1TWk1bDRobkZEQk5ydTUydjFaV3l3ekk4VDlkUEdMNEtNUVRhOUxXeW1oN196aHZGazBaTVV2ZVdpQV9hTFhsZVZpejdURXVUSFY0SFFiQzlwRERPbVE?oc=5)
+
+---
+
+### [Rachel Fleit, la directora que ocultó su calvicie de niña y ahora filma a quien se muestra - Martin Cid Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHhJQjhCSk5fSG9TeFVYT2RHbkYwRm5PdGQ2R01PN1JpNERHWWVLREY2aU5CT0JKdlg4WXlsbUFvenMtUG40Qm5Oajh1MWZrMVltM1BGMlBSbnk4emFpWnFoUGd2TmxrWFZCcVhocmJOZ0ltamRyVE01X2lVMXVoSlVUNy0xY0tnR0M3NFhkNjhyV1dESHhDNDJZczlqX3VRSTZWUU93SzU4S29QcTQ5UmFESk1hbm1rWWVsOUpFQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «Alopecia» (L5)</span>
+
+Fuente: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHhJQjhCSk5fSG9TeFVYT2RHbkYwRm5PdGQ2R01PN1JpNERHWWVLREY2aU5CT0JKdlg4WXlsbUFvenMtUG40Qm5Oajh1MWZrMVltM1BGMlBSbnk4emFpWnFoUGd2TmxrWFZCcVhocmJOZ0ltamRyVE01X2lVMXVoSlVUNy0xY0tnR0M3NFhkNjhyV1dESHhDNDJZczlqX3VRSTZWUU93SzU4S29QcTQ5UmFESk1hbm1rWWVsOUpFQQ?oc=5)
+
+---
 
 ### [Ana Molina, dermatóloga: «Es habitual que pacientes con dermatitis tengan alopecia o alguna enfermedad autoinmune del cabello» - Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
 
@@ -51,6 +101,16 @@ Esta página combina las indicaciones predichas por IA para Molsidomina con las 
 <span class="news-basis">Relación: “alopecia” → indicación predicha «Alopecia» (L5)</span>
 
 Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
+
+---
+
+### [NO PUEDE REVELAR SU CALVICIE POR CONTRATO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «Alopecia» (L5)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pemigatinib. 9 indicaciones predichas."
 permalink: /news/pemigatinib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Pemigatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pemigatinib?">
-<strong>Pemigatinib</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Pemigatinib</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Pemigatinib con las 
 <p><a href="{{ '/drugs/pemigatinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [El Campo de Fútbol Municipal Las Veredillas acoge este sábado, 26 de diciembre, un partido a beneficio de los enfermos de Esclerosis Lateral Amiotrófica (ELA) - Ayuntamiento de Torrejon](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbloyWVpBSEtRNHZmZWlGbDNTeXJTUlMzVUJpQjV1d3g4TC10Vjg2YnBDcWNYTXlvYUxaM0I0MVRicEJ5MjNTaksyVFR1RnZpbnE1VHp1VzBtTmlMZ1lrS0lGSnBqSFFzUU81LUE3Y21ocUtNMU15VFlhQlR6aG9LeUJkLTJxcm1KUXNTYmh2Zkw5VHBFdlYyYUp2VGlFazFHSEdmUmtaQmdyVHAydnhqbWpfMEgtVmNnSlZV?oc=5)
 
@@ -90,16 +90,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOLUpvUkpFe
 <span class="news-basis">Relación: “cáncer de mama HER2 positivo” → indicación predicha «Carcinoma de mama HER2 positivo (HER2 positive breast carcinoma)» (L5)</span>
 
 Fuente: [CureCompass](https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXdTZmRQVGZ1NVZfeGFMcExGSlVvVEpQZHVxa0dXZF9WTmQ1WUp3RHk2QmZSQXBjRHdNWmd4VmJyR29qaVhfLWZZUHlDdnFiT0hEak5KMzc0X3pUaUNOZzNINFctNC1YanE4Z2FQWVU2aVJKUTNTOVZBLVpVNXgxWUpqc2t6bkJqYzFqd2lpZERPcmdGSWk0c0RsQVZDTGRLZjRnYVlOQW9SREo0MEhOOXpTcHc4WnZDM1p4UEpjWDZTbnpVR0R3?oc=5)
-
----
-
-### [Amenorrea exige diagnóstico médico: farmacias no pueden orientar el método anticonceptivo - Canal 10](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUhHZHdCSWxXVXpOTC1wa1ZDdDhBMkdKWV81c3lBdDFSYWs1eXlKb1V6WnU3ZzBfWGtRaXdpazR1TVJMN0ExMGRZYUd5RTZKc3hSa0VIeWdoakVfdno1dnBxb2lOTWZOTThLNXBQYnRsOG9Sd2dBQVpmdmFBTEdtX3UtQWZXTHpXRzhfVVY3R0Itc1BRZFBKTW96VmVPUTl5MDdtcFhFdXBXZW95Y1V2VXJyaXd4OUV3R2R1czVUWUF4UQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Amenorrea</span>
-
-<span class="news-basis">Relación: “Amenorrea” → indicación predicha «Amenorrea (amenorrhea (disease))» (L5)</span>
-
-Fuente: [Canal 10](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUhHZHdCSWxXVXpOTC1wa1ZDdDhBMkdKWV81c3lBdDFSYWs1eXlKb1V6WnU3ZzBfWGtRaXdpazR1TVJMN0ExMGRZYUd5RTZKc3hSa0VIeWdoakVfdno1dnBxb2lOTWZOTThLNXBQYnRsOG9Sd2dBQVpmdmFBTEdtX3UtQWZXTHpXRzhfVVY3R0Itc1BRZFBKTW96VmVPUTl5MDdtcFhFdXBXZW95Y1V2VXJyaXd4OUV3R2R1czVUWUF4UQ?oc=5)
 
 ---
 

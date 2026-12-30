@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vinpocetina. 7 indicaciones predichas."
 permalink: /news/vinpocetina/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Vinpocetina
@@ -28,7 +28,7 @@ Esta página combina las indicaciones predichas por IA para Vinpocetina con las 
 <li><strong>Nivel de evidencia</strong>: L5</li>
 <li><strong>Indicaciones predichas (7)</strong>:<ul>
 <li>Enfermedad de la arteria coronaria (coronary artery disease)</li>
-<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 isquemia miocárdica</span></li>
+<li>myocardial ischemia</li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 <li>lissencephaly</li>
 <li>alexia</li>
@@ -40,6 +40,16 @@ Esta página combina las indicaciones predichas por IA para Vinpocetina con las 
 </div>
 
 ## Noticias relacionadas (6)
+
+### [Parada cardiaca sin retorno de la circulación espontánea: ¿es la enfermedad coronaria más compleja?](https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1RKbFFyalRWYzRzOGFSdllBYjVBc25rcEtQR1BNZ3VWdG1Za1pMNl9HUU1FU013VldUeU9FWURUMVQyQS1DQS1CZXJvelJKQTR6V0hHbkpNdnY3MXU4a1dFbXZMWmtRNGxLcDdXbE5ZX0x2Qk5kQno2QXJfekZwSV9OOF9iNXZ1ZUlVdHNnYzgtTXNjQzJvOGN3UllhemFBRThMV3Z6U3k4Zy1BZmc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">enfermedad coronaria</span>
+
+<span class="news-basis">Relación: “enfermedad coronaria” → indicación predicha «Enfermedad de la arteria coronaria (coronary artery disease)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1RKbFFyalRWYzRzOGFSdllBYjVBc25rcEtQR1BNZ3VWdG1Za1pMNl9HUU1FU013VldUeU9FWURUMVQyQS1DQS1CZXJvelJKQTR6V0hHbkpNdnY3MXU4a1dFbXZMWmtRNGxLcDdXbE5ZX0x2Qk5kQno2QXJfekZwSV9OOF9iNXZ1ZUlVdHNnYzgtTXNjQzJvOGN3UllhemFBRThMV3Z6U3k4Zy1BZmc?oc=5) · [Univadis](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRzhIbkp4X1dqdmNOenhvNDc5V2p6NGlTMk01MExpOTl1Z1JsTEh3Tzc3ZVlUQnppT1c5eER1dnMzVjhTOTNXX0RoWDlNSC1fLWR6M3ZoQXBSY0MzUUc0UWxJMGR1clZzX0RUbkNTdHFVZFhmRGcycXB2enlMR183WENSNWJtVGhFUmlCTnRnbmNQdEs1SFBvQUdPVVlELXJUUUpHMC1pdlh3LUtDUW1ZYnE2SnZSVWo3QVlpQnd3M2t2ZnFYSXY0NDNEcVJ2Z1Bhc2tUNW44ZWxlMWNJT0ZqT3ZkWU11dw?oc=5)
+
+---
 
 ### [Descubren factores que puede alterar la estimación del riesgo de enfermedad coronaria - IM Farmacias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3ZnSEhISWtkQWdjeDZqZWdWYmd0a05VcUlTU3p1NDRXQ3hlQXZUdUswMm91aWhmVG91eEVzaEtMZ29Ja1o3RWpPdmMtaFR2a08tMGo2d0pqYmFDR2lNb3Y4ZHgtMUZpY3dWODFPT0M1VGdnNDBfeWpKX2hKZjRrcnNfQjhPU2JOQkFKY296cXIydGF0ZjBuOGxRUU5YTnFnR3MxNVo5TTRWeGZXY0JzQng5LUbSAa8BQVVfeXFMUEVUS0RoMHlycVhZZUtlYU9oZUVWM21FbmtUOTNKY2ZHUFBZWHhQZHF5dlppdmlJbm5mdElPc09vNU1NQ0lpR3hJTjR5T1dHaGhtTmxBMnoxVjhLSk1zdzRZS3pXcnhnU0Q2OE1EbTN5WTRrdDk4LWQ0VzhESXB3SDJ4SlFmc1VOcU1KSXd1QlVuUlZWNUtRenN4X0d6TVptbk5Yb3RWYU9lOUhzVzhEdw?oc=5)
 
@@ -88,16 +98,6 @@ Fuente: [LV16.com.ar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWktxV
 <span class="news-basis">Relación: “Enfermedad de las arterias coronarias” → indicación predicha «Enfermedad de la arteria coronaria (coronary artery disease)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmVyem5EMXZ5Z1BLbXFxZnlSNnpKeWNKZlpPRGxhUzNwZ2RZYUhkY3JiQ0VHQ05iSnhGQ2pSLWlSTm0xblNzUFFpeElXQUZ2S3N4M21qUktIMndBX2prSEhKV19XaEEyUnROeElKb3l4WjlDOFFQZnR2ZE1FUXJJdHBCQlpteDltNTQ2QVp6WnE2Q1BaUlBvYTUxa1doTXdqOUE?oc=5)
-
----
-
-### [Dos paros cardíacos debidos a fibrilación ventricular, con riesgo tardío de isquemia miocárdica extensa.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPakFKdFRfTnY3UWtrTExDMHhjeHU2N0s1X3hHY2lfZlpCMmd2aEwwNzU2STNUbWVPVjg2ak1kc3c1T0dZR2kxR2QydHhWZFFHNW5haDY2ZS05RjdPNGtvanFNTC1BbnJFeVlTYTJHc2hvQ1BQTXAydHMyRm9ROXZmUEROVWJhenFCTlQ0VWZMeDNIWTRuYkE1RVVaUG9NVVZELUE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">isquemia miocárdica</span> <span class="news-indication-tag">isquemia</span>
-
-<span class="news-basis">Relación: “isquemia miocárdica” → indicación predicha «myocardial ischemia» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPakFKdFRfTnY3UWtrTExDMHhjeHU2N0s1X3hHY2lfZlpCMmd2aEwwNzU2STNUbWVPVjg2ak1kc3c1T0dZR2kxR2QydHhWZFFHNW5haDY2ZS05RjdPNGtvanFNTC1BbnJFeVlTYTJHc2hvQ1BQTXAydHMyRm9ROXZmUEROVWJhenFCTlQ0VWZMeDNIWTRuYkE1RVVaUG9NVVZELUE?oc=5)
 
 ---
 

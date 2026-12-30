@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dienogest. 10 indicaciones predichas."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Dienogest
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dienogest?">
-<strong>Dienogest</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Dienogest</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Dienogest con las ú
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [Preeclampsia, menopausia precoz o disfunción eréctil: las señales que pueden alertar de un riesgo cardiovascular](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5)
 
@@ -91,16 +91,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR3lQNGxVO
 <span class="news-basis">Relación: “menopausia precoz” → indicación predicha «primary ovarian failure» (L5)</span>
 
 Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVVRrcWxXWFZCM3pNSmpfT0cwX0JSbHFRMmt4Qm1ORS1uWnR6ODdUYjNTRnRuN0JOODhyYjVaLV9JVGJBTTJTVTVJMlp6V1llYXpER2NJazhRcXVSVW5wYlpTTWpfWmRFN2hwTTBiV2pQQk04RWxtVkgtdGxzLTFVbDBRT3pVZkJGMGlqLS01bmdybG00MTZuNFc5U3lJTm1NU3hHZFNWdW1sZml4RE5MT0c0bUxVc29GbDdldGM0ZDFCTHBHdzhPcGN5bUF4cHdsenJN?oc=5)
-
----
-
-### [Amenorrea exige diagnóstico médico: farmacias no pueden orientar el método anticonceptivo - Canal 10](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUhHZHdCSWxXVXpOTC1wa1ZDdDhBMkdKWV81c3lBdDFSYWs1eXlKb1V6WnU3ZzBfWGtRaXdpazR1TVJMN0ExMGRZYUd5RTZKc3hSa0VIeWdoakVfdno1dnBxb2lOTWZOTThLNXBQYnRsOG9Sd2dBQVpmdmFBTEdtX3UtQWZXTHpXRzhfVVY3R0Itc1BRZFBKTW96VmVPUTl5MDdtcFhFdXBXZW95Y1V2VXJyaXd4OUV3R2R1czVUWUF4UQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Amenorrea</span>
-
-<span class="news-basis">Relación: “Amenorrea” → indicación predicha «Amenorrea (amenorrhea (disease))» (L5)</span>
-
-Fuente: [Canal 10](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUhHZHdCSWxXVXpOTC1wa1ZDdDhBMkdKWV81c3lBdDFSYWs1eXlKb1V6WnU3ZzBfWGtRaXdpazR1TVJMN0ExMGRZYUd5RTZKc3hSa0VIeWdoakVfdno1dnBxb2lOTWZOTThLNXBQYnRsOG9Sd2dBQVpmdmFBTEdtX3UtQWZXTHpXRzhfVVY3R0Itc1BRZFBKTW96VmVPUTl5MDdtcFhFdXBXZW95Y1V2VXJyaXd4OUV3R2R1czVUWUF4UQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbenoxolone. 7 indicaciones predichas."
 permalink: /news/carbenoxolone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Carbenoxolone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carbenoxolone?">
-<strong>Carbenoxolone</strong> tiene actualmente <strong>4 noticias</strong> y 7 indicaciones predichas.
+<strong>Carbenoxolone</strong> tiene actualmente <strong>6 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Esta página combina las indicaciones predichas por IA para Carbenoxolone con la
 <p><a href="{{ '/drugs/carbenoxolone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [Itrio-90 y colangiocarcinoma: identifican factores asociados a una mayor supervivencia - Sur Noticias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ01BdzdWUzlUcHRRWXF1Y0IyVUplZTAxRlQ5S0M5NzQxNXhiSDRONFJkbXJQNFlRbEFwQjhJazV3c0RDRXZBbHNHcjd3SkJwZ2JJR25zZWozZzBueDhzUlVha1ljNGhDVHFWMHI3Ny02aXJfOE9DNElnb0dzbHBGSHE3VkE4RUU0N3NnSDlsbDFCSllLb3NRSkdzcXNfTWt4Y0lZZWtqN3FFWUtKTjM2eTRfSl9Xejhk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">colangiocarcinoma</span>
+
+<span class="news-basis">Relación: “colangiocarcinoma” → indicación predicha «bile duct neoplasm» (L5)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ01BdzdWUzlUcHRRWXF1Y0IyVUplZTAxRlQ5S0M5NzQxNXhiSDRONFJkbXJQNFlRbEFwQjhJazV3c0RDRXZBbHNHcjd3SkJwZ2JJR25zZWozZzBueDhzUlVha1ljNGhDVHFWMHI3Ny02aXJfOE9DNElnb0dzbHBGSHE3VkE4RUU0N3NnSDlsbDFCSllLb3NRSkdzcXNfTWt4Y0lZZWtqN3FFWUtKTjM2eTRfSl9Xejhk?oc=5)
+
+---
+
+### [PLOD2: identifican una proteína asociada a un peor pronóstico del colangiocarcinoma - Sur Noticias](https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2RTbm9Hb05WdFpwV0JadTBGd2JkYy00T2JfYjFzWmNHTHU5ZTVUYkZJLThsa2JpOUlfZkVPUlZ5TUk2a0lsb01iRWhHNHVBSWdvVEtvcnYwNkxFSnNUUjB1RUlmeUdRRGZNSlNWSWs4Z2N2Tmc2RnU1cEUyampJZTBLTHF0eWpOaTdRcU5tQjNQcVloQmJMNHRrbEt6amhCbFE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">colangiocarcinoma</span>
+
+<span class="news-basis">Relación: “colangiocarcinoma” → indicación predicha «bile duct neoplasm» (L5)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2RTbm9Hb05WdFpwV0JadTBGd2JkYy00T2JfYjFzWmNHTHU5ZTVUYkZJLThsa2JpOUlfZkVPUlZ5TUk2a0lsb01iRWhHNHVBSWdvVEtvcnYwNkxFSnNUUjB1RUlmeUdRRGZNSlNWSWs4Z2N2Tmc2RnU1cEUyampJZTBLTHF0eWpOaTdRcU5tQjNQcVloQmJMNHRrbEt6amhCbFE?oc=5)
+
+---
 
 ### [Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
 

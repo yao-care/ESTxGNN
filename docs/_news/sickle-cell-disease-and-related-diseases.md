@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre anemia falciforme (sickle cell disease and related diseases)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre anemia falciforme (sickle cell disease and related diseases). 14 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre anemia falciforme (sickle cell disease and related diseases). 13 noticias, 1 medicamentos relacionados."
 permalink: /news/sickle-cell-disease-and-related-diseases/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre anemia falciforme (sickle cell disease and related diseases)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre anemia falciforme (sickle cell disease and related diseases)?">
-<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
+<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «anemia falciforme» y
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (13)
 
 ### [Un ensayo clínico con 385 pacientes de 17 países abre una nueva vía para tratar la anemia falciforme y reducir sus crisis de dolor - El Confidencial](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHMxX3lpa3hJUTBvWjAxZGpDNTAxMHdVenRfVktwd3FFTGxPaGtNaVNyY3pGall2VHBlZC1nZWpRQTFLZXh4QVpldDFGWF8xWUNkY0w2N0hGZTNQZ3JEZGx3M2V2VG5ZUk41cGZEeGVvLXBLMEtDWS01YzBsWWI0MkpINDJsSllRTjBWZnBnNkc2UU9Z?oc=5)
 
@@ -133,14 +133,6 @@ Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFE5b
 2026-12-02
 
 Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV3lycWRLaHV6eFFJU2NMQUdfV3Jkb25tb1dKb3RWbGREbWk4OFF5NmFYN2dnaEhydzlEa2RieGtYM3NXYXpvVktXa2NPXy1PQXJDQ0pmeUVvMGJjc1k2S0F0N1dRY0RYeWhvVFZSbWphRWhRT0lRYkdQVjVuLXRRbzduS2dpQk1GY1JxdmtibVc3SEE4ZUh5MXl4TWcwV3I5R1NjNkdURm1LNGJSMGt1OFdHckJaY1ZXczJvNGxmeURDR0NzWXZiVWVRUTlMVndyRndWNmFKelQxaFdiNjhIdkJtdGtyOGdHd2xyTzA0WklzaEZH?oc=5)
-
----
-
-### [Resumen semanal: Posible solicitud para el tratamiento de la anemia falciforme y avances según lo previsto para la presentación de risto-cel](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Uc1BaTDlYYkJBYk10VzJUQlN6eXFjbmJfY3htN3JZSlRBRlNSSXhBYVNsM2xjM0F4M0dQeXJOYUdHYW5MMXdtVWlqN2xKclFsVGtUQzRQZTRVVXRTWGkya0Fzd1hRTnJtQmNYaWpn?oc=5)
-
-2026-11-30
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Uc1BaTDlYYkJBYk10VzJUQlN6eXFjbmJfY3htN3JZSlRBRlNSSXhBYVNsM2xjM0F4M0dQeXJOYUdHYW5MMXdtVWlqN2xKclFsVGtUQzRQZTRVVXRTWGkya0Fzd1hRTnJtQmNYaWpn?oc=5)
 
 ---
 
