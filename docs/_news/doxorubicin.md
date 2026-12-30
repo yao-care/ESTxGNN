@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Doxorubicin. 8 indicaciones predichas."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Doxorubicin
@@ -59,6 +59,16 @@ Fuente: [Revista Mercado](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
 
 Fuente: [Serperuano](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
+
+---
+
+### [La vitamina D podría reducir en un 13% las muertes por cáncer, pero solo en ciertos grupos de individuos - Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxP
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUW1ObGt5bjE3YV8tLU1fVW9GYVNxTlJNTXB4TWJVaHN6cE1Ga0p4alZwLVYweVlDU0FZN3FaMlQ1bmhScWxlT3dLaUFNX1pvcXlKSVZ0S1E4MDNUOHluUTlKOXhzaWJtLXloRlhNWG9wQnpTRU9JRktBUkNaM1A3QnpXSi1hQzZmRE1WMFhhUVBjUWVrOEVvRV9RcDNWSDRTTG9qWWFUSHM5Q2xUVlRTV0tLVlZkejF0ZTBXZ3BrbUdkLXpFNmIxdGI3X2ZOeFpJaWpLSmlWVG9zOFNickl3eThzYzdVelI2V1N6U9IBhwJBVV95cUxOVGFCRnB3SWRMOXdUN3l0YlZtOUc1LXYycmtTOWFJcFlmUHBLNlBWeUl3c0JidUVTTFUxakRlVnF0OU5BeTJwZ29jYWtUYnM0RElzcVI2VHQ4Ulg0M2RoaVpIZFJGeEVoanpfdDByOU9EMkpmU2tIbzV6UmJFVHpSTWRFaUxFX1UybS1XYWRPc1dQSG5HSnUwS19uU0ZXUFpXNklpcTlrTl9uWDJzRXZEN1hRRFI3ZmJYREctSVFvSTJNbGxqLXpYbG9YZk1ZbkF1azE1VV94NHAxbjZoMjBTelA1VnFRS1pIX3pkWFZWaURGTDU1b3c5dVJYS0xOUTlOUndla21Bcw?oc=5)
-
----
-
-### [En 2025, le diagnosticaron cáncer a un padre galés: cruzó solo el Atlántico y pasa la Navidad en casa - Radio Mitre](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaTVKOC1vU1NMMklZSWpMRExYRmhLS2pCazBjOWxXSF9VMlVUaXdqR1dVS09pUnViZks4NVk5dVJHUWhWUWRUdS1wd0EyR29LOXppdUxvQTlZX3ZsbjJsNmhpdXJiZ1JqZmw1dXlBZmh5V1hWbXNKV3VFeTFCRFZMRHVBT04yZXlELUNWeE56TWhVUjExdngzQkl2M2Z4WU9fb1FuUVBPdkcwQzE1Z3JYRFRGRTNGUW9lUWctdnZKOWdKQ0hPS0NhbUxqY1BrM3ZuYnJCQlRaaw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaTVKOC1vU1NMMklZSWpMRExYRmhLS2pCazBjOWxXSF9VMlVUaXdqR1dVS09pUnViZks4NVk5dVJHUWhWUWRUdS1wd0EyR29LOXppdUxvQTlZX3ZsbjJsNmhpdXJiZ1JqZmw1dXlBZmh5V1hWbXNKV3VFeTFCRFZMRHVBT04yZXlELUNWeE56TWhVUjExdngzQkl2M2Z4WU9fb1FuUVBPdkcwQzE1Z3JYRFRGRTNGUW9lUWctdnZKOWdKQ0hPS0NhbUxqY1BrM3ZuYnJCQlRaaw?oc=5)
 
 ---
 

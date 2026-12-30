@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rasagilina. 6 indicaciones predichas."
 permalink: /news/rasagilina/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Rasagilina
@@ -39,6 +39,16 @@ Esta página combina las indicaciones predichas por IA para Rasagilina con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Plan de Choque en Salud registra avance del 93,11 % en entrega de medicamentos y procedimientos - Caracol Radio](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWVrSHdEcG4xRzFRblQ2Ui1RNWxzelp3aDhvZ0RCcUpKS290M0wxYUY4N3BpTkhyaktxNGF1OTJuSTJHamRuaHN3TE1wcmZoSzdtZFhOLVhxMkRmSUZrdFVibWtxSjkyQVY2ZkVKYTM0am5OS2pNUWg4WHdLV0NYRTRBaF9BSzRtTm9iM3dreURxelRFaTU2N0RsYVdqZ1NMeXlRV0Y4OUdKd1dkazhqdXB2NnktSGtEVXhEaDBjSmlOOEZfNXfSAdoBQVVfeXFMTjQ0aDBxQ3RES0xFd25vSnBmdkVBeTNCaW1qN1VJSGVHQWZPRU9XZmJCRkhvU0RpUk1aMVNRU0NTWElRejNqeG1tY1g3UGhnQUJwR3hfVnFoUkM5LUtyQU9wYXdvZjB2YWJPa1Jqci0zN2VPN1I3eHVROVYxMEhyVnloMHpWMEdwd3VBUHJVb29VXzRIdXNUalRIaDROcjlLejVDdWJ2OGRITXZaNE9JQWx5SUxxOERxRjVkRi1vTVZWNmZNTUN1NDRUZXJtdTl6d19IV1FKTFJoamc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Caracol Radio](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWVrSHdEcG4xRzFRblQ2Ui1RNWxzelp3aDhvZ0RCcUpKS290M0wxYUY4N3BpTkhyaktxNGF1OTJuSTJHamRuaHN3TE1wcmZoSzdtZFhOLVhxMkRmSUZrdFVibWtxSjkyQVY2ZkVKYTM0am5OS2pNUWg4WHdLV0NYRTRBaF9BSzRtTm9iM3dreURxelRFaTU2N0RsYVdqZ1NMeXlRV0Y4OUdKd1dkazhqdXB2NnktSGtEVXhEaDBjSmlOOEZfNXfSAdoBQVVfeXFMTjQ0aDBxQ3RES0xFd25vSnBmdkVBeTNCaW1qN1VJSGVHQWZPRU9XZmJCRkhvU0RpUk1aMVNRU0NTWElRejNqeG1tY1g3UGhnQUJwR3hfVnFoUkM5LUtyQU9wYXdvZjB2YWJPa1Jqci0zN2VPN1I3eHVROVYxMEhyVnloMHpWMEdwd3VBUHJVb29VXzRIdXNUalRIaDROcjlLejVDdWJ2OGRITXZaNE9JQWx5SUxxOERxRjVkRi1vTVZWNmZNTUN1NDRUZXJtdTl6d19IV1FKTFJoamc?oc=5)
+
+---
 
 ### [Aldeatejada tendrá obras en su carretera dentro del plan de siete millones de euros de la Junta - Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmJNYVpfZVVDdFdlVk80dG9ja1ROdm1ZaWhjb2E5YWszWjBnLWZ5Q05FaWhlSlJvWUNwaXdFUzFZRW83Y0NaYWFKaVp2LTlLZk50WjRyaWhHY0JqLXJGUmFVNTBHZjBJbkVPTXMxc2ZvM0UyZFg5NjFUQl90eWpjZ1kyeGpmd1ZmRlhqVmZTeHlfN0lPdkNMOTRBYms2QS1Fak5vSVNIek9UVnhhQ2JuRzhPd1FOXzBYcXd2bVZwM3FyRGlHakw3Wmx0aHhkT2h5RHotdGEzMzZQVG93?oc=5)
 
@@ -527,16 +537,6 @@ Fuente: [Surco CLM](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUEF6ZVp
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Torrijos Today](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWGZkX19GamJEMGw3SjFoTEZWcWNZMFp1WG16S3FVeUVrMEsxYW4xYWV1Q2tmY2t1QzQ5b2RjMC1WUWFZSWZFbnBWeFhDNkZNV3BRblVJX05Mbk9hUnBJRlRGSVBDYV9kT3NndEJ1dUJFNEhNQlI4WEpoQTFVd3A3LUxwRDdNQkYwdFdacjVISk9ZWWVjRkREZUdWeWVTR0kxOWJHeS1lN1plNFhtX05DOWFjTnZtQm8yM0dtRnAzV1hwNlBsN1ZuY0g5QXNvNDBLQWVuTWZ1Ui1IVHQzaHc?oc=5)
-
----
-
-### [Castilla-La Mancha sitúa la prevención y los hábitos saludables en el centro de su nuevo Plan de Salud 2030](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [ABC](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
 
 ---
 

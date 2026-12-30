@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre dolor de cabeza (headache disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre dolor de cabeza (headache disorder). 25 noticias, 24 medicamentos relacionados."
+description: "Noticias de salud sobre dolor de cabeza (headache disorder). 27 noticias, 24 medicamentos relacionados."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre dolor de cabeza (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre dolor de cabeza (headache disorder)?">
-<strong>dolor de cabeza (headache disorder)</strong> tiene actualmente <strong>25 noticias</strong> y 24 medicamentos relacionados.
+<strong>dolor de cabeza (headache disorder)</strong> tiene actualmente <strong>27 noticias</strong> y 24 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,23 @@ Esta página reúne las últimas noticias de salud sobre «dolor de cabeza» y e
 </ul>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (27)
+
+### [​¡Dolor de cabeza en Coapa! El problema que frena la salida de Rodrigo Dourado del América](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SLXR6YkdPVWxTNDVJaUZqVVFaNm53elVMeFhKVmtpN1lreDJGbnFoSGppYWhwb01BY3Z0UXJiYUJtbkNSY0V4OFZoU2FIWEVTMjRGSVNrS0c4MWJBNWwtNUc5bDEwMlY0cUsxVHcyN3RSakY0WXR0S2hLQzNNYmtFRzJpZWVQd2tyWkE3RHJZZFFuSEtzS1VzcDdtMDZ3OE5mX9IBpAFBVV95cUxOQlMxaFNHQWotYkI1VHBTdXh4V0c1YUpLaFYxQ01qUDkzVkNPc25YdC1acXRmVTdaa3VGVVhaR0h5ZGtmd1lZWC1KSGJPbkJVanQ2WFRIZ25jbk1nNUEyeU9ycjFQQVV3amJTbllid3VMMUQ0OGtGcC1GYUcyTHh2ZzlkV0p6YkJ3UnY2dGZlVkdNWVNoaDB5d0xyUDlKQjVMUzFuRA?oc=5)
+
+2026-12-29
+
+Fuente: [Mediotiempo](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SLXR6YkdPVWxTNDVJaUZqVVFaNm53elVMeFhKVmtpN1lreDJGbnFoSGppYWhwb01BY3Z0UXJiYUJtbkNSY0V4OFZoU2FIWEVTMjRGSVNrS0c4MWJBNWwtNUc5bDEwMlY0cUsxVHcyN3RSakY0WXR0S2hLQzNNYmtFRzJpZWVQd2tyWkE3RHJZZFFuSEtzS1VzcDdtMDZ3OE5mX9IBpAFBVV95cUxOQlMxaFNHQWotYkI1VHBTdXh4V0c1YUpLaFYxQ01qUDkzVkNPc25YdC1acXRmVTdaa3VGVVhaR0h5ZGtmd1lZWC1KSGJPbkJVanQ2WFRIZ25jbk1nNUEyeU9ycjFQQVV3amJTbllid3VMMUQ0OGtGcC1GYUcyTHh2ZzlkV0p6YkJ3UnY2dGZlVkdNWVNoaDB5d0xyUDlKQjVMUzFuRA?oc=5)
+
+---
+
+### [El país de las pickups: cómo China y Tailandia le dan dolor de cabeza a la Argentina - La Nación](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hDRDVNRndITWlsT2ZQSTZhLUVWeTJ1NWFSNEFOLVYyX2xKMTlDUHNTSnRVWHg0Um5TcVpvMGZfSm9FYzV5aXIwRWhycW5lSFFzMy1EM05xOWZ1UTNWb3cyTExQcGdIRWt5TlJSd0ZGTGFaajhuMzFZV3lVNVVJVTFuaFNGUDBaUWdUel9XNF9FdGVsam50SmlVYVhVbEV3eWhHRko1X1F1dkhBY09uUlV3NlBpRGNlejVGcmlrTUtJdVMtckgzNTN3?oc=5)
+
+2026-12-29
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hDRDVNRndITWlsT2ZQSTZhLUVWeTJ1NWFSNEFOLVYyX2xKMTlDUHNTSnRVWHg0Um5TcVpvMGZfSm9FYzV5aXIwRWhycW5lSFFzMy1EM05xOWZ1UTNWb3cyTExQcGdIRWt5TlJSd0ZGTGFaajhuMzFZV3lVNVVJVTFuaFNGUDBaUWdUel9XNF9FdGVsam50SmlVYVhVbEV3eWhHRko1X1F1dkhBY09uUlV3NlBpRGNlejVGcmlrTUtJdVMtckgzNTN3?oc=5)
+
+---
 
 ### [Cuatro pequeños cuidados para disfrutar de la Navidad sin dolor de cabeza - 20 Minutos](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWV6UThmWkZpVGtheVZSanlfOTVCU3ZhS01hRVg0YkJVLVEweFhvbVpFTjFOMTVCOFpmRENuYVAtZzVTaWhVS2lieGk0TlAtMGljbGJhNS1jYXBTZnluVFpPMDI3M2tRaEVBNmFvT2hpYnhJNHhJTnY5QkJzQXlsUG9nUXNMRHFKcXdR?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dorzolamide. 7 indicaciones predichas."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamide?">
-<strong>Dorzolamide</strong> tiene actualmente <strong>35 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamide</strong> tiene actualmente <strong>36 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Dorzolamide con las 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (36)
 
 ### [Se advierte de un mayor riesgo de accidente cerebrovascular, infarto y insuficiencia respiratoria durante los días de frío intenso.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
 
@@ -68,6 +68,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEVtNU
 <span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
 
 Fuente: [Ella e Online](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQ09RRjB2a3Q0Qjg0S0pQREhKaGlOZ3d3LVZndWJmWlJ6dmtxYnAzelREN2VrbjU1d1BvazhiNW5CVFZXbkp5OURlVFJxa2ZPdHM5WTVJc1pXR3Zzc3IwLUJTWXQ3bm9aOHlTT0wxOWNKXy15X3NTdERFa3ZVLVR6VFJFek1vV1daaFRNQ0duS3EyNFZIbXp3b0FoUEh1Z09ibXR4SmJZUVl1UklwQVM1NmRGeGRuSTNEUWdXQzJLdXYyZWpDSkYweG1EYXdNREVNYURSSGZpS240c2pnclpicWZCUzR6a29yWTNoY0JYdHh5cnlfcUZiTnNobmkwOVN3Ym5neWFwS1Z2U3pJR3RHalFWUUtlODljWmcySENnZ2VmVndJcG8tNQ?oc=5)
+
+---
+
+### [Ana Molina, dermatóloga: «Es habitual que pacientes con dermatitis tengan alopecia o alguna enfermedad autoinmune del cabello» - Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
 
 ---
 

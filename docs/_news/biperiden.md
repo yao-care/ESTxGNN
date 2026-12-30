@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperiden. 10 indicaciones predichas."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Biperiden
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Plan de Choque en Salud registra avance del 93,11 % en entrega de medicamentos y procedimientos - Caracol Radio](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWVrSHdEcG4xRzFRblQ2Ui1RNWxzelp3aDhvZ0RCcUpKS290M0wxYUY4N3BpTkhyaktxNGF1OTJuSTJHamRuaHN3TE1wcmZoSzdtZFhOLVhxMkRmSUZrdFVibWtxSjkyQVY2ZkVKYTM0am5OS2pNUWg4WHdLV0NYRTRBaF9BSzRtTm9iM3dreURxelRFaTU2N0RsYVdqZ1NMeXlRV0Y4OUdKd1dkazhqdXB2NnktSGtEVXhEaDBjSmlOOEZfNXfSAdoBQVVfeXFMTjQ0aDBxQ3RES0xFd25vSnBmdkVBeTNCaW1qN1VJSGVHQWZPRU9XZmJCRkhvU0RpUk1aMVNRU0NTWElRejNqeG1tY1g3UGhnQUJwR3hfVnFoUkM5LUtyQU9wYXdvZjB2YWJPa1Jqci0zN2VPN1I3eHVROVYxMEhyVnloMHpWMEdwd3VBUHJVb29VXzRIdXNUalRIaDROcjlLejVDdWJ2OGRITXZaNE9JQWx5SUxxOERxRjVkRi1vTVZWNmZNTUN1NDRUZXJtdTl6d19IV1FKTFJoamc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Caracol Radio](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWVrSHdEcG4xRzFRblQ2Ui1RNWxzelp3aDhvZ0RCcUpKS290M0wxYUY4N3BpTkhyaktxNGF1OTJuSTJHamRuaHN3TE1wcmZoSzdtZFhOLVhxMkRmSUZrdFVibWtxSjkyQVY2ZkVKYTM0am5OS2pNUWg4WHdLV0NYRTRBaF9BSzRtTm9iM3dreURxelRFaTU2N0RsYVdqZ1NMeXlRV0Y4OUdKd1dkazhqdXB2NnktSGtEVXhEaDBjSmlOOEZfNXfSAdoBQVVfeXFMTjQ0aDBxQ3RES0xFd25vSnBmdkVBeTNCaW1qN1VJSGVHQWZPRU9XZmJCRkhvU0RpUk1aMVNRU0NTWElRejNqeG1tY1g3UGhnQUJwR3hfVnFoUkM5LUtyQU9wYXdvZjB2YWJPa1Jqci0zN2VPN1I3eHVROVYxMEhyVnloMHpWMEdwd3VBUHJVb29VXzRIdXNUalRIaDROcjlLejVDdWJ2OGRITXZaNE9JQWx5SUxxOERxRjVkRi1vTVZWNmZNTUN1NDRUZXJtdTl6d19IV1FKTFJoamc?oc=5)
+
+---
 
 ### [Aldeatejada tendrá obras en su carretera dentro del plan de siete millones de euros de la Junta - Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmJNYVpfZVVDdFdlVk80dG9ja1ROdm1ZaWhjb2E5YWszWjBnLWZ5Q05FaWhlSlJvWUNwaXdFUzFZRW83Y0NaYWFKaVp2LTlLZk50WjRyaWhHY0JqLXJGUmFVNTBHZjBJbkVPTXMxc2ZvM0UyZFg5NjFUQl90eWpjZ1kyeGpmd1ZmRlhqVmZTeHlfN0lPdkNMOTRBYms2QS1Fak5vSVNIek9UVnhhQ2JuRzhPd1FOXzBYcXd2bVZwM3FyRGlHakw3Wmx0aHhkT2h5RHotdGEzMzZQVG93?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Destino Panamá](https://news.google.com/rss/articles/CBMirAFBVV95cUxQN
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [CLM24](https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3B2NHlzTzB5OHNnMXk5dE1RMnd2eWRKZzVHS3I1TktBSHUwdUxFNW1xNk56RFBiZ0YyQXIyZ2NBLXVFeE9hVjJBb0VNeUg5eVpyQzdLRFhjd09ydVVxdGl4MTVtbVBLdm85VERmdnRuWndlU3JEbXFwaU1yQUctME94bHRVaGtYaHQxb0tsNkFreEZSckFvS29VZHRZVU00ZVZHLVFCRURWa0M1QW5sSnluYjVJcU5lTGl0TDVRdmxCWHVDdkpR0gHMAUFVX3lxTE11MURRYlEzNDZqOU5DRG5nQ2dpT3dvRkU3SGdpZzVKdmNYcno3UjB6cnNvVFZtME1EQUtoTVZ0M1hvUTZCTkRUUVF6THcwZXIzb0F5czNNZGpIQlZiZWJOMjBlOFpjdmYzNEo2WjFFNTVoSDRQZkRRZ1BqSXRFaThBY2MxdjVtbng5RThHVzJJTmRkS2NiVVQ4S19GU0Vnbk1WOVVPd2FMM2MzSXFTTFpUZEs5UW1QVUZPZ1ZqcEJrNTdLWFZGTlA1X0cxVg?oc=5)
-
----
-
-### [Alcalá la Real aprueba su plan de infancia hasta 2032 - Hora Jaén](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUklfTms4Qzl5WEVYalNoZkhxTWRWa25zODN6UkswWXJNYmRLeXo0b0tWU1VJNmhvMEtXU1BsNlpRMlMtSlYxZW1FdzNfc2NjMklUTkpNU2FKRDV0M0hleDAzLUh3OHUwclNjRnkwN3Z6Zm9TVmREWHVsQm1FOU9ybDFLb21OWlU1SzJ1dGFFMmxHdw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Hora Jaén](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUklfTms4Qzl5WEVYalNoZkhxTWRWa25zODN6UkswWXJNYmRLeXo0b0tWU1VJNmhvMEtXU1BsNlpRMlMtSlYxZW1FdzNfc2NjMklUTkpNU2FKRDV0M0hleDAzLUh3OHUwclNjRnkwN3Z6Zm9TVmREWHVsQm1FOU9ybDFLb21OWlU1SzJ1dGFFMmxHdw?oc=5)
 
 ---
 

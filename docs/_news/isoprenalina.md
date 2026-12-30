@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Isoprenalina. 10 indicaciones predichas."
 permalink: /news/isoprenalina/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Isoprenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Isoprenalina?">
-<strong>Isoprenalina</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
+<strong>Isoprenalina</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Isoprenalina con las
 <p><a href="{{ '/drugs/isoprenalina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (27)
+
+### [​¡Dolor de cabeza en Coapa! El problema que frena la salida de Rodrigo Dourado del América](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SLXR6YkdPVWxTNDVJaUZqVVFaNm53elVMeFhKVmtpN1lreDJGbnFoSGppYWhwb01BY3Z0UXJiYUJtbkNSY0V4OFZoU2FIWEVTMjRGSVNrS0c4MWJBNWwtNUc5bDEwMlY0cUsxVHcyN3RSakY0WXR0S2hLQzNNYmtFRzJpZWVQd2tyWkE3RHJZZFFuSEtzS1VzcDdtMDZ3OE5mX9IBpAFBVV95cUxOQlMxaFNHQWotYkI1VHBTdXh4V0c1YUpLaFYxQ01qUDkzVkNPc25YdC1acXRmVTdaa3VGVVhaR0h5ZGtmd1lZWC1KSGJPbkJVanQ2WFRIZ25jbk1nNUEyeU9ycjFQQVV3amJTbllid3VMMUQ0OGtGcC1GYUcyTHh2ZzlkV0p6YkJ3UnY2dGZlVkdNWVNoaDB5d0xyUDlKQjVMUzFuRA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [Mediotiempo](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SLXR6YkdPVWxTNDVJaUZqVVFaNm53elVMeFhKVmtpN1lreDJGbnFoSGppYWhwb01BY3Z0UXJiYUJtbkNSY0V4OFZoU2FIWEVTMjRGSVNrS0c4MWJBNWwtNUc5bDEwMlY0cUsxVHcyN3RSakY0WXR0S2hLQzNNYmtFRzJpZWVQd2tyWkE3RHJZZFFuSEtzS1VzcDdtMDZ3OE5mX9IBpAFBVV95cUxOQlMxaFNHQWotYkI1VHBTdXh4V0c1YUpLaFYxQ01qUDkzVkNPc25YdC1acXRmVTdaa3VGVVhaR0h5ZGtmd1lZWC1KSGJPbkJVanQ2WFRIZ25jbk1nNUEyeU9ycjFQQVV3amJTbllid3VMMUQ0OGtGcC1GYUcyTHh2ZzlkV0p6YkJ3UnY2dGZlVkdNWVNoaDB5d0xyUDlKQjVMUzFuRA?oc=5)
+
+---
+
+### [El país de las pickups: cómo China y Tailandia le dan dolor de cabeza a la Argentina - La Nación](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hDRDVNRndITWlsT2ZQSTZhLUVWeTJ1NWFSNEFOLVYyX2xKMTlDUHNTSnRVWHg0Um5TcVpvMGZfSm9FYzV5aXIwRWhycW5lSFFzMy1EM05xOWZ1UTNWb3cyTExQcGdIRWt5TlJSd0ZGTGFaajhuMzFZV3lVNVVJVTFuaFNGUDBaUWdUel9XNF9FdGVsam50SmlVYVhVbEV3eWhHRko1X1F1dkhBY09uUlV3NlBpRGNlejVGcmlrTUtJdVMtckgzNTN3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hDRDVNRndITWlsT2ZQSTZhLUVWeTJ1NWFSNEFOLVYyX2xKMTlDUHNTSnRVWHg0Um5TcVpvMGZfSm9FYzV5aXIwRWhycW5lSFFzMy1EM05xOWZ1UTNWb3cyTExQcGdIRWt5TlJSd0ZGTGFaajhuMzFZV3lVNVVJVTFuaFNGUDBaUWdUel9XNF9FdGVsam50SmlVYVhVbEV3eWhHRko1X1F1dkhBY09uUlV3NlBpRGNlejVGcmlrTUtJdVMtckgzNTN3?oc=5)
+
+---
 
 ### [Cuatro pequeños cuidados para disfrutar de la Navidad sin dolor de cabeza - 20 Minutos](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWV6UThmWkZpVGtheVZSanlfOTVCU3ZhS01hRVg0YkJVLVEweFhvbVpFTjFOMTVCOFpmRENuYVAtZzVTaWhVS2lieGk0TlAtMGljbGJhNS1jYXBTZnluVFpPMDI3M2tRaEVBNmFvT2hpYnhJNHhJTnY5QkJzQXlsUG9nUXNMRHFKcXdR?oc=5)
 

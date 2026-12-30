@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Droperidol. 10 indicaciones predichas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Droperidol
@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Droperidol con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [​¡Dolor de cabeza en Coapa! El problema que frena la salida de Rodrigo Dourado del América](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SLXR6YkdPVWxTNDVJaUZqVVFaNm53elVMeFhKVmtpN1lreDJGbnFoSGppYWhwb01BY3Z0UXJiYUJtbkNSY0V4OFZoU2FIWEVTMjRGSVNrS0c4MWJBNWwtNUc5bDEwMlY0cUsxVHcyN3RSakY0WXR0S2hLQzNNYmtFRzJpZWVQd2tyWkE3RHJZZFFuSEtzS1VzcDdtMDZ3OE5mX9IBpAFBVV95cUxOQlMxaFNHQWotYkI1VHBTdXh4V0c1YUpLaFYxQ01qUDkzVkNPc25YdC1acXRmVTdaa3VGVVhaR0h5ZGtmd1lZWC1KSGJPbkJVanQ2WFRIZ25jbk1nNUEyeU9ycjFQQVV3amJTbllid3VMMUQ0OGtGcC1GYUcyTHh2ZzlkV0p6YkJ3UnY2dGZlVkdNWVNoaDB5d0xyUDlKQjVMUzFuRA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Mediotiempo](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SLXR6YkdPVWxTNDVJaUZqVVFaNm53elVMeFhKVmtpN1lreDJGbnFoSGppYWhwb01BY3Z0UXJiYUJtbkNSY0V4OFZoU2FIWEVTMjRGSVNrS0c4MWJBNWwtNUc5bDEwMlY0cUsxVHcyN3RSakY0WXR0S2hLQzNNYmtFRzJpZWVQd2tyWkE3RHJZZFFuSEtzS1VzcDdtMDZ3OE5mX9IBpAFBVV95cUxOQlMxaFNHQWotYkI1VHBTdXh4V0c1YUpLaFYxQ01qUDkzVkNPc25YdC1acXRmVTdaa3VGVVhaR0h5ZGtmd1lZWC1KSGJPbkJVanQ2WFRIZ25jbk1nNUEyeU9ycjFQQVV3amJTbllid3VMMUQ0OGtGcC1GYUcyTHh2ZzlkV0p6YkJ3UnY2dGZlVkdNWVNoaDB5d0xyUDlKQjVMUzFuRA?oc=5)
+
+---
+
+### [El país de las pickups: cómo China y Tailandia le dan dolor de cabeza a la Argentina - La Nación](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hDRDVNRndITWlsT2ZQSTZhLUVWeTJ1NWFSNEFOLVYyX2xKMTlDUHNTSnRVWHg0Um5TcVpvMGZfSm9FYzV5aXIwRWhycW5lSFFzMy1EM05xOWZ1UTNWb3cyTExQcGdIRWt5TlJSd0ZGTGFaajhuMzFZV3lVNVVJVTFuaFNGUDBaUWdUel9XNF9FdGVsam50SmlVYVhVbEV3eWhHRko1X1F1dkhBY09uUlV3NlBpRGNlejVGcmlrTUtJdVMtckgzNTN3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hDRDVNRndITWlsT2ZQSTZhLUVWeTJ1NWFSNEFOLVYyX2xKMTlDUHNTSnRVWHg0Um5TcVpvMGZfSm9FYzV5aXIwRWhycW5lSFFzMy1EM05xOWZ1UTNWb3cyTExQcGdIRWt5TlJSd0ZGTGFaajhuMzFZV3lVNVVJVTFuaFNGUDBaUWdUel9XNF9FdGVsam50SmlVYVhVbEV3eWhHRko1X1F1dkhBY09uUlV3NlBpRGNlejVGcmlrTUtJdVMtckgzNTN3?oc=5)
+
+---
 
 ### [Ordenan a colegio privado renovar la matrícula de un estudiante con TDAH - La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
 
@@ -521,26 +541,6 @@ Fuente: [Official Press](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRz
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Radio Comarca de Barros](https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1BiV1BaY1k1Q0dFQWllZUVUaFRPNW5qZEJ5alRmVlhhaFVmMVQxQ3A1ZjBYcnJIbllkLW9yemtPUXdjUUtuOHJYQTZ4UEtPamJGNTM5WmlrMWlURmRNUU1kMU0xVTdqeVBTYkF4NDJoSzB3WDJhX29LOTZBc1J2OTJNSjlTOU1pMW8wdkdTWGJRWlRPcGhHLXB4MGx1cWxMbWI2T1dWVVlwS3hiRDdpOA?oc=5)
-
----
-
-### [MEDICE lanza en España hiToco®, un dispositivo médico digital para el entrenamiento parental en TDAH - Revista Pharma Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNREY3bGY5cGlTOFN3U0tONlBGQlMzXzFqdXlPSTlBU1E1a2lJOXIteUFCakctb0FSN2FvSjgwRG5jRDBVSUZHei1WSHRGUjItMTU0aTBXOHgyOVhqWDdIQ1NzbUg4TXFCOUI5eUpzNTRfTHdJMVZfRmhXOFZRUm9jaWFzcEkwS1VUX2xWYlh3cEdrdVBINEhKaXRUUEJvR29pNmU1RzlTLVVTcWxESW10eGRWRnd3YmZjX1M1clRwNGlvd2RwUGtGaQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNREY3bGY5cGlTOFN3U0tONlBGQlMzXzFqdXlPSTlBU1E1a2lJOXIteUFCakctb0FSN2FvSjgwRG5jRDBVSUZHei1WSHRGUjItMTU0aTBXOHgyOVhqWDdIQ1NzbUg4TXFCOUI5eUpzNTRfTHdJMVZfRmhXOFZRUm9jaWFzcEkwS1VUX2xWYlh3cEdrdVBINEhKaXRUUEJvR29pNmU1RzlTLVVTcWxESW10eGRWRnd3YmZjX1M1clRwNGlvd2RwUGtGaQ?oc=5)
-
----
-
-### [Mujeres con TDAH y diciembre - El Reportero de Iquique](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtVFZwSVdaTnhIYTZveFMtSmdHTTN0Z1poY2diTmFCdUFPQ1ltZDFiLThVajBHaFpWbklHelVEZ095WHFSRkVMWDF0MXZYa19qRVVTLVpzYnRnU2wza0FNOFpNQTFoWWk2YUhnclNtSQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [El Reportero de Iquique](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtVFZwSVdaTnhIYTZveFMtSmdHTTN0Z1poY2diTmFCdUFPQ1ltZDFiLThVajBHaFpWbklHelVEZ095WHFSRkVMWDF0MXZYa19qRVVTLVpzYnRnU2wza0FNOFpNQTFoWWk2YUhnclNtSQ?oc=5)
 
 ---
 

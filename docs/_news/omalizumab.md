@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Omalizumab. 9 indicaciones predichas."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omalizumab?">
-<strong>Omalizumab</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Omalizumab</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Omalizumab con las �
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Ana Molina, dermatóloga: «Es habitual que pacientes con dermatitis tengan alopecia o alguna enfermedad autoinmune del cabello» - Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Relación: “dermatitis” → indicación predicha «dermatitis» (L5)</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
+
+---
 
 ### [Gripe, bronquitis y bronquiolitis cogen fuerza y golpean ya a los hospitales en puertas de Navidad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZTYWxPbHdBTFpEUXFfSlRsODdIbU1LcU1KUUFjd0xHc1NDcUhFMXUwakZqOVdfZ05HWW5DTmZpMEJZSWN1d1NjRVd5OTB5c1REdmtlMHozbThuUlB1dkVWdjJJSDFnWmhiN1dUT3VVTVNXQjBGVHJsNVZ5SW1ETkNzV2UwbDZMMm5qUEhqd0Y2T2Jfamd3OTBTc1NUQUg4V0NBYWlmTjJ3cGlmeHRSMVpMeGcxTzY1ZmMzUk1mSncwejR4cmI3YmptV2tPcnlUUjkyVHR6QlpMNEc4eGJ0ZDJzWWF2Ujh4V05LSkplVVZRRVBLQWY3MdIB_gFBVV95cUxPOVhSaUhxdDdKZ1psdkVmN3JCRjlxaW16YXJCd3pVYUJXM3NZUXp4aHMyUzBsQ0gtMWFjQ0Z6dnRKU2RjNVdWRDl4cWZMVTlsV3VIVTF0SXI4eVlwLVpkM1Z6VmtLbUlNZ1BSQzBucU5OX2lFTVg1eXZwYXRNQ1VVcWc5b3pOQzVuMWF3MExCNWpjcEhtMnU3T0xkcGhFQWdXdzZlWlBxTXAzN0JnQnQtT09NYVV4WVg2eHdBRWNBV3MyR1RVTUlwWmtDQXFZdWJKMkZLZ3pZbmhzV0NaM0JqQkpMNjZ6M1Vyby1vREdsUTZDYTVXSFFKaHlqYmpsZw?oc=5)
 

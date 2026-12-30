@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Indacaterol. 10 indicaciones predichas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Indacaterol?">
-<strong>Indacaterol</strong> tiene actualmente <strong>33 noticias</strong> y 10 indicaciones predichas.
+<strong>Indacaterol</strong> tiene actualmente <strong>35 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (35)
+
+### [​¡Dolor de cabeza en Coapa! El problema que frena la salida de Rodrigo Dourado del América](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SLXR6YkdPVWxTNDVJaUZqVVFaNm53elVMeFhKVmtpN1lreDJGbnFoSGppYWhwb01BY3Z0UXJiYUJtbkNSY0V4OFZoU2FIWEVTMjRGSVNrS0c4MWJBNWwtNUc5bDEwMlY0cUsxVHcyN3RSakY0WXR0S2hLQzNNYmtFRzJpZWVQd2tyWkE3RHJZZFFuSEtzS1VzcDdtMDZ3OE5mX9IBpAFBVV95cUxOQlMxaFNHQWotYkI1VHBTdXh4V0c1YUpLaFYxQ01qUDkzVkNPc25YdC1acXRmVTdaa3VGVVhaR0h5ZGtmd1lZWC1KSGJPbkJVanQ2WFRIZ25jbk1nNUEyeU9ycjFQQVV3amJTbllid3VMMUQ0OGtGcC1GYUcyTHh2ZzlkV0p6YkJ3UnY2dGZlVkdNWVNoaDB5d0xyUDlKQjVMUzFuRA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Mediotiempo](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SLXR6YkdPVWxTNDVJaUZqVVFaNm53elVMeFhKVmtpN1lreDJGbnFoSGppYWhwb01BY3Z0UXJiYUJtbkNSY0V4OFZoU2FIWEVTMjRGSVNrS0c4MWJBNWwtNUc5bDEwMlY0cUsxVHcyN3RSakY0WXR0S2hLQzNNYmtFRzJpZWVQd2tyWkE3RHJZZFFuSEtzS1VzcDdtMDZ3OE5mX9IBpAFBVV95cUxOQlMxaFNHQWotYkI1VHBTdXh4V0c1YUpLaFYxQ01qUDkzVkNPc25YdC1acXRmVTdaa3VGVVhaR0h5ZGtmd1lZWC1KSGJPbkJVanQ2WFRIZ25jbk1nNUEyeU9ycjFQQVV3amJTbllid3VMMUQ0OGtGcC1GYUcyTHh2ZzlkV0p6YkJ3UnY2dGZlVkdNWVNoaDB5d0xyUDlKQjVMUzFuRA?oc=5)
+
+---
+
+### [El país de las pickups: cómo China y Tailandia le dan dolor de cabeza a la Argentina - La Nación](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hDRDVNRndITWlsT2ZQSTZhLUVWeTJ1NWFSNEFOLVYyX2xKMTlDUHNTSnRVWHg0Um5TcVpvMGZfSm9FYzV5aXIwRWhycW5lSFFzMy1EM05xOWZ1UTNWb3cyTExQcGdIRWt5TlJSd0ZGTGFaajhuMzFZV3lVNVVJVTFuaFNGUDBaUWdUel9XNF9FdGVsam50SmlVYVhVbEV3eWhHRko1X1F1dkhBY09uUlV3NlBpRGNlejVGcmlrTUtJdVMtckgzNTN3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hDRDVNRndITWlsT2ZQSTZhLUVWeTJ1NWFSNEFOLVYyX2xKMTlDUHNTSnRVWHg0Um5TcVpvMGZfSm9FYzV5aXIwRWhycW5lSFFzMy1EM05xOWZ1UTNWb3cyTExQcGdIRWt5TlJSd0ZGTGFaajhuMzFZV3lVNVVJVTFuaFNGUDBaUWdUel9XNF9FdGVsam50SmlVYVhVbEV3eWhHRko1X1F1dkhBY09uUlV3NlBpRGNlejVGcmlrTUtJdVMtckgzNTN3?oc=5)
+
+---
 
 ### [Del picor a la anafilaxia: los síntomas de la alergia al marisco que hay que conocer](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFVnN3BTTVBOa20yMjJuS3JDVy1rSEtzSm9tbnkyMEMzbHZpX1ZidVV6MVJXd1lpSm1DNDFieHAxWnJKVXlkdE5QT294ZWhSanVtdGVBbXowUnBYRERQYzNDMV8wSW1JMGFBT1JjaWlQRDdnMW1yTUw2MUxoUFljN1hJUENkMm5pOTJFTWtacFo3d194ZVZxOElDTmF5Uzh1Y0otS2dBNEphY1BaSU5PYzhQSG8wVWZQRGfSAb8BQVVfeXFMTVdZTi0yMFZnT2gta1BPdFowODRJTUtYd0RqWVM4Z1hrNC1nVHVjdGVnVDJLOXlsTHFtdGVnX2M5dzFEaERldFpoSmJaWVlkT3lNWnZaeEVaNUkyakRSbm5IVms0ZDgwYjZucnNHMWVIbkdPV3Y0UjI3dDhyWkluRGI4VVNlTDVCVjhHSlpiajNFYXZaWnllaGJ5ajl1MEVoZHB4N2FKbFRLM01uX1NYbTVLQWRlOXpsckwxeE01R2M?oc=5)
 

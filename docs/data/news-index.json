@@ -1,7 +1,1331 @@
 {
-  "generated": "2026-12-29T20:58:12.028476+00:00",
-  "count": 1769,
+  "generated": "2026-12-30T02:01:07.486739+00:00",
+  "count": 1785,
   "news": [
+    {
+      "id": "1a4fbb07790f",
+      "title": "Abogados piden liberar a hondureño baleado por ICE tras sufrir derrame cerebral; sigue hospitalizado",
+      "published": "2026-12-30T01:12:00+00:00",
+      "sources": [
+        {
+          "name": "Univision",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcEpmSXFKYnFFUDVYY01iRFd0NGVjTWJkWVdXWXFzMGFJSEZPTk9fY0ZBaG1Qdk5uRFlvSEh1RXp0OVFiY24takJ0SjlsY0o3RE1RbHdMd3dEbUxSWmFkczExamJvNkZCVFBRWTBQSkw1aTl6RUV4ZWVZbGtjQVFfU2dtbU5wblBGMUZLNzJMTlJlV0N3NFpGSE1tNzhOWmNEZDQ4eTV2bFJKMWkxaEExMmMyMENheGFiMG1WRm0ya0dnNF80dDhBekxJbjBIc2JWeVBEbWg4V2RZN1kzZC11enZIS05pN2x6WFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "derrame cerebral",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f14cf2c76729",
+      "title": "El hombre hondureño baleado por un agente de ICE en Texas sufre un derrame cerebral en el hospital, según su abogado",
+      "published": "2026-12-30T01:09:03+00:00",
+      "sources": [
+        {
+          "name": "Univision",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU0VRVW1ReE5HMWdVUUVRTk13T3hIa1BIQy1pV25XRXpkYUR0OXFidVJneWJjNTN1N0VFc09uUnBuMmpuUFdzOGtzNVBnNmIzbjNyLVFYTkVNTElsNEZ3MGR2Wm03a0lrWUZ5eDY0YWNBYXdhdlZqbnZ2MlZjNXo2WXI2dlJvYUZnbUVhVWppX18yYkZ0VHNlZWtwY0VmeDNNUmZFczZTUHc3aHA4NEJ0MkFzWFRKNzJiZGJJVWk5bl9WSV9KakhXTWRZbjI5ZkFPQVRyOHRmcGhHSTRNc3g0YlU5S3oxTWp6SFhreVpPNGtKOFhX?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "derrame cerebral",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d9fabb10042",
+      "title": "Hombre baleado por un agente del ICE en Texas sufrió un derrame cerebral, dice su abogado - Chicago Tribune",
+      "published": "2026-12-30T00:56:59+00:00",
+      "sources": [
+        {
+          "name": "Chicago Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTdzaGc1X0d3RlVhamNJZHZKSU9Wb0FMY3ZqYTRjUkp0dmJXMWVpUjR0ZERIWFRrQnl5NXc4TmduTHhOb1RhakhUei1hQThnRDkzZUt2eDBEdTFWeDQyR2xwYkJsbXhuUGRSa1hMSWh5SUZDNjBrWE1qYXF2bmdUdjZJaVdxTHpqZjFxOGhXVHNSQ2MySHlyZXdKWDJSSkZjUEUyV3JLWFR5WVIzSXk4WEdGUW9BSktBUklxVHZJYklpUHp2eXB4NkFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "derrame cerebral",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8eb83ab6942d",
+      "title": "Plan de Choque en Salud registra avance del 93,11 % en entrega de medicamentos y procedimientos - Caracol Radio",
+      "published": "2026-12-29T20:55:34+00:00",
+      "sources": [
+        {
+          "name": "Caracol Radio",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWVrSHdEcG4xRzFRblQ2Ui1RNWxzelp3aDhvZ0RCcUpKS290M0wxYUY4N3BpTkhyaktxNGF1OTJuSTJHamRuaHN3TE1wcmZoSzdtZFhOLVhxMkRmSUZrdFVibWtxSjkyQVY2ZkVKYTM0am5OS2pNUWg4WHdLV0NYRTRBaF9BSzRtTm9iM3dreURxelRFaTU2N0RsYVdqZ1NMeXlRV0Y4OUdKd1dkazhqdXB2NnktSGtEVXhEaDBjSmlOOEZfNXfSAdoBQVVfeXFMTjQ0aDBxQ3RES0xFd25vSnBmdkVBeTNCaW1qN1VJSGVHQWZPRU9XZmJCRkhvU0RpUk1aMVNRU0NTWElRejNqeG1tY1g3UGhnQUJwR3hfVnFoUkM5LUtyQU9wYXdvZjB2YWJPa1Jqci0zN2VPN1I3eHVROVYxMEhyVnloMHpWMEdwd3VBUHJVb29VXzRIdXNUalRIaDROcjlLejVDdWJ2OGRITXZaNE9JQWx5SUxxOERxRjVkRi1vTVZWNmZNTUN1NDRUZXJtdTl6d19IV1FKTFJoamc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22a182c01773",
+      "title": "​¡Dolor de cabeza en Coapa! El problema que frena la salida de Rodrigo Dourado del América",
+      "published": "2026-12-29T19:56:00+00:00",
+      "sources": [
+        {
+          "name": "Mediotiempo",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTy1SLXR6YkdPVWxTNDVJaUZqVVFaNm53elVMeFhKVmtpN1lreDJGbnFoSGppYWhwb01BY3Z0UXJiYUJtbkNSY0V4OFZoU2FIWEVTMjRGSVNrS0c4MWJBNWwtNUc5bDEwMlY0cUsxVHcyN3RSakY0WXR0S2hLQzNNYmtFRzJpZWVQd2tyWkE3RHJZZFFuSEtzS1VzcDdtMDZ3OE5mX9IBpAFBVV95cUxOQlMxaFNHQWotYkI1VHBTdXh4V0c1YUpLaFYxQ01qUDkzVkNPc25YdC1acXRmVTdaa3VGVVhaR0h5ZGtmd1lZWC1KSGJPbkJVanQ2WFRIZ25jbk1nNUEyeU9ycjFQQVV3amJTbllid3VMMUQ0OGtGcC1GYUcyTHh2ZzlkV0p6YkJ3UnY2dGZlVkdNWVNoaDB5d0xyUDlKQjVMUzFuRA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "isoprenalina",
+              "name": "Isoprenalina",
+              "url": "/drugs/isoprenalina/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "ketamina",
+              "name": "Ketamina",
+              "url": "/drugs/ketamina/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "tramazolina",
+              "name": "Tramazolina",
+              "url": "/drugs/tramazolina/"
+            },
+            {
+              "slug": "tramazoline",
+              "name": "Tramazoline",
+              "url": "/drugs/tramazoline/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a364d5f018c",
+      "title": "Dave Keuning, guitarrista de The Killers, será operado del corazón tras sufrir un derrame cerebral - Revista Caretas",
+      "published": "2026-12-29T11:11:02+00:00",
+      "sources": [
+        {
+          "name": "Revista Caretas",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS3c4a0RUZjNKU2doWUNrbkNIUGYxbDRYUzJLV3AxZWZYUmlHdlFCWUNJUWJjS1hEWXY1c2hFaXF1clB1czk3ckZIdEhFYnkxbTh4RWZaU2JvZUdTemJOb3dLMEpjV1BQRXZaeEtHS0R5Z2tVUkQxQ2dpTGFvTWNPVnBtUTBLQnNBemRrVVFMWUNXS2tZMm9EdGwxSFhzVmtDaGM0U1U1bjhWWG1QMmpsV1BRSHhoRmhlOHBpZVYzeEYwdTdYQlE?oc=5"
+        },
+        {
+          "name": "Ambito",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNlNlWkpMR0tMLVRJeWh6UzJVNE5LQWlKMkR3MUFkZXZMQVVQYi1kS1c4N0V6dEphc1BCTWt6SDJFNnJtRi1sSTR1aXJiZXlrVkFUV3liVHhLSE9UVGN4NXViTG5EQk9SRndQeGljVjVVWThob2xyS3NFbnJ5VUZTRDBPRjdvMmdQODBPQjFiRlJiaHdpbkRvaVBhNGZRal80aFIzYXNXRnEtMXh6RmJsZy1qYmVBcnJxWFIyMmRIb0xjQV9Gc094QXVNLWVVUdIB0wFBVV95cUxQcm5CMzZwYVZjaTRjSHo5UDd0OE9LVGNza2REcXlIRHhWcjEwWkllNkkzTmhYb1FaQkdOUzdLaExyUVRjcjZkTU9OMjhaQnF3eGpiZzJKMGR5UTJhbllONDlCMG1mRGZvRVNYc1lCT2w0Q01GZVNGcEg5NEtGeGhSRy1vanhmdnFQQTZwVUxBU1duQ18zTzVxWW9aWmNZVC14blZWU2NfR1Z2X2JGbkttRjZ2UTF2MUZMbjMwREpZd3gzemlqaXNNTUc4MVNiNkxzRlFv?oc=5"
+        },
+        {
+          "name": "Agencia Noticias Argentinas",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUGhtNXFwekY0VE1NYkpvWlNwT19hTUl1WThOajN4TVdSM3ZtTnI5R2dQbHg4cmZvZGNyZTBWTzBQY1hoX3VOQ0E4MWk4RERlSkNURXZDdHIwb2h5SzBMWDVocGJJd05IWFpnQXBfaE1fTWthTmV2SGZ1cUtkd2lfYVF2RGlYeVJRVEVkblRmdHVCX2E3MUI0TGFRR3QtQm9fM2xvdzM0Um9JdWRfTWtROTJBWHZuWGdUbnBkeWZYX0pFdVFWbnhrWkFxZnZFR0lvWVFUU2g0REg2Q0lCU0tyaHVuUEM2V3prTUNJZjN0UGZpLTNjaEs2VDNFMjhFZ9IBjAJBVV95cUxPejVxQ04xUHRwNkZNX3JObUpqY1NWRm51YmJDSy1LTUpfLXdocW5tUC1RbUM0Rlp3UkZmSHNsbm02RzYtYXdjaENoYnpNeHVpTE1YUW1BRDZLOGVPUmpWeklSNXktSGxRNHJpS3lfNDdVYUgxOW41eHZjYm14N1R4cGJTWHBBX1NldlRWVVB4NFJ1LXZmbkFkZjJOVDk2TlZiQl82MVY0elQtLTlHWFBxMVdUQUhqZ1AtQUE3aU11R2dtMkFMTG1NUmlSS1FBWE5heF9zTGxFeldpT0Vsa1ZDWm9DdUp2aDZxS2VNa0NydTNwTmdfd29JV3VEVXRrYlNxOG5CNkkxUm5tM3Y3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "derrame cerebral",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "776be2da5ed3",
+      "title": "Casi 486.000 personas recibieron respuesta por medicamentos pendientes: así avanza el Plan de Choque en Salud",
+      "published": "2026-12-29T17:23:46+00:00",
+      "sources": [
+        {
+          "name": "Portafolio.co",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOWFoX2pTejRXVTdVM3BOTFZlS2xUSjNkQXBtV2JYZk9zQkZwcGswN0ZRZmJTNUItZ1c2Mi1fQ2RPbWxvOW5DcG5Ga1VWaWNrYW5YRXhPX0c1R0VIdll1QnlmLWh4NGZhZm1CSk83MnVpbDQzX2V6OTBJc05xUy1FTm9iaFJxTkxQYzRJTlFLcWFTcG9hMS1tQi1GeGtkZnNpdmhTUjBScnE0T2ZOR3lDV0dzYUVRV2xRVkVNUEZrNnI2N1kyLXNObnp1RENIQmZxdDBEQ0F3WC1wV3VtRGRTVkdtTDYwUktJbDYxRXZRaEvSAfYBQVVfeXFMUDFZV0p3T3REMlJ3MWlFYmVqdTdYdzFTd3p1YkU0cUpqUnhRbUoyblZNNVUwS0R4cTRvNklDMlBsejlzc3p0eFVUTFVaSzBSbE43cThGbzZWUTY3eWtXRnR3U2tpMVJnM3VrQTh4anRpNTB2V0FVOHk0UG41YlBwNDRmd0F5Vzh3RGpDM3Bzek9uU184MTJOLVptc2MzTXk0djQwNjVKN19rWGM1SlhBc0hkeUx6aUhTMUI4VkJMZWtyX3NJWDFuYXV2VUp5enFmTXN5aXlGUlNvTHI1czE4QUJmcVlsMDJqX0Z3U2p3VThELTF6Z0hB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamida",
+              "name": "Safinamida",
+              "url": "/drugs/safinamida/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapona",
+              "name": "Tolcapona",
+              "url": "/drugs/tolcapona/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a66a19f2684",
+      "title": "El país de las pickups: cómo China y Tailandia le dan dolor de cabeza a la Argentina - La Nación",
+      "published": "2026-12-29T16:04:00+00:00",
+      "sources": [
+        {
+          "name": "La Nación",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hDRDVNRndITWlsT2ZQSTZhLUVWeTJ1NWFSNEFOLVYyX2xKMTlDUHNTSnRVWHg0Um5TcVpvMGZfSm9FYzV5aXIwRWhycW5lSFFzMy1EM05xOWZ1UTNWb3cyTExQcGdIRWt5TlJSd0ZGTGFaajhuMzFZV3lVNVVJVTFuaFNGUDBaUWdUel9XNF9FdGVsam50SmlVYVhVbEV3eWhHRko1X1F1dkhBY09uUlV3NlBpRGNlejVGcmlrTUtJdVMtckgzNTN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidina",
+              "name": "Dexmedetomidina",
+              "url": "/drugs/dexmedetomidina/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "isoprenalina",
+              "name": "Isoprenalina",
+              "url": "/drugs/isoprenalina/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "ketamina",
+              "name": "Ketamina",
+              "url": "/drugs/ketamina/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "mexiletina",
+              "name": "Mexiletina",
+              "url": "/drugs/mexiletina/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "tramazolina",
+              "name": "Tramazolina",
+              "url": "/drugs/tramazolina/"
+            },
+            {
+              "slug": "tramazoline",
+              "name": "Tramazoline",
+              "url": "/drugs/tramazoline/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "715b8d41bf67",
+      "title": "ISP emite alerta por defectos en Omeprazol y Propofol: ordena retirar ambos medicamentos del mercado - Canal 13",
+      "published": "2026-12-29T15:27:33+00:00",
+      "sources": [
+        {
+          "name": "Canal 13",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "omeprazol",
+          "name": "Omeprazol",
+          "slug": "omeprazol",
+          "url": "/drugs/omeprazol/"
+        },
+        {
+          "type": "drug",
+          "keyword": "propofol",
+          "name": "Propofol",
+          "slug": "propofol",
+          "url": "/drugs/propofol/"
+        }
+      ]
+    },
+    {
+      "id": "429cf3efe70a",
+      "title": "Mientras se encontraba en alta mar rescatando a una víctima de un derrame cerebral, un pescador de la provincia de Quang Ngai desapareció junto con su lancha motora.",
+      "published": "2026-12-29T14:05:21+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd19YVDExa1EyYXEzaThlSEoyN1oyd2xWamh4Vk9GZVRiNG45XzlLWmFfdnl5YnFENlhJSG5ORm92a0VqX01YaTI3Z1R0LVZRaFdmR2RKSXNLdjVyeUJLWldLOHBSSmkxSVFySjZ2c19YZ3dFS0xTcUtnRFdMS3VieUMxQVI1VDhmVG5STUtlMFoxYVFRektNUnNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "derrame cerebral",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25a7098f46bd",
+      "title": "Dave Keuning de The Killers se prepara para cirugía cardíaca tras derrame cerebral - Cadena 3 Argentina",
+      "published": "2026-12-29T11:36:07+00:00",
+      "sources": [
+        {
+          "name": "Cadena 3 Argentina",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQenZkbkRCREM1UHQwN1RWWm5mVDZrNXlfTVJQTDN1aERhVUt0VU1udW42N1JVeVY0MTBSZlIwREdkRk4tZkE2T1BNQjJpamlscU02ZEZvYzIzVEREbjVlY2VqN3RpREhWUXlsU3VrWUhZWmRsdWRDT05VNEpHS0R0S2Z0RkJrdjRFcGVhOUpDTFNKQ3A1dmtyaUs3czN2RU5taTJNNVBRMmpIVDduZHdTektZZTk1eDRTSVB1eXl1YnBYbGg1cUNieG9qZlNobWfSAdQBQVVfeXFMT0pZY2FUTzFvYVhHeDhrVG9ITjZVODVJZ2dIdXY2VU56SjFLQ2ZwSkxLNktYdVM1a01oeGo3Mi1yM0dIYTNseDdpQllpQWJQQm9GazRTRlh6ZlpNNGVfdFF1NlNvem1BbUxqN1lNMVkzYS1tdHN3dzdSLTVyOHhCemtZb3luZWZ5WlY3UXNQTkdHeWNLY0thM3g2MkswTU0tRzk0YjAwQnh2bE5Ld0M4NnFfRXd2aHNKSFJUemk2dlg1UjZxd0VWXzhOWTFZWV8weEJuQ0o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "derrame cerebral",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b222b04b443a",
+      "title": "Los medicamentos tipo Ozempic podrían estar relacionados con un menor riesgo de demencia - El Debate",
+      "published": "2026-12-29T03:25:00+00:00",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjVnV0VLY0puQldxdldmdjZhbnl2OVZhTG1GNjVGY0JQamxnZDEwRHZiNWktOV9EclZMaC1mVkdZS3dzU2FBVS04VnFOOWswN2hPcjM3VEUzTVFoVzRzSTBncVg3aFJNYWN3dXZPczNlcUI5WkdORGZWNEJwdEF3TFR1SUg0WEVJdXMzYUx4UnJhQ09CXzFtZC0yLUdKa1lHQm8wSE5LVTRhOHd2cHUzVkZ4WExmLUhxZWJXVmlLMzVEdHZYcVNtbHNUUWRYUUNNc3hnNXp0Tm5OTHh3MDB2TdIB5gFBVV95cUxOYVJGTndWd3R3eGRQQlBJbFhGUUoxODVSRWpsME9JRHlKY3F5MGYzbnFhM1diWTNTSFlza1Y0aEY0RVZySGhZRkhzdHh0UG81UEtXMWFWa3V3TUdhU3BzWTB6Q2tQeFpFS1g2bHJLcDluMFVEN2ZyWFQ0MkhkU3B3YmY4bWFtWVloTGFVanFTaWQ3RlBFSkgybk1hRWl6U3FlTDRaZjhDWkMyRkZ1cm0wWVhsMlpqWlZBTC1sWkl2dTBCRWRIMzdwQXc4bV85LVhVQV84Zk80TldFYUFVeXk1dm5zckt2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "demencia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "34945f47644d",
+      "title": "Guitarrista de The Killers será operado del corazón tras sufrir un derrame cerebral que puso en riesgo su vida",
+      "published": "2026-12-28T21:19:57+00:00",
+      "sources": [
+        {
+          "name": "Rock&Pop",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOUZ3OTdpdzR6MnItbjB6S2RCanBNVG1kUDV5Q014QTYzWTVwYmNPTUxQUFdva29TRHVGRkdzY25aVGZVZjlXSWswS3pWLW1uanFEaUh5RXNUS19HNjZRTDVPbnQzMFJ2eldaZGM5b3lBMkJvX1g0MnVKT21BLWxKaHN4MjdsV1hIWUZGZWY0QjhZODVKemVoTmlFcWNhZmY4LUhUTDQtbzEzQzNEWm5yZFhHa1FySGRhRXQ1ZDE0VkNYZUIzRFZIRlllTlV2U0drTVp4YUtmN2RrU1AyZmfSAeMBQVVfeXFMTXVXVmRRV1NnQWFHLUk1ZjBybFd1S2M1OEp5eEo4ME5jQkMzeXFOSHhNbVlseDFDUXl3SG1HXzJ6b0RiTkN3cDNQa2czaWUxZFZFYTMtVUtJR1BFZnV2ME9mNzdXZnZNMTNkNExpMjI4NlpWQkhodWE2anVNQk1raG1VTVpXRUJmdm43NzVkQzA1VkdkUExPRTBzbS1uWGlWUlg2X25tWkhudERvakFXdDdlUTJNX0Yxak44U3JSaXZpR1pvT1hyaFcyNHRwTmhHNHRoSXJOb1hNblczWjZSeXhjTXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "derrame cerebral",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a33d0024d81",
+      "title": "La vitamina D podría reducir en un 13% las muertes por cáncer, pero solo en ciertos grupos de individuos - Uruguay Al Día",
+      "published": "2026-12-28T20:24:53+00:00",
+      "sources": [
+        {
+          "name": "Uruguay Al Día",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustina",
+              "name": "Bendamustina",
+              "url": "/drugs/bendamustina/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabina",
+              "name": "Clofarabina",
+              "url": "/drugs/clofarabina/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "Lenalidomida",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazina",
+              "name": "Procarbazina",
+              "url": "/drugs/procarbazina/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastina",
+              "name": "Vinblastina",
+              "url": "/drugs/vinblastina/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0348350173dd",
+      "title": "Medicamento cubano NeuralCIM recibe registro sanitario para el tratamiento del Alzheimer leve y moderado - Medicina y Salud Pública",
+      "published": "2026-12-28T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2RfcEpTTy1ia1UzSjY2THBhZlVsNlFpeFJPbjRsZmtmVnJHN0tfMDV0cmFLSjR5UllMUjhRaGZmQlJZSjhmVXFnek1sOWs3UFdqUmpHazFkMFphX2pya2pXMk55MUlxUXNOaDMzM2lpU1ZUUHBqaGV4Nk4wRVRZaWY2VkYzemNvRG1xVEJXOTVmdUdOU3I2LVBYeTAxUlNCV1haampOcXNwbXc4UHNTdDRMN21sWVJoUHprY1FLU1BEZjdOYlcwNUJQMjVqcnB0aDB5bGxyOGxRejcwYlZrajFwQmpoRHlvUnJIQU5Pd3Z2MFJKSXQ40gH8AUFVX3lxTE9YS0U5Z2gtdVItVDlHbUk4c1E0bnltZmcxRmtoRTRzRnFXM3R2dHpsdlVhQmtIc3RFT1kzdGRIS0s0T1I2TXV2dFh1VlZpMzJ6Y0NEcVg3U3ZXRVhHdEpVLWxlTko1WjV4YVl6eVNTb3ZJYWZfNjUtMDZDVG5qeGN0d0FOS3BEUi1DQWRBVEI1djVSYmowdWJ4dVRNTTJXdG8wVWJIbGIweXVKM0VSSHNxU3VoeWNrNnFZZHh1QllmY2ZSOTZnRS1wVXd1U1VndFZwZ0g5cjRSMUZiWEJNLVlCeVg5T012UzZNYVhDSEpJalhDVFBjb2c1SUV3cg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "916016900c92",
+      "title": "Distimia puede pasar inadvertida pese a la tristeza persistente, advierte la UNAM - Antena San Luis",
+      "published": "2026-12-27T18:34:50+00:00",
+      "sources": [
+        {
+          "name": "Antena San Luis",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOXRmSzNTYXpsOUg5eFFWT3N3d3dNUzFBZkhxYVViV2FhM3NKb0UzVnA5MmFHcmhiaWFNR0d1YU9tUU9BVVVkVGlpT1hkdnVMYnV1UmlPT3A3RmR2SXF4SldiWnZaWVNDN1NYcTRCR01HbzVZaFJJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dysthymic disorder",
+          "keyword": "distimia",
+          "related_drugs": [
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "methylphenidate",
+              "name": "Methylphenidate",
+              "url": "/drugs/methylphenidate/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5538a84d22db",
+      "title": "Distimia, el trastorno silencioso que puede normalizar la tristeza - El Universal",
+      "published": "2026-12-27T16:34:01+00:00",
+      "sources": [
+        {
+          "name": "El Universal",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZFViQUM1T2tKTWMxdVlLbEM0VlRIc2Rmdkw1amZHZmt6QWIzVEFybUZFdmZ3bE9Oc2VmSkt3aEp0YnFxSmNEZTkxSm9TYncwZ3g3QmFzUlctODFRT0tFOXp3TkNIWkJ2T2pRT1FfUk5kU0NHWG11NHJObVRqQnAyMGF6WkZ5cjB0VVZabDFFZ0FxVXhpaWxZdzd6WWVRb3VDeEpUaWJGazVfMlctYldEMXBMcG1tOFNGY3lTa2xETDdDUzRIMGdYYUsxUGpGcmtsWmRF0gHnAUFVX3lxTE5XemtLVDVTMjhQcjB0cDdsbHFaSGo5eGxmcTZGcEpyX1RNMUFxekNBZDBiZFdLVkNtNmxGZklsUU03WXF0OGF5aVViYUt6OHhBb3NSOHFzdUh2RjlGbGJoLWZMV1lRV01yVkUtdndiR2VrWjc4Nzc1WUl4RlpZRldHcl9oZFM5T1h1aEx1LVJhRUFPa09BbUFpWmRMM2E2TVcxVTh4b2tXM2ZvbGdtVVhRa2YzYVVhNy0yMGNiT1dnV1Q3Y1Z1OHJQaTdjcnJsUmFjWTNXbFBaV1NlVnA1RXhoWnNuTEtDUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dysthymic disorder",
+          "keyword": "distimia",
+          "related_drugs": [
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "methylphenidate",
+              "name": "Methylphenidate",
+              "url": "/drugs/methylphenidate/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2925898cbaa5",
+      "title": "Distimia, esa depresión prolongada que envuelve - Comunicadores MX",
+      "published": "2026-12-27T00:10:51+00:00",
+      "sources": [
+        {
+          "name": "Comunicadores MX",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRk9yUlA3eWI5Y2w2YmViaU1LYS1jZFloU0MzV3NDdWZGQUhLX1pNQW80c3I5Y21KSWp4aTJTaVhOcTU2c3VRMi1YSlVSWUJQa0dIMmZOTk5TQTU2dmhENVFmOVA2TEdibkhyb2RpRENlaWVNZ3Y3WmtUZjJzTmtScG1iSUxDMEpoRW5J?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresión",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dysthymic disorder",
+          "keyword": "distimia",
+          "related_drugs": [
+            {
+              "slug": "dapoxetina",
+              "name": "Dapoxetina",
+              "url": "/drugs/dapoxetina/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "isoflurano",
+              "name": "Isoflurano",
+              "url": "/drugs/isoflurano/"
+            },
+            {
+              "slug": "methylphenidate",
+              "name": "Methylphenidate",
+              "url": "/drugs/methylphenidate/"
+            },
+            {
+              "slug": "periciazina",
+              "name": "Periciazina",
+              "url": "/drugs/periciazina/"
+            },
+            {
+              "slug": "ropivacaína",
+              "name": "Ropivacaína",
+              "url": "/drugs/ropivacaína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8049fb0da274",
+      "title": "Ana Molina, dermatóloga: «Es habitual que pacientes con dermatitis tengan alopecia o alguna enfermedad autoinmune del cabello» - Ultima Hora",
+      "published": "2026-12-24T03:47:09+00:00",
+      "sources": [
+        {
+          "name": "Ultima Hora",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "amifostina",
+              "name": "Amifostina",
+              "url": "/drugs/amifostina/"
+            },
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dobutamina",
+              "name": "Dobutamina",
+              "url": "/drugs/dobutamina/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "molsidomina",
+              "name": "Molsidomina",
+              "url": "/drugs/molsidomina/"
+            },
+            {
+              "slug": "moxonidina",
+              "name": "Moxonidina",
+              "url": "/drugs/moxonidina/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a864f74ca62",
+      "title": "Presión por ser feliz en Navidad puede agudizar la depresión, advierte especialista - El Universal",
+      "published": "2026-12-23T19:47:30+00:00",
+      "sources": [
+        {
+          "name": "El Universal",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUk5xdjUwRkwtWlQ5RG00MXVFZlVyYmRpZW9KV3hDN3d3MTBXZTB3bkU3c3JFclNyVEtOWFZ6MWU2ZFpQRUhkdC1Za3NMWlUwNVhVY1ZiWkdMWDR2bVhNRVZnZUh1aWgxTm9UQjY0WjkxSE1NNm4teW52ak9Ec29HaXFJQk1NMElZbjVJRy1fWVQxeGJpelZiTW8zTkE1QVJHd2dCYS1jNjNCNzdld2JHT0ROQTd5YW1IRllvbk1NWTRrWkhHMUQ0TVlLVHZMdm5hN2lYdm4yOXcxNjZsN1hkWkgzRTJNMGNV0gH8AUFVX3lxTE1nZ1Yyc0Yzb2pZb0o0aXo5OEVSN1NPaVJoWjdIXy1tUFlyN3UtM2RGNWExUDl6ek5ubGFMMGlOeFMtX2VUYnpCNGEtZmhYY0F1anQ3elROLWU0ZEpzZFpObldzOGxWZjdiNDc3cXZSMm01cHk1RU5VN3oxc1J2bnpmN3Rob2RWbWlERWxNMlh1QzVqeFc2M2RxSHBwV0lsXzEyMmtWNnNVX2tDSkUwdXpDeThWMms0ZGVka0ZRaEd2VGc5Q0lJaklGa3pwcUg4cmU5bTNzc3NNUlVzR2tONVBaQ3ZuWVBJT0FZYWtNNjEyU0p6cXdYdWtiQUg3bQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fdc92a06d935",
+      "title": "Si se te cae el pelo todo el año no es el otoño: la caída del pelo señala déficit de hierro, colina y biotina",
+      "published": "2026-12-23T13:16:08+00:00",
+      "sources": [
+        {
+          "name": "Qué.es",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00Vm9oQ1lzQmxtakc2NmUzMFh3RzJ1Y0YtM1BoNVhOMERkbms5cnk5MkFFU3hmb1hDSFBCa3lJOWdLRGlhVnYtYk5rcVlteWMzUjhGTE9nRnBlRGZDMFR6d0hyNlFoTUZfXzgtUm1CNF8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "biotina",
+          "name": "Biotina",
+          "slug": "biotina",
+          "url": "/drugs/biotina/"
+        }
+      ]
+    },
+    {
+      "id": "effb5d44c4ba",
+      "title": "Marta León, experta en hormonas: \"Si notas que cada día pierdes más pelo, la colina, la biotina y revisar el nivel de hierro son fundamentales\"",
+      "published": "2026-12-23T09:01:17+00:00",
+      "sources": [
+        {
+          "name": "Trendencias",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOEo1V0tab092akp3RkNTSkppeUdWSFFaeEJlb3hlSzNDaGxPZEswMnZLdUc5YmdJaFBGdmVrekxfcDEzVVRFcXpzMTdtd21ZOExyMHp0eUFDb2VRQmVlU3hSeEpNV29wWW5wNUhqY2JqdXNRSlVzVVBQM3k5OWtQdHhQOGpyTVJSa0R5R0tpSWZFTjVhOTMwbS1GbDVoVUJqckRzM2lVZEtFNENfTEliSmdkN2duV2dTMmZxb0lwU21zdUN1YlJCaFp1YUdDQVE2ZHA1WGFLczRqUVlqdkZV0gHkAUFVX3lxTE9qRnBpa3hCN1lKbTd0cnNDMDdJMTh1SFQ0V2w0RkVMNEZLaTd2TjJsOTNReXF6cF9FVWhMVXF1U1p6dzZ2YVd5dmt1M25OQVFwejlnS3NkSmVUbUJJalRyVmhiREhxMWtvcmF0WU9iYml0VnFzUGwyOFNKa194Q3g5dzYzV1FzUUo3OFRmaWR5N3FMdlBXSVdib2FWNEp1b2dIWDg5Qkp1a3Z2cnJkc1Y2c3NCWGVIZWt3RUNjdWhEcV9iU1ppcWdZNklQSklYZHpWX3NUeGw2aDJiMENhTllCN0RHbA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "biotina",
+          "name": "Biotina",
+          "slug": "biotina",
+          "url": "/drugs/biotina/"
+        }
+      ]
+    },
+    {
+      "id": "3b73f0fbb363",
+      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "01effc1b68d2",
       "title": "Aldeatejada tendrá obras en su carretera dentro del plan de siete millones de euros de la Junta - Tribuna de Salamanca.",
@@ -618,91 +1942,6 @@
       ]
     },
     {
-      "id": "776be2da5ed3",
-      "title": "Casi 486.000 personas recibieron respuesta por medicamentos pendientes: así avanza el Plan de Choque en Salud",
-      "published": "2026-12-29T17:23:46+00:00",
-      "sources": [
-        {
-          "name": "Portafolio.co",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOWFoX2pTejRXVTdVM3BOTFZlS2xUSjNkQXBtV2JYZk9zQkZwcGswN0ZRZmJTNUItZ1c2Mi1fQ2RPbWxvOW5DcG5Ga1VWaWNrYW5YRXhPX0c1R0VIdll1QnlmLWh4NGZhZm1CSk83MnVpbDQzX2V6OTBJc05xUy1FTm9iaFJxTkxQYzRJTlFLcWFTcG9hMS1tQi1GeGtkZnNpdmhTUjBScnE0T2ZOR3lDV0dzYUVRV2xRVkVNUEZrNnI2N1kyLXNObnp1RENIQmZxdDBEQ0F3WC1wV3VtRGRTVkdtTDYwUktJbDYxRXZRaEvSAfYBQVVfeXFMUDFZV0p3T3REMlJ3MWlFYmVqdTdYdzFTd3p1YkU0cUpqUnhRbUoyblZNNVUwS0R4cTRvNklDMlBsejlzc3p0eFVUTFVaSzBSbE43cThGbzZWUTY3eWtXRnR3U2tpMVJnM3VrQTh4anRpNTB2V0FVOHk0UG41YlBwNDRmd0F5Vzh3RGpDM3Bzek9uU184MTJOLVptc2MzTXk0djQwNjVKN19rWGM1SlhBc0hkeUx6aUhTMUI4VkJMZWtyX3NJWDFuYXV2VUp5enFmTXN5aXlGUlNvTHI1czE4QUJmcVlsMDJqX0Z3U2p3VThELTF6Z0hB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapona",
-              "name": "Entacapona",
-              "url": "/drugs/entacapona/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamida",
-              "name": "Safinamida",
-              "url": "/drugs/safinamida/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapona",
-              "name": "Tolcapona",
-              "url": "/drugs/tolcapona/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c234a33c8a38",
       "title": "El plan industrial de Buenavista abre 45 días hábiles de alegaciones - El Time",
       "published": "2026-12-29T17:09:13+00:00",
@@ -1158,33 +2397,6 @@
       ]
     },
     {
-      "id": "715b8d41bf67",
-      "title": "ISP emite alerta por defectos en Omeprazol y Propofol: ordena retirar ambos medicamentos del mercado - Canal 13",
-      "published": "2026-12-29T15:27:33+00:00",
-      "sources": [
-        {
-          "name": "Canal 13",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "omeprazol",
-          "name": "Omeprazol",
-          "slug": "omeprazol",
-          "url": "/drugs/omeprazol/"
-        },
-        {
-          "type": "drug",
-          "keyword": "propofol",
-          "name": "Propofol",
-          "slug": "propofol",
-          "url": "/drugs/propofol/"
-        }
-      ]
-    },
-    {
       "id": "fd229373fdaf",
       "title": "Sanidad comunica un desabastecimiento de casi tres semanas que afecta a un conocido tratamiento para la diabetes - Redacción Médica",
       "published": "2026-12-29T15:16:49+00:00",
@@ -1211,44 +2423,6 @@
         {
           "name": "Portal Red Salud",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZk4tQUpWSUY0RnN4akRsbXhYZUJlZzFyUE9OVTRsb2xOd2MtRVU0aGt0TURYWDNPdnV4MEVMWFBqVEhoU3J0QmNuU29yWjVYUnI4ZVY2UDBxUkRLUzk2S0VuY2pJTVFUSUk4RXNHYUphaFdlS294dUY0SjZlMWFzdWhlVU9OZnEzeHUtcE0tWVBlNXhUYThmMHZQcnJFRU9uQ3dsOUVDV19hMHZITG1rcDNFNk9OeUZQUVlkdjVXdUI1elpSZGViV1RISE4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "alzheimer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b222b04b443a",
-      "title": "Los medicamentos tipo Ozempic podrían estar relacionados con un menor riesgo de demencia - El Debate",
-      "published": "2026-12-29T03:25:00+00:00",
-      "sources": [
-        {
-          "name": "El Debate",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjVnV0VLY0puQldxdldmdjZhbnl2OVZhTG1GNjVGY0JQamxnZDEwRHZiNWktOV9EclZMaC1mVkdZS3dzU2FBVS04VnFOOWswN2hPcjM3VEUzTVFoVzRzSTBncVg3aFJNYWN3dXZPczNlcUI5WkdORGZWNEJwdEF3TFR1SUg0WEVJdXMzYUx4UnJhQ09CXzFtZC0yLUdKa1lHQm8wSE5LVTRhOHd2cHUzVkZ4WExmLUhxZWJXVmlLMzVEdHZYcVNtbHNUUWRYUUNNc3hnNXp0Tm5OTHh3MDB2TdIB5gFBVV95cUxOYVJGTndWd3R3eGRQQlBJbFhGUUoxODVSRWpsME9JRHlKY3F5MGYzbnFhM1diWTNTSFlza1Y0aEY0RVZySGhZRkhzdHh0UG81UEtXMWFWa3V3TUdhU3BzWTB6Q2tQeFpFS1g2bHJLcDluMFVEN2ZyWFQ0MkhkU3B3YmY4bWFtWVloTGFVanFTaWQ3RlBFSkgybk1hRWl6U3FlTDRaZjhDWkMyRkZ1cm0wWVhsMlpqWlZBTC1sWkl2dTBCRWRIMzdwQXc4bV85LVhVQV84Zk80TldFYUFVeXk1dm5zckt2QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "demencia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "0348350173dd",
-      "title": "Medicamento cubano NeuralCIM recibe registro sanitario para el tratamiento del Alzheimer leve y moderado - Medicina y Salud Pública",
-      "published": "2026-12-28T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "Medicina y Salud Pública",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2RfcEpTTy1ia1UzSjY2THBhZlVsNlFpeFJPbjRsZmtmVnJHN0tfMDV0cmFLSjR5UllMUjhRaGZmQlJZSjhmVXFnek1sOWs3UFdqUmpHazFkMFphX2pya2pXMk55MUlxUXNOaDMzM2lpU1ZUUHBqaGV4Nk4wRVRZaWY2VkYzemNvRG1xVEJXOTVmdUdOU3I2LVBYeTAxUlNCV1haampOcXNwbXc4UHNTdDRMN21sWVJoUHprY1FLU1BEZjdOYlcwNUJQMjVqcnB0aDB5bGxyOGxRejcwYlZrajFwQmpoRHlvUnJIQU5Pd3Z2MFJKSXQ40gH8AUFVX3lxTE9YS0U5Z2gtdVItVDlHbUk4c1E0bnltZmcxRmtoRTRzRnFXM3R2dHpsdlVhQmtIc3RFT1kzdGRIS0s0T1I2TXV2dFh1VlZpMzJ6Y0NEcVg3U3ZXRVhHdEpVLWxlTko1WjV4YVl6eVNTb3ZJYWZfNjUtMDZDVG5qeGN0d0FOS3BEUi1DQWRBVEI1djVSYmowdWJ4dVRNTTJXdG8wVWJIbGIweXVKM0VSSHNxU3VoeWNrNnFZZHh1QllmY2ZSOTZnRS1wVXd1U1VndFZwZ0g5cjRSMUZiWEJNLVlCeVg5T012UzZNYVhDSEpJalhDVFBjb2c1SUV3cg?oc=5"
         }
       ],
       "keywords": [
@@ -3986,25 +5160,6 @@
               "url": "/drugs/ziconotida/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "3b73f0fbb363",
-      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -163647,36 +164802,6 @@
       ]
     },
     {
-      "id": "97f90562fe21",
-      "title": "POTS Money pierde 5.72 millones de USDT y el token IBS cae casi a cero",
-      "published": "2026-11-30T01:52:00+00:00",
-      "sources": [
-        {
-          "name": "https://fomoera.com/",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10TUxiYzlnSzd1ZS1idUNPM3R6aWxReWh1dklRa21FdUNPMXdIcmFiSmE2U1ZaYkw2ZzE0T05CU3JIQmFJUXFEdlA1dVBJUEpDTENrbGh5SmdCNW9qcDBIY2UzUTU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
-          "related_drugs": [
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9bb331649c99",
       "title": "Asamblea aprueba reforma a la Ley de Diabetes: ¿qué cambia para los pacientes?",
       "published": "2026-12-04T13:33:43+00:00",
@@ -164929,41 +166054,6 @@
               "slug": "ticagrelor",
               "name": "Ticagrelor",
               "url": "/drugs/ticagrelor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fea216295200",
-      "title": "VACUNACIÓN CONTRA EL MENINGOCOCO PARA ADOLESCENTES COMENZARÁ EL 1.º DE DICIEMBRE - Río Negro Ahora",
-      "published": "2026-11-29T21:08:32+00:00",
-      "sources": [
-        {
-          "name": "Río Negro Ahora",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNlFpSFhuQzk3bjRHNndzNnNUTFZMd1hZTURRSlp2M01hM3JidEFJdWJFeDJsalVxT1ZBbUhKV2lCOG44ckkzakl3aEtxaGNGWkhnQjNQblh1YnFIcXFTQVBYYlJuemU5R2NMRVVZMmJJc1BkZEN4UC1BaDZnZjQ3TTVYQ3lxRUxJQWtyTjFtcXdkamVycFUwR1lmVlRUR3VKME1OY1ZROHZ6LTc5eFdLdGE5ZjVoYzdWcVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningococo",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
             }
           ]
         }

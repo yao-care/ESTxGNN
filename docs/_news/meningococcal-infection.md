@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad meningocócica (meningococcal infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad meningocócica (meningococcal infection). 27 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad meningocócica (meningococcal infection). 26 noticias, 3 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre enfermedad meningocócica (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad meningocócica (meningococcal infection)?">
-<strong>enfermedad meningocócica (meningococcal infection)</strong> tiene actualmente <strong>27 noticias</strong> y 3 medicamentos relacionados.
+<strong>enfermedad meningocócica (meningococcal infection)</strong> tiene actualmente <strong>26 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad meningocó
 </ul>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (26)
 
 ### [La enfermedad meningocócica es peligrosa porque sus síntomas, como la fiebre y el dolor de cabeza, se pasan por alto fácilmente.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTNNN2VaOVB0eHA1aGJyd0p4SVNkVFFmVVFTZVNEU2lEY3dUR3BlWW9qbkx2ME5SR3hxZDU5MWVXbWVtWGdpLWRjM1JndFBodzd6RlFnamxnR2Z2dzB3WE5LbzRqVjVHa0VXWWJSVUZkR0tVM0tPLWNzVC1nejJ5YVdtQ3FPV1RIMnVsZHZvRWRsR1pjajE3UA?oc=5)
 
@@ -239,14 +239,6 @@ Fuente: [The Clinic](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWltal
 2026-11-30
 
 Fuente: [El Rionegrense](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV0E2MGJHd3pFZThyRWJPYjNBMmd0Q1huNVJUd0pWVnY4UkROb2RDS1hLV19hb0ozMHBnMlY0Y2xMVUpWbmxrdkJxSFYtMDRHNlBSYndCdmdhU0NLLXhqbUplMTdkWTZqQ251VU9jS0tTN084LTNSX3NsUllsRFZVVHA4ZU1UN09TNG40TDZtMzhBcVFyZWhFVXRTZllmSlk5N2REeEtfM3d2WGJrMmdMLTNEVnptSkZJQmlqTGpDR0ZjdVRtWDNEUXR3a01kMWxU?oc=5)
-
----
-
-### [VACUNACIÓN CONTRA EL MENINGOCOCO PARA ADOLESCENTES COMENZARÁ EL 1.º DE DICIEMBRE - Río Negro Ahora](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNlFpSFhuQzk3bjRHNndzNnNUTFZMd1hZTURRSlp2M01hM3JidEFJdWJFeDJsalVxT1ZBbUhKV2lCOG44ckkzakl3aEtxaGNGWkhnQjNQblh1YnFIcXFTQVBYYlJuemU5R2NMRVVZMmJJc1BkZEN4UC1BaDZnZjQ3TTVYQ3lxRUxJQWtyTjFtcXdkamVycFUwR1lmVlRUR3VKME1OY1ZROHZ6LTc5eFdLdGE5ZjVoYzdWcVE?oc=5)
-
-2026-11-29
-
-Fuente: [Río Negro Ahora](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNlFpSFhuQzk3bjRHNndzNnNUTFZMd1hZTURRSlp2M01hM3JidEFJdWJFeDJsalVxT1ZBbUhKV2lCOG44ckkzakl3aEtxaGNGWkhnQjNQblh1YnFIcXFTQVBYYlJuemU5R2NMRVVZMmJJc1BkZEN4UC1BaDZnZjQ3TTVYQ3lxRUxJQWtyTjFtcXdkamVycFUwR1lmVlRUR3VKME1OY1ZROHZ6LTc5eFdLdGE5ZjVoYzdWcVE?oc=5)
 
 ---
 

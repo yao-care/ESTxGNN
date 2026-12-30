@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre depresión (depression)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre depresión (depression). 31 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre depresión (depression). 33 noticias, 1 medicamentos relacionados."
 permalink: /news/depression/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre depresión (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre depresión (depression)?">
-<strong>depresión (depression)</strong> tiene actualmente <strong>31 noticias</strong> y 1 medicamentos relacionados.
+<strong>depresión (depression)</strong> tiene actualmente <strong>33 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «depresión» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (33)
 
 ### [Abusar del omeprazol podría disparar la depresión, y este es el mecanismo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
 
 2026-12-27
 
 Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
+
+---
+
+### [Distimia, esa depresión prolongada que envuelve - Comunicadores MX](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRk9yUlA3eWI5Y2w2YmViaU1LYS1jZFloU0MzV3NDdWZGQUhLX1pNQW80c3I5Y21KSWp4aTJTaVhOcTU2c3VRMi1YSlVSWUJQa0dIMmZOTk5TQTU2dmhENVFmOVA2TEdibkhyb2RpRENlaWVNZ3Y3WmtUZjJzTmtScG1iSUxDMEpoRW5J?oc=5)
+
+2026-12-27
+
+Fuente: [Comunicadores MX](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRk9yUlA3eWI5Y2w2YmViaU1LYS1jZFloU0MzV3NDdWZGQUhLX1pNQW80c3I5Y21KSWp4aTJTaVhOcTU2c3VRMi1YSlVSWUJQa0dIMmZOTk5TQTU2dmhENVFmOVA2TEdibkhyb2RpRENlaWVNZ3Y3WmtUZjJzTmtScG1iSUxDMEpoRW5J?oc=5)
 
 ---
 
@@ -61,6 +69,14 @@ Fuente: [Proceso](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU2g2V0Jrd
 2026-12-24
 
 Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlVWUTVYejl6N3Vfd05JOGYwSUlsd1ZmeWlEejhFOU9vTDBrTmlCbTJRZHN5Q3FFNHdBYWhMSHVXbnoyRzhaWWI3RTd6VXhlNnpsUnpySm5CZFNLRUZXSkpqcFBIdjE3TFNIc1pJcHlvdDVPdWpLZGtSNDFzSndMRy0wMjBzeUVWVVJ2a2o5eXNLSDRlUzJnQkIxX05oVEN1TmN3ZkJjMl9JS3Raa0wxOE5yNEZYalVST0FBaVdZUVBmdTTSAcgBQVVfeXFMT2V1Z0VmMTBOS3l5T0k2SXFlbHlFakVxbWdpdGlWcnlRS1FYQ3UyRWx5cTJ4YW92VHZwNmZsQk9IckE2UlRYQjMyZEhtRnpDZ1ZDS09IWkdzNlRib2M3MTJaek8tRXc5a25BenhKc2Y2NkhUdnh1Z3V5eTdjbURtbWFudHNsZmM5blBMTVowVERGZ2JCalhDeW1QLW9YYlR2Vl9Za1lsTlVOVHRZWlhDdGdvYmI2Nk53ZXg2M19vMjVlMXNQelFhakQ?oc=5)
+
+---
+
+### [Presión por ser feliz en Navidad puede agudizar la depresión, advierte especialista - El Universal](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUk5xdjUwRkwtWlQ5RG00MXVFZlVyYmRpZW9KV3hDN3d3MTBXZTB3bkU3c3JFclNyVEtOWFZ6MWU2ZFpQRUhkdC1Za3NMWlUwNVhVY1ZiWkdMWDR2bVhNRVZnZUh1aWgxTm9UQjY0WjkxSE1NNm4teW52ak9Ec29HaXFJQk1NMElZbjVJRy1fWVQxeGJpelZiTW8zTkE1QVJHd2dCYS1jNjNCNzdld2JHT0ROQTd5YW1IRllvbk1NWTRrWkhHMUQ0TVlLVHZMdm5hN2lYdm4yOXcxNjZsN1hkWkgzRTJNMGNV0gH8AUFVX3lxTE1nZ1Yyc0Yzb2pZb0o0aXo5OEVSN1NPaVJoWjdIXy1tUFlyN3UtM2RGNWExUDl6ek5ubGFMMGlOeFMtX2VUYnpCNGEtZmhYY0F1anQ3elROLWU0ZEpzZFpObldzOGxWZjdiNDc3cXZSMm01cHk1RU5VN3oxc1J2bnpmN3Rob2RWbWlERWxNMlh1QzVqeFc2M2RxSHBwV0lsXzEyMmtWNnNVX2tDSkUwdXpDeThWMms0ZGVka0ZRaEd2VGc5Q0lJaklGa3pwcUg4cmU5bTNzc3NNUlVzR2tONVBaQ3ZuWVBJT0FZYWtNNjEyU0p6cXdYdWtiQUg3bQ?oc=5)
+
+2026-12-23
+
+Fuente: [El Universal](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUk5xdjUwRkwtWlQ5RG00MXVFZlVyYmRpZW9KV3hDN3d3MTBXZTB3bkU3c3JFclNyVEtOWFZ6MWU2ZFpQRUhkdC1Za3NMWlUwNVhVY1ZiWkdMWDR2bVhNRVZnZUh1aWgxTm9UQjY0WjkxSE1NNm4teW52ak9Ec29HaXFJQk1NMElZbjVJRy1fWVQxeGJpelZiTW8zTkE1QVJHd2dCYS1jNjNCNzdld2JHT0ROQTd5YW1IRllvbk1NWTRrWkhHMUQ0TVlLVHZMdm5hN2lYdm4yOXcxNjZsN1hkWkgzRTJNMGNV0gH8AUFVX3lxTE1nZ1Yyc0Yzb2pZb0o0aXo5OEVSN1NPaVJoWjdIXy1tUFlyN3UtM2RGNWExUDl6ek5ubGFMMGlOeFMtX2VUYnpCNGEtZmhYY0F1anQ3elROLWU0ZEpzZFpObldzOGxWZjdiNDc3cXZSMm01cHk1RU5VN3oxc1J2bnpmN3Rob2RWbWlERWxNMlh1QzVqeFc2M2RxSHBwV0lsXzEyMmtWNnNVX2tDSkUwdXpDeThWMms0ZGVka0ZRaEd2VGc5Q0lJaklGa3pwcUg4cmU5bTNzc3NNUlVzR2tONVBaQ3ZuWVBJT0FZYWtNNjEyU0p6cXdYdWtiQUg3bQ?oc=5)
 
 ---
 

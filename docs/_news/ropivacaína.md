@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ropivacaína. 4 indicaciones predichas."
 permalink: /news/ropivacaína/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Ropivacaína
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ropivacaína?">
-<strong>Ropivacaína</strong> tiene actualmente <strong>40 noticias</strong> y 4 indicaciones predichas.
+<strong>Ropivacaína</strong> tiene actualmente <strong>43 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,33 @@ Esta página combina las indicaciones predichas por IA para Ropivacaína con las
 <li>Trastorno de migraña (migraine disorder)</li>
 <li>migraine with brainstem aura</li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
-<li>dysthymic disorder</li>
+<li class="indication-matched">dysthymic disorder<span class="indication-tag">📰 distimia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ropivacaína/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (40)
+## Noticias relacionadas (43)
+
+### [Distimia puede pasar inadvertida pese a la tristeza persistente, advierte la UNAM - Antena San Luis](https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOXRmSzNTYXpsOUg5eFFWT3N3d3dNUzFBZkhxYVViV2FhM3NKb0UzVnA5MmFHcmhiaWFNR0d1YU9tUU9BVVVkVGlpT1hkdnVMYnV1UmlPT3A3RmR2SXF4SldiWnZaWVNDN1NYcTRCR01HbzVZaFJJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">distimia</span>
+
+<span class="news-basis">Relación: “distimia” → indicación predicha «dysthymic disorder» (L5)</span>
+
+Fuente: [Antena San Luis](https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOXRmSzNTYXpsOUg5eFFWT3N3d3dNUzFBZkhxYVViV2FhM3NKb0UzVnA5MmFHcmhiaWFNR0d1YU9tUU9BVVVkVGlpT1hkdnVMYnV1UmlPT3A3RmR2SXF4SldiWnZaWVNDN1NYcTRCR01HbzVZaFJJ?oc=5)
+
+---
+
+### [Distimia, el trastorno silencioso que puede normalizar la tristeza - El Universal](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZFViQUM1T2tKTWMxdVlLbEM0VlRIc2Rmdkw1amZHZmt6QWIzVEFybUZFdmZ3bE9Oc2VmSkt3aEp0YnFxSmNEZTkxSm9TYncwZ3g3QmFzUlctODFRT0tFOXp3TkNIWkJ2T2pRT1FfUk5kU0NHWG11NHJObVRqQnAyMGF6WkZ5cjB0VVZabDFFZ0FxVXhpaWxZdzd6WWVRb3VDeEpUaWJGazVfMlctYldEMXBMcG1tOFNGY3lTa2xETDdDUzRIMGdYYUsxUGpGcmtsWmRF0gHnAUFVX3lxTE5XemtLVDVTMjhQcjB0cDdsbHFaSGo5eGxmcTZGcEpyX1RNMUFxekNBZDBiZFdLVkNtNmxGZklsUU03WXF0OGF5aVViYUt6OHhBb3NSOHFzdUh2RjlGbGJoLWZMV1lRV01yVkUtdndiR2VrWjc4Nzc1WUl4RlpZRldHcl9oZFM5T1h1aEx1LVJhRUFPa09BbUFpWmRMM2E2TVcxVTh4b2tXM2ZvbGdtVVhRa2YzYVVhNy0yMGNiT1dnV1Q3Y1Z1OHJQaTdjcnJsUmFjWTNXbFBaV1NlVnA1RXhoWnNuTEtDUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">distimia</span>
+
+<span class="news-basis">Relación: “distimia” → indicación predicha «dysthymic disorder» (L5)</span>
+
+Fuente: [El Universal](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZFViQUM1T2tKTWMxdVlLbEM0VlRIc2Rmdkw1amZHZmt6QWIzVEFybUZFdmZ3bE9Oc2VmSkt3aEp0YnFxSmNEZTkxSm9TYncwZ3g3QmFzUlctODFRT0tFOXp3TkNIWkJ2T2pRT1FfUk5kU0NHWG11NHJObVRqQnAyMGF6WkZ5cjB0VVZabDFFZ0FxVXhpaWxZdzd6WWVRb3VDeEpUaWJGazVfMlctYldEMXBMcG1tOFNGY3lTa2xETDdDUzRIMGdYYUsxUGpGcmtsWmRF0gHnAUFVX3lxTE5XemtLVDVTMjhQcjB0cDdsbHFaSGo5eGxmcTZGcEpyX1RNMUFxekNBZDBiZFdLVkNtNmxGZklsUU03WXF0OGF5aVViYUt6OHhBb3NSOHFzdUh2RjlGbGJoLWZMV1lRV01yVkUtdndiR2VrWjc4Nzc1WUl4RlpZRldHcl9oZFM5T1h1aEx1LVJhRUFPa09BbUFpWmRMM2E2TVcxVTh4b2tXM2ZvbGdtVVhRa2YzYVVhNy0yMGNiT1dnV1Q3Y1Z1OHJQaTdjcnJsUmFjWTNXbFBaV1NlVnA1RXhoWnNuTEtDUQ?oc=5)
+
+---
 
 ### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
 
@@ -65,6 +85,16 @@ Fuente: [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUx
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L3)</span>
 
 Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
+
+### [Distimia, esa depresión prolongada que envuelve - Comunicadores MX](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRk9yUlA3eWI5Y2w2YmViaU1LYS1jZFloU0MzV3NDdWZGQUhLX1pNQW80c3I5Y21KSWp4aTJTaVhOcTU2c3VRMi1YSlVSWUJQa0dIMmZOTk5TQTU2dmhENVFmOVA2TEdibkhyb2RpRENlaWVNZ3Y3WmtUZjJzTmtScG1iSUxDMEpoRW5J?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">distimia</span>
+
+<span class="news-basis">Relación: “distimia” → indicación predicha «dysthymic disorder» (L5)</span>
+
+Fuente: [Comunicadores MX](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRk9yUlA3eWI5Y2w2YmViaU1LYS1jZFloU0MzV3NDdWZGQUhLX1pNQW80c3I5Y21KSWp4aTJTaVhOcTU2c3VRMi1YSlVSWUJQa0dIMmZOTk5TQTU2dmhENVFmOVA2TEdibkhyb2RpRENlaWVNZ3Y3WmtUZjJzTmtScG1iSUxDMEpoRW5J?oc=5)
 
 ---
 

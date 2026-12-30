@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>42 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>41 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (41)
 
 ### [Un ensayo clínico con 385 pacientes de 17 países abre una nueva vía para tratar la anemia falciforme y reducir sus crisis de dolor - El Confidencial](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHMxX3lpa3hJUTBvWjAxZGpDNTAxMHdVenRfVktwd3FFTGxPaGtNaVNyY3pGall2VHBlZC1nZWpRQTFLZXh4QVpldDFGWF8xWUNkY0w2N0hGZTNQZ3JEZGx3M2V2VG5ZUk41cGZEeGVvLXBLMEtDWS01YzBsWWI0MkpINDJsSllRTjBWZnBnNkc2UU9Z?oc=5)
 
@@ -451,16 +451,6 @@ Fuente: [El Rionegrense](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV0
 <span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Uc1BaTDlYYkJBYk10VzJUQlN6eXFjbmJfY3htN3JZSlRBRlNSSXhBYVNsM2xjM0F4M0dQeXJOYUdHYW5MMXdtVWlqN2xKclFsVGtUQzRQZTRVVXRTWGkya0Fzd1hRTnJtQmNYaWpn?oc=5)
-
----
-
-### [VACUNACIÓN CONTRA EL MENINGOCOCO PARA ADOLESCENTES COMENZARÁ EL 1.º DE DICIEMBRE - Río Negro Ahora](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNlFpSFhuQzk3bjRHNndzNnNUTFZMd1hZTURRSlp2M01hM3JidEFJdWJFeDJsalVxT1ZBbUhKV2lCOG44ckkzakl3aEtxaGNGWkhnQjNQblh1YnFIcXFTQVBYYlJuemU5R2NMRVVZMmJJc1BkZEN4UC1BaDZnZjQ3TTVYQ3lxRUxJQWtyTjFtcXdkamVycFUwR1lmVlRUR3VKME1OY1ZROHZ6LTc5eFdLdGE5ZjVoYzdWcVE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">meningococo</span>
-
-<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [Río Negro Ahora](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNlFpSFhuQzk3bjRHNndzNnNUTFZMd1hZTURRSlp2M01hM3JidEFJdWJFeDJsalVxT1ZBbUhKV2lCOG44ckkzakl3aEtxaGNGWkhnQjNQblh1YnFIcXFTQVBYYlJuemU5R2NMRVVZMmJJc1BkZEN4UC1BaDZnZjQ3TTVYQ3lxRUxJQWtyTjFtcXdkamVycFUwR1lmVlRUR3VKME1OY1ZROHZ6LTc5eFdLdGE5ZjVoYzdWcVE?oc=5)
 
 ---
 

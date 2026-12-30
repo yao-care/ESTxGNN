@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre POTS (postural orthostatic tachycardia syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre POTS (postural orthostatic tachycardia syndrome). 6 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre POTS (postural orthostatic tachycardia syndrome). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre POTS (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «POTS» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [El Rastre de Pots y la cabalgata completan una Navidad repleta de planes - Las Provincias](https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2VTSHN6SHJrQ19VUEdtWUNxbFRMZzF2UnZQMXJEdHZMX3JFa0ZVMy15LWNOTnJTNVJsUGp4Z1U1aUtTTGVCbndfWnlzSEdmUDh2WUZlMXNjV1FHdl9RamdvcXFEZjBQaW5Sb2s5bFExRVdvV0g1ZGlPNnpYT3JLNmtjWlhLMW5XaENHcXhLQWZsb25ialpLRHRraXk0dmotM2FhcF9RRkF4bkhlVXdraE9fa2t4SlNLYWNFdEpWeVBmdU5wa2fSAcsBQVVfeXFMTTF1NFJHa1A5bm16U3FkenJLLVQ4YWM0Ul9SVGY0STRtcUlOeXhmcFRnUmVTdzBKLWpyeXlZWUxfb3NnNFk1UVc0RXJwekIxRVp0eDhXS1R5RlE2aUVfQ05NUjNmUWFCLVVZR1A5bC1YYzFxUEpkZ19lelBxMk1VZTZndElkaXFZdVhLTUFZYWV1YXQwUFI4T0VHdDd0c0JCaDlJa0R6RDBZbTlPMjItRE5kN3ZCMlVWMHFmM3RTTllmYXBfOEhDLVdaczA?oc=5)
 
@@ -70,14 +70,6 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMENsZV
 2026-12-01
 
 Fuente: [Observatorio Blockchain](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3Zic3VFY2FmSXFqRkVPTl9FMUhWZW53VUR0OGd1WDBYenNPUGdPTnFlM2xENnBKaV93ZmFRWjQ0dkhnT0RwWVR1SVBfcEFyZS0xR01XcGNaOWRYTTZNQnh2QlZsS2pMUURReGN4NHJIZHJoNWhZTnl5R2cyYlBpUkttN21HYTdHUFZFZFp1VQ?oc=5)
-
----
-
-### [POTS Money pierde 5.72 millones de USDT y el token IBS cae casi a cero](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10TUxiYzlnSzd1ZS1idUNPM3R6aWxReWh1dklRa21FdUNPMXdIcmFiSmE2U1ZaYkw2ZzE0T05CU3JIQmFJUXFEdlA1dVBJUEpDTENrbGh5SmdCNW9qcDBIY2UzUTU?oc=5)
-
-2026-11-30
-
-Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10TUxiYzlnSzd1ZS1idUNPM3R6aWxReWh1dklRa21FdUNPMXdIcmFiSmE2U1ZaYkw2ZzE0T05CU3JIQmFJUXFEdlA1dVBJUEpDTENrbGh5SmdCNW9qcDBIY2UzUTU?oc=5)
 
 ---
 
