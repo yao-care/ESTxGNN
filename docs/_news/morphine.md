@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Morphine?">
-<strong>Morphine</strong> tiene actualmente <strong>50 noticias</strong> y 10 indicaciones predichas.
+<strong>Morphine</strong> tiene actualmente <strong>49 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Morphine con las úl
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (50)
+## Noticias relacionadas (49)
 
 ### [Se actualizan los criterios para tratar la migraña: «El objetivo es reducir a la mitad el número de episodios mensuales» - La Voz de Galicia](https://news.google.com/rss/articles/CBMimgJBVV95cUxNd204RHhYc2V1QnJqTjl6VnROUWN4Tzk3dEZBYWdEUWpzVTY3RW9jZE5wOFVTS2hGWHFjZHdGU0dEY2lRLWxGNjBCWWQtSjZ5cXAwamNTSlFtWV9DWEZrRk4tNTZYX2Y0Q1F0bllPMFQ1aFNBUTdIV0JEQU9vZzB3cEVSOUFiZjJDN0ZmZ0NZVVRTVnlKSERIbFFKRmxDZ2I0Ty1Ca19aWlZUREpvZDk0UHhGSlBVdld4MEE1V2Y0d09nSXhOUFlIV0Y2Ql8tN1JxTTFrLUY2SVQzUXZSZUJmMkduN09ER3EyNzNNSUFBMTB3U3hTMnZjd0xtXzRveTQyUzd1SzFsWGw0ZGFyN3p4dGh6ZEFOanJmbkHSAZ8CQVVfeXFMT3I4TG8wekN0U24tS1NUTzUzM2Zkd29VTDdrZ0ZrMUxLSXN0SXUwZkhoeUE2NE10VXB6bi1iTmxEWjhuajM5Z1ZMUWhMZVZ2dDBGT2lKUW80R2FjMTQ4UERSZjFBQ25KclBQdVdfSHRJVG5IR25JT202dGhuNzM3Um9LZXV2QkR3ZXRSd0RqZUpJblJsZVhRN1BNLVlwMm5SRGhtbV8yWFdRR2hKclFaRWVLNi1ob3VHX2JSUWhuR3ZlTldwOHFqdURweFZmYXh4R3ktRnFGUk1uYmFwV0J6ZWZkV2FialRWQThtSmxDd24ydWpxaTVnbFZUaGs0c29uVmFsM09US1JKOC1OaV9HSXJyamR0MnVQbFE2YWR6eTQ?oc=5)
 
@@ -531,16 +531,6 @@ Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi8gF
 <span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 
 Fuente: [Telecinco](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
-
----
-
-### [Jornada de presentación del proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFV5ZjF3Tk8wVl9NS3FUZkNHVEFwMjF0ekl5NDNvUVVPVXhZcUhwQmpkR3Y3ejJXWTZoQWtSMzZOdUIwNTNQamxWbDRJWUdubWFVaF9VME1yTHZLblBqTkdwLWFLRGxIdjU1MHZOTUEzbTJmNDZmNU9sd3VsVVRWY1kzMWVUWEVjTUVod3RWcFA1NXA5SmZCc2Z2TnNHb1VGY2c5SlliQ2xpaWU1ZTFBZy1ES2VvcXY0SzhzWE1UOXdBcW5abk43Sg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
-
-<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
-
-Fuente: [ibs.GRANADA](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFV5ZjF3Tk8wVl9NS3FUZkNHVEFwMjF0ekl5NDNvUVVPVXhZcUhwQmpkR3Y3ejJXWTZoQWtSMzZOdUIwNTNQamxWbDRJWUdubWFVaF9VME1yTHZLblBqTkdwLWFLRGxIdjU1MHZOTUEzbTJmNDZmNU9sd3VsVVRWY1kzMWVUWEVjTUVod3RWcFA1NXA5SmZCc2Z2TnNHb1VGY2c5SlliQ2xpaWU1ZTFBZy1ES2VvcXY0SzhzWE1UOXdBcW5abk43Sg?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (30)
 
 ### [De la muerte casi segura al envejecimiento: la historia del estudio más largo sobre el sida en el mundo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2twbXlWaGpwZUV2STZVQ2hUdlNrMml5eFhOMmg4YnV0TVBoeDJZN1ZUR3ZFRlNnQ09hdWNrcnRVSTI2alcwcmppdEs0NHpQVGpkX1kzdFd2UzFad0dKVzJBazczUGtEMVc1M0FESk0yZjREc01BSng4bE1EdkZGNzVfMDMwRkU1d2t5TW1VYW93azBvTDYxVlUzMVF3a0NWQkFvek9Qd3ZCM1VxT1BabmY3bnh5d0cxYjdhZk80VE4wbVdsbE92Ymk4MHQxdzRZMF9ib2FxTkNFTmxsUU5FMUFDN3Jrdm1T0gGDAkFVX3lxTFB3VnBubnh4ZmNLUV9pbHlCMkF2OHJUR1ZGaFFNNkJKUTdkbnhNR3lIYzloMW5rNmFLR0I2T2FPcjM5ODRneHB1dTA4ajVNbktnS1AzSVJmdHlxaW5sUHkwaHRmWGFFSEZYR3ZQY3ZvX1hCNy10MVdVNXRsRmRGZS0xbkdaT0ExSzJkenA3QlRtUUxDNkVoU3M4TEVqZmEyY1U3N2szLTlLSXduUjZxS0NRZ3cyRDhIdFJmRzlCTXJ6YmIzTTUtN2pvaDhKTkFKaWtYOHFDdWVwWUhsUV9CcXpQWm5zZDl0QlFPb0R5V2JZR3cwa2ZLM1F1T3hvbmY5a2txT1E?oc=5)
 
@@ -341,16 +341,6 @@ Fuente: [Señal Memoria](https://news.google.com/rss/articles/CBMifEFVX3lxTE1WQm
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [Salud por Derecho](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVG5NcktWXzg3YlVUSFBsekxNRW5MSm9ybTR5UWdOeWVYRXBUaDBuZElhdnJLaUR4c0x2czVCT2RIYjRRSzBvQW11UFZBZ19JSjlCQ2ltSFU2eXpOVGpDZXR0REdJdXJxZGJrMjU4SEdId19qdG9pREl1TXJERUlONDBn?oc=5)
-
----
-
-### [Avances en la lucha contra el VIH y el SIDA | 30 de noviembre de 2026 | Escúchelo ahora](https://news.google.com/rss/articles/CBMipgFBVV95cUxOc1BVLVVheEJ6dThCLTJlMHVDX0stOUlURFU4dTM1dDFqdXFRUkliX2swYTRYNzR2eE9wd3NwS1k0U1pmZFFzN3dIczhUTmhvZHFEeksxWEFnODE5Rmd3X2U0QTltSjRQM2tRdUQ4TkE0eHltNXlPZlRqRWw2TXJBMGxmOVBDZjJqVXVxVUdfSVVGbmNLMEYwSmFzejBhVnpHVGpxWDVR?oc=5)
-
-2026-11-30 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [CódigoF](https://news.google.com/rss/articles/CBMipgFBVV95cUxOc1BVLVVheEJ6dThCLTJlMHVDX0stOUlURFU4dTM1dDFqdXFRUkliX2swYTRYNzR2eE9wd3NwS1k0U1pmZFFzN3dIczhUTmhvZHFEeksxWEFnODE5Rmd3X2U0QTltSjRQM2tRdUQ4TkE0eHltNXlPZlRqRWw2TXJBMGxmOVBDZjJqVXVxVUdfSVVGbmNLMEYwSmFzejBhVnpHVGpxWDVR?oc=5)
 
 ---
 

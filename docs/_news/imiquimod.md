@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imiquimod. 10 indicaciones predichas."
 permalink: /news/imiquimod/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Imiquimod
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imiquimod?">
-<strong>Imiquimod</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Imiquimod</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Imiquimod con las ú
 <p><a href="{{ '/drugs/imiquimod/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Descubren por qué algunas lesiones precancerosas de la boca progresan hasta convertirse en cáncer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTmdSN2IyWkJpdlU5YmhsMnJVaHBYQ3VVZ3QxRFQxUV9IdXo3dFRXZUNkMUVLQmNWb3RSVWh1SXh5aVhpUWl3VmR0ZzNRamhpZktFMGFfZGM1ZnRkWENINVJEMm1TZXVKMzNZb1lTSXBpWTkyMVJ3MXFzRGF0dXk0WFg4VVVkRVdGUTJlYkNDYmtoVGtGVkVRX0hSNVlOLVdNQ3F0TE5kVlFDY3kzSWo4R3ZoX0hUVFk1QWNDcFA2Y3Nrb0lPNGI0R0VwbEgtTDAtcFZ2ZUo0WmF2ZU1iblEwV3Zn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">lesiones precancerosas</span>
+
+<span class="news-basis">Relación: “lesiones precancerosas” → indicación predicha «Neoplasia premaligna (pre-malignant neoplasm)» (L5)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTmdSN2IyWkJpdlU5YmhsMnJVaHBYQ3VVZ3QxRFQxUV9IdXo3dFRXZUNkMUVLQmNWb3RSVWh1SXh5aVhpUWl3VmR0ZzNRamhpZktFMGFfZGM1ZnRkWENINVJEMm1TZXVKMzNZb1lTSXBpWTkyMVJ3MXFzRGF0dXk0WFg4VVVkRVdGUTJlYkNDYmtoVGtGVkVRX0hSNVlOLVdNQ3F0TE5kVlFDY3kzSWo4R3ZoX0hUVFk1QWNDcFA2Y3Nrb0lPNGI0R0VwbEgtTDAtcFZ2ZUo0WmF2ZU1iblEwV3Zn?oc=5)
+
+---
 
 ### [Detectan una señal inflamatoria que podría determinar qué lesiones precancerosas evolucionan a cáncer de pulmón - IM Médico](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGd0LU54Sk5CM2VJblFKQ0hHUDBoTlZodzlwRmc4WTRrRnBfX05MaXZ1MTgyd2pLc3RzdTRsYmpIUkcyV05UZFg2YmFPX2hrbGZTTkNRakdkSXppSXdxdFBwamlGVmt2Tk5HbllvMXhLcWZFYjlQd2V5TFFrcXZLMDVyV1BPTzdFaTdESVkyYTIxYnY5SGF0Rm9aRVJtNDdYaHlCT2dPcW5ES3JFM0NtMDNuaTQ0MHZCRThoaVVn0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
 

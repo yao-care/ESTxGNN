@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Natalizumab?">
-<strong>Natalizumab</strong> tiene actualmente <strong>8 noticias</strong> y 5 indicaciones predichas.
+<strong>Natalizumab</strong> tiene actualmente <strong>9 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Natalizumab con las 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
 
 ### [Un pitogüé rescatado en Alberdi necesita ayuda para superar una bronquitis y quemaduras - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
 
@@ -46,6 +46,16 @@ Esta página combina las indicaciones predichas por IA para Natalizumab con las 
 <span class="news-basis">Relación: “bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
 
 Fuente: [La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
+
+---
+
+### [Ampliar el acceso a fármacos biológicos para pacientes con psoriasis.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWHJpclNqeEV0NDRiMWNza1kzTEVxTGgwRDQ3R01QZTBiRE5wcW5reF91dVlJSXpVcnY1NDVfVVBpc1dabmZIOXJ6Y1U5NjZnRkJWVVhNX2REZ011VEVDa3FuVXV1SUlrd1ZwaXVmVTRhY3NTeGhFaFlUdHNGZmhKRUJqbTVWN0IzdFVOdFUzS3o?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Relación: “psoriasis” → indicación predicha «psoriasis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWHJpclNqeEV0NDRiMWNza1kzTEVxTGgwRDQ3R01QZTBiRE5wcW5reF91dVlJSXpVcnY1NDVfVVBpc1dabmZIOXJ6Y1U5NjZnRkJWVVhNX2REZ011VEVDa3FuVXV1SUlrd1ZwaXVmVTRhY3NTeGhFaFlUdHNGZmhKRUJqbTVWN0IzdFVOdFUzS3o?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre isquemia (ischemic disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre isquemia (ischemic disease). 5 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre isquemia (ischemic disease). 7 noticias, 1 medicamentos relacionados."
 permalink: /news/ischemic-disease/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre isquemia (ischemic disease)?">
-<strong>isquemia (ischemic disease)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
+<strong>isquemia (ischemic disease)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «isquemia» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (7)
+
+### [Terapia celular y biomateriales se alían para mejorar la función cardíaca tras la isquemia - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFBhRWNqcUh1ZTIxd1hxTFZDXy1JeEdLVlU5elI2d1RKUjVwaVRuSlJrTk9xbjNTZENWNVExTlQyOTdPYTJVQ3QtaTh4OTRmVTJ1NDFFSTRlSTZ2eWpfVWZzZEgwb2paVVcxek80aTVKbm5lOFZ5bzdlLVh2NEFSSHBvYThPdHhDWm04NDlRd000WmVWSkpwWWlGc1JPYTJ0UFJCVjdhMnpmdVpkT0U2QlFNZjVuQ193SnhVNFltaU_SAbsBQVVfeXFMTjRIbElOdTJlSGQzVjU2M0gxY2xwRnhSNlRoYXNRUFR4UGVtRTFwZEg0UDdxMXZibm5MYkRxaHdnZkVzYVl5SmJJc01WUW1mVGh4al9jMElValdHZ1dZQUlyQjhscUFyUG15VHBBMDBybEdJRmtHd1hVaV9hVjNiYW5IX0x5a3o3U0ljTXlDd1dYSmZCdnMzcWNxV1VXM29NNjlmbk9pcnI3Z21oZDl6ZG9PODE2NzdtYUg1aw?oc=5)
+
+2026-12-30
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFBhRWNqcUh1ZTIxd1hxTFZDXy1JeEdLVlU5elI2d1RKUjVwaVRuSlJrTk9xbjNTZENWNVExTlQyOTdPYTJVQ3QtaTh4OTRmVTJ1NDFFSTRlSTZ2eWpfVWZzZEgwb2paVVcxek80aTVKbm5lOFZ5bzdlLVh2NEFSSHBvYThPdHhDWm04NDlRd000WmVWSkpwWWlGc1JPYTJ0UFJCVjdhMnpmdVpkT0U2QlFNZjVuQ193SnhVNFltaU_SAbsBQVVfeXFMTjRIbElOdTJlSGQzVjU2M0gxY2xwRnhSNlRoYXNRUFR4UGVtRTFwZEg0UDdxMXZibm5MYkRxaHdnZkVzYVl5SmJJc01WUW1mVGh4al9jMElValdHZ1dZQUlyQjhscUFyUG15VHBBMDBybEdJRmtHd1hVaV9hVjNiYW5IX0x5a3o3U0ljTXlDd1dYSmZCdnMzcWNxV1VXM29NNjlmbk9pcnI3Z21oZDl6ZG9PODE2NzdtYUg1aw?oc=5)
+
+---
+
+### [En pacientes con insuficiencia cardíaca o isquemia miocárdica, se debe observar dolor en el pecho y dificultad para respirar, lo que puede generar sospecha de shock cardiogénico.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWFZdnpualFwd05GZy1Zb3FtaDNjNER4d1NuZEF3MUc4N3BZNlVBN3VJcjR0ckgtRDRJNUhQLVFWUmdjMHFXUkZMNnk1dWRPaHZCTXVZaWp5MlJyYXZ5MU5xVGphNEFZektFazMwa2M0RC1TTHcxVnZ2UDlIei12UC11d19rRDBRMk53VEc1NG5xVTRWdWdFeA?oc=5)
+
+2026-12-30
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWFZdnpualFwd05GZy1Zb3FtaDNjNER4d1NuZEF3MUc4N3BZNlVBN3VJcjR0ckgtRDRJNUhQLVFWUmdjMHFXUkZMNnk1dWRPaHZCTXVZaWp5MlJyYXZ5MU5xVGphNEFZektFazMwa2M0RC1TTHcxVnZ2UDlIei12UC11d19rRDBRMk53VEc1NG5xVTRWdWdFeA?oc=5)
+
+---
 
 ### [Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR19CeEttUU0xT1NiczFOVUNFZlpiVkpwUTh2Q3FqN0c5N29LRHlwY1d2SnE4S0U1MEhDTTJrSmZ1X3ZTb0ZLOXB6RjdvNlZReTN5ejNxUFE0S1hTVG1ieExyQi1DYXhuQ0tMTVFYQTJmaVN2aHhpdWxsbXFyeHZJT2I4SDB1YnVIbXhHYVY4b0pVb1lpZkZ6a1REZ0gyeDBOYnFuLVBvc2R2a0dSdEcxRTNJdlBseGhnQWc3X0wxdTNHZW1HTXNPbzdzUHJGQ1JrZmFjZ1h3?oc=5)
 

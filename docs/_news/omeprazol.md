@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Omeprazol. 1 indicaciones predichas."
 permalink: /news/omeprazol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Omeprazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omeprazol?">
-<strong>Omeprazol</strong> tiene actualmente <strong>4 noticias</strong> y 1 indicaciones predichas.
+<strong>Omeprazol</strong> tiene actualmente <strong>5 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Omeprazol con las ú
 <p><a href="{{ '/drugs/omeprazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [¿Por qué el ISP emitió alerta farmacéutica por Omeprazol y Propofol? - Página 7](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbF9pTWhfcDJqa3JubEhYYUIxODJBMkYwSFNCWFFoV21vVE5WXzVMSHd0NDE1dkNKSnhRXzU4eElwY2NsbWdXUS1ac3FSMzRLZnpfTU1RN3dpQlZOWnlOZDB0a2VuSnJhNlNpbUVxZENYNW50ZzA3Qzg5STctU01QTUktclpWSWNUVzViZWNtTkd1TWZiaHpuOTRSNjI4WV9RbDJ2b05OTnhUT0lMWTZwQU52cWFKRF80dGJ1Nmh6VTlPWEVHQWVkYjIzdWbSAdIBQVVfeXFMT3ZsZURjQlpjTDlhSVZ5a1p2TmEyWnh2Q2FfeV95RGVocUR4ZlUwelJXTDVQWERLcnh1ZUZ6b3BUNjAzZE5zbVBJUVBpOWZ2bTVTb1BPOERiTmw1bFBNcWpEX0hYLW9kdlVPdWJGcXBOY3F5cl9YWkFYenR6a0puUEhLZ0lEc0pteGpOYnpZeC1EZEplektYZ2MySGs3NEVrcnEtVzhXWk0ybXlfZkVCT1Fqd0lkSjlqZWdaYUlmb29lN3l6YkVPNGpabHZ0VDFsZ0d3?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Omeprazol</span> <span class="news-drug-tag">Propofol</span>
+
+<span class="news-basis">Relación: “omeprazol” → la noticia menciona este medicamento</span>
+
+Fuente: [Página 7](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbF9pTWhfcDJqa3JubEhYYUIxODJBMkYwSFNCWFFoV21vVE5WXzVMSHd0NDE1dkNKSnhRXzU4eElwY2NsbWdXUS1ac3FSMzRLZnpfTU1RN3dpQlZOWnlOZDB0a2VuSnJhNlNpbUVxZENYNW50ZzA3Qzg5STctU01QTUktclpWSWNUVzViZWNtTkd1TWZiaHpuOTRSNjI4WV9RbDJ2b05OTnhUT0lMWTZwQU52cWFKRF80dGJ1Nmh6VTlPWEVHQWVkYjIzdWbSAdIBQVVfeXFMT3ZsZURjQlpjTDlhSVZ5a1p2TmEyWnh2Q2FfeV95RGVocUR4ZlUwelJXTDVQWERLcnh1ZUZ6b3BUNjAzZE5zbVBJUVBpOWZ2bTVTb1BPOERiTmw1bFBNcWpEX0hYLW9kdlVPdWJGcXBOY3F5cl9YWkFYenR6a0puUEhLZ0lEc0pteGpOYnpZeC1EZEplektYZ2MySGs3NEVrcnEtVzhXWk0ybXlfZkVCT1Fqd0lkSjlqZWdaYUlmb29lN3l6YkVPNGpabHZ0VDFsZ0d3?oc=5)
+
+---
 
 ### [ISP emite alerta farmacéutica por medicamento omeprazol: laboratorio comenzó retiro voluntario](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkNfWU03b3ZjM0djWHV2YlVLTTQzU3VDdEZDSXIxeGFxRENzU0szWktqTjd6R2h6ZEFNT1dGMEJib1N3NjNoN1dLcmFsYXN6M1hTay1CNHozUFNfR3VGbm1ESXRfMVAteEthV2ZtVFIwYVVrUWdZanJhdWpZeWJudlNIMmFzbUJiYkUxZ1M2SHBocXpnZ1Q4T2dYMDNrZ21BUlVHXzFsMllWSWlRVWRqUUplZVEwWUgzYmtMWEVJdW9zd9IBxwFBVV95cUxNZVJ5azZmVkVWMk1Cc2xxaVNPYUlvMjN1NHkwcVA0SXlwamRsVW5PX2RNZWJRQXFVcUVveDE0d1M5LUpveTFIZTItVVdnMVU4LWFBSkpMa29DVEJ3dnNyLUpuZWQzSXlMcDFtaUlVNllfLVlaT1hfX3FzNlp2OVFwampveDdIbzd3RWNicHp5dG9ybEc2QmVaeHBvbVFuVmdpNmR3UENFQTFKWUd6VFA1T05RcElYUUJqMk12YkVIVnowcDFCTDNN?oc=5)
 

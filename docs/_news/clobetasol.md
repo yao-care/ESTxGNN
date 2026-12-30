@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 
 ## Noticias relacionadas (50)
 
+### [Misiones acorta caminos contra el cáncer con un Banco de Drogas propio y más de 11 mil testeos de VPH](https://news.google.com/rss/articles/CBMixAFBVV95cUxOVTE5OFdGLVpjSm9tanNDMEoxeHpMTUF1eXFfdEhvaFgyaGdNWF9namVQNnppWWRWUlJ3blRNN0RLZWVyaGpkUjkwYThxYTJfdlppc3hzeVhLY1NtU3BqejZvcEt0VXdmMllNVEx3V3kyMFVpTDJEUWxRNGJ6R0FGN25QVFZSMWNYWFV5SkdBREhpNnNWdkZUOHdaSHVObUlwN1dCa2ZiWEtOSGV2ZllwMk0wZmxRczcyQW0tbUFBeF9GTU9S?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Economis](https://news.google.com/rss/articles/CBMixAFBVV95cUxOVTE5OFdGLVpjSm9tanNDMEoxeHpMTUF1eXFfdEhvaFgyaGdNWF9namVQNnppWWRWUlJ3blRNN0RLZWVyaGpkUjkwYThxYTJfdlppc3hzeVhLY1NtU3BqejZvcEt0VXdmMllNVEx3V3kyMFVpTDJEUWxRNGJ6R0FGN25QVFZSMWNYWFV5SkdBREhpNnNWdkZUOHdaSHVObUlwN1dCa2ZiWEtOSGV2ZllwMk0wZmxRczcyQW0tbUFBeF9GTU9S?oc=5)
+
+---
+
 ### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">Anafilaxia</span>
@@ -102,6 +112,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWTljMjltT
 <span class="news-basis">Relación: “oncología” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMifEFVX3lxTE5US3pJa0k1dG9CS2padm15Sk9VYzI4RGluTUxSZVNPTnMyMXZuTjBCTGRyMnUzal92WU13Vll6aVoyZlR5QnFIWWpOajQtNjBmeVFFQ0J4cDF2dlZnLXVqeUJsdFplbVFicWdtN2d2SjR2M21wa2NfaHZDZDE?oc=5)
+
+---
+
+### [Descubren por qué algunas lesiones precancerosas de la boca progresan hasta convertirse en cáncer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTmdSN2IyWkJpdlU5YmhsMnJVaHBYQ3VVZ3QxRFQxUV9IdXo3dFRXZUNkMUVLQmNWb3RSVWh1SXh5aVhpUWl3VmR0ZzNRamhpZktFMGFfZGM1ZnRkWENINVJEMm1TZXVKMzNZb1lTSXBpWTkyMVJ3MXFzRGF0dXk0WFg4VVVkRVdGUTJlYkNDYmtoVGtGVkVRX0hSNVlOLVdNQ3F0TE5kVlFDY3kzSWo4R3ZoX0hUVFk1QWNDcFA2Y3Nrb0lPNGI0R0VwbEgtTDAtcFZ2ZUo0WmF2ZU1iblEwV3Zn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">lesiones precancerosas</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTmdSN2IyWkJpdlU5YmhsMnJVaHBYQ3VVZ3QxRFQxUV9IdXo3dFRXZUNkMUVLQmNWb3RSVWh1SXh5aVhpUWl3VmR0ZzNRamhpZktFMGFfZGM1ZnRkWENINVJEMm1TZXVKMzNZb1lTSXBpWTkyMVJ3MXFzRGF0dXk0WFg4VVVkRVdGUTJlYkNDYmtoVGtGVkVRX0hSNVlOLVdNQ3F0TE5kVlFDY3kzSWo4R3ZoX0hUVFk1QWNDcFA2Y3Nrb0lPNGI0R0VwbEgtTDAtcFZ2ZUo0WmF2ZU1iblEwV3Zn?oc=5)
 
 ---
 
@@ -425,6 +445,16 @@ Fuente: [Zona Cero](https://news.google.com/rss/articles/CBMiugFBVV95cUxNME9QVGU
 
 ---
 
+### [Aragón impulsa el programa de Cribado Poblacional de Cáncer de Cérvix - El Diario de Huesca](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkVvT0didGhwa0JSODNoZXdrYVFHQzlFUVZRVkJPQm1yRHNNeV9ja1E4cndXNExULV9vVXBJaGxoNGN2bzl2YnRJTV9RQ3FWM3F3c2s5eVM5UDhVc2JrbEN2T05ZNjJBdC1SU1NyclNBMmdZNXpxSEwwNVJ6bDBZMnhhMHJWMVluWExsOVNxbFdsYmFrb2tLTVd6Z0E5RlR4V0pSLUlveG16bXBldWdlVEVCYlFUXzlJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [El Diario de Huesca](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkVvT0didGhwa0JSODNoZXdrYVFHQzlFUVZRVkJPQm1yRHNNeV9ja1E4cndXNExULV9vVXBJaGxoNGN2bzl2YnRJTV9RQ3FWM3F3c2s5eVM5UDhVc2JrbEN2T05ZNjJBdC1SU1NyclNBMmdZNXpxSEwwNVJ6bDBZMnhhMHJWMVluWExsOVNxbFdsYmFrb2tLTVd6Z0E5RlR4V0pSLUlveG16bXBldWdlVEVCYlFUXzlJ?oc=5)
+
+---
+
 ### [Contará Guadalupe con el primer Centro Regional de Oncología del país - La Jornada Zacatecas](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0dHWUdYOHFRUkR4aFZ6c0w4akZSZDgteFBJcHliMzNPeVhEVkFRTzVZbGhSaWVrUVl3WGNEMzZ4NEM4aTlqM1BJX3M0YXItY3l3cjVtNWFFb0lFU1N2SzBCZzdMTTBxNnVjZVY2NzdJS2RYcFBtMFpTanExWUxZNnlSQ214ajJiakxybWVVakdmZVhxM09ROEkxLWw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">oncología</span>
@@ -502,36 +532,6 @@ Fuente: [El Quindiano](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejBj
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1KZU9rcUFaeHFfNXhwZmVTUTd2YnpNREQwcDNFTlNHX0FxbTQ5NzlfblVUbm1VRTdBYmpNWHpNRWhTdi16VEZsSW9yaFhhMGt5QW9FZl9JcE02VDRB?oc=5)
-
----
-
-### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
-
----
-
-### [Desarrollan nanofármacos que combinan quimioterapia y calor magnético contra el cáncer colorrectal - Diario de Salud](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ0xDS25HNS1lWGNsRHBmM2RzX2RORTg0bmFzalJqd1QtWHJ3LTJmVF8zNURXcjNZMHFmWEZkdXhHMVJvcXl4SGo2ZGNKVGJfYlVLQ1hPU3gwVFJNdUtLMi1aci1mNlJrb1VWWDhqN1VYNTNYMXBlUThLOEx0MzhMcmtZVmc4OG9kYXpnZEFTTTdXalRRM2FuZU9Ua3h6UnZvdXRPeEM1VnU0X19VNV9xTzhnZzd3VDRBZTEwT3k4UHg1SEZsVHFTX0FOOC1ZTU13Nl8yMW53cjZSZ2hfd2puYkpReDJQQQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ0xDS25HNS1lWGNsRHBmM2RzX2RORTg0bmFzalJqd1QtWHJ3LTJmVF8zNURXcjNZMHFmWEZkdXhHMVJvcXl4SGo2ZGNKVGJfYlVLQ1hPU3gwVFJNdUtLMi1aci1mNlJrb1VWWDhqN1VYNTNYMXBlUThLOEx0MzhMcmtZVmc4OG9kYXpnZEFTTTdXalRRM2FuZU9Ua3h6UnZvdXRPeEM1VnU0X19VNV9xTzhnZzd3VDRBZTEwT3k4UHg1SEZsVHFTX0FOOC1ZTU13Nl8yMW53cjZSZ2hfd2puYkpReDJQQQ?oc=5)
-
----
-
-### [Identifican diez bacterias en la saliva asociadas con mayor riesgo de recaída del cáncer](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXNFMlByMGh3R0hJM3VYRkUxaXp5Q1E3Nmh1dDdQMlFsby03YWxneXc0ZWlJbXozLWtRRTNNeFB2TXhvcEFNYTZFcEM1MDg4OFN6a2taWjA4OF9kZVpEdm04cDVmWnlUMVJkZ2J1ejdRTlNPWWszRG50ajdJRU9pdDI2dkNibElQTHBsTHZrMnNUaVBfb2ZYUllRaW5VR0NyRDB4VXM0ekhjNXlwMXJXNUFJbEJwMUZObDBFbWY5ZTdiMG5UM0Rnb0NiUl96UQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [DiarioDigitalRD](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXNFMlByMGh3R0hJM3VYRkUxaXp5Q1E3Nmh1dDdQMlFsby03YWxneXc0ZWlJbXozLWtRRTNNeFB2TXhvcEFNYTZFcEM1MDg4OFN6a2taWjA4OF9kZVpEdm04cDVmWnlUMVJkZ2J1ejdRTlNPWWszRG50ajdJRU9pdDI2dkNibElQTHBsTHZrMnNUaVBfb2ZYUllRaW5VR0NyRDB4VXM0ekhjNXlwMXJXNUFJbEJwMUZObDBFbWY5ZTdiMG5UM0Rnb0NiUl96UQ?oc=5)
 
 ---
 

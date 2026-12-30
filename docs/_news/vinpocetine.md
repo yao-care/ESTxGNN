@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Vinpocetine?">
-<strong>Vinpocetine</strong> tiene actualmente <strong>6 noticias</strong> y 7 indicaciones predichas.
+<strong>Vinpocetine</strong> tiene actualmente <strong>7 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Esta página combina las indicaciones predichas por IA para Vinpocetine con las 
 <li><strong>Nivel de evidencia</strong>: L5</li>
 <li><strong>Indicaciones predichas (7)</strong>:<ul>
 <li>Enfermedad de las arterias coronarias (coronary artery disease)</li>
-<li>myocardial ischemia</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 isquemia miocárdica</span></li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 <li>lissencephaly</li>
 <li>alexia</li>
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Vinpocetine con las 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [En pacientes con insuficiencia cardíaca o isquemia miocárdica, se debe observar dolor en el pecho y dificultad para respirar, lo que puede generar sospecha de shock cardiogénico.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWFZdnpualFwd05GZy1Zb3FtaDNjNER4d1NuZEF3MUc4N3BZNlVBN3VJcjR0ckgtRDRJNUhQLVFWUmdjMHFXUkZMNnk1dWRPaHZCTXVZaWp5MlJyYXZ5MU5xVGphNEFZektFazMwa2M0RC1TTHcxVnZ2UDlIei12UC11d19rRDBRMk53VEc1NG5xVTRWdWdFeA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">isquemia miocárdica</span> <span class="news-indication-tag">isquemia</span>
+
+<span class="news-basis">Relación: “isquemia miocárdica” → indicación predicha «myocardial ischemia» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWFZdnpualFwd05GZy1Zb3FtaDNjNER4d1NuZEF3MUc4N3BZNlVBN3VJcjR0ckgtRDRJNUhQLVFWUmdjMHFXUkZMNnk1dWRPaHZCTXVZaWp5MlJyYXZ5MU5xVGphNEFZektFazMwa2M0RC1TTHcxVnZ2UDlIei12UC11d19rRDBRMk53VEc1NG5xVTRWdWdFeA?oc=5)
+
+---
 
 ### [Parada cardiaca sin retorno de la circulación espontánea: ¿es la enfermedad coronaria más compleja?](https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1RKbFFyalRWYzRzOGFSdllBYjVBc25rcEtQR1BNZ3VWdG1Za1pMNl9HUU1FU013VldUeU9FWURUMVQyQS1DQS1CZXJvelJKQTR6V0hHbkpNdnY3MXU4a1dFbXZMWmtRNGxLcDdXbE5ZX0x2Qk5kQno2QXJfekZwSV9OOF9iNXZ1ZUlVdHNnYzgtTXNjQzJvOGN3UllhemFBRThMV3Z6U3k4Zy1BZmc?oc=5)
 

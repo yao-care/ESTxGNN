@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Propofol?">
-<strong>Propofol</strong> tiene actualmente <strong>44 noticias</strong> y 5 indicaciones predichas.
+<strong>Propofol</strong> tiene actualmente <strong>45 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Propofol con las úl
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (44)
+## Noticias relacionadas (45)
+
+### [¿Por qué el ISP emitió alerta farmacéutica por Omeprazol y Propofol? - Página 7](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbF9pTWhfcDJqa3JubEhYYUIxODJBMkYwSFNCWFFoV21vVE5WXzVMSHd0NDE1dkNKSnhRXzU4eElwY2NsbWdXUS1ac3FSMzRLZnpfTU1RN3dpQlZOWnlOZDB0a2VuSnJhNlNpbUVxZENYNW50ZzA3Qzg5STctU01QTUktclpWSWNUVzViZWNtTkd1TWZiaHpuOTRSNjI4WV9RbDJ2b05OTnhUT0lMWTZwQU52cWFKRF80dGJ1Nmh6VTlPWEVHQWVkYjIzdWbSAdIBQVVfeXFMT3ZsZURjQlpjTDlhSVZ5a1p2TmEyWnh2Q2FfeV95RGVocUR4ZlUwelJXTDVQWERLcnh1ZUZ6b3BUNjAzZE5zbVBJUVBpOWZ2bTVTb1BPOERiTmw1bFBNcWpEX0hYLW9kdlVPdWJGcXBOY3F5cl9YWkFYenR6a0puUEhLZ0lEc0pteGpOYnpZeC1EZEplektYZ2MySGs3NEVrcnEtVzhXWk0ybXlfZkVCT1Fqd0lkSjlqZWdaYUlmb29lN3l6YkVPNGpabHZ0VDFsZ0d3?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Omeprazol</span> <span class="news-drug-tag">Propofol</span>
+
+<span class="news-basis">Relación: “propofol” → la noticia menciona este medicamento</span>
+
+Fuente: [Página 7](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbF9pTWhfcDJqa3JubEhYYUIxODJBMkYwSFNCWFFoV21vVE5WXzVMSHd0NDE1dkNKSnhRXzU4eElwY2NsbWdXUS1ac3FSMzRLZnpfTU1RN3dpQlZOWnlOZDB0a2VuSnJhNlNpbUVxZENYNW50ZzA3Qzg5STctU01QTUktclpWSWNUVzViZWNtTkd1TWZiaHpuOTRSNjI4WV9RbDJ2b05OTnhUT0lMWTZwQU52cWFKRF80dGJ1Nmh6VTlPWEVHQWVkYjIzdWbSAdIBQVVfeXFMT3ZsZURjQlpjTDlhSVZ5a1p2TmEyWnh2Q2FfeV95RGVocUR4ZlUwelJXTDVQWERLcnh1ZUZ6b3BUNjAzZE5zbVBJUVBpOWZ2bTVTb1BPOERiTmw1bFBNcWpEX0hYLW9kdlVPdWJGcXBOY3F5cl9YWkFYenR6a0puUEhLZ0lEc0pteGpOYnpZeC1EZEplektYZ2MySGs3NEVrcnEtVzhXWk0ybXlfZkVCT1Fqd0lkSjlqZWdaYUlmb29lN3l6YkVPNGpabHZ0VDFsZ0d3?oc=5)
+
+---
 
 ### [Se actualizan los criterios para tratar la migraña: «El objetivo es reducir a la mitad el número de episodios mensuales» - La Voz de Galicia](https://news.google.com/rss/articles/CBMimgJBVV95cUxNd204RHhYc2V1QnJqTjl6VnROUWN4Tzk3dEZBYWdEUWpzVTY3RW9jZE5wOFVTS2hGWHFjZHdGU0dEY2lRLWxGNjBCWWQtSjZ5cXAwamNTSlFtWV9DWEZrRk4tNTZYX2Y0Q1F0bllPMFQ1aFNBUTdIV0JEQU9vZzB3cEVSOUFiZjJDN0ZmZ0NZVVRTVnlKSERIbFFKRmxDZ2I0Ty1Ca19aWlZUREpvZDk0UHhGSlBVdld4MEE1V2Y0d09nSXhOUFlIV0Y2Ql8tN1JxTTFrLUY2SVQzUXZSZUJmMkduN09ER3EyNzNNSUFBMTB3U3hTMnZjd0xtXzRveTQyUzd1SzFsWGw0ZGFyN3p4dGh6ZEFOanJmbkHSAZ8CQVVfeXFMT3I4TG8wekN0U24tS1NUTzUzM2Zkd29VTDdrZ0ZrMUxLSXN0SXUwZkhoeUE2NE10VXB6bi1iTmxEWjhuajM5Z1ZMUWhMZVZ2dDBGT2lKUW80R2FjMTQ4UERSZjFBQ25KclBQdVdfSHRJVG5IR25JT202dGhuNzM3Um9LZXV2QkR3ZXRSd0RqZUpJblJsZVhRN1BNLVlwMm5SRGhtbV8yWFdRR2hKclFaRWVLNi1ob3VHX2JSUWhuR3ZlTldwOHFqdURweFZmYXh4R3ktRnFGUk1uYmFwV0J6ZWZkV2FialRWQThtSmxDd24ydWpxaTVnbFZUaGs0c29uVmFsM09US1JKOC1OaV9HSXJyamR0MnVQbFE2YWR6eTQ?oc=5)
 

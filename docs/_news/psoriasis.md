@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre psoriasis"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre psoriasis. 3 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre psoriasis. 4 noticias, 1 medicamentos relacionados."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre psoriasis
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre psoriasis?">
-<strong>psoriasis</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+<strong>psoriasis</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «psoriasis» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Ampliar el acceso a fármacos biológicos para pacientes con psoriasis.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWHJpclNqeEV0NDRiMWNza1kzTEVxTGgwRDQ3R01QZTBiRE5wcW5reF91dVlJSXpVcnY1NDVfVVBpc1dabmZIOXJ6Y1U5NjZnRkJWVVhNX2REZ011VEVDa3FuVXV1SUlrd1ZwaXVmVTRhY3NTeGhFaFlUdHNGZmhKRUJqbTVWN0IzdFVOdFUzS3o?oc=5)
+
+2026-12-30
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWHJpclNqeEV0NDRiMWNza1kzTEVxTGgwRDQ3R01QZTBiRE5wcW5reF91dVlJSXpVcnY1NDVfVVBpc1dabmZIOXJ6Y1U5NjZnRkJWVVhNX2REZ011VEVDa3FuVXV1SUlrd1ZwaXVmVTRhY3NTeGhFaFlUdHNGZmhKRUJqbTVWN0IzdFVOdFUzS3o?oc=5)
+
+---
 
 ### [El sesgo de género atraviesa (también) la psoriasis: ellas sufren más efectos secundarios con los fármacos biológicos - EL PAÍS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNy1EZjhfMWVhUmlBTlRGWjFUdHF2RGttTDZDTGJwMWFpU245VENIVExwQ3ZfcG9aRDZOR3Y4dEhSZ1BJb3B0dUhrbnFIN1NFWmFhZS1KcC1XVXpGbU5IcU9aX2ZSYXRDT2J4U2YtVk9YUW1fVEhlaDRMS3B4UlE2eEthUlhmT1M0c3ZoNWJTVHpCWGFOdmpJNl9CTUJEalJyem1UamZrdzFHNkZ3RXJ6MFJqN2NrYmF4bkNqVXJaRGN1dzI0c3NLUGxaYmRaM1hzRWcyNE9HWkhnODYxMFM4NkZvczg4QThGLWhFUzh5bG5oRVJKX0NLTzJhb9IBjwJBVV95cUxQTFI1MUswcjJqYzM5bXVudkJjLVlaZ0Q2N2I2UnZCcno4UmJMa3ZZUnE0ckF1bjFWV0QwWVljN2psdndjdTU1cTJ0YzNJWTl4dy1RdVZobk5CZUZRQmU1XzBhRWp0cUhCU3pWRWh2dDF5Q2ZkNHRBSExvUlRGWlZieWhyLWdBM3JYRWhBZ0RaMmxRQW9OaEwyeUJUei1sSkR4U0IyeDZCdjJnYndTRzBFUWxNYjVVUjFRZHlaaUFITFpaeHZNZzJ2WnBQUVhvTHFsdHhkalZZRm1ucmxQVXFmVmpKc1BiRTM3bmN4LVBEczZWSzQ3andjODItbnNHLXZCY2tJbmNiSUlUdDcydy1r?oc=5)
 

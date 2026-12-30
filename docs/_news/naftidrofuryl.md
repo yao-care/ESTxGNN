@@ -155,6 +155,16 @@ Fuente: [El Debate](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2M2alN
 
 ---
 
+### [El autobús trasladó al hombre que sufrió un derrame cerebral a la sala de urgencias.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeVFTaFgxZTQ2LW8wQV9zWGZaZm1GWGFIb1hSUHpJRHREUjNTWk5zVGtERTZISk9oUVpDSmRsWGFSUHREUXRNQU9yNTNreTZTNTJ6MDRzY245RXBDeUR0Ml96SzJsQnJEZXpnUzlCa0NSb0plSC1mUzBvNVhPZzJudTRxLVJ4Wllt?oc=5)
+
+2026-12-28 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «ictus (stroke disorder)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeVFTaFgxZTQ2LW8wQV9zWGZaZm1GWGFIb1hSUHpJRHREUjNTWk5zVGtERTZISk9oUVpDSmRsWGFSUHREUXRNQU9yNTNreTZTNTJ6MDRzY245RXBDeUR0Ml96SzJsQnJEZXpnUzlCa0NSb0plSC1mUzBvNVhPZzJudTRxLVJ4Wllt?oc=5)
+
+---
+
 ### [Aumento de los casos de ictus durante los periodos de frío intenso.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkw5Rkh1UkdNNXkxZHZkR2h4SUd0TE1KR1Rqc24wZHRkbHZQNTMxV0U5di1nek1PcTdka3ctWGpBdUpRaHlSSmpwd0lFeVU0X1FOZGxFb09yRGNWbFYzZURqSUllOTlaTHgyZWltMWs3dUp4anNvSGw1SW5Ca0owWFJVTQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ictus</span>
@@ -522,16 +532,6 @@ Fuente: [Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUp3M
 <span class="news-basis">Relación: “ictus” → indicación predicha «ictus (stroke disorder)» (L1)</span>
 
 Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRlZrckpSbkI1alpZTndnOExKTXYtZ09tWENEVlN3UW5wMjdvRUxrRVJtRDhhQVh3OFlLQThJNEhqVUtwcTZhaDR5N1NGcmc3M1NZQ0JlYkN6VzMyUTEtSjg5ckFoa3pCdE5laE51MUlSUnh2eG9pT0tYUVI3cnJnX1UwUTA1WG95RHRVeVVxNU9JWjI4MTkxNUE2WHoxM2tUYW81TXdEQzhzWVZHUzVVOGE2b0pVUTYydG5HcEdPdTJoWUhUd0preUNuaGp3S2xraElwRDlueHFKekRPWUE2cVZ4RUlnTzRYVy1qaVJiOWJuTlQ4aURyN3NfZjXSAZACQVVfeXFMTTBOYlFDNVpLTGM1V0NFRUZvYUJIcTVHSE5KS3k1VU5VM0c2R0JRRElKaVlWQjFIc1o0aWhpRVlsVzFwVXRKS0dqYVplWjgtcE5XdHUyeFF2YlViVE1BNXdQTzk0VkFSZFlwei1qaVZFeC1aWjNwbEhuckFmVHBQcFdlR09SSmVFa1JSakw4c2ZKMHZGSkcwVTdLTWRfeWNZOVIxeFVEeHhkWl9wcXgyZ04ydjJUS2NIMHBfSEFqbEFKbDRHV09BV3dlbFEzTHpjSmd0TngtQUo2NHhjOEp6bzFoejRDUFIzNE5jcThodFpSUjh6a1VDY3VQMTdBYlM1TWhDTGZuWTA4VDM5dEZLdUI?oc=5)
-
----
-
-### [Johnson & Johnson Is Up 22.6% in 2026 Despite Milvexian’s Stroke Miss: Take Profits, or Buy More?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT2o4ckFDeHBJMEw4elB2WkxDNlFjaUxjX3l3MDkxb2VPbzZ4bGpuemhIREhTWWpsNlNJazdyLW9lV3dfT2tNVE9MZVVMME9Ncm1qLVUtYnZ6NHFOQ2xIVjM2NG96eS1QeU93QVlCV2RvV0x0SDRLeWozbUVZajloU0M0ZGptNGRvMXJHX2FzcFZHLTNqRWZoUEo5cEpiaExEQmZSS3hVS1BSMG14Y3J3MEhqRm9ObUpKSHY0?oc=5)
-
-2026-12-19 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Relación: “stroke” → indicación predicha «ictus (stroke disorder)» (L1)</span>
-
-Fuente: [TIKR.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT2o4ckFDeHBJMEw4elB2WkxDNlFjaUxjX3l3MDkxb2VPbzZ4bGpuemhIREhTWWpsNlNJazdyLW9lV3dfT2tNVE9MZVVMME9Ncm1qLVUtYnZ6NHFOQ2xIVjM2NG96eS1QeU93QVlCV2RvV0x0SDRLeWozbUVZajloU0M0ZGptNGRvMXJHX2FzcFZHLTNqRWZoUEo5cEpiaExEQmZSS3hVS1BSMG14Y3J3MEhqRm9ObUpKSHY0?oc=5)
 
 ---
 
