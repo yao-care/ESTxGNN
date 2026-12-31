@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>33 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>34 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (34)
+
+### [La Seguridad Social niega la incapacidad permanente a una empleada de hogar con fibromialgia y depresión pero la Justicia ordena pagarle una pensión de 1.276 euros al mes - Noticias Trabajo](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNEVXd0lOYnFkN2lnNkZEME12VHMtT3FGQ1FuMXNESlpNckx2WFpyZXpaVjFqMXg5OUlVRGZFUkxpN0VSZER3Sk5DRGtiRnIzRUNpMjkyNnBPLW9PZTNUR0lSbHVrQ3dZZHJWd2xXMDgxai1leGlYd20tWV9tUUdreUNNdVVxNDFmT3dWQ0xiZHhpYlZXOUdHa3prS3BFSUQza2ttdnJEXzlMTFRWdzRNeWpWeWtlV2JtSm9BWnZrbjRDZ0RucmVBLVdwSjJTbzBJd1N1cUluM1pjRXowbW02emRrbjJncWhHcUpjd1JyM196djYyektjWXZNWGdzWHZKWTVtRlotTFFhZ1QtV1I4V3J6MnpCckpBRlVTbk5lcnZEclhjVDhRVmZxcVplVFZuMFhUZFFRNWFpcVFiUGJEMHd30gHHAkFVX3lxTE1QZWNFYmNvV290OGsxUkhJYl9VZ0FPR1p4M3lwdS1qQVl6WkZKUWh1NVpEV2ZzVzRCWE4xM3ZLUldfck1lNk1MVEoxVC10X2p1eVhNMy05Wkg1WmVYc1VWbkpNWXFRaEhyaVplbEtLMXRZSzV3M1hkSFI1OFFNNG9RaVhmLS1Vel9wcDFYSHBGWk9xY3dnaDF1ckNqU0pWOGZRMGNoX2pDajNxcE12WENXYXZVUWxiSmstS2NxU2NSM2dPZ0M0bFhmZG5wTnZ2Y0RVMmpscnZ0clpoVm9QQVFWUjgxN2pYaHJra3FPLWc4N1JPNldWbjhfRExoT1RDTU1DMHhVb0NxbHRSNVJoMVZvekhMM1c3VGJsNDdwUHhka05MS19Yc0oyR2E0VFFkd1JRZXF4U3RVSlg2Mm9ORU0xMDZXS3p5bw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depresión</span> <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “depresión” → indicación original</span>
+
+Fuente: [Noticias Trabajo](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNEVXd0lOYnFkN2lnNkZEME12VHMtT3FGQ1FuMXNESlpNckx2WFpyZXpaVjFqMXg5OUlVRGZFUkxpN0VSZER3Sk5DRGtiRnIzRUNpMjkyNnBPLW9PZTNUR0lSbHVrQ3dZZHJWd2xXMDgxai1leGlYd20tWV9tUUdreUNNdVVxNDFmT3dWQ0xiZHhpYlZXOUdHa3prS3BFSUQza2ttdnJEXzlMTFRWdzRNeWpWeWtlV2JtSm9BWnZrbjRDZ0RucmVBLVdwSjJTbzBJd1N1cUluM1pjRXowbW02emRrbjJncWhHcUpjd1JyM196djYyektjWXZNWGdzWHZKWTVtRlotTFFhZ1QtV1I4V3J6MnpCckpBRlVTbk5lcnZEclhjVDhRVmZxcVplVFZuMFhUZFFRNWFpcVFiUGJEMHd30gHHAkFVX3lxTE1QZWNFYmNvV290OGsxUkhJYl9VZ0FPR1p4M3lwdS1qQVl6WkZKUWh1NVpEV2ZzVzRCWE4xM3ZLUldfck1lNk1MVEoxVC10X2p1eVhNMy05Wkg1WmVYc1VWbkpNWXFRaEhyaVplbEtLMXRZSzV3M1hkSFI1OFFNNG9RaVhmLS1Vel9wcDFYSHBGWk9xY3dnaDF1ckNqU0pWOGZRMGNoX2pDajNxcE12WENXYXZVUWxiSmstS2NxU2NSM2dPZ0M0bFhmZG5wTnZ2Y0RVMmpscnZ0clpoVm9QQVFWUjgxN2pYaHJra3FPLWc4N1JPNldWbjhfRExoT1RDTU1DMHhVb0NxbHRSNVJoMVZvekhMM1c3VGJsNDdwUHhka05MS19Yc0oyR2E0VFFkd1JRZXF4U3RVSlg2Mm9ORU0xMDZXS3p5bw?oc=5)
+
+---
 
 ### [Abusar del omeprazol podría disparar la depresión, y este es el mecanismo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
 

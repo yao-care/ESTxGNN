@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Selegiline. 4 indicaciones predichas."
 permalink: /news/selegiline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Selegiline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Selegiline?">
-<strong>Selegiline</strong> tiene actualmente <strong>19 noticias</strong> y 4 indicaciones predichas.
+<strong>Selegiline</strong> tiene actualmente <strong>22 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ Esta página combina las indicaciones predichas por IA para Selegiline con las �
 <p><a href="{{ '/drugs/selegiline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (22)
+
+### [Reabren causa por violento robo en Feria Lorca de Punta Arenas: peritaje del SML confirma esquizofrenia severa en imputado - El Pingüino](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRW9tblg1QkVMUmdBSWpyNzM0T3lvQXZwbFFMbk9XUmtRMmRlTWN1aGpKWVlOV091UkxWWWJyamFyd1JvXzUwYlpqQzlqMG00bFFXWHlBZTVmandQOW9Mdjh5ZFh3U1ptTmN1X056YkR0aFFZdVRta1NPZDZSR01xbVZOdlR3U25nMjdNTjRxeDE5RTc3Q25Ud1ltbDBqa1YtSDVXYTdHTWtIRDdydldGNFc4UGZ4SWJWVGYtQ0h3XzdNS3ltVFR2VzJhQ1pKZW0wczg1MzdTNm9PS2NjVWdhd1o0MmpPRDROMXAwak1pRzJnZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Pingüino](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRW9tblg1QkVMUmdBSWpyNzM0T3lvQXZwbFFMbk9XUmtRMmRlTWN1aGpKWVlOV091UkxWWWJyamFyd1JvXzUwYlpqQzlqMG00bFFXWHlBZTVmandQOW9Mdjh5ZFh3U1ptTmN1X056YkR0aFFZdVRta1NPZDZSR01xbVZOdlR3U25nMjdNTjRxeDE5RTc3Q25Ud1ltbDBqa1YtSDVXYTdHTWtIRDdydldGNFc4UGZ4SWJWVGYtQ0h3XzdNS3ltVFR2VzJhQ1pKZW0wczg1MzdTNm9PS2NjVWdhd1o0MmpPRDROMXAwak1pRzJnZw?oc=5)
+
+---
+
+### [Danza mostró "foto" del Vilardebó: 50% de internos vivía en la calle, 38% fueron derivados por la Justicia y 35% estuvo preso; la mitad tiene esquizofrenia - El Observador](https://news.google.com/rss/articles/CBMilgJBVV95cUxONFRubFNoZDdHNjQybzEzWmhuVjJvemhmNDY1c25UZkY3SENQSjJpcGI2SjVObmo5b2hHMm5aTmNMY3RPbFdJajdKVmxPZVBXZXNud1E3MURRWVpJOHhrZ2Jxc3JqQXppWGtVS0duM05jNGFseGdmN1NfVHE0cC1uMXB6VV9XYThrNl9XUUV1N0d6RUh0Xy1NMi1wOGdhVTJTRk9kRU1KNVB1bzNuZ29JOVdtb2FJNXVhZzh5WDRvbGh3LW1lWlRaRk1DMG9oTURxQ3NNVVBLdElSMGFTN1cyQkpJOWU3Q3loamRJN09xYlJCR01weFh4cDhtTDlrU2JpTlowZ3JyTXZ5b2FuZDd5dGRrVzN3QdIBmwJBVV95cUxQNmpZRTh0NVFiV0RkcHpseUZRaWNWLUxUZzZLSHkySFNjMXM4Zko2c2tDMFRhT25vVkZpTDhINWlwbkpzUVI2TmZJeU82eF9TaTJzUzM4YkdFLXBkMjIyd1ozYXZZV0xBTVAzMzlWQWx3ZU5uU0JydHcwbDlFd0t2Ui1KbjR4WUYydS1vWWllT2xHZWszYVRhRmhJelM2eHZuYnBoNlFlcXMxQnpaT3F1d0l6TTN6a1NSbFZadlBXNDZSR0VJU1BZSVo3UkVFa3FQR2Y3YnB6eWtYS2pjblJmQXkwcVVycXlpVXNlTzJvT0xab0ZPbHBpemtvQjY2dEYwSnloTEpMaERIQktGeGV0cEQ0dlVwdk8yUVp3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Observador](https://news.google.com/rss/articles/CBMilgJBVV95cUxONFRubFNoZDdHNjQybzEzWmhuVjJvemhmNDY1c25UZkY3SENQSjJpcGI2SjVObmo5b2hHMm5aTmNMY3RPbFdJajdKVmxPZVBXZXNud1E3MURRWVpJOHhrZ2Jxc3JqQXppWGtVS0duM05jNGFseGdmN1NfVHE0cC1uMXB6VV9XYThrNl9XUUV1N0d6RUh0Xy1NMi1wOGdhVTJTRk9kRU1KNVB1bzNuZ29JOVdtb2FJNXVhZzh5WDRvbGh3LW1lWlRaRk1DMG9oTURxQ3NNVVBLdElSMGFTN1cyQkpJOWU3Q3loamRJN09xYlJCR01weFh4cDhtTDlrU2JpTlowZ3JyTXZ5b2FuZDd5dGRrVzN3QdIBmwJBVV95cUxQNmpZRTh0NVFiV0RkcHpseUZRaWNWLUxUZzZLSHkySFNjMXM4Zko2c2tDMFRhT25vVkZpTDhINWlwbkpzUVI2TmZJeU82eF9TaTJzUzM4YkdFLXBkMjIyd1ozYXZZV0xBTVAzMzlWQWx3ZU5uU0JydHcwbDlFd0t2Ui1KbjR4WUYydS1vWWllT2xHZWszYVRhRmhJelM2eHZuYnBoNlFlcXMxQnpaT3F1d0l6TTN6a1NSbFZadlBXNDZSR0VJU1BZSVo3UkVFa3FQR2Y3YnB6eWtYS2pjblJmQXkwcVVycXlpVXNlTzJvT0xab0ZPbHBpemtvQjY2dEYwSnloTEpMaERIQktGeGV0cEQ0dlVwdk8yUVp3?oc=5)
+
+---
+
+### [La esquizofrenia, una vida con obstáculos y el rugby como refugio: la inspiradora historia de un referente de Los Dinos - Tiempo de San Juan](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxuVXJ0dG9Pb2pnMUcyNGc3dnZMTS0zR3NZSGR5eWRpQm1vd3RSZkIweVJ6d2FnbGpBUjZHYVlqVTlvVG1pZTlBOEJYYmRUb0haYUZYUWhndTZzVWNZWHJRY1FFV1R6T2M3OW5waTZ4UGFTTllCcUJ2eUJaMHd5WUpibUV1VUVrcWtlNFRPNlBvTjVjdFVpTWdfSTYwel9VdUxLS3VYdVpDV2FfS0l4QjNoa1FBT1NfWXR3WHR3M0NYLUhlajRRaWozU0xPeGJrQmE2WU1mam1fdnVkTVJ4RHYxUFVNczZHZ3NxSy1nS2dWUmFwR2w5MXNpd19xQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Tiempo de San Juan](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxuVXJ0dG9Pb2pnMUcyNGc3dnZMTS0zR3NZSGR5eWRpQm1vd3RSZkIweVJ6d2FnbGpBUjZHYVlqVTlvVG1pZTlBOEJYYmRUb0haYUZYUWhndTZzVWNZWHJRY1FFV1R6T2M3OW5waTZ4UGFTTllCcUJ2eUJaMHd5WUpibUV1VUVrcWtlNFRPNlBvTjVjdFVpTWdfSTYwel9VdUxLS3VYdVpDV2FfS0l4QjNoa1FBT1NfWXR3WHR3M0NYLUhlajRRaWozU0xPeGJrQmE2WU1mam1fdnVkTVJ4RHYxUFVNczZHZ3NxSy1nS2dWUmFwR2w5MXNpd19xQQ?oc=5)
+
+---
+
+### [La esquizofrenia normativa: consumo permitido, provisión criminalizada y la paradoja insostenible del derecho penal - Ámbito Jurídico](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEZfWnB2NnNyNEtNeVA4Wm02YU13UklLYTFJOVowWVdxQUdGYmRlZl92Q2p5Mi1icFBCdVdiSGRSU3F5Y0Jnc2VobGNiVUdQMEpLWExtUF9uaGFqX0JheHNQczVLbkdIMlludV9ycmtEWkl6MTVEVjlPazdybFBtMWREYlFhc29PNklFaUI0bk9JS0pzblVpclV4alBhMUxjeEw1UnBCb2M0RnUtSzlyS0szUUxtcFV1Ym5tX2xMSl9OSy1udE1R?oc=5)
+
+2026-12-29 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Ámbito Jurídico](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEZfWnB2NnNyNEtNeVA4Wm02YU13UklLYTFJOVowWVdxQUdGYmRlZl92Q2p5Mi1icFBCdVdiSGRSU3F5Y0Jnc2VobGNiVUdQMEpLWExtUF9uaGFqX0JheHNQczVLbkdIMlludV9ycmtEWkl6MTVEVjlPazdybFBtMWREYlFhc29PNklFaUI0bk9JS0pzblVpclV4alBhMUxjeEw1UnBCb2M0RnUtSzlyS0szUUxtcFV1Ym5tX2xMSl9OSy1udE1R?oc=5)
+
+---
 
 ### [Una terapia de ARNm reduce la hiperactividad inducida en ratones en un estudio sobre esquizofrenia](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vQ3pCQTNjOTF5UHMteEtaaVMwVVdLMm93Y01ZQkttWVhuTGlxcXpnUkJMOFlUQ1Rfdk5XZXQ1ZTFnQnNXMVBJUXcxVWRQd0RWREwwVjBIMUR5Z2c5SEhLamNISQ?oc=5)
 
@@ -215,16 +255,6 @@ Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi7wFBVV
 <span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
 
 Fuente: [Diario Libero](https://news.google.com/rss/articles/CBMipAJBVV95cUxPWVRJWC0xM2pwTWlsQjFSdGd2TTFfNkVYWUxleURtZ1BsUGhLVmV1a1FDOENlSUVEODFZRHJnRzNORUw5N1dhcWg3RWV5bmRwNFZkUjZrMVN6bkFXZ3A5cVJMVk43eFhaY3hMSU9yS1RZZE1oYUxKVXFHQkN5Nm15Rzg2d1VsdkRiT3kwWVJKb1FCVWpEU1ZfcFl1VEpyUU42S3VKb3AtRERzZHhGcjQ1OEVJeXNhbW4xQ3BBZUQ0a19MclZoelAtczk0N3QzS0hzY1BiRlFYTzd1a056ODVnbVBqRzhOQWNjNS1WRVdNOUhmZndwNW9pclBnYUpJbVR2QThHbDY3Ni1VeDlwdmV4RW9BcFFLbGVSc2pLalk5SGd4MF9F0gGqAkFVX3lxTFBVLUl2T1FpZXQ3SXg3ZmlsRjlYZ2prNTRxLTd4MHhSUmVTLTc4cUhySVpwMW1aZWpxY1o3djJ5YVMyUmxGclZIWFktVms2YmVteVp6V0JkQ0dnVi0zZEdqbmtkSGtuY2pGbTdsN3FGekxzR21yN281Wmd6THZJVk1RZnV3NEZRcWFCN1ZiMHZ1MzM4czZjdUw0MERoaGpFQUs1cmMtbXlXVnRnN3hZNW9mWkc2SjdWRkhpUmlaWDdwdVhoQVQtLW10X0VyRVJpTkxUXzJaX0g2RkZLcTZ2VFp1ejRabGtweHE0YU1Kc01MdkZuSHB6RTJISTNSZ3B6YVotUmczMGpzN09ENzRmMG1qMG5MVHBDTmI1SjlZYlZCdTEtbktndk0xRXc?oc=5)
-
----
-
-### ["Tengo esquizofrenia y sigo conduciendo". Sólo el 0,63% de los conductores declara una enfermedad mental al renovar el carnet](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEFyZDg4WkZCWlV2TjhtY21GTTExZy1LVzhSdnRpa1NOZ1ExMVdNZ0ZaZ1A0Y0s0VkZTMkU1dzBEQmVaSXBXd08yTk1XVTB2YXk5RU1Ram5VcUJDajZJaWZITVhEdEFvYmpEazBsVUJxVlBiQjgycjU2VWpnLU13SjRmbWl5d3FUWVlJVXAteDhMZkZWaXppc1R1TGU2TjFHOXRDSW1lcXplMmJGSXN1dmp2SURRaEtqLUpFVnB4WmNRQlFfN0JiMHJZWHBXOFFwRFhsQ1NVb9IB3AFBVV95cUxOVWJrckVsdW5uWklPeVpQakw4cEdkSzd2UWszbWpEZ3JUcnpkdVVWOUZ4TDVqSzh3TF9GUFB0ZWEyNm02ZEFVTGNQcFpwc1VNQzBWR0pEOXd6U2JnRmNsMnhyTHJNZXo5N0NuOG5HXy1TYmlyZVBLNHRUM05DRThfTzRSUy1jYjBpdnI2bGhfcXd1bE05WHo3dVpKWUF5dnlTOEVRRVpqNGV4UEV6VEE2WG9La1llcnBYWGZ0eW9SQkRTZGlwN0tvQmEybUtvYWxwdjJRMHVzV1M1RG9N?oc=5)
-
-2026-12-01 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Motorpasión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEFyZDg4WkZCWlV2TjhtY21GTTExZy1LVzhSdnRpa1NOZ1ExMVdNZ0ZaZ1A0Y0s0VkZTMkU1dzBEQmVaSXBXd08yTk1XVTB2YXk5RU1Ram5VcUJDajZJaWZITVhEdEFvYmpEazBsVUJxVlBiQjgycjU2VWpnLU13SjRmbWl5d3FUWVlJVXAteDhMZkZWaXppc1R1TGU2TjFHOXRDSW1lcXplMmJGSXN1dmp2SURRaEtqLUpFVnB4WmNRQlFfN0JiMHJZWHBXOFFwRFhsQ1NVb9IB3AFBVV95cUxOVWJrckVsdW5uWklPeVpQakw4cEdkSzd2UWszbWpEZ3JUcnpkdVVWOUZ4TDVqSzh3TF9GUFB0ZWEyNm02ZEFVTGNQcFpwc1VNQzBWR0pEOXd6U2JnRmNsMnhyTHJNZXo5N0NuOG5HXy1TYmlyZVBLNHRUM05DRThfTzRSUy1jYjBpdnI2bGhfcXd1bE05WHo3dVpKWUF5dnlTOEVRRVpqNGV4UEV6VEE2WG9La1llcnBYWGZ0eW9SQkRTZGlwN0tvQmEybUtvYWxwdjJRMHVzV1M1RG9N?oc=5)
 
 ---
 

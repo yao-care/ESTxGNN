@@ -37,6 +37,46 @@ Esta página combina las indicaciones predichas por IA para Carbamazepine con la
 
 ## Noticias relacionadas (50)
 
+### [Hitos de salud de 2026: cáncer de páncreas, melanoma y test sanguíneo - Panorama Ecuador](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVQ2LWRVVGNLbnhkM0lKYWJiTmdxaUthOUdRQWdrVHZVNGFDRWJxMW80UkJ4ekZBUHVDTE9ueDRlaXlTMWVSVnNCenZTaDNNazl2MGZYTWdFWHM2Ti1ONHB4ellETjJtNFNTLW9LYzBRUUZsR1B2ZzBveXU3VEx2V01mdUtUNzV0d254S1JGQ2taZ3dUTHhnNldXTld3REVwS2NDRFJCN2RqdzJQc184?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVQ2LWRVVGNLbnhkM0lKYWJiTmdxaUthOUdRQWdrVHZVNGFDRWJxMW80UkJ4ekZBUHVDTE9ueDRlaXlTMWVSVnNCenZTaDNNazl2MGZYTWdFWHM2Ti1ONHB4ellETjJtNFNTLW9LYzBRUUZsR1B2ZzBveXU3VEx2V01mdUtUNzV0d254S1JGQ2taZ3dUTHhnNldXTld3REVwS2NDRFJCN2RqdzJQc184?oc=5)
+
+---
+
+### [Tratamiento del cáncer de páncreas y hepatitis B y vacunas personalizadas contra el melanoma, hitos de salud de 2026 - El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNalpZVVFiUVVvNU95U3poU0paNnN2MXhmQ3ZmZ2NaeUpBUUNLZXNzRUZjRXJFOFNDN3RtU2ZmakdVaC1icTlIdktDa3hreWpHWGtVT1NSTUx3cVU2RDEzVUFJYnlYVWdiOTB0aEx6NkhCc2JfRk94ckRuYVI3Q1NMOU9JOGxjQ21IVFp2ZW9LYnRCelZfN1VXZmt3YjBuRDZOZUlIVzBSQnNRVlFWS3U4eVRBX2ZXMUMzWVlMY2lUVVc2WTBYdGVXQ2ZaaVFvdWROT1lPNS1uOHZaT25COWZLVWJOQk9meW5CNzl0YnlWU0ttT1p30gGLAkFVX3lxTE4xSHFDYjgtSXFlVzJaLWJDX2dvR3JORGw1YjE5VkpSNEVYZ1NVNWowQkFnb09SVENKeFBia3o5VnNYZFVhOUU5NnM5eGY3WTBXalBwZzkzLU4zYUo0cDBvRkF5eHhiaVRZN3RMako4Tk9LOUg3eGtraDFtM2lVQUh2aUNZcnhMT1dwVzlwblNfclJleDJQVFBjQVI0Snp2Rk94VFA1QlRmeGlxc3Q1REhQeU1BUVhzNEFPQm5aRWtpYk10V3ZfNFJKT1VVZUJyUTFkVDZETmVyRjFyMGhCSW03MUFMY3ZhY0gxQW5lWnUtWm1EZGV3cUh4NnRFSXZreHZxYXBUanF2NklLRQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNalpZVVFiUVVvNU95U3poU0paNnN2MXhmQ3ZmZ2NaeUpBUUNLZXNzRUZjRXJFOFNDN3RtU2ZmakdVaC1icTlIdktDa3hreWpHWGtVT1NSTUx3cVU2RDEzVUFJYnlYVWdiOTB0aEx6NkhCc2JfRk94ckRuYVI3Q1NMOU9JOGxjQ21IVFp2ZW9LYnRCelZfN1VXZmt3YjBuRDZOZUlIVzBSQnNRVlFWS3U4eVRBX2ZXMUMzWVlMY2lUVVc2WTBYdGVXQ2ZaaVFvdWROT1lPNS1uOHZaT25COWZLVWJOQk9meW5CNzl0YnlWU0ttT1p30gGLAkFVX3lxTE4xSHFDYjgtSXFlVzJaLWJDX2dvR3JORGw1YjE5VkpSNEVYZ1NVNWowQkFnb09SVENKeFBia3o5VnNYZFVhOUU5NnM5eGY3WTBXalBwZzkzLU4zYUo0cDBvRkF5eHhiaVRZN3RMako4Tk9LOUg3eGtraDFtM2lVQUh2aUNZcnhMT1dwVzlwblNfclJleDJQVFBjQVI0Snp2Rk94VFA1QlRmeGlxc3Q1REhQeU1BUVhzNEFPQm5aRWtpYk10V3ZfNFJKT1VVZUJyUTFkVDZETmVyRjFyMGhCSW03MUFMY3ZhY0gxQW5lWnUtWm1EZGV3cUh4NnRFSXZreHZxYXBUanF2NklLRQ?oc=5)
+
+---
+
+### [El cáncer de páncreas, las vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Heraldo de Aragón](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdFcxbnZ4YzI4RnhBN1VNMGZ5UlNVRzdiSkFWMGRSeUstS1dDdkE1UmNUZ2dBOHJCcnpIUUpLa2dyQzk2Ymp4b1hJdlNhTWZZbFhqZkZ4RUVGZTZLSTdlWmJRTTlkTDNQTHI4RktfUEN3V0lyTTB1VUdydERqbnJ3UXNMM0hnSHM1Y0dCaFFIdG10X01MZjlpaDN2OWE0WDUzcG5hb1FYNVc0N0dFbkdBbFNEMFYtQlJDMHJOWEN2UzZCZmVOZUt6a0RoWXJJV1VXcUtRdVpXa0x0SVHSAeABQVVfeXFMTzkwNnFkMi1FUURseVVZbm1GRTFnWFNOM2N3OC1UQ011UEt4NEhCVVFwRE9MWGZabVNBUENFTXlYRU4tZk5MaFZGdVdWcEkzbDR3bDQtTzQ3Z0Z0Ri1HUW9hOVFacjFkaWRDdzRwNUduNVYtNEhvc1RZbVM4VVhwZ2Z5OHVpdk5MbWd3UXVLLUpwM2wzaTBNVlBIdEZ4ZnpDMWJGRkszYVRuMkM5bWJSRy1WODZXU0E3Z2tzaG5RU3FQNktDV3JxV193MzN2cE1QeDBVekRjNDMwWFBWVW56WE0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Heraldo de Aragón](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdFcxbnZ4YzI4RnhBN1VNMGZ5UlNVRzdiSkFWMGRSeUstS1dDdkE1UmNUZ2dBOHJCcnpIUUpLa2dyQzk2Ymp4b1hJdlNhTWZZbFhqZkZ4RUVGZTZLSTdlWmJRTTlkTDNQTHI4RktfUEN3V0lyTTB1VUdydERqbnJ3UXNMM0hnSHM1Y0dCaFFIdG10X01MZjlpaDN2OWE0WDUzcG5hb1FYNVc0N0dFbkdBbFNEMFYtQlJDMHJOWEN2UzZCZmVOZUt6a0RoWXJJV1VXcUtRdVpXa0x0SVHSAeABQVVfeXFMTzkwNnFkMi1FUURseVVZbm1GRTFnWFNOM2N3OC1UQ011UEt4NEhCVVFwRE9MWGZabVNBUENFTXlYRU4tZk5MaFZGdVdWcEkzbDR3bDQtTzQ3Z0Z0Ri1HUW9hOVFacjFkaWRDdzRwNUduNVYtNEhvc1RZbVM4VVhwZ2Z5OHVpdk5MbWd3UXVLLUpwM2wzaTBNVlBIdEZ4ZnpDMWJGRkszYVRuMkM5bWJSRy1WODZXU0E3Z2tzaG5RU3FQNktDV3JxV193MzN2cE1QeDBVekRjNDMwWFBWVW56WE0?oc=5)
+
+---
+
+### [Pacientes con cáncer, VIH e insuficiencia renal podrán seguir con su tratamiento aunque pierdan su empleo: Sheinbaum - Impacto Noticias](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaG9iMWRLVHNkQ01oQ3VDWU4yY2V0b0FuU3NKQTVodUdUcy1WeE1iYzFGUlhNeWpxcklKTU4yWnBlLWFfUUlVR3JzWTdvY3oyRWtzVW84SVN3dzU1RWZwNDNrX0dKb1pEVUt2eUphaUhzcG5ONC1qd3BPUjNTVDM1dGZKVk5PUllHbWhmTl9pbkU4M3h0eW5iWnZjeEQtc0FWSjRZWTBNNllnSmpPYUJXZElVLXRnWFJ2VE5CUTNsVnN6QXRoR2MtN2ZVMk1WMkh1bVFFcDBMLVJaaGotZ3FJejFHWFJhUHli?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Impacto Noticias](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaG9iMWRLVHNkQ01oQ3VDWU4yY2V0b0FuU3NKQTVodUdUcy1WeE1iYzFGUlhNeWpxcklKTU4yWnBlLWFfUUlVR3JzWTdvY3oyRWtzVW84SVN3dzU1RWZwNDNrX0dKb1pEVUt2eUphaUhzcG5ONC1qd3BPUjNTVDM1dGZKVk5PUllHbWhmTl9pbkU4M3h0eW5iWnZjeEQtc0FWSjRZWTBNNllnSmpPYUJXZElVLXRnWFJ2VE5CUTNsVnN6QXRoR2MtN2ZVMk1WMkh1bVFFcDBMLVJaaGotZ3FJejFHWFJhUHli?oc=5)
+
+---
+
 ### [Misiones acorta caminos contra el cáncer con un Banco de Drogas propio y más de 11 mil testeos de VPH](https://news.google.com/rss/articles/CBMixAFBVV95cUxOVTE5OFdGLVpjSm9tanNDMEoxeHpMTUF1eXFfdEhvaFgyaGdNWF9namVQNnppWWRWUlJ3blRNN0RLZWVyaGpkUjkwYThxYTJfdlppc3hzeVhLY1NtU3BqejZvcEt0VXdmMllNVEx3V3kyMFVpTDJEUWxRNGJ6R0FGN25QVFZSMWNYWFV5SkdBREhpNnNWdkZUOHdaSHVObUlwN1dCa2ZiWEtOSGV2ZllwMk0wZmxRczcyQW0tbUFBeF9GTU9S?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cáncer</span>
@@ -64,6 +104,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFp3RD
 <span class="news-basis">Relación: “carcinoma” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+---
+
+### [Cáncer y vacunas protagonizan los grandes avances médicos de 2026 - El Periodista](https://news.google.com/rss/articles/CBMipAFBVV95cUxPaGIxeTRMOGN2WGJZeGhBdUpFMS1oUnUwekdxaVFZbVRyS1BXSWxWekswUmxOUWMzWmtnM0dDRmhyNERMTUNERDFTc1dvc1dDSElMcGVHRGlLV0VZSGtscV9nME13MkVmWWR4TXdFcmt5TjNHZFcxckFfMS10d3gtWDQxOWhPbm5zMy1objdPYWFZTUo5U3FTQXJzYUtaUkREQnpLZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [El Periodista](https://news.google.com/rss/articles/CBMipAFBVV95cUxPaGIxeTRMOGN2WGJZeGhBdUpFMS1oUnUwekdxaVFZbVRyS1BXSWxWekswUmxOUWMzWmtnM0dDRmhyNERMTUNERDFTc1dvc1dDSElMcGVHRGlLV0VZSGtscV9nME13MkVmWWR4TXdFcmt5TjNHZFcxckFfMS10d3gtWDQxOWhPbm5zMy1objdPYWFZTUo5U3FTQXJzYUtaUkREQnpLZw?oc=5) · [El Periodista](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSXZZUTFIREZsVGlKZFE2QkowQ3NacmRURFBfaVNSaHpqUFhDUlB5ajlad0hwS29CZ2lKcnNsZm82OXVrS2M4aXpDdnROVlV2TGhHNFNTcDNTNnZoWkJHSm5DQklBcE43X3lNT0oxSm9VOWc2Zk9aZXZScGluZWlzbHNGWGpHYVkzaVdTZ19UREhFVHlQTjZUeGFQQVA?oc=5)
 
 ---
 
@@ -484,56 +534,6 @@ Fuente: [La Jornada Zacatecas](https://news.google.com/rss/articles/CBMinAFBVV95
 <span class="news-basis">Relación: “oncología” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [NTR Zacatecas](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdktOLVZ1dEY3WWg1ckFGRnJ5eFBMaWthcERFR182RUF1b2VtaWZEekJ1a3Z5cFc2YkU2NlBERGVnaDFUek1qLXFGTlNjZWpYUmo2U0paQUVyQ011ZVAtSVF2dDZwRXEwMUZRY0pacHhqOHNveFdOaDVrbDl3NlNXaGItVGxWU2NHa25EOHBjR1dhSUVGWkpMU3NpWkhmS1AyazJVbg?oc=5)
-
----
-
-### [Luto en el fútbol inglés: fallece exarquero tras dura batalla contra el cáncer - Red Uno](https://news.google.com/rss/articles/CBMiywFBVV95cUxON2FiS2NxUFZSM3h0U2xQX0JNZk5hY0tjVnlPVDU0TG11SmZ6cGFucG1vZ2FvM1hTd2tmZHZxVzA5RnNOdWpVVnJvWTBGWjQzVVVmcHQwZDRiM204a1JzNEVzWlNfS1BNckRDRmFlTDB4MzNIckFOdS1IN2l1Y2hBYjhidXZvVGhnTlBJdXlyTTUxeXpEemVLbDk2RlpWWlkyNWxhNHVrQ01jMjVQY3JIVlNQZUZVeVFQc0dRTnhELV9GaFRpYTEweVA0TQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [Red Uno](https://news.google.com/rss/articles/CBMiywFBVV95cUxON2FiS2NxUFZSM3h0U2xQX0JNZk5hY0tjVnlPVDU0TG11SmZ6cGFucG1vZ2FvM1hTd2tmZHZxVzA5RnNOdWpVVnJvWTBGWjQzVVVmcHQwZDRiM204a1JzNEVzWlNfS1BNckRDRmFlTDB4MzNIckFOdS1IN2l1Y2hBYjhidXZvVGhnTlBJdXlyTTUxeXpEemVLbDk2RlpWWlkyNWxhNHVrQ01jMjVQY3JIVlNQZUZVeVFQc0dRTnhELV9GaFRpYTEweVA0TQ?oc=5)
-
----
-
-### [Los avances médicos de 2026 que dejan esperanza: del cáncer de páncreas a los niños que han vuelto a oír - El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
-
----
-
-### [Los expertos médicos coinciden: el color natural de tu pelo alerta del riesgo de sufrir cáncer o párkinson - El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWNaNEEyQnlJZVJKekJkek8zV0xJR1lGOU9hbGg1anNDcUVRRW8ycEhyc294Sl9zNnl0bDFSRktuc2E0bHEtT3pMN0pEWm9ZTWtPRXRsWFNOSHdKdGtRRTIycm1FVW5vTk5pdkFQRHFKZjMxbHE3bHZEUkxrWTRBcGRVMnVVOXE0eDRtMmE4N2QweUF5MnBiOGM2OV9fV1NfemRqT0JyMGcxa1k1Yk5haVg3UWFpRHhGQ1VkVzdKLXA1dVIzejM0cTZnVUp2VjhsaWNTV3cxQ0x5Sm5CNGVQOWpERmIwY1dwNUNDTVhwZzJ3VVRKTXlEcWlHVlhPRGlVaDVqOV9qazBhUdIB9AFBVV95cUxNc001Ty02ZTlJUVlJVmdhYWxwWUxtdDlSU09zMjJMYjc2UmZJdTJyX3hrNWk2aHRHOHhUU25CTHdfSC1IQzVuT1UtVVc0cklCVnd3RXJzTmllb3FPU1RBd20zNzhFQWtpblFhTGZaSW5LdE1Nczc1TF9rZ0tudlNtMjlmejNsUHE1aUdiUGlKZk5VTkFuZlNoZVZLVENQdmxiazlNZlcxUHV0NHNndWlmYUxCZHhaVlNVRlRnZFJRaEtsczZQWHlxbjhQNU9KTXBadVR2dkVQRG00ZzNOLWgzZVJsMG1RSHZHclEyV1g0aHRWOGw2?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWNaNEEyQnlJZVJKekJkek8zV0xJR1lGOU9hbGg1anNDcUVRRW8ycEhyc294Sl9zNnl0bDFSRktuc2E0bHEtT3pMN0pEWm9ZTWtPRXRsWFNOSHdKdGtRRTIycm1FVW5vTk5pdkFQRHFKZjMxbHE3bHZEUkxrWTRBcGRVMnVVOXE0eDRtMmE4N2QweUF5MnBiOGM2OV9fV1NfemRqT0JyMGcxa1k1Yk5haVg3UWFpRHhGQ1VkVzdKLXA1dVIzejM0cTZnVUp2VjhsaWNTV3cxQ0x5Sm5CNGVQOWpERmIwY1dwNUNDTVhwZzJ3VVRKTXlEcWlHVlhPRGlVaDVqOV9qazBhUdIB9AFBVV95cUxNc001Ty02ZTlJUVlJVmdhYWxwWUxtdDlSU09zMjJMYjc2UmZJdTJyX3hrNWk2aHRHOHhUU25CTHdfSC1IQzVuT1UtVVc0cklCVnd3RXJzTmllb3FPU1RBd20zNzhFQWtpblFhTGZaSW5LdE1Nczc1TF9rZ0tudlNtMjlmejNsUHE1aUdiUGlKZk5VTkFuZlNoZVZLVENQdmxiazlNZlcxUHV0NHNndWlmYUxCZHhaVlNVRlRnZFJRaEtsczZQWHlxbjhQNU9KTXBadVR2dkVQRG00ZzNOLWgzZVJsMG1RSHZHclEyV1g0aHRWOGw2?oc=5)
-
----
-
-### [Más de 1.100 dosis contra el cáncer sin pisar el hospital: así funciona el programa canario que acerca el tratamiento a casa - El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95cUxONU5aZVFFaUtCNF9Gclc0eGxyNWNPZzlQa2tjeWpXUThhV1ozd1Eya3pBam9lbVlwWENOS2hPSTYwRDhoVVZkZUNVZ1Bic1J5NVZvRXUxS2w5b2ZnVmJleDVmUkVBN1BlSS0yRzA0Y3BRMUQteWRFZkFXVlVHcmtPcTZEalVOUTk5Nl9OeUQtVW1raU5NeHI4eVAxdw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95cUxONU5aZVFFaUtCNF9Gclc0eGxyNWNPZzlQa2tjeWpXUThhV1ozd1Eya3pBam9lbVlwWENOS2hPSTYwRDhoVVZkZUNVZ1Bic1J5NVZvRXUxS2w5b2ZnVmJleDVmUkVBN1BlSS0yRzA0Y3BRMUQteWRFZkFXVlVHcmtPcTZEalVOUTk5Nl9OeUQtVW1raU5NeHI4eVAxdw?oc=5)
-
----
-
-### [Estudio sobre el potencial del clavel de moro y el jengibre frente al cáncer de colon - El Quindiano](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejBjbWowY09NMXoxeXpjQTMyWHFtTlhQdU9DNVhIMi1xdWdybzdzNEZOSDREcVJyQzViSkJ1MmZTdmdsR2tGNzB6ZEUwMm9KN1R1MXVIM0JjNUZURV85bkI3QWZBM2lrU2hZclJKaVdvcTB6bGFqalE4aHNjdVR4UlY1N2NUNnM4ZlVJRHVEVUNTdlo4UWs4dVlGSGhWNkRZdWtFT3pVeW1vazNwcFE3cGg1VGk0WWRWTEd6RjA2dHhiamc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [El Quindiano](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejBjbWowY09NMXoxeXpjQTMyWHFtTlhQdU9DNVhIMi1xdWdybzdzNEZOSDREcVJyQzViSkJ1MmZTdmdsR2tGNzB6ZEUwMm9KN1R1MXVIM0JjNUZURV85bkI3QWZBM2lrU2hZclJKaVdvcTB6bGFqalE4aHNjdVR4UlY1N2NUNnM4ZlVJRHVEVUNTdlo4UWs4dVlGSGhWNkRZdWtFT3pVeW1vazNwcFE3cGg1VGk0WWRWTEd6RjA2dHhiamc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Telmisartan. 9 indicaciones predichas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>11 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (11)
+
+### [Lars Bünning, tras sufrir una hemorragia cerebral: "Hoy tengo un nuevo sueño, volver a jugar" - Mundo Deportivo](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM3k1TUQ1cVVwRkpZMFJmSmt6UWQ2aXVBamRYc2dZWldibzBRNjAyQmEwV2hCeW1mUU5KcmlReVR0ajN4MFlsMzB0T1d0TGhJVDBrUHhKUDZleEFDSTNmOGt6R2puT2o2U3lsTlQ1cUJXUFpvaXNWUDc4bzd4WThvb2hPYV95LXlpdWY3aGMzMmhjdW9wUUVlc1NHQXJnOTZ6QW15bWRXWWlGOS1wZXUzcG9Ham1lSEhjWldVOV9nc3BxWG9Ec015d1F1THJpVDJTSnBWdEFHMWlBd095UEg00gHsAUFVX3lxTFBJYUo3RFppMHJYVTZZb0hrWWFqcGVaSG1BSjBBVy1BQmlBMUNvQzZ3NlVaZFdVMklnejNNeGp2VHViV05QcWp6M3BJOEM5ajJJRmZMQVZLWkVfS1FmaEJ5SU9vb1J1Z1JrdlJncm5LYml3dHhmeng0YmYwVlBwcTB4Y0JwRXZWeXI1eWVJX0hMZWFxREU2UC1RU0hEbktoeWFpQ19oZmZPQlFCTXo1bGFYTWJJajJlWWZSNGJTbDY1YXdSSG5NQUYxczhYdTNEMkR5TjRnTE0zcDJTZy1fdmZCN19oQlZZMjBWUUdN?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Mundo Deportivo](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM3k1TUQ1cVVwRkpZMFJmSmt6UWQ2aXVBamRYc2dZWldibzBRNjAyQmEwV2hCeW1mUU5KcmlReVR0ajN4MFlsMzB0T1d0TGhJVDBrUHhKUDZleEFDSTNmOGt6R2puT2o2U3lsTlQ1cUJXUFpvaXNWUDc4bzd4WThvb2hPYV95LXlpdWY3aGMzMmhjdW9wUUVlc1NHQXJnOTZ6QW15bWRXWWlGOS1wZXUzcG9Ham1lSEhjWldVOV9nc3BxWG9Ec015d1F1THJpVDJTSnBWdEFHMWlBd095UEg00gHsAUFVX3lxTFBJYUo3RFppMHJYVTZZb0hrWWFqcGVaSG1BSjBBVy1BQmlBMUNvQzZ3NlVaZFdVMklnejNNeGp2VHViV05QcWp6M3BJOEM5ajJJRmZMQVZLWkVfS1FmaEJ5SU9vb1J1Z1JrdlJncm5LYml3dHhmeng0YmYwVlBwcTB4Y0JwRXZWeXI1eWVJX0hMZWFxREU2UC1RU0hEbktoeWFpQ19oZmZPQlFCTXo1bGFYTWJJajJlWWZSNGJTbDY1YXdSSG5NQUYxczhYdTNEMkR5TjRnTE0zcDJTZy1fdmZCN19oQlZZMjBWUUdN?oc=5)
+
+---
+
+### [Festejar Año Nuevo con exceso puede causar hemorragia cerebral - Quadratín Edomex](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZHVNSC1hZnRKdkxDYUhHSU1NbTVJbTl2MkJac3ZVRXhSN3Fad05haUR0Z3VITzBxTWp3U0hoYldFUVRHU3R6aXNWZFRHV1d0THVXRHo1SGtCTlJBa0NkV1l1UGpReEV6VEpsbnZZbmlwOGk3Y0QxRHFkTWRMZUJvWHJfUmo5YVZ5c1RzOUtMUE5HUW5OLXFUVGdocw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Quadratín Edomex](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZHVNSC1hZnRKdkxDYUhHSU1NbTVJbTl2MkJac3ZVRXhSN3Fad05haUR0Z3VITzBxTWp3U0hoYldFUVRHU3R6aXNWZFRHV1d0THVXRHo1SGtCTlJBa0NkV1l1UGpReEV6VEpsbnZZbmlwOGk3Y0QxRHFkTWRMZUJvWHJfUmo5YVZ5c1RzOUtMUE5HUW5OLXFUVGdocw?oc=5)
+
+---
+
+### [Francesco Vairano mejora tras la hemorragia cerebral - Il Mattino](https://news.google.com/rss/articles/CBMimAFBVV95cUxOU0hERHNvb3VqLVhrN3pxWkljZEdFZG9ReHJ2RVJGcTBlWG41NzhrOHN6WnpYTUtlUE9Na29wdXphRExDdXBGR2NBdmNDTl9rUVlYS2YtZFI2am1jMC13Qm4tbzVQcTFyLU45YXduM1ZxY2d3TzJwODFXaEZJV1J5MzFVRVhxLWZsMUsySHdMRkVaZ3R6YTZMNNIBngFBVV95cUxORVhCbzlBZTlDTFdKWGR6TUYzdHk5RWJ1clFuaERndEFuZWc4TWJ6SncxZ18zTzdEcUJfYkRDZGt5a056bW1XeWp2WUZaaDBKWENOSnZZTGZYeVJmOVhBWUpIM3lvb0R1ZklkZzhBeXZvblFLdTdZUDB3V2E2aDNJRWI4eEdSRWtHeU5yN21obnZYUFdBSndfNVMzNU1Hdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMimAFBVV95cUxOU0hERHNvb3VqLVhrN3pxWkljZEdFZG9ReHJ2RVJGcTBlWG41NzhrOHN6WnpYTUtlUE9Na29wdXphRExDdXBGR2NBdmNDTl9rUVlYS2YtZFI2am1jMC13Qm4tbzVQcTFyLU45YXduM1ZxY2d3TzJwODFXaEZJV1J5MzFVRVhxLWZsMUsySHdMRkVaZ3R6YTZMNNIBngFBVV95cUxORVhCbzlBZTlDTFdKWGR6TUYzdHk5RWJ1clFuaERndEFuZWc4TWJ6SncxZ18zTzdEcUJfYkRDZGt5a056bW1XeWp2WUZaaDBKWENOSnZZTGZYeVJmOVhBWUpIM3lvb0R1ZklkZzhBeXZvblFLdTdZUDB3V2E2aDNJRWI4eEdSRWtHeU5yN21obnZYUFdBSndfNVMzNU1Hdw?oc=5)
+
+---
 
 ### [Un agente de policía móvil dona plaquetas para salvar a un paciente en estado crítico con hemorragia cerebral.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHZ4RzdqX1N2cXlmWVAxeUpZaFRYOFBiMEpiWWNBaHc5Y3lUaUhORTB0X1NEdzFnMGlVcUVMcGFhTUpja29pdGVWSjFLd1ktaThuOEpEMzRXN1pVYVYxRGZkQTF4bUhEVVQyOUIxTWVpV2thVktycHVURXc1SXNRdVlTUHU1ZkNDckhFTDZBY1dLcnR4bWlVOHdRNFZrTTJvUzNJeTdRcVoyM2NP?oc=5)
 

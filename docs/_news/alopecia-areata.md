@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre pelada (alopecia areata)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre pelada (alopecia areata). 9 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre pelada (alopecia areata). 8 noticias, 7 medicamentos relacionados."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre pelada (alopecia areata)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre pelada (alopecia areata)?">
-<strong>pelada (alopecia areata)</strong> tiene actualmente <strong>9 noticias</strong> y 7 medicamentos relacionados.
+<strong>pelada (alopecia areata)</strong> tiene actualmente <strong>8 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página reúne las últimas noticias de salud sobre «pelada» y enumera po
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (8)
 
 ### [#La Pelada - Gente de Salta](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80REc5NEJsZlR4RnNvenFZZ2FQbzlLNjdBalMxVXZCekJ4Rk5nOTdsNFRqU1M2bGduNjJnb0Q3QVU0TU5XV29FQkdvYVBwMXdqT3F6OGFKQWwwZ0dGcjkw?oc=5)
 
@@ -99,14 +99,6 @@ Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxT
 2026-12-13
 
 Fuente: [Aire de Santa Fe](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNDhuaTlWVmpKTkx2eGNVc2tvWkJlMGtSZk5Ua0J5WHA4bFhFeFp3X0hRMVQtaFRkRWtoN2V4S25leExWeE16OUcxckdfNVo1enFsUHFod1hmSUpEbnVMY2o1dTNheTNaUWxYaUN3bTVOTkMtVE1MMHpTVzlZMGRRcnlHQ3FFbnNZMWlrRmRVdFJUZ25HQnduUkJRNVphZFZLOFY1ZnlsaHhJdExFR0ZJaTBoSm8td0N6VkhhYzlQdFVWb3ZsS0tEbFp1bzkwSzcwWVE?oc=5)
-
----
-
-### [Caacupé: Pasó pelada en comunión y pa’i se disculpó - Diario Popular](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFk3UGE3V3NSRVgxX0F4M3dkbHIyU2Y0ekhiTXhrTU1Dai1RU09HRjU0Q1YzRTNINU44VTBCQzBYdkE2M1lKOEswZmpjUzc1NG5KbnMxbmxHRVktWnQ0VThKWU9PdzBRRHJuZk1wY0w4S3c5NVlvcE9QRzQwMGNUMHNyV3dVTEhlVkdpd1gwSEwtaURldENNaGJB?oc=5)
-
-2026-12-01
-
-Fuente: [Diario Popular](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFk3UGE3V3NSRVgxX0F4M3dkbHIyU2Y0ekhiTXhrTU1Dai1RU09HRjU0Q1YzRTNINU44VTBCQzBYdkE2M1lKOEswZmpjUzc1NG5KbnMxbmxHRVktWnQ0VThKWU9PdzBRRHJuZk1wY0w4S3c5NVlvcE9QRzQwMGNUMHNyV3dVTEhlVkdpd1gwSEwtaURldENNaGJB?oc=5)
 
 ---
 

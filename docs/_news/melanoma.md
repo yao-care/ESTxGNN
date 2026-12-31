@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre melanoma"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre melanoma. 4 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre melanoma. 7 noticias, 3 medicamentos relacionados."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre melanoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre melanoma?">
-<strong>melanoma</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
+<strong>melanoma</strong> tiene actualmente <strong>7 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ Esta página reúne las últimas noticias de salud sobre «melanoma» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (7)
+
+### [Hitos de salud de 2026: cáncer de páncreas, melanoma y test sanguíneo - Panorama Ecuador](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVQ2LWRVVGNLbnhkM0lKYWJiTmdxaUthOUdRQWdrVHZVNGFDRWJxMW80UkJ4ekZBUHVDTE9ueDRlaXlTMWVSVnNCenZTaDNNazl2MGZYTWdFWHM2Ti1ONHB4ellETjJtNFNTLW9LYzBRUUZsR1B2ZzBveXU3VEx2V01mdUtUNzV0d254S1JGQ2taZ3dUTHhnNldXTld3REVwS2NDRFJCN2RqdzJQc184?oc=5)
+
+2026-12-31
+
+Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVQ2LWRVVGNLbnhkM0lKYWJiTmdxaUthOUdRQWdrVHZVNGFDRWJxMW80UkJ4ekZBUHVDTE9ueDRlaXlTMWVSVnNCenZTaDNNazl2MGZYTWdFWHM2Ti1ONHB4ellETjJtNFNTLW9LYzBRUUZsR1B2ZzBveXU3VEx2V01mdUtUNzV0d254S1JGQ2taZ3dUTHhnNldXTld3REVwS2NDRFJCN2RqdzJQc184?oc=5)
+
+---
+
+### [Tratamiento del cáncer de páncreas y hepatitis B y vacunas personalizadas contra el melanoma, hitos de salud de 2026 - El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNalpZVVFiUVVvNU95U3poU0paNnN2MXhmQ3ZmZ2NaeUpBUUNLZXNzRUZjRXJFOFNDN3RtU2ZmakdVaC1icTlIdktDa3hreWpHWGtVT1NSTUx3cVU2RDEzVUFJYnlYVWdiOTB0aEx6NkhCc2JfRk94ckRuYVI3Q1NMOU9JOGxjQ21IVFp2ZW9LYnRCelZfN1VXZmt3YjBuRDZOZUlIVzBSQnNRVlFWS3U4eVRBX2ZXMUMzWVlMY2lUVVc2WTBYdGVXQ2ZaaVFvdWROT1lPNS1uOHZaT25COWZLVWJOQk9meW5CNzl0YnlWU0ttT1p30gGLAkFVX3lxTE4xSHFDYjgtSXFlVzJaLWJDX2dvR3JORGw1YjE5VkpSNEVYZ1NVNWowQkFnb09SVENKeFBia3o5VnNYZFVhOUU5NnM5eGY3WTBXalBwZzkzLU4zYUo0cDBvRkF5eHhiaVRZN3RMako4Tk9LOUg3eGtraDFtM2lVQUh2aUNZcnhMT1dwVzlwblNfclJleDJQVFBjQVI0Snp2Rk94VFA1QlRmeGlxc3Q1REhQeU1BUVhzNEFPQm5aRWtpYk10V3ZfNFJKT1VVZUJyUTFkVDZETmVyRjFyMGhCSW03MUFMY3ZhY0gxQW5lWnUtWm1EZGV3cUh4NnRFSXZreHZxYXBUanF2NklLRQ?oc=5)
+
+2026-12-31
+
+Fuente: [El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNalpZVVFiUVVvNU95U3poU0paNnN2MXhmQ3ZmZ2NaeUpBUUNLZXNzRUZjRXJFOFNDN3RtU2ZmakdVaC1icTlIdktDa3hreWpHWGtVT1NSTUx3cVU2RDEzVUFJYnlYVWdiOTB0aEx6NkhCc2JfRk94ckRuYVI3Q1NMOU9JOGxjQ21IVFp2ZW9LYnRCelZfN1VXZmt3YjBuRDZOZUlIVzBSQnNRVlFWS3U4eVRBX2ZXMUMzWVlMY2lUVVc2WTBYdGVXQ2ZaaVFvdWROT1lPNS1uOHZaT25COWZLVWJOQk9meW5CNzl0YnlWU0ttT1p30gGLAkFVX3lxTE4xSHFDYjgtSXFlVzJaLWJDX2dvR3JORGw1YjE5VkpSNEVYZ1NVNWowQkFnb09SVENKeFBia3o5VnNYZFVhOUU5NnM5eGY3WTBXalBwZzkzLU4zYUo0cDBvRkF5eHhiaVRZN3RMako4Tk9LOUg3eGtraDFtM2lVQUh2aUNZcnhMT1dwVzlwblNfclJleDJQVFBjQVI0Snp2Rk94VFA1QlRmeGlxc3Q1REhQeU1BUVhzNEFPQm5aRWtpYk10V3ZfNFJKT1VVZUJyUTFkVDZETmVyRjFyMGhCSW03MUFMY3ZhY0gxQW5lWnUtWm1EZGV3cUh4NnRFSXZreHZxYXBUanF2NklLRQ?oc=5)
+
+---
+
+### [El cáncer de páncreas, las vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Heraldo de Aragón](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdFcxbnZ4YzI4RnhBN1VNMGZ5UlNVRzdiSkFWMGRSeUstS1dDdkE1UmNUZ2dBOHJCcnpIUUpLa2dyQzk2Ymp4b1hJdlNhTWZZbFhqZkZ4RUVGZTZLSTdlWmJRTTlkTDNQTHI4RktfUEN3V0lyTTB1VUdydERqbnJ3UXNMM0hnSHM1Y0dCaFFIdG10X01MZjlpaDN2OWE0WDUzcG5hb1FYNVc0N0dFbkdBbFNEMFYtQlJDMHJOWEN2UzZCZmVOZUt6a0RoWXJJV1VXcUtRdVpXa0x0SVHSAeABQVVfeXFMTzkwNnFkMi1FUURseVVZbm1GRTFnWFNOM2N3OC1UQ011UEt4NEhCVVFwRE9MWGZabVNBUENFTXlYRU4tZk5MaFZGdVdWcEkzbDR3bDQtTzQ3Z0Z0Ri1HUW9hOVFacjFkaWRDdzRwNUduNVYtNEhvc1RZbVM4VVhwZ2Z5OHVpdk5MbWd3UXVLLUpwM2wzaTBNVlBIdEZ4ZnpDMWJGRkszYVRuMkM5bWJSRy1WODZXU0E3Z2tzaG5RU3FQNktDV3JxV193MzN2cE1QeDBVekRjNDMwWFBWVW56WE0?oc=5)
+
+2026-12-31
+
+Fuente: [Heraldo de Aragón](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdFcxbnZ4YzI4RnhBN1VNMGZ5UlNVRzdiSkFWMGRSeUstS1dDdkE1UmNUZ2dBOHJCcnpIUUpLa2dyQzk2Ymp4b1hJdlNhTWZZbFhqZkZ4RUVGZTZLSTdlWmJRTTlkTDNQTHI4RktfUEN3V0lyTTB1VUdydERqbnJ3UXNMM0hnSHM1Y0dCaFFIdG10X01MZjlpaDN2OWE0WDUzcG5hb1FYNVc0N0dFbkdBbFNEMFYtQlJDMHJOWEN2UzZCZmVOZUt6a0RoWXJJV1VXcUtRdVpXa0x0SVHSAeABQVVfeXFMTzkwNnFkMi1FUURseVVZbm1GRTFnWFNOM2N3OC1UQ011UEt4NEhCVVFwRE9MWGZabVNBUENFTXlYRU4tZk5MaFZGdVdWcEkzbDR3bDQtTzQ3Z0Z0Ri1HUW9hOVFacjFkaWRDdzRwNUduNVYtNEhvc1RZbVM4VVhwZ2Z5OHVpdk5MbWd3UXVLLUpwM2wzaTBNVlBIdEZ4ZnpDMWJGRkszYVRuMkM5bWJSRy1WODZXU0E3Z2tzaG5RU3FQNktDV3JxV193MzN2cE1QeDBVekRjNDMwWFBWVW56WE0?oc=5)
+
+---
 
 ### [Resumen semanal: Los episodios metabólicos de Moderna caen un 54% y su terapia contra el melanoma obtiene revisión prioritaria de la FDA](https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZW1ZNFpScU5tSHdmVHM4RFp5cEZ0UkJicThPS1o3QjUyR3dmdUJpeVZ6ZEVIYkE2UW1hSGZSUGRsTXFWSkJlSURrUktnZ1N0Vlo3TXNWUzYwOGRDdC1RYlRlcVduRmNqbVNiWA?oc=5)
 

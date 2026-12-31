@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Glecaprevir. 10 indicaciones predichas."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Glecaprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Glecaprevir?">
-<strong>Glecaprevir</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
+<strong>Glecaprevir</strong> tiene actualmente <strong>14 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina las indicaciones predichas por IA para Glecaprevir con las 
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (14)
+
+### [Tratamiento del cáncer de páncreas y hepatitis B y vacunas personalizadas contra el melanoma, hitos de salud de 2026 - El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNalpZVVFiUVVvNU95U3poU0paNnN2MXhmQ3ZmZ2NaeUpBUUNLZXNzRUZjRXJFOFNDN3RtU2ZmakdVaC1icTlIdktDa3hreWpHWGtVT1NSTUx3cVU2RDEzVUFJYnlYVWdiOTB0aEx6NkhCc2JfRk94ckRuYVI3Q1NMOU9JOGxjQ21IVFp2ZW9LYnRCelZfN1VXZmt3YjBuRDZOZUlIVzBSQnNRVlFWS3U4eVRBX2ZXMUMzWVlMY2lUVVc2WTBYdGVXQ2ZaaVFvdWROT1lPNS1uOHZaT25COWZLVWJOQk9meW5CNzl0YnlWU0ttT1p30gGLAkFVX3lxTE4xSHFDYjgtSXFlVzJaLWJDX2dvR3JORGw1YjE5VkpSNEVYZ1NVNWowQkFnb09SVENKeFBia3o5VnNYZFVhOUU5NnM5eGY3WTBXalBwZzkzLU4zYUo0cDBvRkF5eHhiaVRZN3RMako4Tk9LOUg3eGtraDFtM2lVQUh2aUNZcnhMT1dwVzlwblNfclJleDJQVFBjQVI0Snp2Rk94VFA1QlRmeGlxc3Q1REhQeU1BUVhzNEFPQm5aRWtpYk10V3ZfNFJKT1VVZUJyUTFkVDZETmVyRjFyMGhCSW03MUFMY3ZhY0gxQW5lWnUtWm1EZGV3cUh4NnRFSXZreHZxYXBUanF2NklLRQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L5)</span>
+
+Fuente: [El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNalpZVVFiUVVvNU95U3poU0paNnN2MXhmQ3ZmZ2NaeUpBUUNLZXNzRUZjRXJFOFNDN3RtU2ZmakdVaC1icTlIdktDa3hreWpHWGtVT1NSTUx3cVU2RDEzVUFJYnlYVWdiOTB0aEx6NkhCc2JfRk94ckRuYVI3Q1NMOU9JOGxjQ21IVFp2ZW9LYnRCelZfN1VXZmt3YjBuRDZOZUlIVzBSQnNRVlFWS3U4eVRBX2ZXMUMzWVlMY2lUVVc2WTBYdGVXQ2ZaaVFvdWROT1lPNS1uOHZaT25COWZLVWJOQk9meW5CNzl0YnlWU0ttT1p30gGLAkFVX3lxTE4xSHFDYjgtSXFlVzJaLWJDX2dvR3JORGw1YjE5VkpSNEVYZ1NVNWowQkFnb09SVENKeFBia3o5VnNYZFVhOUU5NnM5eGY3WTBXalBwZzkzLU4zYUo0cDBvRkF5eHhiaVRZN3RMako4Tk9LOUg3eGtraDFtM2lVQUh2aUNZcnhMT1dwVzlwblNfclJleDJQVFBjQVI0Snp2Rk94VFA1QlRmeGlxc3Q1REhQeU1BUVhzNEFPQm5aRWtpYk10V3ZfNFJKT1VVZUJyUTFkVDZETmVyRjFyMGhCSW03MUFMY3ZhY0gxQW5lWnUtWm1EZGV3cUh4NnRFSXZreHZxYXBUanF2NklLRQ?oc=5)
+
+---
+
+### [El cáncer de páncreas, las vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Heraldo de Aragón](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdFcxbnZ4YzI4RnhBN1VNMGZ5UlNVRzdiSkFWMGRSeUstS1dDdkE1UmNUZ2dBOHJCcnpIUUpLa2dyQzk2Ymp4b1hJdlNhTWZZbFhqZkZ4RUVGZTZLSTdlWmJRTTlkTDNQTHI4RktfUEN3V0lyTTB1VUdydERqbnJ3UXNMM0hnSHM1Y0dCaFFIdG10X01MZjlpaDN2OWE0WDUzcG5hb1FYNVc0N0dFbkdBbFNEMFYtQlJDMHJOWEN2UzZCZmVOZUt6a0RoWXJJV1VXcUtRdVpXa0x0SVHSAeABQVVfeXFMTzkwNnFkMi1FUURseVVZbm1GRTFnWFNOM2N3OC1UQ011UEt4NEhCVVFwRE9MWGZabVNBUENFTXlYRU4tZk5MaFZGdVdWcEkzbDR3bDQtTzQ3Z0Z0Ri1HUW9hOVFacjFkaWRDdzRwNUduNVYtNEhvc1RZbVM4VVhwZ2Z5OHVpdk5MbWd3UXVLLUpwM2wzaTBNVlBIdEZ4ZnpDMWJGRkszYVRuMkM5bWJSRy1WODZXU0E3Z2tzaG5RU3FQNktDV3JxV193MzN2cE1QeDBVekRjNDMwWFBWVW56WE0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L5)</span>
+
+Fuente: [Heraldo de Aragón](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdFcxbnZ4YzI4RnhBN1VNMGZ5UlNVRzdiSkFWMGRSeUstS1dDdkE1UmNUZ2dBOHJCcnpIUUpLa2dyQzk2Ymp4b1hJdlNhTWZZbFhqZkZ4RUVGZTZLSTdlWmJRTTlkTDNQTHI4RktfUEN3V0lyTTB1VUdydERqbnJ3UXNMM0hnSHM1Y0dCaFFIdG10X01MZjlpaDN2OWE0WDUzcG5hb1FYNVc0N0dFbkdBbFNEMFYtQlJDMHJOWEN2UzZCZmVOZUt6a0RoWXJJV1VXcUtRdVpXa0x0SVHSAeABQVVfeXFMTzkwNnFkMi1FUURseVVZbm1GRTFnWFNOM2N3OC1UQ011UEt4NEhCVVFwRE9MWGZabVNBUENFTXlYRU4tZk5MaFZGdVdWcEkzbDR3bDQtTzQ3Z0Z0Ri1HUW9hOVFacjFkaWRDdzRwNUduNVYtNEhvc1RZbVM4VVhwZ2Z5OHVpdk5MbWd3UXVLLUpwM2wzaTBNVlBIdEZ4ZnpDMWJGRkszYVRuMkM5bWJSRy1WODZXU0E3Z2tzaG5RU3FQNktDV3JxV193MzN2cE1QeDBVekRjNDMwWFBWVW56WE0?oc=5)
+
+---
+
+### [El Servizo de Microbioloxía del CHUS, el único de Galicia en una red europea que vigilia los casos de hepatitis B y C - La Voz de Galicia](https://news.google.com/rss/articles/CBMikgJBVV95cUxPU0lDcTFNUk1OMnhhZEFzalJoQ3I1Y0tzMWV2bTlNanJ2UEFHMkZwZ1RrTm5tYmFXTEUwdUxVWDF4bVlSVkhVQU9rZmhqenNXd0JmaVhYX09sYlViZGFienBvWDJHdDlPWUtWQkVoTU0xNGJhNW8zTnNsbUJLXzRuVzRMUk5RMkdOdDlSaUJuV1FjSy1yTE9sLU9jY0ZTLU02S3dSREpuQ05zbTNlNmNZQjF0Q0NVR21XUTdQRm5IaDJqZmR3Q0thb21tbHI4UE5rZmZTR1daR29DMmhSa0dHcHVTUHo5ejRYM1ZMdFpFdDlzRnduN1NiM1dFeHp0dHBRNUxoanVUcXhSNHRWal9HdU9B0gGuAkFVX3lxTFBXZUFFaGZ1VHZRT0JWZ0lSdGFOOEVPLTBwbkdla0tYaUM4eXNRTzd6MnZmWGIwUnNDVGtCc01WRUNmQ0hUR1RHcVMyR3Zva3FhYkdEeDB6cElPRm54Yk1MN0xTTzVnQ2RDeUltTE9iTkI2b205SkpTRk9lWUNoaEtvUUdYMjNQcWJ2TEhvSl9xcDZPNGF2OWdiR29YZVFMdGs4bWM0aU5HZnlqbVFFSnpLa09BRUtLc2N0c3hPakJESUtyb3FkQ2t1TnVBR21ZZHBWX2RsNDZmc25oaWtYdzhYRl9waWNDU1lnYnlvT0RWaDV3bTRWZGthVm1Rd2I5LVdULVpwM291VnVsMjlvTUdpTG1JVm04UTlZbnprLTd5bzNTTkc2QzFTY2hOTnJn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMikgJBVV95cUxPU0lDcTFNUk1OMnhhZEFzalJoQ3I1Y0tzMWV2bTlNanJ2UEFHMkZwZ1RrTm5tYmFXTEUwdUxVWDF4bVlSVkhVQU9rZmhqenNXd0JmaVhYX09sYlViZGFienBvWDJHdDlPWUtWQkVoTU0xNGJhNW8zTnNsbUJLXzRuVzRMUk5RMkdOdDlSaUJuV1FjSy1yTE9sLU9jY0ZTLU02S3dSREpuQ05zbTNlNmNZQjF0Q0NVR21XUTdQRm5IaDJqZmR3Q0thb21tbHI4UE5rZmZTR1daR29DMmhSa0dHcHVTUHo5ejRYM1ZMdFpFdDlzRnduN1NiM1dFeHp0dHBRNUxoanVUcXhSNHRWal9HdU9B0gGuAkFVX3lxTFBXZUFFaGZ1VHZRT0JWZ0lSdGFOOEVPLTBwbkdla0tYaUM4eXNRTzd6MnZmWGIwUnNDVGtCc01WRUNmQ0hUR1RHcVMyR3Zva3FhYkdEeDB6cElPRm54Yk1MN0xTTzVnQ2RDeUltTE9iTkI2b205SkpTRk9lWUNoaEtvUUdYMjNQcWJ2TEhvSl9xcDZPNGF2OWdiR29YZVFMdGs4bWM0aU5HZnlqbVFFSnpLa09BRUtLc2N0c3hPakJESUtyb3FkQ2t1TnVBR21ZZHBWX2RsNDZmc25oaWtYdzhYRl9waWNDU1lnYnlvT0RWaDV3bTRWZGthVm1Rd2I5LVdULVpwM291VnVsMjlvTUdpTG1JVm04UTlZbnprLTd5bzNTTkc2QzFTY2hOTnJn?oc=5)
+
+---
 
 ### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
 

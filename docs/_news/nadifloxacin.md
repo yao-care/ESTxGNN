@@ -85,6 +85,16 @@ Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3dUW
 
 ---
 
+### [OMS, de la hepatitis a la malaria, muchos países eliminaron enfermedades](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlVHOU5kV0F3TnVpMWswXy1WR2h6cXNCNnEtZ3dOMmF2OG9IRnhreVluUVM2RE5TQkJuTVZfR1ZXNEg0LTdIcXkyMTBNeG1Nd1M2MUV0c2tsUUE2dnE3RWJrX00wYnN1VkpUWGxnR0ZReExGWVBwTGNUd1JndXJZZG5IVFZvaHlibjZLZTdXOW1JSGt2eG13S0VFS3ZaM1FOVGJZWURhYjNZUmZEWUloU3hNLUFIUGNGbWfSAbIBQVVfeXFMTjlzMFdYUkhyMkpQWXpOSzFoQlduLVJJS1JFdXI0Vm5CWmZlUThsUTluQm54MGtBcVllNnE4Y1JXTzE0M3JxZjQ3dk9KbUtOenJuX1llY3k1UWFoUTZLRkJDb1pHZEZfTU5hVFR3cjNzTC1rT2lJWUY5QmQ5Q2J5RlpkNTl1NDdNay1tTnZiNGlRMFlSTGlrZl9EclZLSGJuZzMxWlo3QlZwOS10anVGRjJEZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Tucumanhoyendia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlVHOU5kV0F3TnVpMWswXy1WR2h6cXNCNnEtZ3dOMmF2OG9IRnhreVluUVM2RE5TQkJuTVZfR1ZXNEg0LTdIcXkyMTBNeG1Nd1M2MUV0c2tsUUE2dnE3RWJrX00wYnN1VkpUWGxnR0ZReExGWVBwTGNUd1JndXJZZG5IVFZvaHlibjZLZTdXOW1JSGt2eG13S0VFS3ZaM1FOVGJZWURhYjNZUmZEWUloU3hNLUFIUGNGbWfSAbIBQVVfeXFMTjlzMFdYUkhyMkpQWXpOSzFoQlduLVJJS1JFdXI0Vm5CWmZlUThsUTluQm54MGtBcVllNnE4Y1JXTzE0M3JxZjQ3dk9KbUtOenJuX1llY3k1UWFoUTZLRkJDb1pHZEZfTU5hVFR3cjNzTC1rT2lJWUY5QmQ5Q2J5RlpkNTl1NDdNay1tTnZiNGlRMFlSTGlrZl9EclZLSGJuZzMxWlo3QlZwOS10anVGRjJEZw?oc=5)
+
+---
+
 ### [Alistan cerco sanitario contra el paludismo en Matamoros - Hoy Tamaulipas](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSE9EMDA3RnctUXlZVlFkT1ZhQTdMcGxYSW1Dd3VlS3VRS0VITVBUQjlNS2dFTjg1V0ZuNTZ0aUNMQnUzUjZaNHRBUWtWby1Qd1hIbVVkUjFlOVo3dGRjZ1NBbXJ4bFZEMUltYkJvVXE2MGNBcUEydHQ2MEpaVEFHUWRjd1VSYjVEWmNHVTREUEdMTnROcV82NU5YNlA5TTN2X2JnODBDN3I1RDJzeGRjZ1pvaldDUXl6MWVYR28xSDdESGFNSnZ3?oc=5)
 
 2026-12-27 <span class="news-indication-tag">paludismo</span>
@@ -522,16 +532,6 @@ Fuente: [Mujerhoy](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUdxM1hQ
 <span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [Uniradio Informa](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlpLRVNEOG8tY1J0SmxGUVNRSGNKX1g1eEdnYVQwX2xOZkJ5NFFRd1J1X0hnTTZHSmhFeVpKUzJrczZrSVNLUEhULU1hYWhiZ2ttSFR3MlA4UC1jS1pCTEZkbm5rMnVhNzVZWEowd0FvMlU2X0d4MGNlRTRfNkIwWGdhc0M1bUUyV1EyYVFRNVJjSVBzbFk0ZkRQMnRIM1Y1VUJRRWhnNXFvTWo0amJaeEU5Tk9nRFJWQW1uaGVXSC14am9KZHBOTXJRT1NFYS1vOHo2WEpBMUdNRFZWdUNN?oc=5)
-
----
-
-### [Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWlibXdqOGpLMmp4Wnd6aWJYQ212bTlncVFCSXg2X3d1V2xoQ1JGNm9mNG5SNEdsZzZSZjNEemlVN3JSTWFlSmY0UzhidEl0RFhWcnFwMnhMalpxZG5HNHZtdjBzYVRCZjE5b0k3WVQyaTl4eTFhMW1CQ2NmTHdJX1JYbjNSeUJ6Uk1OVmxuaEdCYWtNVklBN0xLd0FHaVBYbVY3QW1Ka3NiXzVJdzBpVXJLRGpjLXBvQnVOZ194Rk5OWWRCZTRR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [agendahidalguense](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWlibXdqOGpLMmp4Wnd6aWJYQ212bTlncVFCSXg2X3d1V2xoQ1JGNm9mNG5SNEdsZzZSZjNEemlVN3JSTWFlSmY0UzhidEl0RFhWcnFwMnhMalpxZG5HNHZtdjBzYVRCZjE5b0k3WVQyaTl4eTFhMW1CQ2NmTHdJX1JYbjNSeUJ6Uk1OVmxuaEdCYWtNVklBN0xLd0FHaVBYbVY3QW1Ka3NiXzVJdzBpVXJLRGpjLXBvQnVOZ194Rk5OWWRCZTRR?oc=5)
 
 ---
 

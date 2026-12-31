@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>37 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>36 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (37)
+## Noticias relacionadas (36)
 
 ### [Un ensayo clínico con 385 pacientes de 17 países abre una nueva vía para tratar la anemia falciforme y reducir sus crisis de dolor - El Confidencial](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHMxX3lpa3hJUTBvWjAxZGpDNTAxMHdVenRfVktwd3FFTGxPaGtNaVNyY3pGall2VHBlZC1nZWpRQTFLZXh4QVpldDFGWF8xWUNkY0w2N0hGZTNQZ3JEZGx3M2V2VG5ZUk41cGZEeGVvLXBLMEtDWS01YzBsWWI0MkpINDJsSllRTjBWZnBnNkc2UU9Z?oc=5)
 
@@ -401,16 +401,6 @@ Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFE5b
 <span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
 
 Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV3lycWRLaHV6eFFJU2NMQUdfV3Jkb25tb1dKb3RWbGREbWk4OFF5NmFYN2dnaEhydzlEa2RieGtYM3NXYXpvVktXa2NPXy1PQXJDQ0pmeUVvMGJjc1k2S0F0N1dRY0RYeWhvVFZSbWphRWhRT0lRYkdQVjVuLXRRbzduS2dpQk1GY1JxdmtibVc3SEE4ZUh5MXl4TWcwV3I5R1NjNkdURm1LNGJSMGt1OFdHckJaY1ZXczJvNGxmeURDR0NzWXZiVWVRUTlMVndyRndWNmFKelQxaFdiNjhIdkJtdGtyOGdHd2xyTzA0WklzaEZH?oc=5)
-
----
-
-### [Meningococo en Uruguay: cómo anotarse a vacuna gratis para jóvenes de 16 a 18 años - Montevideo Portal](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTBaT01mY0t0ckhjM3lyeUZBaDJudjJ4dV9ZdFo5a005UUxFRWstc1RCeXlOZlBHdVpDLVYwa185TUtfdHFVWUlLWjh4TmpwYklYYnkzRUVzWERSZl9yMkkyMWJfVS04eENoenhVbHZwZWczM3lRZEUxT0M4NU9BOE50ekxRX1I0VEJsSHJSRGU4SVQ1LTRyOW5QMThSQ0tGYTNVSFNaMFZMVS1vMDJsRGFaRG8teGxVTzA1UUFyU3MxVEhoc09LdXU0cnJmTjdh0gH0AUFVX3lxTE9fT2owM0ZGRDFzeUV5Z1hrTEJyXzdic2VKd0hlbnQ1UXpuZEUxNnRlN3BvaUhRSlNDSDZtenA3Nlp0SEU0ZWNzMVFJeXdsd0FZOHFaalE2MDZrMGJoSmpCelg2UDd6amNJbnRKU2pkbG9tY0NRbks3cFkwdVlnNENCWHlJZmt0cDFRUjhpbTBZVG51bkYxZTlFTDREazY1blBEbnFETUY0RWU3RGthaXFKNkdUak5LaVpNR3pjVEZ1LTd5UHhzT2lfdU5NT1BiVGZFTW1VVUlXam9JSkN6enV1cUc0R19PUDhGV3VEaE82XzZMdGE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">meningococo</span>
-
-<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTBaT01mY0t0ckhjM3lyeUZBaDJudjJ4dV9ZdFo5a005UUxFRWstc1RCeXlOZlBHdVpDLVYwa185TUtfdHFVWUlLWjh4TmpwYklYYnkzRUVzWERSZl9yMkkyMWJfVS04eENoenhVbHZwZWczM3lRZEUxT0M4NU9BOE50ekxRX1I0VEJsSHJSRGU4SVQ1LTRyOW5QMThSQ0tGYTNVSFNaMFZMVS1vMDJsRGFaRG8teGxVTzA1UUFyU3MxVEhoc09LdXU0cnJmTjdh0gH0AUFVX3lxTE9fT2owM0ZGRDFzeUV5Z1hrTEJyXzdic2VKd0hlbnQ1UXpuZEUxNnRlN3BvaUhRSlNDSDZtenA3Nlp0SEU0ZWNzMVFJeXdsd0FZOHFaalE2MDZrMGJoSmpCelg2UDd6amNJbnRKU2pkbG9tY0NRbks3cFkwdVlnNENCWHlJZmt0cDFRUjhpbTBZVG51bkYxZTlFTDREazY1blBEbnFETUY0RWU3RGthaXFKNkdUak5LaVpNR3pjVEZ1LTd5UHhzT2lfdU5NT1BiVGZFTW1VVUlXam9JSkN6enV1cUc0R19PUDhGV3VEaE82XzZMdGE?oc=5)
 
 ---
 

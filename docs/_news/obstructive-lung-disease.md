@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre EPOC (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre EPOC (obstructive lung disease). 19 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre EPOC (obstructive lung disease). 18 noticias, 2 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre EPOC (obstructive lung disease)?">
-<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>19 noticias</strong> y 2 medicamentos relacionados.
+<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>18 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (18)
 
 ### [Fogatas de Año Nuevo ponen en riesgo la salud de personas con asma y EPOC - El Sol de México](https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1l1Q1AwYUJ2NlljYkwzQlVTZTN5RExva1UtWTBINUpnTGhJZXdual9CQ3E1MEtzUzdoR0JGRGlad253MVpfSEtkY1l0R0JaU2ZWNC1ORkZhLTJHejhNclVpeXpsUWlQdlh0bUJfY1dXTXkxSkdVY0h1QldvOFNtd214SkVXckJRZlg3TnRIaGk2TTVQdFY5NTZGeHBWV24wYUlwYWZtcjZxcWdmVjBhNV9MdVBRNjdPQ1BNMQ?oc=5)
 
@@ -174,14 +174,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQjlTbl
 2026-12-01
 
 Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY0xoT2VXME9pT1VCcVduMHEtZU9fR1dmWkFGQnVhX21Uem9XVWlQQ05PRUZFaUowaFpaTUg2NmVCMTVGbllCaFdDaE1vNUFpUi1pZngySmtYd1k1Zkh5dUFfUnFsQjhnNFQwa1dUNUxaWmliSVhpU3VjUzNUcDlVSzFfSGc2VDBVbnNVbnMxZWxudW5oRU0wT3dLSVpCMDdSN1pvMDNhZXJKUU3SAZ8BQVVfeXFMUHgxYk5VODY5b0VlVGJzdVd5enU3dDhHMXBHUU9oaFVUZmJZc3FTVEh2RnRFSzQ0RElEUk4tMkVrZFZyVWFXWkt6RkZCeXNvMG44dFBOZ05mbTZyM1JyTndzdUh5Y0pwVWFBcDJrLXBvejNXV1dfVHFrU2IyaUZNMkpkODBXTG1uU1NjamMtUkdBUV9xZG04RTVLX01aOC00?oc=5)
-
----
-
-### [¿Qué es la EPOC?, enfermedad contra la que lucha Humberto Elizondo y le arrebató la vida a Ricardo de Pascual - El Heraldo de México](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU2RBcXUyMDVBbGluVHlWV1F3S3gzQ2pGVF9iOW5OMzlsbVdNTzd3cGozZFpLU2F0NXpiZzdrUlF4aW1WcFBvWlEtMmM5Q3JBZkZ5dzJPVTZKTHZvcmhQZHp2V21JNWhSZmlMa0RhWEFhNHpMSE84bHNvZElid3hlYXFIUnFIaXhYRU9oZWhrcVpwWVZvM3c4VVZRd3lHbzJtSDFlUmlMQlVqbzVsZ3J5Q0JzMXdaeXdTMlNBRTRESGw1VEUxTlZVay10aWJEYzctTkJBLWNsV0xoUEZuZHBOY2E2X0hXTThfSEVNLTNORFRFR1ZMZ2lzNFZJYXcwU2x0M0kw?oc=5)
-
-2026-12-01
-
-Fuente: [El Heraldo de México](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU2RBcXUyMDVBbGluVHlWV1F3S3gzQ2pGVF9iOW5OMzlsbVdNTzd3cGozZFpLU2F0NXpiZzdrUlF4aW1WcFBvWlEtMmM5Q3JBZkZ5dzJPVTZKTHZvcmhQZHp2V21JNWhSZmlMa0RhWEFhNHpMSE84bHNvZElid3hlYXFIUnFIaXhYRU9oZWhrcVpwWVZvM3c4VVZRd3lHbzJtSDFlUmlMQlVqbzVsZ3J5Q0JzMXdaeXdTMlNBRTRESGw1VEUxTlZVay10aWJEYzctTkJBLWNsV0xoUEZuZHBOY2E2X0hXTThfSEVNLTNORFRFR1ZMZ2lzNFZJYXcwU2x0M0kw?oc=5)
 
 ---
 

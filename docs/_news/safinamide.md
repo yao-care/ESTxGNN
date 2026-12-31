@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Safinamide. 3 indicaciones predichas."
 permalink: /news/safinamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Safinamide
@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Safinamide con las �
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [Minuto30](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzN2dkE1ell0SnFNdi1sWGl4UjVFcGl6TC1qMDVjTDRRdTl1TzNLbVhaa08xSEtPRUt1dHUwdkZUdWpTaVRhZndhdHVhWjQxTHlsOXBlZ183YURxamJKSHRGNTE4Z2szb3g4MGRxc3ZKQVVqZnJJNHJmODN0MVp6c2l5UERkeG5WcDlV?oc=5)
+
+---
+
+### [Medicamentos directamente en el médico sin pasar por la farmacia: el plan para evitar el cierre de boticas en los pueblos de Castellón](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTE11SnBNUklLcG1VLWt4bzBzWE40cTBDaEdWNWk4Q2hacXZZcm5XaHRoTjFNY3pldXlfNjVHSm1haWpidldYaE5mT0pqYmdmenBwb1hfWkJ6b0Rxcy04LUNNdURfR1JfNnBxV0F5TDJGV3dYZmMxeE5jaGVkY2toOXJfdkc1czhqUEZNR0g2N0tZZXFTNlR0b3U4a0JZdlp6em9lQXlod0NZazdBMlJGUWpmQXFJVTNSQ1FWZXpFRmpDZ21aZ1pOOE5yUDU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [elperiodic.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTE11SnBNUklLcG1VLWt4bzBzWE40cTBDaEdWNWk4Q2hacXZZcm5XaHRoTjFNY3pldXlfNjVHSm1haWpidldYaE5mT0pqYmdmenBwb1hfWkJ6b0Rxcy04LUNNdURfR1JfNnBxV0F5TDJGV3dYZmMxeE5jaGVkY2toOXJfdkc1czhqUEZNR0g2N0tZZXFTNlR0b3U4a0JZdlp6em9lQXlod0NZazdBMlJGUWpmQXFJVTNSQ1FWZXpFRmpDZ21aZ1pOOE5yUDU?oc=5)
 
 ---
 
@@ -164,6 +174,16 @@ Fuente: [Galiciae](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTZMWDIw
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [Castellón Plaza](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVHBzTDFzWldHQm03YnFtY2ljU0ZMU0lLQUljNU9DdG5FSndJam9yZERiMUtzVHlaWW10VTluWFJ5bURKODVjSFItN1lNc3NQUVV6VXdOM1VzTE9DRVp1dlIzdHctalhVVkRZYWdJM1NSSmx5Rm9oVGJ3a2E5bDlZcXQyRENORHc0dkRqU1owV3FvZVVLMWJQNzc4VzRnOXd1MW1vWmNianRxaVpLRjVoMWJtT2ZtQnhVcGZuVjVsQ2FzMzhvdEgtcm5KcTdmUUViOUQ2YkRwX0k3bkZaajVacGdaVGlZLWNSMGpUMUln?oc=5)
+
+---
+
+### [Anesvad abre una nueva etapa con Juan Gamboa: la fundación bilbaína prepara un plan estratégico para reforzar su impacto internacional - Cadena SER](https://news.google.com/rss/articles/CBMilwJBVV95cUxPbUgxdmVLblIxdklwbHBmWTNzTDNGaEhRU1FuNmU0NE5iYk5uQXdBVzJFcDRzM1ZPb3V3TEI5MHhCbmxvN3N4b1pHU2ZScUdJWE55R2dTdTNGMnA0bUFYenQxZVl3UVJGNWZuT05rWm1EM21tS3JTQUMzbTlTYllXVkI5bjJVR2dST3FEa01lb3NyWUxsSmJGSkxTOXRWbE9YWFg2dGhKY0dpR3hxdmJ1NGpyd1hPT09KOHdWLVZrX3FEekc2N0NBenhXNFNhVTJoZjFTd0NfWWRhZnRleGd0cVlEcFAtSlNiV2pvQUVSbWltT18zLWZQdWpPd29Da2RRcEo5SzFVVEFOZnJLSm55RzBZY21kZjjSAasCQVVfeXFMTm1EdVRoX3cxOTJkTi1qMzZIby01R1ZWWGlWUU9OTGJxR1c3NER5SnF6ZzI4YkRtU2h0bFk1NTRDZWsxRkRDQVFRYllUalQ1clV5Z2NWX2dZZ3lKZmpMNk12V05od0tXem5VRE12UVBJN3VITzZ3aVlmZWlpWjBfaUlPampBeXdpLWVGbUxtLWZyTmYtZkJYeFFaTW5wZ2s4LTdFcnl3MjdHbGxfZnRsa1RFajNDNkltd0RGMS1VRUg2M1VzRVp0cW40dWhHamRoYWpMOGVIVkt1REJTWGNpNVJMNzFBWFBIeTJZdnRiRkQxZDQ1Q2wtWHpTbUFIZGZiUDJTSXdNeWpnMjl4cUI3LWtBMWdJRzdnSURHOTFCcnZxcWdtbVpuMzB5TzA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMilwJBVV95cUxPbUgxdmVLblIxdklwbHBmWTNzTDNGaEhRU1FuNmU0NE5iYk5uQXdBVzJFcDRzM1ZPb3V3TEI5MHhCbmxvN3N4b1pHU2ZScUdJWE55R2dTdTNGMnA0bUFYenQxZVl3UVJGNWZuT05rWm1EM21tS3JTQUMzbTlTYllXVkI5bjJVR2dST3FEa01lb3NyWUxsSmJGSkxTOXRWbE9YWFg2dGhKY0dpR3hxdmJ1NGpyd1hPT09KOHdWLVZrX3FEekc2N0NBenhXNFNhVTJoZjFTd0NfWWRhZnRleGd0cVlEcFAtSlNiV2pvQUVSbWltT18zLWZQdWpPd29Da2RRcEo5SzFVVEFOZnJLSm55RzBZY21kZjjSAasCQVVfeXFMTm1EdVRoX3cxOTJkTi1qMzZIby01R1ZWWGlWUU9OTGJxR1c3NER5SnF6ZzI4YkRtU2h0bFk1NTRDZWsxRkRDQVFRYllUalQ1clV5Z2NWX2dZZ3lKZmpMNk12V05od0tXem5VRE12UVBJN3VITzZ3aVlmZWlpWjBfaUlPampBeXdpLWVGbUxtLWZyTmYtZkJYeFFaTW5wZ2s4LTdFcnl3MjdHbGxfZnRsa1RFajNDNkltd0RGMS1VRUg2M1VzRVp0cW40dWhHamRoYWpMOGVIVkt1REJTWGNpNVJMNzFBWFBIeTJZdnRiRkQxZDQ1Q2wtWHpTbUFIZGZiUDJTSXdNeWpnMjl4cUI3LWtBMWdJRzdnSURHOTFCcnZxcWdtbVpuMzB5TzA?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE5UVG0zR
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTejNLeW5teHN5ZmxNTV93ZHRkQ3dLUXU2RXRQRS0zT0VFTWxBVXE1V3VHNl9jc29ma3NzWHFXdHZoVU80aDA5NmJFZW8wRXRxZ3lDUWlqR0M4Qk5NSl9OVDBiV05qZE5kcXVpUUtfQ2MySWVSZ1dCVGk0Vjl5dTVfOWJRNDkyRmZYaDVCLVpZSzlKVjNR?oc=5)
-
----
-
-### [Castilla-La Mancha aprueba su nuevo Plan de Salud hasta 2030 - EL DECANO DE GUADALAJARA](https://news.google.com/rss/articles/CBMitwFBVV95cUxQalBGTy1MQTdDcGFja2VhYkJnYzN2QjF2Ym81U29qSHdMWTN3T2U2ZjR0VU1USFNmMnZBdlZ1MFBUZjI0ZVVkWFIzc3o3MHluekpoY2p5S0xIOEg0ZVhOQWxMRHBEZW5IUXFlUTFiRFRpejh2YzJVdmcyYk5GTXdzZ2NWMG52anl4cFNUdEd1WUJlZUtGd2dOUmN4S2kxYlI5SklyaURRTklndlh6VFNLT2NleVowbGc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [EL DECANO DE GUADALAJARA](https://news.google.com/rss/articles/CBMitwFBVV95cUxQalBGTy1MQTdDcGFja2VhYkJnYzN2QjF2Ym81U29qSHdMWTN3T2U2ZjR0VU1USFNmMnZBdlZ1MFBUZjI0ZVVkWFIzc3o3MHluekpoY2p5S0xIOEg0ZVhOQWxMRHBEZW5IUXFlUTFiRFRpejh2YzJVdmcyYk5GTXdzZ2NWMG52anl4cFNUdEd1WUJlZUtGd2dOUmN4S2kxYlI5SklyaURRTklndlh6VFNLT2NleVowbGc?oc=5)
-
----
-
-### [Castilla-La Mancha aprueba el nuevo Plan de Salud hasta 2030 y un acuerdo de 78 millones para medicamentos biológicos - Surco CLM](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUEF6ZVpabTRLVUl4SEZpVE5iT2dNWnhrSmhsWnNhTmlWWWVVdkQ2Smw4d1BUQ0ozbWVCN0FKb0VWZUkta01KMUVRV2lvai12QjN2eG1wWVIyMmVQUlVtUjAyUkR3b3hNbVIzaDMydm16NEdEX2dPeW80R2lCN1B1S0Rha3g0SDd6MUMtOEJlcXIyLXpRUmtxRjdjd2RvbzVMNG1lNm84ZW9hd0Y1bGVKcUZ0T0g3dHMtNmRtYTFmS1Eyc0l0WTQ1dmhsQ1k2WmQtcXFMUkF4OUdYZE53bGpXX3pYSTNySVZWaGxjOFlJR3U?oc=5)
-
-2026-12-23 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Surco CLM](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUEF6ZVpabTRLVUl4SEZpVE5iT2dNWnhrSmhsWnNhTmlWWWVVdkQ2Smw4d1BUQ0ozbWVCN0FKb0VWZUkta01KMUVRV2lvai12QjN2eG1wWVIyMmVQUlVtUjAyUkR3b3hNbVIzaDMydm16NEdEX2dPeW80R2lCN1B1S0Rha3g0SDd6MUMtOEJlcXIyLXpRUmtxRjdjd2RvbzVMNG1lNm84ZW9hd0Y1bGVKcUZ0T0g3dHMtNmRtYTFmS1Eyc0l0WTQ1dmhsQ1k2WmQtcXFMUkF4OUdYZE53bGpXX3pYSTNySVZWaGxjOFlJR3U?oc=5)
 
 ---
 

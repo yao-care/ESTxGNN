@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procyclidine. 10 indicaciones predichas."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Procyclidine
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Procyclidine con las
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [Minuto30](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzN2dkE1ell0SnFNdi1sWGl4UjVFcGl6TC1qMDVjTDRRdTl1TzNLbVhaa08xSEtPRUt1dHUwdkZUdWpTaVRhZndhdHVhWjQxTHlsOXBlZ183YURxamJKSHRGNTE4Z2szb3g4MGRxc3ZKQVVqZnJJNHJmODN0MVp6c2l5UERkeG5WcDlV?oc=5)
+
+---
+
+### [Medicamentos directamente en el médico sin pasar por la farmacia: el plan para evitar el cierre de boticas en los pueblos de Castellón](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTE11SnBNUklLcG1VLWt4bzBzWE40cTBDaEdWNWk4Q2hacXZZcm5XaHRoTjFNY3pldXlfNjVHSm1haWpidldYaE5mT0pqYmdmenBwb1hfWkJ6b0Rxcy04LUNNdURfR1JfNnBxV0F5TDJGV3dYZmMxeE5jaGVkY2toOXJfdkc1czhqUEZNR0g2N0tZZXFTNlR0b3U4a0JZdlp6em9lQXlod0NZazdBMlJGUWpmQXFJVTNSQ1FWZXpFRmpDZ21aZ1pOOE5yUDU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [elperiodic.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTE11SnBNUklLcG1VLWt4bzBzWE40cTBDaEdWNWk4Q2hacXZZcm5XaHRoTjFNY3pldXlfNjVHSm1haWpidldYaE5mT0pqYmdmenBwb1hfWkJ6b0Rxcy04LUNNdURfR1JfNnBxV0F5TDJGV3dYZmMxeE5jaGVkY2toOXJfdkc1czhqUEZNR0g2N0tZZXFTNlR0b3U4a0JZdlp6em9lQXlod0NZazdBMlJGUWpmQXFJVTNSQ1FWZXpFRmpDZ21aZ1pOOE5yUDU?oc=5)
 
 ---
 
@@ -181,6 +191,16 @@ Fuente: [Castellón Plaza](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQ
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
+
+---
+
+### [Anesvad abre una nueva etapa con Juan Gamboa: la fundación bilbaína prepara un plan estratégico para reforzar su impacto internacional - Cadena SER](https://news.google.com/rss/articles/CBMilwJBVV95cUxPbUgxdmVLblIxdklwbHBmWTNzTDNGaEhRU1FuNmU0NE5iYk5uQXdBVzJFcDRzM1ZPb3V3TEI5MHhCbmxvN3N4b1pHU2ZScUdJWE55R2dTdTNGMnA0bUFYenQxZVl3UVJGNWZuT05rWm1EM21tS3JTQUMzbTlTYllXVkI5bjJVR2dST3FEa01lb3NyWUxsSmJGSkxTOXRWbE9YWFg2dGhKY0dpR3hxdmJ1NGpyd1hPT09KOHdWLVZrX3FEekc2N0NBenhXNFNhVTJoZjFTd0NfWWRhZnRleGd0cVlEcFAtSlNiV2pvQUVSbWltT18zLWZQdWpPd29Da2RRcEo5SzFVVEFOZnJLSm55RzBZY21kZjjSAasCQVVfeXFMTm1EdVRoX3cxOTJkTi1qMzZIby01R1ZWWGlWUU9OTGJxR1c3NER5SnF6ZzI4YkRtU2h0bFk1NTRDZWsxRkRDQVFRYllUalQ1clV5Z2NWX2dZZ3lKZmpMNk12V05od0tXem5VRE12UVBJN3VITzZ3aVlmZWlpWjBfaUlPampBeXdpLWVGbUxtLWZyTmYtZkJYeFFaTW5wZ2s4LTdFcnl3MjdHbGxfZnRsa1RFajNDNkltd0RGMS1VRUg2M1VzRVp0cW40dWhHamRoYWpMOGVIVkt1REJTWGNpNVJMNzFBWFBIeTJZdnRiRkQxZDQ1Q2wtWHpTbUFIZGZiUDJTSXdNeWpnMjl4cUI3LWtBMWdJRzdnSURHOTFCcnZxcWdtbVpuMzB5TzA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMilwJBVV95cUxPbUgxdmVLblIxdklwbHBmWTNzTDNGaEhRU1FuNmU0NE5iYk5uQXdBVzJFcDRzM1ZPb3V3TEI5MHhCbmxvN3N4b1pHU2ZScUdJWE55R2dTdTNGMnA0bUFYenQxZVl3UVJGNWZuT05rWm1EM21tS3JTQUMzbTlTYllXVkI5bjJVR2dST3FEa01lb3NyWUxsSmJGSkxTOXRWbE9YWFg2dGhKY0dpR3hxdmJ1NGpyd1hPT09KOHdWLVZrX3FEekc2N0NBenhXNFNhVTJoZjFTd0NfWWRhZnRleGd0cVlEcFAtSlNiV2pvQUVSbWltT18zLWZQdWpPd29Da2RRcEo5SzFVVEFOZnJLSm55RzBZY21kZjjSAasCQVVfeXFMTm1EdVRoX3cxOTJkTi1qMzZIby01R1ZWWGlWUU9OTGJxR1c3NER5SnF6ZzI4YkRtU2h0bFk1NTRDZWsxRkRDQVFRYllUalQ1clV5Z2NWX2dZZ3lKZmpMNk12V05od0tXem5VRE12UVBJN3VITzZ3aVlmZWlpWjBfaUlPampBeXdpLWVGbUxtLWZyTmYtZkJYeFFaTW5wZ2s4LTdFcnl3MjdHbGxfZnRsa1RFajNDNkltd0RGMS1VRUg2M1VzRVp0cW40dWhHamRoYWpMOGVIVkt1REJTWGNpNVJMNzFBWFBIeTJZdnRiRkQxZDQ1Q2wtWHpTbUFIZGZiUDJTSXdNeWpnMjl4cUI3LWtBMWdJRzdnSURHOTFCcnZxcWdtbVpuMzB5TzA?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMivgJBVV95cUxPcTRWUTd
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [El Hierro Hoy](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRzdzVHk1RERDZGhGeWFaaWtHVU0xU0FIY2NSd3A1Y1pkTnRPWkY4MXVsM191LWE1Z2dPM2lkeW5SRzNMWGNGcjltNk5ubW93RGhMaFdHWDNLVjgzZkI3N2c3VnVldjRYdVJuSkU4amJXMHBwRmN6V2tnNkdJdGJJbVRzbFlZbUoyaXZRTXhPUENiZw?oc=5)
-
----
-
-### [El "plan Cayetana" se llama calidad democrática - Libertad Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZjhoYVhzbHhTRkhFT2RvR1NBODlEeTloWldRRXBzcmpkYmxsME9NSVc2NmhzTWRwWE5pdTBSdmtPRmt0Y21LVVcyUmFMczlFdF9UdTlsellPT1o5enFKUC0zU1d1NHVXUHJLMGVaSkt1YkdNZTRTNVpJd2xmUVA0eHBJdHRubDkxcThGS0VHT0RFM2dHcnllaU0zN01HM2p1X1VJN21XMkdUT0llX2N6cTdvWklaX3B1TFdSWnJLZVrSAcsBQVVfeXFMTi1XWV82cXUweF82X0sxUkwzR1FqRm9nRWM2Q09hQ01JS2t1eUNmbWpndzNjcVlkcnMtMFhZX3d2M2NBT2VLYzhDVndDem40TFFncDdnMzVtNlBlZkVmdG1CZVRQbmdaN1E0VF9QVnR1RTlnbGo3SHMzWTViZFZ1cm5ta3o4Qk1TWkc0c2pGdHRDeDBiQmVsVlFpMkwyZ2sxSDZ3UWVTTnB5UmtaSWoyTnpsLXZaZUZuRjBmMGRYOEt5Ym5OMWZhZDZOZE0?oc=5)
-
-2026-12-24 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Libertad Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZjhoYVhzbHhTRkhFT2RvR1NBODlEeTloWldRRXBzcmpkYmxsME9NSVc2NmhzTWRwWE5pdTBSdmtPRmt0Y21LVVcyUmFMczlFdF9UdTlsellPT1o5enFKUC0zU1d1NHVXUHJLMGVaSkt1YkdNZTRTNVpJd2xmUVA0eHBJdHRubDkxcThGS0VHT0RFM2dHcnllaU0zN01HM2p1X1VJN21XMkdUT0llX2N6cTdvWklaX3B1TFdSWnJLZVrSAcsBQVVfeXFMTi1XWV82cXUweF82X0sxUkwzR1FqRm9nRWM2Q09hQ01JS2t1eUNmbWpndzNjcVlkcnMtMFhZX3d2M2NBT2VLYzhDVndDem40TFFncDdnMzVtNlBlZkVmdG1CZVRQbmdaN1E0VF9QVnR1RTlnbGo3SHMzWTViZFZ1cm5ta3o4Qk1TWkc0c2pGdHRDeDBiQmVsVlFpMkwyZ2sxSDZ3UWVTTnB5UmtaSWoyTnpsLXZaZUZuRjBmMGRYOEt5Ym5OMWZhZDZOZE0?oc=5)
-
----
-
-### [Menos sal, cero grasas trans: el plan del Minsa para proteger tu corazón - Destino Panamá](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzNKTGZfMXI0UnlUaHcxcjMzTDZyVnh2S0hpY0dnUHgwd21SeWEwaDNNNy1IY21GYmlGS3pxNnhONUpPRDFDMlNHWGxBVW4yY2pLSkpGRFU2bnhTTENaWENSOG5rODlvdVJnWFVidE1lVFU4TGczZmcyVmtxdUFQVTRxU1g0Q2dOczJsSG9wS2lQVXN6dmUwWm5FNG9TTWlST2Y3NEd3T1l6ai1y?oc=5)
-
-2026-12-24 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Destino Panamá](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzNKTGZfMXI0UnlUaHcxcjMzTDZyVnh2S0hpY0dnUHgwd21SeWEwaDNNNy1IY21GYmlGS3pxNnhONUpPRDFDMlNHWGxBVW4yY2pLSkpGRFU2bnhTTENaWENSOG5rODlvdVJnWFVidE1lVFU4TGczZmcyVmtxdUFQVTRxU1g0Q2dOczJsSG9wS2lQVXN6dmUwWm5FNG9TTWlST2Y3NEd3T1l6ai1y?oc=5)
 
 ---
 

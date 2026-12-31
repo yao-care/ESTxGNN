@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre POTS (postural orthostatic tachycardia syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre POTS (postural orthostatic tachycardia syndrome). 5 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre POTS (postural orthostatic tachycardia syndrome). 4 noticias, 2 medicamentos relacionados."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre POTS (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «POTS» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (4)
 
 ### [El Rastre de Pots y la cabalgata completan una Navidad repleta de planes - Las Provincias](https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2VTSHN6SHJrQ19VUEdtWUNxbFRMZzF2UnZQMXJEdHZMX3JFa0ZVMy15LWNOTnJTNVJsUGp4Z1U1aUtTTGVCbndfWnlzSEdmUDh2WUZlMXNjV1FHdl9RamdvcXFEZjBQaW5Sb2s5bFExRVdvV0g1ZGlPNnpYT3JLNmtjWlhLMW5XaENHcXhLQWZsb25ialpLRHRraXk0dmotM2FhcF9RRkF4bkhlVXdraE9fa2t4SlNLYWNFdEpWeVBmdU5wa2fSAcsBQVVfeXFMTTF1NFJHa1A5bm16U3FkenJLLVQ4YWM0Ul9SVGY0STRtcUlOeXhmcFRnUmVTdzBKLWpyeXlZWUxfb3NnNFk1UVc0RXJwekIxRVp0eDhXS1R5RlE2aUVfQ05NUjNmUWFCLVVZR1A5bC1YYzFxUEpkZ19lelBxMk1VZTZndElkaXFZdVhLTUFZYWV1YXQwUFI4T0VHdDd0c0JCaDlJa0R6RDBZbTlPMjItRE5kN3ZCMlVWMHFmM3RTTllmYXBfOEhDLVdaczA?oc=5)
 
@@ -62,14 +62,6 @@ Fuente: [Metalocus](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1pZZEt
 2026-12-04
 
 Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMENsZVdiZmZJZWQwUDA4dGs4S0RXMnA3eWJPZ1QzM1JYdGtWcUdKckxTQXdZLWJEUW1PWDcwYmwxV0pSTkNXZXhFSlhiTlk5WmVUNW1DckdLb0JraVVZMjRlNUJlWmdGRXAtOW9OWnJpOE5rTHpncF83WTBLMmo5NVNpMTY4TGF4RmdXZl9zRzBPWlVHOUdvbmZoSzVPRUM4Y29MckVudzI0cUgwZHVkUHJrRVVvczhv0gG-AUFVX3lxTE1zU1JicnZpUUhQbUdRYmd6WEZhZzNod1A2eHJ4S1BiTWQ4RUVrY1o1Wm84NHRSZ05HQ01scTF4WEN5RDFZR2JQM2tqYm5RN1d3ZEs4bTBwS2ZQVDVFaWZhYVRTUUV6U3RVWW83dnNZLUNSRXFDNjR4SEpPd2V3R1I2Mjl3T2lWZGZMMWw2bVVfTDV0XzZIQzRTV2FXQkpGMzlocnNZQjZEMXhpWlhfZzZENFZiRzJ3VmhrLTJnQ3c?oc=5)
-
----
-
-### [POTS Money, una clave con permiso de emisión vació un pool DeFi - Observatorio Blockchain](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3Zic3VFY2FmSXFqRkVPTl9FMUhWZW53VUR0OGd1WDBYenNPUGdPTnFlM2xENnBKaV93ZmFRWjQ0dkhnT0RwWVR1SVBfcEFyZS0xR01XcGNaOWRYTTZNQnh2QlZsS2pMUURReGN4NHJIZHJoNWhZTnl5R2cyYlBpUkttN21HYTdHUFZFZFp1VQ?oc=5)
-
-2026-12-01
-
-Fuente: [Observatorio Blockchain](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3Zic3VFY2FmSXFqRkVPTl9FMUhWZW53VUR0OGd1WDBYenNPUGdPTnFlM2xENnBKaV93ZmFRWjQ0dkhnT0RwWVR1SVBfcEFyZS0xR01XcGNaOWRYTTZNQnh2QlZsS2pMUURReGN4NHJIZHJoNWhZTnl5R2cyYlBpUkttN21HYTdHUFZFZFp1VQ?oc=5)
 
 ---
 
