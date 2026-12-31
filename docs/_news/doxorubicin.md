@@ -62,6 +62,16 @@ Fuente: [El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNa
 
 ---
 
+### [Mendoza: Destinan más de $2.228 millones para Oncología y SIDA y crean una red en el Sur - Mnews diario digital](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOVRSblJjWllBZFhpbVhHSUc2Rld5Y1dJb2VmSmJ1WHVEaGpWU1ZOelo2S09VLXBIZ0JvcVR6LWJXUXhwM05Ray0tUHJ4emdwMTh3OWZhUFRobEp1M3Ryem5CTkx0RFVod3FWc1psZHgzaXpaOWxjWkdCVjRUeUYzbWVmTjNwTldrRnVEekVoTHBxSHV3elVyOWhNZVdWTmVhRTNHOFBfbDhMZUd2Y3MzcG42WWtycEtpN1czNm9MMVkyRzdXcFpwUDU3WQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">oncología</span> <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Mnews diario digital](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOVRSblJjWllBZFhpbVhHSUc2Rld5Y1dJb2VmSmJ1WHVEaGpWU1ZOelo2S09VLXBIZ0JvcVR6LWJXUXhwM05Ray0tUHJ4emdwMTh3OWZhUFRobEp1M3Ryem5CTkx0RFVod3FWc1psZHgzaXpaOWxjWkdCVjRUeUYzbWVmTjNwTldrRnVEekVoTHBxSHV3elVyOWhNZVdWTmVhRTNHOFBfbDhMZUd2Y3MzcG42WWtycEtpN1czNm9MMVkyRzdXcFpwUDU3WQ?oc=5)
+
+---
+
 ### [El cáncer de páncreas, las vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Heraldo de Aragón](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdFcxbnZ4YzI4RnhBN1VNMGZ5UlNVRzdiSkFWMGRSeUstS1dDdkE1UmNUZ2dBOHJCcnpIUUpLa2dyQzk2Ymp4b1hJdlNhTWZZbFhqZkZ4RUVGZTZLSTdlWmJRTTlkTDNQTHI4RktfUEN3V0lyTTB1VUdydERqbnJ3UXNMM0hnSHM1Y0dCaFFIdG10X01MZjlpaDN2OWE0WDUzcG5hb1FYNVc0N0dFbkdBbFNEMFYtQlJDMHJOWEN2UzZCZmVOZUt6a0RoWXJJV1VXcUtRdVpXa0x0SVHSAeABQVVfeXFMTzkwNnFkMi1FUURseVVZbm1GRTFnWFNOM2N3OC1UQ011UEt4NEhCVVFwRE9MWGZabVNBUENFTXlYRU4tZk5MaFZGdVdWcEkzbDR3bDQtTzQ3Z0Z0Ri1HUW9hOVFacjFkaWRDdzRwNUduNVYtNEhvc1RZbVM4VVhwZ2Z5OHVpdk5MbWd3UXVLLUpwM2wzaTBNVlBIdEZ4ZnpDMWJGRkszYVRuMkM5bWJSRy1WODZXU0E3Z2tzaG5RU3FQNktDV3JxV193MzN2cE1QeDBVekRjNDMwWFBWVW56WE0?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
@@ -529,16 +539,6 @@ Fuente: [La Nueva España](https://news.google.com/rss/articles/CBMijAFBVV95cUxO
 <span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
 
 Fuente: [Zona Cero](https://news.google.com/rss/articles/CBMiugFBVV95cUxNME9QVGU5NGptZy01UkNpeVJmSGJHY3hiYTRUemRPbFN2dlNHY0UwUkpTcE1xWm9OOFdzWFVlZmhMUlFNOVJVQVhaNUl2cU5MbmZVR1AweHNDcjRMOUZELW5OR0FvNzVETmZ4X1YzZFNuSXJ1ZFpYdUtwOUFnenlKMU5TRTJXZjdQbTFGZVFJZ0pFdnZCdWZlbnl5a3gwa2hOZzJvVk90cGFfbDItTnBVTXM4ZGx0T2c5Vmc?oc=5)
-
----
-
-### [Aragón impulsa el programa de Cribado Poblacional de Cáncer de Cérvix - El Diario de Huesca](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkVvT0didGhwa0JSODNoZXdrYVFHQzlFUVZRVkJPQm1yRHNNeV9ja1E4cndXNExULV9vVXBJaGxoNGN2bzl2YnRJTV9RQ3FWM3F3c2s5eVM5UDhVc2JrbEN2T05ZNjJBdC1SU1NyclNBMmdZNXpxSEwwNVJ6bDBZMnhhMHJWMVluWExsOVNxbFdsYmFrb2tLTVd6Z0E5RlR4V0pSLUlveG16bXBldWdlVEVCYlFUXzlJ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [El Diario de Huesca](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkVvT0didGhwa0JSODNoZXdrYVFHQzlFUVZRVkJPQm1yRHNNeV9ja1E4cndXNExULV9vVXBJaGxoNGN2bzl2YnRJTV9RQ3FWM3F3c2s5eVM5UDhVc2JrbEN2T05ZNjJBdC1SU1NyclNBMmdZNXpxSEwwNVJ6bDBZMnhhMHJWMVluWExsOVNxbFdsYmFrb2tLTVd6Z0E5RlR4V0pSLUlveG16bXBldWdlVEVCYlFUXzlJ?oc=5)
 
 ---
 

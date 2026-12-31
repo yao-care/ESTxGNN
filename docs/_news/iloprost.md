@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Iloprost. 4 indicaciones predichas."
 permalink: /news/iloprost/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Iloprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Iloprost?">
-<strong>Iloprost</strong> tiene actualmente <strong>41 noticias</strong> y 4 indicaciones predichas.
+<strong>Iloprost</strong> tiene actualmente <strong>40 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina las indicaciones predichas por IA para Iloprost con las úl
 <p><a href="{{ '/drugs/iloprost/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (40)
 
 ### [Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5)
 
@@ -435,16 +435,6 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcF
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
-
----
-
-### [La hipertensión arterial en el embarazo: una alerta temprana de enfermedad cardiovascular](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmNjWmZXWkVRbUp5bm1MRUR2Z0tJOHVqX1BySUh6Q0l0Qk5Pc2pPdFdsVGxEc1FNS19DbmFCT09LQTVaTjFZczZPdm8zdlp4NmhtR2hZbVNfSnlmUkxCTGphdmZCRjFkeERITWlmczU2RHR6YlNYbDBtNEtuTWpodWFkczNXSnAzcHNDd1V3aTZEQVpoXzdwWERmbW9sUmItN3o4VGQ0ZDVZSW9HZ2ZWUUlWSks4enVCSlNjV2xXdEZpM1pIdWRQcWFaTkYzaWttYW9LX3pUYzbSAfMBQVVfeXFMT0RNeU1sMmtkaUdvZ01CZnZUSHVEX2laeGRZS2tGcFdXQW1oZFFCYVY0NW93RmNTS1c1QUVodjdIZkNCN2hFWXdQZ1kzc3RHOWhoU19EbkJpMWxBLW5STkIyREszOEg2RU1DY29kMzQ0dHlWcE1PRjAzdHlhbXZTdHZpTS1fcWxSTm5qMnRsOFZ3bmh6SElheTA2eU12R2NYQUJHYVBQODhKTzY4TDRCZTVRdmJVR3BMa2hxaHlNQWdvTXNoYWpNT0I1bUJ0Q2d6SDB5SkJwV0FtSzdDNF9UME9xYlM3aWpXWnkyV1ViVmw3T29F?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmNjWmZXWkVRbUp5bm1MRUR2Z0tJOHVqX1BySUh6Q0l0Qk5Pc2pPdFdsVGxEc1FNS19DbmFCT09LQTVaTjFZczZPdm8zdlp4NmhtR2hZbVNfSnlmUkxCTGphdmZCRjFkeERITWlmczU2RHR6YlNYbDBtNEtuTWpodWFkczNXSnAzcHNDd1V3aTZEQVpoXzdwWERmbW9sUmItN3o4VGQ0ZDVZSW9HZ2ZWUUlWSks4enVCSlNjV2xXdEZpM1pIdWRQcWFaTkYzaWttYW9LX3pUYzbSAfMBQVVfeXFMT0RNeU1sMmtkaUdvZ01CZnZUSHVEX2laeGRZS2tGcFdXQW1oZFFCYVY0NW93RmNTS1c1QUVodjdIZkNCN2hFWXdQZ1kzc3RHOWhoU19EbkJpMWxBLW5STkIyREszOEg2RU1DY29kMzQ0dHlWcE1PRjAzdHlhbXZTdHZpTS1fcWxSTm5qMnRsOFZ3bmh6SElheTA2eU12R2NYQUJHYVBQODhKTzY4TDRCZTVRdmJVR3BMa2hxaHlNQWdvTXNoYWpNT0I1bUJ0Q2d6SDB5SkJwV0FtSzdDNF9UME9xYlM3aWpXWnkyV1ViVmw3T29F?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemofilia (hemophilia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemofilia (hemophilia). 15 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre hemofilia (hemophilia). 16 noticias, 3 medicamentos relacionados."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre hemofilia (hemophilia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemofilia (hemophilia)?">
-<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>15 noticias</strong> y 3 medicamentos relacionados.
+<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>16 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «hemofilia» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [Llegan medicamentos para 30 pacientes con hemofilia - Machala Móvil](https://news.google.com/rss/articles/CBMigwFBVV95cUxQenh1c09CU1c3TG85eHF1dDNqeFhkRXYtU1hxS1JfRlBOWGl2YlpQeS1rOVBjNFh0bTVkamdOS3RZRlFzMkhKS19BTmtVVDJlVER3bEZVZWMweE5pOGVRcmxHdVU5OFFUcTBER1N4WkR2RDRsT2hBOFVYTzJjbWhsRXFUTQ?oc=5)
+
+2026-12-31
+
+Fuente: [Machala Móvil](https://news.google.com/rss/articles/CBMigwFBVV95cUxQenh1c09CU1c3TG85eHF1dDNqeFhkRXYtU1hxS1JfRlBOWGl2YlpQeS1rOVBjNFh0bTVkamdOS3RZRlFzMkhKS19BTmtVVDJlVER3bEZVZWMweE5pOGVRcmxHdVU5OFFUcTBER1N4WkR2RDRsT2hBOFVYTzJjbWhsRXFUTQ?oc=5)
+
+---
 
 ### [El Gobierno Nacional adquiere medicamento especializado para sostener el tratamiento de pacientes con hemofilia en El Oro – Ministerio de Salud Pública - Ministerio de Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNTdGSXBrZW1vRTFWV0d5M1pfVnVERGdVaFZ0c0w4S3BJR2luSUdEbU5sRUlOTGh3dkNXT3BFaDNZWnpjNUhFTGkzTEd3MmxlUDlFR3FTUlhVRjduc3ZUSUNONk1McWxHM1Y2cnRPRExNLVVmSU41aTYwbU9naHM4TzE0OEk5SVdScFV5SHdKMnMzNU1Ea29WZXV4dkk2V0RJdFRJeFlOOFIwdUpYcU1vMjVhV3BMWDItbU45OG1qMGRvMDRHNjcxem5ESXBod0pIXzFiaHJzNWJxSGFVREJNWg?oc=5)
 

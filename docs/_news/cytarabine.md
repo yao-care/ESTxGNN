@@ -63,6 +63,16 @@ Fuente: [El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNa
 
 ---
 
+### [Mendoza: Destinan más de $2.228 millones para Oncología y SIDA y crean una red en el Sur - Mnews diario digital](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOVRSblJjWllBZFhpbVhHSUc2Rld5Y1dJb2VmSmJ1WHVEaGpWU1ZOelo2S09VLXBIZ0JvcVR6LWJXUXhwM05Ray0tUHJ4emdwMTh3OWZhUFRobEp1M3Ryem5CTkx0RFVod3FWc1psZHgzaXpaOWxjWkdCVjRUeUYzbWVmTjNwTldrRnVEekVoTHBxSHV3elVyOWhNZVdWTmVhRTNHOFBfbDhMZUd2Y3MzcG42WWtycEtpN1czNm9MMVkyRzdXcFpwUDU3WQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">oncología</span> <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «small cell lung carcinoma» (L4)</span>
+
+Fuente: [Mnews diario digital](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOVRSblJjWllBZFhpbVhHSUc2Rld5Y1dJb2VmSmJ1WHVEaGpWU1ZOelo2S09VLXBIZ0JvcVR6LWJXUXhwM05Ray0tUHJ4emdwMTh3OWZhUFRobEp1M3Ryem5CTkx0RFVod3FWc1psZHgzaXpaOWxjWkdCVjRUeUYzbWVmTjNwTldrRnVEekVoTHBxSHV3elVyOWhNZVdWTmVhRTNHOFBfbDhMZUd2Y3MzcG42WWtycEtpN1czNm9MMVkyRzdXcFpwUDU3WQ?oc=5)
+
+---
+
 ### [El cáncer de páncreas, las vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Heraldo de Aragón](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdFcxbnZ4YzI4RnhBN1VNMGZ5UlNVRzdiSkFWMGRSeUstS1dDdkE1UmNUZ2dBOHJCcnpIUUpLa2dyQzk2Ymp4b1hJdlNhTWZZbFhqZkZ4RUVGZTZLSTdlWmJRTTlkTDNQTHI4RktfUEN3V0lyTTB1VUdydERqbnJ3UXNMM0hnSHM1Y0dCaFFIdG10X01MZjlpaDN2OWE0WDUzcG5hb1FYNVc0N0dFbkdBbFNEMFYtQlJDMHJOWEN2UzZCZmVOZUt6a0RoWXJJV1VXcUtRdVpXa0x0SVHSAeABQVVfeXFMTzkwNnFkMi1FUURseVVZbm1GRTFnWFNOM2N3OC1UQ011UEt4NEhCVVFwRE9MWGZabVNBUENFTXlYRU4tZk5MaFZGdVdWcEkzbDR3bDQtTzQ3Z0Z0Ri1HUW9hOVFacjFkaWRDdzRwNUduNVYtNEhvc1RZbVM4VVhwZ2Z5OHVpdk5MbWd3UXVLLUpwM2wzaTBNVlBIdEZ4ZnpDMWJGRkszYVRuMkM5bWJSRy1WODZXU0E3Z2tzaG5RU3FQNktDV3JxV193MzN2cE1QeDBVekRjNDMwWFBWVW56WE0?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
@@ -530,16 +540,6 @@ Fuente: [El Diario de Huesca](https://news.google.com/rss/articles/CBMiuAFBVV95c
 <span class="news-basis">Relación: “oncología” → indicación predicha «small cell lung carcinoma» (L4)</span>
 
 Fuente: [La Jornada Zacatecas](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0dHWUdYOHFRUkR4aFZ6c0w4akZSZDgteFBJcHliMzNPeVhEVkFRTzVZbGhSaWVrUVl3WGNEMzZ4NEM4aTlqM1BJX3M0YXItY3l3cjVtNWFFb0lFU1N2SzBCZzdMTTBxNnVjZVY2NzdJS2RYcFBtMFpTanExWUxZNnlSQ214ajJiakxybWVVakdmZVhxM09ROEkxLWw?oc=5) · [Express Zacatecas](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVRET1VQZ01aZjBic1FEYTlacllCV0hYNUpvRWUwU1FlV2V1T3c1dkUzdGc5YUVmVTlXVmloUElGNUNzSlRsYWRUX3NFZ051aV9VM1h4Z1lBVVJUSDRWemxwSDdpZzJoWmM0YWZScDNwZ0pMUy11V1lGekxxVEtubkw3eVdqTmVrN0VDYXRQWlRNQ0NHRGQ3eDBjZzd0bjFHWHVrUkx5a3NKVEh5eGtHb0xXaU4?oc=5)
-
----
-
-### [Anuncian primer Centro Regional de Oncología del país en Guadalupe - NTR Zacatecas](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdktOLVZ1dEY3WWg1ckFGRnJ5eFBMaWthcERFR182RUF1b2VtaWZEekJ1a3Z5cFc2YkU2NlBERGVnaDFUek1qLXFGTlNjZWpYUmo2U0paQUVyQ011ZVAtSVF2dDZwRXEwMUZRY0pacHhqOHNveFdOaDVrbDl3NlNXaGItVGxWU2NHa25EOHBjR1dhSUVGWkpMU3NpWkhmS1AyazJVbg?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «small cell lung carcinoma» (L4)</span>
-
-Fuente: [NTR Zacatecas](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdktOLVZ1dEY3WWg1ckFGRnJ5eFBMaWthcERFR182RUF1b2VtaWZEekJ1a3Z5cFc2YkU2NlBERGVnaDFUek1qLXFGTlNjZWpYUmo2U0paQUVyQ011ZVAtSVF2dDZwRXEwMUZRY0pacHhqOHNveFdOaDVrbDl3NlNXaGItVGxWU2NHa25EOHBjR1dhSUVGWkpMU3NpWkhmS1AyazJVbg?oc=5)
 
 ---
 

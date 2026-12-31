@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Meropenem. 7 indicaciones predichas."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Meropenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Meropenem?">
-<strong>Meropenem</strong> tiene actualmente <strong>7 noticias</strong> y 7 indicaciones predichas.
+<strong>Meropenem</strong> tiene actualmente <strong>8 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Meropenem con las ú
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [Alerta sanitaria: ordenan retiro de diazepam, cisplatino, meropenem y un catéter por fallas de calidad - La República](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1p2b2NDS0hmUUxkbEZGaEd2QWd2aFlEcnQ3bFBFVnRKbTNVV3hCUGlzV0FMSHN4TFNBNXczVjRBc0l3bTdSajdRQnFkRTVRdWowV2lBdlRBNGxZWVpONFJtQnlXOV9XaGZNTldhaFowNGxDTC1rLVVsMm9ndnVEMWI3b2pmVkdwbU8zR1RmMWtyeXJmMHR4a3JqQjZISEFURTJzdV9oWmYxNk1pMTBxWkhoWndrN3hNVktDRTdCclQyMFVaTXYtc2lpZkF5LXZ4Y2VJSkpRWmhKbWc1U1AwN09RUdIB6AFBVV95cUxORkEtQkY0bFdWVEJWTTVzVGN3anh4anRJQXFfclhaY3F1bE11Z2lTSmhxTHhPdEo4amttMmNpNlF2cXlKZF90eUl5RndDMGp0WkxLMUFyR1dZWVpqX043MEJza3M4SzhyOU9ybVdtYkVJWXdtRzFtX2VIaDhxR3RURDRraXA3RHpfeWhHdjR4ZUpTLW16aHY5cDQxNzZ2LUo2eElTR0owMHVHYkZ5X2hKQ05ObnhnVDhSTnE1ZC04VlkxRmpRMXF4WWNyQkNDbUFmTHdlSHp4cklkRHF3VU9wcjZJd3JvOGJi?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Diazepam</span> <span class="news-drug-tag">Meropenem</span>
+
+<span class="news-basis">Relación: “meropenem” → la noticia menciona este medicamento</span>
+
+Fuente: [La República](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1p2b2NDS0hmUUxkbEZGaEd2QWd2aFlEcnQ3bFBFVnRKbTNVV3hCUGlzV0FMSHN4TFNBNXczVjRBc0l3bTdSajdRQnFkRTVRdWowV2lBdlRBNGxZWVpONFJtQnlXOV9XaGZNTldhaFowNGxDTC1rLVVsMm9ndnVEMWI3b2pmVkdwbU8zR1RmMWtyeXJmMHR4a3JqQjZISEFURTJzdV9oWmYxNk1pMTBxWkhoWndrN3hNVktDRTdCclQyMFVaTXYtc2lpZkF5LXZ4Y2VJSkpRWmhKbWc1U1AwN09RUdIB6AFBVV95cUxORkEtQkY0bFdWVEJWTTVzVGN3anh4anRJQXFfclhaY3F1bE11Z2lTSmhxTHhPdEo4amttMmNpNlF2cXlKZF90eUl5RndDMGp0WkxLMUFyR1dZWVpqX043MEJza3M4SzhyOU9ybVdtYkVJWXdtRzFtX2VIaDhxR3RURDRraXA3RHpfeWhHdjR4ZUpTLW16aHY5cDQxNzZ2LUo2eElTR0owMHVHYkZ5X2hKQ05ObnhnVDhSTnE1ZC04VlkxRmpRMXF4WWNyQkNDbUFmTHdlSHp4cklkRHF3VU9wcjZJd3JvOGJi?oc=5)
+
+---
 
 ### [Pierde 75.000 euros en una enfermedad de Lyme que en realidad no tenía: "Me han estafado" - Antena 3](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkkzcXA5ZUNWb0dONjZwcnRIQUR6M0ItOWVBMDdJZ0JmTENLRXM0T1JLR0xSNTFtNjRuSC0zdUI4Z1VKN0dBVmI5OWhpWXhwbUFmTXRMdmJGT3lzODFKMVdsZjlULUhnZkJvUTlyeE52VWZoN3U5RjU1aFhKUVpjMFl1a2tfVHZWMVM1V2tuUUFqeW1pU05zV3dmazJId1FtVUM4V21YM1hralJTelZZWjF1dFctempOaGRiRW8xZ1ZpM0RmSmVUbnhfMW9Ma2ZwWUl4SXFRVENuN0x6RGFMeTdQbW9FZi02c2Zz0gHrAUFVX3lxTE9aMEJ2R294bzV5dlYyZy1MMEFoWXVYcTNsNjNZUEFMSDNNNVBZTDFjeWlJUDFJeTdPNUZINW56TEdqSE5tTVdvMGwtZW1aVFhYM0hWbUhzMkRhdzQ4UnRWMmtjeXI4c29EdjVvOUpYLXk3RW5pU1VDRVBmVFBiT2VPWVJHSjRJVERyUFFGcTFJeC12Tlh4ZHdXb0VXZ3NPdUduNkpnOHkzdk9VQk9mNHpwMk54TUU0aUZUbF9CVTBTWTMyeldLd1hUQUR2aWZYMHF3eTl6aERhWjNVbGdwanE4MXRlRHRjUHE2eGM?oc=5)
 
