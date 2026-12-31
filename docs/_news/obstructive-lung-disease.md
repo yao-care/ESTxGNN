@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre EPOC (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre EPOC (obstructive lung disease). 17 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre EPOC (obstructive lung disease). 19 noticias, 2 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre EPOC (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre EPOC (obstructive lung disease)?">
-<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>17 noticias</strong> y 2 medicamentos relacionados.
+<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>19 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (19)
+
+### [Fogatas de Año Nuevo ponen en riesgo la salud de personas con asma y EPOC - El Sol de México](https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1l1Q1AwYUJ2NlljYkwzQlVTZTN5RExva1UtWTBINUpnTGhJZXdual9CQ3E1MEtzUzdoR0JGRGlad253MVpfSEtkY1l0R0JaU2ZWNC1ORkZhLTJHejhNclVpeXpsUWlQdlh0bUJfY1dXTXkxSkdVY0h1QldvOFNtd214SkVXckJRZlg3TnRIaGk2TTVQdFY5NTZGeHBWV24wYUlwYWZtcjZxcWdmVjBhNV9MdVBRNjdPQ1BNMQ?oc=5)
+
+2026-12-31
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1l1Q1AwYUJ2NlljYkwzQlVTZTN5RExva1UtWTBINUpnTGhJZXdual9CQ3E1MEtzUzdoR0JGRGlad253MVpfSEtkY1l0R0JaU2ZWNC1ORkZhLTJHejhNclVpeXpsUWlQdlh0bUJfY1dXTXkxSkdVY0h1QldvOFNtd214SkVXckJRZlg3TnRIaGk2TTVQdFY5NTZGeHBWV24wYUlwYWZtcjZxcWdmVjBhNV9MdVBRNjdPQ1BNMQ?oc=5)
+
+---
+
+### [La enfermedad pulmonar obstructiva crónica (EPOC) genera una carga económica de 2,6 billones de VND anuales.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
+
+2026-12-30
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
+
+---
 
 ### [Las bacterias estafilocócicas pueden indicar peores resultados en las exacerbaciones de la EPOC](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3lJaTdZVjI3RHpTS2RpaEM0OTdENFJLbTJpQnVFeWlfbm5USWU2OHpzRERyMkVnLUlHZ1dRRFY5czdwQVFIMlJjYzlicFBQanBBYzQ3UDNnVFRGUXgwNHRYblRPcEJNaEttbWI2cmN4OFBELW5TVlJWemp2THprSkRMNXpmUzlvamdTVGNoTmlfQkpPalpIM1lyZGFwdFpkQl9Z?oc=5)
 

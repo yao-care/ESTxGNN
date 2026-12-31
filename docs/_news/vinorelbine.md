@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vinorelbine. 8 indicaciones predichas."
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Vinorelbine
@@ -49,6 +49,16 @@ Esta página combina las indicaciones predichas por IA para Vinorelbine con las 
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [Economis](https://news.google.com/rss/articles/CBMixAFBVV95cUxOVTE5OFdGLVpjSm9tanNDMEoxeHpMTUF1eXFfdEhvaFgyaGdNWF9namVQNnppWWRWUlJ3blRNN0RLZWVyaGpkUjkwYThxYTJfdlppc3hzeVhLY1NtU3BqejZvcEt0VXdmMllNVEx3V3kyMFVpTDJEUWxRNGJ6R0FGN25QVFZSMWNYWFV5SkdBREhpNnNWdkZUOHdaSHVObUlwN1dCa2ZiWEtOSGV2ZllwMk0wZmxRczcyQW0tbUFBeF9GTU9S?oc=5)
+
+---
+
+### [Expertos del Hospital Bach Mai: Varios tipos de cáncer están relacionados con el humo del cigarrillo.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFp3RDdmNGRDYUtidW45R2dKVEI2Rmlzd25sdzc1SDN2eElpcU1uaDVaR3BmWXFNT3hLN1M0R2k1SzBNb0hUQWVUS3Y4U1FpSHZXWlMzZlNSYnk1SkNRaFVGNHQtNzFRbk5TWXhWX2NjSGpCUUVxWGxMYVd0cmM2cHlqNXJvc0tiT1VlYzV3UEl0eXp2R3hQSHNnb1NOMjFz?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFp3RDdmNGRDYUtidW45R2dKVEI2Rmlzd25sdzc1SDN2eElpcU1uaDVaR3BmWXFNT3hLN1M0R2k1SzBNb0hUQWVUS3Y4U1FpSHZXWlMzZlNSYnk1SkNRaFVGNHQtNzFRbk5TWXhWX2NjSGpCUUVxWGxMYVd0cmM2cHlqNXJvc0tiT1VlYzV3UEl0eXp2R3hQSHNnb1NOMjFz?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95c
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWNaNEEyQnlJZVJKekJkek8zV0xJR1lGOU9hbGg1anNDcUVRRW8ycEhyc294Sl9zNnl0bDFSRktuc2E0bHEtT3pMN0pEWm9ZTWtPRXRsWFNOSHdKdGtRRTIycm1FVW5vTk5pdkFQRHFKZjMxbHE3bHZEUkxrWTRBcGRVMnVVOXE0eDRtMmE4N2QweUF5MnBiOGM2OV9fV1NfemRqT0JyMGcxa1k1Yk5haVg3UWFpRHhGQ1VkVzdKLXA1dVIzejM0cTZnVUp2VjhsaWNTV3cxQ0x5Sm5CNGVQOWpERmIwY1dwNUNDTVhwZzJ3VVRKTXlEcWlHVlhPRGlVaDVqOV9qazBhUdIB9AFBVV95cUxNc001Ty02ZTlJUVlJVmdhYWxwWUxtdDlSU09zMjJMYjc2UmZJdTJyX3hrNWk2aHRHOHhUU25CTHdfSC1IQzVuT1UtVVc0cklCVnd3RXJzTmllb3FPU1RBd20zNzhFQWtpblFhTGZaSW5LdE1Nczc1TF9rZ0tudlNtMjlmejNsUHE1aUdiUGlKZk5VTkFuZlNoZVZLVENQdmxiazlNZlcxUHV0NHNndWlmYUxCZHhaVlNVRlRnZFJRaEtsczZQWHlxbjhQNU9KTXBadVR2dkVQRG00ZzNOLWgzZVJsMG1RSHZHclEyV1g0aHRWOGw2?oc=5)
-
----
-
-### [Más de 1.100 dosis contra el cáncer sin pisar el hospital: así funciona el programa canario que acerca el tratamiento a casa - El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95cUxONU5aZVFFaUtCNF9Gclc0eGxyNWNPZzlQa2tjeWpXUThhV1ozd1Eya3pBam9lbVlwWENOS2hPSTYwRDhoVVZkZUNVZ1Bic1J5NVZvRXUxS2w5b2ZnVmJleDVmUkVBN1BlSS0yRzA0Y3BRMUQteWRFZkFXVlVHcmtPcTZEalVOUTk5Nl9OeUQtVW1raU5NeHI4eVAxdw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95cUxONU5aZVFFaUtCNF9Gclc0eGxyNWNPZzlQa2tjeWpXUThhV1ozd1Eya3pBam9lbVlwWENOS2hPSTYwRDhoVVZkZUNVZ1Bic1J5NVZvRXUxS2w5b2ZnVmJleDVmUkVBN1BlSS0yRzA0Y3BRMUQteWRFZkFXVlVHcmtPcTZEalVOUTk5Nl9OeUQtVW1raU5NeHI4eVAxdw?oc=5)
 
 ---
 

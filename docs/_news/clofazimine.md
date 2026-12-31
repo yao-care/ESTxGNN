@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clofazimine. 3 indicaciones predichas."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clofazimine?">
-<strong>Clofazimine</strong> tiene actualmente <strong>49 noticias</strong> y 3 indicaciones predichas.
+<strong>Clofazimine</strong> tiene actualmente <strong>50 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Clofazimine con las 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (50)
+
+### [SEDES REPORTA 1.200 CASOS DE MALARIA Y 700 DE CHIKUNGUNYA EN EL NORTE PACEÑO - El Alteño](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXNpb2lNVXk3cFJvUHpHWUlkaElYdzRYOVl0OWNPd2dWdDB5ZHREMDRVVkExck1PWXhhVW52S2xuVTJLdDk2ZVpCbzJoa2Q4VDQ1ZlE2T3FPajhhSFZKeXdNbmlvRE5yb1ItQ0N4N2pWbDR6UFdVczJwdWNEdWhyOEJVUTduODJHWldObHItb0JDSVVUaUhBMzZmNnlwZTgyQ2hqWU5sMXlNWUtWeGd5ZFRGaWY0ZW1PQWV5WWlB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Alteño](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXNpb2lNVXk3cFJvUHpHWUlkaElYdzRYOVl0OWNPd2dWdDB5ZHREMDRVVkExck1PWXhhVW52S2xuVTJLdDk2ZVpCbzJoa2Q4VDQ1ZlE2T3FPajhhSFZKeXdNbmlvRE5yb1ItQ0N4N2pWbDR6UFdVczJwdWNEdWhyOEJVUTduODJHWldObHItb0JDSVVUaUhBMzZmNnlwZTgyQ2hqWU5sMXlNWUtWeGd5ZFRGaWY0ZW1PQWV5WWlB?oc=5)
+
+---
 
 ### [Alistan cerco sanitario contra el paludismo en Matamoros - Hoy Tamaulipas](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSE9EMDA3RnctUXlZVlFkT1ZhQTdMcGxYSW1Dd3VlS3VRS0VITVBUQjlNS2dFTjg1V0ZuNTZ0aUNMQnUzUjZaNHRBUWtWby1Qd1hIbVVkUjFlOVo3dGRjZ1NBbXJ4bFZEMUltYkJvVXE2MGNBcUEydHQ2MEpaVEFHUWRjd1VSYjVEWmNHVTREUEdMTnROcV82NU5YNlA5TTN2X2JnODBDN3I1RDJzeGRjZ1pvaldDUXl6MWVYR28xSDdESGFNSnZ3?oc=5)
 

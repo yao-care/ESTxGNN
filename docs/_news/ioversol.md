@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ioversol. 9 indicaciones predichas."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Ioversol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ioversol?">
-<strong>Ioversol</strong> tiene actualmente <strong>35 noticias</strong> y 9 indicaciones predichas.
+<strong>Ioversol</strong> tiene actualmente <strong>34 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ Esta página combina las indicaciones predichas por IA para Ioversol con las úl
 <li>Displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)</li>
 <li>myosclerosis</li>
 <li>Síndrome de microftalmia colobomatosa con displasia rizomélica (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 calvicie</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (34)
 
 ### [La técnica que disimula la calvicie sin hacer crecer el pelo: “No es lo mismo estar calvo que parecer rapado” - La Vanguardia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOFptRTI5LTVxUDdabDl3Ykp0ejY4aXVoNThXWmRoR1ktcERVelVSVG1WOEd5YXh2U2puY3ZHbmR2d05CZFFRbXJJQWxyUnBiaTd0X0NsV09OOGlpdUxzdk9TSjhDclR6ak5GMHZ1bk5ROV8xS3Y3dUVEdTVjbll5cG5SaWNIQTgzcF85Sk5waHdsWUhsZEpLVldDZ0FEeXZZbXFyV2dhdUdnQVVOb19RVkpJQ0NBQ2ppWWpSdTFDWVM5UnU5UHk1Y0NsR1FZblZELUNocHRMSVJmMTdF0gHiAUFVX3lxTE1XbEdOb3dORjFLYTNRa19neE02V2VHeTdoakt5Wl9RNFlaNVFoblNRU3Jaam82blNlWjRScFNMWklIeWhOUVlOdFRRZ2NEUm1fdHpOd2hScDE1OGpFUHVZR2N2X3BUNGcySHotc0pnN0VLMUhlMVdMNERjdmNsTUxJZFBMMjZUX3FQT2xnRE4xZ0o2OHFhY0F0U2NBU2xzT3F0WjBLN1pNYnFmUkUwNG5aWktDQlVUQ204ZUpyWGdYc2Y2YVBvY09zQ2FpWm1xWDdZZzFrWWdDQkNmY093YndTM0E?oc=5)
 
@@ -380,16 +380,6 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNndwdV9Q
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZxa2NWTUlRa201ZkZGdGNKcGFzY2N0XzVwVVJ0U2xtSjlnUjdSWFZZLUNZZVZiTjZWQm1iSDNOME9XV09xeURtaHZNSVg0LVVJN2pCOF9jSTZ3TkJ2RnE3YzUzTFZ0M3QweGlWQmx2TDVueXNXX3JwanFCeGpOb0YwdEtuUUpwWTQ3Z1NvSUhHekRTSV9lU0FnTFhmaHVVdkFreTJjakF4R1VGYU1zX2pRMUlpVTJmUUY5eFlJUEVCRVdYeVVMYVRRQXFLMXNz?oc=5)
-
----
-
-### [¿Un peine contra la calvicie?: científicos afirman haber creado uno que recupera el 97,85 % del cabello](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2NTcVJoS0ZyMDF0c194UWNMeVlqdHlUMlJaQTB2d0hqclR5aURhU3JmRF83U3dNZkN6My15Zlk2QWxheHREdDI5R01HN01HQWNjOHc3X2NWSUFhd3pjYzF0QnJPU3BSNF9GOVFjd24xY0VIakJad1dwRG5HNC1hZGZ3cVR1cnRCOTNIMWJlS0pYUWo4Qk9RSzNtWGdiWmNxRGNXd0VvenVkVDFaeEQ2YmlaRV85VmlSaDU2SmdrZm1LdnJZZThSS0tEcDAtVk9sUFViRzN1X1o5a2piMlpLaEtOcFpIQdIBgAJBVV95cUxNeXNCMXdpSGVyNXRZblZ0SFJWZEp5VFB2NDhqRXF5MkdmNy1kRFZrVkg0U1BqQVZsMnFxWk1OZ1FQNk55WEZqTnAzZVRCZWlJVGdXOE9vMEZQdEo4LXY1NkY2U0dTcWlwZ2xrZm1WNlRmNTFGY05IcE1qWlNfamZsMU9wSHZtZmNFbWtFOF84ZzBjWF93bUZEcmk1dXV1V19jNG9fWVpMUjNTV1Zid3YxWk5od2xudHRVazVvTGdQODlldzZ0MHY4UThueHRxa1NQbDlGeEVaMF9TMS1obHA4WjZsanM3UUE4S0ZQZDV0dFBVMU9LbDhkLUx3SnU5bDM2?oc=5)
-
-2026-12-01 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2NTcVJoS0ZyMDF0c194UWNMeVlqdHlUMlJaQTB2d0hqclR5aURhU3JmRF83U3dNZkN6My15Zlk2QWxheHREdDI5R01HN01HQWNjOHc3X2NWSUFhd3pjYzF0QnJPU3BSNF9GOVFjd24xY0VIakJad1dwRG5HNC1hZGZ3cVR1cnRCOTNIMWJlS0pYUWo4Qk9RSzNtWGdiWmNxRGNXd0VvenVkVDFaeEQ2YmlaRV85VmlSaDU2SmdrZm1LdnJZZThSS0tEcDAtVk9sUFViRzN1X1o5a2piMlpLaEtOcFpIQdIBgAJBVV95cUxNeXNCMXdpSGVyNXRZblZ0SFJWZEp5VFB2NDhqRXF5MkdmNy1kRFZrVkg0U1BqQVZsMnFxWk1OZ1FQNk55WEZqTnAzZVRCZWlJVGdXOE9vMEZQdEo4LXY1NkY2U0dTcWlwZ2xrZm1WNlRmNTFGY05IcE1qWlNfamZsMU9wSHZtZmNFbWtFOF84ZzBjWF93bUZEcmk1dXV1V19jNG9fWVpMUjNTV1Zid3YxWk5od2xudHRVazVvTGdQODlldzZ0MHY4UThueHRxa1NQbDlGeEVaMF9TMS1obHA4WjZsanM3UUE4S0ZQZDV0dFBVMU9LbDhkLUx3SnU5bDM2?oc=5)
 
 ---
 

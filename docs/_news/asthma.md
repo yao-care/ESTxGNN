@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre asma (asthma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre asma (asthma). 18 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre asma (asthma). 19 noticias, 1 medicamentos relacionados."
 permalink: /news/asthma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre asma (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre asma (asthma)?">
-<strong>asma (asthma)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
+<strong>asma (asthma)</strong> tiene actualmente <strong>19 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «asma» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
+
+### [Fogatas de Año Nuevo ponen en riesgo la salud de personas con asma y EPOC - El Sol de México](https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1l1Q1AwYUJ2NlljYkwzQlVTZTN5RExva1UtWTBINUpnTGhJZXdual9CQ3E1MEtzUzdoR0JGRGlad253MVpfSEtkY1l0R0JaU2ZWNC1ORkZhLTJHejhNclVpeXpsUWlQdlh0bUJfY1dXTXkxSkdVY0h1QldvOFNtd214SkVXckJRZlg3TnRIaGk2TTVQdFY5NTZGeHBWV24wYUlwYWZtcjZxcWdmVjBhNV9MdVBRNjdPQ1BNMQ?oc=5)
+
+2026-12-31
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1l1Q1AwYUJ2NlljYkwzQlVTZTN5RExva1UtWTBINUpnTGhJZXdual9CQ3E1MEtzUzdoR0JGRGlad253MVpfSEtkY1l0R0JaU2ZWNC1ORkZhLTJHejhNclVpeXpsUWlQdlh0bUJfY1dXTXkxSkdVY0h1QldvOFNtd214SkVXckJRZlg3TnRIaGk2TTVQdFY5NTZGeHBWV24wYUlwYWZtcjZxcWdmVjBhNV9MdVBRNjdPQ1BNMQ?oc=5)
+
+---
 
 ### [Estudio con semaglutida apunta a menos crisis de asma, pero no avala un nuevo tratamiento - Diario de Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHNVS1FMdkdmdVcxc05tb1JMZ2xGMWhhNHh6dHpQb3FqUWNQUnlJRzdRcFMzT2k1SlM5QnEwV05xbmRpeXE4RHNsSW9mempISWlram5ZM1h6ck1YUU1TZkxnb05PdjgyZ0RMQXMyb2k4bEVQNXpGaFRsQklZcEFlVlZOSTdGbTNsNS1aVjctQS1ScFhXRFFFb2ViVDcyUm8tOHdaUWtYMUMza3NrSUhiMk5HaFNQVmNHemtOa2drWnBBbWE3TlYxUDdxNmxwSVFsRTZPVA?oc=5)
 

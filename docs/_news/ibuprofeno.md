@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ibuprofeno. 7 indicaciones predichas."
 permalink: /news/ibuprofeno/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Ibuprofeno
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ibuprofeno?">
-<strong>Ibuprofeno</strong> tiene actualmente <strong>4 noticias</strong> y 7 indicaciones predichas.
+<strong>Ibuprofeno</strong> tiene actualmente <strong>5 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Ibuprofeno con las �
 <p><a href="{{ '/drugs/ibuprofeno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Resaca de Año Nuevo: cuánto hay que esperar para tomar ibuprofeno o paracetamol después de beber - MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR0NjUmc5ZUFBRjk4SENhZU1BTXZPMDVoTXJzeFZpSTZhQW83ZVhJTzRuY0xhODNWMk96QkxGQkNKTnNqOWh4MGZzc2Y2UlMweGVrYmJvd3Q4MWlVMlByZFRrTGNRQk1iWFdLTlR1UUZ2ZV9QMXg0aXJLY2xESlZaVEV3WUptQ29FX2p0dUpmS01XUG9RWmp6bVlUMmFpLTRIc3Btc2k3aUszQ2xGeWF4ZWR4U2JEdHBITmo1bnhvZkpCcHBDOWFrLTFLWVB1RElUYnNfTnZIVUREZzh2eEJwMWxIRi0?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Ibuprofeno</span>
+
+<span class="news-basis">Relación: “ibuprofeno” → la noticia menciona este medicamento</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR0NjUmc5ZUFBRjk4SENhZU1BTXZPMDVoTXJzeFZpSTZhQW83ZVhJTzRuY0xhODNWMk96QkxGQkNKTnNqOWh4MGZzc2Y2UlMweGVrYmJvd3Q4MWlVMlByZFRrTGNRQk1iWFdLTlR1UUZ2ZV9QMXg0aXJLY2xESlZaVEV3WUptQ29FX2p0dUpmS01XUG9RWmp6bVlUMmFpLTRIc3Btc2k3aUszQ2xGeWF4ZWR4U2JEdHBITmo1bnhvZkpCcHBDOWFrLTFLWVB1RElUYnNfTnZIVUREZzh2eEJwMWxIRi0?oc=5)
+
+---
 
 ### [Dengue: EsSalud advierte que ibuprofeno y naproxeno pueden causar hemorragias - Diario La Opinión Ica](https://news.google.com/rss/articles/CBMitgFBVV95cUxOODlmd3RVNjNjX0ZRVy1Idm15MmdLQVZkTXlFSTU2Vm95RENqMjVrSFAtZUlqblJTRUdsSDFtY0t6UDRMdUZjdXVVY1dDLXRudzRnaG1Ca2FUN1dzTnRYSnFVblRFVDBnNWZ1ZjJIekFkMEhBbkRrdkJkV0JlcGx6TWR2NGVMV3Iyd2ROUm5HLWdUdkpUbDFFZnhFQl9rWHVTZlZOalVVWm1ISy0zeV9MQ3VuOTUydw?oc=5)
 

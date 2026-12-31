@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Theophylline. 6 indicaciones predichas."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Theophylline?">
-<strong>Theophylline</strong> tiene actualmente <strong>24 noticias</strong> y 6 indicaciones predichas.
+<strong>Theophylline</strong> tiene actualmente <strong>25 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Theophylline con las
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (25)
+
+### [Fogatas de Año Nuevo ponen en riesgo la salud de personas con asma y EPOC - El Sol de México](https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1l1Q1AwYUJ2NlljYkwzQlVTZTN5RExva1UtWTBINUpnTGhJZXdual9CQ3E1MEtzUzdoR0JGRGlad253MVpfSEtkY1l0R0JaU2ZWNC1ORkZhLTJHejhNclVpeXpsUWlQdlh0bUJfY1dXTXkxSkdVY0h1QldvOFNtd214SkVXckJRZlg3TnRIaGk2TTVQdFY5NTZGeHBWV24wYUlwYWZtcjZxcWdmVjBhNV9MdVBRNjdPQ1BNMQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">asma</span> <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “asma” → indicación original</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1l1Q1AwYUJ2NlljYkwzQlVTZTN5RExva1UtWTBINUpnTGhJZXdual9CQ3E1MEtzUzdoR0JGRGlad253MVpfSEtkY1l0R0JaU2ZWNC1ORkZhLTJHejhNclVpeXpsUWlQdlh0bUJfY1dXTXkxSkdVY0h1QldvOFNtd214SkVXckJRZlg3TnRIaGk2TTVQdFY5NTZGeHBWV24wYUlwYWZtcjZxcWdmVjBhNV9MdVBRNjdPQ1BNMQ?oc=5)
+
+---
 
 ### [Un pitogüé rescatado en Alberdi necesita ayuda para superar una bronquitis y quemaduras - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
 

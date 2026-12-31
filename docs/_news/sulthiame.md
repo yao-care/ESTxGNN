@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sulthiame. 10 indicaciones predichas."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Sulthiame
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sulthiame?">
-<strong>Sulthiame</strong> tiene actualmente <strong>23 noticias</strong> y 10 indicaciones predichas.
+<strong>Sulthiame</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Sulthiame con las ú
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (24)
 
 ### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
 
@@ -61,6 +61,16 @@ Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpL
 <span class="news-basis">Relación: “intestino irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQm9LZi16LXpiYTV2S0NWUHpfOFR2bHdsREhWYjBCamZ5aUhGSUlkSGdvV3RXbjFBWXBJay1HVWtmTVdKUU96UUZIc0tJZmk0cGpRU3hhekF6NUlGUGxmODBlaUxnSDkzbmtsOFFnci1SYTFyY29XLWRCRm4tY0pqakxEa25SRF9tNTVSaGtNamMyWGVkaWZZT0NBUEJRSS1mMjhXbEVjWkx0T2JzT3l6bVVWaFh2WTBuaWJha3YtN0JxS2RCbVQtSkRSd0RQeE9YeDMtdFRyTmtOTHE5ckh5UzBsSGpWakhLcnFudFV1SjFwV1JjWXJiNW9Da9IBlgJBVV95cUxPbEZpY3pDNTMwT3FuZE9KU2t0bW8wMElEWnk3WEJqRkpzQkxEbFNHZ3FuT1RzeDF3eHI5TVk3RXVNVzFNMUNmc3k1U1hQZ2tfZklmTHRfU3kxd2U5dm42ek5pOTEwV0lodjFBUDFHSklsRUFFTW1KemtHYm5rd2VTNHdMTEw0VHh3UExYQTZndXJHQ2sxVTJpaF9CTlZnWExMMVUxSGdrR3BzQUlSRXJUaWdNS0hEUDZmMDF0SkpreDJDaHFGMFRHcmpDNEMtdF84UWF2UWp1QnVoMmFPNGZTRXR6MHdJRzFjQlVQSjVCVjJZYmRDWExvbjBIY3V5SmtES0F2Tk1jUTA3Tkt3WDlpWHRJcUVCdw?oc=5)
+
+---
+
+### [Un estudio identifica nuevos biomarcadores para diagnosticar y evaluar la gravedad de la anafilaxia](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTBDYVM5Q1ZQN05tZjI2N0QxWVF1eF9UN2RRQ0JlWlgyaHBiVHNKd18zbHhsYzQwRmdSUE9CTGJPaWtYVmRNb2tyODUtSkQ2VnBHTkxLWlhiWUJmWUxicURZa0ZEeWlqc0MyNE14c19lbFByenBMQkZjVjBXc2twZldXRFo5d1QzSWM1VVhUa3Nha3JzVTNhZzhLV3JFRjB3SHhnVzRNRi1wTllrbkE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Anafilaxia</span>
+
+<span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTBDYVM5Q1ZQN05tZjI2N0QxWVF1eF9UN2RRQ0JlWlgyaHBiVHNKd18zbHhsYzQwRmdSUE9CTGJPaWtYVmRNb2tyODUtSkQ2VnBHTkxLWlhiWUJmWUxicURZa0ZEeWlqc0MyNE14c19lbFByenBMQkZjVjBXc2twZldXRFo5d1QzSWM1VVhUa3Nha3JzVTNhZzhLV3JFRjB3SHhnVzRNRi1wTllrbkE?oc=5)
 
 ---
 

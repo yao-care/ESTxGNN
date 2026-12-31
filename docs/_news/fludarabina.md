@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fludarabina. 10 indicaciones predichas."
 permalink: /news/fludarabina/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Fludarabina
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Fludarabina con las 
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
 
 Fuente: [Economis](https://news.google.com/rss/articles/CBMixAFBVV95cUxOVTE5OFdGLVpjSm9tanNDMEoxeHpMTUF1eXFfdEhvaFgyaGdNWF9namVQNnppWWRWUlJ3blRNN0RLZWVyaGpkUjkwYThxYTJfdlppc3hzeVhLY1NtU3BqejZvcEt0VXdmMllNVEx3V3kyMFVpTDJEUWxRNGJ6R0FGN25QVFZSMWNYWFV5SkdBREhpNnNWdkZUOHdaSHVObUlwN1dCa2ZiWEtOSGV2ZllwMk0wZmxRczcyQW0tbUFBeF9GTU9S?oc=5)
+
+---
+
+### [Expertos del Hospital Bach Mai: Varios tipos de cáncer están relacionados con el humo del cigarrillo.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFp3RDdmNGRDYUtidW45R2dKVEI2Rmlzd25sdzc1SDN2eElpcU1uaDVaR3BmWXFNT3hLN1M0R2k1SzBNb0hUQWVUS3Y4U1FpSHZXWlMzZlNSYnk1SkNRaFVGNHQtNzFRbk5TWXhWX2NjSGpCUUVxWGxMYVd0cmM2cHlqNXJvc0tiT1VlYzV3UEl0eXp2R3hQSHNnb1NOMjFz?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFp3RDdmNGRDYUtidW45R2dKVEI2Rmlzd25sdzc1SDN2eElpcU1uaDVaR3BmWXFNT3hLN1M0R2k1SzBNb0hUQWVUS3Y4U1FpSHZXWlMzZlNSYnk1SkNRaFVGNHQtNzFRbk5TWXhWX2NjSGpCUUVxWGxMYVd0cmM2cHlqNXJvc0tiT1VlYzV3UEl0eXp2R3hQSHNnb1NOMjFz?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWN
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
 
 Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMimwFBVV95cUxONU5aZVFFaUtCNF9Gclc0eGxyNWNPZzlQa2tjeWpXUThhV1ozd1Eya3pBam9lbVlwWENOS2hPSTYwRDhoVVZkZUNVZ1Bic1J5NVZvRXUxS2w5b2ZnVmJleDVmUkVBN1BlSS0yRzA0Y3BRMUQteWRFZkFXVlVHcmtPcTZEalVOUTk5Nl9OeUQtVW1raU5NeHI4eVAxdw?oc=5)
-
----
-
-### [Estudio sobre el potencial del clavel de moro y el jengibre frente al cáncer de colon - El Quindiano](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejBjbWowY09NMXoxeXpjQTMyWHFtTlhQdU9DNVhIMi1xdWdybzdzNEZOSDREcVJyQzViSkJ1MmZTdmdsR2tGNzB6ZEUwMm9KN1R1MXVIM0JjNUZURV85bkI3QWZBM2lrU2hZclJKaVdvcTB6bGFqalE4aHNjdVR4UlY1N2NUNnM4ZlVJRHVEVUNTdlo4UWs4dVlGSGhWNkRZdWtFT3pVeW1vazNwcFE3cGg1VGk0WWRWTEd6RjA2dHhiamc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L3)</span>
-
-Fuente: [El Quindiano](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejBjbWowY09NMXoxeXpjQTMyWHFtTlhQdU9DNVhIMi1xdWdybzdzNEZOSDREcVJyQzViSkJ1MmZTdmdsR2tGNzB6ZEUwMm9KN1R1MXVIM0JjNUZURV85bkI3QWZBM2lrU2hZclJKaVdvcTB6bGFqalE4aHNjdVR4UlY1N2NUNnM4ZlVJRHVEVUNTdlo4UWs4dVlGSGhWNkRZdWtFT3pVeW1vazNwcFE3cGg1VGk0WWRWTEd6RjA2dHhiamc?oc=5)
 
 ---
 

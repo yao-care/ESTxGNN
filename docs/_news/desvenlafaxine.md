@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Desvenlafaxine. 8 indicaciones predichas."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Desvenlafaxine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> tiene actualmente <strong>34 noticias</strong> y 8 indicaciones predichas.
+<strong>Desvenlafaxine</strong> tiene actualmente <strong>33 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Desvenlafaxine con l
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (34)
+## Noticias relacionadas (33)
 
 ### [Abusar del omeprazol podría disparar la depresión, y este es el mecanismo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
 
@@ -369,16 +369,6 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjN
 <span class="news-basis">Relación: “Agorafobia” → indicación predicha «Agorafobia (agoraphobia)» (L5)</span>
 
 Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
-
----
-
-### [La "depresión blanca" el malestar detrás de una navidad aparentemente feliz](https://news.google.com/rss/articles/CBMizgFBVV95cUxQajFtYVZEcmRpZEpNclZhcHVDb0plNVcxM1Z4a3dGUUJYM0g2RzZwRUY4RVdLOHZEOUFBRmZFR0hNOU1fUDBySzJxSTNBR0ZKQmE5OF9KZW9BOS1STHhyZmIzRURneXZwU1JIa01hcGtUd3NMLUZDcXdtc3hQU2MzeHZDdXI0MHYwSjBXQmxkdTFObFBPb25Xc3dkRTVPVmpLQ1drRmFYUGIyVkUzb2d2bGtFeW41Y1Jld1NKUGw3NGJfMFo0SDF0QkM3c3dhZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Relación: “depresión” → indicación original</span>
-
-Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMizgFBVV95cUxQajFtYVZEcmRpZEpNclZhcHVDb0plNVcxM1Z4a3dGUUJYM0g2RzZwRUY4RVdLOHZEOUFBRmZFR0hNOU1fUDBySzJxSTNBR0ZKQmE5OF9KZW9BOS1STHhyZmIzRURneXZwU1JIa01hcGtUd3NMLUZDcXdtc3hQU2MzeHZDdXI0MHYwSjBXQmxkdTFObFBPb25Xc3dkRTVPVmpLQ1drRmFYUGIyVkUzb2d2bGtFeW41Y1Jld1NKUGw3NGJfMFo0SDF0QkM3c3dhZw?oc=5)
 
 ---
 

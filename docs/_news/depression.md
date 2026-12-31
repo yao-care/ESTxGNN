@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre depresión (depression)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre depresión (depression). 33 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre depresión (depression). 32 noticias, 1 medicamentos relacionados."
 permalink: /news/depression/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre depresión (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre depresión (depression)?">
-<strong>depresión (depression)</strong> tiene actualmente <strong>33 noticias</strong> y 1 medicamentos relacionados.
+<strong>depresión (depression)</strong> tiene actualmente <strong>32 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «depresión» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (32)
 
 ### [Abusar del omeprazol podría disparar la depresión, y este es el mecanismo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXhsVWhLQWZmb1c2bXpZVGhuM0FFaXl4VGV1clFZNGZaOXBhR1JfcGFTTWNxZ1Y0Y2N2cE9BRjRoa1BqOEFzQ05BSVM2QWY5YjdSc0w3SHhkT1owTGZHZ09uZWdUYnhhX0tteEdkcXdkTGppSXAyeHZraVlPbTBrVHREa3dEalJyQTAxTU5nRjFxelhid09SeDZOUE5DUGFvRzA5NlN2V0k0ZTJiNEIwMF94RmU?oc=5)
 
@@ -285,14 +285,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM0JjaVg1N
 2026-12-04
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
-
----
-
-### [La "depresión blanca" el malestar detrás de una navidad aparentemente feliz](https://news.google.com/rss/articles/CBMizgFBVV95cUxQajFtYVZEcmRpZEpNclZhcHVDb0plNVcxM1Z4a3dGUUJYM0g2RzZwRUY4RVdLOHZEOUFBRmZFR0hNOU1fUDBySzJxSTNBR0ZKQmE5OF9KZW9BOS1STHhyZmIzRURneXZwU1JIa01hcGtUd3NMLUZDcXdtc3hQU2MzeHZDdXI0MHYwSjBXQmxkdTFObFBPb25Xc3dkRTVPVmpLQ1drRmFYUGIyVkUzb2d2bGtFeW41Y1Jld1NKUGw3NGJfMFo0SDF0QkM3c3dhZw?oc=5)
-
-2026-12-01
-
-Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMizgFBVV95cUxQajFtYVZEcmRpZEpNclZhcHVDb0plNVcxM1Z4a3dGUUJYM0g2RzZwRUY4RVdLOHZEOUFBRmZFR0hNOU1fUDBySzJxSTNBR0ZKQmE5OF9KZW9BOS1STHhyZmIzRURneXZwU1JIa01hcGtUd3NMLUZDcXdtc3hQU2MzeHZDdXI0MHYwSjBXQmxkdTFObFBPb25Xc3dkRTVPVmpLQ1drRmFYUGIyVkUzb2d2bGtFeW41Y1Jld1NKUGw3NGJfMFo0SDF0QkM3c3dhZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nadifloxacin. 1 indicaciones predichas."
 permalink: /news/nadifloxacin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Nadifloxacin
@@ -34,6 +34,56 @@ Esta página combina las indicaciones predichas por IA para Nadifloxacin con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [SEDES REPORTA 1.200 CASOS DE MALARIA Y 700 DE CHIKUNGUNYA EN EL NORTE PACEÑO - El Alteño](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXNpb2lNVXk3cFJvUHpHWUlkaElYdzRYOVl0OWNPd2dWdDB5ZHREMDRVVkExck1PWXhhVW52S2xuVTJLdDk2ZVpCbzJoa2Q4VDQ1ZlE2T3FPajhhSFZKeXdNbmlvRE5yb1ItQ0N4N2pWbDR6UFdVczJwdWNEdWhyOEJVUTduODJHWldObHItb0JDSVVUaUhBMzZmNnlwZTgyQ2hqWU5sMXlNWUtWeGd5ZFRGaWY0ZW1PQWV5WWlB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Alteño](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXNpb2lNVXk3cFJvUHpHWUlkaElYdzRYOVl0OWNPd2dWdDB5ZHREMDRVVkExck1PWXhhVW52S2xuVTJLdDk2ZVpCbzJoa2Q4VDQ1ZlE2T3FPajhhSFZKeXdNbmlvRE5yb1ItQ0N4N2pWbDR6UFdVczJwdWNEdWhyOEJVUTduODJHWldObHItb0JDSVVUaUhBMzZmNnlwZTgyQ2hqWU5sMXlNWUtWeGd5ZFRGaWY0ZW1PQWV5WWlB?oc=5)
+
+---
+
+### [Si quieres evitar brotes de acné, no consumas estos cinco alimentos](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMEktSXlHOE05aGV3MmNIZjB0NEhERW5xZXVfNXNyUGgzdkFVZ1pyYmJXQ1J6RVZtM2RGR1B5aWpIYnZrX05IMkFmZEdwNDEzTFBvLUdLd1I0WkE2bUhtQmZsTDhFeWZNN3EwYkdkZVZEamV4ZHdWTk5MTDQ3d2xCa2Q3eldpcmhSZ1Z2Mmk0RkoxTXR0dzR4ZkNjZ0NRODNuM0M4VGJSTE1Ya0tWQkHSAcgBQVVfeXFMUHI5bmlOQllvend3clRmc2prVklvX2V1TWowbHdELUt3WG5SVnRRMlBVQks2clVWcVlFdm9CcEp6Tzl2b1h2dFZIZDc3VDB6TUNJRFdKb3A3VEFuOUJoWDU1Z3NZSDJlYXJad3RrYkRPNUp4a0k0ZW10b1hwZ0o3RmE4R0NpdHNsTnRROXJYSjd3SW1JbDdha0NXcDN5dWZRVXphU25DNVk5bGFtazd1b21BYlBzbU05ZGtIU1RSaGxiX2V3RWszZWk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMEktSXlHOE05aGV3MmNIZjB0NEhERW5xZXVfNXNyUGgzdkFVZ1pyYmJXQ1J6RVZtM2RGR1B5aWpIYnZrX05IMkFmZEdwNDEzTFBvLUdLd1I0WkE2bUhtQmZsTDhFeWZNN3EwYkdkZVZEamV4ZHdWTk5MTDQ3d2xCa2Q3eldpcmhSZ1Z2Mmk0RkoxTXR0dzR4ZkNjZ0NRODNuM0M4VGJSTE1Ya0tWQkHSAcgBQVVfeXFMUHI5bmlOQllvend3clRmc2prVklvX2V1TWowbHdELUt3WG5SVnRRMlBVQks2clVWcVlFdm9CcEp6Tzl2b1h2dFZIZDc3VDB6TUNJRFdKb3A3VEFuOUJoWDU1Z3NZSDJlYXJad3RrYkRPNUp4a0k0ZW10b1hwZ0o3RmE4R0NpdHNsTnRROXJYSjd3SW1JbDdha0NXcDN5dWZRVXphU25DNVk5bGFtazd1b21BYlBzbU05ZGtIU1RSaGxiX2V3RWszZWk?oc=5)
+
+---
+
+### [Una dermatóloga aclara por qué sí debes desmaquillarte para dormir: “Si no, puede favorecer los comedones, acné, irritación y tono apagado”](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVnE5Vll3WHJ3Q2ZzcHZHMy12QUJZelpMRHEtOTFfUHV1ZUo3R2xlSFBReW0yVk4xTW5MLV9QaTdMdVlHdzJ4akhUR2dLYjd0enkxbVlnMVZiVm1ad1dhbEQyWHhyYzc3bE1uZjFvVWR3ZlFpaXBWZjdYRldSM0IySm1qVFdCdXkySDVxQ3hpMFhwWXdHY3A3S1NBajVYMXNtM0RJX09kdTVBdnB5WklWYW5aOXlNRjZqTmdUQTdDbFJ6R0dVUHJHT2VmSkhFZTNpQnBjb0swYXgzU0E1aVBQOGpVYkVQelpsQmFkUXN1SGZpZ9IB9wFBVV95cUxNWTlWY3AwcjZWVjg2MEVQTkhGSGxWN0ZiVml0alpIcE1Xb21rUzdKN1ZYQ1VxclpKejZBbWpDazN0TXh0SnU5a29qc2U3MWRLZG92TDA2Qy1QYjctQnBwT0ptSk9OWFZUbU95NXpXdUhZX1J2aXBnSWdfWTRoS3I0Nl9JN3VCaWR2NHhWT2FVSlp3c2R2ckE1aDZqN0JpZFZILUg1aHlNMTdEQ3pEWUQzV212Skl5LTk0T01IU1VqbDlmZFgtMUd0M0N4T2swVE9MLWtNdmtfUlZoVmVBcGpZQ3RYblRMNURPcGQ3WVJ6a2s4Rjl3X3pv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación original</span>
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVnE5Vll3WHJ3Q2ZzcHZHMy12QUJZelpMRHEtOTFfUHV1ZUo3R2xlSFBReW0yVk4xTW5MLV9QaTdMdVlHdzJ4akhUR2dLYjd0enkxbVlnMVZiVm1ad1dhbEQyWHhyYzc3bE1uZjFvVWR3ZlFpaXBWZjdYRldSM0IySm1qVFdCdXkySDVxQ3hpMFhwWXdHY3A3S1NBajVYMXNtM0RJX09kdTVBdnB5WklWYW5aOXlNRjZqTmdUQTdDbFJ6R0dVUHJHT2VmSkhFZTNpQnBjb0swYXgzU0E1aVBQOGpVYkVQelpsQmFkUXN1SGZpZ9IB9wFBVV95cUxNWTlWY3AwcjZWVjg2MEVQTkhGSGxWN0ZiVml0alpIcE1Xb21rUzdKN1ZYQ1VxclpKejZBbWpDazN0TXh0SnU5a29qc2U3MWRLZG92TDA2Qy1QYjctQnBwT0ptSk9OWFZUbU95NXpXdUhZX1J2aXBnSWdfWTRoS3I0Nl9JN3VCaWR2NHhWT2FVSlp3c2R2ckE1aDZqN0JpZFZILUg1aHlNMTdEQ3pEWUQzV212Skl5LTk0T01IU1VqbDlmZFgtMUd0M0N4T2swVE9MLWtNdmtfUlZoVmVBcGpZQ3RYblRMNURPcGQ3WVJ6a2s4Rjl3X3pv?oc=5)
+
+---
+
+### [Cipher Pharmaceuticals adquiere Azelex, tratamiento para el acné de Almirall](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0w2a1k1NFlzZlRvb3d1WkFmVWw0aXlmX2x4QWZpUXlxbGljOGd5ZUNsSE4tbm5jNlJOV1dlZUV2MlVES0pCcjRkTGJzUHo5VlZuRUo2bWY2bUhqdkRSdl9pZXpUX0N6M3hFbExBQ0NBdVFfaThwVFlCdS1tS1ZhWmJ3VElLQ25MaGhSbGF5R3l6X2toY1R5c3d4X2NEb2FpV3VtS216MllrVTNYRXFCb1dNZDhDa0FJelE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación original</span>
+
+Fuente: [PMFarma](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0w2a1k1NFlzZlRvb3d1WkFmVWw0aXlmX2x4QWZpUXlxbGljOGd5ZUNsSE4tbm5jNlJOV1dlZUV2MlVES0pCcjRkTGJzUHo5VlZuRUo2bWY2bUhqdkRSdl9pZXpUX0N6M3hFbExBQ0NBdVFfaThwVFlCdS1tS1ZhWmJ3VElLQ25MaGhSbGF5R3l6X2toY1R5c3d4X2NEb2FpV3VtS216MllrVTNYRXFCb1dNZDhDa0FJelE?oc=5)
+
+---
+
+### [Zendaya, actriz: “Las que tienen acné van a entender. ¡Este es EL producto!” - Radio Mitre](https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3dUWTk4bk5ZZ2lZQXVVVEZLV3B4T0xtcmk0bU03NVNWbG1DSGhEdEdfN1dyWUw3aFY4cHg5T0ROREktR0IyMEU3anl3MklkbW16ald2aDV0RnVoZ1dWcmxxaEdLVXBTVTU3Rk5YQlF0bVFtVUZPWHRMQm01VmhOYlVaWUs2S3F1bUdYX0N2SUU5S2pjemhELUxBY0JZYlM0S0Z2STJPLTRWbGQtZkU1RGFKczBMSFU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación original</span>
+
+Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3dUWTk4bk5ZZ2lZQXVVVEZLV3B4T0xtcmk0bU03NVNWbG1DSGhEdEdfN1dyWUw3aFY4cHg5T0ROREktR0IyMEU3anl3MklkbW16ald2aDV0RnVoZ1dWcmxxaEdLVXBTVTU3Rk5YQlF0bVFtVUZPWHRMQm01VmhOYlVaWUs2S3F1bUdYX0N2SUU5S2pjemhELUxBY0JZYlM0S0Z2STJPLTRWbGQtZkU1RGFKczBMSFU?oc=5)
+
+---
 
 ### [Alistan cerco sanitario contra el paludismo en Matamoros - Hoy Tamaulipas](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSE9EMDA3RnctUXlZVlFkT1ZhQTdMcGxYSW1Dd3VlS3VRS0VITVBUQjlNS2dFTjg1V0ZuNTZ0aUNMQnUzUjZaNHRBUWtWby1Qd1hIbVVkUjFlOVo3dGRjZ1NBbXJ4bFZEMUltYkJvVXE2MGNBcUEydHQ2MEpaVEFHUWRjd1VSYjVEWmNHVTREUEdMTnROcV82NU5YNlA5TTN2X2JnODBDN3I1RDJzeGRjZ1pvaldDUXl6MWVYR28xSDdESGFNSnZ3?oc=5)
 
@@ -482,56 +532,6 @@ Fuente: [Uniradio Informa](https://news.google.com/rss/articles/CBMi3wFBVV95cUxN
 <span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [agendahidalguense](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWlibXdqOGpLMmp4Wnd6aWJYQ212bTlncVFCSXg2X3d1V2xoQ1JGNm9mNG5SNEdsZzZSZjNEemlVN3JSTWFlSmY0UzhidEl0RFhWcnFwMnhMalpxZG5HNHZtdjBzYVRCZjE5b0k3WVQyaTl4eTFhMW1CQ2NmTHdJX1JYbjNSeUJ6Uk1OVmxuaEdCYWtNVklBN0xLd0FHaVBYbVY3QW1Ka3NiXzVJdzBpVXJLRGpjLXBvQnVOZ194Rk5OWWRCZTRR?oc=5)
-
----
-
-### [Reconoce SS a Coahuila y otros 17 estados, por sumar tres años sin transmisión autóctona de paludismo - La Rancherita del Aire, desde Piedras Negras, Coahuila, México.](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdkg4a2NDbGoyME9aekpFcm1tUDlmMUJhRDNKaDdBbEtMUkdpVnJIR1VucjZ4U3lSUEpZTVI1eFNxdmhhdUdHdnpzSEp3RE56OGlEUjF4ZFBaWFF3M3E5T0czd09fY0I0ekVKM3JIdXpCSEtGT2ZTQjRSWWd2alZJOGhNU2RiNmVPM0xQeFJ3SmttSEFuZnY0U0JyRU91cDdHa3FFWXM5Y2h4OUNhU05IZXZQSkRqZGs5WmVtV2h0UmJvN1c4akNXbWtIYnh4LXJsSFZyaEREZC1RenRFSll4R3hjNmZaMUpRWjhUcQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [La Rancherita del Aire, desde Piedras Negras, Coahuila, México.](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdkg4a2NDbGoyME9aekpFcm1tUDlmMUJhRDNKaDdBbEtMUkdpVnJIR1VucjZ4U3lSUEpZTVI1eFNxdmhhdUdHdnpzSEp3RE56OGlEUjF4ZFBaWFF3M3E5T0czd09fY0I0ekVKM3JIdXpCSEtGT2ZTQjRSWWd2alZJOGhNU2RiNmVPM0xQeFJ3SmttSEFuZnY0U0JyRU91cDdHa3FFWXM5Y2h4OUNhU05IZXZQSkRqZGs5WmVtV2h0UmJvN1c4akNXbWtIYnh4LXJsSFZyaEREZC1RenRFSll4R3hjNmZaMUpRWjhUcQ?oc=5)
-
----
-
-### [Reconocen a Coahuila por mantener tres años sin paludismo autóctono - El Siglo de Torreón](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUNtdV9LTkc0ZWR5TlN5XzZLUTRScTRsU2FzSEFmMWtjenV1NW5xRm9BaE9HaUxLVXlmc3RkWjBXb3FzUlNEVzMxZk55VUtfV2V5YWRXWGh4VE1qcDI4TlJQelY0V3c1QndyQTNwcFdxRlhPT0RscUhPbWVyczdzUmhhUVRTekxTRWk1ZHJtd0FzZU1EcG53dEZTSnRCUnNNLUVvdFZObThJUnJxemlTVEh4WjdmXzhyUVNtRkJR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [El Siglo de Torreón](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUNtdV9LTkc0ZWR5TlN5XzZLUTRScTRsU2FzSEFmMWtjenV1NW5xRm9BaE9HaUxLVXlmc3RkWjBXb3FzUlNEVzMxZk55VUtfV2V5YWRXWGh4VE1qcDI4TlJQelY0V3c1QndyQTNwcFdxRlhPT0RscUhPbWVyczdzUmhhUVRTekxTRWk1ZHJtd0FzZU1EcG53dEZTSnRCUnNNLUVvdFZObThJUnJxemlTVEh4WjdmXzhyUVNtRkJR?oc=5)
-
----
-
-### [Hidalgo recibe certificación por 27 años sin transmisión autóctona de paludismo - Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVS0zT2hZRmRaM2dYV01KMTFRRW9wQnZ3Y1VaSF9KRkcwcTJCWmxhX2xSX3JNZWc4U2lzNzh6Mmg2UllRSEdtQVFtVzNmaHc4LUpnb19ycngwbGZLVnlGOW94aXVBNzlVVlJ6aFhaaDJyUWFPeXVTN25UbklHZWt6ZWdTeUJmQnNrVXlZZ0Q3MjVXY2RaWGJPZ0ZnT0gwX0d1N0dKQzQ5UERsaW1ZZU1TRk80SDl4Zw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [Noticias - Énfasis](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVS0zT2hZRmRaM2dYV01KMTFRRW9wQnZ3Y1VaSF9KRkcwcTJCWmxhX2xSX3JNZWc4U2lzNzh6Mmg2UllRSEdtQVFtVzNmaHc4LUpnb19ycngwbGZLVnlGOW94aXVBNzlVVlJ6aFhaaDJyUWFPeXVTN25UbklHZWt6ZWdTeUJmQnNrVXlZZ0Q3MjVXY2RaWGJPZ0ZnT0gwX0d1N0dKQzQ5UERsaW1ZZU1TRk80SDl4Zw?oc=5)
-
----
-
-### [Hidalgo 27 años sin paludismo - Diario Vía Libre](https://news.google.com/rss/articles/CBMibEFVX3lxTE5xa1R0Sklkc0JlY0ctR0dlck93VVNpd1k4RWU3aE1UUlVFSlY2WWxZTUlIU3dfWFM0dHYyTmx4SFZjWHhySHlsTmJ6dmRxUjdsTUZTYmhGR05WVjYtZEpPckIxQnM4UjhQWjBiVw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [Diario Vía Libre](https://news.google.com/rss/articles/CBMibEFVX3lxTE5xa1R0Sklkc0JlY0ctR0dlck93VVNpd1k4RWU3aE1UUlVFSlY2WWxZTUlIU3dfWFM0dHYyTmx4SFZjWHhySHlsTmJ6dmRxUjdsTUZTYmhGR05WVjYtZEpPckIxQnM4UjhQWjBiVw?oc=5)
-
----
-
-### [Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo - Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
 
 ---
 
