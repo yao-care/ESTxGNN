@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Diazepam con las úl
 
 ## Noticias relacionadas (50)
 
+### [Digemid dispone retiro y destrucción de lote de diazepam y otros fármacos, alerta Indecopi - Agencia Andina](https://news.google.com/rss/articles/CBMiygFBVV95cUxNbjFFUWpWQk5GTFNPWXhfbC1sRzlKQkUweUVKUkpLR1BrazVwQ2JqeXN0U0lBYVhKR1RKUmhCV2xhdEFRUWdGTTJ0QnVNdFBDTXhhbjlHQUxub3JLaGRGZVpwSEpHa2dBWXNWVjBObzBMc0szMEVSR0w3cnVfZ3BJSUMyakVoWFhzdmI4ZnFxRHVES0pfYllfQ21HZGxjWTM4X0NyS2Qxcl9ZN2J1MlduMFNkRWZ1X25samY0RG9Xam56R0w3UGRCdE13?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Diazepam</span>
+
+<span class="news-basis">Relación: “diazepam” → la noticia menciona este medicamento</span>
+
+Fuente: [Agencia Andina](https://news.google.com/rss/articles/CBMiygFBVV95cUxNbjFFUWpWQk5GTFNPWXhfbC1sRzlKQkUweUVKUkpLR1BrazVwQ2JqeXN0U0lBYVhKR1RKUmhCV2xhdEFRUWdGTTJ0QnVNdFBDTXhhbjlHQUxub3JLaGRGZVpwSEpHa2dBWXNWVjBObzBMc0szMEVSR0w3cnVfZ3BJSUMyakVoWFhzdmI4ZnFxRHVES0pfYllfQ21HZGxjWTM4X0NyS2Qxcl9ZN2J1MlduMFNkRWZ1X25samY0RG9Xam56R0w3UGRCdE13?oc=5)
+
+---
+
+### [Retiran diazepam y otros tres productos médicos en Perú: Digemid detectó irregularidades y dispuso su destrucción](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUkhfQ09sUHE0WGtRNjVOUHl4YXVGTlF4X0VMb3pJRU9SYmJWaFMzaE54RUZaVDBQN29FV3hGa25UWjgzenc5ZkZRWWRGV0tIeTNXRWhoMUZ6Y0dobWt3TkF3cXlsT211YjFvY0phTldrZ2ZKcmxoUEFxbjYyT19yc053dE9YdGphM296cy1NSDV3QVVyLUo0YU9QSWZlYnRXSjBJY0dqcXRFbUJia0tIOG9ETWltQ3ZmeUF4YlRFTWxUYTJfR0RZU3BDSkFtc0I3ZW1iRzJXNlZYMUZlOVgySjU0OFVtMXNL0gGDAkFVX3lxTE1rdzI2QTg0QXVYLWF5WDRnNHl3WTYxSTVGaGRLR2FOY1l1WmJ0QXpPSTdqTGhyLW1nQTJ5TTJBMHZWVHdDM1l0TGVjU0hFdUYyVmw0ckJldXRBeUNfb0lmZUxKWXdFM3R3SF9uV3BiM1N2dTFNcWdwUE11YnROVjZ6RmJtMXNhZWc1UGlTZUw4T2VXeUd3emF4Q216NWdLelV3NDVrUmt0dkNpNnZmeTdKcEZHcDZKM3dYMTRlYXhRMVYxWGFRblViczNGN3FUV2pMX2t6dnhIZTFOYjdUVXdMeFA4TTc3THdRUWExbDJvakdjQ2tXUk9LaHZMd2VTaEtqVk0?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Diazepam</span>
+
+<span class="news-basis">Relación: “diazepam” → la noticia menciona este medicamento</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUkhfQ09sUHE0WGtRNjVOUHl4YXVGTlF4X0VMb3pJRU9SYmJWaFMzaE54RUZaVDBQN29FV3hGa25UWjgzenc5ZkZRWWRGV0tIeTNXRWhoMUZ6Y0dobWt3TkF3cXlsT211YjFvY0phTldrZ2ZKcmxoUEFxbjYyT19yc053dE9YdGphM296cy1NSDV3QVVyLUo0YU9QSWZlYnRXSjBJY0dqcXRFbUJia0tIOG9ETWltQ3ZmeUF4YlRFTWxUYTJfR0RZU3BDSkFtc0I3ZW1iRzJXNlZYMUZlOVgySjU0OFVtMXNL0gGDAkFVX3lxTE1rdzI2QTg0QXVYLWF5WDRnNHl3WTYxSTVGaGRLR2FOY1l1WmJ0QXpPSTdqTGhyLW1nQTJ5TTJBMHZWVHdDM1l0TGVjU0hFdUYyVmw0ckJldXRBeUNfb0lmZUxKWXdFM3R3SF9uV3BiM1N2dTFNcWdwUE11YnROVjZ6RmJtMXNhZWc1UGlTZUw4T2VXeUd3emF4Q216NWdLelV3NDVrUmt0dkNpNnZmeTdKcEZHcDZKM3dYMTRlYXhRMVYxWGFRblViczNGN3FUV2pMX2t6dnhIZTFOYjdUVXdMeFA4TTc3THdRUWExbDJvakdjQ2tXUk9LaHZMd2VTaEtqVk0?oc=5)
+
+---
+
 ### [Retiran diazepam y otros tres productos médicos en Perú: Digemid detectó irregularidades y dispuso su destrucción](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUkhfQ09sUHE0WGtRNjVOUHl4YXVGTlF4X0VMb3pJRU9SYmJWaFMzaE54RUZaVDBQN29FV3hGa25UWjgzenc5ZkZRWWRGV0tIeTNXRWhoMUZ6Y0dobWt3TkF3cXlsT211YjFvY0phTldrZ2ZKcmxoUEFxbjYyT19yc053dE9YdGphM296cy1NSDV3QVVyLUo0YU9QSWZlYnRXSjBJY0dqcXRFbUJia0tIOG9ETWltQ3ZmeUF4YlRFTWxUYTJfR0RZU3BDSkFtc0I3ZW1iRzJXNlZYMUZlOVgySjU0OFVtMXNL?oc=5)
 
 2026-12-31 <span class="news-drug-tag">Diazepam</span>
@@ -51,16 +71,6 @@ Esta página combina las indicaciones predichas por IA para Diazepam con las úl
 <span class="news-basis">Relación: “diazepam” → la noticia menciona este medicamento</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUkhfQ09sUHE0WGtRNjVOUHl4YXVGTlF4X0VMb3pJRU9SYmJWaFMzaE54RUZaVDBQN29FV3hGa25UWjgzenc5ZkZRWWRGV0tIeTNXRWhoMUZ6Y0dobWt3TkF3cXlsT211YjFvY0phTldrZ2ZKcmxoUEFxbjYyT19yc053dE9YdGphM296cy1NSDV3QVVyLUo0YU9QSWZlYnRXSjBJY0dqcXRFbUJia0tIOG9ETWltQ3ZmeUF4YlRFTWxUYTJfR0RZU3BDSkFtc0I3ZW1iRzJXNlZYMUZlOVgySjU0OFVtMXNL?oc=5)
-
----
-
-### [Digemid dispone retiro y destrucción de lote de diazepam y otros fármacos, alerta Indecopi - Agencia Andina](https://news.google.com/rss/articles/CBMiygFBVV95cUxNbjFFUWpWQk5GTFNPWXhfbC1sRzlKQkUweUVKUkpLR1BrazVwQ2JqeXN0U0lBYVhKR1RKUmhCV2xhdEFRUWdGTTJ0QnVNdFBDTXhhbjlHQUxub3JLaGRGZVpwSEpHa2dBWXNWVjBObzBMc0szMEVSR0w3cnVfZ3BJSUMyakVoWFhzdmI4ZnFxRHVES0pfYllfQ21HZGxjWTM4X0NyS2Qxcl9ZN2J1MlduMFNkRWZ1X25samY0RG9Xam56R0w3UGRCdE13?oc=5)
-
-2026-12-31 <span class="news-drug-tag">Diazepam</span>
-
-<span class="news-basis">Relación: “diazepam” → la noticia menciona este medicamento</span>
-
-Fuente: [Agencia Andina](https://news.google.com/rss/articles/CBMiygFBVV95cUxNbjFFUWpWQk5GTFNPWXhfbC1sRzlKQkUweUVKUkpLR1BrazVwQ2JqeXN0U0lBYVhKR1RKUmhCV2xhdEFRUWdGTTJ0QnVNdFBDTXhhbjlHQUxub3JLaGRGZVpwSEpHa2dBWXNWVjBObzBMc0szMEVSR0w3cnVfZ3BJSUMyakVoWFhzdmI4ZnFxRHVES0pfYllfQ21HZGxjWTM4X0NyS2Qxcl9ZN2J1MlduMFNkRWZ1X25samY0RG9Xam56R0w3UGRCdE13?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYta
 <span class="news-basis">Relación: “TDAH” → indicación predicha «trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFE?oc=5)
-
----
-
-### [“No tiene nada que ver con la capacidad intelectual del niño”, explicó una especialista sobre el TDAH - El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Glucarpidase?">
-<strong>Glucarpidase</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
+<strong>Glucarpidase</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Glucarpidase con las
 <p><a href="{{ '/drugs/glucarpidase/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [Identifican una molécula con potencial para prevenir la pérdida de visión en la retinopatía diabética](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVhuUWtJNEFwV0l4ZFdUTXBMUExoVjJMQ2xTOFhFNS1TWHRLZVZKeGhuRUNlMzVRbThOXzhTN3lYdnBHRGJ6NkJiNEJKLXI5SU1jRU5Lb3daZ2JhSG5VdWNxR3NtSzhQaUNCZS1RSjFBbXNkMmZNT3ZNaEJteWR6VUMtZElScExmR0pBcUZsU3E0UHhsY2dFeHpSUGpMRGlrR0g0bmN4X3FLeXV1bzhmYWF3cVJIZWxacmtzZVJLeUZYc2YwOFJBUVpTR3BSbG4zWFBudnE3Z0FBSlJhQUdaazA4LXRmd9IBgAJBVV95cUxNUWNxN1RiWmZiRFU3WERYVGtIYk94OHFlYXJKc3p0b1U4ZE5iT2w5RkJyNkNGSXItbHJhUThzbFhxbTI2aGxJQ3BtcUo4Q0haQ0d3TGtocGNxaXJaSnJCYjVvODFLTXFWdzd1THNBMTRNX0QwdXRJMG83MmNFc21VU0ktZDhzVkF0MHV2Q1UzQmlRbGtTOUlPeHhfLUQwUlAwY2s5YjgzakJOcWppT0p0UEVkMEFBbUZlZWZhYmRBQmhMdG9vTTQtZ25FT2lRMWhwMHhaRWtLNFZVaGpINndyVjNXVE9CU25kbUFqUlVzTTdMdXdyUzZzazB5TFdDV21q?oc=5)
 
@@ -101,16 +101,6 @@ Fuente: [Diario El Sureño](https://news.google.com/rss/articles/CBMi4gFBVV95cUx
 <span class="news-basis">Relación: “Retinopatía diabética” → indicación predicha «Retinopatía diabética (diabetic retinopathy)» (L5)</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5)
-
----
-
-### [Retinopatía diabética: Daños ocultos incluso cuando la visión permanece nítida.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWEdmV0dMVUdSWE1XTGVfV2xnTkF3UVFpeGFWazBtQVoxa3JQdEw5SDdMdGVoaTFySi1GdzFreFFQLU9yNmtwYnRtNUFpT09pbW5QX1BHeVJMem9GcDZSQUswMF9HcDVOVUFhNS1VVjJhcTZWTU5QcGVvY0I0bGdueGtfcGtBOTM2T2F6cUxCUTY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Retinopatía diabética</span>
-
-<span class="news-basis">Relación: “Retinopatía diabética” → indicación predicha «Retinopatía diabética (diabetic retinopathy)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWEdmV0dMVUdSWE1XTGVfV2xnTkF3UVFpeGFWazBtQVoxa3JQdEw5SDdMdGVoaTFySi1GdzFreFFQLU9yNmtwYnRtNUFpT09pbW5QX1BHeVJMem9GcDZSQUswMF9HcDVOVUFhNS1VVjJhcTZWTU5QcGVvY0I0bGdueGtfcGtBOTM2T2F6cUxCUTY?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre infección urinaria (urinary tract infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre infección urinaria (urinary tract infection). 26 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre infección urinaria (urinary tract infection). 24 noticias, 4 medicamentos relacionados."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre infección urinaria (urinary tract infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre infección urinaria (urinary tract infection)?">
-<strong>infección urinaria (urinary tract infection)</strong> tiene actualmente <strong>26 noticias</strong> y 4 medicamentos relacionados.
+<strong>infección urinaria (urinary tract infection)</strong> tiene actualmente <strong>24 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «infección urinaria»
 </ul>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (24)
 
 ### [¿Una infección urinaria puede provocar confusión mental? La señal que muchos ignoran en adultos mayores](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWRVWnJYY1ppWUJHc1pHWEFnck9Tb0xNd2xfSmxsV1JNVFhQYXhlWGQxX3hXLVNYNEJNZWNIUWdyOHZWbUx2YXNTc2xxVHZ2NmI4Qm10ME4zcEdsR1V3WE1LNks4ZE1laDV6UHdsbmQ1QzFuQ2c2NjNCOC1RNWkxaEgzNTQ1dFJSQVRQWFVTNi1JVU9uYXU4aHlYRllvV1dOc1BCSFBLcUNFMWVvR0NrWUJBMVZMUDlSdkhHblBGREc1c1dUWmp5a3VndVF3blpi?oc=5)
 
@@ -223,22 +223,6 @@ Fuente: [Telediario](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXphdG
 2026-12-02
 
 Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMidkFVX3lxTE00WldaT213VXQyaGs5TUpmME04NEVkcEJuMVpka1RYc0pmMVNzakNUQUNWaXNJdHhiVWVfYVd5TEl1cXhLYTZlanNULWFnVzlXYVRCdVFZcXgwSlNVbmRQNDFKS2V4b19xZnBXX1diR1FfWEpRbkE?oc=5)
-
----
-
-### [Necesario Prevenir Infecciones Urinarias En El Embarazo - La Capital](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmt4cXJ4MWNpUno1Wm94aVVqZG1QbzhLZjJuM1gwVEJfdDltRTIwdWdfbmJpZ0thZ1NjQjBIU2JhUDNxdjZ2dHhJT0ZlMW5QU3NIckUzTm1PSnFQZU9lU2l0YmlQbkdSaWdWcERtWGt1Qkg1eXhDMXZsWnpvbEJwdkZiUTdXLV9qM1dnREgzQ1BnZVJOVGo5VWxRejFyc0Zy?oc=5)
-
-2026-12-02
-
-Fuente: [La Capital](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmt4cXJ4MWNpUno1Wm94aVVqZG1QbzhLZjJuM1gwVEJfdDltRTIwdWdfbmJpZ0thZ1NjQjBIU2JhUDNxdjZ2dHhJT0ZlMW5QU3NIckUzTm1PSnFQZU9lU2l0YmlQbkdSaWdWcERtWGt1Qkg1eXhDMXZsWnpvbEJwdkZiUTdXLV9qM1dnREgzQ1BnZVJOVGo5VWxRejFyc0Zy?oc=5)
-
----
-
-### [Infecciones urinarias afectan a 50% de embarazadas; pueden provocar parto prematuro - El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmRTVm9QWmloVVhvUkZBX2F2UU1Cb3dMREgxM21rOHZIVGp5R0pyRGFFV01QYkdRb2ZobS13UnhMYlBPakRIamNzNnFGT01VQ2JJdEVJODRST1Z6Q2tKVHVjcDZjcFpqVGl0bHBhS2dmdTF5MURxWFpTNE5XTTd6VTFpLUhnOHl5R1U3YVFGZHJ1RFI3bElEaXlLVXdlTGFPLS1WbHMtY1pRU183eGJzZ2I3M2RvWEoxcnY1ckRqR0RhWFpPTkh1elAxcDRRUTktMHljd3l3?oc=5)
-
-2026-12-02
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmRTVm9QWmloVVhvUkZBX2F2UU1Cb3dMREgxM21rOHZIVGp5R0pyRGFFV01QYkdRb2ZobS13UnhMYlBPakRIamNzNnFGT01VQ2JJdEVJODRST1Z6Q2tKVHVjcDZjcFpqVGl0bHBhS2dmdTF5MURxWFpTNE5XTTd6VTFpLUhnOHl5R1U3YVFGZHJ1RFI3bElEaXlLVXdlTGFPLS1WbHMtY1pRU183eGJzZ2I3M2RvWEoxcnY1ckRqR0RhWFpPTkh1elAxcDRRUTktMHljd3l3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ebastina. 2 indicaciones predichas."
 permalink: /news/ebastina/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Ebastina
@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Ebastina con las úl
 </div>
 
 ## Noticias relacionadas (7)
+
+### [El perfil inflamatorio del hígado graso podría ayudar a detectar enfermedad coronaria antes de los síntomas - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcmxCdHhHTnFYai1kODlEcDFpLWR0SW9HRnNLcUtXN2RyVkEyVU1VNXVROHVkSjNyYW5RbWdOVlRDQk5SdXRCX3k1NFJkamh0YS1SVm1RbE5xZEdwazF2b3RDNmNaUmJTeFo5T00tMG83cTBjT01yb21pWUZ2R2wxU0hKRmhoV0tDdDVSVEtHZkF2U19GWTNGSGE5d29BWUptWWhEOWVKZEEzSFotVmk0b2xFVU5QYTVDMUtCLTY5bmjSAbsBQVVfeXFMUGtZcXlLT0tFSmFCZnVfYmZaRWY1azlBRnBlR2VHeWhNZDRlVXAwM2FJUVpDZUl4SkNDZkZ5bEVzbWIwZmh0c2Jxd2ZybFRxUjhRZHZTYlNob1VjbV9vcWdoa3NfQ1pBdFRzWkxxNGoxZnZGWUM3YUNITXRjN0NFckdKRXpGTXhvWXlhbURXSDZYM2JUTURLejJyclpXZTBaaTJnRzFLT1h0S1lxQ1EwelBUZkQ1RUNuaWxvRQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">enfermedad coronaria</span>
+
+<span class="news-basis">Relación: “enfermedad coronaria” → indicación predicha «Enfermedad de las arterias coronarias (coronary artery disease)» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcmxCdHhHTnFYai1kODlEcDFpLWR0SW9HRnNLcUtXN2RyVkEyVU1VNXVROHVkSjNyYW5RbWdOVlRDQk5SdXRCX3k1NFJkamh0YS1SVm1RbE5xZEdwazF2b3RDNmNaUmJTeFo5T00tMG83cTBjT01yb21pWUZ2R2wxU0hKRmhoV0tDdDVSVEtHZkF2U19GWTNGSGE5d29BWUptWWhEOWVKZEEzSFotVmk0b2xFVU5QYTVDMUtCLTY5bmjSAbsBQVVfeXFMUGtZcXlLT0tFSmFCZnVfYmZaRWY1azlBRnBlR2VHeWhNZDRlVXAwM2FJUVpDZUl4SkNDZkZ5bEVzbWIwZmh0c2Jxd2ZybFRxUjhRZHZTYlNob1VjbV9vcWdoa3NfQ1pBdFRzWkxxNGoxZnZGWUM3YUNITXRjN0NFckdKRXpGTXhvWXlhbURXSDZYM2JUTURLejJyclpXZTBaaTJnRzFLT1h0S1lxQ1EwelBUZkQ1RUNuaWxvRQ?oc=5)
+
+---
 
 ### [En pacientes con insuficiencia cardíaca o isquemia miocárdica, se debe observar dolor en el pecho y dificultad para respirar, lo que puede generar sospecha de shock cardiogénico.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWFZdnpualFwd05GZy1Zb3FtaDNjNER4d1NuZEF3MUc4N3BZNlVBN3VJcjR0ckgtRDRJNUhQLVFWUmdjMHFXUkZMNnk1dWRPaHZCTXVZaWp5MlJyYXZ5MU5xVGphNEFZektFazMwa2M0RC1TTHcxVnZ2UDlIei12UC11d19rRDBRMk53VEc1NG5xVTRWdWdFeA?oc=5)
 
@@ -93,16 +103,6 @@ Fuente: [COPE](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQV0pqUDF4ZDF2
 <span class="news-basis">Relación: “enfermedad coronaria” → indicación predicha «Enfermedad de las arterias coronarias (coronary artery disease)» (L5)</span>
 
 Fuente: [LV16.com.ar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWktxVlljNE02RkJsR3RqOVdMZFlSOWl6TTBhT05Rb0VpemFQNlZFUXQwSWp1OXRTT1d0MFRyNTFuUUg5cDFPSnY3eFN2Y1YxQ3ZmMzZHQkZmZ2xYMWF2UXV4TUtpejRwNU84NHJRcFZSakhVNjlSbnhVMGdkQ0kwaFFSeGtUdlNL?oc=5)
-
----
-
-### [Los médicos del Instituto del Corazón de Ciudad Ho Chi Minh han descubierto que muchas personas corren el riesgo de desarrollar enfermedad de las arterias coronarias.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmVyem5EMXZ5Z1BLbXFxZnlSNnpKeWNKZlpPRGxhUzNwZ2RZYUhkY3JiQ0VHQ05iSnhGQ2pSLWlSTm0xblNzUFFpeElXQUZ2S3N4M21qUktIMndBX2prSEhKV19XaEEyUnROeElKb3l4WjlDOFFQZnR2ZE1FUXJJdHBCQlpteDltNTQ2QVp6WnE2Q1BaUlBvYTUxa1doTXdqOUE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Enfermedad de las arterias coronarias</span>
-
-<span class="news-basis">Relación: “Enfermedad de las arterias coronarias” → indicación predicha «Enfermedad de las arterias coronarias (coronary artery disease)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmVyem5EMXZ5Z1BLbXFxZnlSNnpKeWNKZlpPRGxhUzNwZ2RZYUhkY3JiQ0VHQ05iSnhGQ2pSLWlSTm0xblNzUFFpeElXQUZ2S3N4M21qUktIMndBX2prSEhKV19XaEEyUnROeElKb3l4WjlDOFFQZnR2ZE1FUXJJdHBCQlpteDltNTQ2QVp6WnE2Q1BaUlBvYTUxa1doTXdqOUE?oc=5)
 
 ---
 

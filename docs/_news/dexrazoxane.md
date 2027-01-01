@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexrazoxane. 10 indicaciones predichas."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Dexrazoxane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexrazoxane?">
-<strong>Dexrazoxane</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
+<strong>Dexrazoxane</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Dexrazoxane con las 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (30)
 
 ### [Un pitogüé rescatado en Alberdi necesita ayuda para superar una bronquitis y quemaduras - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
 
@@ -341,26 +341,6 @@ Fuente: [Telediario](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXphdG
 <span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
 
 Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMidkFVX3lxTE00WldaT213VXQyaGs5TUpmME04NEVkcEJuMVpka1RYc0pmMVNzakNUQUNWaXNJdHhiVWVfYVd5TEl1cXhLYTZlanNULWFnVzlXYVRCdVFZcXgwSlNVbmRQNDFKS2V4b19xZnBXX1diR1FfWEpRbkE?oc=5)
-
----
-
-### [Necesario Prevenir Infecciones Urinarias En El Embarazo - La Capital](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmt4cXJ4MWNpUno1Wm94aVVqZG1QbzhLZjJuM1gwVEJfdDltRTIwdWdfbmJpZ0thZ1NjQjBIU2JhUDNxdjZ2dHhJT0ZlMW5QU3NIckUzTm1PSnFQZU9lU2l0YmlQbkdSaWdWcERtWGt1Qkg1eXhDMXZsWnpvbEJwdkZiUTdXLV9qM1dnREgzQ1BnZVJOVGo5VWxRejFyc0Zy?oc=5)
-
-2026-12-02 <span class="news-indication-tag">infecciones urinarias</span>
-
-<span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
-
-Fuente: [La Capital](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmt4cXJ4MWNpUno1Wm94aVVqZG1QbzhLZjJuM1gwVEJfdDltRTIwdWdfbmJpZ0thZ1NjQjBIU2JhUDNxdjZ2dHhJT0ZlMW5QU3NIckUzTm1PSnFQZU9lU2l0YmlQbkdSaWdWcERtWGt1Qkg1eXhDMXZsWnpvbEJwdkZiUTdXLV9qM1dnREgzQ1BnZVJOVGo5VWxRejFyc0Zy?oc=5)
-
----
-
-### [Infecciones urinarias afectan a 50% de embarazadas; pueden provocar parto prematuro - El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmRTVm9QWmloVVhvUkZBX2F2UU1Cb3dMREgxM21rOHZIVGp5R0pyRGFFV01QYkdRb2ZobS13UnhMYlBPakRIamNzNnFGT01VQ2JJdEVJODRST1Z6Q2tKVHVjcDZjcFpqVGl0bHBhS2dmdTF5MURxWFpTNE5XTTd6VTFpLUhnOHl5R1U3YVFGZHJ1RFI3bElEaXlLVXdlTGFPLS1WbHMtY1pRU183eGJzZ2I3M2RvWEoxcnY1ckRqR0RhWFpPTkh1elAxcDRRUTktMHljd3l3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">infecciones urinarias</span>
-
-<span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmRTVm9QWmloVVhvUkZBX2F2UU1Cb3dMREgxM21rOHZIVGp5R0pyRGFFV01QYkdRb2ZobS13UnhMYlBPakRIamNzNnFGT01VQ2JJdEVJODRST1Z6Q2tKVHVjcDZjcFpqVGl0bHBhS2dmdTF5MURxWFpTNE5XTTd6VTFpLUhnOHl5R1U3YVFGZHJ1RFI3bElEaXlLVXdlTGFPLS1WbHMtY1pRU183eGJzZ2I3M2RvWEoxcnY1ckRqR0RhWFpPTkh1elAxcDRRUTktMHljd3l3?oc=5)
 
 ---
 

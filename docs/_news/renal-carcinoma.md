@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer renal (renal carcinoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer renal (renal carcinoma). 11 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer renal (renal carcinoma). 10 noticias, 2 medicamentos relacionados."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre cáncer renal (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer renal (renal carcinoma)?">
-<strong>cáncer renal (renal carcinoma)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
+<strong>cáncer renal (renal carcinoma)</strong> tiene actualmente <strong>10 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página reúne las últimas noticias de salud sobre «cáncer renal» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (10)
 
 ### [El Procurador reclama explicaciones por los 58 días transcurridos hasta el diagnóstico de un cáncer renal - El Norte de Castilla](https://news.google.com/rss/articles/CBMizwFBVV95cUxOSkFKVEJLMHF2SDg4ZVpUZThoTW1pdVJIb2FnVExLNVNEV0NabDNGaFp4VXRmNWpyRFRHa2Jkd3VudWNveWpER1ZYX2FXUzVrX2FIalpsODJPR0NFQlBuZzYxSmFCVnJOOWJhamdKTUFLX2dRZjJBREZkR1I3NVRPNzZNaEc3bTY4UGRVT29vUjJKSVBCNXR3TExqYW5GOEZzeG4zN0prTlRscVhEaldiQXZvZmFsUDlfSjBGeVhCcTNzQnRqZFU2a0hZak5udknSAdQBQVVfeXFMTVo1UWllaHR3VjZHZ3AxQTRYcDBUWmp4Rml2em10N3Y5Tk1QZWtibk9XQjRfQ0xmRnJ3dnhtbG5ZUTdNMk03WG5rTHMwajNuUm5aOXIyUVNMZnVoanBwWmxSYmJqZGJOZkc0SXdTQ2hxdnViV1RSUDNGeFBsb2dqMGxPazhPWnZvOWlNRHRFa0NZRnJWYW1VdldPRHBZQkVxQ1YwY2hFVldvazVCNVgybmNPZzNtQkpmbjhET3hNWDQzVUx6V0VIZU1XTFdzdy0zLWNSZFI?oc=5)
 
@@ -117,14 +117,6 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMihwJBVV95cUxNRkZaNVl
 2026-12-06
 
 Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxPMmFscjY4WEFGRzJWVURKV0VMX2tFdVpTc0FBTUphak5maHhlYjV2ZGZacFNxeGZ6Wno0LS1YZEhXX19zRm5UbF9SeHBqWlRYSGpOQ29vNDYtU2pKTkI0cDloTE1tdlNESzFCT2h0SHA2dS1BSnRlUk9mVEFpNlVJQ3dxMmR5V1lVeUlGWXdidi1sYTNtcEJIZGRCTHNsNUYtRTNwUmtIcTBIanBZbTRCLVJCMXJGREs4aFhlM2FwN1Azam81U3FkMGRMQXhvb1RPbVZIOHQtNnYyVFNDc2lXT2pfVTFyMng2bEMxLVNVeTdxdks0Nncwck83dVUwRndhSnRr0gGIAkFVX3lxTFBadU1XMW0yNGFrVUVaUVAxWFd4aVBqTVlqM3BEeVVHVzA1dTdtNllwU3BoeWpzLU9XNUhWaDQ2S2tIUTk0TzhTZDF5Z0QzakhaaTU3UkE1TDZvemIzR1Z4MTl6eHdPRDYtamdRNnI5VWZSTDQtdHhsb2ZwbU1CNUI2MW1BQTdscFY1UkxFYUFqQUJKSmEta01CTjBzRDU2S0VJOWU5dmM5a3VMajNlQ3R3cnlRcjZQdGctRkZKRTU3MTY2UUQtbDlaelRTWnBOdmQ1Rkc3SElWcFg0VVY2MHNoWUZSYVZXVXFPMXBGV0dWRG1WemNUSXlSX09fSFd0RnhVbFAwR2dsNQ?oc=5)
-
----
-
-### [Don Omar conmueve al recordar su lucha contra el cáncer de riñón](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY2ZQUGdsWGJiWUQ4M2RtWDJFSjVlMGw4UHNJeWo1NUxNLW93RE51QThPdjZiMUM5dUdtbGo2ZzFiSG1TZUpiODVUMk5VaTRNZDUyVXZCaTBRcVY4VHVEWlFDTlhNeGdyZ2xtX1p1TkRPOWhlVTFpOURGREJjdW5MaXNzLUZZZXUyem51THA3ZmwxcURtMnpmNk4tdjZXSFBIWkx4Rw?oc=5)
-
-2026-12-02
-
-Fuente: [OIGO](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY2ZQUGdsWGJiWUQ4M2RtWDJFSjVlMGw4UHNJeWo1NUxNLW93RE51QThPdjZiMUM5dUdtbGo2ZzFiSG1TZUpiODVUMk5VaTRNZDUyVXZCaTBRcVY4VHVEWlFDTlhNeGdyZ2xtX1p1TkRPOWhlVTFpOURGREJjdW5MaXNzLUZZZXUyem51THA3ZmwxcURtMnpmNk4tdjZXSFBIWkx4Rw?oc=5)
 
 ---
 

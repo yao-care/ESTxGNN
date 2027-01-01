@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia suprarrenal (adrenocortical insufficiency). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia suprarrenal (adrenocortical insufficiency). 6 noticias, 1 medicamentos relacionados."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia suprarrenal (adrenocortical insufficiency)?">
-<strong>insuficiencia suprarrenal (adrenocortical insufficiency)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>insuficiencia suprarrenal (adrenocortical insufficiency)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia suprarr
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [Insuficiencia suprarrenal aguda tras meses de tratamientos de spa.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTc3MXQ1VzljNDVnTlpaNDVmRWt1SndkYWpaaXJFdW8yd1l1UEQzdmllUVJuX0hCcHVhUTNEVTdVMHFydXlwamhuVWJIa2IwM19JN3dBRjFGMHFuUmw3QkhaZVI2X1J0c3ZwZ2ZIYk1xWHBreFFUcjVpTWFXN2xLZHRGdlRCR2twUHlv?oc=5)
+
+2027-01-01
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTc3MXQ1VzljNDVnTlpaNDVmRWt1SndkYWpaaXJFdW8yd1l1UEQzdmllUVJuX0hCcHVhUTNEVTdVMHFydXlwamhuVWJIa2IwM19JN3dBRjFGMHFuUmw3QkhaZVI2X1J0c3ZwZ2ZIYk1xWHBreFFUcjVpTWFXN2xLZHRGdlRCR2twUHlv?oc=5)
+
+---
+
+### [Advertencia: Insuficiencia suprarrenal crítica derivada de tratamientos de belleza de origen desconocido.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHZHOGxLV0dlaFVKNmRiazkyRUR0N2Fka0ptcXpTUWlCdEVZaUdBWTRBMXpjWTl1WkprZUtnX09XV1RZYTlLdElKOWQ5NjZRdjByTndSdFJBemF5YThXVEZtQ09nVXdUYk13TVBnWVBuYUptdmVfUkRyQUZkU2NPMTVkVWlCQWtYUXRhZE9TU2hBQUZXZXFwQURTeHlxVENjeE44?oc=5)
+
+2026-12-30
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHZHOGxLV0dlaFVKNmRiazkyRUR0N2Fka0ptcXpTUWlCdEVZaUdBWTRBMXpjWTl1WkprZUtnX09XV1RZYTlLdElKOWQ5NjZRdjByTndSdFJBemF5YThXVEZtQ09nVXdUYk13TVBnWVBuYUptdmVfUkRyQUZkU2NPMTVkVWlCQWtYUXRhZE9TU2hBQUZXZXFwQURTeHlxVENjeE44?oc=5)
+
+---
 
 ### [Insuficiencia suprarrenal debida al abuso de analgésicos.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQkdxMU1GOG5MRi1pcE5yVjZFMzluRXdDWVY2bEUzT3pxaXRmTjhmUzE4WG9GSU5oeElRS1FZM0o4Z1YyQU1xcXV1cFdHNW9rZ2JFaEtkdEtLM3ZFSWhIUVVZMnlmUENRMkRtUlN1S0E5bFlMN3BQY1gtNEUyQ0k?oc=5)
 

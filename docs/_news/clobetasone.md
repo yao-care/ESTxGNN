@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasone. 10 indicaciones predichas."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Clobetasone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobetasone?">
-<strong>Clobetasone</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobetasone</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Clobetasone con las 
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (8)
+
+### [Insuficiencia suprarrenal aguda tras meses de tratamientos de spa.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTc3MXQ1VzljNDVnTlpaNDVmRWt1SndkYWpaaXJFdW8yd1l1UEQzdmllUVJuX0hCcHVhUTNEVTdVMHFydXlwamhuVWJIa2IwM19JN3dBRjFGMHFuUmw3QkhaZVI2X1J0c3ZwZ2ZIYk1xWHBreFFUcjVpTWFXN2xLZHRGdlRCR2twUHlv?oc=5)
+
+2027-01-01 <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “insuficiencia suprarrenal” → indicación predicha «adrenocortical insufficiency» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTc3MXQ1VzljNDVnTlpaNDVmRWt1SndkYWpaaXJFdW8yd1l1UEQzdmllUVJuX0hCcHVhUTNEVTdVMHFydXlwamhuVWJIa2IwM19JN3dBRjFGMHFuUmw3QkhaZVI2X1J0c3ZwZ2ZIYk1xWHBreFFUcjVpTWFXN2xLZHRGdlRCR2twUHlv?oc=5)
+
+---
+
+### [Advertencia: Insuficiencia suprarrenal crítica derivada de tratamientos de belleza de origen desconocido.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHZHOGxLV0dlaFVKNmRiazkyRUR0N2Fka0ptcXpTUWlCdEVZaUdBWTRBMXpjWTl1WkprZUtnX09XV1RZYTlLdElKOWQ5NjZRdjByTndSdFJBemF5YThXVEZtQ09nVXdUYk13TVBnWVBuYUptdmVfUkRyQUZkU2NPMTVkVWlCQWtYUXRhZE9TU2hBQUZXZXFwQURTeHlxVENjeE44?oc=5)
+
+2026-12-30 <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “insuficiencia suprarrenal” → indicación predicha «adrenocortical insufficiency» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHZHOGxLV0dlaFVKNmRiazkyRUR0N2Fka0ptcXpTUWlCdEVZaUdBWTRBMXpjWTl1WkprZUtnX09XV1RZYTlLdElKOWQ5NjZRdjByTndSdFJBemF5YThXVEZtQ09nVXdUYk13TVBnWVBuYUptdmVfUkRyQUZkU2NPMTVkVWlCQWtYUXRhZE9TU2hBQUZXZXFwQURTeHlxVENjeE44?oc=5)
+
+---
 
 ### [Insuficiencia suprarrenal debida al abuso de analgésicos.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQkdxMU1GOG5MRi1pcE5yVjZFMzluRXdDWVY2bEUzT3pxaXRmTjhmUzE4WG9GSU5oeElRS1FZM0o4Z1YyQU1xcXV1cFdHNW9rZ2JFaEtkdEtLM3ZFSWhIUVVZMnlmUENRMkRtUlN1S0E5bFlMN3BQY1gtNEUyQ0k?oc=5)
 

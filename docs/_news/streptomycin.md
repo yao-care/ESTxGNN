@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Streptomycin. 10 indicaciones predichas."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Streptomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Streptomycin?">
-<strong>Streptomycin</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
+<strong>Streptomycin</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Streptomycin con las
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [Pierde 75.000 euros en una enfermedad de Lyme que en realidad no tenía: "Me han estafado" - Antena 3](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkkzcXA5ZUNWb0dONjZwcnRIQUR6M0ItOWVBMDdJZ0JmTENLRXM0T1JLR0xSNTFtNjRuSC0zdUI4Z1VKN0dBVmI5OWhpWXhwbUFmTXRMdmJGT3lzODFKMVdsZjlULUhnZkJvUTlyeE52VWZoN3U5RjU1aFhKUVpjMFl1a2tfVHZWMVM1V2tuUUFqeW1pU05zV3dmazJId1FtVUM4V21YM1hralJTelZZWjF1dFctempOaGRiRW8xZ1ZpM0RmSmVUbnhfMW9Ma2ZwWUl4SXFRVENuN0x6RGFMeTdQbW9FZi02c2Zz0gHrAUFVX3lxTE9aMEJ2R294bzV5dlYyZy1MMEFoWXVYcTNsNjNZUEFMSDNNNVBZTDFjeWlJUDFJeTdPNUZINW56TEdqSE5tTVdvMGwtZW1aVFhYM0hWbUhzMkRhdzQ4UnRWMmtjeXI4c29EdjVvOUpYLXk3RW5pU1VDRVBmVFBiT2VPWVJHSjRJVERyUFFGcTFJeC12Tlh4ZHdXb0VXZ3NPdUduNkpnOHkzdk9VQk9mNHpwMk54TUU0aUZUbF9CVTBTWTMyeldLd1hUQUR2aWZYMHF3eTl6aERhWjNVbGdwanE4MXRlRHRjUHE2eGM?oc=5)
 
@@ -101,16 +101,6 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZmYyR
 <span class="news-basis">Relación: “enfermedad de Lyme” → indicación predicha «Lyme disease» (L5)</span>
 
 Fuente: [MSD Manuals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE9YTEtQRThlUzlhamZwUXJ5OF9Fc1M1VnRuOS1ycnpVZHFKR0FrUXhTQm1IMmRxMlFjSG10dGJGekRZQjVsVzZMYkNwRndUSkZYdkZGeVhESU1lUmV4MUY1ck5ia2wtTVBjbkpKSURxbEdheWhsMUNJZ2NDOWExb0paWjRhTTJiaHJNYUh3Ul9oZnpGWlVHMHo4Nzdzdk5vbW5mNng0S0ItY2p6emNZWWd6N2NtRUU?oc=5)
-
----
-
-### [Video:El Dr. Bush habla sobre la enfermedad de Lyme-Manual MSD versión para público general - MSD Manuals](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVZNSjg1N1ByYklVeDZ2ZjlZalNTaWZKVmNnZEJqVmprc1hYcEFRQnd5WXcxNDVuMGF3ME9LM19BMGl4bm1HZ0xLd19wcXBZTTVhWXh5MDlKRHY1Mk05N3Q0RGYxSmhHd2FWc2g1WGNOZ3JJS2tfUFlhcmhlSEtnQ19ORktKM2tpT05JTVNTWnVYaGZ2YVBma2ZR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">enfermedad de Lyme</span>
-
-<span class="news-basis">Relación: “enfermedad de Lyme” → indicación predicha «Lyme disease» (L5)</span>
-
-Fuente: [MSD Manuals](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVZNSjg1N1ByYklVeDZ2ZjlZalNTaWZKVmNnZEJqVmprc1hYcEFRQnd5WXcxNDVuMGF3ME9LM19BMGl4bm1HZ0xLd19wcXBZTTVhWXh5MDlKRHY1Mk05N3Q0RGYxSmhHd2FWc2g1WGNOZ3JJS2tfUFlhcmhlSEtnQ19ORktKM2tpT05JTVNTWnVYaGZ2YVBma2ZR?oc=5)
 
 ---
 
