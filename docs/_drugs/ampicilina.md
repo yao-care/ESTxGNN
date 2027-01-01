@@ -36,16 +36,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 </div>
 
-從您提供的資料看，這是一般的藥物再利用評估工作。我無法得知分類器中止的原因，如果您認為是誤判，可以透過所用平台的回饋管道回報。
-
-在補資料方面，建議優先處理 Evidence Pack 標示的兩個缺口：
-
-- **仿單警語與禁忌症（列為阻斷等級）：** 從 AEMPS 網站下載仿單 PDF 並解析。
-- **作用機轉：** 從 DrugBank 查詢補齊。
-
-另外，各許可證的核准適應症欄位都是空白，建議一併從仿單擷取。
 ## Ampicilina: Laryngitis
 {: .text-alpha }
+
+<!-- review:begin es-lang-20270101-ampicilina-1 -->
+
+> **Corrección de revisión (2027-01-01)**: Texto original: "從您提供的資料看，這是一般的藥物再利用評估工作。我無法得知分類器中止的原因，如果您認為是誤判，可以透過所用平台的回饋管道回報。 / 在補資料方面，建議優先處理 Evidence Pack 標示的兩個缺口： / **仿單警語與禁忌症（列為阻斷等級）：** 從 AEMPS 網站下載仿單 PDF 並解析。 / **作用機轉：** 從 DrugBank 查詢補齊。 / 另外，各許可證的核准適應症欄位都是空白，建議一併從仿單擷取。" Corrección: el texto contenía palabras en otro idioma, introducidas al generar el informe. Solo se cambió la redacción; los hechos, la predicción del modelo, el nivel de evidencia y la decisión no cambian. Este pasaje era una nota dirigida a los responsables del sitio, no formaba parte del informe, y se ha eliminado. Fuente: [本站語言設定 ESTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/ESTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end es-lang-20270101-ampicilina-1 -->
 
 ## Información de Mercado en España
 
@@ -70,6 +68,18 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 Se muestran las 13 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (AEMPS, CIMA). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2027-01-01 | 從您提供的資料看，這是一般的藥物再利用評估工作。我無法得知分類器中止的原因，如果您認為是誤判，可以透過所用平台的回饋管道回報。 / 在補資料方面，建議優先處理 Evidence Pack 標示的兩個缺口： / **仿單警語與禁忌症（列為阻斷等級）：** 從 AEMPS 網站下載仿單 PDF 並解析。 / **作用機轉：** 從 DrugBank 查詢補齊。 / 另外，各許可證的核准適應症欄位都是空白，建議一併從仿單擷取。 | Corregido | [本站語言設定 ESTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/ESTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 
