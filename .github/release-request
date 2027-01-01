@@ -2,3 +2,4 @@
 2026-11-12 證據包 local_regulatory 狀態重算（refresh_pack_regulatory_20261112）
 2026-11-30 iloprost 擋頁已用查核紀錄處理，重跑
 2026-12-01 iloprost 更正句同 id 重發，本機排程已驗 exit 0，重跑
+2027-01-01T15:15Z description 句尾、oxcarbazepina 重收與 53 個證據包補收 DL 預測都已處理並推進 Release，請排程複跑
