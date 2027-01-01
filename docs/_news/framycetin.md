@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Framycetin?">
-<strong>Framycetin</strong> tiene actualmente <strong>25 noticias</strong> y 7 indicaciones predichas.
+<strong>Framycetin</strong> tiene actualmente <strong>24 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Framycetin con las �
 <p><a href="{{ '/drugs/framycetin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (24)
 
 ### [¿Una infección urinaria puede provocar confusión mental? La señal que muchos ignoran en adultos mayores](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWRVWnJYY1ppWUJHc1pHWEFnck9Tb0xNd2xfSmxsV1JNVFhQYXhlWGQxX3hXLVNYNEJNZWNIUWdyOHZWbUx2YXNTc2xxVHZ2NmI4Qm10ME4zcEdsR1V3WE1LNks4ZE1laDV6UHdsbmQ1QzFuQ2c2NjNCOC1RNWkxaEgzNTQ1dFJSQVRQWFVTNi1JVU9uYXU4aHlYRllvV1dOc1BCSFBLcUNFMWVvR0NrWUJBMVZMUDlSdkhHblBGREc1c1dUWmp5a3VndVF3blpi?oc=5)
 
@@ -278,16 +278,6 @@ Fuente: [Tinta Pública Noticias](https://news.google.com/rss/articles/CBMi1wFBV
 <span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
 
 Fuente: [Telediario](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXphdGxMX1V3UDY0NHV2U0hhQTlaY3dHVjJ6czJQRW5taHZtS0tjWVd4X2N4dUhEV3dVU0ZJaWdYUWdJa1pSZ3RteDJEVmVkZmREUWdrZEFEZjZsM1RQR001OHBRNFFCZGVxYjJnbFBRNWpLYURobThmYnc4VDJPZFZ0QkFBWUFWMG5QVGZYV01SNDFSMGZJStIBmAFBVV95cUxNNWhxRG1ncXlXamc0N0lxLVpJRzJOTGRyNmtITHN3QVNVMHBNdHNaWUJ2N0lCcElCMVZXTkNhNllUM3ZoNExFYkFKMmo2US1WMWNIT3prelRmeHpRcDcwdl9VZXF2cVQtbDYxSjd2LXZ0SjVIVTlFUUg4c0NVNmRILWdPUnJLb1lsVUROd1BqSXpNQ3ZvVnRBZQ?oc=5)
-
----
-
-### [Infecciones urinarias embarazo: Secretaría de Salud advierte sobre riesgos y prevención](https://news.google.com/rss/articles/CBMidkFVX3lxTE00WldaT213VXQyaGs5TUpmME04NEVkcEJuMVpka1RYc0pmMVNzakNUQUNWaXNJdHhiVWVfYVd5TEl1cXhLYTZlanNULWFnVzlXYVRCdVFZcXgwSlNVbmRQNDFKS2V4b19xZnBXX1diR1FfWEpRbkE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">infecciones urinarias</span>
-
-<span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
-
-Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMidkFVX3lxTE00WldaT213VXQyaGs5TUpmME04NEVkcEJuMVpka1RYc0pmMVNzakNUQUNWaXNJdHhiVWVfYVd5TEl1cXhLYTZlanNULWFnVzlXYVRCdVFZcXgwSlNVbmRQNDFKS2V4b19xZnBXX1diR1FfWEpRbkE?oc=5)
 
 ---
 

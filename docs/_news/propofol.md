@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Propofol?">
-<strong>Propofol</strong> tiene actualmente <strong>48 noticias</strong> y 5 indicaciones predichas.
+<strong>Propofol</strong> tiene actualmente <strong>49 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Propofol con las úl
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
 
 ### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
 
@@ -46,6 +46,16 @@ Esta página combina las indicaciones predichas por IA para Propofol con las úl
 <span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 
 Fuente: [Foro3D](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+---
+
+### [Migraña o cefalea tensional: por qué duele y qué la calma - BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Migraña</span> <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
+
+Fuente: [BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
 
 ---
 
@@ -99,13 +109,13 @@ Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQ
 
 ---
 
-### [Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+### [Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">Migraña</span>
 
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L2)</span>
 
-Fuente: [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+Fuente: [Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5) · [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
 
 ---
 

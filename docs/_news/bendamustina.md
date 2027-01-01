@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Bendamustina con las
 
 ## Noticias relacionadas (50)
 
+### [Dos meses sin medicamento: lo que 'La Nena' Arrázola denunció de Sanitas tras su cáncer](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmRqVVhMeEcwenBYaERuX0ptcmk3WmpQQ08zZVNRUmhfdUo1MllxcDZBUXR2d3dRb3lUU0YxQ0FhN0Q4bExGQ05uR0tieHd0SlpEZVVScmVaRDRqc0ZURm4yM2YyMWNVU2FmaXpWNUVCem0zUnBGZWZZcFlsV2xJQS1wMFMtVFBKekZXWTh2MHN1eWxTWmhN?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Minuto60](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmRqVVhMeEcwenBYaERuX0ptcmk3WmpQQ08zZVNRUmhfdUo1MllxcDZBUXR2d3dRb3lUU0YxQ0FhN0Q4bExGQ05uR0tieHd0SlpEZVVScmVaRDRqc0ZURm4yM2YyMWNVU2FmaXpWNUVCem0zUnBGZWZZcFlsV2xJQS1wMFMtVFBKekZXWTh2MHN1eWxTWmhN?oc=5)
+
+---
+
 ### [Instrucciones para el desarrollo de una vacuna para prevenir el cáncer colorrectal.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlBOeUh3SmljUDZsWnFsNkl6cHFiWkRwN2ZIbThaZVE4am10dG8waGUwbkNkaWtNcjJ4Vk5HTFdFNHl2YkNwQTJ6Y2FmaENsYnNramRXT2FCbDZtS0lIbWd2al9xLTVTaFozZzNBTGVBbm1CWXVsNFdXdV8wMk9Qb3JLSF9kUQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cáncer</span>
@@ -531,16 +541,6 @@ Fuente: [ECODiario. Zacatecas](https://news.google.com/rss/articles/CBMimAFBVV95
 <span class="news-basis">Relación: “oncología” → indicación predicha «linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTnJVRUFUd0JKMjNiV0p1SWlGVVdqb19pbi1nb3FRZmxJcGpWOGVYSlhVdGlkaEJOclFKTFo5OUY3UlktaExZdTZKOXpkR2p5S21Zc2hZX3VnblFTXzNhWnY2UThfbFExeE5FTGJyMEFLVFZiakprb1YtaDNfbkRWSGNRTFZVQm1Fa3k5cF83Z1ctbkNvT3BEaGlEWVBRV2JKWWpKSjNya2hFQ0RsT1ROazdPV0ZuR09SRnV6eg?oc=5)
-
----
-
-### [CÁNCER DE MAMA: CUANDO SOBREVIVIR DEPENDE TAMBIÉN DE DÓNDE SE NACE - Portal Liberación](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkVJd0F1SE91OUdWTnRKdG4wUEFBOEpjWFRzbmpwWkQ5V3hIS2J3MExJRXJVa0FzTkxPbGRhcVVmYnRCNFhhRUVpekwyaTBzbHBmSllQbE0yUW9lVjJ6Tk9LQmwwZnV0N2R5dGlXd3I1REN0eDJlX3NkYjBXUHVYc3lrb3V5UXozWnFZbWw4RUhZNE5yZEJDSVZJXzJPLWZuZGc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Portal Liberación](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkVJd0F1SE91OUdWTnRKdG4wUEFBOEpjWFRzbmpwWkQ5V3hIS2J3MExJRXJVa0FzTkxPbGRhcVVmYnRCNFhhRUVpekwyaTBzbHBmSllQbE0yUW9lVjJ6Tk9LQmwwZnV0N2R5dGlXd3I1REN0eDJlX3NkYjBXUHVYc3lrb3V5UXozWnFZbWw4RUhZNE5yZEJDSVZJXzJPLWZuZGc?oc=5)
 
 ---
 

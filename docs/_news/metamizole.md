@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Metamizole con las �
 
 ## Noticias relacionadas (50)
 
+### [Migraña o cefalea tensional: por qué duele y qué la calma - BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Migraña</span> <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+---
+
 ### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
 
 2026-12-30 <span class="news-indication-tag">Migraña</span>
@@ -123,13 +133,13 @@ Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQ
 
 ---
 
-### [Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+### [Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">Migraña</span>
 
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
-Fuente: [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+Fuente: [Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5) · [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fuente: [Crónica del Quindio](https://news.google.com/rss/articles/CBMibEFVX3lx
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
-
----
-
-### [El premio Gota d’Oli 2026 reconoce a la Fundación Esment - Ultima Hora](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWdfTjBnT010WGgzTVJEdmEtNE9jV1RVTVBGRmI3YmJkNDhPcU91c3ZYOXVzNFJZZkpUNUpOaTh4dnpkU2M2WUlTSFVyQmgtTnUxbEd4LWlRX1FsUUxsWHFUUTAtdWtUY0VyTlEzcWRJMHRURWdEak9Gai1Rd0M1ZlQ5TXF1ZGJmZWs3djEzNEhhUXV6Q3R3bjZRNnpndXBOeTJ6WEN1elNwRG05QmZJ0gGvAUFVX3lxTE93ZjZXdEVYZ0RVWVVCcXhmNDNFVkI2Rm5uRFNCaXFQeTM1WkFvRlBOakRfWmEzSjk5akRUVlY1QVRiZURLOHotSXBHQjJHbEpoSzZvWl9YTndGdWkzd1BaYzNBN3ZEUUdabGNmMXhkNVN6SnI2eEduZ1JxSmZEZXpBTjFuLU1hbk4zMjB1ZGtEN0ZmUVBacW81RnV6SWNZcmFzbHhsSkRaRXhRdmlEamM?oc=5)
-
-2026-12-19 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWdfTjBnT010WGgzTVJEdmEtNE9jV1RVTVBGRmI3YmJkNDhPcU91c3ZYOXVzNFJZZkpUNUpOaTh4dnpkU2M2WUlTSFVyQmgtTnUxbEd4LWlRX1FsUUxsWHFUUTAtdWtUY0VyTlEzcWRJMHRURWdEak9Gai1Rd0M1ZlQ5TXF1ZGJmZWs3djEzNEhhUXV6Q3R3bjZRNnpndXBOeTJ6WEN1elNwRG05QmZJ0gGvAUFVX3lxTE93ZjZXdEVYZ0RVWVVCcXhmNDNFVkI2Rm5uRFNCaXFQeTM1WkFvRlBOakRfWmEzSjk5akRUVlY1QVRiZURLOHotSXBHQjJHbEpoSzZvWl9YTndGdWkzd1BaYzNBN3ZEUUdabGNmMXhkNVN6SnI2eEduZ1JxSmZEZXpBTjFuLU1hbk4zMjB1ZGtEN0ZmUVBacW81RnV6SWNZcmFzbHhsSkRaRXhRdmlEamM?oc=5)
 
 ---
 

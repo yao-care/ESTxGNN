@@ -39,6 +39,16 @@ Esta página combina las indicaciones predichas por IA para Dexmedetomidina con 
 
 ## Noticias relacionadas (50)
 
+### [Migraña o cefalea tensional: por qué duele y qué la calma - BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Migraña</span> <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «migraine disorder» (L5); “cefalea” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+---
+
 ### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
 
 2026-12-30 <span class="news-indication-tag">Migraña</span>
@@ -109,13 +119,13 @@ Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQ
 
 ---
 
-### [Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+### [Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">Migraña</span>
 
 <span class="news-basis">Relación: “Migraña” → indicación predicha «migraine disorder» (L5)</span>
 
-Fuente: [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+Fuente: [Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5) · [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwcl
 <span class="news-basis">Relación: “Migraña” → indicación predicha «migraine disorder» (L5)</span>
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5)
-
----
-
-### [La SEFH presenta la adaptación del Modelo CMO a la atención del paciente con migraña para transformar el seguimiento farmacoterapéutico en la práctica asistencial](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRThVcl9ZWllrZmxwOFRqVFVMc0tfRFMzaWh3RWlrTXdYdHlOS0hiV0dyQmxJQ0c1RVBHbnp3ZmtmVkVWTWhDTG1hVHRybVJNdDI3NnY4dXVvMkUzV3lyUkFCTVlTVC1CdDU0MnAxRkh3Mjh3ZWc3U1VXOVpPaklxdVNnNFRWYW5wZGFRWW4wOWVIQ3lCVFdIUmUwZnFEM0JQSC1TOTFRSHNqbHV3NTdPeWpwU1QxcUpJTU14cnBDU3YwbDZvYUNuSXRScUFDZk9Qa1RGNWdsZ29qSG1JdWFBLWhFczMyeW9IS1pDRll2ZkkyOTZuTHdJeGsxYmdiY29hdk84ekJMUE5rU3Vwd2txV2ZzSGpaallHd2xRazNBcF9qVVQ0RE9VUFFWaG9pdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «migraine disorder» (L5)</span>
-
-Fuente: [PMFarma](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRThVcl9ZWllrZmxwOFRqVFVMc0tfRFMzaWh3RWlrTXdYdHlOS0hiV0dyQmxJQ0c1RVBHbnp3ZmtmVkVWTWhDTG1hVHRybVJNdDI3NnY4dXVvMkUzV3lyUkFCTVlTVC1CdDU0MnAxRkh3Mjh3ZWc3U1VXOVpPaklxdVNnNFRWYW5wZGFRWW4wOWVIQ3lCVFdIUmUwZnFEM0JQSC1TOTFRSHNqbHV3NTdPeWpwU1QxcUpJTU14cnBDU3YwbDZvYUNuSXRScUFDZk9Qa1RGNWdsZ29qSG1JdWFBLWhFczMyeW9IS1pDRll2ZkkyOTZuTHdJeGsxYmdiY29hdk84ekJMUE5rU3Vwd2txV2ZzSGpaallHd2xRazNBcF9qVVQ0RE9VUFFWaG9pdw?oc=5)
 
 ---
 

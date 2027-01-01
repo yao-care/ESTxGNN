@@ -44,6 +44,106 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 
 ## Noticias relacionadas (50)
 
+### [Sin plan para los monumentos de Xàtiva](https://news.google.com/rss/articles/CBMijAFBVV95cUxNM25mLTdQS0luU05ZMzV3OFlTNmc0WGZvQnc5RE0xV0pfSTRHajhrdVNuUlNCZDZkVElRbkhOZ044c2R4UTgyRmlZeU9RLVVxTWRqcnBWOUtILUtHdHBTblV5Wkw4bWZtZUJ2Yk00dGJiQjBSd0FyaWowNmFsVXhFNlUtUC1ubWR2bDB4VNIBkgFBVV95cUxNRTBXNEZKMktHMUlDVXQzMW91bVBzTU5TU25GZF9iV0FWTXlhUDZXeFhVS1lodC1Rak9uemJJTWtid292RVN3ekJvci1xZjM1cS1SV09TQ3JxcEhuNGx2TzlYVDdLQ1ZuRWU3YTdnNXk4SmtLOXE2MmtDMHlTOEtrdzl6OUNiWW1iTUIza1F1c3lEdw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Levante-EMV](https://news.google.com/rss/articles/CBMijAFBVV95cUxNM25mLTdQS0luU05ZMzV3OFlTNmc0WGZvQnc5RE0xV0pfSTRHajhrdVNuUlNCZDZkVElRbkhOZ044c2R4UTgyRmlZeU9RLVVxTWRqcnBWOUtILUtHdHBTblV5Wkw4bWZtZUJ2Yk00dGJiQjBSd0FyaWowNmFsVXhFNlUtUC1ubWR2bDB4VNIBkgFBVV95cUxNRTBXNEZKMktHMUlDVXQzMW91bVBzTU5TU25GZF9iV0FWTXlhUDZXeFhVS1lodC1Rak9uemJJTWtid292RVN3ekJvci1xZjM1cS1SV09TQ3JxcEhuNGx2TzlYVDdLQ1ZuRWU3YTdnNXk4SmtLOXE2MmtDMHlTOEtrdzl6OUNiWW1iTUIza1F1c3lEdw?oc=5)
+
+---
+
+### [Iberia: nuevo plan de 6.000 millones y mejoras a bordo en el año de su centenario](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM3o1VldOZGswc2FiUm9heXFsYUp3N19IQ0thZ3JzLTRCOURfNmNsNURoWXdrQU44LWd5MmczRTZNYVM2cDRuMUhCYnUtQ1JtYVFUMVpodEpnYmQxRHIzYU5EdXBTc3pTcGhWeFY0bG1vNkdLcE9ZZ2t3Z2VuNU93eXNaWm1HUHBnMmk4QWxReGVST3RBLUpDT3pQT0dncWZCeE9xOTFKdGYwT2ZIVm1nOTNWRWRvODVLeTFjWm9GVHpMRjd0MDhLbA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [CapitalMadrid](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM3o1VldOZGswc2FiUm9heXFsYUp3N19IQ0thZ3JzLTRCOURfNmNsNURoWXdrQU44LWd5MmczRTZNYVM2cDRuMUhCYnUtQ1JtYVFUMVpodEpnYmQxRHIzYU5EdXBTc3pTcGhWeFY0bG1vNkdLcE9ZZ2t3Z2VuNU93eXNaWm1HUHBnMmk4QWxReGVST3RBLUpDT3pQT0dncWZCeE9xOTFKdGYwT2ZIVm1nOTNWRWRvODVLeTFjWm9GVHpMRjd0MDhLbA?oc=5)
+
+---
+
+### [El plan de Isidro para acabar con las matanzas del lobo en Castilla y León: "Lo volvería a escribir con letras más grandes, que lo lean en Madrid" - El Mundo](https://news.google.com/rss/articles/CBMie0FVX3lxTE1QSEVmTlc5R2pFTVd6RThTWkJtLWlhbkc2NlhHT2w4Z2F1Nm5paFdrQW5ZR0Z4cHE5S3h2RTctM1ZsQ284U09Ka25qb3Q1cWtKSHNiMGFIQTFqbEtpS2Rfc3k3eGF6R0FYTnUxV0d0b0g4NU1QYko2NTJyc9IBe0FVX3lxTE01T2YzcGdvR29QdE0wYVhsNVNMd0ttY0VvRFhUSElqZlVmM0hNN2I4aFVRQXlTd1FfS1NkeFE3MmMtVlZ2MWJjR2g3dXNyOWFUcENWc2IwWGRaaHJRM1pJTE91dFNXT2RuODZFR0FCMTFnLWpfemJQSlVYOA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [El Mundo](https://news.google.com/rss/articles/CBMie0FVX3lxTE1QSEVmTlc5R2pFTVd6RThTWkJtLWlhbkc2NlhHT2w4Z2F1Nm5paFdrQW5ZR0Z4cHE5S3h2RTctM1ZsQ284U09Ka25qb3Q1cWtKSHNiMGFIQTFqbEtpS2Rfc3k3eGF6R0FYTnUxV0d0b0g4NU1QYko2NTJyc9IBe0FVX3lxTE01T2YzcGdvR29QdE0wYVhsNVNMd0ttY0VvRFhUSElqZlVmM0hNN2I4aFVRQXlTd1FfS1NkeFE3MmMtVlZ2MWJjR2g3dXNyOWFUcENWc2IwWGRaaHJRM1pJTE91dFNXT2RuODZFR0FCMTFnLWpfemJQSlVYOA?oc=5)
+
+---
+
+### [El nuevo Plan General de El Puerto, con unas 10.800 viviendas, irá a pleno el 8 de enero tras 35 años](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU2RnUF9XcWNfVkhiSUE5UWQ2Q0tVNDhDZmJyMmhBd0prSHBsS3FoLTBGR3JhUVVhRl9zWWJvdE1aQ3MyS3B4VjFDcVhoeTNzd2xJMU9IcXZVWEJhVzIxb0kxSC1ZaUNZNnV1aGRZdXh4OGF1WFNQY0RZTWpDUnllLWp0bHV2LTkzSWx6XzBMOGtPa0JOVi1XSUNGSWhScGVEV0lITWVDcm1qVGNpaUcwdm9QMHFCRDdkcGxUT2ducVJQNGFVUXZSRTFUVGd2NkYtdlM3V3IxSnhna0diVzUwZHdWTU1PNEU5bk5zNkpoaW40Y25FYW1waW93?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU2RnUF9XcWNfVkhiSUE5UWQ2Q0tVNDhDZmJyMmhBd0prSHBsS3FoLTBGR3JhUVVhRl9zWWJvdE1aQ3MyS3B4VjFDcVhoeTNzd2xJMU9IcXZVWEJhVzIxb0kxSC1ZaUNZNnV1aGRZdXh4OGF1WFNQY0RZTWpDUnllLWp0bHV2LTkzSWx6XzBMOGtPa0JOVi1XSUNGSWhScGVEV0lITWVDcm1qVGNpaUcwdm9QMHFCRDdkcGxUT2ducVJQNGFVUXZSRTFUVGd2NkYtdlM3V3IxSnhna0diVzUwZHdWTU1PNEU5bk5zNkpoaW40Y25FYW1waW93?oc=5)
+
+---
+
+### [Certamen de Rondallas 2027 de O Porriño - VIGO PLAN](https://news.google.com/rss/articles/CBMieEFVX3lxTE1oSUtTZld4TmNjTnktNXhUVmpPY2MxRDlOb29iYXhERkNNbmJZOTZIT0R0UVpsWWRXRFNJRDlyanBScEFIMEhBX0tQYnFuaFV0MDVFTDB3ZEhRb2JLVmdDSURRd1I3U0V0ZF9kVVd1V1Q2V1l1NC05RA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [VIGO PLAN](https://news.google.com/rss/articles/CBMieEFVX3lxTE1oSUtTZld4TmNjTnktNXhUVmpPY2MxRDlOb29iYXhERkNNbmJZOTZIT0R0UVpsWWRXRFNJRDlyanBScEFIMEhBX0tQYnFuaFV0MDVFTDB3ZEhRb2JLVmdDSURRd1I3U0V0ZF9kVVd1V1Q2V1l1NC05RA?oc=5)
+
+---
+
+### [Ponferrada activa el Plan Territorial de Protección Civil en grado 0 por riesgo de lluvias - El Bierzo Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3JVbHFEMm41TVVGdDhDaFJ1QmtaSVJmWUo1Nm1ZTE80NEdKUDBWcFZEb3ZpQWN5LWc1UXNYLUFIVWYyRUhwall5ZVFacHFBYm1Id3FwZkJNbW1LZF9lbEpreDNJWmsxNjhyQ0xTZmdraElGN0gzZk1xbkptQnRNNWRoZ1M3X3hJNnkxc000LTRicGNCWHVxY053cWpBTE1sb184N1Z2SnNFNFExaVpscHdxXzJlV2dJS2REOW1EdFo?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [El Bierzo Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3JVbHFEMm41TVVGdDhDaFJ1QmtaSVJmWUo1Nm1ZTE80NEdKUDBWcFZEb3ZpQWN5LWc1UXNYLUFIVWYyRUhwall5ZVFacHFBYm1Id3FwZkJNbW1LZF9lbEpreDNJWmsxNjhyQ0xTZmdraElGN0gzZk1xbkptQnRNNWRoZ1M3X3hJNnkxc000LTRicGNCWHVxY053cWpBTE1sb184N1Z2SnNFNFExaVpscHdxXzJlV2dJS2REOW1EdFo?oc=5)
+
+---
+
+### [Activación del Plan Territorial de Protección Civil del Municipio de Ponferrada, en todo el término municipal, grado 0, nivel de alerta, por riesgo meteorológico, desde las 21:00 del día 01/01/2027 - Ayuntamiento de Ponferrada](https://news.google.com/rss/articles/CBMipwFBVV95cUxQczdxYkp2N3Job3JPV1QzSlV3T1ExSXdETmwyeGxpWEJSbk5sYS03T3pQODlSNWdJcjAwSkhDQ05UVXJQaHZBbGpTWjFIS2ZlWGFvaFN6Z05GS3gyak1lOThQQjZtOUV4Y0tjT3pBVUNQWndyaVBPRDBTSEpOTk5ybkkyZ0JHSTRhckdwN1FqcFo4U1p6ZFl2T0JUR2pfLUZjTFpqRWJlUQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Ayuntamiento de Ponferrada](https://news.google.com/rss/articles/CBMipwFBVV95cUxQczdxYkp2N3Job3JPV1QzSlV3T1ExSXdETmwyeGxpWEJSbk5sYS03T3pQODlSNWdJcjAwSkhDQ05UVXJQaHZBbGpTWjFIS2ZlWGFvaFN6Z05GS3gyak1lOThQQjZtOUV4Y0tjT3pBVUNQWndyaVBPRDBTSEpOTk5ybkkyZ0JHSTRhckdwN1FqcFo4U1p6ZFl2T0JUR2pfLUZjTFpqRWJlUQ?oc=5)
+
+---
+
+### [Plan de viaje a Cartagena - SD Huesca | Web Oficial](https://news.google.com/rss/articles/CBMicEFVX3lxTE9wY0ZKTk1TMUVzVVQ5ZzFlNjVSR0stYTUyWnNqSmQtNXhYWjhzd21ZLUs2czM2Q1RZQkhGRERDaXRDN19aVlAzZjRUOEhmRUM4OTBpWDNtZWlPUUVEOFpXVmdiUDUtUjB3NHROUFVfd1E?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [SD Huesca | Web Oficial](https://news.google.com/rss/articles/CBMicEFVX3lxTE9wY0ZKTk1TMUVzVVQ5ZzFlNjVSR0stYTUyWnNqSmQtNXhYWjhzd21ZLUs2czM2Q1RZQkhGRERDaXRDN19aVlAzZjRUOEhmRUM4OTBpWDNtZWlPUUVEOFpXVmdiUDUtUjB3NHROUFVfd1E?oc=5)
+
+---
+
+### [Mago Cayetano Lledó | Maxia, maxia! en O Porriño - VIGO PLAN](https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUTdTbnRZVndXVlBmRnJic2ZyMkhzRmNjMjRKUEdXeUpvejM5bkR4ZlR2bHFpUEE1b3dCaHhSdmVibFBJM3Q1cHVSa0JuMlh4Nk5YeGwxb1RVMzVhYXhkRVpnTXV3eUJHa096NG5ZRTRwam9ON3hVWU16NmxURjQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [VIGO PLAN](https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUTdTbnRZVndXVlBmRnJic2ZyMkhzRmNjMjRKUEdXeUpvejM5bkR4ZlR2bHFpUEE1b3dCaHhSdmVibFBJM3Q1cHVSa0JuMlh4Nk5YeGwxb1RVMzVhYXhkRVpnTXV3eUJHa096NG5ZRTRwam9ON3hVWU16NmxURjQ?oc=5)
+
+---
+
+### [Puerto de A Coruña: plan hasta 2031 con 4 proyectos y una clave, el tren que llega este año](https://news.google.com/rss/articles/CBMiekFVX3lxTE5jVzBmN3RNb1NpbElwMzZYb3hsamw4Ylh5R2lsV1Q0SUdZa29ScXlGREhnR2gzeThfRklpUkNmQkZEdFdhQjFlSGxCdjJxdlBETWpqd25qbFAyRDJHLWhNcE51S2F5Yk0tVlN5UGd0VWJyaFJvTGdtR25B?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Infopuertos](https://news.google.com/rss/articles/CBMiekFVX3lxTE5jVzBmN3RNb1NpbElwMzZYb3hsamw4Ylh5R2lsV1Q0SUdZa29ScXlGREhnR2gzeThfRklpUkNmQkZEdFdhQjFlSGxCdjJxdlBETWpqd25qbFAyRDJHLWhNcE51S2F5Yk0tVlN5UGd0VWJyaFJvTGdtR25B?oc=5)
+
+---
+
 ### [El Hipnotista 2, Jeff Toussaint en Cangas - VIGO PLAN](https://news.google.com/rss/articles/CBMiekFVX3lxTE1kTXlFMDRjT0tQd2hReWFTZ3ZTSUE0a0tKNGRYcnpyZzBveUllQUtJN1dWRjhEY3Y2UW0wWEp2Vjh4WExYXzdfSTNLcktJOE81QWdCNVNnYVVFTTVzbk55U0NvSEdkS2xiQ3N3T1RJTTVYV0tEUU1YUW53?oc=5)
 
 2027-01-01 <span class="news-indication-tag">PLAN</span>
@@ -441,106 +541,6 @@ Fuente: [La Tercera](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFQbl
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDZfTzhXVmVyRlRPN25CZXVwYnozRDZQM1dfQmpYcVhneG90R2RLWFBYeXlxVzhNdzYtVDJLdEJoS1BKVXlnTmh3ZFpSUGJqNVA1RGg2NDh0MEZjaHVuM1FKWWg3UnpaMGcxX2huYndkMlZnUEZERWYwd1ZEYU5tTWRfbWVFRXN5azJaeWpCY0lfYlJWWV9hcjlDdVlSVWxGLW1zZzdzMzAzeWFvMFJXZ3pQalp5QUJaUldTX1VyYnF2R3lULTJOUFVjWEHSAdIBQVVfeXFMUFM1d091aFV1alJMbDdxaG1zYWxDUzIydXZOdDFtWUE1dldKWi05SHk0UHdnSnZySkYzeXdtRFlERWNaZ3o0Z3hGbE1zUWlXWkc5clA5T3h4VjJ1c2dNSG42bFFUVTQxT0pkWVQzQlNjaHIwZjJnOURsVWFlWGgybjk0NU5BbjFKYkY1VEVFSjF3ZFNNNjhZc3FEV3FXLTdXYnhRQ3NXWEFYOGZNT0lUVzZyWEI4Y0VwZjkyZTNvNzJ4bEJSd2VZMW9wNEk4QWtDWTJB?oc=5)
-
----
-
-### [Alianza Verde exige a la Junta un plan para el Centro del Lobo Ibérico - León 24 Horas](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1FpaGhuU3BsUnVrTTRhQmRTd2ZuYnhoSGNGaU1LVmpRUldhQ0RMUmxlQU5VX2pnUXlNUEdKcUlnakZrcGRiRUJ1Z253cjJBdVNNTUZKN0FKZVA1NEY0bngwNzJIVzhHMGJ4ZmJUalQ1YWVSOXF4ZUhNOEZOZFBVRkR1cVNJWkJiSk00cnBOMHVkNmliZDRBbFh0MzlxT21oa05fdFlJZVJaM3psNzB6MGNwMzg?oc=5)
-
-2026-12-26 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [León 24 Horas](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1FpaGhuU3BsUnVrTTRhQmRTd2ZuYnhoSGNGaU1LVmpRUldhQ0RMUmxlQU5VX2pnUXlNUEdKcUlnakZrcGRiRUJ1Z253cjJBdVNNTUZKN0FKZVA1NEY0bngwNzJIVzhHMGJ4ZmJUalQ1YWVSOXF4ZUhNOEZOZFBVRkR1cVNJWkJiSk00cnBOMHVkNmliZDRBbFh0MzlxT21oa05fdFlJZVJaM3psNzB6MGNwMzg?oc=5)
-
----
-
-### [Bruno Savignani: «Tenemos que estar concentrados y listos para ejecutar el plan de partido»](https://news.google.com/rss/articles/CBMivAFBVV95cUxOREpYajZ1UFpYck1FWWJvejBqRXRISU52YV90Znd1MU11WXY5eEpSVjV5TDR2eHdiUE9zUGNuUkNmRl9lU3E3VmlrN3dJQi05ZjNaLWIyaF9YU0FWUU5VX1BqaG9PU284ZTBCdzZxWmRWRjY3dkVPSUxWZ0FoOUIxQUJTdmJlMHBIclpIWERqMkttSV9SOFJDN0xwTjRMRHZOSk9jTkdBS1VPZHh5U1I3UGt0djdjWTVFdEpoSQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [cbgrancanaria.net](https://news.google.com/rss/articles/CBMivAFBVV95cUxOREpYajZ1UFpYck1FWWJvejBqRXRISU52YV90Znd1MU11WXY5eEpSVjV5TDR2eHdiUE9zUGNuUkNmRl9lU3E3VmlrN3dJQi05ZjNaLWIyaF9YU0FWUU5VX1BqaG9PU284ZTBCdzZxWmRWRjY3dkVPSUxWZ0FoOUIxQUJTdmJlMHBIclpIWERqMkttSV9SOFJDN0xwTjRMRHZOSk9jTkdBS1VPZHh5U1I3UGt0djdjWTVFdEpoSQ?oc=5)
-
----
-
-### [El nuevo convenio del Plan de Emergencia Exterior de Puertollano ampliará los sistemas de alerta y reforzará los medios de emergencia - La Comarca de Puertollano](https://news.google.com/rss/articles/CBMijgJBVV95cUxOUERJSnZSRFRyNVRZWnhEdTVHVmwtWG1qaHFOdlRheDBwb1RZN19qcy1LUjMyM3FEd1dWWkRCMV92OFRZVFZXeE8yYlN0Mjk1UVhLdHRjUjRQU1A2LVVYU3V6eU1MNU9ZUW1TSGYzSkQ3TEdPVTJIVmRWMjNrdWlCcVpSclNtdThtWFRSdTlnT3dTaFprYThqUWJpa1d0ZUpadHhIY0xnU2Y0YkdYRXFsQkkzd0l2aS1Wc2Q3a20zc3hwMVhEYTF2RHd0S0J1OUo0Qm9zYU5JS3ZNQWhFYzVULWZXaWtiOHc1Q1ViMVNKeEpfM3ZmNVN2bllvdUhwQnM2V0lPeGpIcEJqZEMyS3fSAZMCQVVfeXFMUFRMTWhzc3d3QXVSSzBlNFlIMEp5LUN0SjdyUkwxRUZZbExXOG1IVE1JNjdZRVZlZVpJZHZoQ0R2UHEwX0xEOWhKZmFHMWlvdHpIUzlfTGV6b2hHQ0VvbzVCak1fZVpfYk9kbGtIYjdtb01ua3Y0STZjYTlrNW51M3NPVUlRZmN0aVlLUnZkUHBTZzJiZXUzSmN2Z2c2QWl2ZmVGRXFxVGktcFFhY1c2WFdiOHREVGtybUFUQ2lCVUhxeFhnaVlrLUdXcEcyQTdUWkxrd0tHQ3ZRRHA2MGhhYmhNMmtXOWJNQXVUNlpzVDlIMnl1NmUtMDN3bFc5cmtMYjA3ZERLNm1VbkFXMzBIb2ZFMzQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [La Comarca de Puertollano](https://news.google.com/rss/articles/CBMijgJBVV95cUxOUERJSnZSRFRyNVRZWnhEdTVHVmwtWG1qaHFOdlRheDBwb1RZN19qcy1LUjMyM3FEd1dWWkRCMV92OFRZVFZXeE8yYlN0Mjk1UVhLdHRjUjRQU1A2LVVYU3V6eU1MNU9ZUW1TSGYzSkQ3TEdPVTJIVmRWMjNrdWlCcVpSclNtdThtWFRSdTlnT3dTaFprYThqUWJpa1d0ZUpadHhIY0xnU2Y0YkdYRXFsQkkzd0l2aS1Wc2Q3a20zc3hwMVhEYTF2RHd0S0J1OUo0Qm9zYU5JS3ZNQWhFYzVULWZXaWtiOHc1Q1ViMVNKeEpfM3ZmNVN2bllvdUhwQnM2V0lPeGpIcEJqZEMyS3fSAZMCQVVfeXFMUFRMTWhzc3d3QXVSSzBlNFlIMEp5LUN0SjdyUkwxRUZZbExXOG1IVE1JNjdZRVZlZVpJZHZoQ0R2UHEwX0xEOWhKZmFHMWlvdHpIUzlfTGV6b2hHQ0VvbzVCak1fZVpfYk9kbGtIYjdtb01ua3Y0STZjYTlrNW51M3NPVUlRZmN0aVlLUnZkUHBTZzJiZXUzSmN2Z2c2QWl2ZmVGRXFxVGktcFFhY1c2WFdiOHREVGtybUFUQ2lCVUhxeFhnaVlrLUdXcEcyQTdUWkxrd0tHQ3ZRRHA2MGhhYmhNMmtXOWJNQXVUNlpzVDlIMnl1NmUtMDN3bFc5cmtMYjA3ZERLNm1VbkFXMzBIb2ZFMzQ?oc=5)
-
----
-
-### [El plan Edilquivir para transformar el entorno del río tiene ya dos proyectos en ejecución de los nueve previstos en Córdoba - Diario Córdoba](https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDBncVVfYzFQZHZSMFVnVFVGbnZwSmtEcVViRGkzS2FTemdMTURZcFBHdXJXRExFVGEzWEFSU2F4NnZySnJtdUZ1UzM1VTFFLXVhWWhWZTB6bVg0M3o0aUFtWFd0bzF3aFBUNzFpdVFkekFNb1hHN2IzWXFKT2dPSVNRaFQ3SDdUVU5ZQ213VmtONDQ1a2hJMlNGRzdEVGNKejlxN0xHUkZWVVhHeDkw0gG0AUFVX3lxTE1OeVhnMHJYTkRCTHRXRkJUWFFGYmdRcXNTYnFoVmZfUm5SV2lkeGNQRDBvMUhLb0JaUFJoY3BpS2xndlFZOXU5TlpEZWpjTHUtZ1JHb0MzMFEzVnR1OG9IbF9nZExubkxMYW1IMHZRZHRUYmljT25XU0twNm45WC1DYTE1NVFEUnMxbU56VENrbmhWRWxkZ1ZTUWhzdTc1THJxbE8zY25RbmJPYThWQ2NGeXBGZQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Diario Córdoba](https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDBncVVfYzFQZHZSMFVnVFVGbnZwSmtEcVViRGkzS2FTemdMTURZcFBHdXJXRExFVGEzWEFSU2F4NnZySnJtdUZ1UzM1VTFFLXVhWWhWZTB6bVg0M3o0aUFtWFd0bzF3aFBUNzFpdVFkekFNb1hHN2IzWXFKT2dPSVNRaFQ3SDdUVU5ZQ213VmtONDQ1a2hJMlNGRzdEVGNKejlxN0xHUkZWVVhHeDkw0gG0AUFVX3lxTE1OeVhnMHJYTkRCTHRXRkJUWFFGYmdRcXNTYnFoVmZfUm5SV2lkeGNQRDBvMUhLb0JaUFJoY3BpS2xndlFZOXU5TlpEZWpjTHUtZ1JHb0MzMFEzVnR1OG9IbF9nZExubkxMYW1IMHZRZHRUYmljT25XU0twNm45WC1DYTE1NVFEUnMxbU56VENrbmhWRWxkZ1ZTUWhzdTc1THJxbE8zY25RbmJPYThWQ2NGeXBGZQ?oc=5)
-
----
-
-### [Ocho clínicas privadas de TDAH suman £682 millones en ingresos](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5)
-
-2026-12-25 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Periskopi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5)
-
----
-
-### [Albaluz da el salto a Valladolid e impulsa su plan de negocio](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjBrUjBzZFpXcmRjc0xiSVp3OVhveE53Vks3NnRzdkZNVWxPVlhJVDZod1FzMWUzQ0wxRU5SdnFBbXZ2QU9BY2UxZ1FVWnhVbjlTNUFLa0VfYzNYSEZrYkcyTmN5THJxWXpHaFZPcjYzQjhTaDA2bXZ5STRCWTdkME9oT0hpVHZLZGt5MlFmVHViSVdfVXNNU2Z4WG5QSTVGbFBIbVZUZXnSAagBQVVfeXFMT1VuaFhtM0Y1SEs5S0JJdmxSeElnc21IVFdjZmVpdWVudW1lSW1zT1JZOFdUTHZpbXJ2R2pxdVdJdlhnc0dSN3A4S0dLamhsQVVrNHAtQ3RzNFdoM3c4MXhoVFNDMGhuU0d6YkFNUWxKUnlyX2ZDR1lwekh2RVl3YnQyVEpydWFmdG8wNGdxMGVnNC1OOHJMLS1OYjJGR0k0TlByWEtsSW82?oc=5)
-
-2026-12-25 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Expansión](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjBrUjBzZFpXcmRjc0xiSVp3OVhveE53Vks3NnRzdkZNVWxPVlhJVDZod1FzMWUzQ0wxRU5SdnFBbXZ2QU9BY2UxZ1FVWnhVbjlTNUFLa0VfYzNYSEZrYkcyTmN5THJxWXpHaFZPcjYzQjhTaDA2bXZ5STRCWTdkME9oT0hpVHZLZGt5MlFmVHViSVdfVXNNU2Z4WG5QSTVGbFBIbVZUZXnSAagBQVVfeXFMT1VuaFhtM0Y1SEs5S0JJdmxSeElnc21IVFdjZmVpdWVudW1lSW1zT1JZOFdUTHZpbXJ2R2pxdVdJdlhnc0dSN3A4S0dLamhsQVVrNHAtQ3RzNFdoM3c4MXhoVFNDMGhuU0d6YkFNUWxKUnlyX2ZDR1lwekh2RVl3YnQyVEpydWFmdG8wNGdxMGVnNC1OOHJMLS1OYjJGR0k0TlByWEtsSW82?oc=5)
-
----
-
-### [TDAH y sueño: cómo influyen en la carrera profesional - Fast Company México](https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5)
-
-2026-12-25 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Fast Company México](https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5)
-
----
-
-### [Un exjefe de Honda F1, sobre el plan de Aston Martin para mejorar el AMR27 de Adrian Newey: "Hay dos claves" - Car and Driver](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbWN1VzJxblVSWWctR2hNUExrbDhxblVaZEhVQkMwT282LVZ0TnlWSnllcWZkRm5HQ0d3aWRyRWJkeWlhR28wQUFzM3NQVTR2Tlg4ZnpBcmdHdlBja3E2YmhYMFlmVjUweTE0clRNYy1PRTVlWjFYb3JZTHZPcnZoaG5DSEFBWmVRc0ltR0UtSFBPZzAwWVExejFTTzFFcjBhVUp1eDFKTEVjLU9oQ09UYmcwLWVYTmtteTRuMUZ4VV82c2tSb2tQRm9XVXRGODgyTFVvRTdvVmppa2hwMEtZUG9jXzlhZ2lsdWxQRDd3?oc=5)
-
-2026-12-25 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Car and Driver](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbWN1VzJxblVSWWctR2hNUExrbDhxblVaZEhVQkMwT282LVZ0TnlWSnllcWZkRm5HQ0d3aWRyRWJkeWlhR28wQUFzM3NQVTR2Tlg4ZnpBcmdHdlBja3E2YmhYMFlmVjUweTE0clRNYy1PRTVlWjFYb3JZTHZPcnZoaG5DSEFBWmVRc0ltR0UtSFBPZzAwWVExejFTTzFFcjBhVUp1eDFKTEVjLU9oQ09UYmcwLWVYTmtteTRuMUZ4VV82c2tSb2tQRm9XVXRGODgyTFVvRTdvVmppa2hwMEtZUG9jXzlhZ2lsdWxQRDd3?oc=5)
-
----
-
-### [El mejor plan para la mañana de Navidad, esquí en Fuentes de Invierno y en familia: "Es un buen día para venir" - La Nueva España](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkpEMmlwaXJkR3lSbi1OQlliaFRhYWdDYlQzMW42aXVIeTNCZzRRZGl0aV9zR1hiYkluSXlmWWZiNVRZaF9ITmZFRFpmc1VNZkdENGxnNF9RU1poUVY0N3pNMzFDX1lvd2p0ekJuOHJqVEFoOEVMSWFyYlh3WVVLVmZkWmdfNEhnU3pKbEJB0gGTAUFVX3lxTE5pdV8waHhwSVhvLVhRaE5aNWhXUUt6aGxrU1o5R0h3S3dDMFh1T2xaTzd0YVZBdk9nMzFVRXVEWmwxT19PZ2lyc3RnVmhMOFpFTGZmU3BabzJTbGhKMXVJZ2VBWUNMck5HS0hoV2JjSFgydl84Rk16ZEFaOWgxdUJLMkNkNUhjbTBzYmtiaWRsd3JtWQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [La Nueva España](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkpEMmlwaXJkR3lSbi1OQlliaFRhYWdDYlQzMW42aXVIeTNCZzRRZGl0aV9zR1hiYkluSXlmWWZiNVRZaF9ITmZFRFpmc1VNZkdENGxnNF9RU1poUVY0N3pNMzFDX1lvd2p0ekJuOHJqVEFoOEVMSWFyYlh3WVVLVmZkWmdfNEhnU3pKbEJB0gGTAUFVX3lxTE5pdV8waHhwSVhvLVhRaE5aNWhXUUt6aGxrU1o5R0h3S3dDMFh1T2xaTzd0YVZBdk9nMzFVRXVEWmwxT19PZ2lyc3RnVmhMOFpFTGZmU3BabzJTbGhKMXVJZ2VBWUNMck5HS0hoV2JjSFgydl84Rk16ZEFaOWgxdUJLMkNkNUhjbTBzYmtiaWRsd3JtWQ?oc=5)
-
----
-
-### [El plan de Navidad con niños en el Alcázar de Sevilla que comienza este sábado - Diario de Sevilla](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc0k3Z1doekVNb3dITm0tSmtSa09BeEFpMlJHMUVYaFktOFlURG82czBNcDQ4OWJBUmtHVGU2UXJCczExYjU4Q1pRU25Ed1NZRXUzRXlvc1VsRVVuS0ExZU5mSTFOZ1g5Y0VjSFBBODhwM1FPUjctTnhOWUZVOVNpMl9XY3ZDZjJMOVNxQ0JuWFVTMDhzcmtvVHBZS2Nma1XSAaQBQVVfeXFMUEhPVDFHMHhfQllCN2pCblBLR0tqYzdaai1uQURlVWdWM1FMdFZJT3UxX0dTZy1ZWlh6aEVJZnotVDBmcjRyNUlGandQS1RaSk9JYWE0ZDc2dGI3TlR0VkhSRkRvUWFfNEgyclZsME13ZEZCOFU2bWtETl9PTnRWMmZwaXVBTUg2ZXpJam9UVXlsZmNpMzRldFhHZjQ5b0w4VXQ5VlU?oc=5)
-
-2026-12-25 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Diario de Sevilla](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc0k3Z1doekVNb3dITm0tSmtSa09BeEFpMlJHMUVYaFktOFlURG82czBNcDQ4OWJBUmtHVGU2UXJCczExYjU4Q1pRU25Ed1NZRXUzRXlvc1VsRVVuS0ExZU5mSTFOZ1g5Y0VjSFBBODhwM1FPUjctTnhOWUZVOVNpMl9XY3ZDZjJMOVNxQ0JuWFVTMDhzcmtvVHBZS2Nma1XSAaQBQVVfeXFMUEhPVDFHMHhfQllCN2pCblBLR0tqYzdaai1uQURlVWdWM1FMdFZJT3UxX0dTZy1ZWlh6aEVJZnotVDBmcjRyNUlGandQS1RaSk9JYWE0ZDc2dGI3TlR0VkhSRkRvUWFfNEgyclZsME13ZEZCOFU2bWtETl9PTnRWMmZwaXVBTUg2ZXpJam9UVXlsZmNpMzRldFhHZjQ5b0w4VXQ5VlU?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trazodona. 9 indicaciones predichas."
 permalink: /news/trazodona/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Trazodona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trazodona?">
-<strong>Trazodona</strong> tiene actualmente <strong>28 noticias</strong> y 9 indicaciones predichas.
+<strong>Trazodona</strong> tiene actualmente <strong>27 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Trazodona con las ú
 <p><a href="{{ '/drugs/trazodona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (27)
 
 ### [En medio de su embarazo, Cande Molfese sorprendió al revelar una particular fobia: “No me gusta” - Diario Panorama](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYy01SmNyREpXV3k3MkthTU9yUXgyOUpwQV9fZlN0dGdKbWZRMFlURU41UWRlNklISXRBYXFfekVJM1pSZlpwTWlOU0YtUGM5V0JVUnNTeUZzVDM0VXppRE4wMkJ5OUUyVUtXNDExSkFaX2pXX0w5SHFBZnpUVkp1UHV6ODFBeFhibUVudFJGUEEzMk1JVS1HR0xmYnMtN1d3ZHVOMFB2Q2JIb1lWQU1pd0lXSjBuTGJXMWtWRGw1TFlkdkk?oc=5)
 
@@ -310,16 +310,6 @@ Fuente: [Divinity](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0xMSmtD
 <span class="news-basis">Relación: “Agorafobia” → indicación predicha «agoraphobia» (L5)</span>
 
 Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
-
----
-
-### [La insólita fobia que Soledad Pastorutti sufrió durante varios años: «Muy asquerosa» - El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">fobia</span>
-
-<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
-
-Fuente: [El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
 
 ---
 

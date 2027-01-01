@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Dasatinib con las ú
 
 ## Noticias relacionadas (50)
 
+### [Dos meses sin medicamento: lo que 'La Nena' Arrázola denunció de Sanitas tras su cáncer](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmRqVVhMeEcwenBYaERuX0ptcmk3WmpQQ08zZVNRUmhfdUo1MllxcDZBUXR2d3dRb3lUU0YxQ0FhN0Q4bExGQ05uR0tieHd0SlpEZVVScmVaRDRqc0ZURm4yM2YyMWNVU2FmaXpWNUVCem0zUnBGZWZZcFlsV2xJQS1wMFMtVFBKekZXWTh2MHN1eWxTWmhN?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Minuto60](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmRqVVhMeEcwenBYaERuX0ptcmk3WmpQQ08zZVNRUmhfdUo1MllxcDZBUXR2d3dRb3lUU0YxQ0FhN0Q4bExGQ05uR0tieHd0SlpEZVVScmVaRDRqc0ZURm4yM2YyMWNVU2FmaXpWNUVCem0zUnBGZWZZcFlsV2xJQS1wMFMtVFBKekZXWTh2MHN1eWxTWmhN?oc=5)
+
+---
+
 ### [Instrucciones para el desarrollo de una vacuna para prevenir el cáncer colorrectal.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlBOeUh3SmljUDZsWnFsNkl6cHFiWkRwN2ZIbThaZVE4am10dG8waGUwbkNkaWtNcjJ4Vk5HTFdFNHl2YkNwQTJ6Y2FmaENsYnNramRXT2FCbDZtS0lIbWd2al9xLTVTaFozZzNBTGVBbm1CWXVsNFdXdV8wMk9Qb3JLSF9kUQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cáncer</span>
@@ -530,16 +540,6 @@ Fuente: [El Español](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhb
 <span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [ECODiario. Zacatecas](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXl0UDRwQ1pxMW8tQmJWSXBidGhBdDJheUZadXVDYlk0TEJ2eXlEVmxqbThCQ1RpVHdQYnVCQzJNdmQ3azVZSFRXeGxnM3JHR1NzeXZPd1JQdlFzUkpFS2h1UjNzdk9NUXZ5VzVNY3JJNWNuR0NJYlRZOUwzQXdVTU9XcWNMRDBsX0hFUWdTVVdTYjlEcG85Mg?oc=5)
-
----
-
-### [Anuncian ampliación de la UNEME de Oncología en Guadalupe](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTnJVRUFUd0JKMjNiV0p1SWlGVVdqb19pbi1nb3FRZmxJcGpWOGVYSlhVdGlkaEJOclFKTFo5OUY3UlktaExZdTZKOXpkR2p5S21Zc2hZX3VnblFTXzNhWnY2UThfbFExeE5FTGJyMEFLVFZiakprb1YtaDNfbkRWSGNRTFZVQm1Fa3k5cF83Z1ctbkNvT3BEaGlEWVBRV2JKWWpKSjNya2hFQ0RsT1ROazdPV0ZuR09SRnV6eg?oc=5)
-
-2026-12-28 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTnJVRUFUd0JKMjNiV0p1SWlGVVdqb19pbi1nb3FRZmxJcGpWOGVYSlhVdGlkaEJOclFKTFo5OUY3UlktaExZdTZKOXpkR2p5S21Zc2hZX3VnblFTXzNhWnY2UThfbFExeE5FTGJyMEFLVFZiakprb1YtaDNfbkRWSGNRTFZVQm1Fa3k5cF83Z1ctbkNvT3BEaGlEWVBRV2JKWWpKSjNya2hFQ0RsT1ROazdPV0ZuR09SRnV6eg?oc=5)
 
 ---
 

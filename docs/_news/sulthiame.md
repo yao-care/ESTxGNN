@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sulthiame. 10 indicaciones predichas."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Sulthiame
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sulthiame?">
-<strong>Sulthiame</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
+<strong>Sulthiame</strong> tiene actualmente <strong>23 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ Esta página combina las indicaciones predichas por IA para Sulthiame con las ú
 <li>familial mitral valve prolapse</li>
 <li>mitral valve prolapse (disease)</li>
 <li>MVP1</li>
-<li class="indication-matched">autonomic nervous system disease<span class="indication-tag">📰 disautonomía</span></li>
+<li>autonomic nervous system disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (23)
 
 ### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
 
@@ -271,16 +271,6 @@ Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi8wF
 <span class="news-basis">Relación: “Anafilaxia” → indicación predicha «Anafilaxia (anaphylaxis)» (L5)</span>
 
 Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPSTBIUnZoZlMwdXZ5SzVhV0VMRmVWbVJCOUs0WUZjeHV3T1I3dlQ0eEFHdGcyS3huRXBQUFFYUEIxa19NOENfVEdFd1prYW1Nb0lUNW5DaWl0VGpZMjFFWkxNbFNuRWJNTjVISXJ0UFYzYWxrRmFkSWVoNzF2Q1l2c2dvZTd5UFdqX0xNN1hiRTJJdlFFdzFtOFBfZG1PQUcwQ1pZcU5EVG0zTkZnaFN4V0dPTl9xRlRIa1p6NVJiZEw0YjMxNVhzdzktenR5aHFwTtIBzgFBVV95cUxPS2ZSRE82MktLVEJ4NkFSdVR6SzVIRG1PbU45OFJNWGNqc1Z5bG5YQ0swM2RCMFdOZ2p4bDZfWDkwYmNoMmQ2WTY2TEtlRWJ6WlpjWk04X3pBZkt1NnZud0swc1JRNlF6QVRseDhRX3ZHS1NXT1JXVGF6dV9pZ3FTWkY2elpLVEpKaEZqZ1htVm0wRDRidEt0cFZsbWhlWU51aHNIa1FRdWdxMnZDUjBvUWROVjlfd0llUjEwdUMyaU04ZFc3WC1OMm5VNV9RZw?oc=5)
-
----
-
-### [Rosario Bravo se sincera sobre su lucha con la disautonomía: "Esa sensación horrible de que me voy a desmayar"](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcU1FY20zSC1hVWRXSHlQYlBwYXRDbkRIVnBuMk9QUDE5QV9aN05tWHdOZ0lWNkxLcEk4bTlxTkQ0VzBVMTZvUHF6a0paSUlVbmJTa01aVXdOd0xVbk1OeXNqaldTemhDalQ1OXN6M3JXNVBrUmlRcVlyS2QzYWpJc0ZYYUtrTWw4VjBZMy1vOGg5R2d6TFFEWFpSVTbSAaIBQVVfeXFMTXlqQ3FDMHdGY0x0andqU2dENV84MlpWemcwX2RnQ0lDaExQYXp2UkNRUUhnYkcwRUpXX1ZDLVBoY1pVcVFfWEYyZ2NsTEdEMk0yMDRYS0JiVTY2WkUya2wxdTZlZlpBWngtdWRXQVpIUHpuR0k2M3REbkF2ZFpGdmIzdENRWDVoNmM4N0hMQk1QNGJBMGVlWnkxV0dKMDh5Tzl3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">disautonomía</span>
-
-<span class="news-basis">Relación: “disautonomía” → indicación predicha «autonomic nervous system disease» (L5)</span>
-
-Fuente: [Mega.cl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcU1FY20zSC1hVWRXSHlQYlBwYXRDbkRIVnBuMk9QUDE5QV9aN05tWHdOZ0lWNkxLcEk4bTlxTkQ0VzBVMTZvUHF6a0paSUlVbmJTa01aVXdOd0xVbk1OeXNqaldTemhDalQ1OXN6M3JXNVBrUmlRcVlyS2QzYWpJc0ZYYUtrTWw4VjBZMy1vOGg5R2d6TFFEWFpSVTbSAaIBQVVfeXFMTXlqQ3FDMHdGY0x0andqU2dENV84MlpWemcwX2RnQ0lDaExQYXp2UkNRUUhnYkcwRUpXX1ZDLVBoY1pVcVFfWEYyZ2NsTEdEMk0yMDRYS0JiVTY2WkUya2wxdTZlZlpBWngtdWRXQVpIUHpuR0k2M3REbkF2ZFpGdmIzdENRWDVoNmM4N0hMQk1QNGJBMGVlWnkxV0dKMDh5Tzl3?oc=5)
 
 ---
 

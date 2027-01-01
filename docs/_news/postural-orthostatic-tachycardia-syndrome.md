@@ -35,7 +35,7 @@ Esta página reúne las últimas noticias de salud sobre «POTS» y enumera por 
 
 ### [Los 6 mejores hot pots de Barcelona en 2027 - Un buen día en Barcelona](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Nk52NG1KMXRwRmVWSjZ5QzBaR0ZBV0R3WXpmQjZ1TFBhc3FnekZlZ2NuVmJIa2hPS1pJN2cxWHFNZ2NJSzFJVklreFdKcXNFUjc1NURsQ2xvaW1Wa2FrZlpxRm4xY2xxUU84?oc=5)
 
-2026-12-31
+2026-12-30
 
 Fuente: [Un buen día en Barcelona](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Nk52NG1KMXRwRmVWSjZ5QzBaR0ZBV0R3WXpmQjZ1TFBhc3FnekZlZ2NuVmJIa2hPS1pJN2cxWHFNZ2NJSzFJVklreFdKcXNFUjc1NURsQ2xvaW1Wa2FrZlpxRm4xY2xxUU84?oc=5)
 

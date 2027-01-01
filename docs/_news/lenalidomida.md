@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Lenalidomida con las
 
 ## Noticias relacionadas (50)
 
+### [Dos meses sin medicamento: lo que 'La Nena' Arrázola denunció de Sanitas tras su cáncer](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmRqVVhMeEcwenBYaERuX0ptcmk3WmpQQ08zZVNRUmhfdUo1MllxcDZBUXR2d3dRb3lUU0YxQ0FhN0Q4bExGQ05uR0tieHd0SlpEZVVScmVaRDRqc0ZURm4yM2YyMWNVU2FmaXpWNUVCem0zUnBGZWZZcFlsV2xJQS1wMFMtVFBKekZXWTh2MHN1eWxTWmhN?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Minuto60](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmRqVVhMeEcwenBYaERuX0ptcmk3WmpQQ08zZVNRUmhfdUo1MllxcDZBUXR2d3dRb3lUU0YxQ0FhN0Q4bExGQ05uR0tieHd0SlpEZVVScmVaRDRqc0ZURm4yM2YyMWNVU2FmaXpWNUVCem0zUnBGZWZZcFlsV2xJQS1wMFMtVFBKekZXWTh2MHN1eWxTWmhN?oc=5)
+
+---
+
 ### [Instrucciones para el desarrollo de una vacuna para prevenir el cáncer colorrectal.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlBOeUh3SmljUDZsWnFsNkl6cHFiWkRwN2ZIbThaZVE4am10dG8waGUwbkNkaWtNcjJ4Vk5HTFdFNHl2YkNwQTJ6Y2FmaENsYnNramRXT2FCbDZtS0lIbWd2al9xLTVTaFozZzNBTGVBbm1CWXVsNFdXdV8wMk9Qb3JLSF9kUQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cáncer</span>
@@ -428,6 +438,16 @@ Fuente: [Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMi6AFB
 
 ---
 
+### [Epcoritamab y lenalidomida mejoran la SLP en linfoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFByX01Mc3V4d09SV2lUeDZicVFKUndNMFBUa2d3VXc5aXFrcC1vUnRxZnhVbEJKdzA4S2JkV1dudFpWSkdvOXliWk5COEFoLWdsZ3VObHU4RHRhVGxqM19vR041Y1k4QmFhMVJLSzN3?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Lenalidomida</span>
+
+<span class="news-basis">Relación: “lenalidomida” → la noticia menciona este medicamento</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMibkFVX3lxTFByX01Mc3V4d09SV2lUeDZicVFKUndNMFBUa2d3VXc5aXFrcC1vUnRxZnhVbEJKdzA4S2JkV1dudFpWSkdvOXliWk5COEFoLWdsZ3VObHU4RHRhVGxqM19vR041Y1k4QmFhMVJLSzN3?oc=5)
+
+---
+
 ### [Hicieron baúles de madera para los juguetes de los chicos de Oncología del Pediátrico](https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0hfaEV0NEZodnJrT25vSDFBeDlsRzJ4TjBhQUJzT3FqUWpuWUVmYnZNanF3NUVGcXZaSy1ZTTlKeE5RVGZQOW5OOXpxOG0zWk1EU3dwWHlpMHdRQllUcF9FbzBSb0hEUk16bmlzN1EyeEhZSnp5YlFYZG5taG80UXlta25fTUlhNU54MmJWVUhkZExnWXltWHlwN0d0ZkNFZjM2QUNvcG1tSldFQTc1Yi1yTkUyamwwTmdtUUxR?oc=5)
 
 2026-12-28 <span class="news-indication-tag">oncología</span>
@@ -515,26 +535,6 @@ Fuente: [El Español](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhb
 <span class="news-basis">Relación: “oncología” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L2)</span>
 
 Fuente: [ECODiario. Zacatecas](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXl0UDRwQ1pxMW8tQmJWSXBidGhBdDJheUZadXVDYlk0TEJ2eXlEVmxqbThCQ1RpVHdQYnVCQzJNdmQ3azVZSFRXeGxnM3JHR1NzeXZPd1JQdlFzUkpFS2h1UjNzdk9NUXZ5VzVNY3JJNWNuR0NJYlRZOUwzQXdVTU9XcWNMRDBsX0hFUWdTVVdTYjlEcG85Mg?oc=5)
-
----
-
-### [Anuncian ampliación de la UNEME de Oncología en Guadalupe](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTnJVRUFUd0JKMjNiV0p1SWlGVVdqb19pbi1nb3FRZmxJcGpWOGVYSlhVdGlkaEJOclFKTFo5OUY3UlktaExZdTZKOXpkR2p5S21Zc2hZX3VnblFTXzNhWnY2UThfbFExeE5FTGJyMEFLVFZiakprb1YtaDNfbkRWSGNRTFZVQm1Fa3k5cF83Z1ctbkNvT3BEaGlEWVBRV2JKWWpKSjNya2hFQ0RsT1ROazdPV0ZuR09SRnV6eg?oc=5)
-
-2026-12-28 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L2)</span>
-
-Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTnJVRUFUd0JKMjNiV0p1SWlGVVdqb19pbi1nb3FRZmxJcGpWOGVYSlhVdGlkaEJOclFKTFo5OUY3UlktaExZdTZKOXpkR2p5S21Zc2hZX3VnblFTXzNhWnY2UThfbFExeE5FTGJyMEFLVFZiakprb1YtaDNfbkRWSGNRTFZVQm1Fa3k5cF83Z1ctbkNvT3BEaGlEWVBRV2JKWWpKSjNya2hFQ0RsT1ROazdPV0ZuR09SRnV6eg?oc=5)
-
----
-
-### [CÁNCER DE MAMA: CUANDO SOBREVIVIR DEPENDE TAMBIÉN DE DÓNDE SE NACE - Portal Liberación](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkVJd0F1SE91OUdWTnRKdG4wUEFBOEpjWFRzbmpwWkQ5V3hIS2J3MExJRXJVa0FzTkxPbGRhcVVmYnRCNFhhRUVpekwyaTBzbHBmSllQbE0yUW9lVjJ6Tk9LQmwwZnV0N2R5dGlXd3I1REN0eDJlX3NkYjBXUHVYc3lrb3V5UXozWnFZbWw4RUhZNE5yZEJDSVZJXzJPLWZuZGc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L2)</span>
-
-Fuente: [Portal Liberación](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkVJd0F1SE91OUdWTnRKdG4wUEFBOEpjWFRzbmpwWkQ5V3hIS2J3MExJRXJVa0FzTkxPbGRhcVVmYnRCNFhhRUVpekwyaTBzbHBmSllQbE0yUW9lVjJ6Tk9LQmwwZnV0N2R5dGlXd3I1REN0eDJlX3NkYjBXUHVYc3lrb3V5UXozWnFZbWw4RUhZNE5yZEJDSVZJXzJPLWZuZGc?oc=5)
 
 ---
 

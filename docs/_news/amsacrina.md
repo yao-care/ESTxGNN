@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amsacrina. 5 indicaciones predichas."
 permalink: /news/amsacrina/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Amsacrina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amsacrina?">
-<strong>Amsacrina</strong> tiene actualmente <strong>17 noticias</strong> y 5 indicaciones predichas.
+<strong>Amsacrina</strong> tiene actualmente <strong>18 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Amsacrina con las ú
 <p><a href="{{ '/drugs/amsacrina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (18)
+
+### [Anito-cel muestra un control duradero del mieloma múltiple](https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1BGQll1WVlidGlNazJNZDNBSkI5dXNkczg2WjljZUFLQ0lESWp2Q0Z0QzdJekMwdUM2cjNyYkhHdnd1NHVDaGhiRWpmSi1KcjBLbmZFT0lscWFudTlJdWo4VTVfQ192MWpRazloelkyV3huZkVrMjNac29nT3BQSFAwNmJrQnRPR2dnMA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">mieloma múltiple</span>
+
+<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «plasma cell myeloma» (L5)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1BGQll1WVlidGlNazJNZDNBSkI5dXNkczg2WjljZUFLQ0lESWp2Q0Z0QzdJekMwdUM2cjNyYkhHdnd1NHVDaGhiRWpmSi1KcjBLbmZFT0lscWFudTlJdWo4VTVfQ192MWpRazloelkyV3huZkVrMjNac29nT3BQSFAwNmJrQnRPR2dnMA?oc=5)
+
+---
 
 ### [Un pitogüé rescatado en Alberdi necesita ayuda para superar una bronquitis y quemaduras - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
 

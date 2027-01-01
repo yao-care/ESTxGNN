@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Benralizumab. 5 indicaciones predichas."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Benralizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Benralizumab?">
-<strong>Benralizumab</strong> tiene actualmente <strong>6 noticias</strong> y 5 indicaciones predichas.
+<strong>Benralizumab</strong> tiene actualmente <strong>5 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Benralizumab con las
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [Ana Molina, dermatóloga: «Es habitual que pacientes con dermatitis tengan alopecia o alguna enfermedad autoinmune del cabello» - Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
 
@@ -86,16 +86,6 @@ Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV
 <span class="news-basis">Relación: “trombocitopenia inmunitaria” → indicación predicha «Trombocitopenia por destrucción inmune (thrombocytopenia due to immune destruction)» (L5)</span>
 
 Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2d6UWpRU2w3YUR5T0t0aVlfSUg4ZDRnNFRZSlZUZzQ0TWpCcXBuaEZfaTI2M1B1SGRqeFpsZG90NkNqTlRZRVV0bngzZTN3S1pXVm5xbm9qLTBsTzF4Rno1amQwVGJKVnNEMXhPQlYzWXVXTnRRT1Nva3dWUkJKRDRVbWlLaUxHTHNfM19BNkN1WE8zdmxiWnRhc3hOMzdSUkFBU1dhUTFKRlkwTWVNcTZ6YnFHNEsyVm9uRVRwWDAybGEyRjZ3NDEzYlNzeDV2b3g0OVEyNlVoOHZOcVg4bkxHWW5vSDNza2M4?oc=5)
-
----
-
-### [Desde ampollas hasta dermatitis alérgica: ISP advierte peligros de los tatuajes de henna negra - Página 7](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVUpMQUZNVHJzM01mZXFGRU5qbkFqQUk3ajFXS1VQYUs2Njl2WWJITnBQNVVzSmdEdmVwVVA1QnppRXNYXzFwTVA3ejhIZk9kcnlIakVQSk40NXFmVU5GVm1OM3k3c3c5Wnl6Y1RNc0QwWl9jc2xVZ2haV3NKcnVpTllfeHR5bWVuSTlsZURBenJCR3IzVVc0QmZPSmlfRWFMbkJzSXl2QXNHMHU5UXlYd3BTeGRJNjhGVkl4dXV5dldpYVRL0gHKAUFVX3lxTE5KaUdSalJmaXEtY1N3RS01bjZoa3ZVNThhMUJUTWkwSWJUZDVzSXFDbzZCVjktTWpTa1U4TFRFY3hTSzJ0SktjelQ3SmNfbnE3MkM0RVl1S1lXSlNTbTRIOWliV0pQVWN6ZktyZkU4bEZVeVlIQ25ndmhQdEZUMXZVVzVJU1RBYllzLXJOUVBlUlpvbjJTNWNZTUhnSHc1aVZCUmtPbHNqdklFNTBYN3ctbVpoeXJ5MWxuc2s4Vm15Y0ZqdldSLWxyWHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Relación: “dermatitis” → indicación predicha «dermatitis» (L5)</span>
-
-Fuente: [Página 7](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVUpMQUZNVHJzM01mZXFGRU5qbkFqQUk3ajFXS1VQYUs2Njl2WWJITnBQNVVzSmdEdmVwVVA1QnppRXNYXzFwTVA3ejhIZk9kcnlIakVQSk40NXFmVU5GVm1OM3k3c3c5Wnl6Y1RNc0QwWl9jc2xVZ2haV3NKcnVpTllfeHR5bWVuSTlsZURBenJCR3IzVVc0QmZPSmlfRWFMbkJzSXl2QXNHMHU5UXlYd3BTeGRJNjhGVkl4dXV5dldpYVRL0gHKAUFVX3lxTE5KaUdSalJmaXEtY1N3RS01bjZoa3ZVNThhMUJUTWkwSWJUZDVzSXFDbzZCVjktTWpTa1U4TFRFY3hTSzJ0SktjelQ3SmNfbnE3MkM0RVl1S1lXSlNTbTRIOWliV0pQVWN6ZktyZkU4bEZVeVlIQ25ndmhQdEZUMXZVVzVJU1RBYllzLXJOUVBlUlpvbjJTNWNZTUhnSHc1aVZCUmtPbHNqdklFNTBYN3ctbVpoeXJ5MWxuc2s4Vm15Y0ZqdldSLWxyWHc?oc=5)
 
 ---
 

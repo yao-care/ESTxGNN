@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tenoxicam. 8 indicaciones predichas."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Tenoxicam
@@ -41,6 +41,16 @@ Esta página combina las indicaciones predichas por IA para Tenoxicam con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Migraña o cefalea tensional: por qué duele y qué la calma - BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Migraña</span> <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “cefalea” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+---
 
 ### [Ordenan no adquirir ni consumir lotes falsificados de popular remedio para el dolor de cabeza: los inmovilizan de todos los mercados y puntos de venta - El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
 
@@ -529,16 +539,6 @@ Fuente: [Pulzo](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaTBQOGt0UHY
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [El Intransigente](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEZWSmRxaGljVE9naHpELXc1LWF1TDZEc2hjdmt1SWJmakpNUU02d09WdWhTWTFLZDNRY3Rwd2Z2WGJILTNUUTd1aDZjNHRpNmtVRy0wUUt2U3l1a21LRGFaUXhPVWlRMXNGQ192czZ1U1UzSm9IXzBCSmlYY1BlNlNsNHJleGF1ZmhwS2dFMGU4b3NpU2dHYm9zWFFId0dVczItZWg3dnlpZw?oc=5)
-
----
-
-### [Otro dolor de cabeza para San Lorenzo: la FIFA lo inhibió por una millonaria deuda - Diario Uno Santa Fe](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkF3bldYUTZDSWJPczZQamNVa3V3UDRMRWJDUE5Lc0d0RFBneDlQaDRvQ1pnd0lwOC1wa3JJRDlPWHZYbUttR1lOS2VaT3ZuU2t0YktlUm5COHBBNzVIa05UekIwUFUzWVNRVGJtNVQwT0o2b0drYWZZRF8zeW81QU1YMGVfaGhNcjl5WlY1eTRRUE9rc3VQV25hY0N3NlJsdkFtWVNCMjFLemZfc0ZsaXp5dEpGaExjR1llWUdlSkxEYWdp0gHEAUFVX3lxTE9GQXduV1hRNkNJYk9zNlBqY1VrdXdQNExFYkNQTktzR3REUGd4OVBoNG9DWmd3SXA4LXBrcklEOU9YdlhtS21HWU5LZVpPdm5Ta3RiS2VSbkI4cEE3NUhrTlR6QjBQVTNZU1FUYm01VDBPSjZvR2thZllEXzN5bzVBTVgwZV9oaE1yOXlaVjV5NFFQT2tzdVBXbmFjQ3c2Umx2QW1ZU0IyMUt6Zl9zRmxpenl0SkZoTGNHWWVZR2VKTERhZ2k?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Diario Uno Santa Fe](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkF3bldYUTZDSWJPczZQamNVa3V3UDRMRWJDUE5Lc0d0RFBneDlQaDRvQ1pnd0lwOC1wa3JJRDlPWHZYbUttR1lOS2VaT3ZuU2t0YktlUm5COHBBNzVIa05UekIwUFUzWVNRVGJtNVQwT0o2b0drYWZZRF8zeW81QU1YMGVfaGhNcjl5WlY1eTRRUE9rc3VQV25hY0N3NlJsdkFtWVNCMjFLemZfc0ZsaXp5dEpGaExjR1llWUdlSkxEYWdp0gHEAUFVX3lxTE9GQXduV1hRNkNJYk9zNlBqY1VrdXdQNExFYkNQTktzR3REUGd4OVBoNG9DWmd3SXA4LXBrcklEOU9YdlhtS21HWU5LZVpPdm5Ta3RiS2VSbkI4cEE3NUhrTlR6QjBQVTNZU1FUYm01VDBPSjZvR2thZllEXzN5bzVBTVgwZV9oaE1yOXlaVjV5NFFQT2tzdVBXbmFjQ3c2Umx2QW1ZU0IyMUt6Zl9zRmxpenl0SkZoTGNHWWVZR2VKTERhZ2k?oc=5)
 
 ---
 

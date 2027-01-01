@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Granisetron?">
-<strong>Granisetron</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
+<strong>Granisetron</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Granisetron con las 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (10)
 
 ### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
 
@@ -141,16 +141,6 @@ Fuente: [IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://n
 <span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 
 Fuente: [Telecinco](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
-
----
-
-### [Donidalorsén, financiado para el tratamiento profiláctico a largo plazo del angioedema hereditario](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWVBN1RqcEJCYlFYcU5kRThSVHlQUWt2QlNORkljOVNydThXdmhxdDFrdHY4d2xzRlZWT0VDdUNvQjJLS1BSM3hUOEZUS21mTUtRd0JlbDB2Z2xnMHlGZ1NhSXhRdnAyallMVm9CcE9yVEpLRExpbEM1MlpER3NfVHc5NXRZanRmb2JiU2pMQU0zcEJVTUJiaE1aTUJ4X2cxUjN5dnZVSThSejJRX3BJUmpBWWtvLVVUenFOdG41VVY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">angioedema</span>
-
-<span class="news-basis">Relación: “angioedema” → indicación predicha «angioedema» (L5)</span>
-
-Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWVBN1RqcEJCYlFYcU5kRThSVHlQUWt2QlNORkljOVNydThXdmhxdDFrdHY4d2xzRlZWT0VDdUNvQjJLS1BSM3hUOEZUS21mTUtRd0JlbDB2Z2xnMHlGZ1NhSXhRdnAyallMVm9CcE9yVEpLRExpbEM1MlpER3NfVHc5NXRZanRmb2JiU2pMQU0zcEJVTUJiaE1aTUJ4X2cxUjN5dnZVSThSejJRX3BJUmpBWWtvLVVUenFOdG41VVY?oc=5)
 
 ---
 

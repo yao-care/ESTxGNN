@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre enfermedad de Lyme (lyme disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad de Lyme (lyme disease). 6 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad de Lyme (lyme disease). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/lyme-disease/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad de Lyme (lyme disease)?">
-<strong>enfermedad de Lyme (lyme disease)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
+<strong>enfermedad de Lyme (lyme disease)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad de Lyme» 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [Pierde 75.000 euros en una enfermedad de Lyme que en realidad no tenía: "Me han estafado" - Antena 3](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkkzcXA5ZUNWb0dONjZwcnRIQUR6M0ItOWVBMDdJZ0JmTENLRXM0T1JLR0xSNTFtNjRuSC0zdUI4Z1VKN0dBVmI5OWhpWXhwbUFmTXRMdmJGT3lzODFKMVdsZjlULUhnZkJvUTlyeE52VWZoN3U5RjU1aFhKUVpjMFl1a2tfVHZWMVM1V2tuUUFqeW1pU05zV3dmazJId1FtVUM4V21YM1hralJTelZZWjF1dFctempOaGRiRW8xZ1ZpM0RmSmVUbnhfMW9Ma2ZwWUl4SXFRVENuN0x6RGFMeTdQbW9FZi02c2Zz0gHrAUFVX3lxTE9aMEJ2R294bzV5dlYyZy1MMEFoWXVYcTNsNjNZUEFMSDNNNVBZTDFjeWlJUDFJeTdPNUZINW56TEdqSE5tTVdvMGwtZW1aVFhYM0hWbUhzMkRhdzQ4UnRWMmtjeXI4c29EdjVvOUpYLXk3RW5pU1VDRVBmVFBiT2VPWVJHSjRJVERyUFFGcTFJeC12Tlh4ZHdXb0VXZ3NPdUduNkpnOHkzdk9VQk9mNHpwMk54TUU0aUZUbF9CVTBTWTMyeldLd1hUQUR2aWZYMHF3eTl6aERhWjNVbGdwanE4MXRlRHRjUHE2eGM?oc=5)
 
@@ -70,14 +70,6 @@ Fuente: [El Destape](https://news.google.com/rss/articles/CBMi1gFBVV95cUxORTdJdF
 2026-12-07
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZmYyR0RrTVdZcFNKNk9Jd0xxWjN0S3liQnVrelRPWUhNVnhpdUhZV1FJREZEWmYtc1Zmai1teWRlZF90c2xFdjFOWTVYQlFfcE42aXhiY3hpM3l0RUtPWHNUVnJ2a3A1ZGtKeUxR?oc=5)
-
----
-
-### [Video:El Dr. Bush habla sobre la enfermedad de Lyme-Manual MSD versión para público general - MSD Manuals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE9YTEtQRThlUzlhamZwUXJ5OF9Fc1M1VnRuOS1ycnpVZHFKR0FrUXhTQm1IMmRxMlFjSG10dGJGekRZQjVsVzZMYkNwRndUSkZYdkZGeVhESU1lUmV4MUY1ck5ia2wtTVBjbkpKSURxbEdheWhsMUNJZ2NDOWExb0paWjRhTTJiaHJNYUh3Ul9oZnpGWlVHMHo4Nzdzdk5vbW5mNng0S0ItY2p6emNZWWd6N2NtRUU?oc=5)
-
-2026-12-02
-
-Fuente: [MSD Manuals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE9YTEtQRThlUzlhamZwUXJ5OF9Fc1M1VnRuOS1ycnpVZHFKR0FrUXhTQm1IMmRxMlFjSG10dGJGekRZQjVsVzZMYkNwRndUSkZYdkZGeVhESU1lUmV4MUY1ck5ia2wtTVBjbkpKSURxbEdheWhsMUNJZ2NDOWExb0paWjRhTTJiaHJNYUh3Ul9oZnpGWlVHMHo4Nzdzdk5vbW5mNng0S0ItY2p6emNZWWd6N2NtRUU?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fobia (phobic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fobia (phobic disorder). 27 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre fobia (phobic disorder). 26 noticias, 4 medicamentos relacionados."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre fobia (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fobia (phobic disorder)?">
-<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>27 noticias</strong> y 4 medicamentos relacionados.
+<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>26 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página reúne las últimas noticias de salud sobre «fobia» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (26)
 
 ### [En medio de su embarazo, Cande Molfese sorprendió al revelar una particular fobia: “No me gusta” - Diario Panorama](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYy01SmNyREpXV3k3MkthTU9yUXgyOUpwQV9fZlN0dGdKbWZRMFlURU41UWRlNklISXRBYXFfekVJM1pSZlpwTWlOU0YtUGM5V0JVUnNTeUZzVDM0VXppRE4wMkJ5OUUyVUtXNDExSkFaX2pXX0w5SHFBZnpUVkp1UHV6ODFBeFhibUVudFJGUEEzMk1JVS1HR0xmYnMtN1d3ZHVOMFB2Q2JIb1lWQU1pd0lXSjBuTGJXMWtWRGw1TFlkdkk?oc=5)
 
@@ -240,14 +240,6 @@ Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFZoWn
 2026-12-05
 
 Fuente: [Divinity](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0xMSmtDa1pLYWpleXpBd0xfejh5Z1psdUZxenBUOXNsMFZjNEVsX291cVFfNjlwTXhlN1gyZV80VWw0WThMZGtnRDlyTjRGMXFrYkgyNnFGNUFsOElycjVKUzlKSmZya0g1a19Mem9PVkFmOVc3UjItTVQ5TmdwZDlvNl8tTEpMc2VMVnlRN1FHQkxnb2RpZ3pMZzFJX0ltZG11SjVENTJMTUkyMEJGZzFJV2o?oc=5)
-
----
-
-### [La insólita fobia que Soledad Pastorutti sufrió durante varios años: «Muy asquerosa» - El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
-
-2026-12-02
-
-Fuente: [El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
 
 ---
 

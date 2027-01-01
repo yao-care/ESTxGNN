@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Omalizumab. 9 indicaciones predichas."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omalizumab?">
-<strong>Omalizumab</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
+<strong>Omalizumab</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Omalizumab con las �
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [Un pitogüé rescatado en Alberdi necesita ayuda para superar una bronquitis y quemaduras - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
 
@@ -100,16 +100,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5lYlZod
 <span class="news-basis">Relación: “bronquitis” → indicación predicha «bronquitis (bronchitis)» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFdNX1dNcWRPN05sT2pKeTR1ZllfN19GeVo2d1pnSThldnBUbjNjVXN1cVl1bFhrb095dC1aT09WMGNUMDJxc2pOUmxXQmVCU1RIZW5kalhQcXpWVTZObC01TGJoYjVJTUY2MjVGLXROQ3k5ZVJRb1h3ZUcwUTh0QmdDMlk0OGxJNFlaN2RFSmNUT1hIMTVoMEZnbmhidEdZWmxCNktxNHlwOThhRFVPTS1pZWNiLThHQXNneWdSYi11bnNxTmkxRG1Bc3IxNGpNNTMycXhSeDM?oc=5)
-
----
-
-### [Desde ampollas hasta dermatitis alérgica: ISP advierte peligros de los tatuajes de henna negra - Página 7](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVUpMQUZNVHJzM01mZXFGRU5qbkFqQUk3ajFXS1VQYUs2Njl2WWJITnBQNVVzSmdEdmVwVVA1QnppRXNYXzFwTVA3ejhIZk9kcnlIakVQSk40NXFmVU5GVm1OM3k3c3c5Wnl6Y1RNc0QwWl9jc2xVZ2haV3NKcnVpTllfeHR5bWVuSTlsZURBenJCR3IzVVc0QmZPSmlfRWFMbkJzSXl2QXNHMHU5UXlYd3BTeGRJNjhGVkl4dXV5dldpYVRL0gHKAUFVX3lxTE5KaUdSalJmaXEtY1N3RS01bjZoa3ZVNThhMUJUTWkwSWJUZDVzSXFDbzZCVjktTWpTa1U4TFRFY3hTSzJ0SktjelQ3SmNfbnE3MkM0RVl1S1lXSlNTbTRIOWliV0pQVWN6ZktyZkU4bEZVeVlIQ25ndmhQdEZUMXZVVzVJU1RBYllzLXJOUVBlUlpvbjJTNWNZTUhnSHc1aVZCUmtPbHNqdklFNTBYN3ctbVpoeXJ5MWxuc2s4Vm15Y0ZqdldSLWxyWHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Relación: “dermatitis” → indicación predicha «dermatitis» (L5)</span>
-
-Fuente: [Página 7](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVUpMQUZNVHJzM01mZXFGRU5qbkFqQUk3ajFXS1VQYUs2Njl2WWJITnBQNVVzSmdEdmVwVVA1QnppRXNYXzFwTVA3ejhIZk9kcnlIakVQSk40NXFmVU5GVm1OM3k3c3c5Wnl6Y1RNc0QwWl9jc2xVZ2haV3NKcnVpTllfeHR5bWVuSTlsZURBenJCR3IzVVc0QmZPSmlfRWFMbkJzSXl2QXNHMHU5UXlYd3BTeGRJNjhGVkl4dXV5dldpYVRL0gHKAUFVX3lxTE5KaUdSalJmaXEtY1N3RS01bjZoa3ZVNThhMUJUTWkwSWJUZDVzSXFDbzZCVjktTWpTa1U4TFRFY3hTSzJ0SktjelQ3SmNfbnE3MkM0RVl1S1lXSlNTbTRIOWliV0pQVWN6ZktyZkU4bEZVeVlIQ25ndmhQdEZUMXZVVzVJU1RBYllzLXJOUVBlUlpvbjJTNWNZTUhnSHc1aVZCUmtPbHNqdklFNTBYN3ctbVpoeXJ5MWxuc2s4Vm15Y0ZqdldSLWxyWHc?oc=5)
 
 ---
 

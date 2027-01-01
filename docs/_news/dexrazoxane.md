@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexrazoxane?">
-<strong>Dexrazoxane</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
+<strong>Dexrazoxane</strong> tiene actualmente <strong>29 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Dexrazoxane con las 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (29)
 
 ### [Un pitogüé rescatado en Alberdi necesita ayuda para superar una bronquitis y quemaduras - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
 
@@ -331,16 +331,6 @@ Fuente: [Tinta Pública Noticias](https://news.google.com/rss/articles/CBMi1wFBV
 <span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
 
 Fuente: [Telediario](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXphdGxMX1V3UDY0NHV2U0hhQTlaY3dHVjJ6czJQRW5taHZtS0tjWVd4X2N4dUhEV3dVU0ZJaWdYUWdJa1pSZ3RteDJEVmVkZmREUWdrZEFEZjZsM1RQR001OHBRNFFCZGVxYjJnbFBRNWpLYURobThmYnc4VDJPZFZ0QkFBWUFWMG5QVGZYV01SNDFSMGZJStIBmAFBVV95cUxNNWhxRG1ncXlXamc0N0lxLVpJRzJOTGRyNmtITHN3QVNVMHBNdHNaWUJ2N0lCcElCMVZXTkNhNllUM3ZoNExFYkFKMmo2US1WMWNIT3prelRmeHpRcDcwdl9VZXF2cVQtbDYxSjd2LXZ0SjVIVTlFUUg4c0NVNmRILWdPUnJLb1lsVUROd1BqSXpNQ3ZvVnRBZQ?oc=5)
-
----
-
-### [Infecciones urinarias embarazo: Secretaría de Salud advierte sobre riesgos y prevención](https://news.google.com/rss/articles/CBMidkFVX3lxTE00WldaT213VXQyaGs5TUpmME04NEVkcEJuMVpka1RYc0pmMVNzakNUQUNWaXNJdHhiVWVfYVd5TEl1cXhLYTZlanNULWFnVzlXYVRCdVFZcXgwSlNVbmRQNDFKS2V4b19xZnBXX1diR1FfWEpRbkE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">infecciones urinarias</span>
-
-<span class="news-basis">Relación: “infecciones urinarias” → indicación predicha «Infección del tracto urinario (urinary tract infection (disease))» (L5)</span>
-
-Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMidkFVX3lxTE00WldaT213VXQyaGs5TUpmME04NEVkcEJuMVpka1RYc0pmMVNzakNUQUNWaXNJdHhiVWVfYVd5TEl1cXhLYTZlanNULWFnVzlXYVRCdVFZcXgwSlNVbmRQNDFKS2V4b19xZnBXX1diR1FfWEpRbkE?oc=5)
 
 ---
 

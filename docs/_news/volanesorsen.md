@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Volanesorsen. 10 indicaciones predichas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tiene actualmente <strong>36 noticias</strong> y 10 indicaciones predichas.
+<strong>Volanesorsen</strong> tiene actualmente <strong>34 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Volanesorsen con las
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (34)
 
 ### [Un ensayo clínico con 385 pacientes de 17 países abre una nueva vía para tratar la anemia falciforme y reducir sus crisis de dolor - El Confidencial](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHMxX3lpa3hJUTBvWjAxZGpDNTAxMHdVenRfVktwd3FFTGxPaGtNaVNyY3pGall2VHBlZC1nZWpRQTFLZXh4QVpldDFGWF8xWUNkY0w2N0hGZTNQZ3JEZGx3M2V2VG5ZUk41cGZEeGVvLXBLMEtDWS01YzBsWWI0MkpINDJsSllRTjBWZnBnNkc2UU9Z?oc=5)
 
@@ -381,26 +381,6 @@ Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1lsak
 <span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [Río Negro Ahora](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElSTU1PRmh1dGswaDdYNE1iME9rY1Y0YVExQWlSUVNZZU5tUHNZWWR3eWlDZWhqdW5UN2RYSkVpMDNLc09MS1ZRWHFMcHV2ekJ5SkdTT0xOVVllUmRlN2pZT2pzU0pCNTFIMnFPcXcyMTVTTnlWNlNJSjJITVN2dVZiVFR5enNQZjZBTU1UUG5XV2FGQ04zRndxc01ralJUVXk4?oc=5)
-
----
-
-### [La UCAM y la UMH participan en el primer programa de Guinea Ecuatorial para el cribado de la anemia falciforme](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFE5b0RQb0NWUFZGUGhhQjRiNFJsMG1Qa0tuSWlVVmU5M0VRcVFrRlNVNDd6QVJNb2JpR2pJVlh6cDNZOGpDbmZYNjZNbzh2RkszOTNGVnpkNk80aHBadkpET1BGZEEtSWF2TEtreXFCaTB3b2NPT0FJcEZrVEQtcTVKVVB2bWxLUElvdTF0bXRkLUVGTU1oVnJmN2JTaFJDS1BnNmVxU1ZpNkpDRzRCcUdBLWdpX1JUUnBjVmthQlVsTkhobjJwcVlfTmVyYVE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anemia falciforme</span>
-
-<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
-
-Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFE5b0RQb0NWUFZGUGhhQjRiNFJsMG1Qa0tuSWlVVmU5M0VRcVFrRlNVNDd6QVJNb2JpR2pJVlh6cDNZOGpDbmZYNjZNbzh2RkszOTNGVnpkNk80aHBadkpET1BGZEEtSWF2TEtreXFCaTB3b2NPT0FJcEZrVEQtcTVKVVB2bWxLUElvdTF0bXRkLUVGTU1oVnJmN2JTaFJDS1BnNmVxU1ZpNkpDRzRCcUdBLWdpX1JUUnBjVmthQlVsTkhobjJwcVlfTmVyYVE?oc=5)
-
----
-
-### [La UCAM impulsa con hospital Santa Lucía y otras universidades un cribado neonatal contra la anemia falciforme en Bata - Europa Press](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV3lycWRLaHV6eFFJU2NMQUdfV3Jkb25tb1dKb3RWbGREbWk4OFF5NmFYN2dnaEhydzlEa2RieGtYM3NXYXpvVktXa2NPXy1PQXJDQ0pmeUVvMGJjc1k2S0F0N1dRY0RYeWhvVFZSbWphRWhRT0lRYkdQVjVuLXRRbzduS2dpQk1GY1JxdmtibVc3SEE4ZUh5MXl4TWcwV3I5R1NjNkdURm1LNGJSMGt1OFdHckJaY1ZXczJvNGxmeURDR0NzWXZiVWVRUTlMVndyRndWNmFKelQxaFdiNjhIdkJtdGtyOGdHd2xyTzA0WklzaEZH?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anemia falciforme</span>
-
-<span class="news-basis">Relación: “anemia falciforme” → indicación predicha «sickle cell disease and related diseases» (L5)</span>
-
-Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV3lycWRLaHV6eFFJU2NMQUdfV3Jkb25tb1dKb3RWbGREbWk4OFF5NmFYN2dnaEhydzlEa2RieGtYM3NXYXpvVktXa2NPXy1PQXJDQ0pmeUVvMGJjc1k2S0F0N1dRY0RYeWhvVFZSbWphRWhRT0lRYkdQVjVuLXRRbzduS2dpQk1GY1JxdmtibVc3SEE4ZUh5MXl4TWcwV3I5R1NjNkdURm1LNGJSMGt1OFdHckJaY1ZXczJvNGxmeURDR0NzWXZiVWVRUTlMVndyRndWNmFKelQxaFdiNjhIdkJtdGtyOGdHd2xyTzA0WklzaEZH?oc=5)
 
 ---
 
