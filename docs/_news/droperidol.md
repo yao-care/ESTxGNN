@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Droperidol. 10 indicaciones predichas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Droperidol
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Droperidol con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+---
 
 ### [Ordenan no adquirir ni consumir lotes falsificados de popular remedio para el dolor de cabeza: los inmovilizan de todos los mercados y puntos de venta - El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMihwJBVV95cUxNbkc
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Periódico](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSW1lcVQtbkZVVVJSbDNuNFZsRTdfREFZdGxLaWlHU3Y5Tzd1ZzV5dDVJNjQtRlRxa0tWOF8tWUNHWWwzbWNOblp5a3JMZEdTM180NlBvMUhIOGxwbFlOZmlwNmRBMWtiY3lGSkVZOW03Qk1ZWG5ZX09VckVTLXhGbm9XbnBqTWtMYWxNeWJROW1ZNXp4bE5FMg?oc=5)
-
----
-
-### [Dean Huijsen, un nuevo dolor de cabeza para José Mourinho en Real Madrid - FOX Deportes](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWTJVajBRaXI0WEtfMWRzTGkwOHRHcnNKa0ZYWE9LWm05c0dJZTZMLVI1MDctZXl0MGhXMmJPNmt4eDVQamlWY3I1a0lEc3QzeWthTVFjRHJaSEQxc19MdG9tU2N2bWs0RkF4UDJmWmNkS3JpMXhjRG1vNkdfcE9CV1BKR1pSNzdTNDZla2xuUkZuaFdtYWU1cWtacTRSMGFyMS1TZ0E1dy1PUGcxRklTSl8wZTNsN3Vm?oc=5)
-
-2026-12-17 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [FOX Deportes](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWTJVajBRaXI0WEtfMWRzTGkwOHRHcnNKa0ZYWE9LWm05c0dJZTZMLVI1MDctZXl0MGhXMmJPNmt4eDVQamlWY3I1a0lEc3QzeWthTVFjRHJaSEQxc19MdG9tU2N2bWs0RkF4UDJmWmNkS3JpMXhjRG1vNkdfcE9CV1BKR1pSNzdTNDZla2xuUkZuaFdtYWU1cWtacTRSMGFyMS1TZ0E1dy1PUGcxRklTSl8wZTNsN3Vm?oc=5)
 
 ---
 

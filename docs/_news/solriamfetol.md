@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Solriamfetol. 10 indicaciones predichas."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Solriamfetol
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Solriamfetol con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Los 6 mejores hot pots de Barcelona en 2027 - Un buen día en Barcelona](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Nk52NG1KMXRwRmVWSjZ5QzBaR0ZBV0R3WXpmQjZ1TFBhc3FnekZlZ2NuVmJIa2hPS1pJN2cxWHFNZ2NJSzFJVklreFdKcXNFUjc1NURsQ2xvaW1Wa2FrZlpxRm4xY2xxUU84?oc=5)
+
+2026-12-31 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [Un buen día en Barcelona](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Nk52NG1KMXRwRmVWSjZ5QzBaR0ZBV0R3WXpmQjZ1TFBhc3FnekZlZ2NuVmJIa2hPS1pJN2cxWHFNZ2NJSzFJVklreFdKcXNFUjc1NURsQ2xvaW1Wa2FrZlpxRm4xY2xxUU84?oc=5)
+
+---
 
 ### [Ordenan a colegio privado renovar la matrícula de un estudiante con TDAH - La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Metalocus](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1pZZEt
 <span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
 
 Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMENsZVdiZmZJZWQwUDA4dGs4S0RXMnA3eWJPZ1QzM1JYdGtWcUdKckxTQXdZLWJEUW1PWDcwYmwxV0pSTkNXZXhFSlhiTlk5WmVUNW1DckdLb0JraVVZMjRlNUJlWmdGRXAtOW9OWnJpOE5rTHpncF83WTBLMmo5NVNpMTY4TGF4RmdXZl9zRzBPWlVHOUdvbmZoSzVPRUM4Y29MckVudzI0cUgwZHVkUHJrRVVvczhv0gG-AUFVX3lxTE1zU1JicnZpUUhQbUdRYmd6WEZhZzNod1A2eHJ4S1BiTWQ4RUVrY1o1Wm84NHRSZ05HQ01scTF4WEN5RDFZR2JQM2tqYm5RN1d3ZEs4bTBwS2ZQVDVFaWZhYVRTUUV6U3RVWW83dnNZLUNSRXFDNjR4SEpPd2V3R1I2Mjl3T2lWZGZMMWw2bVVfTDV0XzZIQzRTV2FXQkpGMzlocnNZQjZEMXhpWlhfZzZENFZiRzJ3VmhrLTJnQ3c?oc=5)
-
----
-
-### [Los estudiantes acercan el conocimiento sobre el TDAH a los jóvenes.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVfR3I4NEJyWnlRZ3hUYWVNc3AtSHo4S0I5YVRmVWZTQ1UzaGx2c3kxaldxMm5rcnlQTnEwMXhHMldGRGNHX1ItbVgxU2dTODNYZ0R0bFFMMnRocVVIenlTNzZJU0JwZGVsQ01CWENpTnBoakpId1V2a1o3dkRmaQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «trastorno por déficit de atención con hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVfR3I4NEJyWnlRZ3hUYWVNc3AtSHo4S0I5YVRmVWZTQ1UzaGx2c3kxaldxMm5rcnlQTnEwMXhHMldGRGNHX1ItbVgxU2dTODNYZ0R0bFFMMnRocVVIenlTNzZJU0JwZGVsQ01CWENpTnBoakpId1V2a1o3dkRmaQ?oc=5)
 
 ---
 

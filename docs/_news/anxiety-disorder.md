@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Trastorno de ansiedad (anxiety disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Trastorno de ansiedad (anxiety disorder). 7 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre Trastorno de ansiedad (anxiety disorder). 6 noticias, 5 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Trastorno de ansiedad (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trastorno de ansiedad (anxiety disorder)?">
-<strong>Trastorno de ansiedad (anxiety disorder)</strong> tiene actualmente <strong>7 noticias</strong> y 5 medicamentos relacionados.
+<strong>Trastorno de ansiedad (anxiety disorder)</strong> tiene actualmente <strong>6 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página reúne las últimas noticias de salud sobre «Trastorno de ansiedad
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [La esposa que busca incluso a su marido cuando va al baño… El tajante comentario de Oh Eun-young: “Parece un trastorno de ansiedad por separación” [Infierno del matrimonio] [ByeolbyeolTV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5)
 
@@ -81,14 +81,6 @@ Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3N
 2026-12-07
 
 Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
-
----
-
-### [Cerca del 10% de los chilenos sufre algún trastorno de ansiedad - Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
-
-2026-12-02
-
-Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
 
 ---
 

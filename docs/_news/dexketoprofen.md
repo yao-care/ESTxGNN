@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexketoprofen. 10 indicaciones predichas."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Dexketoprofen
@@ -61,6 +61,16 @@ Fuente: [La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxObElpU2
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [Infobonaerenses](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHFHVVVrZHJUaHk1WlQ3RFZvYzJfMHFIRlhYTldwYlg4aTIwaHdCV1dNQV9Md284VUlKUFdYMmRxbGFQTFlDLUdXVjkyRV96ME1zQW5vZFEyMTFBQWRqRldaNGFWLXlXVWRxWDk0NzhtQkZ6V0QtWm15TjA3SnNNRWo3ZC04VzVJZ3ZnX3cyamNFaTF5X0dnVFF2TDdnMkkzdm1rdXdjUXFtcTBpakJJWmh6aXRCNFBWSC14b2lNOUE?oc=5)
+
+---
+
+### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
 
 ---
 
@@ -191,6 +201,16 @@ Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQ
 <span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
 
 Fuente: [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+
+---
+
+### [Migraña: náuseas, irritabilidad y “niebla mental” también pueden ser parte de los episodios - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDdTVUVSbllJWjFMYjdSMUJfVWpGemZYTk1jQ0t5cUx1UmQ4c1pVelEyalNBX1BhUzhiRHdNTnFlQU5fYzROMWxOcVdtdkZEa1gwd1c3aEtrUTdUTnViYUdnSDJSSnhfV3ZYMU13RzA4SDY1M2tqbjFQYkNsb2lBenE5Zjd2RDlkbzU4WUFWS0ltN2l5b2dZSXRxbDdXYjJzRW9leFFMc3cyUUhfbkxwVkxqLUlDR24xSGJSbk5Xb0daT2ZlTy1SNDQzbUlXLV9NYnYwb3hlT0V6VW5OdFlkddIB5gFBVV95cUxOT3pVYWFtUG1oMkQzdkk2SFowTVV6SjVxVlJsdXZoaFNFc1J0T1J0VEduVzQwZ0lZbVhYUl9aVFNCS29TNE5JOW1YU1BUZkRLS2FxRHJKZ0JiaWd2Y205TERjbG8ydnZfbkZiT1hBa3hDOEhaemFzUF8xRFZOR3NIcEc5UFRWTTBQUDZzYkFOT19uelhtaGtMNEhKdHJLdWFSOHAyQmVpdFNzbUpwc2N2Um9Pa2Z5RFhSZExJUm1EWVYzcllfV3JuZjB3WnV2aFN2VFBucmhPbEF0V01GRHNxX3hwc1hLdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «Migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDdTVUVSbllJWjFMYjdSMUJfVWpGemZYTk1jQ0t5cUx1UmQ4c1pVelEyalNBX1BhUzhiRHdNTnFlQU5fYzROMWxOcVdtdkZEa1gwd1c3aEtrUTdUTnViYUdnSDJSSnhfV3ZYMU13RzA4SDY1M2tqbjFQYkNsb2lBenE5Zjd2RDlkbzU4WUFWS0ltN2l5b2dZSXRxbDdXYjJzRW9leFFMc3cyUUhfbkxwVkxqLUlDR24xSGJSbk5Xb0daT2ZlTy1SNDQzbUlXLV9NYnYwb3hlT0V6VW5OdFlkddIB5gFBVV95cUxOT3pVYWFtUG1oMkQzdkk2SFowTVV6SjVxVlJsdXZoaFNFc1J0T1J0VEduVzQwZ0lZbVhYUl9aVFNCS29TNE5JOW1YU1BUZkRLS2FxRHJKZ0JiaWd2Y205TERjbG8ydnZfbkZiT1hBa3hDOEhaemFzUF8xRFZOR3NIcEc5UFRWTTBQUDZzYkFOT19uelhtaGtMNEhKdHJLdWFSOHAyQmVpdFNzbUpwc2N2Um9Pa2Z5RFhSZExJUm1EWVYzcllfV3JuZjB3WnV2aFN2VFBucmhPbEF0V01GRHNxX3hwc1hLdw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVo
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [Medios AZ](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWV9hUndlekFwQkVieHJZM19YXy0zZ25hMEZYMHNLVHhab2R1MVdHZmExQ2w0c0tvWTJhTXZ4dmR4VDViUl9uQzBSLVdJOWtaSWstZV8wcTBFQktNSkpfOUxFemNGYzNPOGVRSUFyZ01sT05NNi1qQmNPaXVpSHB2RVRURnJBcDd2ZENyUG1yemRzWXREMUEwamhCdw?oc=5)
-
----
-
-### [Los enfermos de fibromialgia denuncian que ocultan su enfermedad por miedo a no encontrar trabajo o ser despedidos - Cadena SER](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5)
-
-2026-12-18 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5)
-
----
-
-### [UniRadio Jaén inaugura su nuevo proyecto ‘Simplemente Solidario’, dando voz y visibilidad a AFIXA y a las personas afectadas por fibromialgia | Diario Digital de la UJA | Compromiso con la sociedad - Universidad de Jaén](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGVQNEtaTHZCV25MM0Iyc3huMFFBQ2pTRFh6djJqQ1Z6aXZMcUFQM3lFSkRjQ2hrQkE5dFJJTEJCeWNFcEhTZTlPWnRBVXBJOWFlOWNSS3FtLW1jV1c3VGllV1A0UDRZaV9VWHVkNjZ4R00xRU51UHNsZ0czUmRwc1RBZ012N3hQYTFjS2h3ajFNMzh2LVVSWGFaNGZFd3h1TmZJQ3BtS3hScTQ2bFVaT2ZDaVF4bGRzWml1cFFTazZUTVdiYkxZ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [Universidad de Jaén](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGVQNEtaTHZCV25MM0Iyc3huMFFBQ2pTRFh6djJqQ1Z6aXZMcUFQM3lFSkRjQ2hrQkE5dFJJTEJCeWNFcEhTZTlPWnRBVXBJOWFlOWNSS3FtLW1jV1c3VGllV1A0UDRZaV9VWHVkNjZ4R00xRU51UHNsZ0czUmRwc1RBZ012N3hQYTFjS2h3ajFNMzh2LVVSWGFaNGZFd3h1TmZJQ3BtS3hScTQ2bFVaT2ZDaVF4bGRzWml1cFFTazZUTVdiYkxZ?oc=5)
 
 ---
 

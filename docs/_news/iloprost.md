@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Iloprost. 4 indicaciones predichas."
 permalink: /news/iloprost/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Iloprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Iloprost?">
-<strong>Iloprost</strong> tiene actualmente <strong>40 noticias</strong> y 4 indicaciones predichas.
+<strong>Iloprost</strong> tiene actualmente <strong>37 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina las indicaciones predichas por IA para Iloprost con las úl
 <p><a href="{{ '/drugs/iloprost/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (40)
+## Noticias relacionadas (37)
 
 ### [Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5)
 
@@ -405,36 +405,6 @@ Fuente: [Diario Extra](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGJH
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYtIB-AFBVV95cUxObVFzcmMzZnhUVjVpWl8ySDJUVFVGTW1mYWowMWI3ektXLVZ1T18xQlpKNVEzVkJTalFfZ1k4RzhTWDV6Y2N4WXRESzM3RDlxVmhXdXdhRDdSX3JUUjNvYWNGc0g3bzZtcVdVcndBYmd3M3VmWE1Ea1dzUncxYU1OSTBLVGxQUmQ2TnZzSElKQ0VuSHBwWXJMSjhUOS0wUkNULTJNRGZsWHc4cWNpQjNzWnExRmJ4Z3B1UG9RejlnczgwNVd3TUs4VlVGRmR4Qnl4YWRFb2ZWSmc1amtvOWNIc2xfRTNEWlhLQjl4SGpJY3dGUEpuUXhLYg?oc=5)
-
----
-
-### [Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Sotatercept</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original; “hipertensión arterial pulmonar” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
-
----
-
-### [Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original; “hipertensión arterial pulmonar” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
-
----
-
-### [Hipertensión resistente: qué cuarto fármaco baja más la presión arterial según un metaanálisis en red](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
 
 ---
 

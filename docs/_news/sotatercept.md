@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sotatercept. 10 indicaciones predichas."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Sotatercept
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Sotatercept con las 
 </div>
 
 ## Noticias relacionadas (10)
+
+### [Identifican una molécula con potencial para prevenir la pérdida de visión en la retinopatía diabética](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVhuUWtJNEFwV0l4ZFdUTXBMUExoVjJMQ2xTOFhFNS1TWHRLZVZKeGhuRUNlMzVRbThOXzhTN3lYdnBHRGJ6NkJiNEJKLXI5SU1jRU5Lb3daZ2JhSG5VdWNxR3NtSzhQaUNCZS1RSjFBbXNkMmZNT3ZNaEJteWR6VUMtZElScExmR0pBcUZsU3E0UHhsY2dFeHpSUGpMRGlrR0g0bmN4X3FLeXV1bzhmYWF3cVJIZWxacmtzZVJLeUZYc2YwOFJBUVpTR3BSbG4zWFBudnE3Z0FBSlJhQUdaazA4LXRmd9IBgAJBVV95cUxNUWNxN1RiWmZiRFU3WERYVGtIYk94OHFlYXJKc3p0b1U4ZE5iT2w5RkJyNkNGSXItbHJhUThzbFhxbTI2aGxJQ3BtcUo4Q0haQ0d3TGtocGNxaXJaSnJCYjVvODFLTXFWdzd1THNBMTRNX0QwdXRJMG83MmNFc21VU0ktZDhzVkF0MHV2Q1UzQmlRbGtTOUlPeHhfLUQwUlAwY2s5YjgzakJOcWppT0p0UEVkMEFBbUZlZWZhYmRBQmhMdG9vTTQtZ25FT2lRMWhwMHhaRWtLNFZVaGpINndyVjNXVE9CU25kbUFqUlVzTTdMdXdyUzZzazB5TFdDV21q?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Retinopatía diabética</span>
+
+<span class="news-basis">Relación: “Retinopatía diabética” → indicación predicha «Retinopatía diabética (diabetic retinopathy)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVhuUWtJNEFwV0l4ZFdUTXBMUExoVjJMQ2xTOFhFNS1TWHRLZVZKeGhuRUNlMzVRbThOXzhTN3lYdnBHRGJ6NkJiNEJKLXI5SU1jRU5Lb3daZ2JhSG5VdWNxR3NtSzhQaUNCZS1RSjFBbXNkMmZNT3ZNaEJteWR6VUMtZElScExmR0pBcUZsU3E0UHhsY2dFeHpSUGpMRGlrR0g0bmN4X3FLeXV1bzhmYWF3cVJIZWxacmtzZVJLeUZYc2YwOFJBUVpTR3BSbG4zWFBudnE3Z0FBSlJhQUdaazA4LXRmd9IBgAJBVV95cUxNUWNxN1RiWmZiRFU3WERYVGtIYk94OHFlYXJKc3p0b1U4ZE5iT2w5RkJyNkNGSXItbHJhUThzbFhxbTI2aGxJQ3BtcUo4Q0haQ0d3TGtocGNxaXJaSnJCYjVvODFLTXFWdzd1THNBMTRNX0QwdXRJMG83MmNFc21VU0ktZDhzVkF0MHV2Q1UzQmlRbGtTOUlPeHhfLUQwUlAwY2s5YjgzakJOcWppT0p0UEVkMEFBbUZlZWZhYmRBQmhMdG9vTTQtZ25FT2lRMWhwMHhaRWtLNFZVaGpINndyVjNXVE9CU25kbUFqUlVzTTdMdXdyUzZzazB5TFdDV21q?oc=5)
+
+---
 
 ### [Algunas pacientes con cáncer de mama HER2 positivo podrían evitar la cirugía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME55bW5rY1dWcHNXQVBBTzNpc0txeWVPVXYxd1FaaWNfYzBUTGJWYVhwLTIyZHM4aENOeFMtS2J1WXRiaGk3VjlkNWNRdW1nSFJaNGFpWEp6SE9xdElRSUJtRjA2RXRkZDY5ZjJGQVJOaE5OOGNIRUdHYU5HN0Z2TXNTeGg5bGkwNUluQUwyQURDTlZjVE5QRW14cXpaQV9YX1JmWjJ4Rl96ZGtGQWgzdjJ4UXVETEFv0gGsAUFVX3lxTE1qdHkwTzkzUE9nNUVIalBxN3Nnc1dJYmFIVnBRRzVQMU5SVDJjbU44UzhfMU1mZl92N0dXZG82ZHNOQlJTNTg1S2JVUWh3dkQ0NTFLNlNybl9wV3cxSGludFVmWEs4YXhUZUpXMlRCX3RqTkxpUzZkdVBTZ2ROUVJRc0hMUzNMNE1yajF1MzZjY1NHaGVoLXNoYW55UDhIZlFSWjI1a0VIWncwWlA?oc=5)
 
@@ -131,16 +141,6 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMV
 <span class="news-basis">Relación: “Retinopatía diabética” → indicación predicha «Retinopatía diabética (diabetic retinopathy)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWEdmV0dMVUdSWE1XTGVfV2xnTkF3UVFpeGFWazBtQVoxa3JQdEw5SDdMdGVoaTFySi1GdzFreFFQLU9yNmtwYnRtNUFpT09pbW5QX1BHeVJMem9GcDZSQUswMF9HcDVOVUFhNS1VVjJhcTZWTU5QcGVvY0I0bGdueGtfcGtBOTM2T2F6cUxCUTY?oc=5)
-
----
-
-### [Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Sotatercept</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “sotatercept” → la noticia menciona este medicamento</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
 
 ---
 

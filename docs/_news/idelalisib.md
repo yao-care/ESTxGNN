@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Idelalisib. 6 indicaciones predichas."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Idelalisib
@@ -39,6 +39,26 @@ Esta página combina las indicaciones predichas por IA para Idelalisib con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Cáncer de páncreas, vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5)
+
+---
+
+### [Destacan importancia de garantizar la calidad y seguridad de los medicamentos contra el cáncer - Radio Nacional](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT2diblVmY0pWQWMtbEJfZjk2RUt6enkwbkpOcDhNTlloU0ZZdU92S2prbDlxZ25LQk9NVEh5ZFlRQVg1LVRWME5HajJyY0o4S2JfYkhROElzWGI0YzE2MFhwX25sdlM2N0lTeDV5N0JVbWZ2UUlFcTdHT1o3NjJhOWEyWlFNVkxISjVOTDBBTzBlNEZVeEdHN0QxTy1oQ3VnNEIyMnA2WU83eVBKX1pmZFd6d1lUTU45X0lFWFk2amRvRTBUT3ZwMEhPVHRVSmJjdTUxc0o2WnI4d2dUYUZGWg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
+
+Fuente: [Radio Nacional](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT2diblVmY0pWQWMtbEJfZjk2RUt6enkwbkpOcDhNTlloU0ZZdU92S2prbDlxZ25LQk9NVEh5ZFlRQVg1LVRWME5HajJyY0o4S2JfYkhROElzWGI0YzE2MFhwX25sdlM2N0lTeDV5N0JVbWZ2UUlFcTdHT1o3NjJhOWEyWlFNVkxISjVOTDBBTzBlNEZVeEdHN0QxTy1oQ3VnNEIyMnA2WU83eVBKX1pmZFd6d1lUTU45X0lFWFk2amRvRTBUT3ZwMEhPVHRVSmJjdTUxc0o2WnI4d2dUYUZGWg?oc=5)
+
+---
 
 ### [Hitos de salud de 2026: cáncer de páncreas, melanoma y test sanguíneo - Panorama Ecuador](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVQ2LWRVVGNLbnhkM0lKYWJiTmdxaUthOUdRQWdrVHZVNGFDRWJxMW80UkJ4ekZBUHVDTE9ueDRlaXlTMWVSVnNCenZTaDNNazl2MGZYTWdFWHM2Ti1ONHB4ellETjJtNFNTLW9LYzBRUUZsR1B2ZzBveXU3VEx2V01mdUtUNzV0d254S1JGQ2taZ3dUTHhnNldXTld3REVwS2NDRFJCN2RqdzJQc184?oc=5)
 
@@ -517,26 +537,6 @@ Fuente: [ELHERALDO.CO](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM25t
 <span class="news-basis">Relación: “oncología” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
 
 Fuente: [Zona Cero](https://news.google.com/rss/articles/CBMiugFBVV95cUxNME9QVGU5NGptZy01UkNpeVJmSGJHY3hiYTRUemRPbFN2dlNHY0UwUkpTcE1xWm9OOFdzWFVlZmhMUlFNOVJVQVhaNUl2cU5MbmZVR1AweHNDcjRMOUZELW5OR0FvNzVETmZ4X1YzZFNuSXJ1ZFpYdUtwOUFnenlKMU5TRTJXZjdQbTFGZVFJZ0pFdnZCdWZlbnl5a3gwa2hOZzJvVk90cGFfbDItTnBVTXM4ZGx0T2c5Vmc?oc=5)
-
----
-
-### [Aragón impulsa el programa de Cribado Poblacional de Cáncer de Cérvix - El Diario de Huesca](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkVvT0didGhwa0JSODNoZXdrYVFHQzlFUVZRVkJPQm1yRHNNeV9ja1E4cndXNExULV9vVXBJaGxoNGN2bzl2YnRJTV9RQ3FWM3F3c2s5eVM5UDhVc2JrbEN2T05ZNjJBdC1SU1NyclNBMmdZNXpxSEwwNVJ6bDBZMnhhMHJWMVluWExsOVNxbFdsYmFrb2tLTVd6Z0E5RlR4V0pSLUlveG16bXBldWdlVEVCYlFUXzlJ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
-
-Fuente: [El Diario de Huesca](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkVvT0didGhwa0JSODNoZXdrYVFHQzlFUVZRVkJPQm1yRHNNeV9ja1E4cndXNExULV9vVXBJaGxoNGN2bzl2YnRJTV9RQ3FWM3F3c2s5eVM5UDhVc2JrbEN2T05ZNjJBdC1SU1NyclNBMmdZNXpxSEwwNVJ6bDBZMnhhMHJWMVluWExsOVNxbFdsYmFrb2tLTVd6Z0E5RlR4V0pSLUlveG16bXBldWdlVEVCYlFUXzlJ?oc=5)
-
----
-
-### [Contará Guadalupe con el primer Centro Regional de Oncología del país - La Jornada Zacatecas](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0dHWUdYOHFRUkR4aFZ6c0w4akZSZDgteFBJcHliMzNPeVhEVkFRTzVZbGhSaWVrUVl3WGNEMzZ4NEM4aTlqM1BJX3M0YXItY3l3cjVtNWFFb0lFU1N2SzBCZzdMTTBxNnVjZVY2NzdJS2RYcFBtMFpTanExWUxZNnlSQ214ajJiakxybWVVakdmZVhxM09ROEkxLWw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L2)</span>
-
-Fuente: [La Jornada Zacatecas](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0dHWUdYOHFRUkR4aFZ6c0w4akZSZDgteFBJcHliMzNPeVhEVkFRTzVZbGhSaWVrUVl3WGNEMzZ4NEM4aTlqM1BJX3M0YXItY3l3cjVtNWFFb0lFU1N2SzBCZzdMTTBxNnVjZVY2NzdJS2RYcFBtMFpTanExWUxZNnlSQ214ajJiakxybWVVakdmZVhxM09ROEkxLWw?oc=5) · [Express Zacatecas](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVRET1VQZ01aZjBic1FEYTlacllCV0hYNUpvRWUwU1FlV2V1T3c1dkUzdGc5YUVmVTlXVmloUElGNUNzSlRsYWRUX3NFZ051aV9VM1h4Z1lBVVJUSDRWemxwSDdpZzJoWmM0YWZScDNwZ0pMUy11V1lGekxxVEtubkw3eVdqTmVrN0VDYXRQWlRNQ0NHRGQ3eDBjZzd0bjFHWHVrUkx5a3NKVEh5eGtHb0xXaU4?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vareniclina. 10 indicaciones predichas."
 permalink: /news/vareniclina/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Vareniclina
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Vareniclina con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+---
 
 ### [Ordenan no adquirir ni consumir lotes falsificados de popular remedio para el dolor de cabeza: los inmovilizan de todos los mercados y puntos de venta - El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
 
@@ -151,6 +161,16 @@ Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQ
 <span class="news-basis">Relación: “Migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+
+---
+
+### [Migraña: náuseas, irritabilidad y “niebla mental” también pueden ser parte de los episodios - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDdTVUVSbllJWjFMYjdSMUJfVWpGemZYTk1jQ0t5cUx1UmQ4c1pVelEyalNBX1BhUzhiRHdNTnFlQU5fYzROMWxOcVdtdkZEa1gwd1c3aEtrUTdUTnViYUdnSDJSSnhfV3ZYMU13RzA4SDY1M2tqbjFQYkNsb2lBenE5Zjd2RDlkbzU4WUFWS0ltN2l5b2dZSXRxbDdXYjJzRW9leFFMc3cyUUhfbkxwVkxqLUlDR24xSGJSbk5Xb0daT2ZlTy1SNDQzbUlXLV9NYnYwb3hlT0V6VW5OdFlkddIB5gFBVV95cUxOT3pVYWFtUG1oMkQzdkk2SFowTVV6SjVxVlJsdXZoaFNFc1J0T1J0VEduVzQwZ0lZbVhYUl9aVFNCS29TNE5JOW1YU1BUZkRLS2FxRHJKZ0JiaWd2Y205TERjbG8ydnZfbkZiT1hBa3hDOEhaemFzUF8xRFZOR3NIcEc5UFRWTTBQUDZzYkFOT19uelhtaGtMNEhKdHJLdWFSOHAyQmVpdFNzbUpwc2N2Um9Pa2Z5RFhSZExJUm1EWVYzcllfV3JuZjB3WnV2aFN2VFBucmhPbEF0V01GRHNxX3hwc1hLdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Migraña</span>
+
+<span class="news-basis">Relación: “Migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDdTVUVSbllJWjFMYjdSMUJfVWpGemZYTk1jQ0t5cUx1UmQ4c1pVelEyalNBX1BhUzhiRHdNTnFlQU5fYzROMWxOcVdtdkZEa1gwd1c3aEtrUTdUTnViYUdnSDJSSnhfV3ZYMU13RzA4SDY1M2tqbjFQYkNsb2lBenE5Zjd2RDlkbzU4WUFWS0ltN2l5b2dZSXRxbDdXYjJzRW9leFFMc3cyUUhfbkxwVkxqLUlDR24xSGJSbk5Xb0daT2ZlTy1SNDQzbUlXLV9NYnYwb3hlT0V6VW5OdFlkddIB5gFBVV95cUxOT3pVYWFtUG1oMkQzdkk2SFowTVV6SjVxVlJsdXZoaFNFc1J0T1J0VEduVzQwZ0lZbVhYUl9aVFNCS29TNE5JOW1YU1BUZkRLS2FxRHJKZ0JiaWd2Y205TERjbG8ydnZfbkZiT1hBa3hDOEhaemFzUF8xRFZOR3NIcEc5UFRWTTBQUDZzYkFOT19uelhtaGtMNEhKdHJLdWFSOHAyQmVpdFNzbUpwc2N2Um9Pa2Z5RFhSZExJUm1EWVYzcllfV3JuZjB3WnV2aFN2VFBucmhPbEF0V01GRHNxX3hwc1hLdw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [Diario La Capital de Mar del Plata](https://news.google.com/rss/article
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
 
 Fuente: [Betsuites](https://news.google.com/rss/articles/CBMifEFVX3lxTE1hT0g1R0IyYUVNNDdFTWZvQjMyYlpCOEI0bElXRC1aam9aa2luc2VlcFdjOFR0a0hQb2g2UHdma1VJaG54ZUtJVnhNclQ1a1J2c0traGF3azhfVHRSTm1MWFNTTHRZYjZ2N3dBa0tKT2xXRi1xcVJKalI3eEo?oc=5)
-
----
-
-### [«No hay manera de ponerse de acuerdo en tener dolor de cabeza a 3 kilómetros a la redonda» - Argentar Noticias](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWxmXzl1VlBIX0R5V0U1ZzhNS25EZDFwU2NDUm9aaXczVmk1LTFVNFFsMGVWT2hkQklGdHRJSC1Zc3NmOTlsWGktYVFySUJWc3ZROExWdmFFbzh3MHBRcXptZGhjZDdxaFJzMnFlelJlRGxwbEZxazY1dWFBUkdmbWx0T0pWOW1pNjY5YTY5NF9fWFFLYVIycW5yUDN2bWRJSXNOZi1TclEyLTN1ZVVGNkFsMkVQQ08zU3N5THFR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
-
-Fuente: [Argentar Noticias](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWxmXzl1VlBIX0R5V0U1ZzhNS25EZDFwU2NDUm9aaXczVmk1LTFVNFFsMGVWT2hkQklGdHRJSC1Zc3NmOTlsWGktYVFySUJWc3ZROExWdmFFbzh3MHBRcXptZGhjZDdxaFJzMnFlelJlRGxwbEZxazY1dWFBUkdmbWx0T0pWOW1pNjY5YTY5NF9fWFFLYVIycW5yUDN2bWRJSXNOZi1TclEyLTN1ZVVGNkFsMkVQQ08zU3N5THFR?oc=5)
-
----
-
-### [EDITORIAL. Tránsito: llega el verano y las motocicletas son un dolor de cabeza - Diario de Las Varillas](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXVhcmxob0FxUDVKc0pZTFgxUFZNcURJbWtZdUxwX243WDNwOXdkRXBaQXdwZ2pRcVRhb3BZNE5NdFd6enY5MVBKdU1YX3U4ZlFfbF90Wks3QUV0cEg1U1RFczBBQ2VPZ0RRNTI5YUUzTzRxY0RqN054Y2FOX3J4YnZ2VG5nWm9ncTRUb2haM0xWVmdSRVBDcE9ZTk1leG9XeE5qTG5DYzk3c29OSGFmODJR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
-
-Fuente: [Diario de Las Varillas](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXVhcmxob0FxUDVKc0pZTFgxUFZNcURJbWtZdUxwX243WDNwOXdkRXBaQXdwZ2pRcVRhb3BZNE5NdFd6enY5MVBKdU1YX3U4ZlFfbF90Wks3QUV0cEg1U1RFczBBQ2VPZ0RRNTI5YUUzTzRxY0RqN054Y2FOX3J4YnZ2VG5nWm9ncTRUb2haM0xWVmdSRVBDcE9ZTk1leG9XeE5qTG5DYzk3c29OSGFmODJR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ledipasvir. 10 indicaciones predichas."
 permalink: /news/ledipasvir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Ledipasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ledipasvir?">
-<strong>Ledipasvir</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
+<strong>Ledipasvir</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Ledipasvir con las �
 <p><a href="{{ '/drugs/ledipasvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [Cáncer de páncreas, vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L2)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5)
+
+---
 
 ### [Tratamiento del cáncer de páncreas y hepatitis B y vacunas personalizadas contra el melanoma, hitos de salud de 2026 - El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNalpZVVFiUVVvNU95U3poU0paNnN2MXhmQ3ZmZ2NaeUpBUUNLZXNzRUZjRXJFOFNDN3RtU2ZmakdVaC1icTlIdktDa3hreWpHWGtVT1NSTUx3cVU2RDEzVUFJYnlYVWdiOTB0aEx6NkhCc2JfRk94ckRuYVI3Q1NMOU9JOGxjQ21IVFp2ZW9LYnRCelZfN1VXZmt3YjBuRDZOZUlIVzBSQnNRVlFWS3U4eVRBX2ZXMUMzWVlMY2lUVVc2WTBYdGVXQ2ZaaVFvdWROT1lPNS1uOHZaT25COWZLVWJOQk9meW5CNzl0YnlWU0ttT1p30gGLAkFVX3lxTE4xSHFDYjgtSXFlVzJaLWJDX2dvR3JORGw1YjE5VkpSNEVYZ1NVNWowQkFnb09SVENKeFBia3o5VnNYZFVhOUU5NnM5eGY3WTBXalBwZzkzLU4zYUo0cDBvRkF5eHhiaVRZN3RMako4Tk9LOUg3eGtraDFtM2lVQUh2aUNZcnhMT1dwVzlwblNfclJleDJQVFBjQVI0Snp2Rk94VFA1QlRmeGlxc3Q1REhQeU1BUVhzNEFPQm5aRWtpYk10V3ZfNFJKT1VVZUJyUTFkVDZETmVyRjFyMGhCSW03MUFMY3ZhY0gxQW5lWnUtWm1EZGV3cUh4NnRFSXZreHZxYXBUanF2NklLRQ?oc=5)
 

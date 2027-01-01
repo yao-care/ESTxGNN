@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vinorelbine. 8 indicaciones predichas."
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Vinorelbine
@@ -41,6 +41,26 @@ Esta página combina las indicaciones predichas por IA para Vinorelbine con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Cáncer de páncreas, vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5)
+
+---
+
+### [Destacan importancia de garantizar la calidad y seguridad de los medicamentos contra el cáncer - Radio Nacional](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT2diblVmY0pWQWMtbEJfZjk2RUt6enkwbkpOcDhNTlloU0ZZdU92S2prbDlxZ25LQk9NVEh5ZFlRQVg1LVRWME5HajJyY0o4S2JfYkhROElzWGI0YzE2MFhwX25sdlM2N0lTeDV5N0JVbWZ2UUlFcTdHT1o3NjJhOWEyWlFNVkxISjVOTDBBTzBlNEZVeEdHN0QxTy1oQ3VnNEIyMnA2WU83eVBKX1pmZFd6d1lUTU45X0lFWFk2amRvRTBUT3ZwMEhPVHRVSmJjdTUxc0o2WnI4d2dUYUZGWg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Radio Nacional](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT2diblVmY0pWQWMtbEJfZjk2RUt6enkwbkpOcDhNTlloU0ZZdU92S2prbDlxZ25LQk9NVEh5ZFlRQVg1LVRWME5HajJyY0o4S2JfYkhROElzWGI0YzE2MFhwX25sdlM2N0lTeDV5N0JVbWZ2UUlFcTdHT1o3NjJhOWEyWlFNVkxISjVOTDBBTzBlNEZVeEdHN0QxTy1oQ3VnNEIyMnA2WU83eVBKX1pmZFd6d1lUTU45X0lFWFk2amRvRTBUT3ZwMEhPVHRVSmJjdTUxc0o2WnI4d2dUYUZGWg?oc=5)
+
+---
 
 ### [Hitos de salud de 2026: cáncer de páncreas, melanoma y test sanguíneo - Panorama Ecuador](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVQ2LWRVVGNLbnhkM0lKYWJiTmdxaUthOUdRQWdrVHZVNGFDRWJxMW80UkJ4ekZBUHVDTE9ueDRlaXlTMWVSVnNCenZTaDNNazl2MGZYTWdFWHM2Ti1ONHB4ellETjJtNFNTLW9LYzBRUUZsR1B2ZzBveXU3VEx2V01mdUtUNzV0d254S1JGQ2taZ3dUTHhnNldXTld3REVwS2NDRFJCN2RqdzJQc184?oc=5)
 
@@ -519,26 +539,6 @@ Fuente: [Zacatecas Hoy Noticias](https://news.google.com/rss/articles/CBMi3wFBVV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [ELHERALDO.CO](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM25tUnN4bnNWMkYzN3lMaXczcGVfczFZMTQ2VDZzeV8xVU1kZ25BQ1BPZFFsd2VkQS1ZbVN1aVN4N2laZC1kLWUyZ3owTEdWd3daMUR1Zm9FVUVJMkgzdmREeUpCMThSOTNoYk5MNmRXanIwb0ROMlA3ekFuOThaUkZlaHFzVnhVeGlmODJ4WG5rNVl3Vk1Md3I0eG5nN1F0blVFWXhQV0F0bDB5NkNmMWNkVlpiMlc5b29KMEg4Njh0X1NtcWR3anhyajhVdHVrX01vS1h5ckh6b2R5cGJuWENYWGPSAf8BQVVfeXFMTmhGUHVzMzdGaWYzN2xQVUxzX1ZibjRXNFlDNThKeHZtMmM5MnN5SXJraGZMR3lEQjB1Tkx2THBZMjhsbXVqbGpLQVFmdDBodWM2Z2RSdU9iaHNoTkwwVElnbVp6T2htUHRWcE5oR2FmcVRzOVZvOWU5ZXlZc1NEWkc3WDEyS1lzcC1FT3J3TzVfR2hCckZtNjRkVWc3U1JfT0NnUHByYXJwekdudGpwbUVwelpMck5SSFhwOWhTaXhSUnpidGI4Q2tYMG5kcHlRdjcxU0xBVHVGc2ZWVlJoVllPdW9aVHA3eHBqVVhyZWVJX3NydmFyMHdaT01XcmVF?oc=5)
-
----
-
-### [La San Silvestre de Cangas de Onís reúne a casi 400 corredores en memoria de Andrea Alonso, la canguesa fallecida por un sarcoma de Ewing - La Nueva España](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2I2Y3VTb2tzY213V2d6czRia3BBRWhTMDlFQlpWY3NQTm04UzlkSXJkclFFWE5lOWtzdWw5eWs1Z1dzbzlCY2JYSjRnbl9LR2VCVlM2ZkRRN29taHZfNnJzbUYxSERYemJTTmtDbms1bmVJVFVOc09oYnc5ZFU4SzJNUWZVRUlBamF2U9IBkgFBVV95cUxPNmxLMXViOUNRWlN2QmpYMm52bXMxdk90cW5nODF2anBJM0t4Z0hYeEo1czVpa3QwdU5ReWg2NE1DOFFrdXFTTDJYODctanV1REh2UWw1eUpEOWZtRDU1MU5rbEN1d1FFLUNFc2oyc2ZDQ1F3M0RhRmVhbTU1MjdWQzBSVUZMeTEySE5xNWlWVWdYdw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">sarcoma de Ewing</span>
-
-<span class="news-basis">Relación: “sarcoma de Ewing” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [La Nueva España](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2I2Y3VTb2tzY213V2d6czRia3BBRWhTMDlFQlpWY3NQTm04UzlkSXJkclFFWE5lOWtzdWw5eWs1Z1dzbzlCY2JYSjRnbl9LR2VCVlM2ZkRRN29taHZfNnJzbUYxSERYemJTTmtDbms1bmVJVFVOc09oYnc5ZFU4SzJNUWZVRUlBamF2U9IBkgFBVV95cUxPNmxLMXViOUNRWlN2QmpYMm52bXMxdk90cW5nODF2anBJM0t4Z0hYeEo1czVpa3QwdU5ReWg2NE1DOFFrdXFTTDJYODctanV1REh2UWw1eUpEOWZtRDU1MU5rbEN1d1FFLUNFc2oyc2ZDQ1F3M0RhRmVhbTU1MjdWQzBSVUZMeTEySE5xNWlWVWdYdw?oc=5)
-
----
-
-### [La sorpresiva visita de Isabella y Pedrito a Manu en la Unidad de Oncología en la Clínica General del Norte - Zona Cero](https://news.google.com/rss/articles/CBMiugFBVV95cUxNME9QVGU5NGptZy01UkNpeVJmSGJHY3hiYTRUemRPbFN2dlNHY0UwUkpTcE1xWm9OOFdzWFVlZmhMUlFNOVJVQVhaNUl2cU5MbmZVR1AweHNDcjRMOUZELW5OR0FvNzVETmZ4X1YzZFNuSXJ1ZFpYdUtwOUFnenlKMU5TRTJXZjdQbTFGZVFJZ0pFdnZCdWZlbnl5a3gwa2hOZzJvVk90cGFfbDItTnBVTXM4ZGx0T2c5Vmc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [Zona Cero](https://news.google.com/rss/articles/CBMiugFBVV95cUxNME9QVGU5NGptZy01UkNpeVJmSGJHY3hiYTRUemRPbFN2dlNHY0UwUkpTcE1xWm9OOFdzWFVlZmhMUlFNOVJVQVhaNUl2cU5MbmZVR1AweHNDcjRMOUZELW5OR0FvNzVETmZ4X1YzZFNuSXJ1ZFpYdUtwOUFnenlKMU5TRTJXZjdQbTFGZVFJZ0pFdnZCdWZlbnl5a3gwa2hOZzJvVk90cGFfbDItTnBVTXM4ZGx0T2c5Vmc?oc=5)
 
 ---
 

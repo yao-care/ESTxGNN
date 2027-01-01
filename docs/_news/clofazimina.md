@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clofazimina. 3 indicaciones predichas."
 permalink: /news/clofazimina/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Clofazimina
@@ -36,6 +36,26 @@ Esta página combina las indicaciones predichas por IA para Clofazimina con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Distrito descarta transmisión de malaria en Santa Marta - hoy diario del magdalena](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX29pVmdQV2dGd0NQMjNTNjg0LUJwTUtfSlFuS2UtYnFxTjZmTGctZkd3NEJWdXZGX2loUzNIemFCcTdHVE5nVGQtVlFPMkZPX1k2OEZPemZxaXhWV2h1SGNNSGJMYmx4M2h5Zm9YNG9XTjhBUWdqam9FUWZZbGVIeTd2ZzdsQmlEYWtyY0szdTlkRDVBTWlBTU9aX2tFOGt5bDBLY2R6bXZFSEpHcTl3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [hoy diario del magdalena](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX29pVmdQV2dGd0NQMjNTNjg0LUJwTUtfSlFuS2UtYnFxTjZmTGctZkd3NEJWdXZGX2loUzNIemFCcTdHVE5nVGQtVlFPMkZPX1k2OEZPemZxaXhWV2h1SGNNSGJMYmx4M2h5Zm9YNG9XTjhBUWdqam9FUWZZbGVIeTd2ZzdsQmlEYWtyY0szdTlkRDVBTWlBTU9aX2tFOGt5bDBLY2R6bXZFSEpHcTl3?oc=5)
+
+---
+
+### [En Santa Marta no hay riesgo de malaria: el mosquito transmisor no existe en la ciudad - EL INFORMADOR - Santa Marta, Colombia](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTHVVejY0MktVcjR0M3ZnSnNxUVRnRUk5ZWZSWnVfNFFST25GNkN4c0ZRbmhqMjN6NjVsQkRfazVKUUx3bUtabXlOa1RvNkhSaE1BTHB2UGdJRFlYcGs0QVIxaWNKTm1XS3I4cEdnT2pic3plSE1wT0pQQUkxbHhjYU83LTRTTGxFVGxidmUxYTVjLUpVakl2M1VCd013MVFqVjBWWk9tb0liekZKNFd1X2ZZaWVDR0xsQ2NHMm0yanBUTldGSDI1MXhLODBlY2pfSXJVVm5MU0pqcjVmT3NobDZGUGJMMzZOdHlacg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [EL INFORMADOR - Santa Marta, Colombia](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTHVVejY0MktVcjR0M3ZnSnNxUVRnRUk5ZWZSWnVfNFFST25GNkN4c0ZRbmhqMjN6NjVsQkRfazVKUUx3bUtabXlOa1RvNkhSaE1BTHB2UGdJRFlYcGs0QVIxaWNKTm1XS3I4cEdnT2pic3plSE1wT0pQQUkxbHhjYU83LTRTTGxFVGxidmUxYTVjLUpVakl2M1VCd013MVFqVjBWWk9tb0liekZKNFd1X2ZZaWVDR0xsQ2NHMm0yanBUTldGSDI1MXhLODBlY2pfSXJVVm5MU0pqcjVmT3NobDZGUGJMMzZOdHlacg?oc=5)
+
+---
 
 ### [SEDES REPORTA 1.200 CASOS DE MALARIA Y 700 DE CHIKUNGUNYA EN EL NORTE PACEÑO - El Alteño](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXNpb2lNVXk3cFJvUHpHWUlkaElYdzRYOVl0OWNPd2dWdDB5ZHREMDRVVkExck1PWXhhVW52S2xuVTJLdDk2ZVpCbzJoa2Q4VDQ1ZlE2T3FPajhhSFZKeXdNbmlvRE5yb1ItQ0N4N2pWbDR6UFdVczJwdWNEdWhyOEJVUTduODJHWldObHItb0JDSVVUaUhBMzZmNnlwZTgyQ2hqWU5sMXlNWUtWeGd5ZFRGaWY0ZW1PQWV5WWlB?oc=5)
 
@@ -514,26 +534,6 @@ Fuente: [Diario Vía Libre](https://news.google.com/rss/articles/CBMibEFVX3lxTE5
 <span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
-
----
-
-### [NAYARIT ES RECONOCIDO POR SUS ACCIONES CONTRA EL PALUDISMO - Periódico Express de Nayarit](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMVZLQ2NuTTBtZXdzQzFQS0J0UEd2LUoyd0pQS3FaRFdEX2pyeFRwQVRPelhING91aUVnRnpfWjIyTEplMTNoQVJvNmRKMUpkdkY5OUVB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [Periódico Express de Nayarit](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMVZLQ2NuTTBtZXdzQzFQS0J0UEd2LUoyd0pQS3FaRFdEX2pyeFRwQVRPelhING91aUVnRnpfWjIyTEplMTNoQVJvNmRKMUpkdkY5OUVB?oc=5)
-
----
-
-### [Puebla recibe certificado por tres años sin transmisión local de paludismo](https://news.google.com/rss/articles/CBMic0FVX3lxTFBQd3h4UnRzUGsxWEVFMzFJVE1lbldoekpMVHQ2VXZlckhERHJzRWNNVGNiTXM0OXctOFpFMm1EMkVCZ1hoaDN2cnVqQ1Y3dC1MOVBCeHdqVV9CVWZ3QTNtSVBSdzhQVnBCSFczTzV0NnNwam8?oc=5)
-
-2026-12-04 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [Poblanerías](https://news.google.com/rss/articles/CBMic0FVX3lxTFBQd3h4UnRzUGsxWEVFMzFJVE1lbldoekpMVHQ2VXZlckhERHJzRWNNVGNiTXM0OXctOFpFMm1EMkVCZ1hoaDN2cnVqQ1Y3dC1MOVBCeHdqVV9CVWZ3QTNtSVBSdzhQVnBCSFczTzV0NnNwam8?oc=5)
 
 ---
 
