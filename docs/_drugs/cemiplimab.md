@@ -5,10 +5,10 @@ parent: Solo predicción del modelo (L5)
 nav_order: 162
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "CEMIPLIMAB"
 predicted_indications: ["gallbladder adenosquamous carcinoma", "rectal cloacogenic carcinoma", "adenosquamous prostate carcinoma", "urethral verrucous carcinoma", "pancreatic adenosquamous carcinoma"]
-description: "Cemiplimab: nueva indicación predicha, Carcinoma adenoescamoso de vesícula biliar (gallbladder adenosquamous carcinoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 1; autorizadas no comercializadas: 1)"
+description: "Cemiplimab: nueva indicación predicha, Carcinoma adenoescamoso de vesícula biliar (gallbladder adenosquamous carcinoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 2 (comercializadas: 2)"
 ---
 
 # Cemiplimab
@@ -55,8 +55,8 @@ El modelo TxGNN predice que podría ser efectivo para el **carcinoma adenoescamo
 | Nueva Indicación Predicha | Carcinoma adenoescamoso de vesícula biliar (gallbladder adenosquamous carcinoma) |
 | Puntaje de Predicción TxGNN | 0.9999 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 1 de 2; autorizadas no comercializadas: 1) |
-| Número de Autorizaciones | 2 (comercializadas: 1) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 2 de 2) |
+| Número de Autorizaciones | 2 (comercializadas: 2) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -82,7 +82,7 @@ Actualmente no hay literatura relacionada disponible.
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
 | 1191376001 | LIBTAYO 350 MG CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Regeneron Ireland Designated Activity Company | Comercializada |
-| 1191376001IP | LIBTAYO 350 MG CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Regeneron Ireland Designated Activity Company | Autorizada, no comercializada |
+| 1191376001IP | LIBTAYO 350 MG CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Regeneron Ireland Designated Activity Company | Comercializada |
 
 Se muestran las 2 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

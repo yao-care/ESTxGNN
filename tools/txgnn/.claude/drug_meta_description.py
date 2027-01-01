@@ -30,6 +30,7 @@ T = {
     "de": "{title}: vorhergesagte neue Indikation {pred} (Evidenzstufe {lv}). Ursprüngliche Indikation: {orig}",
     "fr": "{title} : nouvelle indication prédite, {pred} (niveau de preuve {lv}). Indication d'origine : {orig}",
     "it": "{title}: nuova indicazione prevista, {pred} (livello di evidenza {lv}). Indicazione originale: {orig}",
+    "cs": "{title}: predikovaná nová indikace {pred} (úroveň důkazů {lv}). Původní indikace: {orig}",
     "fi": "{title}: ennustettu uusi käyttöaihe {pred} (näytön taso {lv}). Alkuperäinen käyttöaihe: {orig}",
     "no": "{title}: predikert ny indikasjon {pred} (evidensnivå {lv}). Opprinnelig indikasjon: {orig}",
     "sv": "{title}: predikterad ny indikation {pred} (evidensnivå {lv}). Ursprunglig indikation: {orig}",
@@ -64,8 +65,8 @@ def clean(cell: str, limit: int) -> str:
     return cell
 
 
-PRED_LABEL = re.compile(r"New Indication|新適應症|新適応症|新規適応症|Nueva Indicacion|uusi indikaatio|neue Indikation|Nova Indicação|nueva indicación|Nueva indicación|nouvelle indication|Nouvelle indication|nuova indicazione|Nuova indicazione|uusi käyttöaihe|Uusi käyttöaihe|ny indikasjon|Ny indikasjon|ny indikation|Ny indikation|nieuwe indicatie|Nieuwe indicatie|الجديد|신규 적응증|baharu|ใหม่", re.I)
-ORIG_LABEL = re.compile(r"Original|Alkuperäinen indikaatio|原適應症|既存適応症|Ursprüngliche|origen|d.origine|originale|Alkuperäinen|Opprinnelig|Ursprunglig|Oprindelig|Oorspronkelijke|الأصلي|기존 적응증|asal|เดิม", re.I)
+PRED_LABEL = re.compile(r"New Indication|新適應症|新適応症|新規適応症|Nueva Indicacion|uusi indikaatio|neue Indikation|Nova Indicação|nueva indicación|Nueva indicación|nouvelle indication|Nouvelle indication|nuova indicazione|Nuova indicazione|uusi käyttöaihe|Uusi käyttöaihe|ny indikasjon|Ny indikasjon|ny indikation|Ny indikation|nieuwe indicatie|Nieuwe indicatie|الجديد|신규 적응증|baharu|ใหม่|Predikovaná nová indikace|nová indikace", re.I)
+ORIG_LABEL = re.compile(r"Original|Původní indikace|Alkuperäinen indikaatio|原適應症|既存適応症|Ursprüngliche|origen|d.origine|originale|Alkuperäinen|Opprinnelig|Ursprunglig|Oprindelig|Oorspronkelijke|الأصلي|기존 적응증|asal|เดิม", re.I)
 BAD_VALUE = re.compile(r"^\s*([0-9.,]+\s*%|DB\d{5}|L[1-5])", re.I)
 
 
@@ -170,6 +171,7 @@ NOT_RECORDED = {
     "ko": "국내 허가 자료에 적응증 기재 없음", "ms": "Tidak direkodkan dalam data tempatan", "nl": "Niet vermeld in de lokale gegevens",
     "no": "Ikke registrert i de lokale dataene", "sv": "Inte angiven i de lokala uppgifterna", "th": "ไม่มีบันทึกในข้อมูลท้องถิ่น",
     "zh": "本地許可證資料未記載適應症", "ar": "غير مسجل في البيانات المحلية",
+    "cs": "V místních datech neuvedeno",
 }  # 同 factlayer_20261028.py／regen_writer_20261027.py 填「原適應症」格的字樣
 LOCAL_LOG = "docs/_data/description_local_log.json"
 SKIP_SITES = {"TwTxGNN"}
@@ -291,6 +293,20 @@ LOCAL = {
                       "In der Schweiz keine Swissmedic-Zulassung in diesen Daten"),
     "COTxGNN": _colon("En Colombia, registros sanitarios del INVIMA", "vigentes", "al menos {k}",
                       "En Colombia, ningún registro sanitario del INVIMA en estos datos", nm="además, temporalmente no comercializados"),
+    "CZTxGNN": _colon("V Česku, registrace SÚKL", "platných", "nejméně {k}", "V Česku žádná registrace SÚKL v těchto datech"),
+    "UATxGNN": _colon("В Україні, реєстраційні посвідчення", "чинних", "щонайменше {k}",
+                      "В Україні в цих даних немає жодного реєстраційного посвідчення"),
+    "BGTxGNN": _colon("В България, разрешения за употреба", "в сила", "поне {k}", "В България няма разрешение за употреба в тези данни"),
+    "KZTxGNN": _colon("В Казахстане, регистрационные удостоверения", "действующих", "не менее {k}", "В Казахстане в этих данных нет регистрационных удостоверений"),
+    "UZTxGNN": _colon("Oʻzbekistonda, roʻyxatdan oʻtkazish guvohnomalari", "amaldagi", "kamida {k}", "Oʻzbekistonda bu maʼlumotlarda guvohnoma yoʻq"),
+    "BYTxGNN": _colon("В Беларуси, регистрационные удостоверения", "действующих", "не менее {k}", "В Беларуси в этих данных нет регистрационных удостоверений"),
+    "ALTxGNN": _colon("Në Shqipëri, autorizime për tregtim", "në fuqi", "të paktën {k}", "Në Shqipëri nuk ka asnjë autorizim në këto të dhëna"),
+    "MKTxGNN": _colon("Во Северна Македонија, одобренија", "во сила", "најмалку {k}", "Во Северна Македонија нема одобрение во овие податоци"),
+    "METxGNN": _colon("U Crnoj Gori, dozvole", "na snazi", "najmanje {k}", "U Crnoj Gori nema nijedne dozvole u ovim podacima"),
+    "LBTxGNN": _en("Lebanon", "MoPH registration", valid="marketed", zero="no MoPH registration in this data"),
+    "MTTxGNN": _en("Malta", "marketing authorisation", valid="in force", zero="no authorisation in this data"),
+    "RWTxGNN": _en("Rwanda", "Rwanda FDA registration", valid="in force", zero="no registration in this data"),
+    "SKTxGNN": _colon("Na Slovensku, registrácie ŠÚKL", "platných", "najmenej {k}", "Na Slovensku žiadna registrácia ŠÚKL v týchto dátach"),
     "CaTxGNN": _en("Canada", "DIN", valid="marketed", nm="dormant", zero="no DIN in this data"),
     "DETxGNN": _colon("Zentrale EU-Zulassungen (EMA)", "gültig", "mindestens {k}", "Keine zentrale EU-Zulassung (EMA) erfasst"),  # 0 筆＝頁面狀態列 NO_CENTRAL 的寫法
     "DkTxGNN": _dk,
@@ -375,6 +391,18 @@ def localize_site(root: Path, site: str, apply: bool):
     nr, label = NOT_RECORDED[lang], _orig_label(lang)
     pat = re.compile(r"(?:" + re.escape(_esc(label)) + r"\s*)?" + re.escape(_esc(nr)))
     snap = _snapshot(root)
+    # 本站句尾產生器的固定開頭（拿兩組不同數字的事實層算出共同前綴），給上面那條「沒進 log 的程式句尾」用
+    try:
+        _a = _esc(gen({"total": 7, "valid": 3, "not_marketed": 2, "listed": 0}))
+        _b = _esc(gen({"total": 9, "valid": 5, "not_marketed": 4, "listed": 0}))
+        _i = 0
+        while _i < min(len(_a), len(_b)) and _a[_i] == _b[_i]:
+            _i += 1
+        _lead = _a[:_i]
+        if len(_lead) < 8 or any(c.isdigit() for c in _lead):
+            _lead = ""
+    except Exception:
+        _lead = ""
     log_p = root / LOCAL_LOG
     log = json.loads(log_p.read_text(encoding="utf-8")) if log_p.exists() else {
         "_note": "藥物頁 front matter description 句尾「原適應症：本地資料未記載」換成本站許可證快照事實層品項數的紀錄（母目錄 "
@@ -403,6 +431,20 @@ def localize_site(root: Path, site: str, apply: bool):
             tail = gen(fc)
             new_line = line[:hit.start()] + _esc(tail) + line[hit.end():]
             original = hit.group(0)
+        elif not prev and _lead and _lead in line:
+            # 2027-01-01 修：句尾是產線（sync_notes_to_docs／報告重產）直接寫的、沒進 description_local_log，
+            # 以前這支一律略過，句子裡的張數就沒人維護；每週排程一改事實層，checker M3 會把整頁擋下
+            # （ESTxGNN cladribina／famotidina／metronidazol／nepafenaco 2026-12-28、2027-01-01）。
+            # 認出本站產生器固定的開頭字樣，把它到行尾當成舊句尾，照 prev 的方式換成依現行事實層重算的句子。
+            if fc is None:
+                problems.append(f"{f.stem}：快照沒有這個藥的事實層（description 句尾看起來是程式產生的「{_lead}…」）")
+                continue
+            tail = gen(fc)
+            i = line.rfind(_lead)
+            original = line[i:].rstrip('"')
+            if _esc(tail) == original:
+                continue
+            new_line = line[:i] + _esc(tail) + ('"' if line.rstrip().endswith('"') else "")
         elif prev and _esc(prev["tail"]) in line:
             if fc is None:
                 problems.append(f"{f.stem}：快照沒有這個藥的事實層（description 句尾是先前產生的「{prev['tail']}」）")

@@ -5,7 +5,7 @@ parent: Evidencia alta (L1-L2)
 nav_order: 468
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "LEVONORGESTREL"
 predicted_indications: ["acne (disease)", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "apocrine adenosis of breast", "blunt duct adenosis of breast"]
 description: "Levonorgestrel: nueva indicación predicha, Acné (acne (disease)) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
@@ -50,7 +50,7 @@ Hay **0 ensayos clínicos** registrados y **20 publicaciones** relacionadas. Sol
 | Nueva Indicación Predicha | Acné (acne (disease)) |
 | Puntaje de Predicción TxGNN | 0.9988 |
 | Nivel de Evidencia | L2 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 16; autorizadas no comercializadas: 2; revocadas o suspendidas: 2) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 17; autorizadas no comercializadas: 1; revocadas o suspendidas: 2) |
 | Número de Autorizaciones | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -96,6 +96,7 @@ Los registros locales solo recogen parte de las autorizaciones de levonorgestrel
 |---------|------|------|------|------|
 | 81418 | KYLEENA 19,5 MG SISTEMA DE LIBERACION INTRAUTERINO | SISTEMA DE LIBERACIÓN INTRAUTERINO | Bayer Hispania S.L. | Comercializada |
 | 80021 | LEVOSERT 0,02 MG CADA 24 HORAS SISTEMA DE LIBERACION INTRAUTERINO | SISTEMA DE LIBERACIÓN INTRAUTERINO | Gedeon Richter Plc. | Comercializada |
+| 3400936413726IP4 | NORLEVO 1,5 MG COMPRIMIDO | COMPRIMIDO | Laboratoire Hra Pharma | Comercializada |
 | 39664-9-6-2015 | POSTINOR 1,5 mg COMPRIMIDO | COMPRIMIDO | Gedeon Richter Plc. | Comercializada |
 | 3400936413726IP | NORLEVO 1500 MICROGRAMOS COMPRIMIDO | COMPRIMIDO | Laboratoire Hra Pharma | Comercializada |
 | 78911 | LEVONORGESTREL STADA 1.5 MG COMPRIMIDO EFG | COMPRIMIDO | Laboratorio Stada S.L. | Comercializada |
@@ -103,7 +104,6 @@ Los registros locales solo recogen parte de las autorizaciones de levonorgestrel
 | 79331 | NAVELA 1,5 MG COMPRIMIDO EFG | COMPRIMIDO | Exeltis Healthcare S.L. | Comercializada |
 | 3400936413726IP2 | NORLEVO 1,5 MG COMPRIMIDO | COMPRIMIDO | Laboratoire Hra Pharma | Comercializada |
 | 78802 | LEVONORGESTREL TEVA 1,5 MG COMPRIMIDO EFG | COMPRIMIDO | Teva Pharma S.L.U. | Comercializada |
-| 78586 | LEVONORGESTREL AUROVITAS 1,5 MG COMPRIMIDO EFG | COMPRIMIDO | Eugia Pharma (Malta) Limited | Comercializada |
 
 Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 

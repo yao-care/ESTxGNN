@@ -5,10 +5,10 @@ parent: Evidencia moderada (L3-L4)
 nav_order: 573
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "norepinephrine"
 predicted_indications: ["obstructive lung disease", "respiratory malformation", "Rienhoff syndrome"]
-description: "Norepinephrine: nueva indicación predicha, Enfermedad pulmonar obstructiva (obstructive lung disease) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 12 (comercializadas: 7; autorizadas no comercializadas: 3)"
+description: "Norepinephrine: nueva indicación predicha, Enfermedad pulmonar obstructiva (obstructive lung disease) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 12 (comercializadas: 8; autorizadas no comercializadas: 2)"
 ---
 
 # Norepinephrine
@@ -49,8 +49,8 @@ El modelo TxGNN predice que podría ser efectiva para **enfermedad pulmonar obst
 | Nueva Indicación Predicha | Enfermedad pulmonar obstructiva (obstructive lung disease) |
 | Puntaje de Predicción TxGNN | 0.9984 |
 | Nivel de Evidencia | L4 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 7 de 12; autorizadas no comercializadas: 3; revocadas o suspendidas: 2) |
-| Número de Autorizaciones | 12 (comercializadas: 7) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 8 de 12; autorizadas no comercializadas: 2; revocadas o suspendidas: 2) |
+| Número de Autorizaciones | 12 (comercializadas: 8) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -97,6 +97,7 @@ Autorizaciones principales (todas de principio activo único):
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
 | 85228 | NORADRENALINA KALCEKS 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Kalceks As | Comercializada |
+| 90792 | NORADRENALINA BASI 0,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Laboratorios Basi Industria Farmaceutica S.A. | Comercializada |
 | 67043 | NORAGES 1 MG/ML SOLUCION INYECTABLE | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Altan Pharmaceuticals Sa | Comercializada |
 | 62002 | NORADRENALINA B. BRAUN 0,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | B Braun Medical S.A. | Comercializada |
 | 89669 | NORADRENALINA AGUETTANT 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Laboratoire Aguettant | Comercializada |
@@ -104,7 +105,6 @@ Autorizaciones principales (todas de principio activo único):
 | 89183 | NORADRENALINA ALTAN 0,04 MG/ML SOLUCIÓN PARA PERFUSIÓN | SOLUCIÓN PARA PERFUSIÓN | Altan Pharmaceuticals Sa | Comercializada |
 | 70000 | NORADRENALINA NORMON 0,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Laboratorios Normon S.A. | Comercializada |
 | 90793 | NORADRENALINA BASI 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Laboratorios Basi Industria Farmaceutica S.A. | Autorizada, no comercializada |
-| 90792 | NORADRENALINA BASI 0,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Laboratorios Basi Industria Farmaceutica S.A. | Autorizada, no comercializada |
 | 85937 | NORADRENALINA KABI 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Fresenius Kabi España, S.A.U. | Autorizada, no comercializada |
 
 Se muestran 10 de 12 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.

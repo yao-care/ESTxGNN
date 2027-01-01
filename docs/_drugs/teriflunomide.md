@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 781
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Teriflunomide: usos conocidos y situación de mercado en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -47,7 +47,7 @@ Los candidatos que el modelo TxGNN propone para Teriflunomide son, en todos los 
 | Nuevas indicaciones predichas | Ninguna (todos los candidatos del modelo trazables a una fuente son usos conocidos) |
 | Usos conocidos entre los candidatos del modelo | 1 |
 | Nivel de evidencia | No aplicable |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 12; autorizadas no comercializadas: 6; revocadas o suspendidas: 2) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 12; autorizadas no comercializadas: 5; revocadas o suspendidas: 3) |
 | Número de Autorizaciones | al menos 20 |
 
 ## Usos conocidos entre los candidatos del modelo
@@ -93,9 +93,9 @@ Los candidatos que el modelo TxGNN propone para Teriflunomide son, en todos los 
 | 113838002 | AUBAGIO 14 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Sanofi Winthrop Industrie | Autorizada, no comercializada |
 | 88947 | CLEFIREM 14 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Bausch Health Ireland Limited | Autorizada, no comercializada |
 | 89189 | TERIFLUNOMIDA TARBIS 7 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Tarbis Farma S.L. | Autorizada, no comercializada |
-| 89843 | THEDITRAX 14 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Pharmathen S.A. | Autorizada, no comercializada |
 | 89818 | TERIFLUNOMIDA DESITIN 14 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Desitin Arzneimittel Gmbh | Revocada |
 | 90349 | TERIFLUNOMIDA TEVAGEN 14 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Teva B.V. | Revocada |
+| 89843 | THEDITRAX 14 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Pharmathen S.A. | Revocada |
 
 Se muestran las 20 autorizaciones con este principio activo recogidas en los datos de CIMA (AEMPS) para este informe; primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 

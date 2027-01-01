@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 60
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "apixaban"
 predicted_indications: ["migraine disorder"]
 description: "Apixaban: nueva indicación predicha, trastorno de migraña (migraine disorder) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
@@ -48,7 +48,7 @@ Apixabán es un anticoagulante oral que inhibe directamente el factor Xa. El mod
 | Nueva Indicación Predicha | trastorno de migraña (migraine disorder) |
 | Puntaje de Predicción TxGNN | 0.9902 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 10; autorizadas no comercializadas: 9; revocadas o suspendidas: 1) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 9; autorizadas no comercializadas: 10; revocadas o suspendidas: 1) |
 | Número de Autorizaciones | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -84,12 +84,12 @@ Sin embargo, esta hipótesis no está respaldada para apixabán. El puntaje de T
 | 89318 | APIXABÁN TECNIMEDE 5 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Tecnimede España Industria Farmaceutica S.A. | Comercializada |
 | 90909 | APIXABAN NORMON 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Laboratorios Normon S.A. | Comercializada |
 | 90741 | APIXABAN ALMUS 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Almus Farmaceutica S.A.U. | Comercializada |
-| 111691010 | ELIQUIS 5 MG COMPRIMIDO RECUBIERTO CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Bristol-Myers Squibb/Pfizer Eeig | Comercializada |
 | 86418 | APIXABAN TAD 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Tad Pharma Gmbh | Comercializada |
 | 90740 | APIXABAN ALMUS 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Almus Farmaceutica S.A.U. | Comercializada |
 | 90238 | APIXABAN ROVI 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Laboratorios Farmaceuticos Rovi S.A. | Comercializada |
 | 86636 | APIXABAN STADA 5 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Laboratorio Stada S.L. | Comercializada |
 | 90371 | APIXABAN VIVANTA 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Vivanta Generics S.R.O. | Comercializada |
+| 89409 | APIXABÁN FARMALIDER 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Farmalider S.A. | Autorizada, no comercializada |
 
 Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 

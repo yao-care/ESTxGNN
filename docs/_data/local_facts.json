@@ -12,20 +12,20 @@
  "public_pages": 1142,
  "licence_snapshot": "es_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 860,
-  "drugs_with_current": 764,
+  "drugs_with_data": 859,
+  "drugs_with_current": 763,
   "drugs_none_current": 96,
-  "drugs_without_data": 282,
+  "drugs_without_data": 283,
   "drugs_partial": 0,
-  "items_total": 4733,
-  "items_current": 3008
+  "items_total": 4732,
+  "items_current": 3004
  },
  "reviews": {
-  "records": 2609,
-  "pages": 1127,
+  "records": 2610,
+  "pages": 1128,
   "public_pages_with_records": 1127,
   "by_action": {
-   "correct": 577,
+   "correct": 578,
    "mechanism": 987,
    "section": 1045
   }

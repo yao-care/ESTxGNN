@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "AFLIBERCEPT"
 predicted_indications: ["esotropia"]
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Aflibercept: nueva indicación predicha, esotropía (esotropia) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -50,7 +50,7 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** en los datos comp
 | Nueva Indicación Predicha | esotropía (esotropia) |
 | Puntaje de Predicción TxGNN | 0,9938 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 15; autorizadas no comercializadas: 5) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 16; autorizadas no comercializadas: 4) |
 | Número de Autorizaciones | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -91,9 +91,9 @@ Los datos compilados solo recogen parte de las autorizaciones y la lista puede s
 | 1251964001 | MYNZEPLI 40 MG/ML SOLUCION INYECTABLE EN VIAL | SOLUCIÓN INYECTABLE | Advanz Pharma Limited | Comercializada |
 | 112814003 | ZALTRAP 25 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Sanofi Winthrop Industrie | Comercializada |
 | 1241867001 | AFQLIR 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA | SOLUCIÓN INYECTABLE EN JERINGA PRECARGADA | Sandoz Gmbh | Comercializada |
+| 1241867002 | AFQLIR 40 MG/ML SOLUCION INYECTABLE EN VIAL | SOLUCIÓN INYECTABLE | Sandoz Gmbh | Comercializada |
 | 1251963001 | EIYZEY 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA | SOLUCIÓN INYECTABLE EN JERINGA PRECARGADA | Zaklady Farmaceutyczne Polpharma S.A. | Comercializada |
 | 1241865003 | OPUVIZ 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA | SOLUCIÓN INYECTABLE EN JERINGA PRECARGADA | Samsung Bioepis Nl B.V. | Comercializada |
-| 1251963002 | EIYZEY 40 MG/ML SOLUCION INYECTABLE EN VIAL | SOLUCIÓN INYECTABLE | Zaklady Farmaceutyczne Polpharma S.A. | Comercializada |
 
 Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 

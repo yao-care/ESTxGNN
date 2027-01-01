@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 561
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 description: "Netarsudil: usos conocidos y estado de mercado en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ Los candidatos que el modelo TxGNN propone para Netarsudil son, en todos los cas
 | Nuevas indicaciones predichas | Ninguna (todos los candidatos del modelo rastreables son usos conocidos) |
 | Usos conocidos entre los candidatos del modelo | 2 |
 | Nivel de evidencia | No aplicable |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 2 de 3; autorizadas no comercializadas: 1) |
-| Número de Autorizaciones | 3 (comercializadas: 2) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 3 de 3) |
+| Número de Autorizaciones | 3 (comercializadas: 3) |
 
 ## Usos conocidos entre los candidatos del modelo
 
@@ -77,8 +77,8 @@ Los candidatos que el modelo TxGNN propone para Netarsudil son, en todos los cas
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
 | 1201502001IP | ROCLANDA 50 MICROGRAMOS/ML + 200 MICROGRAMOS/ML COLIRIO EN SOLUCION | COLIRIO EN SOLUCIÓN | Santen Oy | Comercializada |
+| 1201502001IP1 | ROCLANDA 50 MICROGRAMOS/ML + 200 MICROGRAMOS/ML COLIRIO EN SOLUCION | COLIRIO EN SOLUCIÓN | Santen Oy | Comercializada |
 | 1201502001 | ROCLANDA 50 MICROGRAMOS/ML + 200 MICROGRAMOS/ML COLIRIO EN SOLUCION | COLIRIO EN SOLUCIÓN | Santen Oy | Comercializada |
-| 1201502001IP1 | ROCLANDA 50 MICROGRAMOS/ML + 200 MICROGRAMOS/ML COLIRIO EN SOLUCION | COLIRIO EN SOLUCIÓN | Santen Oy | Autorizada, no comercializada |
 
 Se muestran las 3 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

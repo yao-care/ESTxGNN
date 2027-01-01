@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB14575
 monitor_inn: "Eslicarbazepine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "insomnia (disease)", "atrophoderma vermiculata", "ulerythema ophryogenesis"]
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Eslicarbazepina: nueva indicación predicha, trastorno de migraña (migraine disorder) (nivel de evidencia L2). En España, autorizaciones de la AEMPS: al menos 20"
 ---
 
@@ -51,7 +51,7 @@ con **1 ensayo clínico** de Fase 2 completado y **7 publicaciones** asociadas, 
 | Nueva Indicación Predicha | trastorno de migraña (migraine disorder) |
 | Puntaje de Predicción TxGNN | 0.9978 |
 | Nivel de Evidencia | L2 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 13; autorizadas no comercializadas: 4; revocadas o suspendidas: 3) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 13; autorizadas no comercializadas: 3; revocadas o suspendidas: 4) |
 | Número de Autorizaciones | al menos 20 |
 | Decisión Recomendada | Proceed with Guardrails |
 

@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00633
 monitor_inn: "Dexmedetomidine"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "migraine with brainstem aura", "headache disorder", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Dexmedetomidina: nueva indicación predicha, Síndrome nefrogénico de antidiuresis inadecuada (nephrogenic syndrome of inappropriate antidiuresis) (nivel de evidencia L5)."
 ---
 
@@ -51,8 +51,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Síndrome nefrogénico de antidiuresis inadecuada (nephrogenic syndrome of inappropriate antidiuresis) |
 | Puntaje de Predicción TxGNN | 0.9960 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 9 de 20; autorizadas no comercializadas: 8; revocadas o suspendidas: 3) |
-| Número de Autorizaciones | 20 (comercializadas: 9) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 9; autorizadas no comercializadas: 8; revocadas o suspendidas: 3) |
+| Número de Autorizaciones | al menos 20 |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -88,7 +88,7 @@ Actualmente no hay literatura relacionada disponible.
 | 11718006 | DEXDOR 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION | CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Orion Corporation | Comercializada |
 | 89216 | DEXMEDETOMIDINA HIKMA 4 MICROGRAMOS/ML SOLUCIÓN PARA PERFUSIÓN | SOLUCIÓN PARA PERFUSIÓN | Hikma Farmaceutica (Portugal) S.A. | Autorizada, no comercializada |
 
-Se muestran 10 de 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+Se muestran 10 de al menos 20 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas. Los datos de este informe solo incluyen parte de las autorizaciones.
 
 <!-- licenses:end -->
 

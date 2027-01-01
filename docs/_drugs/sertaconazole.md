@@ -5,10 +5,10 @@ parent: Solo predicción del modelo (L5)
 nav_order: 732
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "sertaconazole"
 predicted_indications: ["ectothrix infectious disease", "endothrix infectious disease"]
-description: "Sertaconazole: nueva indicación predicha, Enfermedad infecciosa ectotrix (ectothrix infectious disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 7 (comercializadas: 5)"
+description: "Sertaconazole: nueva indicación predicha, Enfermedad infecciosa ectotrix (ectothrix infectious disease) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 7 (comercializadas: 4)"
 ---
 
 # Sertaconazole
@@ -50,8 +50,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Enfermedad infecciosa ectotrix (ectothrix infectious disease) |
 | Puntaje de Predicción TxGNN | 0.9959 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 5 de 7; revocadas o suspendidas: 2) |
-| Número de Autorizaciones | 7 (comercializadas: 5) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 7; revocadas o suspendidas: 3) |
+| Número de Autorizaciones | 7 (comercializadas: 4) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -83,12 +83,12 @@ Actualmente no hay literatura relacionada disponible.
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
 | 59078 | DERMOFIX 20 MG/G CREMA | CREMA | Ferrer Internacional S.A. | Comercializada |
-| 62086 | GINEDERMOFIX 500 MG COMPRIMIDO VAGINAL | COMPRIMIDO VAGINAL | Ferrer Internacional S.A. | Comercializada |
 | 62087 | GINEDERMOFIX 2% CREMA VAGINAL | CREMA VAGINAL | Ferrer Internacional S.A. | Comercializada |
 | 59804 | DERMOFIX 20 MG/ML SOLUCIÓN CUTÁNEA | SOLUCIÓN CUTÁNEA | Ferrer Internacional S.A. | Comercializada |
 | 59077 | ZALAIN 20 MG/G CREMA | CREMA | Ferrer Internacional S.A. | Comercializada |
 | 59799 | DERMOFIX 20 MG/G POLVO CUTÁNEO | POLVO CUTÁNEO | Ferrer Internacional S.A. | Revocada |
 | 59803 | DERMOFIX 20 MG/G GEL | GEL | Ferrer Internacional S.A. | Revocada |
+| 62086 | GINEDERMOFIX 500 MG COMPRIMIDO VAGINAL | COMPRIMIDO VAGINAL | Ferrer Internacional S.A. | Revocada |
 
 Se muestran las 7 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

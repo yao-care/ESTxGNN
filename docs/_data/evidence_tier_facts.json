@@ -170,7 +170,7 @@
     "u": "/drugs/nepafenaco/",
     "l": "L1",
     "i": "Enfermedad ocular",
-    "lt": 8,
+    "lt": 9,
     "lv": 4,
     "r": 1,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NEVANAC 1 mg/ml COLIRIO EN…",
@@ -402,7 +402,7 @@
     "l": "L2",
     "i": "Acné",
     "lt": 0,
-    "lv": 16,
+    "lv": 17,
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CUMBRAN 1,5 MG COMPRIMIDO EFG",
     "x": 0
@@ -1446,7 +1446,7 @@
     "l": "L4",
     "i": "Hipouricemia renal",
     "lt": 0,
-    "lv": 7,
+    "lv": 6,
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de GOTARIC 80 MG COMPRIMIDOS…",
     "x": 0
@@ -1600,7 +1600,7 @@
     "l": "L4",
     "i": "Enfermedad pulmonar obstructiva",
     "lt": 12,
-    "lv": 7,
+    "lv": 8,
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de NORADRENALINA NORMON 0,5…",
     "x": 0
@@ -1830,7 +1830,7 @@
   },
   "with_current": 857,
   "none_current": 88,
-  "without_data": 232,
+  "without_data": 233,
   "with_reviews": 939,
   "rows": [
    {
@@ -2186,6 +2186,17 @@
     "x": 0
    },
    {
+    "t": "Aflibercept",
+    "u": "/drugs/aflibercept/",
+    "l": "L5",
+    "i": "esotropía",
+    "lt": 0,
+    "lv": 16,
+    "r": 3,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EYLEA 40 MG/ML SOLUCION…",
+    "x": 0
+   },
+   {
     "t": "Almotriptan",
     "u": "/drugs/almotriptan/",
     "l": "L5",
@@ -2195,6 +2206,17 @@
     "r": 2,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de ALMOTRIPTAN VIR 12,5 MG…",
     "x": 0
+   },
+   {
+    "t": "Bicalutamida",
+    "u": "/drugs/bicalutamida/",
+    "l": "L5",
+    "i": "hipertricosis",
+    "lt": 0,
+    "lv": 16,
+    "r": 3,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BICALUTAMIDA NORMOGEN 150 MG…",
+    "x": null
    },
    {
     "t": "Carvedilol",
@@ -2406,17 +2428,6 @@
     "x": null
    },
    {
-    "t": "Aflibercept",
-    "u": "/drugs/aflibercept/",
-    "l": "L5",
-    "i": "esotropía",
-    "lt": 0,
-    "lv": 15,
-    "r": 3,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de EYLEA 40 MG/ML SOLUCION…",
-    "x": 0
-   },
-   {
     "t": "Atenolol",
     "u": "/drugs/atenolol/",
     "l": "L5",
@@ -2426,17 +2437,6 @@
     "r": 4,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BLOKIUM 50 mg COMPRIMIDOS",
     "x": 0
-   },
-   {
-    "t": "Bicalutamida",
-    "u": "/drugs/bicalutamida/",
-    "l": "L5",
-    "i": "hipertricosis",
-    "lt": 0,
-    "lv": 15,
-    "r": 3,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de BICALUTAMIDA NORMOGEN 150 MG…",
-    "x": null
    },
    {
     "t": "Desloratadina",
@@ -3572,6 +3572,28 @@
     "x": 0
    },
    {
+    "t": "Metronidazol",
+    "u": "/drugs/metronidazol/",
+    "l": "L5",
+    "i": "Neumocistosis",
+    "lt": 17,
+    "lv": 12,
+    "r": 3,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METRONIDAZOL ALTAN 5 MG/ML…",
+    "x": null
+   },
+   {
+    "t": "Metronidazole",
+    "u": "/drugs/metronidazole/",
+    "l": "L5",
+    "i": "Neumocistosis",
+    "lt": 17,
+    "lv": 12,
+    "r": 3,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METRONIDAZOL ALTAN 5 MG/ML…",
+    "x": 0
+   },
+   {
     "t": "Nitisinone",
     "u": "/drugs/nitisinone/",
     "l": "L5",
@@ -3690,6 +3712,28 @@
     "lv": 12,
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DARIANTE 8 MG/24 HORAS…",
+    "x": 0
+   },
+   {
+    "t": "Safinamida",
+    "u": "/drugs/safinamida/",
+    "l": "L5",
+    "i": "Encefalitis subaguda de Rasmussen",
+    "lt": 0,
+    "lv": 12,
+    "r": 1,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SAFINAMIDA VIVANTA 50 MG…",
+    "x": null
+   },
+   {
+    "t": "Safinamide",
+    "u": "/drugs/safinamide/",
+    "l": "L5",
+    "i": "Encefalitis subaguda de Rasmussen",
+    "lt": 0,
+    "lv": 12,
+    "r": 2,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SAFINAMIDA VIVANTA 50 MG…",
     "x": 0
    },
    {
@@ -3880,28 +3924,6 @@
     "x": null
    },
    {
-    "t": "Metronidazol",
-    "u": "/drugs/metronidazol/",
-    "l": "L5",
-    "i": "Neumocistosis",
-    "lt": 17,
-    "lv": 11,
-    "r": 3,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METRONIDAZOL ALTAN 5 MG/ML…",
-    "x": null
-   },
-   {
-    "t": "Metronidazole",
-    "u": "/drugs/metronidazole/",
-    "l": "L5",
-    "i": "Neumocistosis",
-    "lt": 17,
-    "lv": 11,
-    "r": 3,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de METRONIDAZOL ALTAN 5 MG/ML…",
-    "x": 0
-   },
-   {
     "t": "Nilotinib",
     "u": "/drugs/nilotinib/",
     "l": "L5",
@@ -3954,28 +3976,6 @@
     "lv": 11,
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de RESPIDINA 120 MG COMPRIMIDOS…",
-    "x": 0
-   },
-   {
-    "t": "Safinamida",
-    "u": "/drugs/safinamida/",
-    "l": "L5",
-    "i": "Encefalitis subaguda de Rasmussen",
-    "lt": 0,
-    "lv": 11,
-    "r": 1,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SAFINAMIDA VIVANTA 50 MG…",
-    "x": null
-   },
-   {
-    "t": "Safinamide",
-    "u": "/drugs/safinamide/",
-    "l": "L5",
-    "i": "Encefalitis subaguda de Rasmussen",
-    "lt": 0,
-    "lv": 11,
-    "r": 2,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de SAFINAMIDA VIVANTA 50 MG…",
     "x": 0
    },
    {
@@ -4075,17 +4075,6 @@
     "lv": 10,
     "r": 2,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AMBRISENTAN KERN PHARMA 10…",
-    "x": 0
-   },
-   {
-    "t": "Apixaban",
-    "u": "/drugs/apixaban/",
-    "l": "L5",
-    "i": "trastorno de migraña",
-    "lt": 0,
-    "lv": 10,
-    "r": 3,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AKADASAY 2,5 MG COMPRIMIDOS…",
     "x": 0
    },
    {
@@ -4210,28 +4199,6 @@
     "x": 0
    },
    {
-    "t": "Levofloxacin",
-    "u": "/drugs/levofloxacin/",
-    "l": "L5",
-    "i": "queratoconjuntivitis epitelial punteada",
-    "lt": 0,
-    "lv": 10,
-    "r": 3,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVOFLOXACINO NORMON 500 mg…",
-    "x": 0
-   },
-   {
-    "t": "Levofloxacino",
-    "u": "/drugs/levofloxacino/",
-    "l": "L5",
-    "i": "Queratoconjuntivitis epitelial punteada",
-    "lt": 0,
-    "lv": 10,
-    "r": 3,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVOFLOXACINO NORMON 500 mg…",
-    "x": null
-   },
-   {
     "t": "Meloxicam",
     "u": "/drugs/meloxicam/",
     "l": "L5",
@@ -4353,6 +4320,17 @@
     "x": 0
    },
    {
+    "t": "Apixaban",
+    "u": "/drugs/apixaban/",
+    "l": "L5",
+    "i": "trastorno de migraña",
+    "lt": 0,
+    "lv": 9,
+    "r": 3,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de AKADASAY 2,5 MG COMPRIMIDOS…",
+    "x": 0
+   },
+   {
     "t": "Atomoxetina",
     "u": "/drugs/atomoxetina/",
     "l": "L5",
@@ -4419,6 +4397,28 @@
     "x": 0
    },
    {
+    "t": "Capecitabina",
+    "u": "/drugs/capecitabina/",
+    "l": "L5",
+    "i": "Adenocarcinoma gástrico y poliposis proximal del estómago",
+    "lt": 0,
+    "lv": 9,
+    "r": 3,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CAPECITABINA PHARMAKERN 500…",
+    "x": null
+   },
+   {
+    "t": "Capecitabine",
+    "u": "/drugs/capecitabine/",
+    "l": "L5",
+    "i": "gastric adenocarcinoma and proximal polyposis of the stomach",
+    "lt": 0,
+    "lv": 9,
+    "r": 2,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CAPECITABINA PHARMAKERN 500…",
+    "x": 0
+   },
+   {
     "t": "Carfilzomib",
     "u": "/drugs/carfilzomib/",
     "l": "L5",
@@ -4445,7 +4445,7 @@
     "u": "/drugs/dexmedetomidina/",
     "l": "L5",
     "i": "Síndrome nefrogénico de antidiuresis inadecuada",
-    "lt": 20,
+    "lt": 0,
     "lv": 9,
     "r": 1,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DEXMEDETOMIDINA ALTAN 4…",
@@ -4522,7 +4522,7 @@
     "u": "/drugs/famotidina/",
     "l": "L5",
     "i": "obstrucción duodenal",
-    "lt": 13,
+    "lt": 15,
     "lv": 9,
     "r": 1,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FAMOTIDINA ARISTO 40 mg…",
@@ -4533,7 +4533,7 @@
     "u": "/drugs/famotidine/",
     "l": "L5",
     "i": "duodenal obstruction",
-    "lt": 13,
+    "lt": 15,
     "lv": 9,
     "r": 2,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FAMOTIDINA ARISTO 40 mg…",
@@ -4615,6 +4615,28 @@
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVETIRACETAM TARBIS FARMA…",
     "x": 0
+   },
+   {
+    "t": "Levofloxacin",
+    "u": "/drugs/levofloxacin/",
+    "l": "L5",
+    "i": "queratoconjuntivitis epitelial punteada",
+    "lt": 0,
+    "lv": 9,
+    "r": 3,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVOFLOXACINO NORMON 500 mg…",
+    "x": 0
+   },
+   {
+    "t": "Levofloxacino",
+    "u": "/drugs/levofloxacino/",
+    "l": "L5",
+    "i": "Queratoconjuntivitis epitelial punteada",
+    "lt": 0,
+    "lv": 9,
+    "r": 3,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEVOFLOXACINO NORMON 500 mg…",
+    "x": null
    },
    {
     "t": "Mepivacaína",
@@ -4951,7 +4973,7 @@
     "u": "/drugs/omalizumab/",
     "l": "L5",
     "i": "Bronquitis",
-    "lt": 9,
+    "lt": 14,
     "lv": 8,
     "r": 1,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de XOLAIR 75 MG SOLUCION…",
@@ -5076,28 +5098,6 @@
     "lv": 7,
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CABAZITAXEL AUROVIT 20 MG/ML…",
-    "x": 0
-   },
-   {
-    "t": "Capecitabina",
-    "u": "/drugs/capecitabina/",
-    "l": "L5",
-    "i": "Adenocarcinoma gástrico y poliposis proximal del estómago",
-    "lt": 0,
-    "lv": 7,
-    "r": 3,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CAPECITABINA PHARMAKERN 500…",
-    "x": null
-   },
-   {
-    "t": "Capecitabine",
-    "u": "/drugs/capecitabine/",
-    "l": "L5",
-    "i": "gastric adenocarcinoma and proximal polyposis of the stomach",
-    "lt": 0,
-    "lv": 7,
-    "r": 2,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de CAPECITABINA PHARMAKERN 500…",
     "x": 0
    },
    {
@@ -6102,17 +6102,6 @@
     "x": 0
    },
    {
-    "t": "Sertaconazole",
-    "u": "/drugs/sertaconazole/",
-    "l": "L5",
-    "i": "Enfermedad infecciosa ectotrix",
-    "lt": 7,
-    "lv": 5,
-    "r": 2,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DERMOFIX 20 MG/ML SOLUCIÓN…",
-    "x": 0
-   },
-   {
     "t": "Simoctocog Alfa",
     "u": "/drugs/simoctocog-alfa/",
     "l": "L5",
@@ -6359,7 +6348,7 @@
     "u": "/drugs/cladribina/",
     "l": "L5",
     "i": "Rabdomiosarcoma embrionario parameníngeo",
-    "lt": 11,
+    "lt": 12,
     "lv": 4,
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEUSTATIN 1 MG/ML SOLUCION…",
@@ -6370,7 +6359,7 @@
     "u": "/drugs/cladribine/",
     "l": "L5",
     "i": "parameningeal embryonal rhabdomyosarcoma",
-    "lt": 11,
+    "lt": 12,
     "lv": 4,
     "r": 2,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LEUSTATIN 1 MG/ML SOLUCION…",
@@ -6828,6 +6817,17 @@
     "x": 0
    },
    {
+    "t": "Sertaconazole",
+    "u": "/drugs/sertaconazole/",
+    "l": "L5",
+    "i": "Enfermedad infecciosa ectotrix",
+    "lt": 7,
+    "lv": 4,
+    "r": 2,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DERMOFIX 20 MG/ML SOLUCIÓN…",
+    "x": 0
+   },
+   {
     "t": "Sirolimus",
     "u": "/drugs/sirolimus/",
     "l": "L5",
@@ -7228,7 +7228,7 @@
     "u": "/drugs/enfortumab-vedotin/",
     "l": "L5",
     "i": "leprosy",
-    "lt": 5,
+    "lt": 7,
     "lv": 3,
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de PADCEV 20 MG POLVO PARA…",
@@ -7602,7 +7602,7 @@
     "u": "/drugs/palbociclib/",
     "l": "L5",
     "i": "hyperthyroidism",
-    "lt": 15,
+    "lt": 18,
     "lv": 3,
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de IBRANCE 75 MG CAPSULAS DURAS",
@@ -8060,6 +8060,17 @@
     "x": 0
    },
    {
+    "t": "Cemiplimab",
+    "u": "/drugs/cemiplimab/",
+    "l": "L5",
+    "i": "Carcinoma adenoescamoso de vesícula biliar",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LIBTAYO 350 MG CONCENTRADO…",
+    "x": 0
+   },
+   {
     "t": "Certolizumab Pegol",
     "u": "/drugs/certolizumab-pegol/",
     "l": "L5",
@@ -8090,6 +8101,17 @@
     "lv": 2,
     "r": 2,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de DERMOSA AUREOMICINA 30 MG/G…",
+    "x": 0
+   },
+   {
+    "t": "Cobimetinib",
+    "u": "/drugs/cobimetinib/",
+    "l": "L5",
+    "i": "amyotrophic lateral sclerosis",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COTELLIC 20 MG COMPRIMIDOS…",
     "x": 0
    },
    {
@@ -8977,7 +8999,7 @@
     "u": "/drugs/tivozanib/",
     "l": "L5",
     "i": "endocervical carcinoma",
-    "lt": 2,
+    "lt": 4,
     "lv": 2,
     "r": 3,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de FOTIVDA 890 MICROGRAMOS…",
@@ -9468,17 +9490,6 @@
     "x": 0
    },
    {
-    "t": "Cemiplimab",
-    "u": "/drugs/cemiplimab/",
-    "l": "L5",
-    "i": "Carcinoma adenoescamoso de vesícula biliar",
-    "lt": 2,
-    "lv": 1,
-    "r": 2,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de LIBTAYO 350 MG CONCENTRADO…",
-    "x": 0
-   },
-   {
     "t": "Ceritinib",
     "u": "/drugs/ceritinib/",
     "l": "L5",
@@ -9652,17 +9663,6 @@
     "lv": 1,
     "r": 2,
     "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de TYBOST 150mg comprimidos…",
-    "x": 0
-   },
-   {
-    "t": "Cobimetinib",
-    "u": "/drugs/cobimetinib/",
-    "l": "L5",
-    "i": "amyotrophic lateral sclerosis",
-    "lt": 2,
-    "lv": 1,
-    "r": 1,
-    "rs": "Se cita la sección 4.1 Indicaciones terapéuticas de la ficha técnica española de COTELLIC 20 MG COMPRIMIDOS…",
     "x": 0
    },
    {

@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00776
 monitor_inn: "Oxcarbazepine"
 predicted_indications: ["restless legs syndrome"]
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Oxcarbazepina: nueva indicación predicha, Síndrome de piernas inquietas (restless legs syndrome) (nivel de evidencia L4). En España, autorizaciones de la AEMPS: 15 (comercializadas: 13)"
 ---
 
@@ -82,16 +82,16 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 | Número de Autorización | Nombre del Producto | Forma Farmacéutica | Titular | Estado |
 |---------|------|------|------|------|
-| 73651 | OXCARBAZEPINA NORMON 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Laboratorios Normon S.A. | Comercializada |
-| 74473 | OXCARBAZEPINA TECNIGEN 600 mg COMPRIMIDOS EFG | COMPRIMIDO | Tecnimede España Industria Farmaceutica S.A. | Comercializada |
-| 63093 | TRILEPTAL 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Novartis Farmaceutica S.A. | Comercializada |
-| 77769 | OXCARBAZEPINA PENSA 300 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Towa Pharmaceutical S.A. | Comercializada |
-| 77723 | OXCARBAZEPINA CINFA 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Laboratorios Cinfa S.A. | Comercializada |
 | 77722 | OXCARBAZEPINA CINFA 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Laboratorios Cinfa S.A. | Comercializada |
+| 73651 | OXCARBAZEPINA NORMON 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Laboratorios Normon S.A. | Comercializada |
+| 77769 | OXCARBAZEPINA PENSA 300 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Towa Pharmaceutical S.A. | Comercializada |
+| 74473 | OXCARBAZEPINA TECNIGEN 600 mg COMPRIMIDOS EFG | COMPRIMIDO | Tecnimede España Industria Farmaceutica S.A. | Comercializada |
+| 73650 | OXCARBAZEPINA NORMON 600 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Laboratorios Normon S.A. | Comercializada |
+| 63095 | TRILEPTAL 600 mg COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO RECUBIERTO CON PELÍCULA | Novartis Farmaceutica S.A. | Comercializada |
 | 74472 | OXCARBAZEPINA TECNIGEN 300 mg COMPRIMIDOS EFG | COMPRIMIDO | Tecnimede España Industria Farmaceutica S.A. | Comercializada |
-| 68675 | OXCARBAZEPINA VIATRIS 600 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG. | COMPRIMIDO RECUBIERTO CON PELÍCULA | Viatris Limited | Comercializada |
+| 77723 | OXCARBAZEPINA CINFA 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Laboratorios Cinfa S.A. | Comercializada |
 | 68674 | OXCARBAZEPINA VIATRIS 300 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Viatris Limited | Comercializada |
-| 77761 | OXCARBAZEPINA PENSA 600 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Towa Pharmaceutical S.A. | Comercializada |
+| 68675 | OXCARBAZEPINA VIATRIS 600 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG. | COMPRIMIDO RECUBIERTO CON PELÍCULA | Viatris Limited | Comercializada |
 
 Se muestran 10 de 15 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

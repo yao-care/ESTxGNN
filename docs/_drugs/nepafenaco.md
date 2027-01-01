@@ -8,8 +8,8 @@ indication_count: 10
 drugbank_id: DB06802
 monitor_inn: "Nepafenac"
 predicted_indications: ["eye disease", "optic papillitis", "hypotrichosis simplex of the scalp", "seborrheic keratosis", "von Hippel anomaly", "congenital hypotrichosis milia", "mcpherson robertson cammarano syndrome", "lagophthalmos", "vulvar inverted follicular keratosis", "vitreous detachment"]
-last_modified_at: 2026-12-25
-description: "Nepafenaco: nueva indicación predicha, Enfermedad ocular (eye disease) (nivel de evidencia L1). En España, autorizaciones de la AEMPS: 8 (comercializadas: 4; autorizadas no comercializadas: 4)"
+last_modified_at: 2027-01-01
+description: "Nepafenaco: nueva indicación predicha, Enfermedad ocular (eye disease) (nivel de evidencia L1). En España, autorizaciones de la AEMPS: 9 (comercializadas: 4; autorizadas no comercializadas: 5)"
 ---
 
 # Nepafenaco
@@ -49,8 +49,8 @@ Nepafenaco es un antiinflamatorio no esteroideo de uso oftálmico tópico, comer
 | Nueva Indicación Predicha | Enfermedad ocular (eye disease) |
 | Puntaje de Predicción TxGNN | 0.9985 |
 | Nivel de Evidencia | L1 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 8; autorizadas no comercializadas: 4) |
-| Número de Autorizaciones | 8 (comercializadas: 4) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 9; autorizadas no comercializadas: 5) |
+| Número de Autorizaciones | 9 (comercializadas: 4) |
 | Decisión Recomendada | Proceed with Guardrails |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -112,7 +112,7 @@ Se muestran 5 de las 8 autorizaciones registradas, priorizando las vigentes. La 
 | 107433003 | NEVANAC 3mg/ml colirio en suspension | COLIRIO EN SUSPENSIÓN | Novartis Europharm Limited | Comercializada |
 | 107433003IP | NEVANAC 3MG/ML COLIRIO EN SUSPENSION | COLIRIO EN SUSPENSIÓN | Novartis Europharm Limited | Autorizada, no comercializada |
 
-Se muestran 5 de 8 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+Se muestran 5 de 9 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
 

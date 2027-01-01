@@ -5,7 +5,7 @@ parent: Solo predicción del modelo (L5)
 nav_order: 289
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Enfortumab Vedotin: nueva indicación predicha, Lepra (nivel de evidencia L5). Indicación original: No disponible en los datos compilados (el texto de indicación de las…"
 monitor_inn: "enfortumab vedotin"
 predicted_indications: ["leprosy", "multiple endocrine neoplasia", "cytomegalovirus infection", "candidiasis", "cerebral infarction", "HIV infectious disease", "homozygous familial hypercholesterolemia", "malignant catarrh", "infectious bovine rhinotracheitis"]
@@ -49,8 +49,8 @@ El modelo TxGNN (aprendizaje profundo) predice que podría ser efectivo para **l
 | Nueva Indicación Predicha | Lepra |
 | Puntaje de Predicción TxGNN | 0,9953 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 3 de 5; autorizadas no comercializadas: 2) |
-| Número de Autorizaciones | 5 (comercializadas: 3) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 3 de 7; autorizadas no comercializadas: 4) |
+| Número de Autorizaciones | 7 (comercializadas: 3) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -80,8 +80,10 @@ Actualmente no hay literatura relacionada disponible.
 | 1211615002IP1 | PADCEV 30 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Astellas Pharma Europe B.V. | Comercializada |
 | 1211615001IP | PADCEV 20 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Astellas Pharma Europe B.V. | Autorizada, no comercializada |
 | 1211615002IP | PADCEV 30 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Astellas Pharma Europe B.V. | Autorizada, no comercializada |
+| 1211615001IP1 | PADCEV 20 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Astellas Pharma Europe B.V. | Autorizada, no comercializada |
+| 1211615002IP2 | PADCEV 30 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION | POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN | Astellas Pharma Europe B.V. | Autorizada, no comercializada |
 
-Se muestran las 5 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+Se muestran las 7 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
 

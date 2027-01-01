@@ -8,8 +8,8 @@ indication_count: 10
 drugbank_id: DB00916
 monitor_inn: "Metronidazole"
 predicted_indications: ["pneumocystosis", "punctate epithelial keratoconjunctivitis", "ulcerative proctosigmoiditis", "nocardiosis", "postmenopausal atrophic vaginitis", "Cryptococcal meningitis", "papillary conjunctivitis", "myiasis", "cap polyposis", "ulceration of vulva"]
-last_modified_at: 2026-12-25
-description: "Metronidazol: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 17 (comercializadas: 11; autorizadas no comercializadas: 2)"
+last_modified_at: 2027-01-01
+description: "Metronidazol: nueva indicación predicha, Neumocistosis (pneumocystosis) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 17 (comercializadas: 12; autorizadas no comercializadas: 1)"
 ---
 
 # Metronidazol
@@ -51,8 +51,8 @@ La evidencia real es por tanto nula (nivel L5) y la recomendación es **Hold**.
 | Nueva Indicación Predicha | Neumocistosis (pneumocystosis) |
 | Puntaje de Predicción TxGNN | 0.9999 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 11 de 17; autorizadas no comercializadas: 2; revocadas o suspendidas: 4) |
-| Número de Autorizaciones | 17 (comercializadas: 11) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 12 de 17; autorizadas no comercializadas: 1; revocadas o suspendidas: 4) |
+| Número de Autorizaciones | 17 (comercializadas: 12) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -92,12 +92,12 @@ Se recuperaron 10 publicaciones, ninguna es un ECA y ninguna evalúa metronidazo
 | 60536 | ROZEX 7,5 MG/G GEL | GEL | Laboratorios Galderma S.A. | Comercializada |
 | 34985 | FLAGYL 500 mg COMPRIMIDOS VAGINALES | COMPRIMIDO VAGINAL | Laboratorios Fidia Farmaceutica S.L. | Comercializada |
 | 47656 | FLAGYL 125mg/5 ml SUSPENSION ORAL | SUSPENSIÓN ORAL | Laboratorios Fidia Farmaceutica S.L. | Comercializada |
+| 90065 | METRONIDAZOL BASI 5 MG/ML SOLUCION PARA PERFUSION EFG | SOLUCIÓN PARA PERFUSIÓN | Laboratorios Basi Industria Farmaceutica S.A. | Comercializada |
 | 89284 | INTIZOL VAGINAL 1.000 MG OVULOS | ÓVULO | Seid S.A. | Comercializada |
 | 84614 | METRONIDAZOL AUROVITAS 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG | COMPRIMIDO RECUBIERTO CON PELÍCULA | Aurovitas Spain, S.A.U. | Comercializada |
 | 63884 | METRONIDAZOL VIÑAS 7,5 MG/G GEL | GEL | Laboratorios Vinas S.A. | Comercializada |
 | 68091 | METRONIDAZOL ALTAN 5 MG/ML SOLUCION PARA PERFUSION EFG | SOLUCIÓN PARA PERFUSIÓN | Altan Pharmaceuticals Sa | Comercializada |
 | 62223 | METRONIDAZOL NORMON 250 mg COMPRIMIDOS EFG | COMPRIMIDO | Laboratorios Normon S.A. | Comercializada |
-| 35034 | FLAGYL 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA | COMPRIMIDO | Laboratorios Fidia Farmaceutica S.L. | Comercializada |
 
 Se muestran 10 de 17 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 

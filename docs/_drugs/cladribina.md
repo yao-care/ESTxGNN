@@ -8,8 +8,8 @@ indication_count: 7
 drugbank_id: DB00242
 monitor_inn: "Cladribine"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "liver sarcoma"]
-last_modified_at: 2026-12-25
-description: "Cladribina: nueva indicación predicha, Rabdomiosarcoma embrionario parameníngeo (parameningeal embryonal rhabdomyosarcoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 11 (comercializadas: 4; autorizadas no comercializadas: 7)"
+last_modified_at: 2027-01-01
+description: "Cladribina: nueva indicación predicha, Rabdomiosarcoma embrionario parameníngeo (parameningeal embryonal rhabdomyosarcoma) (nivel de evidencia L5). En España, autorizaciones de la AEMPS: 12 (comercializadas: 4; autorizadas no comercializadas: 8)"
 ---
 
 # Cladribina
@@ -51,8 +51,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Rabdomiosarcoma embrionario parameníngeo (parameningeal embryonal rhabdomyosarcoma) |
 | Puntaje de Predicción TxGNN | 0.9977 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 11; autorizadas no comercializadas: 7) |
-| Número de Autorizaciones | 11 (comercializadas: 4) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: 4 de 12; autorizadas no comercializadas: 8) |
+| Número de Autorizaciones | 12 (comercializadas: 4) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -88,7 +88,7 @@ Actualmente no hay literatura relacionada disponible para esta indicación.
 | 91781 | CLADRIBINA PHAROS 10 MG COMPRIMIDOS EFG | COMPRIMIDO | Pharos Pharmaceutical Oriented Services Ltd. | Autorizada, no comercializada |
 | 91804 | CLADRIBINA VIATRIS 10 MG COMPRIMIDOS EFG | COMPRIMIDO | Viatris Limited | Autorizada, no comercializada |
 
-Se muestran 10 de 11 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
+Se muestran 10 de 12 autorizaciones con este principio activo en los datos de CIMA (AEMPS); primero las comercializadas.
 
 <!-- licenses:end -->
 

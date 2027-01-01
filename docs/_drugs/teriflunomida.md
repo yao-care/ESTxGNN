@@ -4,7 +4,7 @@ title: Teriflunomida
 parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 1033
 drugbank_id: DB08880
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Teriflunomida: usos conocidos y estado de mercado en España; actualmente sin nueva indicación candidata"
 predicted_indications: []
 indication_count: 0
@@ -41,7 +41,7 @@ Nivel de evidencia: **N/A** | Indicaciones predichas: **0**
 | Item | Contenido |
 |------|------|
 | Indicación Original | No consta en los datos locales |
-| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 12; autorizadas no comercializadas: 6; revocadas o suspendidas: 2) |
+| Estado de Mercado en España | Comercializado (autorizaciones comercializadas: al menos 12; autorizadas no comercializadas: 5; revocadas o suspendidas: 3) |
 | Número de Autorizaciones | al menos 20 |
 
 ## Información de Mercado en España
