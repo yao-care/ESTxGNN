@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamida. 10 indicaciones predichas."
 permalink: /news/acetazolamida/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Acetazolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamida?">
-<strong>Acetazolamida</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamida</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <p><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal - La Prensa de Reynosa](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbHg1dmo5Rk11VHJPbDdFZGwyNnd5Wl9uT2YxbkhqM0hHRXVRVTJGWkwyWU4zVFV1ckJXRjY4OE9FUkNiMkUzLXR0V3RZN25NZTk3OVoxdUJfM1BidlJFZlMxZnNRTHN4enpDcmRRVGFJMTgweGpOaWtZclFSVDZ1U0d5T2ZBTnlrTHQxV1FQYUdQN3JsSDBxcmFlUU12aEFVRThjc0FhX1RBaExfUnNPd3JrcTlOVW9kTC1xZlF6bWF3bnBXZW91TnRDQ2xMRGs?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obstrucción intestinal</span>
+
+<span class="news-basis">Relación: “obstrucción intestinal” → indicación predicha «intestinal obstruction» (L5)</span>
+
+Fuente: [La Prensa de Reynosa](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbHg1dmo5Rk11VHJPbDdFZGwyNnd5Wl9uT2YxbkhqM0hHRXVRVTJGWkwyWU4zVFV1ckJXRjY4OE9FUkNiMkUzLXR0V3RZN25NZTk3OVoxdUJfM1BidlJFZlMxZnNRTHN4enpDcmRRVGFJMTgweGpOaWtZclFSVDZ1U0d5T2ZBTnlrTHQxV1FQYUdQN3JsSDBxcmFlUU12aEFVRThjc0FhX1RBaExfUnNPd3JrcTlOVW9kTC1xZlF6bWF3bnBXZW91TnRDQ2xMRGs?oc=5)
+
+---
 
 ### [Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal - La Prensa de Reynosa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPLXZXVllQMHlwZHlkN2g0b1paQ0RlQWIxLWFnYWhwYTQ4cF9GQm84SGRyRS1Jc1ZGVTJ5Q3Bkbk1qY3VEOTFMTk94NGs5SFFBdU5DTjh2Q3VLRnY2ZDAzeW9MZ2NVNldQQ3hoMXpPZHRramFMdWR5TVJGRVU4ZHhBdndFakhMUjBqMDJTTWdJdzAyaWktMklKeVZiLUhaNjV0aGY4Ri1OUl90cDcySlVKcUhvaG1laGFhUzVxTXlrNnhnZHg1SUlhRXdTWW9EZw?oc=5)
 

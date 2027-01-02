@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazol. 10 indicaciones predichas."
 permalink: /news/tinidazol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Tinidazol
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>26 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (26)
 
 ### [Campagne Vih/sida - ANTARA Foto](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DQm1nNldRR1RIWHNwSHlWYnQ4WHF5dk5tNW0xUk1OZUxhODJzNHFxZm96TlN4bVRRME9rMFJMQ3BiRUlGTVdxNU1FUmdFb3RqVWJqQ19KaVpMWERaU3hOdHZkaVgxcktTd2c?oc=5)
 
@@ -301,16 +301,6 @@ Fuente: [ValmiñorTV](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRVpsa
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOUltRkZuWmFaNTlxN0ptUUxGeW5leXozX2Ryb1ZzNFVzcG9OTEFMaEFpZFAycmtaR3pxbm4wOXc4MWhtVGFVcmhFWVFqT2JqM2tuNzAyQzVpRDBURFg1MlZRSEtsMXl6MGFQS2VQU3RMaDd5aTU2TTF3WmpiV2ZYVkRMZUNrYnZRa2FEY1FrOFczZ3p6VGVxQTF3akhoLUNMYlNpd25vUEhQbGt3ejZlLUZwWllzRllXaVJFQ3R4MVF0bEVsaThWczE1d29qa1NwRmE5REF5QUbSAdgBQVVfeXFMT3ZVczdNMXpTQU1nbm9lOXZTZHo5LXYxMEU4Y0Rqc09rZFRWVlJQZHhVdEktbkFrMnB2elpiTHp6QXpfSXZ4RERLcTdtcnhaN1ZZRUt5aTV6WFJ0R1dQUGhQU2VCNllzRUh3VnpCY19Vd08xLTJzaTEzQzNBdHk3NmpBY2JfeHE2aFJDZURUcTFxLWZWcHd1TWZZVEh5M0JraEVNdGt4dmlTRWN2VHRLSDgxTGN5OGFVZ284TjMweERiLXRydUVLaHMtNFhkcTdObEpfMHVMT3U4?oc=5)
-
----
-
-### [AMLEGA exige un Pacto de Estado frente a los discursos de odio hacia los grupos en situación de vulnerabilidad en el Día Mundial contra el Sida - Melilla Hoy](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbktjVTR5cmd1UHJNY3Nmd0l3MWdxamVhRDlyWDBGWkgxMGU1OXpfOV9ZbnZmRm9NRHpWZUt3ZV9wTDdHaTZ5ZkpRVU01eFRfNGcwamYxX2lZaVlwcDY4NWNMNkpsSUN2OWh0S3I2R285b2tmb0h4NEc5dC1ubzRhbjUyaWpjMXpESThfRGJuek82WFp0eWlBZl9TaXFrazc2ZVJvbl9kcHlHZlF0akVJcWhoUDBkYXltRnZ2RmFDbkRBOFQ4SmlVUm9lVEVMUnNSM0pOSmgyQ3dpLUpWX016WWV3S1lDWUpCUkd0VjhqMnJycVYyem0zT3h30gH_AUFVX3lxTE8zU3dzMEYwN0RkRzYwZHA5RHJLSHM5TFRvRldtUHlrWG9YMmRhTzJnazRqdnBJbm1EYU95X2VWM3dJMUozeGZyNXVGa29sVm5rdFVxVjVHVG96bzUydk1qeV9Pb2pBMjBWSGZGSWxNNmFkd2tmcUlFOTR6MmlIZ0hodUFfMVY5YXJwWnoyOXRVTzJTTHdvdnBaYjQzN1lxVkFUam5DZ1NfQlFXVzZUb1dFZUZsR3ktTDF2UXZOWi1LSmt0QUlNSWRuSHktSjFRMHpFLVYwRHFVYWRZOFlIbWJkckl4cVdqYUFHWkhWWlJZa2dNdWtZQUI4aHZmaTIwVQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [Melilla Hoy](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbktjVTR5cmd1UHJNY3Nmd0l3MWdxamVhRDlyWDBGWkgxMGU1OXpfOV9ZbnZmRm9NRHpWZUt3ZV9wTDdHaTZ5ZkpRVU01eFRfNGcwamYxX2lZaVlwcDY4NWNMNkpsSUN2OWh0S3I2R285b2tmb0h4NEc5dC1ubzRhbjUyaWpjMXpESThfRGJuek82WFp0eWlBZl9TaXFrazc2ZVJvbl9kcHlHZlF0akVJcWhoUDBkYXltRnZ2RmFDbkRBOFQ4SmlVUm9lVEVMUnNSM0pOSmgyQ3dpLUpWX016WWV3S1lDWUpCUkd0VjhqMnJycVYyem0zT3h30gH_AUFVX3lxTE8zU3dzMEYwN0RkRzYwZHA5RHJLSHM5TFRvRldtUHlrWG9YMmRhTzJnazRqdnBJbm1EYU95X2VWM3dJMUozeGZyNXVGa29sVm5rdFVxVjVHVG96bzUydk1qeV9Pb2pBMjBWSGZGSWxNNmFkd2tmcUlFOTR6MmlIZ0hodUFfMVY5YXJwWnoyOXRVTzJTTHdvdnBaYjQzN1lxVkFUam5DZ1NfQlFXVzZUb1dFZUZsR3ktTDF2UXZOWi1LSmt0QUlNSWRuSHktSjFRMHpFLVYwRHFVYWRZOFlIbWJkckl4cVdqYUFHWkhWWlJZa2dNdWtZQUI4aHZmaTIwVQ?oc=5)
 
 ---
 

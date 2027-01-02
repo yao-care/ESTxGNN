@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre obstrucción intestinal (intestinal obstruction)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre obstrucción intestinal (intestinal obstruction). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre obstrucción intestinal (intestinal obstruction). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre obstrucción intestinal (intestinal obstruction)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre obstrucción intestinal (intestinal obstruction)?">
-<strong>obstrucción intestinal (intestinal obstruction)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>obstrucción intestinal (intestinal obstruction)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «obstrucción intestin
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal - La Prensa de Reynosa](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbHg1dmo5Rk11VHJPbDdFZGwyNnd5Wl9uT2YxbkhqM0hHRXVRVTJGWkwyWU4zVFV1ckJXRjY4OE9FUkNiMkUzLXR0V3RZN25NZTk3OVoxdUJfM1BidlJFZlMxZnNRTHN4enpDcmRRVGFJMTgweGpOaWtZclFSVDZ1U0d5T2ZBTnlrTHQxV1FQYUdQN3JsSDBxcmFlUU12aEFVRThjc0FhX1RBaExfUnNPd3JrcTlOVW9kTC1xZlF6bWF3bnBXZW91TnRDQ2xMRGs?oc=5)
+
+2026-12-29
+
+Fuente: [La Prensa de Reynosa](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbHg1dmo5Rk11VHJPbDdFZGwyNnd5Wl9uT2YxbkhqM0hHRXVRVTJGWkwyWU4zVFV1ckJXRjY4OE9FUkNiMkUzLXR0V3RZN25NZTk3OVoxdUJfM1BidlJFZlMxZnNRTHN4enpDcmRRVGFJMTgweGpOaWtZclFSVDZ1U0d5T2ZBTnlrTHQxV1FQYUdQN3JsSDBxcmFlUU12aEFVRThjc0FhX1RBaExfUnNPd3JrcTlOVW9kTC1xZlF6bWF3bnBXZW91TnRDQ2xMRGs?oc=5)
+
+---
 
 ### [Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal - La Prensa de Reynosa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPLXZXVllQMHlwZHlkN2g0b1paQ0RlQWIxLWFnYWhwYTQ4cF9GQm84SGRyRS1Jc1ZGVTJ5Q3Bkbk1qY3VEOTFMTk94NGs5SFFBdU5DTjh2Q3VLRnY2ZDAzeW9MZ2NVNldQQ3hoMXpPZHRramFMdWR5TVJGRVU4ZHhBdndFakhMUjBqMDJTTWdJdzAyaWktMklKeVZiLUhaNjV0aGY4Ri1OUl90cDcySlVKcUhvaG1laGFhUzVxTXlrNnhnZHg1SUlhRXdTWW9EZw?oc=5)
 

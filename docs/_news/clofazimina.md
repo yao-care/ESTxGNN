@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clofazimina. 3 indicaciones predichas."
 permalink: /news/clofazimina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Clofazimina
@@ -64,6 +64,16 @@ Fuente: [EL INFORMADOR - Santa Marta, Colombia](https://news.google.com/rss/arti
 <span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [El Alteño](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXNpb2lNVXk3cFJvUHpHWUlkaElYdzRYOVl0OWNPd2dWdDB5ZHREMDRVVkExck1PWXhhVW52S2xuVTJLdDk2ZVpCbzJoa2Q4VDQ1ZlE2T3FPajhhSFZKeXdNbmlvRE5yb1ItQ0N4N2pWbDR6UFdVczJwdWNEdWhyOEJVUTduODJHWldObHItb0JDSVVUaUhBMzZmNnlwZTgyQ2hqWU5sMXlNWUtWeGd5ZFRGaWY0ZW1PQWV5WWlB?oc=5)
+
+---
+
+### [La malaria vuelve a ganar terreno mientras se amplía la vacunación - Razón y Saber](https://news.google.com/rss/articles/CBMijwFBVV95cUxQc2NNbDNYTXNVSFd4UWx5MVJITkU3ZlRNSnpia3MxdlRvUUNqWmRqQ1BjQ202M05TUXhMaXNSY2YwdHZNRHNibGZvWUQ2MkFVOVRza1h1RFZQdElrc0hRMHV5VHhBZG1hdVJsX1JCcGpSNndCUC1TZ00tZE1JZEluLXd5VWNRWGE1em1xZDM3MA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Razón y Saber](https://news.google.com/rss/articles/CBMijwFBVV95cUxQc2NNbDNYTXNVSFd4UWx5MVJITkU3ZlRNSnpia3MxdlRvUUNqWmRqQ1BjQ202M05TUXhMaXNSY2YwdHZNRHNibGZvWUQ2MkFVOVRza1h1RFZQdElrc0hRMHV5VHhBZG1hdVJsX1JCcGpSNndCUC1TZ00tZE1JZEluLXd5VWNRWGE1em1xZDM3MA?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Fuente: [Noticias - Énfasis](https://news.google.com/rss/articles/CBMitgFBVV95c
 <span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [Diario Vía Libre](https://news.google.com/rss/articles/CBMibEFVX3lxTE5xa1R0Sklkc0JlY0ctR0dlck93VVNpd1k4RWU3aE1UUlVFSlY2WWxZTUlIU3dfWFM0dHYyTmx4SFZjWHhySHlsTmJ6dmRxUjdsTUZTYmhGR05WVjYtZEpPckIxQnM4UjhQWjBiVw?oc=5)
-
----
-
-### [Hidalgo recibe reconocimiento nacional por ausencia de transmisión autóctona de paludismo - Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">paludismo</span>
-
-<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [Diario Noti7](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSWgxc09RUXRZaTlkNy10UlRUUGRsTnVaVU5UYmxXQXJiQjB1UWNoX2FCNFNvUGI0YVBwM2ZjY0FjU3ZWd182S1YzMDFHN3dzbVE?oc=5)
 
 ---
 

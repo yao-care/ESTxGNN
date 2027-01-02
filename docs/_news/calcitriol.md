@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Calcitriol. 5 indicaciones predichas."
 permalink: /news/calcitriol/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Calcitriol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Calcitriol?">
-<strong>Calcitriol</strong> tiene actualmente <strong>3 noticias</strong> y 5 indicaciones predichas.
+<strong>Calcitriol</strong> tiene actualmente <strong>2 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Calcitriol con las �
 <p><a href="{{ '/drugs/calcitriol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (2)
 
 ### [#Fallos Se indemniza a una mujer con raquitismo hipofosfatémico por la difusión y las burlas realizadas sobre su imagen a través de redes sociales - al día | argentina](https://news.google.com/rss/articles/CBMioAJBVV95cUxOa25GbEpPYVplNUF0cVQ0bDgyVUp5QU5ac0YxWmFjYW9sdEJHcGpyUzlsSWFVallHaEZiZDJLUk4tS2xlVUJ6bXRoaU5WUVZzZkpHZ3FUbFAzNjF4a0ltWmxNZ0hsRjk2Q0VnUVZXdmF6cG4yMVd2Z0hhZGJjSE4wWE1NSExHc3lYTVpaa1dGdWRQTUprV2NXd2FYREJNQ2xpRUVEX2dqbzZ2dEdjRW05LXV5bXVLdlpicVNEUEVxc2ZtdnRzVXRnXy02aU9ZMkJlSFM1UjNmcWFDSF9WY19lcl83SWx2eEhYem9UOXg3NDBqVGNfYklaTmFEMFJCd2d6dVlrWVJDNzlZZ0NNZGlDQVBoaDl4dXlEaTA4ZTI3QU7SAaYCQVVfeXFMUGE3VUliRnhTZmp1aFM0NGRySm5LME1LRUY5UnE0c2JnVnpVWHRseVQwU1JtaTFHNkpaR3REWVpuWTB5SWNoZ2tET1pTeDRocFdjUDQzNF9GRzUwWjF0LXIxYm5YdUtoMlROQXprX3EwUlprbEtGWWloNVFtY1BabVByTlRhUlRiUHh2anM0TmtSTm5WdzVTcmczWFZieWpsY0FISEJXelFVeHE5RXFnWjFkVlIteUVDS1pwZzF4M1FGaUpfRGNFVi1YR0RnTVZYRkJQSUpJSEEzRjNYX1RsbTd5VENUYXE1Rm5KRzZNZWIzMlE3TnJTZW4xSjYxWW1reWpVQ1FGeWpzREt6ZV9FSWMxQnc3bG1lYzdUMVkwOGxMbDhvNExn?oc=5)
 
@@ -56,16 +56,6 @@ Fuente: [al día | argentina](https://news.google.com/rss/articles/CBMioAJBVV95c
 <span class="news-basis">Relación: “déficit de vitamina D” → indicación predicha «deficiencia de vitamina D obsoleta (obsolete vitamin D deficiency)» (L5)</span>
 
 Fuente: [Primera Edición](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFBQOTBKX3RxbDh5ODdhZDFDQjlIZDNMR25ETTlHVDNqc2w1SXpuR1pYNmxNNFhoUEs2X3o0X2pMWnZqT250LTNhWlFpQlB0SHdNR096dEF5M0lJbDB5LTdzWGQyaWpDY3VBVlhRREYzUkhEX1VoVjJxdDItY0NKczNMclFveW1BZzNDbURGbXJmM0JTajJXNkNvY0ltQmRsU2V3YmFYaXo4RGZzRF9PRl9Md3RfelVpVXRsRW84TXNOYlE?oc=5)
-
----
-
-### [El 70% de los españoles tiene déficit de vitamina D en invierno: síntomas y dosis recomendada](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnYWY0ZkZ4OW9xaVZ2bW9aUTNhVHVDQ0xpaktXaGg0TFEwSWR3ZmZHTlhYd1otSXdMQW1SUk9VQzZZc2JMdWdQaUQtU1N4b1pEZUtkcEtCOWktSElYV1FRUXV6OU1NYUFBU1V6dHV0SFBLLWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">déficit de vitamina D</span>
-
-<span class="news-basis">Relación: “déficit de vitamina D” → indicación predicha «deficiencia de vitamina D obsoleta (obsolete vitamin D deficiency)» (L5)</span>
-
-Fuente: [Qué.es](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnYWY0ZkZ4OW9xaVZ2bW9aUTNhVHVDQ0xpaktXaGg0TFEwSWR3ZmZHTlhYd1otSXdMQW1SUk9VQzZZc2JMdWdQaUQtU1N4b1pEZUtkcEtCOWktSElYV1FRUXV6OU1NYUFBU1V6dHV0SFBLLWc?oc=5)
 
 ---
 

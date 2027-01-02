@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pioglitazone. 9 indicaciones predichas."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Pioglitazone
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Pioglitazone con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [¿Tomas metformina? ¿Ya no es la primera opción para tratar la diabetes? - El Comercio](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbExCVC1tQTVQeURxZ09mdzlGclF2cnpPZmNWalctaE01MGVOY2N1akFROHBHNFlHdTlvRmlBY0d3LW9Rd21XbHdrRi14elNPcHhkTFhsOGp0aEl6b2tDeFZpcGpPUjc0eVFUV2huMlMzTS1MTm95ZFhGLTBsZkNJNG1lNjlaZDZ0SU1PS1ZpbVR1QQ?oc=5)
+
+2027-01-02 <span class="news-drug-tag">Metformina</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relación: “diabetes” → indicación original</span>
+
+Fuente: [El Comercio](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbExCVC1tQTVQeURxZ09mdzlGclF2cnpPZmNWalctaE01MGVOY2N1akFROHBHNFlHdTlvRmlBY0d3LW9Rd21XbHdrRi14elNPcHhkTFhsOGp0aEl6b2tDeFZpcGpPUjc0eVFUV2huMlMzTS1MTm95ZFhGLTBsZkNJNG1lNjlaZDZ0SU1PS1ZpbVR1QQ?oc=5)
+
+---
 
 ### [Sanidad comunica un desabastecimiento de casi tres semanas que afecta a un conocido tratamiento para la diabetes - Redacción Médica](https://news.google.com/rss/articles/CBMinwJBVV95cUxPRUtEdFEyLUlJT2tGU0dRbnlsLUZ3QnVMajdnU0FMNFlmZWtqbTNqTGlfN0FTLWhHMnNFYlRRelJjQm9OOUFvaXVpMGwwSVByUlo4ZEhhTGxwSlVqZzUwYlE5NzJ5VGdRclRXT3JQdFNlTHFuTGZzX09wZkhyYWpHWi1DdTA4ZlRKbm56OHdwNkJnVGJVQnQwdVJTZm5jZlpma1NBYWo3eVlvNkpUQUZrUkdsNzJuY0I4Tmp1SHdOQ0M2UDRsVWhQaVI3dEswRUNzdmtzeVpacndnby03VTIxVXdTcHBTMzNhRmpuQkhhaVQ4LWRaOHNXVWI2NW1McDJHdWZBR2YxMjM2ZTJBWUVfdHVaaGVpNVByQlV0V0xzUdIBpAJBVV95cUxOQ1lnVkpiRFRaLU5Ick4ySGo0T25xYlZuTEYtRF9JMzh2YnFYSmd4Q2V6b0RoVEhEVUZ6LVlzQ2ZxQWU1WTAxLVBiTzVxdWFlNTg3bjRBYVdVMVdIME8wLTdpZWIxSkpoaDZKTnFudC1FQkNFd0RoTkl3WXluV1FKaXhJckhfb0FFZmxFOWN4X1BRdE9OZ0Q3M2o1bGFiaWJWVlhuOVpHbkNscXJPQnM3WjJZeFZINmNYSURnTHBsRE11MndHeHJGZjFJV2pfSUE5Nk4zMVZJRXVGU294a2N1RkozSkFaNnQ3TzYtNFBPeDZFWTR4NHdxNGZrYnBtb2FyVE1McVdzbVBhOFVUSlpSZ2lycC1OaklhUjBpeUpuT2tnelVt?oc=5)
 
@@ -530,16 +540,6 @@ Fuente: [Telemundo Nueva Inglaterra](https://news.google.com/rss/articles/CBMiuw
 <span class="news-basis">Relación: “diabetes” → indicación original</span>
 
 Fuente: [Telemundo Dallas](https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1lwY2tQeUFuSDRsRDNNQVlGa3FrLUI5aktJbGkweWtpa3F2Sno4U1c2THBBSU00SHcyeWVkMXVaYWYzYmNUNmd6SThrdzY0RkM0cElPZFdiSi10TDYtU2Vxc2w4OEI2X0ZLQTNmdUdnOWdsT1FnRzNMczQweWhDdnZscHpCSXJPeXpQUFdaQ1hCaG92eU5EZlRYeURKSFg5VkFGWGhWSi1EZEhzRm5N0gG3AUFVX3lxTFAyakhyQkVmSHNJRlYtTGRVWTdxUWUydHJfeDNidWhsMklYbWRSckdtZ1VWRWpSSW1zOW9MQV9XQ05KSUlMMTlQMnR5dmRSbHhxcER6Sk90OWxaRTRwZ19QTm5XUzFRSzNjSjhrRm5iM0FTYW1nWXVpU0dVeGtCcFdqWjdyTi0zWExrbFd6MGd6bVAtdGlvdEVHTXFhN1NOYzgtbDR2VGI2WmJtSnIyTjN2b2gyaGE2aw?oc=5)
-
----
-
-### [Asamblea aprueba reforma a la Ley de Diabetes: ¿qué cambia para los pacientes?](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmlQeUk2UDNMUVFjSVBUd2Ziakxkdm1sei1YOUt4TzdqY3V1YXBUREpBM2FtTlc3MVRfNXlkejYxOVNLUHdERWJQMDJfZ0gzdjZqVXh6MGdkU0NRVWQ2aFpfdnp6ckpWU0R6SFhmaWFIYzR5aEVRSXRQZzZEZmR5Z1Jndk1XWFlRZjhpSFlCVS1QeDhXOUY5aW9rYlRfdk1yczFRbFU1cUZXZ1BFR2NPX2xPSDhfSEtvaU9ZT1F4OHJjQ2N3LVVqUmZrdkI5Y1F5Uks5alAzaUE3MGpmY2xCRUI4QU9obUVzNDI4NWdzWmprdDFBYXpFSFZTTmsxbzZWZUYtNGtxcWo1aXNhZHBj?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Relación: “diabetes” → indicación original</span>
-
-Fuente: [elmercurio.com.ec](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmlQeUk2UDNMUVFjSVBUd2Ziakxkdm1sei1YOUt4TzdqY3V1YXBUREpBM2FtTlc3MVRfNXlkejYxOVNLUHdERWJQMDJfZ0gzdjZqVXh6MGdkU0NRVWQ2aFpfdnp6ckpWU0R6SFhmaWFIYzR5aEVRSXRQZzZEZmR5Z1Jndk1XWFlRZjhpSFlCVS1QeDhXOUY5aW9rYlRfdk1yczFRbFU1cUZXZ1BFR2NPX2xPSDhfSEtvaU9ZT1F4OHJjQ2N3LVVqUmZrdkI5Y1F5Uks5alAzaUE3MGpmY2xCRUI4QU9obUVzNDI4NWdzWmprdDFBYXpFSFZTTmsxbzZWZUYtNGtxcWo1aXNhZHBj?oc=5)
 
 ---
 

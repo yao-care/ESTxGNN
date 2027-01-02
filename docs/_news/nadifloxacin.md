@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nadifloxacin. 1 indicaciones predichas."
 permalink: /news/nadifloxacin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Nadifloxacin
@@ -27,7 +27,7 @@ Esta página combina las indicaciones predichas por IA para Nadifloxacin con las
 <ul>
 <li><strong>Nivel de evidencia</strong>: L5</li>
 <li><strong>Indicaciones predichas (1)</strong>:<ul>
-<li class="indication-matched">malaria<span class="indication-tag">📰 malaria</span></li>
+<li class="indication-matched">malaria<span class="indication-tag">📰 paludismo</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
@@ -102,6 +102,16 @@ Fuente: [PMFarma](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0w2a1k1N
 <span class="news-basis">Relación: “Acné” → indicación original</span>
 
 Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3dUWTk4bk5ZZ2lZQXVVVEZLV3B4T0xtcmk0bU03NVNWbG1DSGhEdEdfN1dyWUw3aFY4cHg5T0ROREktR0IyMEU3anl3MklkbW16ald2aDV0RnVoZ1dWcmxxaEdLVXBTVTU3Rk5YQlF0bVFtVUZPWHRMQm01VmhOYlVaWUs2S3F1bUdYX0N2SUU5S2pjemhELUxBY0JZYlM0S0Z2STJPLTRWbGQtZkU1RGFKczBMSFU?oc=5)
+
+---
+
+### [La malaria vuelve a ganar terreno mientras se amplía la vacunación - Razón y Saber](https://news.google.com/rss/articles/CBMijwFBVV95cUxQc2NNbDNYTXNVSFd4UWx5MVJITkU3ZlRNSnpia3MxdlRvUUNqWmRqQ1BjQ202M05TUXhMaXNSY2YwdHZNRHNibGZvWUQ2MkFVOVRza1h1RFZQdElrc0hRMHV5VHhBZG1hdVJsX1JCcGpSNndCUC1TZ00tZE1JZEluLXd5VWNRWGE1em1xZDM3MA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Razón y Saber](https://news.google.com/rss/articles/CBMijwFBVV95cUxQc2NNbDNYTXNVSFd4UWx5MVJITkU3ZlRNSnpia3MxdlRvUUNqWmRqQ1BjQ202M05TUXhMaXNSY2YwdHZNRHNibGZvWUQ2MkFVOVRza1h1RFZQdElrc0hRMHV5VHhBZG1hdVJsX1JCcGpSNndCUC1TZ00tZE1JZEluLXd5VWNRWGE1em1xZDM3MA?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Fuente: [Reporte Indigo](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdn
 <span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [Yahoo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVFLd0NpMFlrTnlqUVRhTnFURUpJdS03dGFEZVdiSmpBNWx1WHdIcDlLX2prQXFrRklyY0ZMeXZtSFZrbS1CaWZ6OF96a3RjbzBSU0Ywc3Zkd295WHc0eWwyWkdNdUR5STFvdVphbTdVemgtckNxUjRvdHhJVEZhd1VaMEFtNFdHakV6am5XM2RwMDctcGhyVFNwS0tNc2s?oc=5)
-
----
-
-### [Tres personas contrajeron malaria tras regresar de África.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5)
 
 ---
 
