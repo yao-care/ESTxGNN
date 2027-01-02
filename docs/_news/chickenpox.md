@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre varicela (chickenpox)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre varicela (chickenpox). 20 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre varicela (chickenpox). 19 noticias, 1 medicamentos relacionados."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre varicela (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre varicela (chickenpox)?">
-<strong>varicela (chickenpox)</strong> tiene actualmente <strong>20 noticias</strong> y 1 medicamentos relacionados.
+<strong>varicela (chickenpox)</strong> tiene actualmente <strong>19 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «varicela» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (19)
 
 ### [Florida registró un aumento de casos de varicela mientras avanza el plan para eliminar la vacuna obligatoria en las escuelas](https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkQwSFF5aUFrWDZ2ZXI2eXcwNU9fSEQtYUdsWGpfWWo2bU5Xdm9fYVNiWG4xZF9JeVpMWXRuRFN4ejdtZGRFREloVHZQZmg2WkJ6RUZFV2hyNVN2cElNQ1V6eVBNMDBvTDUyMzNHTkVmY2QyR0FfcmNrMktPTmItY0hEeWZMTWstNG9UVVR0anR4RnN3dE54N2c5UGtieGNwTWZhRFJlVFBvMDgzSFJyaWxJeFp3VnNQZE1NSkZzSmhPcFlBcGEtYkVSWk02XzZkVzZoVnpjbExtc1VRNHhSNFpEY2ZaQTQzMWxQVXRVRmtmUS1XLXpoUVJNNW56a1A3dFZXVVRB0gGgAkFVX3lxTE1ocTllUzBIazhOM05LYWpMOWRrSU93YTJveHh0M3dyWGV0LV9SdHBnMExxTW5HOFBzVEY3ZTJ6eUZoS1ZzT2Z3eG16NTF2cDhCd3lQYTNXaHdkRDVRYXpGQ1dIQ1NuNlVsbHo0U0Z2elhTaFRSMTRpV0ZlbURHeS1Hd0kyNFBXRE04Nnh3YlJURjJWUjB1X1UwcVF6eEF1V0I0NnQ2WkdsaDc1SHY2WnM2aTluWVg2NFB4WFlWcWlEQV9BYUxYZnZJZ3JBNUFKc3gwcTA1NUlJZEw4REExUFFzVUdSYmkzU2JoN1JiREtTbC1GTUdGaU1Mdmd6SUtRZmhIVXJLRjRZR05pZ2hzWWJpRkI5QVpRRzl1clpIcGgzOA?oc=5)
 
@@ -181,14 +181,6 @@ Fuente: [Monitor Expresso](https://news.google.com/rss/articles/CBMitwFBVV95cUxQ
 2026-12-03
 
 Fuente: [UnoTV](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVVWOGxleW41OF9HN1l0LU1qVHVhUERsVHM0ZVNja05xTzBRc2t4SEUyMWtlUm0yaTZDcUJTUFNMYlVPbW1uWXlDcWc3clRZY2tmX042R1NfYnp6TGd5alpJZGN1a0U4SkxmUGNyVlV2V3k1aHhmbUJtSkN0aFNNd1ByNDFOTElialV1b3ltd1R6QWhsYktsTncxNE55U2pTbUt1UA?oc=5)
-
----
-
-### [México registra casi mil 200 contagios de varicela en una semana](https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2NkZVJZY1FBNktFVWJSU2lyYkRKcGRuaUNnYU00OEM4eVZTN3J4VUtaTWJtOTFoWmhJeTltdEJhc0gwc01kM0tJNG9RdnVMNnNDTVhSeGN0NEhIQ0U5cjVGVXAyWjRYR1JiWXV1QU96N3lxcTVNcWNKQ3JMMXh2N2tQWHhyWk94ZGR5b1pGa3LSAZYBQVVfeXFMTmo3Mkx0bEZ4eHpJWW50ZVN5aWtLNl9lYnBMZUxLdEF5c3N1YUNYX2xqVldmSXNNUHotYkppVlluWDFzakhfXzZZVDVaaWtxNUdUenNZbmxVa2diZlljdXVEOXE3YzlkM0hsN1ZDcDZCZ1FteXFMUjB4OFdvM1QycER0RVRRM0dMTU8wQ252ZVFzcU5rSDRn?oc=5)
-
-2026-12-03
-
-Fuente: [Excélsior](https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2NkZVJZY1FBNktFVWJSU2lyYkRKcGRuaUNnYU00OEM4eVZTN3J4VUtaTWJtOTFoWmhJeTltdEJhc0gwc01kM0tJNG9RdnVMNnNDTVhSeGN0NEhIQ0U5cjVGVXAyWjRYR1JiWXV1QU96N3lxcTVNcWNKQ3JMMXh2N2tQWHhyWk94ZGR5b1pGa3LSAZYBQVVfeXFMTmo3Mkx0bEZ4eHpJWW50ZVN5aWtLNl9lYnBMZUxLdEF5c3N1YUNYX2xqVldmSXNNUHotYkppVlluWDFzakhfXzZZVDVaaWtxNUdUenNZbmxVa2diZlljdXVEOXE3YzlkM0hsN1ZDcDZCZ1FteXFMUjB4OFdvM1QycER0RVRRM0dMTU8wQ252ZVFzcU5rSDRn?oc=5)
 
 ---
 

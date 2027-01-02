@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vareniclina. 10 indicaciones predichas."
 permalink: /news/vareniclina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Vareniclina
@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Vareniclina con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [¿Por qué no deberías tomar paracetamol para el dolor de cabeza por resaca?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGxBdVpJZW1OU2VhVi1aQlpHNXludlJQM1FsTFg2SXA5empkeTNNWGZtN3d2aVd5UUdYYjNCVzNBOFJrNEdqblNicHhuLUhyNURINW9zUk4yVXplcm5DZThLOUsxNm1fSVJpcW5qMFoxdGUzTy0xbUROdnNFdkhkSzdIRm96ZGlmTGdn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGxBdVpJZW1OU2VhVi1aQlpHNXludlJQM1FsTFg2SXA5empkeTNNWGZtN3d2aVd5UUdYYjNCVzNBOFJrNEdqblNicHhuLUhyNURINW9zUk4yVXplcm5DZThLOUsxNm1fSVJpcW5qMFoxdGUzTy0xbUROdnNFdkhkSzdIRm96ZGlmTGdn?oc=5)
+
+---
+
+### [Chiefs vs. Chargers: ¿Hay que apostarle a un dolor de cabeza de Mahomes en la próxima sede del Super Bowl?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWxTOW5LZmdwMjktQnRtSTYwaURzNGNSVmpUbTBKaXFQMGJVY1FkTnJZT242cTA4dG85TEJTQW9ZRGlXc3g0ZWJVUG1FRF9XRHZQM2ZKMG94aUJJMC1JTFQxM0FIeV85S0g3U2tFdEEtbXlpdXdRY1BIUkZfc3BpbU5PYjk2Z2kwU0JCWDFuNlJWdmFRUGQwNElneFY2ZGQyNEQ4TDUtcjcza2lMbG13cWk4M0F5VENNbGREQldRQ2dnWjUxMXA0ck55ME12eTMtbkN2bQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [MARCA](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWxTOW5LZmdwMjktQnRtSTYwaURzNGNSVmpUbTBKaXFQMGJVY1FkTnJZT242cTA4dG85TEJTQW9ZRGlXc3g0ZWJVUG1FRF9XRHZQM2ZKMG94aUJJMC1JTFQxM0FIeV85S0g3U2tFdEEtbXlpdXdRY1BIUkZfc3BpbU5PYjk2Z2kwU0JCWDFuNlJWdmFRUGQwNElneFY2ZGQyNEQ4TDUtcjcza2lMbG13cWk4M0F5VENNbGREQldRQ2dnWjUxMXA0ck55ME12eTMtbkN2bQ?oc=5)
+
+---
+
+### [Año Nuevo | Qué tomar para aliviar el dolor de cabeza, las náuseas y los mareos después de los festejos - El Cronista](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOUlNUVRLQnNCUkN6dldtbFZ0T3gyNEllYlFfQV9mX1VlREk4TjIyM2dWM3d4OFhSUDNQSFVmc1FkeHlaWnUyNG0xc2M5R0h5TndDZ1BveFM5SzNmVkR2bW9YU1JQQmtJMmdZNlFJaVUxdnlkRzZXOE1wckRBMXdrN0hlc3BpbHpfTXFFbjRJMEl2akY3T29GbkotVmxVZkh6WVp6UkVISklfN3NHb1JQS1RkVXBRRy1YRWJQY3JtVm1NcXdPNy1Zb3lYbEczNk16M0ZBczNGd0x1Rm8?oc=5)
+
+2027-01-01 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [El Cronista](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOUlNUVRLQnNCUkN6dldtbFZ0T3gyNEllYlFfQV9mX1VlREk4TjIyM2dWM3d4OFhSUDNQSFVmc1FkeHlaWnUyNG0xc2M5R0h5TndDZ1BveFM5SzNmVkR2bW9YU1JQQmtJMmdZNlFJaVUxdnlkRzZXOE1wckRBMXdrN0hlc3BpbHpfTXFFbjRJMEl2akY3T29GbkotVmxVZkh6WVp6UkVISklfN3NHb1JQS1RkVXBRRy1YRWJQY3JtVm1NcXdPNy1Zb3lYbEczNk16M0ZBczNGd0x1Rm8?oc=5)
+
+---
 
 ### [Migraña o cefalea tensional: por qué duele y qué la calma - BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
 
@@ -511,36 +541,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTNNN2
 <span class="news-basis">Relación: “Migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
-
----
-
-### [«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
-
----
-
-### [Dolor de cabeza e hinchazón: ¿qué tienen que ver con la histamina? - La Tercera](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWJyRlM4ODJpcXdYcmNFODdUOWNWVHFVSk82NTRBZzBnN01KemhMVGdPc3JvcHFoS0ExTzhzODloMkc2b3E4ZFFoNE93TXVzS2N6X09GNm5yZGM0amlSX3Jyak81YkZuN2VFX0MwN2Z0TmZicW5ESTFXMC12ZnhnTGJrOVBpbWNxc1pjX1NrVGJCLWR6OW90N19pQnJ0Qi15VU1SXy1Ea9IByAFBVV95cUxQYjUtS1VDdDFIV3RBZ2syOWtUdURhU2llMlF2NmVnYjhwNHNiZXNwRFdQaElGMkFpMHFxX0hPLUdnX0NQQkptYTBBWVU0RlA2eTk4N3ZrWlV3cnJUM0tTdktZRmVQUS16bU13N2V1OHNHVE5OU0FXYWYyWllkejdkSXo1LUZfOGJiaE9lc0VZOERERmlWODBKOXlKcWJDbjdLX1NZa3NTbG9DYWdyS0d2V0V6ckpqQm1sdkVOZ04tQksxUHZFV0RXcA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
-
-Fuente: [La Tercera](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWJyRlM4ODJpcXdYcmNFODdUOWNWVHFVSk82NTRBZzBnN01KemhMVGdPc3JvcHFoS0ExTzhzODloMkc2b3E4ZFFoNE93TXVzS2N6X09GNm5yZGM0amlSX3Jyak81YkZuN2VFX0MwN2Z0TmZicW5ESTFXMC12ZnhnTGJrOVBpbWNxc1pjX1NrVGJCLWR6OW90N19pQnJ0Qi15VU1SXy1Ea9IByAFBVV95cUxQYjUtS1VDdDFIV3RBZ2syOWtUdURhU2llMlF2NmVnYjhwNHNiZXNwRFdQaElGMkFpMHFxX0hPLUdnX0NQQkptYTBBWVU0RlA2eTk4N3ZrWlV3cnJUM0tTdktZRmVQUS16bU13N2V1OHNHVE5OU0FXYWYyWllkejdkSXo1LUZfOGJiaE9lc0VZOERERmlWODBKOXlKcWJDbjdLX1NZa3NTbG9DYWdyS0d2V0V6ckpqQm1sdkVOZ04tQksxUHZFV0RXcA?oc=5)
-
----
-
-### [Presentaron avances en el tratamiento del Parkinson y la migraña durante el 63º Congreso Argentino de Neurología en Mar del Plata - Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Migraña</span>
-
-<span class="news-basis">Relación: “Migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
 
 ---
 

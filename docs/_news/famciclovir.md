@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Famciclovir. 9 indicaciones predichas."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Famciclovir?">
-<strong>Famciclovir</strong> tiene actualmente <strong>28 noticias</strong> y 9 indicaciones predichas.
+<strong>Famciclovir</strong> tiene actualmente <strong>27 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Famciclovir con las 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (27)
 
 ### [Cómo prevenir la covid persistente: las medidas que recomienda una nueva guía científica y las que desaconseja - 20 Minutos](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclhSTHNNVldQNmN1WmRhS1BMSHJUSFJiNWhKbDFyOFItMXNQT1hJSlhISWZ1a3JSTjZ3OVBLQkhtR2JZTVRLalh6amt5TFl5OExzN3NwaEJreG5DRklyeVdaYjBzSExBbnhnQnFxRUo5Q2dwekljQWNVRUl3M3JSUDc2T3QyS1FybHQ2STJTWExsZWxTVTJQR21PNXN5RS1pemtTZlRzbmI4Z1kwMWRJVHNlVVlwWnpBdmoyVG04MlJBNnl6QUFPQVc0cU14LUZIZmlFOFhOZldQdFdfWXh0TDRheTA?oc=5)
 
@@ -310,16 +310,6 @@ Fuente: [Monitor Expresso](https://news.google.com/rss/articles/CBMitwFBVV95cUxQ
 <span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
 
 Fuente: [UnoTV](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVVWOGxleW41OF9HN1l0LU1qVHVhUERsVHM0ZVNja05xTzBRc2t4SEUyMWtlUm0yaTZDcUJTUFNMYlVPbW1uWXlDcWc3clRZY2tmX042R1NfYnp6TGd5alpJZGN1a0U4SkxmUGNyVlV2V3k1aHhmbUJtSkN0aFNNd1ByNDFOTElialV1b3ltd1R6QWhsYktsTncxNE55U2pTbUt1UA?oc=5)
-
----
-
-### [México registra casi mil 200 contagios de varicela en una semana](https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2NkZVJZY1FBNktFVWJSU2lyYkRKcGRuaUNnYU00OEM4eVZTN3J4VUtaTWJtOTFoWmhJeTltdEJhc0gwc01kM0tJNG9RdnVMNnNDTVhSeGN0NEhIQ0U5cjVGVXAyWjRYR1JiWXV1QU96N3lxcTVNcWNKQ3JMMXh2N2tQWHhyWk94ZGR5b1pGa3LSAZYBQVVfeXFMTmo3Mkx0bEZ4eHpJWW50ZVN5aWtLNl9lYnBMZUxLdEF5c3N1YUNYX2xqVldmSXNNUHotYkppVlluWDFzakhfXzZZVDVaaWtxNUdUenNZbmxVa2diZlljdXVEOXE3YzlkM0hsN1ZDcDZCZ1FteXFMUjB4OFdvM1QycER0RVRRM0dMTU8wQ252ZVFzcU5rSDRn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">varicela</span>
-
-<span class="news-basis">Relación: “varicela” → indicación predicha «chickenpox» (L5)</span>
-
-Fuente: [Excélsior](https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2NkZVJZY1FBNktFVWJSU2lyYkRKcGRuaUNnYU00OEM4eVZTN3J4VUtaTWJtOTFoWmhJeTltdEJhc0gwc01kM0tJNG9RdnVMNnNDTVhSeGN0NEhIQ0U5cjVGVXAyWjRYR1JiWXV1QU96N3lxcTVNcWNKQ3JMMXh2N2tQWHhyWk94ZGR5b1pGa3LSAZYBQVVfeXFMTmo3Mkx0bEZ4eHpJWW50ZVN5aWtLNl9lYnBMZUxLdEF5c3N1YUNYX2xqVldmSXNNUHotYkppVlluWDFzakhfXzZZVDVaaWtxNUdUenNZbmxVa2diZlljdXVEOXE3YzlkM0hsN1ZDcDZCZ1FteXFMUjB4OFdvM1QycER0RVRRM0dMTU8wQ252ZVFzcU5rSDRn?oc=5)
 
 ---
 

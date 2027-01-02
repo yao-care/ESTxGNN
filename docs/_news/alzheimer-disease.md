@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre alzheimer (alzheimer disease)"
+title: "Noticias sobre demencia (alzheimer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre alzheimer (alzheimer disease). 38 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre demencia (alzheimer disease). 39 noticias, 1 medicamentos relacionados."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
-# Noticias sobre alzheimer (alzheimer disease)
+# Noticias sobre demencia (alzheimer disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre alzheimer (alzheimer disease)?">
-<strong>alzheimer (alzheimer disease)</strong> tiene actualmente <strong>38 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre demencia (alzheimer disease)?">
+<strong>demencia (alzheimer disease)</strong> tiene actualmente <strong>39 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «demencia» y enumera por separado los medicamentos de la base de datos ESTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «alzheimer» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (38)
+## Noticias relacionadas (39)
+
+### [Autoridad Sanitaria destaca el rol del acompañamiento como factor para prevenir de la demencia](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLURSRUZOeWJtOVZOOUdEbU8xMDFfT0Y2aEtFTTBsLUpIVVhyal9XNnpaT21hZ21wQ3IxdmZnM0p2R2x3NDBqLUlxS0RUZWs0QnJtTHl6Zi1IVjI0ZFNlOGVGREVfcjIyQ0NTR1pGbW1DM3lZQlh3S3h5MXhqY0ViT3lURnhpZHdRSldpdGkwNEZRQjZIYTB1UTRERlk3bDlkaC1WY0VHMHRnWERUcGQ5UmZMaHRNUmQ3bkNTR3FjZUVQbVE?oc=5)
+
+2026-12-30
+
+Fuente: [http://www.diariolaregion.cl](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLURSRUZOeWJtOVZOOUdEbU8xMDFfT0Y2aEtFTTBsLUpIVVhyal9XNnpaT21hZ21wQ3IxdmZnM0p2R2x3NDBqLUlxS0RUZWs0QnJtTHl6Zi1IVjI0ZFNlOGVGREVfcjIyQ0NTR1pGbW1DM3lZQlh3S3h5MXhqY0ViT3lURnhpZHdRSldpdGkwNEZRQjZIYTB1UTRERlk3bDlkaC1WY0VHMHRnWERUcGQ5UmZMaHRNUmQ3bkNTR3FjZUVQbVE?oc=5)
+
+---
+
+### [La inteligencia artificial podría ayudar a acelerar el diagnóstico de la demencia - Caracol Radio](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFIyS1J5UmE1ZWlDZ3JXbGtMcmRuZzUzQ2t4TXFRcFFLel9FVDh0a05qa2lLS2drVFR2bjA1VGJycVUyR3IwNENtbVpuSkhzODM2a1NER3lIeVV2aUFDZUYxRFB6aGduaG44VC1SN1M2M2VZVTc3MHdBZlR4d2JHQWxlaGZYc2JUMFM1OEV2cDhjTTlkN2g0Rkg4Um5HV1BwZlRjTnB0LXVDYUhVSlhqTlFMVmFRMjDSAcsBQVVfeXFMUEZySVljRXNpSEQ0a3lQand3NTdIQVlVaFE4STl5b3YwVmxWQzlvOWQtNkk0VnZhVnk2TmJkZFNFN0xydDlhVGhqemtzejEzQ0c2WjBWaVhzRmZFcVROSHZNMy11RFhNcXNocDNjXzVueTVudTk5d2piaUNyQW40VjZtU1FXQkIxRm41WUhkNEpBOFZlUnFQdTZWeTBWOGRCZHVMRHdpblVvZkxTaUxrX0FZYzJoa1dDQkF3bE1sdC1nZTk0RVl4UjRQRXc?oc=5)
+
+2026-12-29
+
+Fuente: [Caracol Radio](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFIyS1J5UmE1ZWlDZ3JXbGtMcmRuZzUzQ2t4TXFRcFFLel9FVDh0a05qa2lLS2drVFR2bjA1VGJycVUyR3IwNENtbVpuSkhzODM2a1NER3lIeVV2aUFDZUYxRFB6aGduaG44VC1SN1M2M2VZVTc3MHdBZlR4d2JHQWxlaGZYc2JUMFM1OEV2cDhjTTlkN2g0Rkg4Um5HV1BwZlRjTnB0LXVDYUhVSlhqTlFMVmFRMjDSAcsBQVVfeXFMUEZySVljRXNpSEQ0a3lQand3NTdIQVlVaFE4STl5b3YwVmxWQzlvOWQtNkk0VnZhVnk2TmJkZFNFN0xydDlhVGhqemtzejEzQ0c2WjBWaVhzRmZFcVROSHZNMy11RFhNcXNocDNjXzVueTVudTk5d2piaUNyQW40VjZtU1FXQkIxRm41WUhkNEpBOFZlUnFQdTZWeTBWOGRCZHVMRHdpblVvZkxTaUxrX0FZYzJoa1dDQkF3bE1sdC1nZTk0RVl4UjRQRXc?oc=5)
+
+---
 
 ### [Internacional | Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer - Portal Red Salud](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZk4tQUpWSUY0RnN4akRsbXhYZUJlZzFyUE9OVTRsb2xOd2MtRVU0aGt0TURYWDNPdnV4MEVMWFBqVEhoU3J0QmNuU29yWjVYUnI4ZVY2UDBxUkRLUzk2S0VuY2pJTVFUSUk4RXNHYUphaFdlS294dUY0SjZlMWFzdWhlVU9OZnEzeHUtcE0tWVBlNXhUYThmMHZQcnJFRU9uQ3dsOUVDV19hMHZITG1rcDNFNk9OeUZQUVlkdjVXdUI1elpSZGViV1RISE4?oc=5)
 
@@ -327,14 +343,6 @@ Fuente: [iProfesional](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFlu
 2026-12-03
 
 Fuente: [El Mostrador](https://news.google.com/rss/articles/CBMijwFBVV95cUxQb2FDZ1BWekhqTFlsakdOQXNvWV9VMmRla0tzZ2NZeXUyYUtKUXpfblE2LVU4U28yYm1jTnhBdGhkbUg0UVctdjV2ek5zQjZvZ2d2eXZsWEszSzA4U0RhRC02MmFjRmc4dzdvd0w5dklsdnJpdXBkUmJXR0prWTJUUEk5cGx1QV9kTDFpdkN3NA?oc=5)
-
----
-
-### [Demencia: señales de alerta, síntomas y cuidados para proteger la salud del cerebro - Diario del Cauca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1NzTlNNSGF5UUdnN0NFN1Jabi12NXJkaWh4ODd3OTdxSDJud3Jib1pkN1RDZkhQZjc4cVV5ZlR5a0ZBYjVCaGdDN1dmX2ptdFRqWEFOT19WVmV5REc5M0RHQXpBbXQ0Wi1aVEVIS2pmRnh6ZFFHazB1RGZYRUs1VjA3bzFnVUNQVkZDN0JxeFg4c0h0SVNOQUlncE9QWmhBcFlBbjZGN3FkRnh4c1RGWXJpbjJacEF5UEtvMEFqMFlJUQ?oc=5)
-
-2026-12-02
-
-Fuente: [Diario del Cauca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1NzTlNNSGF5UUdnN0NFN1Jabi12NXJkaWh4ODd3OTdxSDJud3Jib1pkN1RDZkhQZjc4cVV5ZlR5a0ZBYjVCaGdDN1dmX2ptdFRqWEFOT19WVmV5REc5M0RHQXpBbXQ0Wi1aVEVIS2pmRnh6ZFFHazB1RGZYRUs1VjA3bzFnVUNQVkZDN0JxeFg4c0h0SVNOQUlncE9QWmhBcFlBbjZGN3FkRnh4c1RGWXJpbjJacEF5UEtvMEFqMFlJUQ?oc=5)
 
 ---
 
